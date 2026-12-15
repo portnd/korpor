@@ -29,6 +29,7 @@ A unit teaches one exam method in one sitting: 12 to 15 steps, 15 minutes at mos
 
 - `steps` in this order: `try` (not scored), `rule`, `example`, two `finish` (the first leaves only the last step to the learner), three or more `do`. A unit may add a `rule` where the next task needs it.
 - **Every `rule` shows 2 to 4 `examples`; text alone is refused by the schema.** Each has `show` (a real sentence, condition or case, never a description of one), `notes` (how to think, step by step) and `answer`. Include one that looks similar but comes out differently. Explain a new word by showing it in use, with an everyday case first when the topic is abstract. Keep paragraphs to what the examples cannot show. Write out every move: "put `key` where `it` was: She found the key", never "try substituting it". Give the Thai meaning of English that carries the point, and say what a grammar term means the first time.
+- **An explanation carries what it relies on.** Never send the learner to "the first row of the table", "the list above" or "the last example": quote the rule or repeat the facts there. `show` repeats the passage or case it needs. `pnpm content:check` refuses the common forms (`src/content/references.ts`).
 - One idea per screen. A table only where it carries meaning. Teach everything the test asks: check each test question against the rules before saving.
 - Four task types: `choose`, `number`, `sort`, `order`. Every option and every sorted item has its own `why`.
 - `again` is a different full example for learners who miss the test.

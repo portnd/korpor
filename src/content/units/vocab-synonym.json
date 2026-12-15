@@ -146,7 +146,7 @@
         {
           "show": "Nok \"purchased\" a ticket at the station. (นกซื้อตั๋วที่สถานี)\nตัวเลือก: sold / bought",
           "notes": [
-            "ดูในตาราง purchase = buy เรื่องนี้เกิดไปแล้ว buy จึงเปลี่ยนเป็น bought",
+            "purchase แปลว่าซื้อ ใช้แทน buy ได้ เรื่องนี้เกิดไปแล้ว buy จึงเปลี่ยนเป็น bought",
             "วาง bought จะได้ว่า Nok bought a ticket. นกยังซื้อตั๋วเหมือนเดิม",
             "วาง sold จะได้ว่า Nok sold a ticket. นกกลายเป็นคนขายตั๋ว เรื่องเปลี่ยน"
           ],

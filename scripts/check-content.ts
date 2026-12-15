@@ -2,6 +2,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { bankFileSchema, lessonSchema, unitSchema, type BankFile, type Task } from '../src/content/schema.ts';
 import { COMPLETE_TOPICS } from '../src/content/complete.ts';
+import { pointersIn } from '../src/content/references.ts';
 import { SKILL_IDS, SKILLS } from '../src/engine/taxonomy.ts';
 import { templatesFor } from '../src/engine/generate.ts';
 import { proveSymbolic } from './prove-symbolic.ts';
@@ -91,6 +92,9 @@ for (const name of readdirSync(new URL('lessons/', root)).filter((n) => n.endsWi
   if (!parsed.success) errors.push(...parsed.error.issues.slice(0, 10).map((i) => `lessons/${name} ${i.path.join('.')}: ${i.message}`));
   else if (`${parsed.data.skill}.json` !== name) errors.push(`lessons/${name}: file name must match skill`);
   else lessons.add(parsed.data.skill);
+}
+for (const folder of ['bank', 'lessons', 'units']) for (const name of readdirSync(new URL(`${folder}/`, root)).filter((n) => n.endsWith('.json'))) {
+  errors.push(...pointersIn(JSON.parse(readFileSync(new URL(`${folder}/${name}`, root), 'utf8'))).map((t) => `${folder}/${name}: says where to look instead of what is there: ${t}`));
 }
 /** Every method the questions test must have a unit that teaches it. */
 for (const skill of COMPLETE_TOPICS) {

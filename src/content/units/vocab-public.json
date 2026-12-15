@@ -461,7 +461,7 @@
         {
           "show": "Common ______, such as 9 a.m. and 2 p.m., are usually full.\n(symptoms / appointments)",
           "notes": [
-            "ขึ้นต้นเหมือนตัวอย่างบน แต่หลัง such as เปลี่ยนเป็นเวลา",
+            "such as แปลว่า เช่น ข้างหลังเป็นเวลา 9 a.m. กับ 2 p.m. ไม่ใช่อาการป่วย",
             "สิ่งที่เป็นเวลาและเต็มได้ คือคิวนัด"
           ],
           "answer": "appointments"

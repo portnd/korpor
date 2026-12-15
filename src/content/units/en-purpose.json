@@ -254,7 +254,7 @@
           "show": "Please remember that the office closes at noon on Friday.\n(อย่าลืมว่าวันศุกร์สำนักงานปิดเที่ยง)",
           "notes": [
             "เจอ Please remember that แปลว่าอย่าลืมว่า",
-            "ตรงกับคำว่า remind ในตาราง",
+            "วลีนี้คู่กับตัวเลือกที่ใช้ to remind (เตือนให้นึกได้)",
             "เรื่องที่เตือนคือเวลาปิดวันศุกร์"
           ],
           "answer": "To remind people of the closing time (เตือนเรื่องเวลาปิด)"
@@ -271,7 +271,7 @@
         {
           "show": "We would like to invite you to apply for the post of cleaner.\n(เราขอเชิญคุณมาสมัครตำแหน่งพนักงานทำความสะอาด)",
           "notes": [
-            "มี apply for the post of เหมือนตัวอย่างก่อนหน้า",
+            "มี apply for the post of (สมัครตำแหน่ง) จึงชวนให้คิดว่าคนเขียนมาสมัครงาน",
             "แต่กริยาหลักคือ invite you (เชิญคุณ) คนที่จะสมัครคือคนอ่าน",
             "คนเขียนคือฝ่ายที่หาคน"
           ],

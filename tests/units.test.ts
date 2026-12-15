@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { COMPLETE_TOPICS } from '../src/content/complete.ts';
+import { pointersIn, pointsElsewhere } from '../src/content/references.ts';
 import { contentStamp, library, unitFor, unitPlace, unitsOf } from '../src/content/library.ts';
 import { methodsOf, METHODS } from '../src/content/methods.ts';
 import type { Task, Unit } from '../src/content/schema.ts';
@@ -218,5 +219,18 @@ describe('library', () => {
     expect(library()).toBe(library());
     expect(contentStamp()).toBe(contentStamp());
     expect(contentStamp().split(',').length).toBeGreaterThan(60);
+  });
+});
+
+describe('explanations stand on their own', () => {
+  it('spots text that sends the learner elsewhere', () => {
+    for (const t of ['อบจ. เป็นท้องถิ่น ให้ดูแถวแรกของตาราง', 'ตรงกับส่วนที่สองในตาราง', 'เป็นลูกจ้างเหมือนตัวอย่างที่แล้ว', 'ตัวกลางเหมือนข้อก่อน', 'ตรงกับข้อแรกและข้อสองในรายการ']) expect(pointsElsewhere(t), t).toBe(true);
+    for (const t of ['อบจ. เป็นท้องถิ่น ใช้มาตรา 52', 'ตรวจให้ครบทุกข้อก่อน แล้วเลือก', 'หยิบตัวเว้นตัว แถวแรกคือ 5, 7, 9', 'เขาอ่านรายการของทีละข้อ']) expect(pointsElsewhere(t), t).toBe(false);
+  });
+  it('reads explanations only, at any depth', () => {
+    const bad = 'ดูแถวแรกของตาราง';
+    expect(pointersIn({ steps: [{ paragraphs: [bad], examples: [{ show: bad, notes: ['ok', bad], answer: 'ok' }] }] })).toEqual([bad]);
+    const { units, lessons } = library();
+    expect(pointersIn([units, [...lessons.values()]])).toEqual([]);
   });
 });

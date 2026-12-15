@@ -161,14 +161,14 @@
           "answer": "The good points of the new bus card (ข้อดีของบัตรรถเมล์ใหม่)"
         },
         {
-          "show": "(เรื่องบัตรรถเมล์เรื่องเดิม)\n\nWhat is the main idea of this text?",
+          "show": "The new bus card saves time. You do not need to look for coins, so the queue moves faster. You can also use the card on the river boats.\n\nWhat is the main idea of this text?",
           "notes": [
             "ใจความเท่าเดิม แค่เขียนเป็นประโยคเต็ม มีทั้งบัตร และบอกว่าบัตรทำอะไร"
           ],
           "answer": "The new bus card makes travel easier. (บัตรรถเมล์ใหม่ทำให้เดินทางง่ายขึ้น)"
         },
         {
-          "show": "(เรื่องบัตรรถเมล์เรื่องเดิม)\n\nWhat is the best title for this text?",
+          "show": "The new bus card saves time. You do not need to look for coins, so the queue moves faster. You can also use the card on the river boats.\n\nWhat is the best title for this text?",
           "notes": [
             "ใจความเท่าเดิมอีก คราวนี้ย่อให้สั้นแบบชื่อเรื่อง"
           ],
@@ -217,14 +217,14 @@
           "answer": "แคบไป"
         },
         {
-          "show": "(เรื่องบัตรรถเมล์เรื่องเดิม)\n\nตัวเลือก: Public transport around the world (การขนส่งสาธารณะทั่วโลก)",
+          "show": "The new bus card saves time. You do not need to look for coins, so the queue moves faster. You can also use the card on the river boats.\n\nตัวเลือก: Public transport around the world (การขนส่งสาธารณะทั่วโลก)",
           "notes": [
             "ในเรื่องมีแค่บัตรใบเดียว ใช้กับรถเมล์และเรือ ไม่ได้พูดถึงประเทศอื่น"
           ],
           "answer": "กว้างไป"
         },
         {
-          "show": "(เรื่องบัตรรถเมล์เรื่องเดิม)\n\nตัวเลือก: Buses no longer take coins. (รถเมล์ไม่รับเหรียญแล้ว)",
+          "show": "The new bus card saves time. You do not need to look for coins, so the queue moves faster. You can also use the card on the river boats.\n\nตัวเลือก: Buses no longer take coins. (รถเมล์ไม่รับเหรียญแล้ว)",
           "notes": [
             "มีคำว่า coins (เหรียญ) ในเรื่องจริง แต่เรื่องบอกว่าคนมีบัตรไม่ต้องหาเหรียญ",
             "ไม่มีประโยคไหนบอกว่ารถเมล์เลิกรับเหรียญ"
@@ -232,7 +232,7 @@
           "answer": "เรื่องไม่ได้บอก"
         },
         {
-          "show": "(เรื่องบัตรรถเมล์เรื่องเดิม)\n\nตัวเลือก: The new card makes travel easier. (บัตรใหม่ทำให้เดินทางง่ายขึ้น)",
+          "show": "The new bus card saves time. You do not need to look for coins, so the queue moves faster. You can also use the card on the river boats.\n\nตัวเลือก: The new card makes travel easier. (บัตรใหม่ทำให้เดินทางง่ายขึ้น)",
           "notes": [
             "ประหยัดเวลา ไม่ต้องหาเหรียญ ใช้กับเรือได้ ทุกประโยคทำให้เดินทางง่ายขึ้นทั้งนั้น"
           ],
