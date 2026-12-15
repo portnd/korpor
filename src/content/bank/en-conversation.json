@@ -1,0 +1,805 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "ec-001",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.greeting",
+      "stem": "Two colleagues meet at the office in the morning.\nA: Good morning, Nida. How are you today?\nB: _____ And you?\nA: Very well, thanks.",
+      "choices": [
+        "I'm going to the office.",
+        "I'm fine, thank you.",
+        "I'm a new officer here.",
+        "You're welcome, Somchai."
+      ],
+      "answer": 1,
+      "steps": [
+        "A ถามว่า \"How are you today?\" คือถามว่าสบายดีไหม",
+        "คำตอบต้องบอกว่าสบายดี แล้วถามกลับว่า \"And you?\"",
+        "\"I'm going to the office.\" ตอบคำถามว่าจะไปไหน ส่วน \"You're welcome\" ใช้ตอบคำขอบคุณ"
+      ],
+      "trap": "เห็น How แล้วรีบตอบเรื่องอื่น ทั้งที่ How are you? ถามทุกข์สุขเท่านั้น"
+    },
+    {
+      "id": "ec-002",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.greeting",
+      "stem": "At a training course, two people meet for the first time.\nA: Hello, I'm Arun from the Chiang Mai office.\nB: _____\nA: Nice to meet you too, Malee.",
+      "choices": [
+        "Hello, Arun. How have you been?",
+        "Hi, Arun. It's been a long time.",
+        "Good night, Arun. See you tomorrow.",
+        "Hi, I'm Malee. Nice to meet you."
+      ],
+      "answer": 3,
+      "steps": [
+        "ทั้งสองคนเพิ่งเจอกันครั้งแรก และ A แนะนำตัวก่อน",
+        "ประโยคถัดไป A พูดว่า \"Nice to meet you too, Malee.\" แปลว่า B ต้องบอกชื่อและพูด Nice to meet you ไปแล้ว",
+        "\"How have you been?\" กับ \"It's been a long time.\" ใช้กับคนที่รู้จักกันอยู่แล้ว"
+      ],
+      "trap": "ใช้คำทักทายของคนรู้จักกันกับคนที่เพิ่งเจอครั้งแรก"
+    },
+    {
+      "id": "ec-003",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.greeting",
+      "stem": "An officer welcomes a visitor from another city.\nOfficer: Welcome to our office, Mr. Brown. How was your trip?\nVisitor: _____\nOfficer: I'm glad to hear that. The roads are usually busy at this hour.",
+      "choices": [
+        "It takes two hours by car.",
+        "It was quite smooth, thank you.",
+        "I came here by taxi today.",
+        "It will be next Friday morning."
+      ],
+      "answer": 1,
+      "steps": [
+        "\"How was your trip?\" ถามว่าเดินทางเป็นอย่างไรบ้าง ต้องตอบด้วยความรู้สึกหรือสภาพการเดินทาง",
+        "เจ้าหน้าที่ตอบว่า \"I'm glad to hear that.\" แสดงว่าคำตอบเป็นเรื่องดี",
+        "\"It takes two hours\" ตอบ How long และ \"I came by taxi\" ตอบ How did you get here"
+      ],
+      "trap": "แยก How was กับ How long และ How did you get here ไม่ออก"
+    },
+    {
+      "id": "ec-004",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.request",
+      "stem": "At a service counter.\nOfficer: May I see your ID card, please?\nVisitor: _____\nOfficer: Thank you. Please take a seat.",
+      "choices": [
+        "It's nice to see you.",
+        "I've already seen it.",
+        "Here you are.",
+        "That's very kind of you."
+      ],
+      "answer": 2,
+      "steps": [
+        "เจ้าหน้าที่ขอดูบัตรประชาชน แล้วพูดขอบคุณ แปลว่าผู้มาติดต่อยื่นบัตรให้แล้ว",
+        "ตอนยื่นของให้ ใช้ \"Here you are.\" แปลว่า นี่ครับ/นี่ค่ะ",
+        "\"I've already seen it.\" แปลว่าฉันเห็นแล้ว ไม่ได้ยื่นอะไรให้"
+      ],
+      "trap": "เลือกข้อที่มีคำว่า see ซ้ำกับคำถาม โดยไม่ดูความหมาย"
+    },
+    {
+      "id": "ec-005",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.request",
+      "stem": "In a meeting room.\nA: Would you mind opening the window? It's rather hot in here.\nB: _____\nA: Thank you. That's much better.",
+      "choices": [
+        "Yes, I would. I feel cold.",
+        "Yes, I do mind. It's noisy outside.",
+        "No, thanks. I opened it yesterday.",
+        "Not at all. I'll do it now."
+      ],
+      "answer": 3,
+      "steps": [
+        "\"Would you mind ...?\" แปลตรงตัวว่า คุณจะรังเกียจไหม ถ้ายินดีทำให้ต้องตอบเชิงปฏิเสธ คือไม่รังเกียจ",
+        "\"Not at all.\" แปลว่าไม่รังเกียจเลย และ A พูดว่า \"That's much better.\" แสดงว่าหน้าต่างเปิดแล้ว",
+        "ข้อที่ขึ้นต้นด้วย Yes แปลว่ารังเกียจ คือไม่ยอมทำให้"
+      ],
+      "trap": "ตอบ Yes กับ Would you mind เพราะนึกว่าแปลว่าได้ครับ/ได้ค่ะ"
+    },
+    {
+      "id": "ec-006",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.request",
+      "stem": "At the office.\nA: Could you cover the front desk for me this afternoon?\nB: _____\nA: That's all right. I'll ask Preecha instead.",
+      "choices": [
+        "I'd love to, but I have a meeting at two.",
+        "Certainly. What time should I be there?",
+        "Sure. I'm free for the whole afternoon.",
+        "Yes, I covered it yesterday afternoon."
+      ],
+      "answer": 0,
+      "steps": [
+        "A ขอให้ช่วยนั่งโต๊ะด้านหน้าแทน แล้วจบด้วย \"I'll ask Preecha instead.\" คือจะไปขอคนอื่น",
+        "ดังนั้น B ต้องปฏิเสธ แบบสุภาพคือ \"I'd love to, but ...\" ตามด้วยเหตุผล",
+        "\"Certainly\" และ \"Sure\" คือรับปาก ถ้ารับแล้ว A ก็ไม่ต้องไปขอ Preecha"
+      ],
+      "trap": "เห็น I'd love to แล้วนึกว่าตอบตกลง ทั้งที่มี but ตามหลัง"
+    },
+    {
+      "id": "ec-007",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.offer",
+      "stem": "At a friend's house.\nA: Would you like some more coffee?\nB: _____ I've had two cups already.\nA: OK. How about some water?",
+      "choices": [
+        "Yes, please.",
+        "No, thank you.",
+        "Here you are.",
+        "Yes, I like it."
+      ],
+      "answer": 1,
+      "steps": [
+        "\"Would you like ...?\" คือการเสนอให้ ตอบรับว่า Yes, please. ปฏิเสธว่า No, thank you.",
+        "B บอกว่าดื่มไปสองแก้วแล้ว และ A เสนอน้ำแทน แปลว่า B ไม่เอากาแฟเพิ่ม",
+        "\"Here you are.\" ใช้ตอนยื่นของให้คนอื่น"
+      ],
+      "trap": "สับสน Would you like (เอาไหม) กับ Do you like (ชอบไหม)"
+    },
+    {
+      "id": "ec-008",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.offer",
+      "stem": "In a clothing shop.\nAssistant: Good afternoon. Is there anything I can help you with?\nCustomer: _____\nAssistant: No problem. Just call me if you need anything.",
+      "choices": [
+        "Yes, I'm looking for a blue shirt.",
+        "Yes. How much is this bag, please?",
+        "Yes, I helped her find a bag.",
+        "No, thanks. I'm just looking around."
+      ],
+      "answer": 3,
+      "steps": [
+        "พนักงานถามว่าให้ช่วยอะไรไหม แล้วปิดท้ายว่า \"Just call me if you need anything.\"",
+        "แสดงว่าลูกค้ายังไม่ต้องการความช่วยเหลือ จึงตอบว่า \"I'm just looking around.\" คือขอดูเฉย ๆ ก่อน",
+        "ถ้าลูกค้าบอกว่าหาเสื้อหรือถามราคา พนักงานต้องช่วยทันที ไม่ใช่บอกให้เรียกทีหลัง"
+      ],
+      "trap": "เห็นคำว่า looking แล้วเลือก looking for ซึ่งแปลว่ากำลังหาของ"
+    },
+    {
+      "id": "ec-009",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.offer",
+      "stem": "Two colleagues are working late.\nA: You look tired. Shall I finish typing the report for you?\nB: _____\nA: All right, but don't stay too late.",
+      "choices": [
+        "Yes, please. That would be a great help.",
+        "Thanks a lot. I'll go home right away, then.",
+        "Thanks for offering, but I'm nearly done.",
+        "Yes, I finished typing it yesterday."
+      ],
+      "answer": 2,
+      "steps": [
+        "\"Shall I ...?\" คือเสนอตัวช่วยทำให้",
+        "A ปิดท้ายว่า \"don't stay too late\" แปลว่า B ยังอยู่ทำงานต่อเอง จึงต้องปฏิเสธความช่วยเหลือ",
+        "\"Yes, please\" และ \"I'll go home right away\" คือรับความช่วยเหลือ จึงขัดกับประโยคสุดท้าย"
+      ],
+      "trap": "เห็น Thanks แล้วนึกว่าตอบรับ ต้องดูคำหลัง but ด้วย"
+    },
+    {
+      "id": "ec-010",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.apology",
+      "stem": "At the start of a meeting.\nA: I'm sorry I'm late. The bus broke down.\nB: _____ We haven't started yet.",
+      "choices": [
+        "You're welcome.",
+        "Good luck.",
+        "Yes, please.",
+        "That's all right."
+      ],
+      "answer": 3,
+      "steps": [
+        "A ขอโทษที่มาสาย B บอกว่ายังไม่เริ่มประชุม แปลว่าไม่เป็นไร",
+        "ตอบคำขอโทษใช้ \"That's all right.\"",
+        "\"You're welcome.\" แปลว่ายินดี ใช้ตอบคำขอบคุณเท่านั้น"
+      ],
+      "trap": "ภาษาไทยตอบว่า ไม่เป็นไร ได้ทั้งขอบคุณและขอโทษ แต่อังกฤษใช้คนละคำ"
+    },
+    {
+      "id": "ec-011",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.apology",
+      "stem": "At a café near the office.\nA: Oh no! I've just spilled water on your papers. I'm terribly sorry.\nB: _____\nA: That's a relief! Let me get you some tissues anyway.",
+      "choices": [
+        "Don't worry. They're only old copies.",
+        "Be careful! Those are the only originals.",
+        "It's my pleasure. Please help yourself.",
+        "Oh dear. I need them for a meeting today."
+      ],
+      "answer": 0,
+      "steps": [
+        "\"That's a relief!\" แปลว่าโล่งอกไปที แสดงว่า B บอกว่าไม่เสียหายมาก",
+        "\"They're only old copies.\" บอกว่าเป็นแค่สำเนาเก่า จึงเข้ากัน",
+        "ถ้าเป็นต้นฉบับชุดเดียวหรือต้องใช้วันนี้ A จะไม่โล่งใจ ส่วน \"It's my pleasure\" ใช้ตอบคำขอบคุณ"
+      ],
+      "trap": "เลือกจากประโยคก่อนหน้าอย่างเดียว ไม่อ่านประโยคหลังช่องว่าง"
+    },
+    {
+      "id": "ec-012",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.apology",
+      "stem": "A customer calls an online shop.\nCustomer: I ordered a desk lamp last week, but you sent me a wall clock.\nStaff: _____\nCustomer: Thank you. When will the lamp arrive?",
+      "choices": [
+        "I'm sorry, but we have never sold any lamps.",
+        "I do apologize for calling you so late at night.",
+        "I do apologize. We'll send the right item today.",
+        "I'm sorry to hear that you have lost your lamp."
+      ],
+      "answer": 2,
+      "steps": [
+        "ลูกค้าได้ของผิด ร้านต้องขอโทษและบอกวิธีแก้",
+        "ลูกค้าขอบคุณและถามว่าโคมไฟจะมาถึงเมื่อไร แสดงว่าร้านรับปากส่งของที่ถูกให้แล้ว",
+        "ข้ออื่นมีคำขอโทษเหมือนกัน แต่ขอโทษผิดเรื่อง: ไม่เคยขายโคมไฟ โทรมาดึก หรือโคมไฟหาย"
+      ],
+      "trap": "เห็น sorry หรือ apologize แล้วเลือกเลย โดยไม่ดูว่าขอโทษเรื่องอะไร"
+    },
+    {
+      "id": "ec-013",
+      "skill": "en-conversation",
+      "level": 5,
+      "pattern": "en-conversation.apology",
+      "stem": "Two friends are talking in the evening.\nA: I waited for you at the station for nearly an hour this morning.\nB: _____\nA: Oh, you're right. I didn't check my phone. I'm sorry.",
+      "choices": [
+        "I'm so sorry. I completely forgot about it.",
+        "Thank you for waiting. It was a great trip.",
+        "Really? Which station did you wait at?",
+        "But I sent you a message to say I'd drive."
+      ],
+      "answer": 3,
+      "steps": [
+        "ตอนแรก A ต่อว่า B แต่สุดท้าย A กลับเป็นฝ่ายขอโทษ",
+        "A ยอมรับว่า \"I didn't check my phone.\" แปลว่า B แจ้งทางข้อความไว้แล้ว",
+        "\"I'm so sorry. I completely forgot\" ฟังเข้ากับประโยคแรก แต่ถ้า B ลืมเอง A คงไม่พูดว่า \"you're right\" แล้วขอโทษ"
+      ],
+      "trap": "รีบตอบคำต่อว่าด้วยคำขอโทษ ทั้งที่ประโยคถัดไปบอกว่าใครผิด"
+    },
+    {
+      "id": "ec-014",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.phone",
+      "stem": "On the phone.\nReceptionist: Good morning, Public Works Office.\nCaller: Good morning. _____\nReceptionist: Certainly. Hold on, please. I'll put you through.",
+      "choices": [
+        "May I take a message, please?",
+        "Who's calling, please?",
+        "May I speak to Mr. Wichai, please?",
+        "May I call you back this afternoon?"
+      ],
+      "answer": 2,
+      "steps": [
+        "\"I'll put you through.\" แปลว่าจะโอนสายให้ ดังนั้นผู้โทรต้องขอพูดกับใครสักคน",
+        "\"May I speak to ..., please?\" คือประโยคขอสาย",
+        "\"May I take a message?\" กับ \"Who's calling?\" เป็นคำพูดของคนรับสาย ไม่ใช่คนโทร"
+      ],
+      "trap": "ไม่ดูว่าช่องว่างเป็นคำพูดของคนโทรหรือคนรับสาย"
+    },
+    {
+      "id": "ec-015",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.phone",
+      "stem": "On the phone.\nA: Hello, may I speak to Ms. Ploy?\nB: I'm afraid she's in a meeting. _____\nA: Yes, please. Could you tell her that Dan called?",
+      "choices": [
+        "Could I leave a message with you?",
+        "Would you take a message for me?",
+        "Would you like to leave a message?",
+        "Who would you like to speak to?"
+      ],
+      "answer": 2,
+      "steps": [
+        "B เป็นคนรับสาย และคนที่ A ต้องการไม่ว่าง",
+        "A ตอบ \"Yes, please.\" แล้วฝากข้อความ แปลว่า B เสนอให้ฝากข้อความ",
+        "leave a message คือฝากข้อความ take a message คือรับฝาก คนรับสายจึงไม่ถามว่า \"Could I leave a message?\""
+      ],
+      "trap": "สลับ leave a message (ฝาก) กับ take a message (รับฝาก)"
+    },
+    {
+      "id": "ec-016",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.phone",
+      "stem": "On the phone.\nA: Good afternoon. Could I speak to Anong, please?\nB: _____\nA: Oh, hi, Anong. It's Peter. I didn't recognize your voice.",
+      "choices": [
+        "Speaking.",
+        "I'll get her for you.",
+        "Hold the line, please.",
+        "She's on another line."
+      ],
+      "answer": 0,
+      "steps": [
+        "A พูดต่อว่า \"Oh, hi, Anong.\" แสดงว่าคนรับสายคือ Anong เอง",
+        "ทางโทรศัพท์ ถ้าเป็นคนที่เขาขอสาย ให้ตอบว่า \"Speaking.\" แปลว่ากำลังพูดอยู่",
+        "ข้ออื่นใช้เมื่อคนรับสายเป็นคนอื่น"
+      ],
+      "trap": "ไม่รู้จักสำนวน Speaking แล้วเลือกประโยคที่ยาวกว่าเพราะดูคุ้น"
+    },
+    {
+      "id": "ec-017",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.phone",
+      "stem": "On the phone.\nA: Hello, is that the Riverside Hotel?\nB: _____\nA: Oh, sorry. Let me check the number again.",
+      "choices": [
+        "I'm afraid all our rooms are full.",
+        "I'm afraid you have the wrong number.",
+        "I'm afraid the manager is out today.",
+        "I'm afraid the line is very bad."
+      ],
+      "answer": 1,
+      "steps": [
+        "A ตอบว่า \"Let me check the number again.\" คือขอดูเบอร์อีกที",
+        "แปลว่า B บอกว่าโทรผิด ใช้ \"You have the wrong number.\"",
+        "ห้องเต็มหรือผู้จัดการไม่อยู่ หมายความว่าเบอร์ถูกแล้ว และสายไม่ชัดก็ไม่ต้องดูเบอร์ใหม่"
+      ],
+      "trap": "ทุกข้อขึ้นต้นเหมือนกัน ต้องใช้ประโยคถัดไปตัดสิน"
+    },
+    {
+      "id": "ec-018",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.directions",
+      "stem": "On the street.\nTourist: Excuse me. How can I get to the post office?\nLocal: _____\nTourist: Turn left at the lights. Got it. Thank you!",
+      "choices": [
+        "It opens at half past eight every morning.",
+        "Go straight and turn left at the traffic lights.",
+        "I go there to send letters to my friends.",
+        "Go past the bank and turn right at the corner."
+      ],
+      "answer": 1,
+      "steps": [
+        "\"How can I get to ...?\" ถามทาง ต้องตอบด้วยการบอกทาง",
+        "นักท่องเที่ยวทวนว่า \"Turn left at the lights.\" คำตอบจึงต้องมีเลี้ยวซ้ายที่ไฟแดง",
+        "ข้อที่บอกให้เลี้ยวขวาเป็นการบอกทางเหมือนกัน แต่ขัดกับคำที่ทวน"
+      ],
+      "trap": "พอเห็นข้อที่เป็นการบอกทางก็เลือกเลย ไม่เทียบซ้ายขวากับประโยคถัดไป"
+    },
+    {
+      "id": "ec-019",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "At the entrance of a building.\nVisitor: Excuse me, where is the registration room?\nGuard: It's on the fifth floor. _____\nVisitor: Thanks. I really don't want to climb that many stairs.",
+      "choices": [
+        "The elevator is just over there.",
+        "The stairs are right behind you.",
+        "The room closes at four o'clock.",
+        "You will need two photos for that."
+      ],
+      "answer": 0,
+      "steps": [
+        "ผู้มาติดต่อบอกว่าไม่อยากเดินขึ้นบันไดหลายชั้น",
+        "ยามจึงต้องบอกทางไปลิฟต์ คือ \"The elevator is just over there.\"",
+        "\"The stairs are right behind you.\" บอกทางไปบันได ซึ่งขัดกับที่เขาขอบคุณเพราะไม่ต้องเดินขึ้น"
+      ],
+      "trap": "เห็นคำว่า stairs ซ้ำกับประโยคหลังแล้วเลือกทันที"
+    },
+    {
+      "id": "ec-020",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "On a busy street.\nA: Excuse me, how far is it from here to the museum?\nB: _____\nA: Oh, that's close. I'll walk, then.",
+      "choices": [
+        "About an hour by bus.",
+        "Only twenty baht for adults.",
+        "It's open until five o'clock.",
+        "About five minutes on foot."
+      ],
+      "answer": 3,
+      "steps": [
+        "\"How far\" ถามว่าไกลแค่ไหน ตอบเป็นระยะทางหรือเวลาเดินทางก็ได้",
+        "A พูดว่า \"that's close\" และจะเดินไป จึงต้องเป็นระยะใกล้ คือเดินห้านาที",
+        "\"About an hour by bus.\" ตอบ How far ได้ แต่ไม่ใกล้ จึงขัดกับประโยคถัดไป"
+      ],
+      "trap": "ลืมว่า How far ตอบเป็นเวลาได้ แล้วหาแต่ตัวเลขกิโลเมตร"
+    },
+    {
+      "id": "ec-021",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Two officers are planning a meeting.\nA: I think this room is too small for our meeting.\nB: _____ We need space for thirty people.",
+      "choices": [
+        "I think so, too.",
+        "I don't think so.",
+        "Neither do I.",
+        "So am I."
+      ],
+      "answer": 0,
+      "steps": [
+        "A บอกว่าห้องเล็กไป B เสริมว่าต้องมีที่สำหรับสามสิบคน แปลว่าเห็นด้วย",
+        "เห็นด้วยกับประโยคบอกเล่า I think ... ใช้ \"I think so, too.\"",
+        "\"Neither do I.\" ใช้เห็นด้วยกับประโยคปฏิเสธ ประโยคของ A ไม่มี not ส่วน \"So am I.\" ใช้ไม่ได้เพราะ A ใช้กริยา think ไม่ใช่ am"
+      ],
+      "trap": "ใช้ Neither do I กับประโยคบอกเล่า"
+    },
+    {
+      "id": "ec-022",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Two colleagues are chatting.\nA: I don't like working on Sundays.\nB: _____ I'd rather stay home with my family.",
+      "choices": [
+        "So do I.",
+        "Neither do I.",
+        "Neither am I.",
+        "I really do."
+      ],
+      "answer": 1,
+      "steps": [
+        "A พูดประโยคปฏิเสธ \"I don't like ...\" และ B ก็อยากอยู่บ้านเหมือนกัน",
+        "เห็นด้วยกับประโยคปฏิเสธใช้ Neither + กริยาช่วย + ประธาน",
+        "กริยาช่วยของ A คือ do จึงเป็น \"Neither do I.\" ไม่ใช่ am ส่วน \"So do I.\" ใช้กับประโยคบอกเล่า"
+      ],
+      "trap": "แปล ฉันก็เหมือนกัน เป็น So do I ทุกครั้ง โดยไม่ดูว่าประโยคหน้ามี not"
+    },
+    {
+      "id": "ec-023",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Two officers are planning an outdoor event.\nA: We should cancel the event. It might rain.\nB: _____ The forecast says it will be clear all day.\nA: Well, in that case, let's keep it.",
+      "choices": [
+        "I'm not sure about that.",
+        "I couldn't agree more.",
+        "You're absolutely right.",
+        "That's a good idea."
+      ],
+      "answer": 0,
+      "steps": [
+        "A อยากยกเลิกงาน แต่ B บอกว่าพยากรณ์ว่าฟ้าใส แปลว่า B ไม่เห็นด้วย",
+        "\"I'm not sure about that.\" คือการไม่เห็นด้วยแบบสุภาพ",
+        "\"I couldn't agree more.\" มีคำว่า couldn't แต่แปลว่าเห็นด้วยที่สุด จึงขัดกับเหตุผลที่ตามมา"
+      ],
+      "trap": "เห็น couldn't แล้วนึกว่าไม่เห็นด้วย"
+    },
+    {
+      "id": "ec-024",
+      "skill": "en-conversation",
+      "level": 5,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Two officers are talking about work.\nA: The new booking system saves us a lot of time, doesn't it?\nB: _____ It took me twice as long as before to book one room.\nA: Really? Maybe you need some training on it.",
+      "choices": [
+        "You can say that again.",
+        "There's no doubt about it.",
+        "It certainly does.",
+        "That hasn't been my experience."
+      ],
+      "answer": 3,
+      "steps": [
+        "B บอกว่าใช้เวลานานกว่าเดิมสองเท่า แปลว่าไม่เห็นด้วยว่าระบบช่วยประหยัดเวลา",
+        "\"That hasn't been my experience.\" แปลว่า ที่ฉันเจอไม่ใช่แบบนั้น เป็นการแย้งอย่างสุภาพ",
+        "\"You can say that again.\" เป็นสำนวน แปลว่าเห็นด้วยเต็มที่ ไม่ได้แปลว่าช่วยพูดอีกที"
+      ],
+      "trap": "แปลสำนวน You can say that again ตรงตัว"
+    },
+    {
+      "id": "ec-025",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.suggestion",
+      "stem": "At the office around noon.\nA: It's lunchtime. Why don't we try the new noodle shop?\nB: _____ I've heard the food there is great.",
+      "choices": [
+        "That's a good idea.",
+        "Because I was busy.",
+        "I'd rather not.",
+        "No, I didn't."
+      ],
+      "answer": 0,
+      "steps": [
+        "\"Why don't we ...?\" เป็นการชวน แปลว่า เรา...กันไหม ไม่ได้ถามเหตุผล",
+        "B บอกว่าได้ยินว่าอาหารอร่อย แปลว่าตกลงไป",
+        "\"Because I was busy.\" ตอบคำถาม Why จริง ๆ ส่วน \"I'd rather not.\" คือไม่ไป ขัดกับเหตุผลที่ตามมา"
+      ],
+      "trap": "เห็น Why แล้วตอบด้วย Because"
+    },
+    {
+      "id": "ec-026",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.suggestion",
+      "stem": "Two colleagues are talking.\nA: I've had a bad headache since this morning.\nB: _____\nA: I think I will. I'll ask the boss if I can leave early.",
+      "choices": [
+        "Shall I get you some medicine?",
+        "How long have you had it?",
+        "Did you have one yesterday, too?",
+        "Why don't you go home and rest?"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"I think I will.\" แปลว่า ฉันว่าจะทำอย่างนั้น จึงต้องตามหลังคำแนะนำให้ A ทำอะไรบางอย่าง",
+        "A จะขอกลับก่อน คำแนะนำจึงคือให้กลับไปพัก",
+        "\"Shall I get you some medicine?\" คือ B เสนอจะทำให้เอง ถ้าจะรับต้องตอบ \"Yes, please.\""
+      ],
+      "trap": "ไม่แยกว่าใครเป็นคนลงมือ: Why don't you (คุณ) กับ Shall I (ฉัน)"
+    },
+    {
+      "id": "ec-027",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.suggestion",
+      "stem": "Two officers are planning a trip.\nA: How about taking the eight o'clock train?\nB: _____ The meeting doesn't start until two.\nA: OK. Let's take the one at ten, then.",
+      "choices": [
+        "Isn't that a bit too late?",
+        "Isn't that a bit too early?",
+        "That suits me perfectly.",
+        "Great. Let's book it now."
+      ],
+      "answer": 1,
+      "steps": [
+        "B บอกว่าประชุมเริ่มบ่ายสอง และ A เปลี่ยนเป็นรถไฟสิบโมง แปลว่าแปดโมงเร็วไป",
+        "\"Isn't that a bit too early?\" คือการท้วงอย่างสุภาพ",
+        "ถ้าเวลาพอดีแล้ว A ก็ไม่ต้องเปลี่ยนขบวน"
+      ],
+      "trap": "ไม่เทียบเวลาในบทสนทนาให้ครบก่อนเลือก early หรือ late"
+    },
+    {
+      "id": "ec-028",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.suggestion",
+      "stem": "At the office.\nA: Our printer is broken again. Should we have it repaired?\nB: We've already repaired it three times this year. _____\nA: I agree. I'll find out how much a new one costs.",
+      "choices": [
+        "It shouldn't take long to fix it.",
+        "Let's give it one more chance.",
+        "You'd better call the repair shop.",
+        "It might be better to replace it."
+      ],
+      "answer": 3,
+      "steps": [
+        "B บอกว่าซ่อมมาสามครั้งแล้ว เป็นเหตุผลที่ไม่อยากซ่อมอีก",
+        "A เห็นด้วยและจะถามราคาเครื่องใหม่ จึงต้องเป็นการเสนอให้เปลี่ยนเครื่อง (replace)",
+        "อีกสามข้อหมายถึงซ่อมหรือใช้เครื่องเดิมต่อ ซึ่งไม่ต้องถามราคาเครื่องใหม่"
+      ],
+      "trap": "ไม่รู้ว่า replace แปลว่าเปลี่ยนของใหม่แทน แล้วเลือกข้อที่มีคำว่า repair ซ้ำ"
+    },
+    {
+      "id": "ec-029",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.shopping",
+      "stem": "In a clothing shop.\nCustomer: I like this shirt, but it's too tight. _____\nClerk: Certainly. Here you are. This one is a large.",
+      "choices": [
+        "Do you have it in blue?",
+        "Is there a smaller one?",
+        "Do you have a bigger size?",
+        "Can I pay by card?"
+      ],
+      "answer": 2,
+      "steps": [
+        "ลูกค้าบอกว่าเสื้อคับไป (too tight)",
+        "พนักงานยื่นไซซ์ใหญ่ (large) ให้ จึงต้องขอไซซ์ที่ใหญ่ขึ้น",
+        "ขอสีอื่นหรือไซซ์เล็กลงไม่แก้ปัญหาเสื้อคับ"
+      ],
+      "trap": "ไม่รู้คำว่า tight (คับ) กับ loose (หลวม)"
+    },
+    {
+      "id": "ec-030",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.shopping",
+      "stem": "At a shop counter.\nCustomer: I bought this kettle here yesterday, but it doesn't work.\nClerk: I'm sorry about that. _____\nCustomer: Yes, here it is. I paid in cash.",
+      "choices": [
+        "Do you have the receipt?",
+        "Would you like a refund?",
+        "When did it stop working?",
+        "How would you like to pay?"
+      ],
+      "answer": 0,
+      "steps": [
+        "ลูกค้าตอบว่า \"Yes, here it is.\" แปลว่ายื่นของบางอย่างให้ และพูดถึงการจ่ายเงิน",
+        "ของที่ร้านขอดูก่อนเปลี่ยนสินค้าคือใบเสร็จ (receipt)",
+        "\"Would you like a refund?\" ตอบ Yes ได้ แต่ไม่มีอะไรให้ยื่น จึงไม่เข้ากับ here it is"
+      ],
+      "trap": "จำ receipt (ใบเสร็จ) กับ refund (คืนเงิน) สลับกัน"
+    },
+    {
+      "id": "ec-031",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.shopping",
+      "stem": "At a shop counter.\nClerk: That comes to 480 baht. How would you like to pay?\nCustomer: _____\nClerk: I'm sorry, our card machine is out of order today.\nCustomer: In that case, here's 500 baht.",
+      "choices": [
+        "In cash, if that's OK.",
+        "I'd like a discount, please.",
+        "By card, if that's possible.",
+        "I'd like to pay tomorrow."
+      ],
+      "answer": 2,
+      "steps": [
+        "\"How would you like to pay?\" ถามวิธีจ่ายเงิน",
+        "พนักงานขอโทษว่าเครื่องรับบัตรเสีย แปลว่าลูกค้าขอจ่ายด้วยบัตร",
+        "ลูกค้าจ่ายเงินสดในตอนท้ายเพราะใช้บัตรไม่ได้ ถ้าเลือกเงินสดตั้งแต่แรก พนักงานก็ไม่ต้องพูดเรื่องเครื่อง"
+      ],
+      "trap": "เห็นจ่าย 500 บาทตอนท้าย แล้วเลือก In cash"
+    },
+    {
+      "id": "ec-032",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.small-talk",
+      "stem": "Two people are chatting at a party.\nA: What do you do in your free time?\nB: _____\nA: Really? What kind of books do you like?",
+      "choices": [
+        "I'm a school librarian.",
+        "I'm free on Friday evening.",
+        "I usually read at home.",
+        "I have no free time today."
+      ],
+      "answer": 2,
+      "steps": [
+        "\"What do you do in your free time?\" ถามว่ายามว่างชอบทำอะไร",
+        "A ถามต่อเรื่องประเภทหนังสือ จึงต้องตอบว่าอ่านหนังสือ",
+        "\"I'm a school librarian.\" ตอบ What do you do? ที่ถามอาชีพ และ \"I'm free on Friday\" ตอบว่าว่างเมื่อไร"
+      ],
+      "trap": "เห็น What do you do แล้วตอบอาชีพ โดยไม่อ่าน in your free time"
+    },
+    {
+      "id": "ec-033",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.small-talk",
+      "stem": "Two friends are talking.\nA: I passed my driving test yesterday!\nB: _____\nA: Thanks. I took lessons every weekend for two months.",
+      "choices": [
+        "Good luck! I'm sure you will pass easily.",
+        "Congratulations! You must be so pleased.",
+        "What a pity! Better luck next time.",
+        "Never mind. You can always try again."
+      ],
+      "answer": 1,
+      "steps": [
+        "A สอบใบขับขี่ผ่านแล้ว (passed) เป็นข่าวดี ต้องแสดงความยินดี",
+        "\"Congratulations!\" ใช้หลังทำสำเร็จแล้ว",
+        "\"Good luck!\" อวยพรก่อนสอบ ส่วน \"What a pity!\" กับ \"Never mind.\" ใช้ตอนผิดหวัง"
+      ],
+      "trap": "ใช้ Good luck กับเรื่องที่เกิดขึ้นแล้ว"
+    },
+    {
+      "id": "ec-034",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.small-talk",
+      "stem": "Two people who live on the same street are talking.\nA: I hear your son is starting university in another province next month.\nB: _____\nA: I'm sure he'll be fine. It isn't that far away.",
+      "choices": [
+        "Yes, he finished his degree there last year.",
+        "No, he has decided to get a job here instead.",
+        "Yes, and I'm a little worried about him.",
+        "Yes, I really enjoyed my university days."
+      ],
+      "answer": 2,
+      "steps": [
+        "A ปลอบว่า \"I'm sure he'll be fine.\" แปลว่า B แสดงความเป็นห่วงลูก",
+        "\"I'm a little worried about him.\" จึงเข้าที่สุด",
+        "ถ้าลูกเรียนจบแล้วหรือไม่ไปเรียน A ก็ไม่ต้องปลอบว่าที่นั่นอยู่ไม่ไกล"
+      ],
+      "trap": "ไม่สังเกตว่าประโยคหลังเป็นคำปลอบใจ"
+    },
+    {
+      "id": "ec-035",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.clarifying",
+      "stem": "At a service counter.\nOfficer: Please fill in Form B and bring it back to Counter 4.\nVisitor: Sorry, _____\nOfficer: Form B. It's the blue one on that table.",
+      "choices": [
+        "which form did you say?",
+        "which counter is it?",
+        "what time do you close?",
+        "how many copies do I need?"
+      ],
+      "answer": 0,
+      "steps": [
+        "เจ้าหน้าที่ตอบซ้ำว่า \"Form B.\" แปลว่าผู้มาติดต่อฟังชื่อแบบฟอร์มไม่ทัน",
+        "\"... did you say?\" ใช้ขอให้พูดซ้ำเฉพาะส่วนที่ฟังไม่ทัน",
+        "ถ้าถามเคาน์เตอร์ เจ้าหน้าที่ต้องตอบว่า Counter 4"
+      ],
+      "trap": "ไม่ดูว่าเจ้าหน้าที่พูดซ้ำส่วนไหนของประโยคแรก"
+    },
+    {
+      "id": "ec-036",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.clarifying",
+      "stem": "Two officers are talking.\nA: The deadline has been moved to the thirteenth.\nB: _____\nA: No, the thirteenth. One-three.",
+      "choices": [
+        "Why has it been moved?",
+        "Who told you about it?",
+        "Did you say the thirtieth?",
+        "When was it moved?"
+      ],
+      "answer": 2,
+      "steps": [
+        "A ตอบว่า \"No\" แล้วเน้นตัวเลข One-three แปลว่า B ฟังเลขผิด",
+        "thirteenth (13) กับ thirtieth (30) ออกเสียงคล้ายกัน B จึงถามทวน",
+        "ถ้าถามเหตุผล ถามว่าใครบอก หรือถามว่าเลื่อนเมื่อไร A ไม่ต้องสะกดเลขให้ฟัง"
+      ],
+      "trap": "ไม่สังเกตว่า No ต้องตอบคำถาม Yes/No ที่เข้าใจผิด"
+    },
+    {
+      "id": "ec-037",
+      "skill": "en-conversation",
+      "level": 5,
+      "pattern": "en-conversation.clarifying",
+      "stem": "A supervisor stops at an officer's desk at ten in the morning.\nSupervisor: It would be nice to have the summary before lunch.\nOfficer: _____\nSupervisor: Yes, please. The director is asking for it.",
+      "choices": [
+        "So you need it this morning?",
+        "Was it as nice as you expected?",
+        "Can it wait until this evening?",
+        "So you have already read it?"
+      ],
+      "answer": 0,
+      "steps": [
+        "\"It would be nice to have ... before lunch.\" เป็นการขอแบบอ้อม ๆ ว่าอยากได้สรุปก่อนเที่ยง",
+        "เจ้าหน้าที่ถามทวนให้แน่ใจว่า \"So you need it this morning?\" หัวหน้าจึงตอบว่า \"Yes, please.\"",
+        "\"Can it wait until this evening?\" เป็นการขอเลื่อน หัวหน้าบอกแล้วว่าต้องการก่อนเที่ยงและผู้อำนวยการรออยู่ จึงตอบ Yes ไม่ได้"
+      ],
+      "trap": "แปล It would be nice ตรงตัวว่าเป็นคำชม ทั้งที่เป็นคำขอ"
+    },
+    {
+      "id": "ec-038",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.appointment",
+      "stem": "On the phone.\nCaller: I'd like to make an appointment with Dr. Suda, please.\nNurse: _____\nCaller: Friday morning, if possible.",
+      "choices": [
+        "What seems to be the problem?",
+        "Have you been here before?",
+        "How long have you been waiting?",
+        "When would you like to come?"
+      ],
+      "answer": 3,
+      "steps": [
+        "ผู้โทรตอบว่า \"Friday morning\" คือบอกวันเวลา คำถามจึงต้องถามว่าเมื่อไร",
+        "\"When would you like to come?\" แปลว่าอยากมาวันไหน",
+        "\"What seems to be the problem?\" ถามอาการ และ \"How long\" ถามระยะเวลา ตอบเป็นวันนัดไม่ได้"
+      ],
+      "trap": "เลือกคำถามที่หมอถามบ่อย โดยไม่ดูคำตอบที่ตามมา"
+    },
+    {
+      "id": "ec-039",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.appointment",
+      "stem": "Two officers are arranging a meeting.\nA: Can we meet at ten on Tuesday?\nB: _____ How about Wednesday instead?\nA: Wednesday is fine with me.",
+      "choices": [
+        "Yes, ten o'clock is fine.",
+        "I'm afraid I'm busy all day.",
+        "Tuesday works well for me.",
+        "I look forward to seeing you then."
+      ],
+      "answer": 1,
+      "steps": [
+        "B เสนอวันพุธแทน (instead) แปลว่าวันอังคารไม่ว่าง",
+        "\"I'm afraid ...\" ในที่นี้แปลว่า เกรงว่า ใช้ปฏิเสธอย่างสุภาพ",
+        "อีกสามข้อคือตกลงวันอังคาร จึงไม่ต้องเสนอวันใหม่"
+      ],
+      "trap": "แปล I'm afraid ว่า กลัว จึงตัดข้อนี้ทิ้ง"
+    },
+    {
+      "id": "ec-040",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.appointment",
+      "stem": "On the phone.\nA: Something has come up, so I can't make it at three tomorrow.\nB: _____\nA: Yes, four would be perfect. Thank you for understanding.",
+      "choices": [
+        "Would an hour earlier suit you?",
+        "Would an hour later be better?",
+        "Should we cancel the meeting?",
+        "Is three o'clock still all right?"
+      ],
+      "answer": 1,
+      "steps": [
+        "\"I can't make it at three\" แปลว่ามาตอนบ่ายสามไม่ได้",
+        "A ตกลงเวลาสี่โมง ซึ่งช้ากว่าเดิมหนึ่งชั่วโมง คือ an hour later",
+        "an hour earlier คือบ่ายสอง จึงไม่ตรงกับ \"four would be perfect\""
+      ],
+      "trap": "แปล make it ว่าทำมัน และไม่ได้คิดเลขเวลา"
+    }
+  ]
+}

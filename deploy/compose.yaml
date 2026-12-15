@@ -1,0 +1,50 @@
+# Production. Installed on the server by hand (see README.md), never by a release.
+name: korpor-live
+services:
+  korpor-postgres:
+    image: pgvector/pgvector:0.8.1-pg17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: korpor
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?}
+      POSTGRES_DB: korpor
+    volumes: ['data:/var/lib/postgresql/data']
+    networks: [private]
+    mem_limit: 384m
+    security_opt: ['no-new-privileges:true']
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U korpor -d korpor']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    logging: &logging { driver: json-file, options: { max-size: 10m, max-file: '3' } }
+  korpor-web:
+    image: ghcr.io/portnd/korpor:${KORPOR_VERSION:?}
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://korpor:${POSTGRES_PASSWORD:?}@korpor-postgres:5432/korpor
+    depends_on:
+      korpor-postgres: { condition: service_healthy }
+    networks: [private, edge]
+    mem_limit: 768m
+    cpus: 1.5
+    pids_limit: 200
+    init: true
+    read_only: true
+    tmpfs: ['/tmp', '/app/.next/cache:uid=1000,gid=1000']
+    cap_drop: [ALL]
+    security_opt: ['no-new-privileges:true']
+    healthcheck:
+      test: ['CMD', 'wget', '-qO', '/dev/null', '-T', '3', 'http://127.0.0.1:3000/api/health']
+      interval: 10s
+      timeout: 5s
+      start_period: 30s
+      retries: 6
+    logging: *logging
+networks:
+  private: {}
+  edge:
+    external: true
+    name: ${EDGE_NETWORK:?}
+volumes:
+  data: {}

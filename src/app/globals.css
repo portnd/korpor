@@ -1,0 +1,67 @@
+@import 'tailwindcss';
+
+/* An exam answer sheet: cool paper, drop-out green print, graphite marks, pencil yellow for "here". */
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#eef3f0, #101715);
+  --sheet: light-dark(#ffffff, #18211e);
+  --ink: light-dark(#1b2624, #e9f0ed);
+  --soft: light-dark(#4d5c58, #a5b5b0);
+  --rule: light-dark(#c9d8d2, #31413c);
+  --print: light-dark(#0b6b53, #5fcfae);
+  --print-ink: light-dark(#ffffff, #0c1a16);
+  --tint: light-dark(#dcebe5, #1f312b);
+  --lead: light-dark(#333d44, #d6dde0);
+  --pencil: light-dark(#f4b92f, #f0b938);
+  --pencil-ink: #231a02;
+  --wrong: light-dark(#b3261e, #ff9a8f);
+  --wrong-tint: light-dark(#fbe7e4, #3a201d);
+}
+@theme inline {
+  --color-paper: var(--paper);
+  --color-sheet: var(--sheet);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-rule: var(--rule);
+  --color-print: var(--print);
+  --color-print-ink: var(--print-ink);
+  --color-tint: var(--tint);
+  --color-lead: var(--lead);
+  --color-pencil: var(--pencil);
+  --color-pencil-ink: var(--pencil-ink);
+  --color-wrong: var(--wrong);
+  --color-wrong-tint: var(--wrong-tint);
+  --font-sans: var(--font-ui), 'Noto Sans Thai', sans-serif;
+  --font-read: var(--font-looped), 'Noto Sans Thai Looped', 'Thonburi', sans-serif;
+}
+@layer base {
+  * { min-width: 0; border-color: var(--rule); }
+  html { scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+  body { background: var(--paper); color: var(--ink); font-family: var(--font-sans); font-size: 1rem; line-height: 1.65; overflow-x: clip; }
+  h1, h2, h3 { font-weight: 600; line-height: 1.3; text-wrap: balance; }
+  h1 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.3rem); }
+  h2 { font-size: 1.25rem; }
+  h3 { font-size: 1.05rem; }
+  button, summary, label:has(input) { cursor: pointer; }
+  button:disabled { cursor: default; }
+  :focus-visible { outline: 3px solid var(--pencil); outline-offset: 2px; border-radius: 4px; }
+  ::selection { background: var(--pencil); color: var(--pencil-ink); }
+}
+@layer components {
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.9rem; padding: .55rem 1.25rem; border-radius: .5rem; border: 1px solid transparent; font-weight: 600; text-align: center; flex: none; }
+  .btn-main { background: var(--print); color: var(--print-ink); }
+  .btn-main:hover:not(:disabled) { background: color-mix(in oklab, var(--print) 88%, var(--ink)); }
+  .btn-plain { border-color: var(--rule); background: var(--sheet); color: var(--ink); }
+  .btn-plain:hover:not(:disabled) { border-color: var(--print); }
+  .btn:disabled { opacity: .5; }
+  .sheet { background: var(--sheet); border: 1px solid var(--rule); border-radius: .75rem; }
+  .field { display: block; width: 100%; min-height: 2.9rem; padding: .5rem .8rem; border: 1px solid var(--rule); border-radius: .5rem; background: var(--sheet); color: var(--ink); font-size: 1rem; }
+  .link { color: var(--print); text-decoration: underline; text-underline-offset: 3px; }
+  .read { font-family: var(--font-read); font-size: 1.08rem; line-height: 1.85; white-space: pre-line; overflow-wrap: break-word; }
+  .bubble { display: inline-grid; place-items: center; flex: none; width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 1.5px solid var(--print); color: var(--print); font-weight: 600; font-size: .95rem; line-height: 1; }
+  .bubble-on { background: var(--lead); border-color: var(--lead); color: var(--sheet); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fade-in { animation: fade .25s ease-out; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } }
+}

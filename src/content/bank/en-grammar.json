@@ -1,0 +1,1128 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "eg-001",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Every officer in this department _____ an identification card.",
+      "choices": [
+        "have",
+        "having",
+        "has",
+        "are having"
+      ],
+      "answer": 2,
+      "steps": [
+        "ประธานคือ Every officer คำว่า Every แปลว่าทุกคน แต่ไวยากรณ์อังกฤษนับทีละคน จึงเป็นเอกพจน์",
+        "ประธานเอกพจน์ใช้ has",
+        "have ใช้กับพหูพจน์ ส่วน having อย่างเดียวเป็นกริยาหลักไม่ได้"
+      ],
+      "trap": "แปล every ว่าทุกคน แล้วใช้กริยาพหูพจน์"
+    },
+    {
+      "id": "eg-002",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "The list of successful candidates _____ on the notice board every Friday.",
+      "choices": [
+        "are posted",
+        "have been posted",
+        "is posted",
+        "are posting"
+      ],
+      "answer": 2,
+      "steps": [
+        "ประธานตัวจริงคือ The list (รายชื่อ) ส่วน of successful candidates เป็นแค่ส่วนขยาย",
+        "list เป็นเอกพจน์ และรายชื่อถูกติดประกาศ จึงใช้ is posted",
+        "are posted ผิดเพราะไปตาม candidates ที่อยู่ติดช่องว่าง"
+      ],
+      "trap": "ใช้กริยาตามคำนามที่อยู่ใกล้ช่องว่าง แทนที่จะหาประธานตัวจริง"
+    },
+    {
+      "id": "eg-003",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Which marked part is NOT correct?\nNeither the director [(A) nor] his assistants [(B) was] able [(C) to attend] the [(D) opening] ceremony.",
+      "choices": [
+        "(A) nor",
+        "(B) was",
+        "(C) to attend",
+        "(D) opening"
+      ],
+      "answer": 1,
+      "steps": [
+        "โครงสร้าง Neither ... nor ... ให้ใช้กริยาตามประธานตัวที่อยู่ใกล้กริยา",
+        "ตัวที่ใกล้คือ his assistants เป็นพหูพจน์ จึงต้องใช้ were ไม่ใช่ was",
+        "nor คู่กับ Neither ถูกแล้ว และ able ตามด้วย to attend ถูกแล้ว"
+      ],
+      "trap": "ใช้กริยาตาม the director ซึ่งเป็นประธานตัวแรก"
+    },
+    {
+      "id": "eg-004",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Which marked part is NOT correct?\nThe number of people [(A) using] the online service [(B) have risen] [(C) steadily] since the new system [(D) was introduced].",
+      "choices": [
+        "(A) using",
+        "(B) have risen",
+        "(C) steadily",
+        "(D) was introduced"
+      ],
+      "answer": 1,
+      "steps": [
+        "ประธานคือ The number of people แปลว่า จำนวนคน นับเป็นเอกพจน์เสมอ",
+        "ต้องแก้ have risen เป็น has risen",
+        "ถ้าเป็น A number of people แปลว่า คนจำนวนหนึ่ง จึงจะใช้ have",
+        "using ขยาย people ถูกแล้ว และ steadily ขยายกริยา risen ถูกแล้ว"
+      ],
+      "trap": "สับสน The number of (เอกพจน์) กับ A number of (พหูพจน์)"
+    },
+    {
+      "id": "eg-005",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.tense",
+      "stem": "Ms. Kanya _____ to Rayong for a seminar last Monday.",
+      "choices": [
+        "went",
+        "goes",
+        "has gone",
+        "will go"
+      ],
+      "answer": 0,
+      "steps": [
+        "last Monday บอกเวลาในอดีตที่จบแล้ว ต้องใช้ past simple",
+        "go เปลี่ยนเป็น went",
+        "has gone ใช้กับเวลาที่ระบุว่าจบไปแล้วอย่าง last Monday ไม่ได้"
+      ],
+      "trap": "ภาษาไทยใช้ ไป รูปเดียวทุกเวลา จึงลืมเปลี่ยนกริยา"
+    },
+    {
+      "id": "eg-006",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.tense",
+      "stem": "When the fire alarm went off, the officers _____ a meeting on the second floor.",
+      "choices": [
+        "are having",
+        "were having",
+        "have had",
+        "will have"
+      ],
+      "answer": 1,
+      "steps": [
+        "went off (ดังขึ้น) เป็นอดีต และเกิดแทรกตอนที่ประชุมกันอยู่",
+        "เหตุการณ์ที่กำลังดำเนินอยู่ในอดีตใช้ was/were + V-ing จึงเป็น were having",
+        "are having เป็นปัจจุบัน ไม่เข้ากับ went off"
+      ],
+      "trap": "ไม่เทียบเวลากับกริยาอีกตัวในประโยค"
+    },
+    {
+      "id": "eg-007",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.tense",
+      "stem": "Please wait here. I will call you as soon as the manager _____.",
+      "choices": [
+        "will arrive",
+        "arrived",
+        "would arrive",
+        "arrives"
+      ],
+      "answer": 3,
+      "steps": [
+        "as soon as แปลว่า ทันทีที่ เป็นคำเชื่อมบอกเวลา",
+        "หลังคำเชื่อมบอกเวลา เช่น when, before, after, until, as soon as ถ้าพูดถึงอนาคตให้ใช้ present simple จึงเป็น arrives",
+        "will arrive ผิด เพราะ will อยู่ในประโยคหลัก (I will call you) แล้ว"
+      ],
+      "trap": "เห็นว่าเป็นอนาคตแล้วใส่ will ทั้งสองส่วน"
+    },
+    {
+      "id": "eg-008",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.perfect",
+      "stem": "Mr. Prasit _____ in this office since 2015.",
+      "choices": [
+        "works",
+        "is working",
+        "has worked",
+        "worked"
+      ],
+      "answer": 2,
+      "steps": [
+        "since 2015 แปลว่า ตั้งแต่ปี 2015 จนถึงตอนนี้",
+        "เรื่องที่เริ่มในอดีตและยังดำเนินอยู่ใช้ has/have + V3 จึงเป็น has worked",
+        "works กับ is working บอกแค่ปัจจุบัน ไม่เชื่อมกับจุดเริ่มต้นในอดีต"
+      ],
+      "trap": "แปลว่า เขาทำงานที่นี่ แล้วใช้ works โดยไม่ดู since"
+    },
+    {
+      "id": "eg-009",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.perfect",
+      "stem": "By the time we reached the station, the train _____.",
+      "choices": [
+        "has already left",
+        "already leaves",
+        "will already leave",
+        "had already left"
+      ],
+      "answer": 3,
+      "steps": [
+        "มีสองเหตุการณ์ในอดีต คือรถไฟออก และเราไปถึงสถานี",
+        "เหตุการณ์ที่เกิดก่อนใช้ had + V3 จึงเป็น had already left",
+        "has already left เทียบกับปัจจุบัน แต่ประโยคนี้เทียบกับ reached ซึ่งเป็นอดีต"
+      ],
+      "trap": "เห็น already แล้วใช้ has ทันที โดยไม่ดูว่าเทียบกับเวลาไหน"
+    },
+    {
+      "id": "eg-010",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.perfect",
+      "stem": "Which marked part is NOT correct?\n[(A) Although] we [(B) did not have] time to talk, I [(C) have seen] Mr. Decha [(D) at] the seminar yesterday.",
+      "choices": [
+        "(A) Although",
+        "(B) did not have",
+        "(C) have seen",
+        "(D) at"
+      ],
+      "answer": 2,
+      "steps": [
+        "ท้ายประโยคมี yesterday เป็นเวลาในอดีตที่ระบุชัด",
+        "have seen ใช้กับเวลาที่ระบุว่าจบแล้วไม่ได้ ต้องแก้เป็น saw",
+        "Although เชื่อมความขัดแย้งถูกแล้ว และ did not have เป็นอดีตถูกแล้ว"
+      ],
+      "trap": "ใช้ have + V3 คู่กับ yesterday, last week หรือ ago"
+    },
+    {
+      "id": "eg-011",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.perfect",
+      "stem": "By the end of next month, the team _____ the survey in all ten districts.",
+      "choices": [
+        "has completed",
+        "had completed",
+        "completed",
+        "will have completed"
+      ],
+      "answer": 3,
+      "steps": [
+        "By the end of next month แปลว่า ภายในสิ้นเดือนหน้า เป็นจุดเวลาในอนาคต",
+        "งานที่จะเสร็จก่อนถึงจุดนั้นใช้ will have + V3 จึงเป็น will have completed",
+        "has completed คือเสร็จแล้วตอนนี้ ส่วน had completed คือเสร็จก่อนเหตุการณ์ในอดีต"
+      ],
+      "trap": "เห็น By the end of แล้วใช้ had ทุกครั้ง โดยไม่ดูคำว่า next"
+    },
+    {
+      "id": "eg-012",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "The new bridge _____ by local engineers two years ago.",
+      "choices": [
+        "built",
+        "is built",
+        "was built",
+        "was building"
+      ],
+      "answer": 2,
+      "steps": [
+        "สะพานสร้างตัวเองไม่ได้ มันถูกสร้าง และมี by local engineers บอกผู้ทำ จึงใช้ be + V3",
+        "two years ago เป็นอดีต จึงเป็น was built",
+        "built อย่างเดียวแปลว่าสะพานเป็นผู้สร้าง"
+      ],
+      "trap": "ภาษาไทยพูดว่า สะพานสร้างเมื่อสองปีก่อน โดยไม่มีคำว่า ถูก จึงลืม was"
+    },
+    {
+      "id": "eg-013",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "Which marked part is NOT correct?\nAccording [(A) to] the notice, [(B) all] application forms [(C) must] [(D) be submit] before noon on Friday.",
+      "choices": [
+        "(A) to",
+        "(B) all",
+        "(C) must",
+        "(D) be submit"
+      ],
+      "answer": 3,
+      "steps": [
+        "แบบฟอร์มถูกส่ง จึงต้องเป็น passive หลัง must ใช้ be + V3",
+        "submit มี V3 คือ submitted จึงต้องแก้เป็น be submitted",
+        "According to ถูกแล้ว และ all ใช้กับ forms พหูพจน์ถูกแล้ว"
+      ],
+      "trap": "เห็น must แล้วใส่กริยาช่อง 1 โดยลืมว่ามี be คั่นอยู่"
+    },
+    {
+      "id": "eg-014",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "We cannot use the meeting room right now because it _____.",
+      "choices": [
+        "is being cleaned",
+        "is cleaning",
+        "has cleaned",
+        "cleans"
+      ],
+      "answer": 0,
+      "steps": [
+        "it คือห้องประชุม ห้องทำความสะอาดเองไม่ได้ มันกำลังถูกทำความสะอาด",
+        "กำลังถูกทำ ใช้ is being + V3 จึงเป็น is being cleaned",
+        "is cleaning แปลว่าห้องกำลังไปทำความสะอาดอย่างอื่น"
+      ],
+      "trap": "เห็น right now แล้วใช้ is + V-ing โดยไม่ถามว่าประธานทำเองหรือถูกทำ"
+    },
+    {
+      "id": "eg-015",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.conditional",
+      "stem": "If it _____ tomorrow, the outdoor ceremony will be moved to the main hall.",
+      "choices": [
+        "rained",
+        "rains",
+        "will rain",
+        "would rain"
+      ],
+      "answer": 1,
+      "steps": [
+        "ประโยคหลักใช้ will be moved จึงเป็น if แบบที่ 1 คือเรื่องที่เป็นไปได้ในอนาคต",
+        "ส่วนที่มี if ใช้ present simple จึงเป็น rains",
+        "will rain ผิด เพราะในส่วน if แบบนี้ไม่ใส่ will"
+      ],
+      "trap": "เห็น tomorrow แล้วใส่ will หลัง if"
+    },
+    {
+      "id": "eg-016",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.conditional",
+      "stem": "If I _____ more free time, I would join the evening English course.",
+      "choices": [
+        "have",
+        "will have",
+        "have had",
+        "had"
+      ],
+      "answer": 3,
+      "steps": [
+        "ประโยคหลักใช้ would join จึงเป็น if แบบที่ 2 คือเรื่องสมมติที่ตอนนี้ไม่จริง",
+        "ส่วน if ใช้ past simple จึงเป็น had",
+        "have ต้องคู่กับ will ในประโยคหลัก"
+      ],
+      "trap": "เห็น had แล้วคิดว่าเป็นอดีต ทั้งที่ใช้สมมติเรื่องปัจจุบัน"
+    },
+    {
+      "id": "eg-017",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.conditional",
+      "stem": "If the driver had checked the brakes, the accident _____.",
+      "choices": [
+        "will not happen",
+        "did not happen",
+        "had not happened",
+        "would not have happened"
+      ],
+      "answer": 3,
+      "steps": [
+        "ส่วน if ใช้ had checked จึงเป็น if แบบที่ 3 คือสมมติเรื่องอดีตที่ผ่านไปแล้ว",
+        "ประโยคหลักใช้ would have + V3 จึงเป็น would not have happened",
+        "had not happened ใช้โครงเดียวกับส่วน if ซึ่งใช้ในประโยคหลักไม่ได้"
+      ],
+      "trap": "ใส่ had ทั้งสองส่วนให้เหมือนกัน"
+    },
+    {
+      "id": "eg-018",
+      "skill": "en-grammar",
+      "level": 5,
+      "pattern": "en-grammar.conditional",
+      "stem": "Which marked part is NOT correct?\n[(A) Had] we [(B) known] about the road closure, we [(C) will leave] home [(D) much earlier] that day.",
+      "choices": [
+        "(A) Had",
+        "(B) known",
+        "(C) will leave",
+        "(D) much earlier"
+      ],
+      "answer": 2,
+      "steps": [
+        "Had we known ... คือ If we had known ... ที่ตัด if ออกแล้วย้าย Had มาข้างหน้า",
+        "เป็น if แบบที่ 3 เรื่องในอดีต (that day) ประโยคหลักต้องเป็น would have + V3",
+        "จึงต้องแก้ will leave เป็น would have left",
+        "much earlier ถูกแล้ว เพราะ much ขยายคำขั้นกว่าได้"
+      ],
+      "trap": "เห็น Had ขึ้นต้นประโยคแล้วนึกว่าผิด จึงเลือก (A)"
+    },
+    {
+      "id": "eg-019",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.modal",
+      "stem": "You _____ park your car here. The sign says \"No Parking.\"",
+      "choices": [
+        "must",
+        "can",
+        "must not",
+        "should"
+      ],
+      "answer": 2,
+      "steps": [
+        "ป้าย No Parking แปลว่าห้ามจอด",
+        "must not แปลว่าห้าม จึงตรงกับป้าย",
+        "must, can, should ทั้งหมดแปลไปทางให้จอดหรือจอดได้"
+      ],
+      "trap": "ไม่อ่านประโยคที่สองก่อนเลือก"
+    },
+    {
+      "id": "eg-020",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.modal",
+      "stem": "The survey is optional, so you _____ complete it if you do not want to.",
+      "choices": [
+        "don't have to",
+        "must not",
+        "must",
+        "should"
+      ],
+      "answer": 0,
+      "steps": [
+        "optional แปลว่า ไม่บังคับ คือจะทำหรือไม่ทำก็ได้",
+        "don't have to แปลว่า ไม่จำเป็นต้อง จึงตรงความหมาย",
+        "must not แปลว่า ห้าม ซึ่งแรงเกินไป เพราะไม่มีใครห้ามทำแบบสำรวจ"
+      ],
+      "trap": "คิดว่า must not กับ don't have to แปลเหมือนกัน"
+    },
+    {
+      "id": "eg-021",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.modal",
+      "stem": "The lights are off and the door is locked. Everyone _____ home hours ago.",
+      "choices": [
+        "must go",
+        "can go",
+        "must have gone",
+        "would go"
+      ],
+      "answer": 2,
+      "steps": [
+        "ไฟปิด ประตูล็อก เป็นหลักฐานให้เดาเรื่องที่เกิดขึ้นแล้ว และ hours ago บอกว่าเป็นอดีต",
+        "เดาอดีตอย่างมั่นใจใช้ must have + V3 แปลว่า คงจะ...ไปแล้ว จึงเป็น must have gone",
+        "must go แปลว่า ต้องกลับบ้าน เป็นหน้าที่ ไม่ใช่การเดา"
+      ],
+      "trap": "รู้จัก must แค่ความหมายว่า ต้อง"
+    },
+    {
+      "id": "eg-022",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.gerund-infinitive",
+      "stem": "We are looking forward to _____ you at the conference.",
+      "choices": [
+        "seeing",
+        "see",
+        "saw",
+        "seen"
+      ],
+      "answer": 0,
+      "steps": [
+        "look forward to แปลว่า ตั้งตารอ คำว่า to ตรงนี้เป็นบุพบท",
+        "หลังบุพบทใช้ V-ing จึงเป็น seeing",
+        "see ผิด เพราะ to ตัวนี้ไม่ใช่ to แบบ want to see"
+      ],
+      "trap": "เห็น to แล้วใส่กริยาช่อง 1 ทันที"
+    },
+    {
+      "id": "eg-023",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.gerund-infinitive",
+      "stem": "The director decided _____ the meeting until next week.",
+      "choices": [
+        "to postpone",
+        "postponing",
+        "postpone",
+        "postponed"
+      ],
+      "answer": 0,
+      "steps": [
+        "กริยา decide (ตัดสินใจ) ตามด้วย to + กริยาช่อง 1",
+        "จึงเป็น decided to postpone",
+        "กริยากลุ่มเดียวกันคือ want, hope, plan, agree, refuse ส่วนกลุ่มที่ตามด้วย V-ing คือ enjoy, avoid, finish, suggest"
+      ],
+      "trap": "ภาษาไทยวางกริยาติดกันได้ (ตัดสินใจเลื่อน) จึงลืม to"
+    },
+    {
+      "id": "eg-024",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.gerund-infinitive",
+      "stem": "Which marked part is NOT correct?\nDrivers [(A) should avoid] [(B) to park] [(C) in front of] the gate [(D) during] office hours.",
+      "choices": [
+        "(A) should avoid",
+        "(B) to park",
+        "(C) in front of",
+        "(D) during"
+      ],
+      "answer": 1,
+      "steps": [
+        "กริยา avoid (หลีกเลี่ยง) ตามด้วย V-ing เท่านั้น",
+        "ต้องแก้ to park เป็น parking",
+        "should avoid ถูกแล้ว เพราะหลัง should ใช้กริยาช่อง 1 และ during office hours แปลว่าระหว่างเวลาทำการ ถูกแล้ว"
+      ],
+      "trap": "ใช้ to หลังกริยาทุกตัว โดยไม่จำกลุ่มที่ต้องตามด้วย V-ing"
+    },
+    {
+      "id": "eg-025",
+      "skill": "en-grammar",
+      "level": 5,
+      "pattern": "en-grammar.gerund-infinitive",
+      "stem": "I clearly remember _____ the door when we left, so it should still be locked.",
+      "choices": [
+        "to lock",
+        "locking",
+        "lock",
+        "locked"
+      ],
+      "answer": 1,
+      "steps": [
+        "remember + V-ing แปลว่า จำได้ว่าทำไปแล้ว ส่วน remember + to แปลว่า ไม่ลืมที่จะทำ",
+        "ประโยคนี้นึกถึงสิ่งที่ทำไปแล้วตอนออกมา จึงใช้ locking",
+        "to lock ใช้กับเรื่องที่ต้องทำ เช่น Remember to lock the door."
+      ],
+      "trap": "จำแค่ว่า remember ตามด้วย to โดยไม่ดูว่าทำไปแล้วหรือยังไม่ทำ"
+    },
+    {
+      "id": "eg-026",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.relative-clause",
+      "stem": "The woman _____ answered the phone was very helpful.",
+      "choices": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "answer": 0,
+      "steps": [
+        "ช่องว่างแทน The woman ซึ่งเป็นคน และเป็นประธานของ answered",
+        "แทนคนที่เป็นประธานใช้ who",
+        "which ใช้กับสิ่งของ whose แปลว่าของคนนั้น ต้องมีคำนามตามหลัง"
+      ],
+      "trap": "แปลว่า ที่ หรือ ซึ่ง เหมือนกันหมด จึงไม่ดูว่าแทนคนหรือสิ่งของ"
+    },
+    {
+      "id": "eg-027",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.relative-clause",
+      "stem": "Candidates _____ documents are incomplete must contact Counter 5 today.",
+      "choices": [
+        "whose",
+        "who",
+        "which",
+        "whom"
+      ],
+      "answer": 0,
+      "steps": [
+        "หลังช่องว่างคือคำนาม documents และเป็นเอกสารของผู้สมัคร",
+        "คำที่แปลว่า ซึ่ง...ของเขา คือ whose",
+        "who ต้องตามด้วยกริยา เช่น candidates who are late แต่ตรงนี้ตามด้วยคำนาม"
+      ],
+      "trap": "เห็นคำหน้าเป็นคนแล้วเลือก who โดยไม่ดูคำหลังช่องว่าง"
+    },
+    {
+      "id": "eg-028",
+      "skill": "en-grammar",
+      "level": 5,
+      "pattern": "en-grammar.relative-clause",
+      "stem": "Which marked part is NOT correct?\nThe [(A) newly] painted building [(B) is] the place [(C) which] we [(D) held] the training last year.",
+      "choices": [
+        "(A) newly",
+        "(B) is",
+        "(C) which",
+        "(D) held"
+      ],
+      "answer": 2,
+      "steps": [
+        "หลัง (C) คือ we held the training last year ซึ่งมีทั้งประธานและกรรมครบแล้ว",
+        "which ต้องทำหน้าที่ประธานหรือกรรมในส่วนหลัง แต่ตรงนี้ไม่มีที่ว่างให้",
+        "หมายถึงอบรมกันที่นั่น จึงต้องใช้ where (หรือ in which)",
+        "newly ขยาย painted ถูกแล้ว และ is ตาม building ถูกแล้ว"
+      ],
+      "trap": "เห็นว่า place เป็นสิ่งของแล้วคิดว่า which ถูกเสมอ"
+    },
+    {
+      "id": "eg-029",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.preposition",
+      "stem": "The office opens _____ 8:30 a.m. every weekday.",
+      "choices": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "answer": 2,
+      "steps": [
+        "8:30 a.m. เป็นเวลานาฬิกา ใช้ at",
+        "on ใช้กับวันและวันที่ in ใช้กับเดือน ปี และช่วงของวัน เช่น in the morning",
+        "จำสั้น ๆ ว่า at เวลา, on วัน, in เดือนกับปี"
+      ],
+      "trap": "ภาษาไทยใช้ ตอน คำเดียวกับทุกเวลา"
+    },
+    {
+      "id": "eg-030",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "All reports must be submitted _____ the end of this week at the latest.",
+      "choices": [
+        "until",
+        "by",
+        "since",
+        "during"
+      ],
+      "answer": 1,
+      "steps": [
+        "at the latest แปลว่า อย่างช้าที่สุด จึงเป็นกำหนดส่ง",
+        "ภายในกำหนดใช้ by",
+        "until แปลว่า จนถึง ใช้กับสิ่งที่ทำต่อเนื่อง เช่น work until five แต่การส่งรายงานทำครั้งเดียวจบ"
+      ],
+      "trap": "สับสน by (ภายใน) กับ until (จนถึง)"
+    },
+    {
+      "id": "eg-031",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "Which marked part is NOT correct?\nShe [(A) has worked] here [(B) for] ten years and is [(C) responsible of] [(D) checking] all documents.",
+      "choices": [
+        "(A) has worked",
+        "(B) for",
+        "(C) responsible of",
+        "(D) checking"
+      ],
+      "answer": 2,
+      "steps": [
+        "responsible (รับผิดชอบ) ต้องคู่กับ for",
+        "จึงต้องแก้เป็น responsible for",
+        "for ten years ถูกแล้ว และหลังบุพบทใช้ V-ing คือ checking ถูกแล้ว"
+      ],
+      "trap": "เดาบุพบทจากคำแปลไทย แทนที่จะจำเป็นคู่"
+    },
+    {
+      "id": "eg-032",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.article",
+      "stem": "My brother is _____ engineer at a power plant near the coast.",
+      "choices": [
+        "a",
+        "any",
+        "some",
+        "an"
+      ],
+      "answer": 3,
+      "steps": [
+        "engineer เป็นอาชีพ นามนับได้เอกพจน์ ต้องมี a หรือ an นำหน้า",
+        "engineer ขึ้นต้นด้วยเสียงสระ (เอ็น) จึงใช้ an",
+        "a ใช้หน้าเสียงพยัญชนะ เช่น a doctor"
+      ],
+      "trap": "ภาษาไทยพูดว่า เป็นวิศวกร โดยไม่มีคำนำหน้า จึงไม่คุ้นกับ a/an"
+    },
+    {
+      "id": "eg-033",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.article",
+      "stem": "Which marked part is NOT correct?\n[(A) Before] she got [(B) a job] in Bangkok, she [(C) studied] at [(D) an university] in the north.",
+      "choices": [
+        "(A) Before",
+        "(B) a job",
+        "(C) studied",
+        "(D) an university"
+      ],
+      "answer": 3,
+      "steps": [
+        "a หรือ an ดูที่เสียง ไม่ใช่ตัวอักษร",
+        "university ขึ้นต้นด้วยตัว u แต่ออกเสียง ยู ซึ่งเป็นเสียงพยัญชนะ จึงต้องเป็น a university",
+        "a job ถูกแล้ว เพราะพูดถึงงานครั้งแรก"
+      ],
+      "trap": "เห็นตัว u แล้วใช้ an ทุกครั้ง"
+    },
+    {
+      "id": "eg-034",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.comparison",
+      "stem": "This year's exam was _____ than last year's.",
+      "choices": [
+        "most difficult",
+        "more difficult",
+        "as difficult",
+        "difficult"
+      ],
+      "answer": 1,
+      "steps": [
+        "มี than แปลว่า กว่า จึงต้องใช้ขั้นกว่า",
+        "difficult เป็นคำยาว ใช้ more นำหน้า จึงเป็น more difficult",
+        "most ใช้กับที่สุด และ as difficult ต้องคู่กับ as ไม่ใช่ than"
+      ],
+      "trap": "ไม่มองหาคำว่า than ก่อนเลือก"
+    },
+    {
+      "id": "eg-035",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.comparison",
+      "stem": "Which marked part is NOT correct?\nOf [(A) the three] routes, this one is [(B) the longer], but it [(C) is] also [(D) the safest].",
+      "choices": [
+        "(A) the three",
+        "(B) the longer",
+        "(C) is",
+        "(D) the safest"
+      ],
+      "answer": 1,
+      "steps": [
+        "มีสามเส้นทาง การเทียบตั้งแต่สามสิ่งขึ้นไปต้องใช้ขั้นสุด",
+        "จึงต้องแก้ the longer เป็น the longest",
+        "the safest เป็นขั้นสุดอยู่แล้ว ถูกต้อง"
+      ],
+      "trap": "ไม่ดูจำนวนที่เทียบ: สองสิ่งใช้ขั้นกว่า สามสิ่งขึ้นไปใช้ขั้นสุด"
+    },
+    {
+      "id": "eg-036",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "The new printer is twice _____ the old one.",
+      "choices": [
+        "as fast",
+        "as fast as",
+        "fast as",
+        "as fast than"
+      ],
+      "answer": 1,
+      "steps": [
+        "twice แปลว่า สองเท่า ใช้โครงสร้าง twice as + คำคุณศัพท์ + as",
+        "จึงเป็น twice as fast as",
+        "ต้องมี as ครบสองตัว และ than ใช้คู่กับ as ไม่ได้"
+      ],
+      "trap": "ใส่ as ตัวเดียว หรือเอา than มาปนกับ as"
+    },
+    {
+      "id": "eg-037",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.conjunction",
+      "stem": "_____ it was raining heavily, the officers continued to work outside.",
+      "choices": [
+        "Although",
+        "Because",
+        "Despite",
+        "Unless"
+      ],
+      "answer": 0,
+      "steps": [
+        "ฝนตกหนักแต่ยังทำงานข้างนอก สองส่วนนี้ขัดแย้งกัน",
+        "หลังช่องว่างเป็นประโยค (it was raining) จึงใช้ Although",
+        "Despite แปลว่า แม้ว่า เหมือนกัน แต่ต้องตามด้วยคำนาม เช่น Despite the heavy rain"
+      ],
+      "trap": "เลือก Despite เพราะคำแปลตรง โดยไม่ดูว่าข้างหลังเป็นประโยคหรือคำนาม"
+    },
+    {
+      "id": "eg-038",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.conjunction",
+      "stem": "The flight was delayed _____ the heavy fog.",
+      "choices": [
+        "because",
+        "although",
+        "because of",
+        "so"
+      ],
+      "answer": 2,
+      "steps": [
+        "the heavy fog เป็นเหตุที่ทำให้เที่ยวบินล่าช้า และเป็นกลุ่มคำนาม ไม่มีกริยา",
+        "หน้าคำนามใช้ because of",
+        "because ต้องตามด้วยประโยค เช่น because the fog was heavy"
+      ],
+      "trap": "ไม่แยก because + ประโยค กับ because of + คำนาม"
+    },
+    {
+      "id": "eg-039",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.conjunction",
+      "stem": "You cannot enter the exam room _____ you show your ID card.",
+      "choices": [
+        "if",
+        "because",
+        "so that",
+        "unless"
+      ],
+      "answer": 3,
+      "steps": [
+        "ประโยคหมายถึง เข้าไม่ได้ ถ้าไม่แสดงบัตร",
+        "unless แปลว่า ถ้าไม่ จึงไม่ต้องใส่ not อีก",
+        "if you show จะกลายเป็น เข้าไม่ได้ถ้าแสดงบัตร ซึ่งกลับความหมาย"
+      ],
+      "trap": "เลือก if เพราะคุ้น โดยไม่แปลทั้งประโยค"
+    },
+    {
+      "id": "eg-040",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.conjunction",
+      "stem": "Which marked part is NOT correct?\nThe team [(A) managed] [(B) to complete] the project [(C) on time] [(D) despite] the budget was limited.",
+      "choices": [
+        "(A) managed",
+        "(B) to complete",
+        "(C) on time",
+        "(D) despite"
+      ],
+      "answer": 3,
+      "steps": [
+        "หลัง (D) คือ the budget was limited มีประธานและกริยา จึงเป็นประโยค",
+        "despite ตามด้วยคำนามเท่านั้น ต้องแก้เป็น although",
+        "managed ตามด้วย to + กริยาช่อง 1 ถูกแล้ว และ on time แปลว่าตรงเวลา ถูกแล้ว"
+      ],
+      "trap": "แปลแล้วความหมายดูถูก จึงไม่ตรวจว่าข้างหลังเป็นประโยค"
+    },
+    {
+      "id": "eg-041",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.word-form",
+      "stem": "Please read the instructions _____ before you begin.",
+      "choices": [
+        "careful",
+        "carefully",
+        "care",
+        "careless"
+      ],
+      "answer": 1,
+      "steps": [
+        "ช่องว่างบอกว่าให้อ่านอย่างไร คือขยายกริยา read",
+        "ขยายกริยาใช้ adverb ส่วนมากลงท้าย -ly จึงเป็น carefully",
+        "careful เป็น adjective ใช้ขยายคำนาม เช่น a careful reader"
+      ],
+      "trap": "ภาษาไทยใช้คำเดียวกันขยายทั้งคำนามและกริยา"
+    },
+    {
+      "id": "eg-042",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.word-form",
+      "stem": "The committee will make a final _____ next Tuesday.",
+      "choices": [
+        "decide",
+        "decisive",
+        "decisively",
+        "decision"
+      ],
+      "answer": 3,
+      "steps": [
+        "หน้าช่องว่างมี a final แปลว่าต้องการคำนาม",
+        "คำนามของ decide คือ decision และ make a decision แปลว่าตัดสินใจ",
+        "decisive ลงท้าย -ive เป็น adjective ส่วน decisively เป็น adverb"
+      ],
+      "trap": "ดูแต่คำแปล ไม่ดูว่าช่องว่างต้องการคำชนิดไหน"
+    },
+    {
+      "id": "eg-043",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.word-form",
+      "stem": "Which marked part is NOT correct?\nThe speaker explained the new [(A) regulations] [(B) very clear], so [(C) nobody] asked [(D) any] questions.",
+      "choices": [
+        "(A) regulations",
+        "(B) very clear",
+        "(C) nobody",
+        "(D) any"
+      ],
+      "answer": 1,
+      "steps": [
+        "(B) บอกว่าอธิบายอย่างไร คือขยายกริยา explained",
+        "ต้องใช้ adverb จึงแก้เป็น very clearly",
+        "nobody มีความหมายปฏิเสธอยู่แล้ว จึงใช้ any ถูกแล้ว"
+      ],
+      "trap": "เห็น nobody คู่กับ any แล้วนึกว่าผิด"
+    },
+    {
+      "id": "eg-044",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.word-form",
+      "stem": "Which marked part is NOT correct?\nThe new law will [(A) strength] the [(B) protection] of consumers and make online [(C) shopping] [(D) safer].",
+      "choices": [
+        "(A) strength",
+        "(B) protection",
+        "(C) shopping",
+        "(D) safer"
+      ],
+      "answer": 0,
+      "steps": [
+        "หลัง will ต้องเป็นกริยา แต่ strength เป็นคำนาม แปลว่า ความแข็งแรง",
+        "กริยาคือ strengthen แปลว่า ทำให้แข็งแรงขึ้น จึงต้องแก้ตรงนี้",
+        "make + กรรม + adjective ถูกแล้ว safer จึงใช้ได้"
+      ],
+      "trap": "รู้ความหมายของคำแล้วผ่านไปเลย ไม่ดูว่าเป็นคำนามหรือกริยา"
+    },
+    {
+      "id": "eg-045",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "This umbrella is not mine. Nida and Anan were here earlier, so it must be _____.",
+      "choices": [
+        "theirs",
+        "their",
+        "they",
+        "themselves"
+      ],
+      "answer": 0,
+      "steps": [
+        "ช่องว่างหมายถึง ร่มของพวกเขา (their umbrella) และไม่มีคำนามตามหลัง",
+        "จึงใช้ theirs แปลว่า ของพวกเขา ซึ่งยืนตัวเดียวได้",
+        "their ต้องมีคำนามตาม เช่น their umbrella ส่วน themselves แปลว่า ตัวพวกเขาเอง ไม่ได้บอกความเป็นเจ้าของ"
+      ],
+      "trap": "ไม่ดูว่าหลังช่องว่างมีคำนามหรือไม่"
+    },
+    {
+      "id": "eg-046",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Which marked part is NOT correct?\nThe documents [(A) for] Monday's meeting [(B) were prepared] [(C) by] Preecha and [(D) I].",
+      "choices": [
+        "(A) for",
+        "(B) were prepared",
+        "(C) by",
+        "(D) I"
+      ],
+      "answer": 3,
+      "steps": [
+        "หลังบุพบท by ต้องใช้รูปกรรม",
+        "ลองตัด Preecha and ออก จะเป็น by me ไม่ใช่ by I จึงต้องแก้เป็น me",
+        "The documents เป็นพหูพจน์และถูกเตรียม จึงใช้ were prepared ถูกแล้ว"
+      ],
+      "trap": "คิดว่า and I สุภาพและถูกเสมอ"
+    },
+    {
+      "id": "eg-047",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.quantifier",
+      "stem": "We have very _____ time left, so please hurry.",
+      "choices": [
+        "little",
+        "few",
+        "many",
+        "a little"
+      ],
+      "answer": 0,
+      "steps": [
+        "time แปลว่าเวลา เป็นนามนับไม่ได้ ใช้ little",
+        "so please hurry บอกว่าเวลาเหลือน้อยมาก จึงเป็น very little",
+        "few กับ many ใช้กับนามนับได้ ส่วน a little แปลว่าพอมีบ้าง และไม่ใช้หลัง very"
+      ],
+      "trap": "ไม่เช็กก่อนว่าคำนามข้างหลังนับได้หรือไม่"
+    },
+    {
+      "id": "eg-048",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.quantifier",
+      "stem": "Which marked part is NOT correct?\nWe did not receive [(A) much] complaints [(B) this year], so the new system [(C) seems] [(D) to be working] well.",
+      "choices": [
+        "(A) much",
+        "(B) this year",
+        "(C) seems",
+        "(D) to be working"
+      ],
+      "answer": 0,
+      "steps": [
+        "complaints เติม s เป็นนามนับได้พหูพจน์",
+        "much ใช้กับนามนับไม่ได้ ต้องแก้เป็น many",
+        "the new system เป็นเอกพจน์ จึงใช้ seems ถูกแล้ว และ seem ตามด้วย to be working ได้"
+      ],
+      "trap": "แปล much กับ many ว่า มาก เหมือนกัน แล้วไม่ดูคำนาม"
+    },
+    {
+      "id": "eg-049",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.question-tag",
+      "stem": "You have met Ms. Orawan before, _____?",
+      "choices": [
+        "don't you",
+        "haven't you",
+        "didn't you",
+        "aren't you"
+      ],
+      "answer": 1,
+      "steps": [
+        "ประโยคหน้าเป็นบอกเล่า ส่วนท้ายต้องเป็นปฏิเสธ",
+        "กริยาช่วยในประโยคหน้าคือ have (have met) จึงเป็น haven't you",
+        "don't you ใช้เมื่อประโยคหน้าเป็น present simple เช่น You know her, don't you?"
+      ],
+      "trap": "ภาษาไทยใช้ ใช่ไหม คำเดียว จึงลืมดูกริยาช่วย"
+    },
+    {
+      "id": "eg-050",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.question-tag",
+      "stem": "Mr. Anan never arrives late, _____?",
+      "choices": [
+        "doesn't he",
+        "is he",
+        "does he",
+        "isn't he"
+      ],
+      "answer": 2,
+      "steps": [
+        "never แปลว่า ไม่เคย ประโยคนี้จึงเป็นปฏิเสธแล้ว แม้ไม่มี not",
+        "ส่วนท้ายต้องเป็นบอกเล่า และ arrives ใช้กริยาช่วย does จึงเป็น does he",
+        "doesn't he ใช้เมื่อประโยคหน้าเป็นบอกเล่าแท้ ๆ"
+      ],
+      "trap": "มองไม่เห็นว่า never, rarely, hardly ทำให้ประโยคเป็นปฏิเสธ"
+    },
+    {
+      "id": "eg-051",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.participle",
+      "stem": "The man _____ near the entrance is our new director.",
+      "choices": [
+        "standing",
+        "stands",
+        "is standing",
+        "who standing"
+      ],
+      "answer": 0,
+      "steps": [
+        "ประโยคมีกริยาหลักแล้วคือ is (is our new director)",
+        "ช่องว่างจึงเป็นแค่ส่วนขยาย The man ย่อมาจาก who is standing เหลือ standing",
+        "stands กับ is standing ทำให้มีกริยาหลักสองตัว ส่วน who standing ขาด is"
+      ],
+      "trap": "ไม่นับกริยาหลักในประโยคก่อน"
+    },
+    {
+      "id": "eg-052",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.participle",
+      "stem": "The documents _____ by the director yesterday are on your desk.",
+      "choices": [
+        "signing",
+        "were signed",
+        "which signed",
+        "signed"
+      ],
+      "answer": 3,
+      "steps": [
+        "กริยาหลักของประโยคคือ are ช่องว่างจึงเป็นส่วนขยาย The documents",
+        "เอกสารถูกเซ็น จึงใช้ V3 คือ signed ย่อมาจาก which were signed",
+        "were signed ทำให้มีกริยาหลักสองตัว ส่วน signing แปลว่าเอกสารเป็นผู้เซ็น"
+      ],
+      "trap": "เห็น yesterday แล้วใส่ were signed ทั้งที่ประโยคมี are อยู่แล้ว"
+    },
+    {
+      "id": "eg-053",
+      "skill": "en-grammar",
+      "level": 5,
+      "pattern": "en-grammar.participle",
+      "stem": "_____ the report, she turned off the computer and went home.",
+      "choices": [
+        "Finished",
+        "Having been finished",
+        "Having finished",
+        "She finished"
+      ],
+      "answer": 2,
+      "steps": [
+        "ส่วนหน้าไม่มีคำเชื่อม และประธานคือ she ซึ่งเป็นคนทำรายงานเสร็จเอง",
+        "ทำเสร็จก่อนแล้วจึงปิดเครื่อง ใช้ Having + V3 จึงเป็น Having finished",
+        "Having been finished แปลว่าเธอถูกทำให้เสร็จ ส่วน She finished ทำให้เป็นสองประโยคต่อกันด้วยจุลภาคเฉย ๆ"
+      ],
+      "trap": "ใช้ V3 ขึ้นต้นประโยคทั้งที่ประธานเป็นผู้ทำเอง"
+    },
+    {
+      "id": "eg-054",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "The receptionist asked me where _____ my car.",
+      "choices": [
+        "had I parked",
+        "I had parked",
+        "did I park",
+        "have I parked"
+      ],
+      "answer": 1,
+      "steps": [
+        "นี่คือคำถามที่เล่าต่อ ไม่ใช่การถามตรง ๆ",
+        "คำถามที่อยู่ในประโยคอื่นเรียงแบบประโยคบอกเล่า คือ ประธาน + กริยา จึงเป็น where I had parked",
+        "ข้ออื่นเอากริยาช่วยไว้หน้าประธาน ซึ่งเป็นรูปคำถามตรง"
+      ],
+      "trap": "เห็น where แล้วเรียงแบบคำถามทันที"
+    },
+    {
+      "id": "eg-055",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "Anong said that she _____ the email the day before.",
+      "choices": [
+        "has sent",
+        "will send",
+        "sends",
+        "had sent"
+      ],
+      "answer": 3,
+      "steps": [
+        "said เป็นอดีต และ the day before แปลว่า วันก่อนหน้านั้น คือเกิดก่อนตอนที่พูด",
+        "เรื่องที่เกิดก่อนอดีตใช้ had + V3 จึงเป็น had sent",
+        "has sent ใช้กับเวลาในอดีตที่ระบุชัดไม่ได้"
+      ],
+      "trap": "ไม่ขยับเวลาของกริยาหลัง said"
+    },
+    {
+      "id": "eg-056",
+      "skill": "en-grammar",
+      "level": 5,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "Which marked part is NOT correct?\nThe officer asked us where [(A) did we work] and [(B) how long] we [(C) had been] [(D) waiting].",
+      "choices": [
+        "(A) did we work",
+        "(B) how long",
+        "(C) had been",
+        "(D) waiting"
+      ],
+      "answer": 0,
+      "steps": [
+        "หลัง asked us เป็นคำถามที่เล่าต่อ ต้องเรียงเป็น ประธาน + กริยา",
+        "จึงต้องแก้ where did we work เป็น where we worked",
+        "ส่วนหลัง how long we had been waiting เรียงถูกแล้ว ใช้เป็นตัวเทียบได้"
+      ],
+      "trap": "อ่านแล้วคุ้นหูเพราะเหมือนคำถามปกติ จึงมองข้าม"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+# Release by moving `production` to a commit on main: git push origin main:production
+# The server pulls the image this workflow publishes (deploy/README.md).
+name: deploy
+on:
+  push:
+    branches: [production]
+permissions:
+  contents: read
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+env:
+  IMAGE: ghcr.io/portnd/korpor
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+  publish:
+    name: Build, scan and publish the image
+    needs: ci
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build
+        run: |
+          docker build --build-arg "KORPOR_VERSION=$GITHUB_SHA" \
+            --label "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" \
+            --label "org.opencontainers.image.revision=$GITHUB_SHA" -t "$IMAGE:$GITHUB_SHA" .
+      - name: Scan for known vulnerabilities and secrets
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        env:
+          TRIVY_DB_REPOSITORY: mirror.gcr.io/aquasec/trivy-db:2,ghcr.io/aquasecurity/trivy-db:2
+        with:
+          image-ref: ${{ env.IMAGE }}:${{ github.sha }}
+          scanners: vuln,secret
+          severity: HIGH,CRITICAL
+          exit-code: '1'
+          ignore-unfixed: true
+      - name: Publish
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          printf '%s' "$TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker push "$IMAGE:$GITHUB_SHA"
+          docker logout ghcr.io
+  live:
+    name: Wait until the site runs this commit
+    needs: publish
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions: {}
+    environment:
+      name: production
+      url: https://korpor.how.co.th
+    steps:
+      - run: |
+          for _ in $(seq 1 60); do
+            body=$(curl -fsS --max-time 8 https://korpor.how.co.th/api/health || true)
+            echo "$body"
+            case $body in *'"ok":true'*"$GITHUB_SHA"*) exit 0 ;; esac
+            sleep 10
+          done
+          echo "::error::the site does not run $GITHUB_SHA; see release.log on the server"
+          exit 1

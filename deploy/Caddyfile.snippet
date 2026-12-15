@@ -1,0 +1,8 @@
+korpor.how.co.th {
+	encode zstd gzip
+	reverse_proxy korpor-web:3000
+	header {
+		Strict-Transport-Security "max-age=63072000"
+		-Server
+	}
+}

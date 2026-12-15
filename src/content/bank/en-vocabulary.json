@@ -1,0 +1,1308 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "ev-001",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The bus was so ______ that we had to stand all the way to the city.",
+      "choices": [
+        "empty",
+        "cheap",
+        "modern",
+        "crowded"
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูคำใบ้ \"had to stand\" แปลว่าต้องยืน แสดงว่าไม่มีที่นั่งเหลือ",
+        "\"crowded\" แปลว่าแน่น คนเยอะ จึงเข้ากับประโยค",
+        "\"empty\" แปลว่าว่าง ถ้ารถว่างก็ได้นั่ง ส่วน \"cheap\" (ถูก) และ \"modern\" (ทันสมัย) ไม่เกี่ยวกับการต้องยืน"
+      ],
+      "trap": "เลือกคำที่ใช้กับรถบัสได้ แต่ลืมดูว่าผลที่ตามมาคือต้องยืน"
+    },
+    {
+      "id": "ev-002",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Please speak more ______. The people at the back of the room cannot hear you.",
+      "choices": [
+        "briefly",
+        "quietly",
+        "politely",
+        "loudly"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ \"cannot hear you\" คนข้างหลังไม่ได้ยิน",
+        "จึงต้องพูดให้ดังขึ้น คือ \"loudly\"",
+        "\"quietly\" แปลว่าเบา ๆ ซึ่งตรงข้าม ส่วน \"politely\" (สุภาพ) และ \"briefly\" (สั้น ๆ) ไม่ช่วยให้ได้ยิน"
+      ],
+      "trap": "เห็น \"Please speak\" แล้วรีบตอบ \"politely\" ทั้งที่ยังไม่ได้อ่านประโยคที่สอง"
+    },
+    {
+      "id": "ev-003",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The main road was closed after the storm, so drivers had to take a different ______ to the airport.",
+      "choices": [
+        "route",
+        "distance",
+        "traffic",
+        "signal"
+      ],
+      "answer": 0,
+      "steps": [
+        "ถนนหลักปิด คนขับจึงต้องไปทางอื่น",
+        "\"route\" แปลว่าเส้นทาง ใช้กับ \"take\" ได้พอดี",
+        "\"distance\" คือระยะทาง ไม่ใช่เส้นทาง เราไม่พูดว่า \"take a distance\" ส่วน \"traffic\" คือการจราจร และ \"signal\" คือสัญญาณ"
+      ],
+      "trap": "สับสน \"distance\" (ระยะทาง) กับ \"route\" (เส้นทาง) เพราะมีคำว่า \"ทาง\" เหมือนกันในภาษาไทย"
+    },
+    {
+      "id": "ev-004",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Mali checked the report twice because even one wrong figure could cause a problem. It had to be completely ______.",
+      "choices": [
+        "familiar",
+        "accurate",
+        "confidential",
+        "flexible"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ \"one wrong figure\" ตัวเลขผิดตัวเดียวก็มีปัญหา",
+        "รายงานจึงต้องถูกต้องแม่นยำ คือ \"accurate\"",
+        "\"confidential\" แปลว่าเป็นความลับ ใช้กับรายงานได้ก็จริง แต่การตรวจตัวเลขสองรอบไม่เกี่ยวกับความลับ",
+        "\"familiar\" คือคุ้นเคย \"flexible\" คือยืดหยุ่น ไม่เข้ากับเรื่องตัวเลขผิด"
+      ],
+      "trap": "เลือก \"confidential\" เพราะเจอคู่กับ \"report\" บ่อย โดยไม่ดูคำใบ้เรื่องตัวเลข"
+    },
+    {
+      "id": "ev-005",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The new printer is very ______. It has worked every day for two years without a single problem.",
+      "choices": [
+        "expensive",
+        "portable",
+        "complicated",
+        "reliable"
+      ],
+      "answer": 3,
+      "steps": [
+        "ประโยคหลังบอกว่าใช้มาสองปีไม่เคยมีปัญหา",
+        "\"reliable\" แปลว่าไว้ใจได้ ใช้แล้วไม่เสีย จึงตรงที่สุด",
+        "\"portable\" คือพกพาได้ \"expensive\" คือแพง \"complicated\" คือซับซ้อน ไม่มีคำใบ้เรื่องเหล่านี้เลย"
+      ],
+      "trap": "คำที่ใช้กับเครื่องพิมพ์ได้มีหลายคำ ต้องเลือกคำที่ประโยคหลังอธิบายอยู่"
+    },
+    {
+      "id": "ev-006",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Parking spaces at the office are ______ this month because half of the car park is being repaired, so staff are asked to share cars.",
+      "choices": [
+        "spacious",
+        "abundant",
+        "scarce",
+        "convenient"
+      ],
+      "answer": 2,
+      "steps": [
+        "ลานจอดรถซ่อมไปครึ่งหนึ่ง และขอให้ใช้รถร่วมกัน แสดงว่าที่จอดมีไม่พอ",
+        "\"scarce\" แปลว่าหายาก มีน้อย",
+        "\"abundant\" แปลว่ามีมากมาย ตรงข้ามพอดี",
+        "\"spacious\" แปลว่ากว้างขวาง และ \"convenient\" แปลว่าสะดวก ขัดกับเหตุผลที่ให้มา"
+      ],
+      "trap": "เห็น \"spaces\" แล้วเลือก \"spacious\" เพราะหน้าตาคล้ายกัน"
+    },
+    {
+      "id": "ev-007",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "At first the manager was ______ to approve the plan because she was worried about the cost, but the team finally persuaded her.",
+      "choices": [
+        "reluctant",
+        "delighted",
+        "eager",
+        "certain"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ \"worried about the cost\" และ \"but ... finally persuaded her\" ตอนแรกเธอยังไม่อยากอนุมัติ ทีมต้องเกลี้ยกล่อม",
+        "\"reluctant\" แปลว่าลังเล ไม่ค่อยเต็มใจ",
+        "\"eager\" (กระตือรือร้น) \"delighted\" (ยินดีมาก) และ \"certain\" (แน่นอน) เป็นทางบวก ถ้าเป็นอย่างนั้นก็ไม่ต้องเกลี้ยกล่อม"
+      ],
+      "trap": "ไม่สังเกต \"but\" ซึ่งบอกว่าตอนแรกกับตอนท้ายต้องตรงข้ามกัน"
+    },
+    {
+      "id": "ev-008",
+      "skill": "en-vocabulary",
+      "level": 5,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The two witnesses gave ______ accounts of the accident: one said that the car had stopped at the light, while the other insisted that it had not.",
+      "choices": [
+        "complementary",
+        "conflicting",
+        "identical",
+        "reliable"
+      ],
+      "answer": 1,
+      "steps": [
+        "หลังเครื่องหมาย \":\" คือคำอธิบาย คนหนึ่งบอกว่ารถหยุด อีกคนยืนยันว่าไม่หยุด",
+        "คำให้การจึงขัดแย้งกัน คือ \"conflicting\"",
+        "\"identical\" แปลว่าเหมือนกันทุกอย่าง \"complementary\" แปลว่าเสริมกัน ทั้งสองคำตรงข้ามกับเนื้อความ",
+        "\"reliable\" แปลว่าเชื่อถือได้ แต่พูดสวนกันแบบนี้ จะเชื่อได้ทั้งคู่ไม่ได้"
+      ],
+      "trap": "ไม่รู้ว่าเครื่องหมาย \":\" และคำว่า \"while\" กำลังบอกใบ้คำตอบ"
+    },
+    {
+      "id": "ev-009",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The workers will REPAIR the broken gate this afternoon. The word \"REPAIR\" is closest in meaning to ______.",
+      "choices": [
+        "fix",
+        "lock",
+        "paint",
+        "remove"
+      ],
+      "answer": 0,
+      "steps": [
+        "\"repair\" แปลว่าซ่อม",
+        "\"fix\" แปลว่าซ่อมเหมือนกัน",
+        "\"remove\" คือรื้อออก \"paint\" คือทาสี \"lock\" คือล็อก ทำกับประตูได้ทั้งหมด แต่ไม่ได้แปลว่าซ่อม"
+      ],
+      "trap": "เลือกคำที่ใส่แทนแล้วประโยคอ่านได้ แต่ความหมายเปลี่ยนไป"
+    },
+    {
+      "id": "ev-010",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The meeting will COMMENCE at nine o'clock. The word \"COMMENCE\" is closest in meaning to ______.",
+      "choices": [
+        "pause",
+        "begin",
+        "continue",
+        "finish"
+      ],
+      "answer": 1,
+      "steps": [
+        "\"commence\" เป็นคำทางการ แปลว่าเริ่ม",
+        "คำธรรมดาที่แปลเหมือนกันคือ \"begin\"",
+        "\"finish\" คือจบ \"continue\" คือทำต่อ \"pause\" คือหยุดพัก"
+      ],
+      "trap": "แยก \"commence\" กับ \"continue\" ไม่ออกเพราะขึ้นต้นด้วย \"co\" เหมือนกัน"
+    },
+    {
+      "id": "ev-011",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Visitors must OBTAIN a pass from the front desk before they enter the building. The word \"OBTAIN\" is closest in meaning to ______.",
+      "choices": [
+        "return",
+        "get",
+        "show",
+        "sign"
+      ],
+      "answer": 1,
+      "steps": [
+        "\"obtain\" แปลว่าได้มา หรือขอรับ เป็นคำทางการของ \"get\"",
+        "คำว่า \"from the front desk\" ช่วยยืนยันว่าต้องไปรับบัตรจากโต๊ะด้านหน้า",
+        "\"return\" คือคืน \"show\" คือแสดง \"sign\" คือลงชื่อ เป็นสิ่งที่ทำกับบัตรได้ แต่คนละความหมาย"
+      ],
+      "trap": "นึกภาพการโชว์บัตรก่อนเข้าตึก แล้วตอบ \"show\" โดยไม่แปลคำว่า \"obtain\""
+    },
+    {
+      "id": "ev-012",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The company gives new employees ADEQUATE training, so they can do the job safely. The word \"ADEQUATE\" is closest in meaning to ______.",
+      "choices": [
+        "sufficient",
+        "expensive",
+        "excellent",
+        "additional"
+      ],
+      "answer": 0,
+      "steps": [
+        "\"adequate\" แปลว่าเพียงพอ",
+        "\"sufficient\" แปลว่าเพียงพอเหมือนกัน",
+        "\"excellent\" แปลว่าดีเยี่ยม แรงเกินไป เพราะ \"adequate\" บอกแค่ว่าพอใช้ ไม่ได้บอกว่าดีมาก",
+        "\"additional\" คือเพิ่มเติม \"expensive\" คือแพง"
+      ],
+      "trap": "คิดว่าเป็นคำชม จึงเลือก \"excellent\""
+    },
+    {
+      "id": "ev-013",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The number of complaints DECLINED after the office extended its opening hours. The word \"DECLINED\" is closest in meaning to ______.",
+      "choices": [
+        "increased",
+        "remained",
+        "decreased",
+        "refused"
+      ],
+      "answer": 2,
+      "steps": [
+        "\"decline\" มีสองความหมาย คือลดลง และปฏิเสธ",
+        "ประธานคือ \"the number of complaints\" (จำนวนเรื่องร้องเรียน) จำนวนปฏิเสธใครไม่ได้ ตรงนี้จึงแปลว่าลดลง คือ \"decreased\"",
+        "\"refused\" คือปฏิเสธ ถูกเฉพาะเวลาคนเป็นผู้ทำ ส่วน \"increased\" คือเพิ่มขึ้น และ \"remained\" คือคงอยู่"
+      ],
+      "trap": "จำ \"decline\" ได้ความหมายเดียวว่าปฏิเสธ"
+    },
+    {
+      "id": "ev-014",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Regular breaks are VITAL for people who work at a screen all day. The word \"VITAL\" is closest in meaning to ______.",
+      "choices": [
+        "suitable",
+        "difficult",
+        "helpful",
+        "essential"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"vital\" แปลว่าสำคัญมาก ขาดไม่ได้",
+        "\"essential\" แปลว่าจำเป็นอย่างยิ่ง ความหนักของคำเท่ากัน",
+        "\"helpful\" แปลว่ามีประโยชน์ เบาไป ของที่มีประโยชน์อาจไม่จำเป็นก็ได้",
+        "\"suitable\" คือเหมาะสม \"difficult\" คือยาก"
+      ],
+      "trap": "เลือก \"helpful\" เพราะเป็นทางบวกเหมือนกัน แต่น้ำหนักความหมายไม่เท่ากัน"
+    },
+    {
+      "id": "ev-015",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The clerk made a MINOR mistake in the address and corrected it at once. The word \"MINOR\" is closest in meaning to ______.",
+      "choices": [
+        "careless",
+        "common",
+        "small",
+        "serious"
+      ],
+      "answer": 2,
+      "steps": [
+        "\"minor\" แปลว่าเล็กน้อย ไม่สำคัญมาก ตรงกับ \"small\"",
+        "\"serious\" แปลว่าร้ายแรง เป็นคำตรงข้าม",
+        "\"careless\" แปลว่าสะเพร่า บอกสาเหตุของความผิด ไม่ใช่ขนาด ส่วน \"common\" คือพบบ่อย"
+      ],
+      "trap": "\"careless mistake\" เป็นคำที่เจอบ่อย จึงเผลอเลือกโดยไม่แปล \"minor\""
+    },
+    {
+      "id": "ev-016",
+      "skill": "en-vocabulary",
+      "level": 5,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The instructions were AMBIGUOUS, and different people understood them in different ways. The word \"AMBIGUOUS\" is closest in meaning to ______.",
+      "choices": [
+        "incomplete",
+        "unclear",
+        "mistaken",
+        "lengthy"
+      ],
+      "answer": 1,
+      "steps": [
+        "\"ambiguous\" แปลว่ากำกวม ตีความได้หลายแบบ",
+        "ท่อนหลังบอกว่าแต่ละคนเข้าใจไม่เหมือนกัน จึงตรงกับ \"unclear\" (ไม่ชัดเจน)",
+        "\"incomplete\" แปลว่าไม่ครบ คำสั่งที่ครบทุกข้อก็ยังกำกวมได้",
+        "\"lengthy\" คือยืดยาว \"mistaken\" คือเข้าใจผิดหรือผิดพลาด"
+      ],
+      "trap": "เดาว่าคนเข้าใจต่างกันเพราะข้อมูลไม่ครบ แต่โจทย์ถามความหมายของคำ ไม่ได้ถามสาเหตุ"
+    },
+    {
+      "id": "ev-017",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "The streets are usually QUIET on Sunday mornings. The word \"QUIET\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "noisy",
+        "narrow",
+        "clean",
+        "calm"
+      ],
+      "answer": 0,
+      "steps": [
+        "\"quiet\" แปลว่าเงียบ คำตรงข้ามคือ \"noisy\" (เสียงดัง)",
+        "\"calm\" แปลว่าสงบ ใกล้เคียงกับ \"quiet\" ไม่ใช่ตรงข้าม",
+        "\"clean\" คือสะอาด \"narrow\" คือแคบ ไม่เกี่ยวกับเสียง"
+      ],
+      "trap": "ลืมว่าโจทย์ถามคำตรงข้าม แล้วเลือก \"calm\" ที่ความหมายใกล้กัน"
+    },
+    {
+      "id": "ev-018",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "The train is due to ARRIVE at 8.30 a.m. The word \"ARRIVE\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "depart",
+        "delay",
+        "reach",
+        "travel"
+      ],
+      "answer": 0,
+      "steps": [
+        "\"arrive\" แปลว่ามาถึง คำตรงข้ามคือ \"depart\" (ออกเดินทาง)",
+        "\"reach\" แปลว่าไปถึง ความหมายเหมือน \"arrive\"",
+        "\"travel\" คือเดินทาง \"delay\" คือทำให้ล่าช้า"
+      ],
+      "trap": "เลือก \"delay\" เพราะเจอคู่กับรถไฟบ่อย แต่รถที่ล่าช้าก็ยังมาถึงอยู่ดี"
+    },
+    {
+      "id": "ev-019",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "The new manager is always POLITE to customers. The word \"POLITE\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "busy",
+        "shy",
+        "rude",
+        "friendly"
+      ],
+      "answer": 2,
+      "steps": [
+        "\"polite\" แปลว่าสุภาพ คำตรงข้ามคือ \"rude\" (หยาบคาย ไม่สุภาพ)",
+        "\"friendly\" แปลว่าเป็นมิตร ไปทางเดียวกับ \"polite\"",
+        "\"shy\" คือขี้อาย \"busy\" คือยุ่ง คนขี้อายหรือคนยุ่งก็สุภาพได้"
+      ],
+      "trap": "อ่านเร็วแล้วตอบคำที่คล้ายกันแทนคำตรงข้าม"
+    },
+    {
+      "id": "ev-020",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "Safety helmets are COMPULSORY for everyone on this site. The word \"COMPULSORY\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "popular",
+        "necessary",
+        "strict",
+        "optional"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"compulsory\" แปลว่าบังคับ ต้องทำ",
+        "คำตรงข้ามคือ \"optional\" แปลว่าเลือกได้ ไม่บังคับ",
+        "\"necessary\" แปลว่าจำเป็น ความหมายใกล้กับ \"compulsory\"",
+        "\"popular\" คือเป็นที่นิยม \"strict\" คือเข้มงวด ไม่ใช่คู่ตรงข้าม"
+      ],
+      "trap": "เลือก \"necessary\" เพราะรู้สึกคุ้น แต่คำนี้เป็นความหมายใกล้เคียง"
+    },
+    {
+      "id": "ev-021",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "The company plans to EXPAND its delivery service next year. The word \"EXPAND\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "improve",
+        "explain",
+        "extend",
+        "reduce"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"expand\" แปลว่าขยายให้ใหญ่ขึ้น คำตรงข้ามคือ \"reduce\" (ลดลง ทำให้เล็กลง)",
+        "\"extend\" แปลว่าขยายหรือยืดออก ความหมายใกล้กับ \"expand\"",
+        "\"improve\" คือปรับปรุงให้ดีขึ้น \"explain\" คืออธิบาย แค่หน้าตาคล้ายกัน"
+      ],
+      "trap": "เห็นคำขึ้นต้นด้วย \"ex\" เหมือนกัน แล้วคิดว่าเป็นคู่กัน"
+    },
+    {
+      "id": "ev-022",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "Most of the workers in this section are PERMANENT. The word \"PERMANENT\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "temporary",
+        "senior",
+        "skilled",
+        "reliable"
+      ],
+      "answer": 0,
+      "steps": [
+        "\"permanent\" แปลว่าถาวร คนทำงานแบบนี้คือพนักงานประจำ",
+        "คำตรงข้ามคือ \"temporary\" (ชั่วคราว)",
+        "\"senior\" คืออาวุโส \"skilled\" คือมีทักษะ \"reliable\" คือไว้ใจได้ เป็นลักษณะของคนทำงาน แต่ไม่ตรงข้ามกับถาวร"
+      ],
+      "trap": "เลือกคำที่ใช้บอกลักษณะพนักงาน โดยไม่ได้หาคู่ของคำว่าถาวร"
+    },
+    {
+      "id": "ev-023",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "Her report was clear and CONCISE. The word \"CONCISE\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "formal",
+        "brief",
+        "accurate",
+        "lengthy"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"concise\" แปลว่ากระชับ สั้นแต่ได้ใจความ",
+        "คำตรงข้ามคือ \"lengthy\" (ยืดยาว) มาจาก \"length\" ที่แปลว่าความยาว",
+        "\"brief\" แปลว่าสั้น เป็นความหมายใกล้เคียง",
+        "\"accurate\" คือถูกต้องแม่นยำ \"formal\" คือเป็นทางการ"
+      ],
+      "trap": "จำสลับ \"concise\" (กระชับ) กับ \"precise\" (แม่นยำ) แล้วหาคำตรงข้ามไม่เจอ"
+    },
+    {
+      "id": "ev-024",
+      "skill": "en-vocabulary",
+      "level": 5,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "Heavy traffic may HINDER the work of the rescue team. The word \"HINDER\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "obstruct",
+        "observe",
+        "assist",
+        "postpone"
+      ],
+      "answer": 2,
+      "steps": [
+        "\"hinder\" แปลว่าขัดขวาง ทำให้งานลำบากขึ้น",
+        "คำตรงข้ามคือ \"assist\" (ช่วยเหลือ)",
+        "\"obstruct\" แปลว่ากีดขวาง ความหมายเดียวกับ \"hinder\"",
+        "\"observe\" คือเฝ้าดู \"postpone\" คือเลื่อนออกไป"
+      ],
+      "trap": "ถ้าไม่แน่ใจ ให้ดูประธาน \"heavy traffic\" (รถติดมาก) ซึ่งมีผลทางลบ คำตรงข้ามจึงต้องเป็นทางบวก"
+    },
+    {
+      "id": "ev-025",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.collocation",
+      "stem": "Could you ______ me a favour and post this letter?",
+      "choices": [
+        "give",
+        "make",
+        "do",
+        "take"
+      ],
+      "answer": 2,
+      "steps": [
+        "ขอให้ใครช่วยเหลือ ใช้วลีตายตัวว่า \"do me a favour\"",
+        "\"make\" \"give\" และ \"take\" ไม่ใช้กับ \"a favour\" ในความหมายนี้",
+        "จำทั้งก้อนไปเลยว่า \"do someone a favour\" แปลว่าช่วยทำอะไรให้หน่อย"
+      ],
+      "trap": "แปลจากไทยว่า \"ให้ความช่วยเหลือ\" แล้วเลือก \"give\""
+    },
+    {
+      "id": "ev-026",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.collocation",
+      "stem": "We need to ______ a decision before Friday.",
+      "choices": [
+        "hold",
+        "put",
+        "do",
+        "make"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำว่า \"ตัดสินใจ\" ใช้ \"make a decision\"",
+        "\"do a decision\" ผิด แม้ \"do\" กับ \"make\" จะแปลว่า \"ทำ\" เหมือนกัน",
+        "\"put\" และ \"hold\" ก็ไม่ใช้คู่กับ \"a decision\" ในความหมายว่าตัดสินใจ"
+      ],
+      "trap": "แปลคำว่า \"ทำ\" เป็น \"do\" ทุกครั้ง"
+    },
+    {
+      "id": "ev-027",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.collocation",
+      "stem": "There was ______ rain last night, and several roads were flooded.",
+      "choices": [
+        "big",
+        "heavy",
+        "thick",
+        "strong"
+      ],
+      "answer": 1,
+      "steps": [
+        "ฝนตกหนักใช้ \"heavy rain\"",
+        "\"strong\" ใช้กับลม คือ \"strong wind\"",
+        "\"thick\" ใช้กับหมอกหนา คือ \"thick fog\" ส่วน \"big\" ไม่ใช้กับ \"rain\""
+      ],
+      "trap": "แปลว่า \"แรง\" แล้วเลือก \"strong\" ซึ่งใช้กับลม ไม่ใช่ฝน"
+    },
+    {
+      "id": "ev-028",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.collocation",
+      "stem": "Please ______ attention to the safety notice on the wall.",
+      "choices": [
+        "spend",
+        "make",
+        "pay",
+        "put"
+      ],
+      "answer": 2,
+      "steps": [
+        "\"ให้ความสนใจ\" ใช้ \"pay attention to\"",
+        "\"spend\" แปลว่าใช้จ่ายหรือใช้เวลา ใช้กับเงินและเวลา เช่น \"spend money\" ไม่ใช้กับ \"attention\"",
+        "\"put\" และ \"make\" ไม่ใช้คู่กับ \"attention\" แบบนี้"
+      ],
+      "trap": "รู้ว่าเป็นคำเกี่ยวกับการจ่าย แต่สับสน \"pay\" กับ \"spend\""
+    },
+    {
+      "id": "ev-029",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.collocation",
+      "stem": "Somchai was late for work because he ______ the train and had to wait for the next one.",
+      "choices": [
+        "failed",
+        "dropped",
+        "lost",
+        "missed"
+      ],
+      "answer": 3,
+      "steps": [
+        "พลาดรถ ไปขึ้นไม่ทัน ใช้ \"miss the train\"",
+        "\"lost\" แปลว่าทำหาย หรือแพ้ ใช้กับของ เช่น \"lost my keys\" รถไฟไม่ได้หายไปไหน",
+        "\"failed\" คือล้มเหลวหรือสอบตก \"dropped\" คือทำตก"
+      ],
+      "trap": "คำไทยว่า \"พลาด\" ทำให้นึกถึง \"failed\" หรือ \"lost\""
+    },
+    {
+      "id": "ev-030",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.collocation",
+      "stem": "The team worked overtime in order to ______ the deadline.",
+      "choices": [
+        "complete",
+        "meet",
+        "arrive",
+        "catch"
+      ],
+      "answer": 1,
+      "steps": [
+        "ทำงานเสร็จทันกำหนด ใช้ \"meet the deadline\"",
+        "\"catch\" ใช้กับขึ้นรถทัน เช่น \"catch the bus\" ไม่ใช้กับ \"deadline\"",
+        "\"complete\" ใช้กับงาน เช่น \"complete the work\" เราทำงานให้เสร็จ ไม่ได้ทำกำหนดส่งให้เสร็จ",
+        "\"arrive\" ต้องตามด้วย \"at\" หรือ \"in\" และไม่ใช้กับกำหนดส่ง"
+      ],
+      "trap": "แปลคำว่า \"ทัน\" เป็น \"catch\""
+    },
+    {
+      "id": "ev-031",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.collocation",
+      "stem": "The deputy head will ______ responsibility for the new project from 1 June.",
+      "choices": [
+        "take",
+        "do",
+        "bring",
+        "make"
+      ],
+      "answer": 0,
+      "steps": [
+        "\"รับผิดชอบ\" ใช้ \"take responsibility for\"",
+        "\"make\" และ \"do\" ไม่ใช้กับ \"responsibility\"",
+        "\"bring\" แปลว่านำมา ไม่ใช่การรับหน้าที่"
+      ],
+      "trap": "เห็นคำนามนามธรรมแล้วใช้ \"make\" ไปหมดเพราะจำมาจาก \"make a decision\""
+    },
+    {
+      "id": "ev-032",
+      "skill": "en-vocabulary",
+      "level": 5,
+      "pattern": "en-vocabulary.collocation",
+      "stem": "The new parking rules will come into ______ on 1 January.",
+      "choices": [
+        "order",
+        "effect",
+        "power",
+        "result"
+      ],
+      "answer": 1,
+      "steps": [
+        "กฎเริ่มมีผลใช้บังคับ ใช้ \"come into effect\"",
+        "\"result\" แปลว่าผลลัพธ์ เช่นผลสอบ ไม่ใช้กับ \"come into\"",
+        "\"come into power\" คือขึ้นมามีอำนาจ ใช้กับคนหรือคณะบุคคล ไม่ใช้กับกฎ ส่วน \"order\" เจอใน \"in order\" ไม่ใช่ \"come into order\""
+      ],
+      "trap": "\"effect\" กับ \"result\" แปลว่า \"ผล\" เหมือนกัน แต่ใช้ในวลีคนละแบบ"
+    },
+    {
+      "id": "ev-033",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Please ______ the lights before you leave the office.",
+      "choices": [
+        "get off",
+        "take off",
+        "see off",
+        "turn off"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"turn off\" แปลว่าปิดไฟหรือเครื่องใช้ไฟฟ้า",
+        "\"take off\" คือถอดเสื้อผ้า หรือเครื่องบินขึ้น",
+        "\"get off\" คือลงจากรถ \"see off\" คือไปส่งคนที่จะเดินทาง"
+      ],
+      "trap": "ทุกตัวเลือกมี \"off\" จึงต้องดูกริยาข้างหน้าด้วย"
+    },
+    {
+      "id": "ev-034",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Please ______ this form in blue ink and hand it to the officer at Counter 3.",
+      "choices": [
+        "get in",
+        "fill in",
+        "give in",
+        "check in"
+      ],
+      "answer": 1,
+      "steps": [
+        "กรอกแบบฟอร์มใช้ \"fill in\"",
+        "\"give in\" คือยอมแพ้ \"get in\" คือเข้าไปข้างใน",
+        "\"check in\" คือลงทะเบียนเข้าพักหรือขึ้นเครื่อง ไม่ได้แปลว่าตรวจฟอร์ม"
+      ],
+      "trap": "เห็น \"check\" แล้วคิดว่าแปลว่าตรวจแบบฟอร์ม"
+    },
+    {
+      "id": "ev-035",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Could you ______ my cat while I am away next week? She needs to be fed twice a day.",
+      "choices": [
+        "look after",
+        "look into",
+        "look up",
+        "look for"
+      ],
+      "answer": 0,
+      "steps": [
+        "\"look after\" แปลว่าดูแล ตรงกับเรื่องให้อาหารแมววันละสองครั้ง",
+        "\"look for\" คือมองหา แต่แมวไม่ได้หาย",
+        "\"look up\" คือค้นข้อมูล \"look into\" คือสืบหาสาเหตุ"
+      ],
+      "trap": "รู้แค่ว่า \"look\" คือมอง แล้วเดาคำที่ตามหลัง"
+    },
+    {
+      "id": "ev-036",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "The meeting has been ______ until next Monday because the director is ill.",
+      "choices": [
+        "set off",
+        "shown off",
+        "called off",
+        "put off"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"until next Monday\" บอกว่ายังมีประชุม แต่ย้ายไปวันจันทร์หน้า",
+        "\"put off\" แปลว่าเลื่อนออกไป",
+        "\"called off\" แปลว่ายกเลิก ถ้ายกเลิกแล้วจะไม่มี \"until next Monday\"",
+        "\"set off\" คือออกเดินทาง \"shown off\" คืออวด"
+      ],
+      "trap": "แยก \"put off\" (เลื่อน) กับ \"call off\" (ยกเลิก) ไม่ออก"
+    },
+    {
+      "id": "ev-037",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "We have ______ paper for the printer. Could you order some more, please?",
+      "choices": [
+        "run into",
+        "come up with",
+        "run out of",
+        "got out of"
+      ],
+      "answer": 2,
+      "steps": [
+        "ขอให้สั่งเพิ่ม แสดงว่ากระดาษหมดแล้ว",
+        "\"run out of\" แปลว่าใช้จนหมด",
+        "\"run into\" คือบังเอิญเจอหรือชน \"got out of\" คือออกจาก \"come up with\" คือคิดไอเดียออก"
+      ],
+      "trap": "จำ \"run out\" ได้ แต่ลืมว่าถ้ามีของตามหลังต้องมี \"of\""
+    },
+    {
+      "id": "ev-038",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "The police are ______ the cause of the fire at the warehouse.",
+      "choices": [
+        "looking after",
+        "looking down on",
+        "looking forward to",
+        "looking into"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"look into\" แปลว่าสืบสวน หาสาเหตุ ใช้กับตำรวจและ \"the cause\" พอดี",
+        "\"look after\" คือดูแล สาเหตุไม่ใช่สิ่งที่ต้องดูแล",
+        "\"look forward to\" คือตั้งตารอ \"look down on\" คือดูถูก"
+      ],
+      "trap": "จำความหมายของ \"look\" แต่ละตัวสลับกัน ให้จำคู่กับตัวอย่าง เช่น \"look into a problem\""
+    },
+    {
+      "id": "ev-039",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "When Nida retires in June, a younger officer will ______ her duties.",
+      "choices": [
+        "take off",
+        "take over",
+        "take after",
+        "take apart"
+      ],
+      "answer": 1,
+      "steps": [
+        "Nida เกษียณ จึงมีคนมารับงานต่อ",
+        "\"take over\" แปลว่ารับช่วงต่อ",
+        "\"take after\" คือหน้าตาหรือนิสัยเหมือนพ่อแม่ ไม่ใช่รับงานต่อ",
+        "\"take off\" คือถอดหรือบินขึ้น \"take apart\" คือแยกชิ้นส่วน"
+      ],
+      "trap": "เห็น \"after\" แล้วแปลว่า \"ต่อจาก\" จึงเลือก \"take after\""
+    },
+    {
+      "id": "ev-040",
+      "skill": "en-vocabulary",
+      "level": 5,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "The people in our street had to ______ the noise for three months, as the road could only be repaired at night.",
+      "choices": [
+        "keep up with",
+        "come up with",
+        "catch up with",
+        "put up with"
+      ],
+      "answer": 3,
+      "steps": [
+        "ซ่อมถนนตอนกลางคืน เสียงดังอยู่สามเดือน คนในซอยจึงต้องทน",
+        "\"put up with\" แปลว่าอดทนกับสิ่งที่ไม่ชอบ",
+        "\"come up with\" คือคิดหาวิธีหรือไอเดีย",
+        "\"catch up with\" คือไล่ตามให้ทัน \"keep up with\" คือตามให้ทันอยู่ตลอด เสียงรบกวนไม่ใช่สิ่งที่ต้องไล่ตาม"
+      ],
+      "trap": "ทุกตัวเลือกลงท้ายด้วย \"up with\" ความหมายอยู่ที่กริยาตัวแรก ต้องจำทั้งก้อน"
+    },
+    {
+      "id": "ev-041",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "The road was wet, so she drove very ______.",
+      "choices": [
+        "careful",
+        "careless",
+        "carefully",
+        "care"
+      ],
+      "answer": 2,
+      "steps": [
+        "ช่องว่างขยายกริยา \"drove\" บอกว่าขับอย่างไร จึงต้องใช้ adverb",
+        "\"carefully\" ลงท้ายด้วย \"-ly\" เป็น adverb แปลว่าอย่างระมัดระวัง",
+        "\"careful\" และ \"careless\" เป็น adjective ใช้ขยายคำนาม เช่น \"a careful driver\" ส่วน \"care\" เป็นคำนามหรือกริยา"
+      ],
+      "trap": "แปลว่า \"ระวัง\" แล้วเลือก \"careful\" โดยไม่ดูว่าขยายกริยา"
+    },
+    {
+      "id": "ev-042",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Her ______ to move to another city surprised everyone in the office.",
+      "choices": [
+        "decisive",
+        "decision",
+        "decided",
+        "decide"
+      ],
+      "answer": 1,
+      "steps": [
+        "หลัง \"Her\" ต้องเป็นคำนาม และคำนี้เป็นประธานของ \"surprised\"",
+        "\"decision\" ลงท้ายด้วย \"-sion\" เป็นคำนาม แปลว่าการตัดสินใจ",
+        "\"decide\" เป็นกริยา \"decisive\" เป็น adjective แปลว่าเด็ดขาด \"decided\" เป็นกริยาช่องสองหรือสาม"
+      ],
+      "trap": "เห็น \"to move\" ตามหลัง จึงคิดว่าต้องเป็น \"decide to\" ทั้งที่ข้างหน้ามี \"Her\""
+    },
+    {
+      "id": "ev-043",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "The ______ of the new library will take about two years.",
+      "choices": [
+        "constructive",
+        "constructed",
+        "construction",
+        "construct"
+      ],
+      "answer": 2,
+      "steps": [
+        "โครงสร้าง \"The ... of\" ต้องเติมคำนาม",
+        "\"construction\" ลงท้ายด้วย \"-tion\" แปลว่าการก่อสร้าง",
+        "\"constructive\" เป็น adjective แปลว่าสร้างสรรค์ เช่น \"constructive advice\"",
+        "\"construct\" และ \"constructed\" เป็นกริยา"
+      ],
+      "trap": "เห็นคำลงท้าย \"-tive\" แล้วคิดว่าเป็นคำนาม"
+    },
+    {
+      "id": "ev-044",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "All ______ must bring their identity card to the interview.",
+      "choices": [
+        "applicants",
+        "applications",
+        "applicable",
+        "appliances"
+      ],
+      "answer": 0,
+      "steps": [
+        "คนที่ถือบัตรประชาชนมาสัมภาษณ์ได้ต้องเป็นคน",
+        "\"applicants\" ลงท้าย \"-ant\" หมายถึงคน แปลว่าผู้สมัคร",
+        "\"applications\" แปลว่าใบสมัคร เป็นสิ่งของ",
+        "\"appliances\" คือเครื่องใช้ไฟฟ้า \"applicable\" คือ adjective แปลว่าใช้ได้กับกรณีนั้น"
+      ],
+      "trap": "สับสนคน (applicant) กับเอกสาร (application) เพราะมาจาก \"apply\" เหมือนกัน"
+    },
+    {
+      "id": "ev-045",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "The old computer system was slow and ______, so the office replaced it.",
+      "choices": [
+        "efficient",
+        "efficiency",
+        "inefficient",
+        "efficiently"
+      ],
+      "answer": 2,
+      "steps": [
+        "\"slow and ...\" ต้องเป็น adjective เหมือน \"slow\" และต้องเป็นทางลบเหมือนกัน เพราะสุดท้ายถูกเปลี่ยน",
+        "\"inefficient\" มี \"in-\" แปลว่าไม่มีประสิทธิภาพ",
+        "\"efficient\" เป็น adjective ก็จริง แต่แปลว่ามีประสิทธิภาพ ถ้าดีอยู่แล้วก็ไม่ต้องเปลี่ยน",
+        "\"efficiently\" เป็น adverb และ \"efficiency\" เป็นคำนาม"
+      ],
+      "trap": "ดูแค่ชนิดของคำ แต่ลืมดูว่าความหมายต้องเป็นบวกหรือลบ"
+    },
+    {
+      "id": "ev-046",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Staff who wish to leave early must first ask for the ______ of the section head.",
+      "choices": [
+        "approval",
+        "approvingly",
+        "approve",
+        "approved"
+      ],
+      "answer": 0,
+      "steps": [
+        "โครงสร้าง \"the ... of\" ต้องใช้คำนาม",
+        "\"approval\" แปลว่าการอนุมัติ คำนามบางคำลงท้ายด้วย \"-al\" เช่น \"arrival\" และ \"proposal\"",
+        "\"approve\" และ \"approved\" เป็นกริยา \"approvingly\" เป็น adverb"
+      ],
+      "trap": "คิดว่าคำลงท้าย \"-al\" เป็น adjective เสมอ จึงตัด \"approval\" ทิ้ง"
+    },
+    {
+      "id": "ev-047",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "The new system has greatly ______ the process, which used to take a whole day.",
+      "choices": [
+        "simple",
+        "simplified",
+        "simplicity",
+        "simply"
+      ],
+      "answer": 1,
+      "steps": [
+        "หลัง \"has\" และ \"greatly\" ยังขาดกริยาช่องสาม เพราะมีกรรมคือ \"the process\"",
+        "\"simplified\" มาจาก \"simplify\" แปลว่าทำให้ง่ายขึ้น คำลงท้าย \"-fy\" ใช้ทำให้เป็นกริยา",
+        "\"simple\" เป็น adjective \"simply\" เป็น adverb \"simplicity\" เป็นคำนาม"
+      ],
+      "trap": "เห็น \"greatly\" แล้วรีบเลือก adjective โดยไม่มองหากริยาหลักของประโยค"
+    },
+    {
+      "id": "ev-048",
+      "skill": "en-vocabulary",
+      "level": 5,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "The ______ of skilled workers has slowed the project down, and the company is now looking for twenty more.",
+      "choices": [
+        "shortly",
+        "shorten",
+        "shortness",
+        "shortage"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"The ... of\" ต้องใช้คำนาม จึงเหลือ \"shortage\" กับ \"shortness\"",
+        "บริษัทกำลังหาคนเพิ่ม แปลว่าคนไม่พอ \"shortage\" แปลว่าการขาดแคลน",
+        "\"shortness\" แปลว่าความสั้นหรือความเตี้ย ถ้าใช้จะกลายเป็นพูดถึงส่วนสูงของคนงาน",
+        "\"shortly\" คือในไม่ช้า \"shorten\" คือทำให้สั้นลง"
+      ],
+      "trap": "รู้ว่าต้องใช้คำนาม แล้วเลือก \"shortness\" เพราะจำได้ว่า \"-ness\" คือคำนาม"
+    },
+    {
+      "id": "ev-049",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.office",
+      "stem": "The ______ for this job is 18,000 baht a month.",
+      "choices": [
+        "salary",
+        "receipt",
+        "fare",
+        "fine"
+      ],
+      "answer": 0,
+      "steps": [
+        "เงินที่ได้จากงานทุกเดือนคือ \"salary\" (เงินเดือน)",
+        "\"fare\" คือค่าโดยสาร \"fine\" คือค่าปรับ \"receipt\" คือใบเสร็จ"
+      ],
+      "trap": "คำเกี่ยวกับเงินมีหลายคำ ให้จำว่าจ่ายเมื่อไรและจ่ายให้ใคร"
+    },
+    {
+      "id": "ev-050",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "The department has a ______ of two million baht for road repairs this year.",
+      "choices": [
+        "budget",
+        "discount",
+        "salary",
+        "debate"
+      ],
+      "answer": 0,
+      "steps": [
+        "เงินที่หน่วยงานตั้งไว้ใช้ทำงานในหนึ่งปีคือ \"budget\" (งบประมาณ)",
+        "\"salary\" คือเงินเดือนที่จ่ายให้คนทำงาน ไม่ใช่เงินซ่อมถนน",
+        "\"discount\" คือส่วนลด \"debate\" คือการอภิปราย"
+      ],
+      "trap": "จำ \"budget\" กับ \"salary\" ปนกันเพราะเป็นเรื่องเงินในที่ทำงานเหมือนกัน"
+    },
+    {
+      "id": "ev-051",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Before a meeting, staff usually receive an ______, which lists the topics to be discussed.",
+      "choices": [
+        "absence",
+        "invoice",
+        "agenda",
+        "estimate"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำใบ้คือ \"lists the topics to be discussed\" คือรายการเรื่องที่จะประชุม",
+        "\"agenda\" แปลว่าระเบียบวาระการประชุม",
+        "\"invoice\" คือใบแจ้งหนี้ \"estimate\" คือการประเมินราคา \"absence\" คือการขาดงาน"
+      ],
+      "trap": "เห็นว่าเป็นเอกสารแล้วเลือก \"invoice\" ทั้งที่ใบแจ้งหนี้ใช้ตอนเก็บเงิน"
+    },
+    {
+      "id": "ev-052",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.office",
+      "stem": "Those who missed last week's meeting can read the ______ to find out what was decided.",
+      "choices": [
+        "vacancies",
+        "deadlines",
+        "invoices",
+        "minutes"
+      ],
+      "answer": 3,
+      "steps": [
+        "เอกสารที่บันทึกว่าที่ประชุมตกลงอะไรคือ \"minutes\" (รายงานการประชุม)",
+        "ในความหมายนี้ไม่ได้แปลว่านาที และใช้รูปพหูพจน์เสมอ",
+        "\"vacancies\" คือตำแหน่งว่าง \"deadlines\" คือกำหนดส่ง \"invoices\" คือใบแจ้งหนี้"
+      ],
+      "trap": "เห็น \"minutes\" แล้วตัดทิ้ง เพราะรู้จักแค่ความหมายว่านาที"
+    },
+    {
+      "id": "ev-053",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "There is one ______ in the finance section, and the office is now accepting applications for the post.",
+      "choices": [
+        "resignation",
+        "vacancy",
+        "promotion",
+        "colleague"
+      ],
+      "answer": 1,
+      "steps": [
+        "ยังเปิดรับสมัครอยู่ แสดงว่ามีตำแหน่งว่าง คือ \"vacancy\"",
+        "\"resignation\" คือการลาออก อาจเป็นเหตุให้มีตำแหน่งว่าง แต่สิ่งที่คนสมัครคือตำแหน่ง (\"the post\")",
+        "\"colleague\" คือเพื่อนร่วมงาน \"promotion\" คือการเลื่อนตำแหน่ง"
+      ],
+      "trap": "เลือกสาเหตุ (มีคนลาออก) แทนสิ่งที่ประกาศจริง (ตำแหน่งว่าง)"
+    },
+    {
+      "id": "ev-054",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Anyone who parks in front of the fire exit must pay a ______ of 500 baht.",
+      "choices": [
+        "refund",
+        "tip",
+        "fine",
+        "fare"
+      ],
+      "answer": 2,
+      "steps": [
+        "จอดรถขวางทางหนีไฟเป็นการทำผิดกฎ เงินที่ต้องจ่ายคือ \"fine\" (ค่าปรับ)",
+        "\"fare\" คือค่าโดยสาร สะกดคล้ายกันแต่คนละเรื่อง",
+        "\"refund\" คือเงินคืน \"tip\" คือเงินที่ให้พนักงานบริการ"
+      ],
+      "trap": "รู้จัก \"fine\" แค่ความหมายว่าสบายดี"
+    },
+    {
+      "id": "ev-055",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.office",
+      "stem": "This permit ______ on 31 December, so please renew it before that date.",
+      "choices": [
+        "resigns",
+        "expires",
+        "retires",
+        "applies"
+      ],
+      "answer": 1,
+      "steps": [
+        "\"renew\" แปลว่าต่ออายุ จึงต้องทำก่อนใบอนุญาตหมดอายุ",
+        "\"expires\" แปลว่าหมดอายุ ใช้กับเอกสาร บัตร และสัญญา",
+        "\"retires\" คือเกษียณ และ \"resigns\" คือลาออก ใช้กับคนเท่านั้น",
+        "\"applies\" คือสมัคร หรือมีผลใช้ ถ้าเพิ่งมีผลวันที่ 31 ก็ยังไม่ต้องต่ออายุ"
+      ],
+      "trap": "\"expire\" กับ \"retire\" ลงท้ายคล้ายกัน ให้จำว่า \"retire\" ใช้กับคน"
+    },
+    {
+      "id": "ev-056",
+      "skill": "en-vocabulary",
+      "level": 5,
+      "pattern": "en-vocabulary.office",
+      "stem": "The director cannot sign every document herself, so she plans to ______ some of this work to her two deputies.",
+      "choices": [
+        "postpone",
+        "delegate",
+        "resign",
+        "deny"
+      ],
+      "answer": 1,
+      "steps": [
+        "ผู้อำนวยการเซ็นเองไม่ไหว จึงจะส่งงานให้รองสองคน",
+        "\"delegate ... to\" แปลว่ามอบหมายงานหรือมอบอำนาจให้คนอื่นทำแทน",
+        "\"postpone\" คือเลื่อนงานออกไป ใช้ \"to\" กับเวลา ไม่ใช่กับคน",
+        "\"deny\" คือปฏิเสธ \"resign\" คือลาออก"
+      ],
+      "trap": "เห็นว่างานเยอะแล้วเลือก \"postpone\" แต่ท้ายประโยคเป็นคน ไม่ใช่วันเวลา"
+    },
+    {
+      "id": "ev-057",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "The library is usually ______ in the morning, so it is a good time to read.",
+      "choices": [
+        "quiet",
+        "quote",
+        "quite",
+        "quit"
+      ],
+      "answer": 0,
+      "steps": [
+        "ห้องสมุดเหมาะกับการอ่านหนังสือเพราะเงียบ คือ \"quiet\"",
+        "\"quite\" แปลว่าค่อนข้าง ต้องมีคำอื่นตามหลัง เช่น \"quite good\"",
+        "\"quit\" คือเลิก \"quote\" คืออ้างคำพูด"
+      ],
+      "trap": "สลับตัว \"e\" กับ \"t\" ระหว่าง \"quiet\" กับ \"quite\""
+    },
+    {
+      "id": "ev-058",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Can I ______ your pen for a moment? I will give it back soon.",
+      "choices": [
+        "sell",
+        "lend",
+        "borrow",
+        "owe"
+      ],
+      "answer": 2,
+      "steps": [
+        "คนพูดเป็นฝ่ายขอยืม จึงใช้ \"borrow\" (ยืมมา)",
+        "\"lend\" แปลว่าให้ยืม คนพูดจะใช้เมื่อเป็นเจ้าของของ เช่น \"Can you lend me your pen?\"",
+        "\"owe\" คือเป็นหนี้ \"sell\" คือขาย"
+      ],
+      "trap": "ภาษาไทยใช้ \"ยืม\" คำเดียว จึงสลับ \"borrow\" กับ \"lend\""
+    },
+    {
+      "id": "ev-059",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "The officer gave me some useful ______ about my tax form.",
+      "choices": [
+        "advice",
+        "adviser",
+        "advise",
+        "advises"
+      ],
+      "answer": 0,
+      "steps": [
+        "หลัง \"some useful\" ต้องเป็นคำนาม",
+        "\"advice\" ตัว \"c\" เป็นคำนาม แปลว่าคำแนะนำ และนับไม่ได้ จึงไม่เติม \"s\"",
+        "\"advise\" ตัว \"s\" เป็นกริยา แปลว่าแนะนำ",
+        "\"adviser\" เป็นคำนามแต่หมายถึงคน แปลว่าที่ปรึกษา"
+      ],
+      "trap": "อ่านออกเสียงคล้ายกันแล้วสลับ \"advice\" กับ \"advise\""
+    },
+    {
+      "id": "ev-060",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "The new working hours will ______ every member of staff in this building.",
+      "choices": [
+        "affect",
+        "afford",
+        "effort",
+        "effect"
+      ],
+      "answer": 0,
+      "steps": [
+        "หลัง \"will\" ต้องเป็นกริยา และความหมายคือมีผลต่อพนักงานทุกคน",
+        "\"affect\" เป็นกริยา แปลว่ามีผลกระทบต่อ",
+        "\"effect\" ปกติเป็นคำนาม แปลว่าผล เช่น \"have an effect on\"",
+        "\"effort\" คือความพยายาม \"afford\" คือมีเงินพอจ่าย"
+      ],
+      "trap": "จำง่าย ๆ ว่า \"affect\" ตัว A คือ Action (กริยา) ส่วน \"effect\" ตัว E คือ End result (ผล)"
+    },
+    {
+      "id": "ev-061",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Everyone came to the dinner ______ Nid, who was working that night.",
+      "choices": [
+        "accept",
+        "exempt",
+        "expect",
+        "except"
+      ],
+      "answer": 3,
+      "steps": [
+        "Nid ทำงานอยู่ จึงไม่ได้มา ทุกคนมายกเว้น Nid",
+        "\"except\" แปลว่ายกเว้น",
+        "\"accept\" คือยอมรับ \"expect\" คือคาดหวัง ทั้งคู่เป็นกริยา",
+        "\"exempt\" แปลว่าได้รับการยกเว้นจากหน้าที่ เช่น \"exempt from tax\" ใช้แทน \"except\" ไม่ได้"
+      ],
+      "trap": "\"exempt\" ก็แปลว่ายกเว้น แต่ใช้กับการไม่ต้องทำตามกฎ"
+    },
+    {
+      "id": "ev-062",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "This small car is very ______. It uses little fuel and is cheap to repair.",
+      "choices": [
+        "economics",
+        "economy",
+        "economical",
+        "economic"
+      ],
+      "answer": 2,
+      "steps": [
+        "รถคันนี้กินน้ำมันน้อย ซ่อมถูก คือประหยัด",
+        "\"economical\" แปลว่าประหยัด คุ้มค่า",
+        "\"economic\" แปลว่าเกี่ยวกับเศรษฐกิจ เช่น \"economic growth\"",
+        "\"economics\" คือวิชาเศรษฐศาสตร์ \"economy\" คือเศรษฐกิจ เป็นคำนามทั้งคู่"
+      ],
+      "trap": "เลือก \"economic\" เพราะเป็น adjective เหมือนกัน แต่แปลว่าทางเศรษฐกิจ ไม่ใช่ประหยัด"
+    },
+    {
+      "id": "ev-063",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Questions about leave should be sent to the ______ section, which looks after all matters concerning staff.",
+      "choices": [
+        "personally",
+        "personal",
+        "personnel",
+        "personality"
+      ],
+      "answer": 2,
+      "steps": [
+        "ฝ่ายที่ดูแลเรื่องพนักงานคือฝ่ายบุคคล ใช้ \"personnel section\"",
+        "\"personal\" แปลว่าส่วนตัว เช่น \"personal information\"",
+        "\"personality\" คือบุคลิกภาพ \"personally\" คือโดยส่วนตัว"
+      ],
+      "trap": "\"personnel\" มี n สองตัว แปลว่าบุคลากร ส่วน \"personal\" แปลว่าส่วนตัว"
+    },
+    {
+      "id": "ev-064",
+      "skill": "en-vocabulary",
+      "level": 5,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "All hotel guests receive a ______ breakfast, so there is nothing extra to pay.",
+      "choices": [
+        "compatible",
+        "complimentary",
+        "complicated",
+        "complementary"
+      ],
+      "answer": 1,
+      "steps": [
+        "\"nothing extra to pay\" แปลว่าไม่ต้องจ่ายเพิ่ม อาหารเช้าจึงฟรี",
+        "\"complimentary\" ตัว \"i\" แปลว่าให้ฟรีเป็นอภินันทนาการ หรือเป็นคำชม",
+        "\"complementary\" ตัว \"e\" แปลว่าที่เสริมกันให้สมบูรณ์ เช่น \"complementary skills\"",
+        "\"complicated\" คือซับซ้อน \"compatible\" คือเข้ากันได้"
+      ],
+      "trap": "สองคำนี้ออกเสียงแทบเหมือนกัน ต่างกันที่ตัว \"i\" กับ \"e\""
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "skill": "en-grammar",
+  "title": "ไวยากรณ์: หาคำบอกใบ้ แล้วใช้กฎที่เจอบ่อย",
+  "minutes": 15,
+  "goal": "มองออกว่าข้อนั้นวัดเรื่องอะไรจากคำบอกใบ้ในประโยค แล้วใช้กฎหลักตอบได้ทั้งแบบเติมคำและแบบหาที่ผิด",
+  "sections": [
+    {
+      "heading": "เริ่มจากโครงประโยค: ประธานหนึ่ง กริยาหลักหนึ่ง",
+      "paragraphs": [
+        "ภาษาไทยวางกริยาติดกันได้ เช่น ไปซื้อกิน แต่อังกฤษหนึ่งประโยคมีกริยาหลักชุดเดียว ถ้าจะมีเพิ่มต้องมีคำเชื่อม",
+        "ให้หาประธานตัวจริงก่อน แล้วตัดส่วนขยายที่ขึ้นต้นด้วย of, in, with, who, which ทิ้ง กริยาต้องตามประธานตัวจริง"
+      ],
+      "list": [
+        "The box of old files is heavy. ประธานคือ box ไม่ใช่ files",
+        "Every, Each, Everyone ใช้กริยาเอกพจน์ เช่น Everyone is ready.",
+        "The number of ... ใช้เอกพจน์ ส่วน A number of ... ใช้พหูพจน์",
+        "Most of, Some of, All of ให้ดูคำหลัง of เช่น Some of the files are old. แต่ Some of the water is cold.",
+        "Neither A nor B และ Either A or B กริยาตามตัวที่อยู่ใกล้กริยา",
+        "The man standing there is my boss. มี is เป็นกริยาหลักแล้ว standing จึงเป็นส่วนขยาย"
+      ]
+    },
+    {
+      "heading": "เวลา: มองหาคำบอกเวลาก่อน",
+      "paragraphs": [
+        "กริยาไทยไม่เปลี่ยนรูป แต่อังกฤษเปลี่ยนตามเวลา คำบอกเวลาในประโยคมักบอกคำตอบ"
+      ],
+      "table": {
+        "head": [
+          "คำบอกใบ้",
+          "ใช้รูป",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "every day, usually",
+            "V1 (เติม s ถ้าประธานเป็น he, she, it หรือคำนามเอกพจน์)",
+            "She works here every day."
+          ],
+          [
+            "now, right now",
+            "is/am/are + V-ing",
+            "He is talking on the phone now."
+          ],
+          [
+            "yesterday, last week, ago",
+            "V2",
+            "We met two days ago."
+          ],
+          [
+            "since, for (ถึงตอนนี้)",
+            "has/have + V3",
+            "I have lived here for ten years."
+          ],
+          [
+            "เกิดก่อนอีกเรื่องในอดีต",
+            "had + V3",
+            "The shop had closed before we arrived."
+          ],
+          [
+            "By the end of next month",
+            "will have + V3",
+            "They will have finished by the end of next month."
+          ],
+          [
+            "when, as soon as, until (เรื่องอนาคต)",
+            "V1 ห้ามใส่ will",
+            "Call me when you arrive."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "ทำเอง หรือถูกทำ",
+      "paragraphs": [
+        "ถามเสมอว่า ประธานทำเองหรือถูกทำ ภาษาไทยมักไม่พูดคำว่า ถูก เช่น รายงานส่งแล้ว แต่อังกฤษต้องใช้ be + V3"
+      ],
+      "list": [
+        "The report was sent yesterday. รายงานถูกส่ง",
+        "The form must be signed. หลัง must ใช้ be + V3",
+        "The road is being repaired. กำลังถูกซ่อม",
+        "ส่วนขยายก็ใช้หลักเดียวกัน: the man standing there (ยืนเอง) กับ the letter signed by the director (ถูกเซ็น)"
+      ]
+    },
+    {
+      "heading": "ประโยค If สี่แบบที่ต้องจำเป็นคู่",
+      "paragraphs": [
+        "ดูกริยาครึ่งที่โจทย์ให้มา แล้วเลือกอีกครึ่งให้เข้าคู่ ส่วนที่มี if ปกติไม่ใส่ will หรือ would"
+      ],
+      "table": {
+        "head": [
+          "ใช้เมื่อ",
+          "ส่วน If",
+          "ส่วนหลัก"
+        ],
+        "rows": [
+          [
+            "เป็นจริงเสมอ",
+            "V1",
+            "V1: If you heat ice, it melts."
+          ],
+          [
+            "เป็นไปได้ในอนาคต",
+            "V1",
+            "will + V1: If it rains, we will stay."
+          ],
+          [
+            "สมมติเรื่องปัจจุบัน",
+            "V2",
+            "would + V1: If I had time, I would go."
+          ],
+          [
+            "สมมติเรื่องอดีต",
+            "had + V3 (หรือ Had + ประธาน + V3)",
+            "would have + V3: If I had known, I would have come."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "กริยาตามหลังกริยา และคำที่มาเป็นคู่",
+      "paragraphs": [
+        "ตรงนี้ต้องจำเป็นคู่ แปลจากไทยแล้วเดาไม่ได้"
+      ],
+      "list": [
+        "ตามด้วย to + V1: want, decide, plan, hope, agree, manage",
+        "ตามด้วย V-ing: enjoy, avoid, finish, mind, suggest",
+        "หลังบุพบทใช้ V-ing: good at writing, look forward to meeting",
+        "remember to lock แปลว่าอย่าลืมล็อก ส่วน remember locking แปลว่าจำได้ว่าล็อกไปแล้ว",
+        "must not แปลว่าห้าม ส่วน don't have to แปลว่าไม่จำเป็นต้อง",
+        "คู่กับบุพบท: responsible for, interested in, depend on, different from",
+        "เวลา: at นาฬิกา, on วัน, in เดือนกับปี ส่วน by แปลว่าภายใน และ until แปลว่าจนถึง"
+      ]
+    },
+    {
+      "heading": "ดูคำหลังช่องว่างก่อนเลือกคำเชื่อม",
+      "paragraphs": [
+        "คำแปลไทยเหมือนกัน แต่อังกฤษแยกตามสิ่งที่ตามมา ถ้าตามด้วยประธาน + กริยา เรียกว่าประโยค ถ้าไม่มีกริยา เรียกว่าคำนาม",
+        "because กับ although ตามด้วยประโยค ส่วน because of กับ despite ตามด้วยคำนาม ดูตัวอย่างในตาราง"
+      ],
+      "table": {
+        "head": [
+          "ความหมาย",
+          "ตามด้วยประโยค",
+          "ตามด้วยคำนาม"
+        ],
+        "rows": [
+          [
+            "เพราะ",
+            "because it was late",
+            "because of the rain"
+          ],
+          [
+            "แม้ว่า",
+            "although it was late",
+            "despite the rain"
+          ]
+        ]
+      },
+      "list": [
+        "พูดถึงคน: who มักตามด้วยกริยา เช่น the man who called ส่วน whose ตามด้วยคำนาม เช่น the man whose car broke down",
+        "พูดถึงสถานที่: where ตามด้วยประโยคที่ครบแล้ว เช่น the room where we met ส่วน which ตามด้วยส่วนที่ยังขาดประธานหรือกรรม เช่น the room which we used"
+      ]
+    },
+    {
+      "heading": "ชนิดของคำ คำนำหน้า และจำนวน",
+      "list": [
+        "ขยายคำนามใช้ adjective: a careful driver ส่วนขยายกริยาใช้ adverb: drive carefully",
+        "หลัง a, the, my หรือ adjective มักเป็นคำนาม: a final decision",
+        "คำนามมักลงท้าย -tion, -ment, -ness, -ity ส่วน adverb มักลงท้าย -ly",
+        "a หรือ an ดูที่เสียง: an hour, a university",
+        "นับได้ใช้ many, few ส่วนนับไม่ได้ใช้ much, little เช่น many forms, much time",
+        "เทียบสองสิ่งใช้ -er หรือ more คู่กับ than สามสิ่งขึ้นไปใช้ the -est หรือ the most",
+        "หลังบุพบทใช้ me, him, her, us, them เช่น between you and me"
+      ]
+    },
+    {
+      "heading": "ใช่ไหม และการเล่าคำถามต่อ",
+      "paragraphs": [
+        "ไทยใช้ ใช่ไหม ได้ทุกประโยค แต่อังกฤษต้องกลับขั้วและใช้กริยาช่วยตัวเดิม ส่วนคำถามที่เล่าต่อไม่เรียงแบบคำถามแล้ว"
+      ],
+      "list": [
+        "You are ready, aren't you? หน้าบอกเล่า หลังปฏิเสธ",
+        "She never smokes, does she? มี never ถือว่าปฏิเสธ หลังจึงเป็นบอกเล่า",
+        "ถามตรง: Where do you live? เล่าต่อ: He asked me where I lived.",
+        "หลัง said หรือ asked ในอดีต ปกติให้ถอยเวลาหนึ่งขั้น: has sent เป็น had sent"
+      ]
+    }
+  ],
+  "example": {
+    "question": "Which marked part is NOT correct?\nThe report [(A) about] the two projects [(B) were sent] to the director [(C) before] the meeting [(D) started].",
+    "steps": [
+      "หาประธานตัวจริง: The report ส่วน about the two projects เป็นส่วนขยาย ตัดออกก่อน",
+      "เหลือ The report were sent ซึ่งผิด เพราะ report เป็นเอกพจน์ ต้องเป็น was sent",
+      "ตรวจข้อที่เหลือ: report about ใช้ได้ before แปลว่าก่อน ใช้ได้ และ started เป็นอดีตเข้ากับ sent",
+      "ข้อนี้ลวงให้ใช้ were ตาม projects ที่อยู่ติดกัน"
+    ],
+    "answer": "(B) were sent ต้องแก้เป็น was sent"
+  },
+  "examTips": [
+    "แบบเติมคำ ให้ดูตัวเลือกก่อน ถ้าเป็นกริยาตัวเดียวกันสี่รูป ข้อนั้นวัดเวลา ประธาน หรือการถูกกระทำ",
+    "แบบหาที่ผิด ให้เช็กกริยาก่อนเสมอ แล้วค่อยดูชนิดของคำ คำเชื่อม และบุพบท",
+    "อย่าเลือกที่ผิดเพราะไม่คุ้นหู ต้องบอกได้ว่าจะแก้เป็นอะไร",
+    "วงคำบอกใบ้ไว้ เช่น since, yesterday, than, by, never",
+    "ถ้าแปลไทยแล้วถูกทั้งสองข้อ ให้ตัดสินด้วยคำที่อยู่หลังช่องว่าง"
+  ]
+}

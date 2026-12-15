@@ -1,0 +1,9 @@
+packages: ['.']
+minimumReleaseAge: 4320
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
+saveExact: true
+engineStrict: true
+allowBuilds:
+  esbuild: true
+  sharp: false

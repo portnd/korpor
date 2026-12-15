@@ -1,0 +1,296 @@
+import pg from 'pg';
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { checkPassword, deleteAccount, hashPassword, signIn, signOut, signUp, userForToken } from '../src/server/auth.ts';
+import { connect, type Db } from '../src/server/db.ts';
+import { migrate } from '../src/server/migrate.ts';
+import * as study from '../src/server/study.ts';
+import { abilityOf, newSubjectState } from '../src/engine/learner.ts';
+import { DIAGNOSTIC_TOTAL } from '../src/engine/select.ts';
+import { SKILLS } from '../src/engine/taxonomy.ts';
+
+const ADMIN = process.env.TEST_DATABASE_ADMIN_URL ?? 'postgres://korpor:korpor_local_only@127.0.0.1:54331/korpor';
+const URL_TEST = ADMIN.replace(/\/[^/]+$/, '/korpor_test');
+const NOW = new Date('2027-01-10T04:00:00Z');
+const at = (minutes: number): Date => new Date(NOW.getTime() + minutes * 60_000);
+let db: Db;
+let counter = 0;
+
+beforeAll(async () => {
+  const admin = new pg.Client({ connectionString: ADMIN });
+  await admin.connect();
+  await admin.query('DROP DATABASE IF EXISTS korpor_test WITH (FORCE)');
+  await admin.query('CREATE DATABASE korpor_test');
+  await admin.end();
+  expect(await migrate(URL_TEST)).toContain('0001_init.sql');
+  expect(await migrate(URL_TEST)).toEqual([]);
+  db = connect(URL_TEST);
+});
+afterAll(async () => { await db.destroy(); });
+
+const learner = async (profile: object | null = { education: 'bachelor', round: 'paper-2570', minutes: 45 }, diagnosed = true): Promise<string> => {
+  const r = await signUp(db, { name: 'ผู้เรียน', email: `learner${String(++counter)}@example.test`, password: 'long-enough-password' }, NOW);
+  if (!r.ok) throw new Error(r.message);
+  if (profile !== null) await study.saveProfile(db, r.userId, profile);
+  if (diagnosed) await db.updateTable('profiles').set({ diagnosed_at: NOW }).where('user_id', '=', r.userId).execute();
+  return r.userId;
+};
+const keys = async (session: string): Promise<number[]> =>
+  (await db.selectFrom('session_items').where('session_id', '=', session).orderBy('position').select('item').execute()).map((r) => r.item.answer);
+const answer = (position: number, choice: number | null, extra: object = {}) => ({ position, choice, guessed: false, seconds: 20, ...extra });
+
+describe('accounts', () => {
+  it('stores salted hashes and checks them', async () => {
+    const [a, b] = await Promise.all([hashPassword('correct horse battery'), hashPassword('correct horse battery')]);
+    expect(a).not.toBe(b);
+    expect(a).not.toContain('horse');
+    expect(await checkPassword('correct horse battery', a)).toBe(true);
+    expect(await checkPassword('wrong', a)).toBe(false);
+    expect(await checkPassword('x', 'plain')).toBe(false);
+  });
+  it('signs up, recognises the session, expires it and signs out', async () => {
+    const r = await signUp(db, { name: ' นที ', email: ' NATEE@Example.test ', password: 'long-enough-password' }, NOW);
+    if (!r.ok) throw new Error(r.message);
+    expect(await userForToken(db, r.token, NOW)).toEqual({ id: r.userId, name: 'นที' });
+    expect(await userForToken(db, r.token, new Date(r.expiresAt.getTime() + 1))).toBeNull();
+    expect(await userForToken(db, 'forged', NOW)).toBeNull();
+    expect(await userForToken(db, undefined, NOW)).toBeNull();
+    const stored = await db.selectFrom('auth_sessions').where('user_id', '=', r.userId).select('token_hash').executeTakeFirstOrThrow();
+    expect(stored.token_hash.toString('base64url')).not.toBe(r.token);
+    await signOut(db, r.token);
+    expect(await userForToken(db, r.token, NOW)).toBeNull();
+    expect(await signIn(db, { email: 'natee@example.test', password: 'long-enough-password' }, NOW)).toMatchObject({ ok: true, userId: r.userId });
+    expect(await signUp(db, { name: 'x', email: 'natee@example.test', password: 'another-password' }, NOW)).toMatchObject({ ok: false });
+  });
+  it('refuses weak input and limits repeated tries', async () => {
+    expect(await signUp(db, { name: 'x', email: 'bad', password: 'long-enough-password' }, NOW)).toMatchObject({ ok: false });
+    expect(await signUp(db, { name: 'x', email: 'a@b.test', password: '7-chars' }, NOW)).toMatchObject({ ok: false });
+    expect(await signUp(db, { name: 'x', email: 'eight@b.test', password: '8-chars!' }, NOW)).toMatchObject({ ok: true });
+    expect(await signIn(db, {}, NOW)).toMatchObject({ ok: false });
+    const tries = [];
+    for (let i = 0; i < 10; i++) tries.push(await signIn(db, { email: 'nobody@example.test', password: 'guess' }, NOW));
+    expect(tries[0]).toEqual({ ok: false, message: 'อีเมลหรือรหัสผ่านไม่ถูกต้อง' });
+    expect(tries[9]).toMatchObject({ message: expect.stringContaining('รอ 15 นาที') as unknown });
+    expect(await signIn(db, { email: 'nobody@example.test', password: 'guess' }, at(16))).toMatchObject({ message: 'อีเมลหรือรหัสผ่านไม่ถูกต้อง' });
+  });
+  it('limits tries from one network address across accounts', async () => {
+    const from = '203.0.113.7';
+    const tries = [];
+    for (let i = 0; i < 61; i++) tries.push(await signIn(db, { email: `many${String(i)}@example.test`, password: 'guess' }, at(60), from));
+    expect(tries[59]).toEqual({ ok: false, message: 'อีเมลหรือรหัสผ่านไม่ถูกต้อง' });
+    expect(tries[60]).toMatchObject({ message: expect.stringContaining('รอ 15 นาที') as unknown });
+    expect(await signUp(db, { name: 'x', email: 'many-up@example.test', password: 'long-enough-password' }, at(60), from)).toMatchObject({ ok: false });
+    expect(await signIn(db, { email: 'other@example.test', password: 'guess' }, at(60), '203.0.113.8')).toMatchObject({ message: 'อีเมลหรือรหัสผ่านไม่ถูกต้อง' });
+    expect(JSON.stringify(await db.selectFrom('auth_attempts').select('bucket').execute())).not.toContain(from);
+  }, 60_000);
+});
+
+describe('profile', () => {
+  it('rejects a round that is closed to the level', async () => {
+    const id = await learner(null, false);
+    await expect(study.saveProfile(db, id, { education: 'below-bachelor', round: 'eexam-2570-may', minutes: 30 })).rejects.toThrow(study.StudyError);
+    await expect(study.saveProfile(db, id, { education: 'bachelor', round: 'paper-2570', minutes: 5 })).rejects.toThrow();
+    await study.saveProfile(db, id, { education: 'below-bachelor', round: 'eexam-2570-mar', minutes: '30' });
+    expect(await study.getProfile(db, id)).toEqual({ education: 'below-bachelor', round: 'eexam-2570-mar', examDate: '2027-03-27', minutes: 30, diagnosed: false });
+    expect(study.daysUntil('2027-03-27', NOW)).toBe(76);
+    expect(study.daysUntil(null, NOW)).toBeNull();
+  });
+  it('needs a goal before studying', async () => {
+    const id = await learner(null, false);
+    expect(await study.getHome(db, id, NOW)).toBeNull();
+    await expect(study.startDiagnostic(db, id, NOW)).rejects.toThrow('ตั้งเป้าหมาย');
+  });
+});
+
+describe('level check', () => {
+  it('adapts, hides keys until the end, and unlocks the plan', async () => {
+    const id = await learner(undefined, false);
+    expect((await study.getHome(db, id, NOW))?.plan.map((p) => p.step.kind)).toEqual(['diagnostic']);
+    const s = await study.startDiagnostic(db, id, NOW);
+    expect(await study.startDiagnostic(db, id, NOW)).toBe(s);
+    await expect(study.finishSession(db, id, s, NOW)).rejects.toThrow('ทำให้ครบ');
+    for (let i = 0; i < DIAGNOSTIC_TOTAL; i++) {
+      const view = await study.getSession(db, id, s, NOW);
+      expect(view.items).toHaveLength(i + 1);
+      expect(JSON.stringify(view)).not.toMatch(/"answer":|"steps":/);
+      const r = await study.answerItem(db, id, s, answer(i, (await keys(s))[i] ?? 0), NOW);
+      expect(r.feedback).toBeNull();
+      expect(r.finished).toBe(i === DIAGNOSTIC_TOTAL - 1);
+    }
+    const done = await study.getSession(db, id, s, NOW);
+    expect(done.result?.skills.length).toBeGreaterThan(8);
+    expect(done.items[0]?.feedback?.correct).toBe(true);
+    const home = await study.getHome(db, id, NOW);
+    expect(home?.profile.diagnosed).toBe(true);
+    expect(home?.plan.map((p) => p.step.kind)).toContain('practice');
+    expect(home?.readiness.pass).toBeGreaterThan(0);
+    await expect(study.startDiagnostic(db, id, NOW)).rejects.toThrow('วัดระดับไปแล้ว');
+  });
+});
+
+describe('practice', () => {
+  it('gives feedback once, updates ability and stores facts for review', async () => {
+    const id = await learner();
+    const s = await study.startPractice(db, id, { skills: ['en-vocabulary'], count: 5 }, NOW);
+    const open = await study.getSession(db, id, s, NOW);
+    expect(open.items.every((i) => i.feedback === null)).toBe(true);
+    expect(JSON.stringify(open)).not.toMatch(/"answer":|"steps":/);
+    const k = await keys(s);
+    const first = await study.answerItem(db, id, s, answer(0, k[0] ?? 0), NOW);
+    expect(first.feedback).toMatchObject({ correct: true, answer: k[0] });
+    const again = await study.answerItem(db, id, s, answer(0, ((k[0] ?? 0) + 1) % 4), NOW);
+    expect(again.feedback?.correct).toBe(true);
+    expect((await study.loadLearner(db, id)).english.answered['en-vocabulary']).toBe(1);
+    for (let i = 1; i < 5; i++) await study.answerItem(db, id, s, answer(i, ((k[i] ?? 0) + 1) % 4), NOW);
+    expect((await study.getSession(db, id, s, NOW)).result?.subjects.english).toMatchObject({ correct: 1, total: 5 });
+    expect((await db.selectFrom('memory_cards').where('user_id', '=', id).selectAll().execute())).toHaveLength(5);
+
+    const later = at(60 * 24 * 2);
+    const home = await study.getHome(db, id, later);
+    expect(home?.dueNow).toBeGreaterThanOrEqual(4);
+    expect(home?.plan[0]?.step.kind).toBe('review');
+    const review = await study.startReview(db, id, 10, later);
+    const rk = await keys(review);
+    for (let i = 0; i < rk.length; i++) await study.answerItem(db, id, review, answer(i, rk[i] ?? 0), later);
+    expect((await study.getHome(db, id, later))?.plan.find((p) => p.step.kind === 'review')?.done).toBe(true);
+    await expect(study.startReview(db, await learner(), 5, NOW)).rejects.toThrow('ไม่มีข้อ');
+  });
+  it('serves new questions next time and accepts early finish', async () => {
+    const id = await learner();
+    const refs = async (s: string) => (await db.selectFrom('session_items').where('session_id', '=', s).select('ref').execute()).map((r) => r.ref);
+    const one = await study.startPractice(db, id, { skills: ['en-grammar', 'series'], count: 10 }, NOW);
+    const two = await study.startPractice(db, id, { skills: ['en-grammar', 'series'], count: 10 }, at(5));
+    const a = await refs(one), b = await refs(two);
+    expect(b.filter((r) => a.includes(r))).toEqual([]);
+    await study.answerItem(db, id, one, answer(0, 1), NOW);
+    expect((await study.getHome(db, id, at(5)))?.unfinished?.id).toBe(two);
+    await study.finishSession(db, id, one, at(1));
+    await study.finishSession(db, id, one, at(2));
+    const view = await study.getSession(db, id, one, at(2));
+    expect(view.finished).toBe(true);
+    expect(view.items).toHaveLength(1);
+  });
+  it('treats a declared guess as not knowing', async () => {
+    const id = await learner();
+    const s = await study.startPractice(db, id, { skills: ['operator'], count: 5 }, NOW);
+    await study.answerItem(db, id, s, answer(0, (await keys(s))[0] ?? 0, { guessed: true }), NOW);
+    expect(abilityOf((await study.loadLearner(db, id)).analytical, 'operator').mean).toBeLessThan(0);
+  });
+  it('rejects bad requests', async () => {
+    const id = await learner();
+    await expect(study.startPractice(db, id, { skills: ['nope'], count: 5 }, NOW)).rejects.toThrow();
+    await expect(study.startPractice(db, id, { skills: [], count: 5 }, NOW)).rejects.toThrow();
+    const s = await study.startPractice(db, id, { skills: ['series'], count: 5 }, NOW);
+    await expect(study.answerItem(db, id, s, answer(0, 9), NOW)).rejects.toThrow();
+    await expect(study.answerItem(db, id, s, answer(0, null), NOW)).rejects.toThrow();
+    await expect(study.answerItem(db, id, s, answer(99, 1), NOW)).rejects.toThrow('ไม่พบข้อนี้');
+    await expect(study.getSession(db, id, "' OR 1=1 --", NOW)).rejects.toThrow('ไม่พบ');
+  });
+});
+
+describe('mock exam', () => {
+  it('keeps the clock and answers on the server, and scores each subject', async () => {
+    const id = await learner({ education: 'master', round: 'paper-2570', minutes: 60 });
+    const s = await study.startMock(db, id, NOW);
+    const view = await study.getSession(db, id, s, at(10));
+    expect(view.items).toHaveLength(100);
+    expect(view.secondsLeft).toBe(170 * 60);
+    expect(JSON.stringify(view)).not.toMatch(/"answer":|"steps":|"trap":/);
+    const k = await keys(s);
+    await expect(study.answerItem(db, id, s, answer(0, 1), at(1))).rejects.toThrow();
+    const subject = view.items.map((i) => SKILLS[i.skill].subject);
+    const seen = { analytical: 0, english: 0, civics: 0 }, aim = { analytical: 40, english: 12, civics: 20 };
+    for (let i = 0; i < 100; i++) {
+      const sub = subject[i] ?? 'english';
+      const right = seen[sub]++ < aim[sub];
+      await study.saveMockAnswer(db, id, s, answer(i, right ? (k[i] ?? 0) : ((k[i] ?? 0) + 1) % 4, { flagged: i === 3, seconds: 60 }), at(20));
+    }
+    await study.saveMockAnswer(db, id, s, answer(0, k[0] ?? 0, { seconds: 5 }), at(30));
+    expect((await study.getHome(db, id, at(31)))?.openMock).toBe(s);
+    expect(await study.startMock(db, id, at(31))).toBe(s);
+    const back = await study.getSession(db, id, s, at(40));
+    expect(back.items[3]).toMatchObject({ flagged: true, seconds: 60 });
+    expect(back.items[0]?.seconds).toBe(60);
+    await study.finishSession(db, id, s, at(100));
+    const done = await study.getSession(db, id, s, at(100));
+    expect(done.result?.passed).toBe(false);
+    expect(done.result?.subjects).toMatchObject({ analytical: { correct: 40, need: 33, passed: true }, english: { correct: 12, need: 13, passed: false }, civics: { correct: 20, need: 15, passed: true } });
+    expect(done.items[5]?.feedback?.steps.length).toBeGreaterThan(0);
+    await expect(study.saveMockAnswer(db, id, s, answer(1, 1), at(101))).rejects.toThrow('หมดเวลา');
+    const answered = Object.values((await study.loadLearner(db, id)).civics.answered).reduce((a, b) => a + b, 0);
+    expect(answered).toBe(25);
+  });
+  it('closes itself when time is up, and a new one can start', async () => {
+    const id = await learner();
+    const s = await study.startMock(db, id, NOW);
+    await study.saveMockAnswer(db, id, s, answer(0, 1), at(5));
+    await expect(study.saveMockAnswer(db, id, s, answer(1, 1), at(181))).rejects.toThrow('หมดเวลา');
+    const view = await study.getSession(db, id, s, at(181));
+    expect(view.finished).toBe(true);
+    expect(view.result?.unanswered).toBe(99);
+    expect(await study.startMock(db, id, at(182))).not.toBe(s);
+    const other = await study.startMock(db, id, at(400));
+    expect((await study.getSession(db, id, other, at(400))).finished).toBe(false);
+  });
+});
+
+describe('privacy between learners', () => {
+  it('hides sessions from everyone else', async () => {
+    const [a, b] = [await learner(), await learner()];
+    const s = await study.startPractice(db, a, { skills: ['series'], count: 5 }, NOW);
+    const m = await study.startMock(db, a, NOW);
+    await expect(study.getSession(db, b, s, NOW)).rejects.toThrow('ไม่พบ');
+    await expect(study.answerItem(db, b, s, answer(0, 1), NOW)).rejects.toThrow('ไม่พบ');
+    await expect(study.saveMockAnswer(db, b, m, answer(0, 1), NOW)).rejects.toThrow('ไม่พบ');
+    await expect(study.finishSession(db, b, s, NOW)).rejects.toThrow('ไม่พบ');
+    await expect(study.reportItem(db, b, s, 0, { reason: 'typo' }, NOW)).rejects.toThrow('ไม่พบ');
+    expect((await study.getHome(db, b, NOW))?.recent).toEqual([]);
+  });
+});
+
+describe('lessons, reports, results', () => {
+  it('records each once', async () => {
+    const id = await learner();
+    await study.markLessonRead(db, id, 'series', NOW);
+    await study.markLessonRead(db, id, 'series', NOW);
+    expect([...(await study.lessonsRead(db, id))]).toEqual(['series']);
+    await expect(study.markLessonRead(db, id, 'nope', NOW)).rejects.toThrow();
+    const s = await study.startPractice(db, id, { skills: ['series'], count: 5 }, NOW);
+    await study.reportItem(db, id, s, 0, { reason: 'unclear', note: ' อ่านแล้วงง ' }, NOW);
+    expect(await db.selectFrom('item_reports').where('user_id', '=', id).select(['reason', 'note', 'status']).execute()).toEqual([{ reason: 'unclear', note: 'อ่านแล้วงง', status: 'open' }]);
+    await expect(study.reportItem(db, id, s, 0, { reason: 'bogus' }, NOW)).rejects.toThrow();
+    await expect(study.reportItem(db, id, s, 77, { reason: 'typo' }, NOW)).rejects.toThrow();
+  });
+  it('takes the real result only after the exam', async () => {
+    const id = await learner();
+    const result = { analytical: true, english: true, civics: false };
+    await expect(study.reportOutcome(db, id, result, NOW)).rejects.toThrow('หลังวันสอบ');
+    const after = new Date('2027-09-30T03:00:00Z');
+    await study.reportOutcome(db, id, result, after);
+    await study.reportOutcome(db, id, { ...result, civics: true }, after);
+    const rows = await db.selectFrom('exam_outcomes').where('user_id', '=', id).selectAll().execute();
+    expect(rows).toHaveLength(1);
+    expect(rows[0]).toMatchObject({ passed_civics: true, exam_round: 'paper-2570' });
+  });
+  it('upgrades a state saved before a skill existed', async () => {
+    const id = await learner();
+    const old = newSubjectState('civics');
+    const cut = { ...old, skills: old.skills.slice(0, -1), mean: old.mean.slice(0, -1).map(() => 0.5), cov: old.cov.slice(0, -1).map((r) => r.slice(0, -1)) };
+    await db.insertInto('learner_states').values({ user_id: id, subject: 'civics', state: JSON.stringify(cut) }).execute();
+    const s = (await study.loadLearner(db, id)).civics;
+    expect(s.skills).toEqual(old.skills);
+    expect(abilityOf(s, 'tort').mean).toBeCloseTo(1);
+    expect(abilityOf(s, 'ethics').mean).toBeCloseTo(0.5);
+  });
+});
+
+describe('account deletion', () => {
+  it('needs the password and removes everything', async () => {
+    const id = await learner();
+    await study.startPractice(db, id, { skills: ['series'], count: 5 }, NOW);
+    expect(await deleteAccount(db, id, 'wrong', NOW)).not.toBeNull();
+    expect(await db.selectFrom('users').where('id', '=', id).select('id').execute()).toHaveLength(1);
+    expect(await deleteAccount(db, id, 'long-enough-password', NOW)).toBeNull();
+    expect(await db.selectFrom('users').where('id', '=', id).select('id').execute()).toEqual([]);
+    for (const t of ['study_sessions', 'profiles', 'auth_sessions'] as const) expect(await db.selectFrom(t).where('user_id', '=', id).select('user_id').execute()).toEqual([]);
+  });
+});

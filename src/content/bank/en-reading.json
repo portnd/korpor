@@ -1,0 +1,891 @@
+{
+  "stimuli": [
+    {
+      "id": "er-text-01",
+      "title": "E-mail: Change of training room",
+      "text": "Subject: Computer training on Thursday\n\nDear all,\n\nThe computer training on Thursday will no longer take place in Room 204. The air conditioner in that room has broken down, and it cannot be repaired before next week. We will use the meeting room on the fifth floor instead. The time is still the same, from 9 a.m. to 12 noon.\n\nThere are no computers in the meeting room, so please bring your own laptop. If you do not have one, tell Pim in the IT section by Tuesday. She has six laptops to lend, and they will be given to the first people who ask.\n\nLunch will not be provided this time, but coffee and snacks will be served at 10.30 a.m.\n\nI am sorry for the trouble and look forward to seeing you there.\n\nBest regards,\nSomsak\nTraining Section"
+    },
+    {
+      "id": "er-text-02",
+      "title": "Notice: Water supply on Saturday",
+      "text": "NOTICE TO ALL RESIDENTS\n\nThe water in Buildings A and B will be turned off on Saturday from 9 a.m. to 4 p.m. while workers replace the old pipes under the car park. Building C will not be affected.\n\nPlease store enough water for drinking and cooking on Friday evening. Make sure that all taps are closed before you go out. If a tap is left open, your room may be flooded when the water comes back.\n\nDuring the work, no cars may be left in the main car park. You may use the field behind Building C free of charge. It will be open from 6 p.m. on Friday until noon on Sunday.\n\nThe water may look brown for a few minutes after the supply returns. This is normal. Let it run until it is clear before you use it.\n\nIf you have any questions, please call the building office.\n\nThe Building Manager"
+    },
+    {
+      "id": "er-text-03",
+      "title": "Article: Exercise on the way to work",
+      "text": "Many office workers say that they have no time to exercise. However, a small change in the journey to work can make a difference. Getting off the bus one or two stops early and walking the rest of the way adds ten or fifteen minutes of movement to the day. Taking the stairs instead of the lift also helps.\n\nThe secret is to make the change part of a routine. People who promise to go to a gym three times a week often give up after the first month, because the gym is far away and costs money. A short walk needs no fee and no equipment except a comfortable pair of shoes.\n\nStarting small is also wise. Someone who has not exercised for years should begin with five minutes and add a little more every week. After a while, the walk no longer feels like exercise. It is simply the way to work."
+    },
+    {
+      "id": "er-text-04",
+      "title": "Advertisement: Weekend English course",
+      "text": "WEEKEND ENGLISH FOR WORKING ADULTS\n\nDo you need English for your job but have no free time during the week? Our ten-week course is made for you.\n\n- Classes: every Saturday, 9 a.m. to 12 noon, starting on 6 June\n- Class size: no more than 12 students\n- Fee: 3,500 baht, including the textbook\n- Place: second floor, above the post office\n\nStudents practise speaking in every class and learn to write short e-mails. You do not need to take a test before you join, but the course is not suitable for complete beginners. You should already be able to read simple sentences and introduce yourself.\n\nRegister before 20 May and get 500 baht off the fee. Students who attend at least eight classes will receive a certificate.\n\nNot sure if this course is right for you? Come to our free trial class on Saturday, 16 May, at 10 a.m. Please call first, as places are limited."
+    },
+    {
+      "id": "er-text-05",
+      "title": "Instructions: Document copy machine",
+      "text": "HOW TO GET A COPY OF YOUR DOCUMENT\n\n1. Touch the screen and choose a language.\n2. Put your identity card into the slot on the right. Do not remove it until the last step.\n3. Choose the document you need. The screen will show the fee.\n4. Enter the number of copies. The machine can print up to five copies for each person a day. If you need more, please go to Counter 2.\n5. Pay with coins, notes or a bank app. The machine does not give change, so put in the exact amount if you pay in cash.\n6. When the green light comes on, take your copies from the tray below the screen.\n7. Remove your card. If you forget it, the machine will keep it for safety after one minute. An officer can return it to you at Counter 1.\n\nThe machine is open every day from 6 a.m. to 8 p.m. The counters are open only on weekdays, from 8.30 a.m. to 4.30 p.m."
+    },
+    {
+      "id": "er-text-06",
+      "title": "Letter: A problem with a desk",
+      "text": "Dear Sir or Madam,\n\nOn 3 March I bought a wooden desk from your shop and paid 4,200 baht, including delivery. Your staff promised that it would arrive within one week.\n\nThe desk finally came on 20 March. When I opened the box, I found that one of the legs was broken and that the screws were missing. I called your shop the same afternoon. The man who answered was polite, but he said that he could do nothing until the manager returned. Nobody has called me back since then.\n\nI do not want to return the desk, because it is the right size for my room. I would like you to send a new leg and a full set of screws by 10 April. If this is not possible, please collect the desk and give me my money back.\n\nI enclose a copy of the receipt and two photographs of the damage.\n\nYours faithfully,\nAnong S."
+    },
+    {
+      "id": "er-text-07",
+      "title": "Article: The repair day",
+      "text": "In some towns, volunteers hold a \"repair day\" at the community hall once a month. People bring broken things from home, such as fans, lamps, toys and jackets. Each visitor sits down with a volunteer who knows how to fix that kind of thing, and they do the work together. The service is free, but visitors may put some money in a box to help pay for tools.\n\nThe aim is not only to save money. When a lamp is repaired, it does not end up in a rubbish dump. The owner also learns a skill and may be able to repair the next one without help. Many older volunteers say that what they enjoy most is meeting people and passing on what they know.\n\nOf course, not everything can be saved. Some things are too badly damaged, and some parts are no longer sold. The volunteers promise only one thing: they will try."
+    },
+    {
+      "id": "er-text-08",
+      "title": "E-mail: Invitation to an interview",
+      "text": "Dear Ms Kanda,\n\nThank you for applying for the position of office assistant. We would like to invite you to an interview on Wednesday, 8 July, at 1.30 p.m. at our main office.\n\nThe interview will last about 30 minutes. Before it begins, you will take a short typing test, so please arrive by 1 p.m. Bring your identity card and your original degree certificate. You sent us copies with your application, but we have to check them against the originals.\n\nIf the date is not convenient, please reply to this e-mail by Friday, 3 July, and suggest another time in the same week. We cannot arrange interviews after 10 July, as the new assistant will start work on 20 July.\n\nIf we do not hear from you by 3 July, we will assume that you are coming.\n\nYours sincerely,\nWichai P.\nPersonnel Section"
+    },
+    {
+      "id": "er-text-09",
+      "title": "Notice: Changes at the town library",
+      "text": "CHANGES FROM 1 OCTOBER\n\nFrom 1 October the library will stay open until 8 p.m. on weekdays. Many members who work during the day told us that they could not get here before we closed at 5 p.m. Weekend hours (9 a.m. to 5 p.m.) will stay the same.\n\nMembers may now borrow six books at a time instead of four. Books can be kept for two weeks and renewed once, by phone or at the desk. However, you cannot renew a book if another member has reserved it.\n\nTo help pay for the longer hours, the fine for late books will rise from 2 to 5 baht a day for each book. Children under 12 will still pay nothing.\n\nThe reading room on the ground floor will be closed for painting from 1 to 7 October. During that week, newspapers will be kept on the second floor.\n\nPlease ask a member of staff if you need any help."
+    },
+    {
+      "id": "er-text-10",
+      "title": "Article: A meeting that works",
+      "text": "Most people have sat through a meeting that went on too long and decided nothing. The problem is rarely the people in the room. More often, nobody has made clear what the meeting is for.\n\nA good meeting begins before anyone sits down. The person who calls it should write one sentence that says what must be decided. If that is hard to do, the meeting is probably not needed. The sentence should then be sent to everyone, together with any papers they need to read.\n\nIt also helps to invite fewer people. Those who only need to know the result can read a short summary afterwards. In a small group, everyone has a chance to speak.\n\nFinally, a meeting should end with names and dates. \"We will look into it\" is not a result. \"Nok will send the price list by Monday\" is."
+    },
+    {
+      "id": "er-text-11",
+      "title": "Letter: A reply from the bus company",
+      "text": "Dear Passenger,\n\nThank you for your letter about the Number 12 bus. We are sorry that you waited for 50 minutes on Monday morning and were late for work.\n\nThat morning, two of our drivers were ill. We normally keep one spare bus and driver for such cases, but they were already being used on another route. As a result, two buses on your route did not run, and the next one was full when it reached your stop.\n\nThis is an explanation, not an excuse. From next month we will keep two spare buses instead of one. We are also testing a free message service that warns passengers about long delays. If you would like to try it, please fill in the enclosed card.\n\nWe also enclose a ticket for one day of free travel. We know that it cannot give you back your morning, but we hope that you will travel with us again.\n\nYours sincerely,\nCustomer Service Manager"
+    },
+    {
+      "id": "er-text-12",
+      "title": "Article: Rain in a jar",
+      "text": "Before tap water reached every village, many country homes kept large jars beside the house to collect rain from the roof. These jars are less common today, but some families are using them again, and for good reasons.\n\nRain costs nothing, and in the wet season there is plenty of it. It is ideal for watering plants, washing cars and cleaning floors. Using it for these jobs lowers the water bill. It also means that less water runs into the street during a storm, so drains are less likely to overflow.\n\nThere are a few points to remember. A jar without a lid quickly becomes a home for mosquitoes. The first rain after a dry period washes dust and leaves off the roof, so it should be allowed to run away. And although the water may look clean, it should not be drunk unless it has been properly treated."
+    },
+    {
+      "id": "er-text-13",
+      "title": "Advertisement: Room for rent",
+      "text": "ROOM FOR RENT NEAR THE HOSPITAL\n\nA clean, quiet room on the third floor of a small apartment building. The hospital is five minutes away on foot, and the morning market is just across the street.\n\nThe room comes with a bed, a desk and a fridge. It also has a private bathroom and a balcony. There is no lift. Tenants may use the shared kitchen on the ground floor until 9 p.m.\n\nRent is 4,500 baht a month. Water and internet are included, but electricity is charged separately. New tenants pay two months' rent as a deposit, which is returned when they leave if nothing is damaged. The shortest contract is six months.\n\nPets are not allowed. Motorcycles can be parked free behind the building, but there is no space for cars.\n\nThe room is available from 1 August. To see it, call the owner after 5 p.m. on weekdays or at any time at the weekend."
+    }
+  ],
+  "items": [
+    {
+      "id": "er-001",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "er-text-01",
+      "stem": "What is the main purpose of this e-mail?",
+      "choices": [
+        "To ask staff to buy laptops",
+        "To tell staff about a change of room",
+        "To cancel the computer training",
+        "To announce a new training time"
+      ],
+      "answer": 1,
+      "steps": [
+        "หาจุดประสงค์จากย่อหน้าแรก \"will no longer take place in Room 204\" และ \"We will use the meeting room ... instead\"",
+        "เรื่องหลักจึงเป็นการแจ้งเปลี่ยนห้อง",
+        "การอบรมยังมีอยู่ จึงไม่ใช่การยกเลิก และ \"The time is still the same\" บอกว่าเวลาไม่เปลี่ยน"
+      ],
+      "trap": "อ่านแค่ \"will no longer take place\" แล้วคิดว่ายกเลิกอบรม ต้องอ่านต่อให้จบว่าเปลี่ยนแค่ห้อง"
+    },
+    {
+      "id": "er-002",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.detail",
+      "stimulusId": "er-text-01",
+      "stem": "What should staff who do not have a laptop do?",
+      "choices": [
+        "Contact Pim by Tuesday",
+        "Ask Somsak to lend them one",
+        "Use a computer in the meeting room",
+        "Wait until next week"
+      ],
+      "answer": 0,
+      "steps": [
+        "ค้นหาคำว่า \"laptop\" จะเจอ \"If you do not have one, tell Pim in the IT section by Tuesday\"",
+        "\"tell Pim\" ในเนื้อเรื่องเท่ากับ \"Contact Pim\" ในตัวเลือก",
+        "ห้องประชุมไม่มีคอมพิวเตอร์ (\"There are no computers in the meeting room\") และคนที่ให้ยืมคือ Pim ไม่ใช่ Somsak"
+      ],
+      "trap": "จำชื่อคนสลับกัน Somsak เป็นคนเขียนอีเมล ส่วน Pim เป็นคนให้ยืมเครื่อง"
+    },
+    {
+      "id": "er-003",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stimulusId": "er-text-01",
+      "stem": "In the second paragraph, the word \"they\" refers to ______.",
+      "choices": [
+        "the computers in Room 204",
+        "the six laptops",
+        "the staff in the IT section",
+        "the first people who ask"
+      ],
+      "answer": 1,
+      "steps": [
+        "ดูประโยคเต็ม \"She has six laptops to lend, and they will be given to the first people who ask.\"",
+        "สิ่งที่ถูกให้ไปคือของที่พูดถึงก่อนหน้า คือ \"six laptops\"",
+        "\"the first people who ask\" เป็นคนรับ ไม่ใช่ของที่ถูกให้"
+      ],
+      "trap": "เห็น \"they\" แล้วคิดว่าต้องเป็นคน ทั้งที่ \"they\" ใช้แทนสิ่งของหลายชิ้นได้"
+    },
+    {
+      "id": "er-004",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.detail",
+      "stimulusId": "er-text-02",
+      "stem": "Why will the water be turned off on Saturday?",
+      "choices": [
+        "A tap was left open.",
+        "The water has turned brown.",
+        "Old pipes are being replaced.",
+        "The car park has been flooded."
+      ],
+      "answer": 2,
+      "steps": [
+        "ค้นหา \"turned off\" ในย่อหน้าแรก จะเจอ \"while workers replace the old pipes\"",
+        "สาเหตุจึงเป็นการเปลี่ยนท่อเก่า",
+        "น้ำสีน้ำตาลเป็นสิ่งที่อาจเกิดหลังน้ำกลับมา ส่วนน้ำท่วมห้องอาจเกิดถ้าลืมปิดก๊อก ทั้งสองอย่างไม่ใช่สาเหตุ"
+      ],
+      "trap": "ตัวเลือกผิดทุกข้อมีคำที่อยู่ในประกาศ อย่าเลือกแค่เพราะเห็นคำคุ้นตา"
+    },
+    {
+      "id": "er-005",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.not-true",
+      "stimulusId": "er-text-02",
+      "stem": "According to the notice, which statement is NOT true?",
+      "choices": [
+        "The work should be finished by the evening.",
+        "The water may be brown for a short time.",
+        "Building C will have no water on Saturday.",
+        "Drivers may park in the field without paying."
+      ],
+      "answer": 2,
+      "steps": [
+        "ตรวจทีละข้อกับประกาศ",
+        "\"Building C will not be affected\" แปลว่าอาคาร C ไม่ได้รับผลกระทบ คือมีน้ำใช้ตามปกติ ข้อนี้จึงไม่จริง",
+        "จอดในสนามได้ \"free of charge\" คือไม่เสียเงิน งานเสร็จ 4 p.m. คือก่อนค่ำ และน้ำอาจเป็นสีน้ำตาลแค่ \"for a few minutes\" สามข้อนี้จริง"
+      ],
+      "trap": "ลืมคำว่า NOT แล้วเลือกข้อแรกที่เจอว่าถูก"
+    },
+    {
+      "id": "er-006",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stimulusId": "er-text-02",
+      "stem": "Ploy lives in Building A. On Saturday morning she leaves a tap open and goes out until the evening. What might happen?",
+      "choices": [
+        "She may lose her parking space.",
+        "She may have to pay for the pipes.",
+        "She may have no water until Sunday.",
+        "She may come home to a wet floor."
+      ],
+      "answer": 3,
+      "steps": [
+        "ประกาศเตือนว่า \"If a tap is left open, your room may be flooded when the water comes back.\"",
+        "น้ำกลับมาตอน 4 p.m. แต่ Ploy กลับบ้านตอนเย็น น้ำจึงอาจท่วมพื้นห้องแล้ว",
+        "ประกาศไม่ได้พูดถึงการจ่ายค่าท่อ และน้ำกลับมาวันเสาร์ ไม่ใช่วันอาทิตย์"
+      ],
+      "trap": "สับสนเวลาของน้ำ (ถึง 4 p.m. วันเสาร์) กับเวลาเปิดสนามจอดรถ (ถึงเที่ยงวันอาทิตย์)"
+    },
+    {
+      "id": "er-007",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "er-text-03",
+      "stem": "What is the main idea of this article?",
+      "choices": [
+        "Exercise can easily become part of the trip to work.",
+        "Going to a gym is the best way to keep fit.",
+        "Taking the bus is bad for people's health.",
+        "Office workers should live closer to their offices."
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูประโยคที่สอง \"a small change in the journey to work can make a difference\" แล้วดูประโยคจบ \"It is simply the way to work.\"",
+        "ทั้งต้นเรื่องและท้ายเรื่องพูดเรื่องเดียวกัน คือออกกำลังระหว่างเดินทางไปทำงานได้",
+        "เรื่องยิมถูกยกมาเทียบว่าคนมักเลิกไป ไม่ได้บอกว่าดีที่สุด และไม่มีตรงไหนบอกว่ารถเมล์ไม่ดีต่อสุขภาพ"
+      ],
+      "trap": "เอารายละเอียดเล็ก ๆ เช่น ยิมหรือรถเมล์ มาเป็นใจความสำคัญ"
+    },
+    {
+      "id": "er-008",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "er-text-03",
+      "stem": "The word \"routine\" in the second paragraph is closest in meaning to ______.",
+      "choices": [
+        "a regular habit",
+        "a long holiday",
+        "a medical test",
+        "a serious problem"
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูบริบท \"make the change part of a routine\" แล้วเทียบกับท้ายเรื่อง \"the walk no longer feels like exercise. It is simply the way to work.\"",
+        "คือทำซ้ำจนเป็นเรื่องปกติ \"routine\" จึงแปลว่ากิจวัตร ตรงกับ \"a regular habit\"",
+        "ตัวเลือกอื่นแปลว่าปัญหาร้ายแรง การตรวจทางการแพทย์ และวันหยุดยาว ใส่แทนแล้วไม่เข้ากับเรื่อง"
+      ],
+      "trap": "เห็นว่าเรื่องเกี่ยวกับสุขภาพแล้วเดาเป็น \"a medical test\" ให้ลองใส่คำแทนในประโยคก่อนตอบ"
+    },
+    {
+      "id": "er-009",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.inference",
+      "stimulusId": "er-text-03",
+      "stem": "With which statement would the writer most likely agree?",
+      "choices": [
+        "Beginners should walk as far as they can on the first day.",
+        "An easy plan is more likely to last than a hard one.",
+        "Paying for a gym helps people keep their promise.",
+        "People should wait until they have more free time."
+      ],
+      "answer": 1,
+      "steps": [
+        "ผู้เขียนบอกว่าคนที่ตั้งใจไปยิมสามครั้งต่อสัปดาห์ \"often give up\" แต่แนะนำว่า \"Starting small is also wise\"",
+        "สรุปได้ว่าแผนที่ทำง่ายจะทำได้นานกว่า",
+        "มือใหม่ควรเริ่มแค่ห้านาที ไม่ใช่เดินให้ไกลที่สุด และผู้เขียนบอกว่ายิม \"costs money\" ซึ่งเป็นเหตุให้คนเลิก ไม่ใช่ช่วยให้ทำต่อ"
+      ],
+      "trap": "เลือกจากความเชื่อของตัวเองเรื่องการออกกำลัง แทนที่จะดูว่าผู้เขียนคิดอย่างไร"
+    },
+    {
+      "id": "er-010",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.detail",
+      "stimulusId": "er-text-04",
+      "stem": "How much will a student who registers on 10 May pay?",
+      "choices": [
+        "500 baht",
+        "3,000 baht",
+        "3,500 baht",
+        "4,000 baht"
+      ],
+      "answer": 1,
+      "steps": [
+        "ค่าเรียนเต็มคือ \"3,500 baht\"",
+        "\"Register before 20 May and get 500 baht off\" แปลว่าสมัครก่อน 20 พ.ค. ลด 500 บาท",
+        "วันที่ 10 พ.ค. ยังทัน จึงจ่าย 3,500 - 500 = 3,000 บาท"
+      ],
+      "trap": "\"500 baht off\" แปลว่าลด 500 บาท ไม่ใช่ลดเหลือ 500 บาท"
+    },
+    {
+      "id": "er-011",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.not-true",
+      "stimulusId": "er-text-04",
+      "stem": "Which statement about the course is NOT true?",
+      "choices": [
+        "The textbook is included in the fee.",
+        "The course lasts for ten weeks.",
+        "There are twelve students or fewer in a class.",
+        "New students must pass a test first."
+      ],
+      "answer": 3,
+      "steps": [
+        "ตรวจทีละข้อ ประกาศบอกว่า \"You do not need to take a test before you join\" คือไม่ต้องสอบก่อนเรียน ข้อที่บอกว่าต้องสอบผ่านจึงไม่จริง",
+        "\"including the textbook\" คือรวมหนังสือแล้ว \"no more than 12 students\" คือไม่เกิน 12 คน และ \"ten-week course\" คือเรียนสิบสัปดาห์ สามข้อนี้จริง"
+      ],
+      "trap": "เห็นคำว่า \"test\" ในประกาศแล้วคิดว่าต้องสอบ ทั้งที่ข้างหน้ามี \"do not need to\""
+    },
+    {
+      "id": "er-012",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stimulusId": "er-text-04",
+      "stem": "Who would this course suit best?",
+      "choices": [
+        "A student who wants to study on weekday evenings",
+        "A shop assistant who works every Saturday morning",
+        "An office worker who has never studied any English",
+        "A clerk with basic English who is free on Saturdays"
+      ],
+      "answer": 3,
+      "steps": [
+        "ต้องผ่านสองเงื่อนไข คือว่างเช้าวันเสาร์ และไม่ใช่ผู้เริ่มจากศูนย์ (\"not suitable for complete beginners\")",
+        "เสมียนที่มีพื้นฐานและว่างวันเสาร์ผ่านทั้งสองข้อ",
+        "คนที่ไม่เคยเรียนเลยติดเงื่อนไขพื้นฐาน ส่วนอีกสองคนติดเรื่องวันเวลา"
+      ],
+      "trap": "ดูแค่เงื่อนไขเดียว คำถามแบบนี้ต้องตรวจให้ครบทุกเงื่อนไข"
+    },
+    {
+      "id": "er-013",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.detail",
+      "stimulusId": "er-text-05",
+      "stem": "What should a person who needs eight copies today do?",
+      "choices": [
+        "Go to Counter 1",
+        "Pay with a bank app",
+        "Go to Counter 2",
+        "Use the machine twice"
+      ],
+      "answer": 2,
+      "steps": [
+        "ข้อ 4 บอกว่าเครื่องพิมพ์ได้ \"up to five copies for each person a day\" คือคนละไม่เกินห้าชุดต่อวัน",
+        "แปดชุดเกินห้า จึงทำตามประโยคถัดไป \"If you need more, please go to Counter 2.\"",
+        "ใช้เครื่องสองรอบไม่ได้ เพราะจำกัดต่อคนต่อวัน ส่วน Counter 1 คือที่รับบัตรที่ลืมไว้"
+      ],
+      "trap": "สลับ Counter 1 กับ Counter 2 ให้กลับไปดูตัวเลขในเนื้อเรื่องทุกครั้ง"
+    },
+    {
+      "id": "er-014",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "er-text-05",
+      "stem": "In step 5, \"the exact amount\" means ______.",
+      "choices": [
+        "a little more than the fee",
+        "no more and no less than the fee",
+        "the fee for five copies",
+        "the fee in coins only"
+      ],
+      "answer": 1,
+      "steps": [
+        "บริบทคือ \"The machine does not give change\" เครื่องไม่ทอนเงิน",
+        "จึงต้องใส่เงินให้พอดี \"exact\" แปลว่าพอดีเป๊ะ ไม่ขาดไม่เกิน",
+        "ถ้าใส่เกินจะไม่ได้เงินทอน และข้อ 5 ให้ใช้ธนบัตรได้ด้วย จึงไม่ใช่เหรียญอย่างเดียว"
+      ],
+      "trap": "แปล \"change\" ในข้อ 5 ว่าเปลี่ยนแปลง ทั้งที่ตรงนี้แปลว่าเงินทอน"
+    },
+    {
+      "id": "er-015",
+      "skill": "en-reading",
+      "level": 5,
+      "pattern": "en-reading.inference",
+      "stimulusId": "er-text-05",
+      "stem": "On Sunday morning, a man leaves his card in the machine and returns ten minutes later. What is most likely true?",
+      "choices": [
+        "He cannot get his card back that day.",
+        "His card will still be in the slot.",
+        "He can collect his card at Counter 1 that afternoon.",
+        "He will have to pay for a new card."
+      ],
+      "answer": 0,
+      "steps": [
+        "ผ่านไปสิบนาที เกินหนึ่งนาทีแล้ว เครื่องจึงเก็บบัตรไว้ (\"the machine will keep it for safety after one minute\")",
+        "ต้องรับคืนที่ Counter 1 แต่เคาน์เตอร์เปิด \"only on weekdays\" คือวันจันทร์ถึงศุกร์",
+        "วันนี้เป็นวันอาทิตย์ จึงรับบัตรในวันนั้นไม่ได้ และไม่มีตรงไหนบอกว่าต้องทำบัตรใหม่"
+      ],
+      "trap": "เจอ \"Counter 1\" แล้วตอบทันที โดยไม่อ่านย่อหน้าสุดท้ายเรื่องวันเปิดเคาน์เตอร์"
+    },
+    {
+      "id": "er-016",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "er-text-06",
+      "stem": "Why did Anong write this letter?",
+      "choices": [
+        "To ask for a faster delivery service",
+        "To complain about a rude member of staff",
+        "To order a desk of a different size",
+        "To ask for the parts she needs"
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูประโยคที่บอกความต้องการ \"I would like you to send a new leg and a full set of screws\"",
+        "\"a new leg\" กับ \"screws\" คือชิ้นส่วน ตรงกับ \"the parts she needs\"",
+        "โต๊ะขนาดพอดีห้องแล้ว จึงไม่ได้สั่งขนาดใหม่ และคนรับสาย \"was polite\" คือสุภาพ ไม่ได้หยาบคาย"
+      ],
+      "trap": "เห็นว่าเป็นจดหมายร้องเรียนแล้วเดาว่าพนักงานหยาบคาย ในจดหมายบอกตรงข้าม"
+    },
+    {
+      "id": "er-017",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stimulusId": "er-text-06",
+      "stem": "In \"If this is not possible\", the word \"this\" refers to ______.",
+      "choices": [
+        "collecting the desk from her home",
+        "calling the manager of the shop",
+        "giving her money back",
+        "sending the parts by 10 April"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"this\" มักแทนเรื่องที่เพิ่งพูดไปในประโยคก่อนหน้า",
+        "ประโยคก่อนหน้าคือ \"I would like you to send a new leg and a full set of screws by 10 April.\"",
+        "การมารับโต๊ะและการคืนเงินอยู่หลัง \"this\" เป็นสิ่งที่ขอให้ทำถ้าส่งชิ้นส่วนไม่ได้"
+      ],
+      "trap": "มองหาคำตอบข้างหลัง \"this\" ทั้งที่ควรมองย้อนขึ้นไปข้างหน้า"
+    },
+    {
+      "id": "er-018",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.not-true",
+      "stimulusId": "er-text-06",
+      "stem": "According to the letter, which statement is NOT true?",
+      "choices": [
+        "The price included delivery.",
+        "The desk arrived on time.",
+        "Some parts of the desk were missing.",
+        "Anong sent pictures with the letter."
+      ],
+      "answer": 1,
+      "steps": [
+        "ซื้อวันที่ 3 มีนาคม ร้านสัญญาว่าจะส่ง \"within one week\" คือไม่เกินราว 10 มีนาคม",
+        "แต่โต๊ะมา \"on 20 March\" จึงมาช้า ข้อที่บอกว่ามาตรงเวลาจึงไม่จริง",
+        "ราคา \"including delivery\" รวมค่าส่ง \"the screws were missing\" คือของขาด และ \"I enclose ... two photographs\" คือแนบรูปมาด้วย สามข้อนี้จริง"
+      ],
+      "trap": "คำว่า \"finally\" บอกใบ้อยู่แล้วว่ารอนานกว่าที่ควร"
+    },
+    {
+      "id": "er-019",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "er-text-07",
+      "stem": "What is the best title for this article?",
+      "choices": [
+        "How to Repair a Broken Lamp",
+        "Where to Buy Parts for Old Fans",
+        "Why Modern Things Break So Easily",
+        "Repair Together, Learn and Waste Less"
+      ],
+      "answer": 3,
+      "steps": [
+        "ชื่อเรื่องที่ดีต้องคลุมทั้งเรื่อง ไม่ใช่แค่ประโยคเดียว",
+        "เรื่องนี้มีสามประเด็น คือซ่อมด้วยกัน (\"they do the work together\") ได้ทักษะ (\"learns a skill\") และของไม่กลายเป็นขยะ",
+        "โคมไฟกับพัดลมเป็นแค่ตัวอย่าง และเรื่องไม่ได้สอนวิธีซ่อมหรือบอกที่ซื้ออะไหล่"
+      ],
+      "trap": "เลือกชื่อที่มีคำซ้ำกับเนื้อเรื่อง แต่แคบเกินไป"
+    },
+    {
+      "id": "er-020",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.reference",
+      "stimulusId": "er-text-07",
+      "stem": "In the second paragraph, the phrase \"the next one\" refers to ______.",
+      "choices": [
+        "the next repair day",
+        "another visitor",
+        "another rubbish dump",
+        "another broken lamp"
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูสองประโยคติดกัน \"When a lamp is repaired, ...\" แล้วต่อด้วย \"may be able to repair the next one without help\"",
+        "\"one\" แทนคำนามที่พูดไปแล้ว และต้องเป็นสิ่งที่ซ่อมได้ จึงเป็นโคมไฟ",
+        "คน วันจัดงาน และที่ทิ้งขยะ ซ่อมแบบนี้ไม่ได้"
+      ],
+      "trap": "เห็น \"next\" แล้วนึกถึงงานครั้งหน้า ให้ดูกริยา \"repair\" ที่อยู่ข้างหน้าด้วย"
+    },
+    {
+      "id": "er-021",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "er-text-07",
+      "stem": "The phrase \"passing on\" in the second paragraph is closest in meaning to ______.",
+      "choices": [
+        "keeping secret",
+        "teaching to others",
+        "writing down",
+        "trying to forget"
+      ],
+      "answer": 1,
+      "steps": [
+        "สิ่งที่ตามมาคือ \"what they know\" คือความรู้ของอาสาสมัคร",
+        "อาสาสมัครนั่งซ่อมกับผู้มา และผู้มาได้ทักษะกลับไป \"passing on\" จึงแปลว่าถ่ายทอดให้คนอื่น",
+        "\"keeping secret\" คือเก็บเป็นความลับ ตรงข้ามกันเลย ส่วนการจดบันทึกไม่มีในเรื่อง"
+      ],
+      "trap": "แปลทีละคำว่า \"ผ่าน\" กับ \"บน\" แล้วไม่ได้ความหมาย phrasal verb ต้องดูทั้งก้อน"
+    },
+    {
+      "id": "er-022",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.detail",
+      "stimulusId": "er-text-08",
+      "stem": "By what time should Kanda arrive at the office?",
+      "choices": [
+        "12.30 p.m.",
+        "1 p.m.",
+        "1.30 p.m.",
+        "2 p.m."
+      ],
+      "answer": 1,
+      "steps": [
+        "โจทย์ถามเวลาที่ต้องไปถึง ให้ค้นหา \"arrive\"",
+        "เจอ \"please arrive by 1 p.m.\" เพราะมีสอบพิมพ์ก่อน",
+        "1.30 p.m. คือเวลาเริ่มสัมภาษณ์ ส่วน 2 p.m. คือเวลาที่สัมภาษณ์น่าจะเสร็จ"
+      ],
+      "trap": "ตอบเวลาแรกที่เจอในอีเมล คือ 1.30 p.m. โดยไม่ดูว่าเป็นเวลาของอะไร"
+    },
+    {
+      "id": "er-023",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.inference",
+      "stimulusId": "er-text-08",
+      "stem": "Kanda is free on 8 July and wants to go to the interview. Which statement is true?",
+      "choices": [
+        "She must take a typing test online.",
+        "She must suggest another time by 3 July.",
+        "She does not have to reply to the e-mail.",
+        "She must send copies of her documents again."
+      ],
+      "answer": 2,
+      "steps": [
+        "อีเมลให้ตอบกลับเฉพาะเมื่อวันไม่สะดวก (\"If the date is not convenient, please reply\")",
+        "และบอกว่าถ้าไม่ได้ข่าว \"we will assume that you are coming\" คือถือว่าจะมา ถ้าสะดวกจึงไม่ต้องตอบก็ได้",
+        "สำเนาเอกสารส่งไปแล้ว ส่วนการสอบพิมพ์ทำที่สำนักงานก่อนสัมภาษณ์ในวันนั้น"
+      ],
+      "trap": "เห็น \"please reply\" แล้วคิดว่าทุกคนต้องตอบ ให้ดูเงื่อนไข \"If\" ที่อยู่ข้างหน้า"
+    },
+    {
+      "id": "er-024",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "er-text-08",
+      "stem": "In the last paragraph, the word \"assume\" is closest in meaning to ______.",
+      "choices": [
+        "check",
+        "doubt",
+        "suppose",
+        "regret"
+      ],
+      "answer": 2,
+      "steps": [
+        "ประโยคคือ \"If we do not hear from you by 3 July, we will assume that you are coming.\"",
+        "ไม่มีข่าวก็คิดไว้ก่อนว่าจะมา \"assume\" จึงแปลว่าถือว่า สันนิษฐานว่า ตรงกับ \"suppose\"",
+        "\"doubt\" แปลว่าสงสัยว่าไม่จริง ตรงข้ามกัน \"check\" คือตรวจสอบ \"regret\" คือเสียใจ"
+      ],
+      "trap": "คิดว่าสำนักงานจะตรวจสอบอีกครั้ง แต่ในอีเมลไม่ได้บอกว่าจะติดต่อกลับ"
+    },
+    {
+      "id": "er-025",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "er-text-09",
+      "stem": "What is this notice mainly about?",
+      "choices": [
+        "A plan to build a new reading room",
+        "A job for people who can paint",
+        "New books that members can borrow",
+        "New hours and rules at the library"
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูหัวประกาศ \"CHANGES FROM 1 OCTOBER\" คือเรื่องที่จะเปลี่ยน",
+        "ย่อหน้าแรกพูดเรื่องเวลาเปิด ย่อหน้าต่อมาพูดเรื่องจำนวนหนังสือและค่าปรับ รวมแล้วคือเวลาและกฎใหม่",
+        "ห้องอ่านหนังสือแค่ปิดทาสี ไม่ได้สร้างใหม่ และไม่มีการรับสมัครงาน"
+      ],
+      "trap": "เอาเรื่องทาสีห้องซึ่งอยู่แค่ย่อหน้าเดียวมาเป็นเรื่องหลัก"
+    },
+    {
+      "id": "er-026",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.not-true",
+      "stimulusId": "er-text-09",
+      "stem": "According to the notice, which statement is NOT true?",
+      "choices": [
+        "Weekend opening hours will not change.",
+        "Adults will pay higher fines for late books.",
+        "Any borrowed book can be renewed.",
+        "Newspapers can be read on 3 October."
+      ],
+      "answer": 2,
+      "steps": [
+        "คำว่า \"Any\" แปลว่าเล่มไหนก็ได้ แต่ประกาศบอกว่า \"you cannot renew a book if another member has reserved it\" จึงต่ออายุไม่ได้ทุกเล่ม ข้อนี้ไม่จริง",
+        "ค่าปรับขึ้นจาก 2 เป็น 5 บาท และยกเว้นแค่เด็ก เวลาเปิดวันหยุด \"will stay the same\"",
+        "วันที่ 3 ต.ค. ห้องอ่านปิด แต่หนังสือพิมพ์ย้ายไปชั้นสอง จึงยังอ่านได้ สามข้อนี้จริง"
+      ],
+      "trap": "มองข้ามคำที่ครอบคลุมทั้งหมด เช่น \"any\" \"all\" \"always\" ซึ่งผิดได้ถ้ามีข้อยกเว้นแม้ข้อเดียว"
+    },
+    {
+      "id": "er-027",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stimulusId": "er-text-09",
+      "stem": "In the fourth paragraph, \"that week\" means the week when ______.",
+      "choices": [
+        "the reading room is being painted",
+        "members can borrow only four books",
+        "the library is closed to everyone",
+        "the weekend hours are longer"
+      ],
+      "answer": 0,
+      "steps": [
+        "\"that\" ชี้กลับไปที่ช่วงเวลาที่เพิ่งพูดถึง คือ \"from 1 to 7 October\"",
+        "ประโยคเดียวกันบอกว่าห้องอ่านหนังสือ \"will be closed for painting\" ในช่วงนั้น",
+        "ปิดแค่ห้องเดียว ไม่ได้ปิดทั้งห้องสมุด"
+      ],
+      "trap": "อ่าน \"closed\" แล้วคิดว่าปิดทั้งห้องสมุด ให้ดูว่าประธานคือ \"The reading room\""
+    },
+    {
+      "id": "er-028",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "er-text-10",
+      "stem": "What is the main idea of this article?",
+      "choices": [
+        "Written summaries should take the place of meetings.",
+        "Meetings work better when their purpose is clear.",
+        "A meeting should include everyone in the office.",
+        "Most meetings fail because staff do not listen."
+      ],
+      "answer": 1,
+      "steps": [
+        "ย่อหน้าแรกบอกปัญหา \"nobody has made clear what the meeting is for\" คือไม่มีใครบอกให้ชัดว่าประชุมเพื่ออะไร",
+        "ย่อหน้าต่อมาเสนอวิธีแก้ คือเขียนเป้าหมาย เชิญเท่าที่จำเป็น และจบด้วยงานที่ชัดเจน ใจความสำคัญจึงอยู่ที่ความชัดเจนของเป้าหมาย",
+        "ผู้เขียนบอกว่าปัญหา \"is rarely the people\" และแนะนำให้เชิญคนน้อยลง ส่วนสรุปใช้แทนได้เฉพาะคนที่แค่อยากรู้ผล"
+      ],
+      "trap": "เอาคำแนะนำเรื่องสรุปซึ่งใช้กับคนบางกลุ่ม มาขยายเป็นใจความของทั้งเรื่อง"
+    },
+    {
+      "id": "er-029",
+      "skill": "en-reading",
+      "level": 5,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "er-text-10",
+      "stem": "Why does the writer include the sentence \"Nok will send the price list by Monday\"?",
+      "choices": [
+        "To show that Nok works too slowly",
+        "To explain how to write a summary",
+        "To remind readers of a deadline",
+        "To give an example of a clear result"
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูประโยคก่อนหน้า \"a meeting should end with names and dates\"",
+        "ผู้เขียนเทียบสองประโยค ประโยคแรก \"is not a result\" ประโยคหลัง \"is\" คือเป็นผลลัพธ์ที่ใช้ได้",
+        "ประโยคนี้มีทั้งชื่อคน (Nok) และวัน (Monday) จึงเป็นตัวอย่างของผลการประชุมที่ชัดเจน",
+        "Nok เป็นชื่อสมมติในตัวอย่าง ไม่ได้เตือนหรือตำหนิใครจริง ๆ"
+      ],
+      "trap": "อ่านประโยคตัวอย่างแล้วตีความตามตัวอักษร โดยไม่ดูว่าผู้เขียนยกมาทำไม"
+    },
+    {
+      "id": "er-030",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.reference",
+      "stimulusId": "er-text-10",
+      "stem": "In the second paragraph, the word \"that\" in \"If that is hard to do\" refers to ______.",
+      "choices": [
+        "inviting fewer people",
+        "stating what must be decided",
+        "sitting down before the meeting",
+        "reading the papers in time"
+      ],
+      "answer": 1,
+      "steps": [
+        "\"that\" แทนสิ่งที่เพิ่งพูดในประโยคก่อนหน้า",
+        "ประโยคก่อนหน้าคือ \"write one sentence that says what must be decided\" คือเขียนให้ได้ว่าต้องตัดสินใจเรื่องอะไร",
+        "การอ่านเอกสารและการเชิญคนน้อยลงพูดถึงทีหลัง จึงไม่ใช่สิ่งที่ \"that\" ชี้ถึง"
+      ],
+      "trap": "เลือกเรื่องที่อยู่หลัง \"that\" ให้มองย้อนขึ้นไปหนึ่งประโยคก่อนเสมอ"
+    },
+    {
+      "id": "er-031",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "er-text-11",
+      "stem": "What is the main purpose of this letter?",
+      "choices": [
+        "To thank a passenger for her good work",
+        "To ask drivers to work on another route",
+        "To apologise for a delay and explain it",
+        "To announce a higher bus fare"
+      ],
+      "answer": 2,
+      "steps": [
+        "ย่อหน้าแรกมี \"We are sorry that you waited for 50 minutes\" คือขอโทษ",
+        "ย่อหน้าที่สองบอกว่าทำไมรถไม่มา และย่อหน้าที่สามเรียกเองว่า \"an explanation\"",
+        "จดหมายขึ้นต้นด้วย \"Thank you for your letter\" แต่เป็นคำขึ้นต้นตามมารยาท ไม่ได้ขอบคุณเรื่องงาน"
+      ],
+      "trap": "ตอบจากประโยคแรก \"Thank you\" อย่างเดียว ให้อ่านประโยคที่สองด้วย"
+    },
+    {
+      "id": "er-032",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "er-text-11",
+      "stem": "The word \"spare\" in the second paragraph is closest in meaning to ______.",
+      "choices": [
+        "extra",
+        "broken",
+        "crowded",
+        "modern"
+      ],
+      "answer": 0,
+      "steps": [
+        "บริบทคือ \"keep one spare bus and driver for such cases\" เก็บไว้ใช้เวลามีคนป่วย",
+        "\"spare\" แปลว่าสำรอง ตรงกับ \"extra\" (ที่มีเกินไว้)",
+        "ถ้าเป็น \"broken\" (เสีย) จะเอาไปวิ่งแทนไม่ได้ ส่วน \"modern\" คือทันสมัย และ \"crowded\" คือแน่น"
+      ],
+      "trap": "เห็นว่าเรื่องเป็นปัญหารถเมล์แล้วเดาว่า \"spare\" แปลว่าเสีย"
+    },
+    {
+      "id": "er-033",
+      "skill": "en-reading",
+      "level": 5,
+      "pattern": "en-reading.inference",
+      "stimulusId": "er-text-11",
+      "stem": "What does the writer mean by \"it cannot give you back your morning\"?",
+      "choices": [
+        "The company does not believe the passenger was late.",
+        "The passenger should return the ticket if it is not used.",
+        "The free ticket does not fully make up for the delay.",
+        "The free ticket cannot be used in the morning."
+      ],
+      "answer": 2,
+      "steps": [
+        "\"it\" หมายถึงตั๋วเดินทางฟรีที่พูดถึงในประโยคก่อนหน้า",
+        "\"give you back your morning\" คือคืนเวลาเช้าที่เสียไป ซึ่งตั๋วทำไม่ได้",
+        "ผู้เขียนจึงยอมรับว่าตั๋วฟรีชดเชยความเสียหายได้ไม่หมด \"make up for\" แปลว่าชดเชย",
+        "ไม่มีตรงไหนห้ามใช้ตั๋วตอนเช้า และบริษัทขอโทษเรื่องที่ไปทำงานสายแล้ว"
+      ],
+      "trap": "แปลตรงตัวว่าตั๋วเกี่ยวกับตอนเช้า ประโยคแบบนี้เป็นสำนวน ต้องดูน้ำเสียงขอโทษทั้งฉบับ"
+    },
+    {
+      "id": "er-034",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "er-text-12",
+      "stem": "What is the main idea of this article?",
+      "choices": [
+        "Collecting rain is useful if it is done with care.",
+        "Storms now cause more floods than before.",
+        "Every home should stop using tap water.",
+        "Rainwater is cleaner and safer than tap water."
+      ],
+      "answer": 0,
+      "steps": [
+        "ย่อหน้าที่สองบอกข้อดีของน้ำฝน ย่อหน้าที่สามบอกข้อควรระวัง (\"a few points to remember\")",
+        "ใจความต้องคลุมทั้งสองส่วน คือมีประโยชน์ ถ้าทำอย่างระมัดระวัง",
+        "ผู้เขียนบอกว่าน้ำฝนยังดื่มไม่ได้ถ้าไม่ผ่านการบำบัด จึงไม่ได้บอกว่าสะอาดกว่าน้ำประปา และไม่ได้ชวนให้เลิกใช้น้ำประปา"
+      ],
+      "trap": "อ่านแค่ส่วนข้อดีแล้วตอบข้อที่ชมเกินกว่าที่เรื่องบอก"
+    },
+    {
+      "id": "er-035",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "er-text-12",
+      "stem": "The word \"overflow\" in the second paragraph is closest in meaning to ______.",
+      "choices": [
+        "become too full",
+        "run dry",
+        "smell bad",
+        "become narrow"
+      ],
+      "answer": 0,
+      "steps": [
+        "แยกคำได้เป็น \"over\" (เกิน) กับ \"flow\" (ไหล) คือน้ำล้น",
+        "บริบทตรงกัน คือน้ำไหลลงถนนน้อยลงตอนพายุ ท่อจึงมีโอกาสล้นน้อยลง",
+        "\"run dry\" แปลว่าแห้ง ตรงข้ามกัน ส่วน \"smell bad\" (เหม็น) และ \"become narrow\" (แคบลง) เรื่องไม่ได้พูดถึง"
+      ],
+      "trap": "ไม่สังเกต \"less likely to\" แล้วคิดว่าท่อจะล้น คำนี้บอกว่ามีโอกาสน้อยลง"
+    },
+    {
+      "id": "er-036",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.not-true",
+      "stimulusId": "er-text-12",
+      "stem": "According to the article, which statement is NOT true?",
+      "choices": [
+        "Using rainwater can save money.",
+        "A lid helps to keep mosquitoes out of a jar.",
+        "Rain jars are more common today than in the past.",
+        "The first rain after a dry period is dirty."
+      ],
+      "answer": 2,
+      "steps": [
+        "ย่อหน้าแรกบอกว่า \"These jars are less common today\" คือโอ่งมีน้อยลงกว่าเมื่อก่อน ข้อที่บอกว่ามีมากกว่าจึงไม่จริง",
+        "ใช้น้ำฝนแล้ว \"lowers the water bill\" คือประหยัดเงิน",
+        "โอ่งที่ไม่มีฝาเป็นที่อยู่ของยุง มีฝาจึงช่วยได้ และฝนแรกพาฝุ่นกับใบไม้ลงมา จึงสกปรก สามข้อนี้จริง"
+      ],
+      "trap": "เจอ \"some families are using them again\" แล้วสรุปว่าโอ่งมีมากกว่าเมื่อก่อน"
+    },
+    {
+      "id": "er-037",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "er-text-13",
+      "stem": "What is the purpose of this advertisement?",
+      "choices": [
+        "To find a worker for the market",
+        "To find someone to rent a room",
+        "To sell a small apartment building",
+        "To give directions to a hospital"
+      ],
+      "answer": 1,
+      "steps": [
+        "หัวประกาศคือ \"ROOM FOR RENT\" แปลว่าห้องให้เช่า",
+        "เนื้อหาบอกค่าเช่า ของในห้อง และวิธีติดต่อขอดูห้อง จึงต้องการหาผู้เช่า",
+        "โรงพยาบาลและตลาดเป็นแค่จุดที่บอกว่าห้องอยู่ตรงไหน"
+      ],
+      "trap": "สับสน \"rent\" (เช่า) กับ \"sell\" (ขาย)"
+    },
+    {
+      "id": "er-038",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stimulusId": "er-text-13",
+      "stem": "In the third paragraph, the word \"which\" refers to ______.",
+      "choices": [
+        "the deposit",
+        "the furniture",
+        "the electricity",
+        "the contract"
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูประโยคเต็ม \"New tenants pay two months' rent as a deposit, which is returned when they leave\"",
+        "\"which\" แทนคำนามที่อยู่ติดข้างหน้า คือ \"a deposit\" (เงินประกัน)",
+        "เงินประกันคือสิ่งที่ได้คืนตอนย้ายออก ส่วนสัญญาพูดถึงในประโยคถัดไป"
+      ],
+      "trap": "ตอบจากความรู้สึกโดยไม่มองคำที่อยู่หน้าเครื่องหมายจุลภาค"
+    },
+    {
+      "id": "er-039",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.detail",
+      "stimulusId": "er-text-13",
+      "stem": "How much is the deposit for this room?",
+      "choices": [
+        "4,500 baht",
+        "9,000 baht",
+        "13,500 baht",
+        "27,000 baht"
+      ],
+      "answer": 1,
+      "steps": [
+        "ค้นหา \"deposit\" จะเจอ \"two months' rent as a deposit\" คือค่าเช่าสองเดือน",
+        "ค่าเช่าเดือนละ 4,500 บาท จึงเป็น 4,500 x 2 = 9,000 บาท",
+        "13,500 คือค่าเช่าสามเดือน ส่วน 27,000 คือค่าเช่าหกเดือน ซึ่งเป็นระยะสัญญาสั้นที่สุด ไม่ใช่เงินประกัน"
+      ],
+      "trap": "ตอบ 4,500 เพราะเป็นราคาเดียวที่เห็นในประกาศ ข้อนี้ต้องคูณสองก่อน"
+    }
+  ]
+}

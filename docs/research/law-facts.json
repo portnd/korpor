@@ -1,0 +1,2303 @@
+[
+  {
+    "id": "adm-003-s1-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 3/1",
+    "factTh": "การบริหารราชการต้องเป็นไปเพื่อประโยชน์สุขของประชาชน เกิดผลสัมฤทธิ์ต่อภารกิจของรัฐ มีประสิทธิภาพ คุ้มค่า ลดขั้นตอน ลดภารกิจและยุบเลิกหน่วยงานที่ไม่จำเป็น กระจายภารกิจและทรัพยากรให้ท้องถิ่น กระจายอำนาจตัดสินใจ อำนวยความสะดวก และตอบสนองความต้องการของประชาชน โดยมีผู้รับผิดชอบต่อผลของงาน",
+    "trapTh": "มาตรา 3/1 เพิ่มโดยฉบับที่ 5 พ.ศ. 2545 ไม่ได้มีมาแต่ฉบับปี 2534",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-003-s1-2",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 3/1",
+    "factTh": "หลักเกณฑ์และวิธีปฏิบัติราชการเพื่อให้เป็นไปตามมาตรา 3/1 กำหนดโดยตราเป็นพระราชกฤษฎีกา ซึ่งเป็นฐานอำนาจของพระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546",
+    "trapTh": "มักสับสนกับพระราชบัญญัติ กฎกระทรวง หรือระเบียบสำนักนายกรัฐมนตรี",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-004-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 4",
+    "factTh": "ระเบียบบริหารราชการแผ่นดินแบ่งเป็น 3 ส่วน คือ ส่วนกลาง ส่วนภูมิภาค และส่วนท้องถิ่น",
+    "trapTh": "ไม่มี \"ราชการส่วนจังหวัด\" หรือ \"ราชการส่วนตำบล\" เป็นส่วนแยกต่างหาก",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-007-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 7",
+    "factTh": "ราชการส่วนกลาง ได้แก่ สำนักนายกรัฐมนตรี กระทรวงหรือทบวงที่มีฐานะเทียบเท่ากระทรวง ทบวงที่สังกัดสำนักนายกรัฐมนตรีหรือกระทรวง และกรมหรือส่วนราชการที่มีฐานะเป็นกรม",
+    "trapTh": "จังหวัดและอำเภอเป็นราชการส่วนภูมิภาค ไม่ใช่ส่วนกลาง",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-007-2",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 7",
+    "factTh": "สำนักนายกรัฐมนตรีมีฐานะเป็นกระทรวง และสำนักนายกรัฐมนตรี กระทรวง ทบวง กรม ตามมาตรา 7 มีฐานะเป็นนิติบุคคล",
+    "trapTh": "สำนักนายกรัฐมนตรีมีฐานะเป็นกระทรวง ไม่ใช่กรม",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-008-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 8",
+    "factTh": "การจัดตั้ง การรวม หรือการโอนส่วนราชการตามมาตรา 7 ให้ตราเป็นพระราชบัญญัติ",
+    "trapTh": "ถ้ารวมหรือโอนโดยไม่เพิ่มตำแหน่งหรืออัตรา ใช้พระราชกฤษฎีกาตามมาตรา 8 ทวิ",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-008bis-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 8 ทวิ",
+    "factTh": "การรวมหรือการโอนส่วนราชการที่ไม่มีการกำหนดตำแหน่งหรืออัตราข้าราชการหรือลูกจ้างเพิ่มขึ้น ให้ตราเป็นพระราชกฤษฎีกา",
+    "trapTh": "เงื่อนไขสำคัญคือไม่เพิ่มตำแหน่งหรืออัตรา ถ้าเพิ่มต้องเป็นพระราชบัญญัติ",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-008ter-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 8 ตรี",
+    "factTh": "การเปลี่ยนชื่อส่วนราชการตามมาตรา 7 ให้ตราเป็นพระราชกฤษฎีกา",
+    "trapTh": "ไม่ต้องตราเป็นพระราชบัญญัติ",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-008quater-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 8 จัตวา",
+    "factTh": "การยุบส่วนราชการตามมาตรา 7 ให้ตราเป็นพระราชกฤษฎีกา",
+    "trapTh": "จัดตั้งใช้พระราชบัญญัติ แต่ยุบใช้พระราชกฤษฎีกา ส่วนการยุบจังหวัดต้องใช้พระราชบัญญัติ",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-008sexies-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 8 ฉ",
+    "factTh": "การแบ่งส่วนราชการภายในสำนักงานรัฐมนตรี กรม หรือส่วนราชการที่มีฐานะเป็นกรม ให้ออกเป็นกฎกระทรวง โดยรัฐมนตรีเจ้าสังกัดเป็นผู้ออก",
+    "trapTh": "ไม่ใช่พระราชกฤษฎีกา",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-011-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 11",
+    "factTh": "นายกรัฐมนตรีในฐานะหัวหน้ารัฐบาลมีอำนาจยับยั้งการปฏิบัติราชการใด ๆ ที่ขัดต่อนโยบายหรือมติของคณะรัฐมนตรีได้ในกรณีจำเป็น",
+    "trapTh": "เป็นอำนาจของนายกรัฐมนตรี ไม่ต้องขอมติคณะรัฐมนตรีก่อนตามตัวบท",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-013-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 13",
+    "factTh": "เลขาธิการนายกรัฐมนตรีและรองเลขาธิการนายกรัฐมนตรีฝ่ายการเมืองเป็นข้าราชการการเมือง ส่วนรองเลขาธิการนายกรัฐมนตรีฝ่ายบริหารและผู้ช่วยเลขาธิการนายกรัฐมนตรีเป็นข้าราชการพลเรือนสามัญ",
+    "trapTh": "สลับกับเลขาธิการคณะรัฐมนตรี ซึ่งเป็นข้าราชการพลเรือนสามัญตามมาตรา 14",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-014-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 14",
+    "factTh": "สำนักเลขาธิการคณะรัฐมนตรีมีอำนาจหน้าที่เกี่ยวกับราชการของคณะรัฐมนตรี รัฐสภา และราชการในพระองค์ และเลขาธิการคณะรัฐมนตรีเป็นข้าราชการพลเรือนสามัญ",
+    "trapTh": "สำนักเลขาธิการนายกรัฐมนตรีดูแลราชการทางการเมือง (มาตรา 13)",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-018-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 18",
+    "factTh": "กระทรวงจัดระเบียบราชการเป็น สำนักงานรัฐมนตรี สำนักงานปลัดกระทรวง และกรมหรือส่วนราชการที่เรียกชื่ออย่างอื่น โดยสำนักงานปลัดกระทรวงมีฐานะเป็นกรม",
+    "trapTh": "สำนักงานรัฐมนตรีไม่อยู่ในรายการที่มาตรา 18 ให้มีฐานะเป็นกรม",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-021-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 21",
+    "factTh": "ปลัดกระทรวงรับผิดชอบควบคุมราชการประจำในกระทรวง และเป็นผู้บังคับบัญชาข้าราชการของส่วนราชการในกระทรวงรองจากรัฐมนตรี",
+    "trapTh": "ปลัดกระทรวงเป็นข้าราชการประจำ ผู้กำหนดนโยบายของกระทรวงคือรัฐมนตรีว่าการ",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-038-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 38",
+    "factTh": "อำนาจที่กฎหมาย กฎ หรือมติคณะรัฐมนตรีมิได้กำหนดหรือห้ามเรื่องการมอบอำนาจไว้ ผู้ดำรงตำแหน่งอาจมอบให้ผู้ดำรงตำแหน่งอื่นในส่วนราชการเดียวกันหรือส่วนราชการอื่น หรือผู้ว่าราชการจังหวัด ปฏิบัติราชการแทนได้ ตามหลักเกณฑ์ในพระราชกฤษฎีกา",
+    "trapTh": "หนังสือเก่าระบุเป็นคู่ตำแหน่งตามลำดับชั้นแบบเดิม มาตรานี้แก้ไขโดยฉบับที่ 7 พ.ศ. 2550 ให้มอบข้ามส่วนราชการได้",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-038-2",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 38",
+    "factTh": "การมอบอำนาจต้องทำเป็นหนังสือ",
+    "trapTh": "การมอบอำนาจด้วยวาจาไม่เป็นไปตามมาตรา 38",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-039-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 39",
+    "factTh": "เมื่อมีการมอบอำนาจแล้ว ผู้รับมอบอำนาจมีหน้าที่ต้องรับมอบอำนาจนั้น โดยผู้มอบอำนาจอาจกำหนดให้ผู้รับมอบมอบอำนาจต่อได้",
+    "trapTh": "ผู้รับมอบอำนาจปฏิเสธไม่ได้ และจะมอบต่อได้เมื่อผู้มอบกำหนดไว้",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-040-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 40",
+    "factTh": "เมื่อมอบอำนาจแล้ว ผู้มอบอำนาจยังมีหน้าที่กำกับดูแลและติดตามผล และมีอำนาจแนะนำหรือแก้ไขการปฏิบัติราชการของผู้รับมอบอำนาจได้",
+    "trapTh": "การมอบอำนาจไม่ทำให้ผู้มอบพ้นหน้าที่กำกับดูแล",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-040-s1-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 40/1",
+    "factTh": "หน่วยบริการรูปแบบพิเศษจัดตั้งได้โดยความเห็นชอบของคณะรัฐมนตรี ไม่เป็นส่วนราชการหรือรัฐวิสาหกิจ แต่อยู่ในกำกับของส่วนราชการ และรายได้ไม่ต้องนำส่งคลัง",
+    "trapTh": "ไม่ใช่องค์การมหาชนและไม่ใช่รัฐวิสาหกิจ",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-041-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 41",
+    "factTh": "เมื่อนายกรัฐมนตรีไม่อาจปฏิบัติราชการได้ ให้รองนายกรัฐมนตรีรักษาราชการแทน ถ้ามีหลายคนให้คณะรัฐมนตรีมอบหมายคนหนึ่ง ถ้าไม่มีรองนายกรัฐมนตรีให้คณะรัฐมนตรีมอบหมายรัฐมนตรีคนหนึ่ง",
+    "trapTh": "ผู้เลือกคือคณะรัฐมนตรี ไม่ใช่นายกรัฐมนตรี",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-044-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 44",
+    "factTh": "เมื่อไม่มีปลัดกระทรวงหรือมีแต่ปฏิบัติราชการไม่ได้ ให้รองปลัดกระทรวงรักษาราชการแทน ถ้ามีหลายคนให้รัฐมนตรีว่าการกระทรวงแต่งตั้ง (สำนักนายกรัฐมนตรีให้นายกรัฐมนตรีแต่งตั้ง) ถ้าไม่มีรองปลัดให้แต่งตั้งข้าราชการในกระทรวงที่ดำรงตำแหน่งไม่ต่ำกว่าอธิบดีหรือเทียบเท่า",
+    "trapTh": "กรณีอธิบดี ผู้แต่งตั้งรองอธิบดีเมื่อมีหลายคนคือปลัดกระทรวง (มาตรา 46)",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-046-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 46",
+    "factTh": "เมื่อไม่มีอธิบดีหรือมีแต่ปฏิบัติราชการไม่ได้ ให้รองอธิบดีรักษาราชการแทน ถ้ามีรองอธิบดีหลายคนให้ปลัดกระทรวงแต่งตั้งคนหนึ่ง",
+    "trapTh": "ตามหลักของมาตรา 46 ผู้แต่งตั้งคือปลัดกระทรวง แต่รัฐมนตรีก็อาจแต่งตั้งข้าราชการที่ไม่ต่ำกว่ารองอธิบดีได้เมื่อเห็นสมควร",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-048-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 48",
+    "factTh": "ผู้รักษาราชการแทนมีอำนาจหน้าที่เช่นเดียวกับผู้ซึ่งตนแทน",
+    "trapTh": "รักษาราชการแทนคือเข้าแทนเมื่อไม่มีผู้ดำรงตำแหน่งหรือปฏิบัติราชการไม่ได้ ส่วนปฏิบัติราชการแทนเกิดจากการมอบอำนาจขณะที่เจ้าของตำแหน่งยังอยู่",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-051-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 51",
+    "factTh": "ราชการส่วนภูมิภาคประกอบด้วย จังหวัด และอำเภอ",
+    "trapTh": "ตำบลและหมู่บ้านไม่อยู่ในรายการของมาตรา 51",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-052-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 52",
+    "factTh": "จังหวัดมีฐานะเป็นนิติบุคคล และการตั้ง ยุบ และเปลี่ยนแปลงเขตจังหวัดให้ตราเป็นพระราชบัญญัติ",
+    "trapTh": "อำเภอตั้ง ยุบ เปลี่ยนเขตโดยพระราชกฤษฎีกา และกฎหมายนี้ไม่ได้ให้อำเภอเป็นนิติบุคคล",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-061-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 61",
+    "factTh": "อำเภอเป็นหน่วยราชการบริหารรองจากจังหวัด การตั้ง ยุบ และเปลี่ยนเขตอำเภอให้ตราเป็นพระราชกฤษฎีกา",
+    "trapTh": "จังหวัดต้องตราเป็นพระราชบัญญัติ",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-053-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 53",
+    "factTh": "คณะกรมการจังหวัดทำหน้าที่เป็นที่ปรึกษาของผู้ว่าราชการจังหวัดในการบริหารราชการแผ่นดินในจังหวัด มีผู้ว่าราชการจังหวัดเป็นประธาน และหัวหน้าสำนักงานจังหวัดเป็นกรมการจังหวัดและเลขานุการ",
+    "trapTh": "เลขานุการคือหัวหน้าสำนักงานจังหวัด ไม่ใช่ปลัดจังหวัด",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-055-s1-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 55/1",
+    "factTh": "คณะกรรมการธรรมาภิบาลจังหวัด (ก.ธ.จ.) มีในทุกจังหวัดยกเว้นกรุงเทพมหานคร มีผู้ตรวจราชการสำนักนายกรัฐมนตรีซึ่งมีเขตอำนาจในจังหวัดเป็นประธาน",
+    "trapTh": "ประธานไม่ใช่ผู้ว่าราชการจังหวัด",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-056-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 56",
+    "factTh": "ผู้รักษาราชการแทนผู้ว่าราชการจังหวัดเรียงลำดับเป็น รองผู้ว่าราชการจังหวัด ผู้ช่วยผู้ว่าราชการจังหวัด ปลัดจังหวัด และหัวหน้าส่วนราชการประจำจังหวัดซึ่งมีอาวุโสตามระเบียบแบบแผนของทางราชการ",
+    "trapTh": "ถ้าตำแหน่งเดียวกันมีหลายคน ผู้แต่งตั้งคือปลัดกระทรวง",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-058-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 58",
+    "factTh": "การยกเว้น จำกัด หรือตัดทอนอำนาจหน้าที่ของผู้ว่าราชการจังหวัดในการบริหารราชการในจังหวัด จะทำได้โดยตราเป็นพระราชบัญญัติ",
+    "trapTh": "ใช้พระราชกฤษฎีกาหรือมติคณะรัฐมนตรีไม่ได้",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-070-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 70",
+    "factTh": "ราชการส่วนท้องถิ่นตามตัวบทมาตรา 70 ได้แก่ องค์การบริหารส่วนจังหวัด เทศบาล สุขาภิบาล และราชการส่วนท้องถิ่นอื่นตามที่มีกฎหมายกำหนด",
+    "trapTh": "สุขาภิบาลยังอยู่ในตัวบท แต่สุขาภิบาลที่มีอยู่เปลี่ยนฐานะเป็นเทศบาลตำบลแล้วตาม พ.ร.บ.เปลี่ยนแปลงฐานะของสุขาภิบาลเป็นเทศบาล พ.ศ. 2542 มาตรา 4",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329",
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/ZWVVVUNZYk9oejM3R0RDWHZyREs3Zz09"
+    ]
+  },
+  {
+    "id": "adm-071-s1-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 71/1",
+    "factTh": "คณะกรรมการพัฒนาระบบราชการ (ก.พ.ร.) มีนายกรัฐมนตรีหรือรองนายกรัฐมนตรีที่นายกรัฐมนตรีมอบหมายเป็นประธาน รัฐมนตรี 1 คนที่นายกรัฐมนตรีกำหนดเป็นรองประธาน และกรรมการผู้ทรงคุณวุฒิไม่เกิน 10 คนซึ่งคณะรัฐมนตรีแต่งตั้ง",
+    "trapTh": "อย่าสับสนกับ ก.พ. (คณะกรรมการข้าราชการพลเรือน) ซึ่งเป็นคนละคณะ",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-071-s3-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 71/3",
+    "factTh": "กรรมการผู้ทรงคุณวุฒิใน ก.พ.ร. มีวาระคราวละ 4 ปี และแต่งตั้งใหม่ได้แต่ไม่เกิน 2 วาระติดต่อกัน",
+    "trapTh": "กรรมการผู้ทรงคุณวุฒิใน ก.ม.จ. และในคณะกรรมการวิธีปฏิบัติราชการทางปกครองมีวาระ 3 ปี",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "gg-004-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 4",
+    "factTh": "\"ส่วนราชการ\" ตามพระราชกฤษฎีกานี้ไม่รวมถึงองค์กรปกครองส่วนท้องถิ่น แต่ \"ข้าราชการ\" หมายความรวมถึงพนักงาน ลูกจ้าง หรือผู้ปฏิบัติงานในส่วนราชการด้วย",
+    "trapTh": "ท้องถิ่นไม่ใช่ส่วนราชการในนิยามนี้ แต่ต้องทำหลักเกณฑ์ของตนเองตามมาตรา 52",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-006-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 6",
+    "factTh": "การบริหารกิจการบ้านเมืองที่ดีมีเป้าหมาย 7 ประการ คือ ประโยชน์สุขของประชาชน ผลสัมฤทธิ์ต่อภารกิจของรัฐ ประสิทธิภาพและความคุ้มค่า ไม่มีขั้นตอนเกินจำเป็น ปรับปรุงภารกิจให้ทันสถานการณ์ อำนวยความสะดวกและตอบสนองประชาชน และประเมินผลสม่ำเสมอ",
+    "trapTh": "ไม่ใช่หลักธรรมาภิบาลชุด 6 ข้อ (นิติธรรม คุณธรรม โปร่งใส ฯลฯ) ซึ่งไม่ปรากฏเป็นรายการในมาตรานี้",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-008-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 8",
+    "factTh": "ในการบริหารราชการเพื่อประโยชน์สุขของประชาชน ส่วนราชการต้องถือว่าประชาชนเป็นศูนย์กลางที่จะได้รับการบริการจากรัฐ",
+    "trapTh": null,
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-009-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 9",
+    "factTh": "ก่อนดำเนินการตามภารกิจใด ส่วนราชการต้องจัดทำแผนปฏิบัติราชการไว้ล่วงหน้า ซึ่งต้องมีรายละเอียดขั้นตอน ระยะเวลา งบประมาณ เป้าหมาย ผลสัมฤทธิ์ และตัวชี้วัดความสำเร็จ",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-011-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 11",
+    "factTh": "ส่วนราชการมีหน้าที่พัฒนาความรู้เพื่อให้มีลักษณะเป็นองค์การแห่งการเรียนรู้อย่างสม่ำเสมอ",
+    "trapTh": "อยู่ในหมวดผลสัมฤทธิ์ต่อภารกิจของรัฐ (หมวด 3) ไม่ใช่หมวดการประเมินผล",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-013-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 13-15",
+    "factTh": "มาตรา 13 ถึงมาตรา 15 ซึ่งเป็นเรื่องแผนการบริหารราชการแผ่นดินและแผนนิติบัญญัติ ถูกยกเลิกแล้วโดยฉบับที่ 2 พ.ศ. 2562",
+    "trapTh": "หนังสือเก่ายังออกข้อสอบเรื่องแผนการบริหารราชการแผ่นดิน 4 ปี ซึ่งไม่ใช้แล้ว",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF",
+      "https://lawdrafter.blogspot.com/2019/05/translation-of-royal-decree-on-good.html"
+    ]
+  },
+  {
+    "id": "gg-016-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 16",
+    "factTh": "ส่วนราชการต้องจัดทำแผนปฏิบัติราชการเป็นแผน 5 ปี ให้สอดคล้องกับยุทธศาสตร์ชาติ แผนแม่บท แผนการปฏิรูปประเทศ แผนพัฒนาเศรษฐกิจและสังคมแห่งชาติ นโยบายของคณะรัฐมนตรีที่แถลงต่อรัฐสภา และแผนอื่นที่เกี่ยวข้อง",
+    "trapTh": "ตัวบทเดิมกำหนดเป็นแผน 4 ปี แก้เป็น 5 ปีโดยฉบับที่ 2 พ.ศ. 2562",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF",
+      "https://lawdrafter.blogspot.com/2019/05/translation-of-royal-decree-on-good.html"
+    ]
+  },
+  {
+    "id": "gg-016-2",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 16",
+    "factTh": "ส่วนราชการต้องจัดทำแผนปฏิบัติราชการประจำปีเสนอรัฐมนตรีเพื่อให้ความเห็นชอบ ถ้าไม่เสนอหรือภารกิจใดไม่ได้รับความเห็นชอบ ห้ามสำนักงบประมาณจัดสรรงบประมาณสำหรับภารกิจนั้น",
+    "trapTh": "ผู้ให้ความเห็นชอบแผนประจำปีคือรัฐมนตรี ไม่ใช่คณะรัฐมนตรีหรือ ก.พ.ร.",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-016-3",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 16",
+    "factTh": "เมื่อสิ้นปีงบประมาณ ส่วนราชการต้องจัดทำรายงานแสดงผลสัมฤทธิ์ของแผนปฏิบัติราชการประจำปีเสนอต่อคณะรัฐมนตรี",
+    "trapTh": "แผนประจำปีเสนอรัฐมนตรี แต่รายงานผลเสนอคณะรัฐมนตรี",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-n2-009-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "ฉบับที่ 2 มาตรา 9",
+    "factTh": "ในวาระเริ่มแรก แผนปฏิบัติราชการ 5 ปี ให้จัดทำเป็นแผน 3 ปี สำหรับปีงบประมาณ พ.ศ. 2563 ถึง พ.ศ. 2565",
+    "trapTh": "เป็นบทเฉพาะกาล หลังจากนั้นใช้แผน 5 ปีตามมาตรา 16",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://lawdrafter.blogspot.com/2019/05/translation-of-royal-decree-on-good.html"
+    ]
+  },
+  {
+    "id": "gg-021-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 21",
+    "factTh": "ส่วนราชการต้องจัดทำบัญชีต้นทุนในงานบริการสาธารณะแต่ละประเภทตามหลักเกณฑ์และวิธีการที่กรมบัญชีกลางกำหนด",
+    "trapTh": "ผู้กำหนดหลักเกณฑ์คือกรมบัญชีกลาง ไม่ใช่สำนักงบประมาณ",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-022-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 22",
+    "factTh": "ให้สำนักงานคณะกรรมการพัฒนาการเศรษฐกิจและสังคมแห่งชาติและสำนักงบประมาณร่วมกันจัดให้มีการประเมินความคุ้มค่าในการปฏิบัติภารกิจของรัฐ โดยความคุ้มค่ารวมถึงประโยชน์หรือผลเสียทางสังคมที่คำนวณเป็นตัวเงินไม่ได้ด้วย",
+    "trapTh": "ไม่ใช่ ก.พ.ร. หรือกรมบัญชีกลาง และไม่ได้ดูเฉพาะตัวเงิน",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-023-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 23",
+    "factTh": "การจัดซื้อจัดจ้างต้องเปิดเผยและเที่ยงธรรม และถ้าต้องคำนึงถึงคุณภาพและการดูแลรักษาเป็นสำคัญ ไม่ต้องถือราคาต่ำสุดเสมอไป",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-024-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 24",
+    "factTh": "ส่วนราชการที่มีอำนาจอนุญาต อนุมัติ หรือให้ความเห็นชอบแก่ส่วนราชการอื่น ต้องแจ้งผลการพิจารณาภายใน 15 วันนับแต่วันที่ได้รับคำขอ",
+    "trapTh": "ถ้ามีขั้นตอนตามกฎหมายที่ต้องใช้เวลาเกิน 15 วัน ต้องประกาศกำหนดระยะเวลาไว้ให้ส่วนราชการอื่นทราบ",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-024-2",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 24",
+    "factTh": "ถ้าพิจารณาคำขอของส่วนราชการอื่นไม่แล้วเสร็จตามกำหนดและเกิดความเสียหาย ให้ถือว่าข้าราชการที่เกี่ยวข้องและหัวหน้าส่วนราชการประมาทเลินเล่ออย่างร้ายแรง เว้นแต่พิสูจน์ได้ว่าความล่าช้ามิได้เกิดจากความผิดของตน",
+    "trapTh": "เป็นประมาทเลินเล่ออย่างร้ายแรง ไม่ใช่ประมาทเลินเล่อธรรมดาหรือจงใจ",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-025-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 25",
+    "factTh": "มติของคณะกรรมการผูกพันส่วนราชการที่มีผู้แทนเป็นกรรมการ แม้ผู้แทนนั้นจะมิได้เข้าร่วมพิจารณา แต่ไม่ผูกพันในการวินิจฉัยปัญหาด้านกฎหมาย",
+    "trapTh": "การขาดประชุมไม่ทำให้หน่วยงานพ้นจากความผูกพัน",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-026-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 26",
+    "factTh": "การสั่งราชการโดยปกติให้ทำเป็นลายลักษณ์อักษร ถ้าจำเป็นจะสั่งด้วยวาจาก็ได้ แต่ผู้รับคำสั่งต้องบันทึกคำสั่งนั้นเป็นลายลักษณ์อักษร และบันทึกรายงานให้ผู้สั่งทราบเมื่อปฏิบัติแล้ว",
+    "trapTh": "ผู้บันทึกคือผู้รับคำสั่ง ไม่ใช่ผู้สั่ง",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-027-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 27",
+    "factTh": "ส่วนราชการต้องกระจายอำนาจการตัดสินใจไปยังผู้ดำรงตำแหน่งที่รับผิดชอบเรื่องนั้นโดยตรง เพื่อให้เกิดความสะดวกและรวดเร็วในการบริการประชาชน",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-029-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 29",
+    "factTh": "ส่วนราชการต้องจัดทำแผนภูมิขั้นตอนและระยะเวลาการดำเนินการในงานบริการประชาชน เปิดเผยไว้ ณ ที่ทำการและในระบบเครือข่ายสารสนเทศของส่วนราชการ",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-029-2",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 29",
+    "factTh": "การบริการประชาชนและการติดต่อประสานงานระหว่างส่วนราชการต้องใช้แพลตฟอร์มดิจิทัลกลางที่สำนักงานพัฒนารัฐบาลดิจิทัล (องค์การมหาชน) กำหนดด้วย",
+    "trapTh": "เพิ่มเป็นมาตรา 29 วรรคสองโดยฉบับที่ 2 พ.ศ. 2562 ไม่มีในหนังสือที่อิงฉบับปี 2546",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF",
+      "https://lawdrafter.blogspot.com/2019/05/translation-of-royal-decree-on-good.html"
+    ]
+  },
+  {
+    "id": "gg-030-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 30",
+    "factTh": "ปลัดกระทรวงมีหน้าที่จัดให้ส่วนราชการภายในกระทรวงร่วมกันจัดตั้งศูนย์บริการร่วม เพื่อให้ประชาชนติดต่อได้ ณ ที่แห่งเดียว",
+    "trapTh": "ในจังหวัดและอำเภอเป็นหน้าที่ของผู้ว่าราชการจังหวัดและนายอำเภอ (มาตรา 32)",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-034-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 34",
+    "factTh": "เมื่อยุบเลิก โอน หรือรวมส่วนราชการแล้ว ห้ามจัดตั้งส่วนราชการที่มีภารกิจหรืออำนาจหน้าที่ลักษณะเดียวกันหรือคล้ายกันขึ้นอีก เว้นแต่จำเป็นเพื่อความมั่นคงของรัฐหรือเศรษฐกิจของประเทศ หรือผลประโยชน์ส่วนรวมของประชาชน และได้รับความเห็นชอบจาก ก.พ.ร.",
+    "trapTh": "ตัวบทปัจจุบันแก้ไขโดยฉบับที่ 2 พ.ศ. 2562 ผู้ให้ความเห็นชอบข้อยกเว้นคือ ก.พ.ร.",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF",
+      "https://lawdrafter.blogspot.com/2019/05/translation-of-royal-decree-on-good.html"
+    ]
+  },
+  {
+    "id": "gg-037-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 37",
+    "factTh": "ส่วนราชการต้องกำหนดระยะเวลาแล้วเสร็จของงานแต่ละงานและประกาศให้ทราบเป็นการทั่วไป ถ้าไม่กำหนดหรือกำหนดล่าช้าเกินสมควร ก.พ.ร. จะกำหนดเวลาแล้วเสร็จให้ก็ได้",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-038-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 38",
+    "factTh": "เมื่อได้รับการติดต่อสอบถามเป็นหนังสือจากประชาชนหรือส่วนราชการด้วยกัน ส่วนราชการต้องตอบหรือแจ้งการดำเนินการให้ทราบภายใน 15 วัน หรือภายในกำหนดเวลาที่กำหนดไว้ตามมาตรา 37",
+    "trapTh": "ไม่ใช่ 7 วันหรือ 30 วัน",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-041-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 41",
+    "factTh": "เมื่อแจ้งผลการดำเนินการตามข้อร้องเรียนผ่านระบบเครือข่ายสารสนเทศ ห้ามเปิดเผยชื่อหรือที่อยู่ของผู้ร้องเรียน เสนอแนะ หรือแสดงความคิดเห็น",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-043-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 43",
+    "factTh": "การปฏิบัติราชการโดยปกติถือเป็นเรื่องเปิดเผย จะกำหนดเป็นความลับได้เท่าที่จำเป็นเพื่อความมั่นคงของประเทศ ความมั่นคงทางเศรษฐกิจ ความสงบเรียบร้อยของประชาชน หรือการคุ้มครองสิทธิส่วนบุคคล",
+    "trapTh": "หลักคือเปิดเผย ความลับเป็นข้อยกเว้น",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-045-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 45",
+    "factTh": "ส่วนราชการต้องจัดให้มีคณะผู้ประเมินอิสระประเมินผลการปฏิบัติราชการเกี่ยวกับผลสัมฤทธิ์ของภารกิจ คุณภาพการให้บริการ ความพึงพอใจของประชาชน และความคุ้มค่า ตามหลักเกณฑ์ที่ ก.พ.ร. กำหนด",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-052-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 52",
+    "factTh": "องค์กรปกครองส่วนท้องถิ่นต้องจัดทำหลักเกณฑ์การบริหารกิจการบ้านเมืองที่ดี โดยอย่างน้อยต้องมีเรื่องการลดขั้นตอนการปฏิบัติงาน และการอำนวยความสะดวกและตอบสนองความต้องการของประชาชน โดยกระทรวงมหาดไทยดูแลช่วยเหลือ",
+    "trapTh": "ขั้นต่ำคือหมวด 5 และหมวด 7 ไม่ใช่ทุกหมวด",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "wpt-003-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 3",
+    "factTh": "วิธีปฏิบัติราชการทางปกครองให้เป็นไปตามพระราชบัญญัตินี้ เว้นแต่กฎหมายเฉพาะมีหลักเกณฑ์ที่ประกันความเป็นธรรมหรือมีมาตรฐานไม่ต่ำกว่าพระราชบัญญัตินี้ แต่หลักนี้ไม่ใช้กับขั้นตอนและระยะเวลาอุทธรณ์หรือโต้แย้งที่กฎหมายอื่นกำหนดไว้",
+    "trapTh": "ระยะเวลาอุทธรณ์ในกฎหมายเฉพาะใช้ตามกฎหมายเฉพาะเสมอ",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-004-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 4",
+    "factTh": "พระราชบัญญัตินี้ไม่ใช้บังคับแก่ 9 กรณี เช่น รัฐสภาและคณะรัฐมนตรี องค์กรที่ใช้อำนาจตามรัฐธรรมนูญโดยเฉพาะ งานทางนโยบายโดยตรงของนายกรัฐมนตรีหรือรัฐมนตรี การพิจารณาพิพากษาคดีของศาล กระบวนการยุติธรรมทางอาญา และกิจการขององค์การทางศาสนา",
+    "trapTh": "องค์กรปกครองส่วนท้องถิ่นไม่อยู่ในรายการยกเว้น",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-005-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 5",
+    "factTh": "\"คำสั่งทางปกครอง\" คือ การใช้อำนาจตามกฎหมายของเจ้าหน้าที่ที่มีผลสร้างนิติสัมพันธ์ระหว่างบุคคลในอันที่จะก่อ เปลี่ยนแปลง โอน สงวน ระงับ หรือมีผลกระทบต่อสถานภาพของสิทธิหรือหน้าที่ของบุคคล เช่น การอนุญาต การอนุมัติ การวินิจฉัยอุทธรณ์ การรับจดทะเบียน แต่ไม่รวมการออกกฎ",
+    "trapTh": "สับสนกับ \"กฎ\"",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-005-2",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 5",
+    "factTh": "\"กฎ\" คือ พระราชกฤษฎีกา กฎกระทรวง ประกาศกระทรวง ข้อบัญญัติท้องถิ่น ระเบียบ ข้อบังคับ หรือบทบัญญัติอื่นที่มีผลบังคับเป็นการทั่วไป โดยไม่มุ่งหมายใช้กับกรณีหรือบุคคลใดเป็นการเฉพาะ",
+    "trapTh": "พระราชบัญญัติไม่อยู่ในรายการของนิยามคำว่ากฎ",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-013-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 13",
+    "factTh": "เจ้าหน้าที่ทำการพิจารณาทางปกครองไม่ได้ ถ้าเป็นคู่กรณีเอง เป็นคู่หมั้นหรือคู่สมรสของคู่กรณี เป็นญาติตามที่กำหนด เป็นหรือเคยเป็นผู้แทนหรือตัวแทนของคู่กรณี หรือเป็นเจ้าหนี้ ลูกหนี้ หรือนายจ้างของคู่กรณี",
+    "trapTh": "ตัวบทเขียนว่า \"นายจ้าง\" ของคู่กรณี ไม่ได้เขียนว่าลูกจ้าง และคู่หมั้นก็ต้องห้าม",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-013-2",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 13",
+    "factTh": "ญาติที่ทำให้เจ้าหน้าที่พิจารณาทางปกครองไม่ได้ คือ บุพการีหรือผู้สืบสันดานไม่ว่าชั้นใด พี่น้องหรือลูกพี่ลูกน้องนับได้ภายใน 3 ชั้น และญาติเกี่ยวพันทางแต่งงานนับได้เพียง 2 ชั้น",
+    "trapTh": "สลับเลข 3 ชั้นกับ 2 ชั้น",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-014-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 14",
+    "factTh": "เมื่อมีเหตุต้องห้ามตามมาตรา 13 หรือถูกคัดค้านด้วยเหตุนั้น เจ้าหน้าที่ต้องหยุดการพิจารณาไว้ก่อนและแจ้งผู้บังคับบัญชาเหนือตนขึ้นไปชั้นหนึ่ง",
+    "trapTh": "กรณีเหตุอื่นที่ร้ายแรงตามมาตรา 16 ถ้าถูกคัดค้านแต่เห็นว่าตนไม่มีเหตุ จะพิจารณาต่อไปก็ได้แต่ต้องแจ้งผู้บังคับบัญชา",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-015-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 15",
+    "factTh": "กรรมการที่ถูกคัดค้านปฏิบัติหน้าที่ต่อไปได้เมื่อที่ประชุมมีมติด้วยคะแนนเสียงไม่น้อยกว่า 2 ใน 3 ของกรรมการที่ไม่ถูกคัดค้าน โดยลงคะแนนลับ และมตินั้นเป็นที่สุด",
+    "trapTh": "ไม่ใช่เสียงข้างมากธรรมดา",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-027-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 27",
+    "factTh": "ถ้าเอกสารประกอบคำขอไม่ครบถ้วน เจ้าหน้าที่ต้องแจ้งให้ผู้ยื่นคำขอทราบทันทีหรือภายในไม่เกิน 7 วันนับแต่วันที่ได้รับคำขอ โดยแจ้งเป็นหนังสือและระบุรายการเอกสาร",
+    "trapTh": "กำหนด 7 วันเพิ่มโดยฉบับที่ 2 พ.ศ. 2557 ตัวบทเดิมไม่มี",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_2)_%E0%B8%9E.%E0%B8%A8._2557"
+    ]
+  },
+  {
+    "id": "wpt-028-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 28",
+    "factTh": "ในการพิจารณาทางปกครอง เจ้าหน้าที่ตรวจสอบข้อเท็จจริงได้ตามความเหมาะสม โดยไม่ต้องผูกพันอยู่กับคำขอหรือพยานหลักฐานของคู่กรณี",
+    "trapTh": "ต่างจากคดีแพ่งทั่วไปที่คู่ความเป็นผู้เสนอพยานหลักฐาน",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-030-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 30",
+    "factTh": "ถ้าคำสั่งทางปกครองอาจกระทบถึงสิทธิของคู่กรณี เจ้าหน้าที่ต้องให้คู่กรณีได้ทราบข้อเท็จจริงอย่างเพียงพอ และมีโอกาสโต้แย้งและแสดงพยานหลักฐาน",
+    "trapTh": "มีข้อยกเว้น เช่น จำเป็นรีบด่วน หรือเป็นมาตรการบังคับทางปกครอง",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-034-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 34",
+    "factTh": "คำสั่งทางปกครองอาจทำเป็นหนังสือ วาจา หรือสื่อความหมายในรูปแบบอื่นก็ได้ แต่ต้องมีข้อความหรือความหมายชัดเจนเพียงพอที่จะเข้าใจได้",
+    "trapTh": "ไม่จำเป็นต้องเป็นหนังสือเสมอ เช่น สัญญาณมือของเจ้าหน้าที่",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-035-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 35",
+    "factTh": "ผู้รับคำสั่งด้วยวาจาร้องขอให้ยืนยันเป็นหนังสือได้ถ้ามีเหตุอันสมควรและร้องขอภายใน 7 วันนับแต่วันที่มีคำสั่ง เจ้าหน้าที่ต้องยืนยันคำสั่งนั้นเป็นหนังสือ",
+    "trapTh": "7 วันเป็นเวลาของผู้ร้องขอ ไม่ใช่เวลาที่เจ้าหน้าที่ต้องออกหนังสือ",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-037-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 37",
+    "factTh": "คำสั่งทางปกครองที่ทำเป็นหนังสือต้องมีเหตุผล ซึ่งอย่างน้อยต้องประกอบด้วยข้อเท็จจริงอันเป็นสาระสำคัญ ข้อกฎหมายที่อ้างอิง และข้อพิจารณาและข้อสนับสนุนในการใช้ดุลพินิจ",
+    "trapTh": "ยกเว้นได้ เช่น มีผลตรงตามคำขอและไม่กระทบสิทธิของบุคคลอื่น หรือเหตุผลเป็นที่รู้กันอยู่แล้ว",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-039-s1-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 39/1",
+    "factTh": "การออกคำสั่งทางปกครองเป็นหนังสือ ถ้าไม่มีกฎหมายหรือกฎกำหนดระยะเวลาไว้เป็นอย่างอื่น ต้องออกให้แล้วเสร็จภายใน 30 วันนับแต่วันที่เจ้าหน้าที่ได้รับคำขอและเอกสารถูกต้องครบถ้วน",
+    "trapTh": "มาตรา 39/1 เพิ่มโดยฉบับที่ 2 พ.ศ. 2557 นับจากวันที่เอกสารครบ ไม่ใช่วันยื่นคำขอครั้งแรก",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_2)_%E0%B8%9E.%E0%B8%A8._2557"
+    ]
+  },
+  {
+    "id": "wpt-040-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 40",
+    "factTh": "ถ้าคำสั่งทางปกครองไม่ได้ระบุสิทธิและระยะเวลาอุทธรณ์ และไม่มีการแจ้งใหม่ ระยะเวลาอุทธรณ์ที่สั้นกว่า 1 ปีให้ขยายเป็น 1 ปีนับแต่วันที่ได้รับคำสั่ง",
+    "trapTh": "ถ้ามีการแจ้งใหม่ ให้เริ่มนับระยะเวลาใหม่ตั้งแต่วันที่ได้รับแจ้ง",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-041-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 41",
+    "factTh": "คำสั่งทางปกครองที่ขาดเหตุผล หรือรับฟังคู่กรณีไม่สมบูรณ์ ไม่เป็นเหตุให้คำสั่งไม่สมบูรณ์ ถ้ามีการจัดให้มีเหตุผลหรือรับฟังให้สมบูรณ์ในภายหลัง โดยต้องทำก่อนสิ้นสุดกระบวนการพิจารณาอุทธรณ์",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-042-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 42",
+    "factTh": "คำสั่งทางปกครองมีผลใช้ยันต่อบุคคลตั้งแต่ขณะที่ผู้นั้นได้รับแจ้ง และมีผลตราบเท่าที่ยังไม่มีการเพิกถอนหรือสิ้นผลลง",
+    "trapTh": "ไม่ใช่ตั้งแต่วันที่ลงนามในคำสั่ง",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-044-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 44",
+    "factTh": "คู่กรณีอุทธรณ์คำสั่งทางปกครองโดยยื่นต่อเจ้าหน้าที่ผู้ทำคำสั่งภายใน 15 วันนับแต่วันที่ได้รับแจ้งคำสั่ง ในกรณีที่คำสั่งไม่ได้ออกโดยรัฐมนตรีและไม่มีกฎหมายเฉพาะกำหนดขั้นตอนอุทธรณ์ไว้",
+    "trapTh": "ยื่นต่อผู้ทำคำสั่ง ไม่ใช่ผู้บังคับบัญชา และไม่ใช่ 30 วัน",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-044-2",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 44",
+    "factTh": "คำอุทธรณ์ต้องทำเป็นหนังสือ และการอุทธรณ์ไม่เป็นเหตุให้ทุเลาการบังคับตามคำสั่ง เว้นแต่มีการสั่งให้ทุเลาตามมาตรา 63/2 วรรคหนึ่ง",
+    "trapTh": "หนังสือเก่าอ้างมาตรา 56 วรรคหนึ่ง ซึ่งถูกยกเลิกแล้วโดยฉบับที่ 3 พ.ศ. 2562",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_3)_%E0%B8%9E.%E0%B8%A8._2562"
+    ]
+  },
+  {
+    "id": "wpt-045-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 45",
+    "factTh": "เจ้าหน้าที่ผู้ทำคำสั่งต้องพิจารณาคำอุทธรณ์และแจ้งผู้อุทธรณ์ไม่เกิน 30 วันนับแต่วันที่ได้รับอุทธรณ์ ถ้าไม่เห็นด้วยต้องรายงานไปยังผู้มีอำนาจพิจารณาคำอุทธรณ์ภายในกำหนดเวลาเดียวกัน",
+    "trapTh": null,
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-045-2",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 45",
+    "factTh": "ผู้มีอำนาจพิจารณาคำอุทธรณ์ต้องพิจารณาให้แล้วเสร็จภายใน 30 วันนับแต่วันที่ได้รับรายงาน ถ้ามีเหตุจำเป็นขยายได้ไม่เกิน 30 วันนับแต่วันที่ครบกำหนด โดยต้องมีหนังสือแจ้งผู้อุทธรณ์ก่อนครบกำหนด",
+    "trapTh": "ขยายได้เฉพาะชั้นผู้มีอำนาจพิจารณาอุทธรณ์ ตัวบทไม่ได้ให้ผู้ทำคำสั่งขยายเวลา",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-046-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 46",
+    "factTh": "ผู้พิจารณาอุทธรณ์ทบทวนได้ทั้งปัญหาข้อเท็จจริง ข้อกฎหมาย และความเหมาะสมของคำสั่ง และจะเพิ่มภาระหรือลดภาระก็ได้",
+    "trapTh": "อุทธรณ์แล้วผลอาจหนักขึ้นได้",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-049-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 49",
+    "factTh": "การเพิกถอนคำสั่งทางปกครองที่เป็นการให้ประโยชน์ต้องทำภายใน 90 วันนับแต่ได้รู้ถึงเหตุที่จะให้เพิกถอน เว้นแต่คำสั่งเกิดจากการแสดงข้อความเท็จ ปกปิดความจริง ข่มขู่ หรือให้ประโยชน์ที่มิชอบ",
+    "trapTh": "นับจากวันที่รู้เหตุ ไม่ใช่วันที่ออกคำสั่ง",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-050-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 50",
+    "factTh": "คำสั่งทางปกครองที่ไม่ชอบด้วยกฎหมายอาจถูกเพิกถอนทั้งหมดหรือบางส่วน โดยให้มีผลย้อนหลัง ไม่ย้อนหลัง หรือมีผลในอนาคตก็ได้",
+    "trapTh": "คำสั่งที่ชอบด้วยกฎหมายตามมาตรา 53 ใช้หลักเกณฑ์อื่น โดยหลักให้มีผลตั้งแต่ขณะเพิกถอนหรือในอนาคต",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-052-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 52",
+    "factTh": "เมื่อเพิกถอนคำสั่งทางปกครองที่ไม่ชอบด้วยกฎหมายซึ่งไม่อยู่ในบังคับมาตรา 51 ผู้ได้รับผลกระทบที่เชื่อโดยสุจริตในความคงอยู่ของคำสั่งขอค่าทดแทนได้ภายใน 180 วันนับแต่ได้รับแจ้งการเพิกถอน โดยค่าทดแทนต้องไม่สูงกว่าประโยชน์ที่อาจได้รับหากคำสั่งไม่ถูกเพิกถอน",
+    "trapTh": "มาตรา 51 เป็นกรณีคำสั่งที่ให้เงิน ทรัพย์สิน หรือประโยชน์ที่แบ่งแยกได้ ส่วนมาตรา 52 เป็นกรณีอื่น",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-054-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 54",
+    "factTh": "การขอให้พิจารณาใหม่สำหรับคำสั่งที่พ้นกำหนดอุทธรณ์แล้ว ต้องยื่นภายใน 90 วันนับแต่รู้ถึงเหตุ เช่น มีพยานหลักฐานใหม่ หรือเจ้าหน้าที่ไม่มีอำนาจทำคำสั่งนั้น",
+    "trapTh": "90 วันนับจากรู้เหตุ ไม่ใช่จากวันได้รับคำสั่ง",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-063-s1-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 63/1",
+    "factTh": "การบังคับทางปกครองไม่ใช้กับหน่วยงานของรัฐด้วยกัน เว้นแต่มีกฎหมายกำหนดไว้เป็นอย่างอื่น",
+    "trapTh": "มาตรา 55-63 เดิมถูกยกเลิก เปลี่ยนเป็นหมวด 2/1 มาตรา 63/1-63/25 โดยฉบับที่ 3 พ.ศ. 2562",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_3)_%E0%B8%9E.%E0%B8%A8._2562"
+    ]
+  },
+  {
+    "id": "wpt-063-s7-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 63/7",
+    "factTh": "ก่อนบังคับตามคำสั่งให้ชำระเงิน เจ้าหน้าที่ต้องมีหนังสือเตือนให้ชำระภายในเวลาที่กำหนดซึ่งต้องไม่น้อยกว่า 7 วัน ถ้าไม่ปฏิบัติตามจึงยึดหรืออายัดทรัพย์สินและขายทอดตลาดได้",
+    "trapTh": "หลักนี้เดิมอยู่ในมาตรา 57",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_3)_%E0%B8%9E.%E0%B8%A8._2562"
+    ]
+  },
+  {
+    "id": "wpt-063-s8-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 63/8",
+    "factTh": "หน่วยงานของรัฐที่ออกคำสั่งให้ชำระเงินต้องยึดหรืออายัดทรัพย์สินภายใน 10 ปีนับแต่วันที่คำสั่งเป็นที่สุด",
+    "trapTh": "นับแต่คำสั่งเป็นที่สุด ไม่ใช่นับแต่วันออกคำสั่ง",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_3)_%E0%B8%9E.%E0%B8%A8._2562"
+    ]
+  },
+  {
+    "id": "wpt-063-s21-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 63/21",
+    "factTh": "ถ้าฝ่าฝืนคำสั่งทางปกครองที่ให้กระทำหรือละเว้นกระทำ เจ้าหน้าที่อาจเข้าดำเนินการแทนโดยเรียกค่าใช้จ่ายและเงินเพิ่มรายวันในอัตราร้อยละ 25 ต่อปี หรือให้ชำระค่าปรับบังคับการไม่เกิน 50,000 บาทต่อวัน",
+    "trapTh": "หนังสือเก่าใช้คำว่า \"ค่าปรับทางปกครอง\" ไม่เกิน 20,000 บาทต่อวัน ตามมาตรา 58 เดิม",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_3)_%E0%B8%9E.%E0%B8%A8._2562"
+    ]
+  },
+  {
+    "id": "wpt-064-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 64",
+    "factTh": "กำหนดเวลาเป็นวัน สัปดาห์ เดือน หรือปี ไม่ให้นับวันแรกรวมเข้าด้วย เว้นแต่ได้เริ่มการในวันนั้นหรือเจ้าหน้าที่กำหนดไว้เป็นอย่างอื่น",
+    "trapTh": null,
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-064-2",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 64",
+    "factTh": "ถ้าวันสุดท้ายของระยะเวลาเป็นวันหยุด บุคคลที่ต้องทำการมีเวลาถึงวันทำงานถัดไป แต่ถ้าเป็นหน้าที่ของเจ้าหน้าที่ ให้นับวันสุดท้ายนั้นรวมด้วยแม้เป็นวันหยุด",
+    "trapTh": "กติกาสำหรับประชาชนกับเจ้าหน้าที่ต่างกัน",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-071-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 71",
+    "factTh": "การแจ้งทางไปรษณีย์ตอบรับให้ถือว่าได้รับแจ้งเมื่อครบ 7 วันนับแต่วันส่งกรณีภายในประเทศ หรือ 15 วันนับแต่วันส่งกรณีต่างประเทศ เว้นแต่พิสูจน์ได้เป็นอย่างอื่น",
+    "trapTh": "สลับเลข 7 วันกับ 15 วัน",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-072-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 72",
+    "factTh": "ถ้ามีผู้รับเกิน 50 คน จะแจ้งโดยปิดประกาศ ณ ที่ทำการของเจ้าหน้าที่และที่ว่าการอำเภอที่ผู้รับมีภูมิลำเนาก็ได้ โดยถือว่าได้รับแจ้งเมื่อพ้น 15 วัน",
+    "trapTh": "ปิดประกาศใช้เมื่อเกิน 50 คน ส่วนประกาศหนังสือพิมพ์ใช้เมื่อเกิน 100 คน",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-073-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 73",
+    "factTh": "ถ้าไม่รู้ตัวผู้รับ ไม่รู้ภูมิลำเนา หรือมีผู้รับเกิน 100 คน จะแจ้งโดยประกาศในหนังสือพิมพ์ที่แพร่หลายในท้องถิ่นก็ได้ โดยถือว่าได้รับแจ้งเมื่อพ้น 15 วัน",
+    "trapTh": null,
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-079-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 79",
+    "factTh": "การประชุมคณะกรรมการต้องมีกรรมการมาประชุมอย่างน้อยกึ่งหนึ่งจึงเป็นองค์ประชุม เว้นแต่กฎหมาย กฎ หรือคำสั่งที่จัดตั้งคณะกรรมการกำหนดไว้เป็นอย่างอื่น",
+    "trapTh": "กรณีเลื่อนเพราะไม่ครบองค์ประชุมและนัดใหม่ภายใน 14 วัน ใช้เพียง 1 ใน 3 ได้ ถ้าระบุไว้ในหนังสือนัด และไม่ใช่คณะกรรมการวินิจฉัยข้อพิพาท",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "wpt-082-1",
+    "law": "พระราชบัญญัติวิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-procedure",
+    "section": "มาตรา 82",
+    "factTh": "มติของที่ประชุมคณะกรรมการให้ถือเสียงข้างมาก ถ้าคะแนนเสียงเท่ากันให้ประธานในที่ประชุมออกเสียงเพิ่มอีกหนึ่งเสียงเป็นเสียงชี้ขาด",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/Mm80K3JmNTNWaldlc1Bya3BlZlZJdz09",
+      "https://www.drthawip.com/book/export/html/3310"
+    ]
+  },
+  {
+    "id": "tort-004-1",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 4",
+    "factTh": "\"เจ้าหน้าที่\" หมายความว่า ข้าราชการ พนักงาน ลูกจ้าง หรือผู้ปฏิบัติงานประเภทอื่น ไม่ว่าจะได้รับแต่งตั้งในฐานะกรรมการหรือฐานะอื่นใด",
+    "trapTh": "ลูกจ้างและกรรมการก็เป็นเจ้าหน้าที่ตามกฎหมายนี้",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-005-1",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 5",
+    "factTh": "หน่วยงานของรัฐต้องรับผิดต่อผู้เสียหายในผลแห่งละเมิดที่เจ้าหน้าที่ของตนกระทำในการปฏิบัติหน้าที่ ผู้เสียหายฟ้องหน่วยงานของรัฐได้โดยตรง แต่จะฟ้องเจ้าหน้าที่ไม่ได้",
+    "trapTh": "แม้เจ้าหน้าที่จะประมาทเลินเล่ออย่างร้ายแรง ผู้เสียหายก็ต้องฟ้องหน่วยงานถ้าเป็นการปฏิบัติหน้าที่",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-005-2",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 5",
+    "factTh": "ถ้าการละเมิดเกิดจากเจ้าหน้าที่ซึ่งไม่ได้สังกัดหน่วยงานของรัฐแห่งใด ให้ถือว่ากระทรวงการคลังเป็นหน่วยงานของรัฐที่ต้องรับผิด",
+    "trapTh": "ไม่ใช่สำนักนายกรัฐมนตรี",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-006-1",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 6",
+    "factTh": "ถ้าเจ้าหน้าที่ทำละเมิดโดยมิใช่การปฏิบัติหน้าที่ เจ้าหน้าที่ต้องรับผิดเป็นการเฉพาะตัว ผู้เสียหายฟ้องเจ้าหน้าที่ได้โดยตรง แต่จะฟ้องหน่วยงานของรัฐไม่ได้",
+    "trapTh": null,
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-007-1",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 7",
+    "factTh": "ถ้าศาลยกฟ้องเพราะหน่วยงานของรัฐหรือเจ้าหน้าที่ที่ถูกฟ้องมิใช่ผู้ต้องรับผิด ให้ขยายอายุความฟ้องผู้ที่ต้องรับผิดซึ่งมิได้ถูกเรียกเข้ามาในคดีออกไปถึง 6 เดือนนับแต่วันที่คำพิพากษาถึงที่สุด",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-008-1",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 8",
+    "factTh": "หน่วยงานของรัฐที่ชดใช้ค่าสินไหมทดแทนแก่ผู้เสียหายแล้ว เรียกให้เจ้าหน้าที่ชดใช้คืนได้เฉพาะเมื่อเจ้าหน้าที่กระทำด้วยความจงใจหรือประมาทเลินเล่ออย่างร้ายแรง",
+    "trapTh": "ประมาทเลินเล่อธรรมดาไล่เบี้ยไม่ได้",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-008-2",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 8",
+    "factTh": "การไล่เบี้ยเจ้าหน้าที่ต้องคำนึงถึงระดับความร้ายแรงแห่งการกระทำและความเป็นธรรม ไม่จำเป็นต้องให้ใช้เต็มจำนวนของความเสียหาย และต้องหักส่วนที่เกิดจากความผิดหรือความบกพร่องของหน่วยงานหรือระบบงานออก",
+    "trapTh": null,
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-008-3",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 8",
+    "factTh": "ถ้าการละเมิดเกิดจากเจ้าหน้าที่หลายคน ห้ามนำหลักลูกหนี้ร่วมมาใช้ แต่ละคนรับผิดเฉพาะส่วนของตน",
+    "trapTh": "ต่างจากหลักละเมิดทั่วไปที่ผู้ร่วมทำละเมิดต้องร่วมกันรับผิด",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-009-1",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 9",
+    "factTh": "สิทธิเรียกให้อีกฝ่ายชดใช้ค่าสินไหมทดแทนคืนระหว่างหน่วยงานของรัฐกับเจ้าหน้าที่ มีอายุความ 1 ปีนับแต่วันที่ได้ใช้ค่าสินไหมทดแทนแก่ผู้เสียหาย",
+    "trapTh": "กรณีเจ้าหน้าที่ทำละเมิดต่อหน่วยงานเอง ใช้อายุความ 2 ปีตามมาตรา 10",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-010-1",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 10",
+    "factTh": "เมื่อเจ้าหน้าที่ทำละเมิดต่อหน่วยงานของรัฐ สิทธิเรียกค่าสินไหมทดแทนมีอายุความ 2 ปีนับแต่วันที่หน่วยงานรู้ถึงการละเมิดและรู้ตัวเจ้าหน้าที่ผู้จะพึงต้องใช้ค่าสินไหมทดแทน",
+    "trapTh": "ถ้าหน่วยงานเห็นว่าไม่ต้องรับผิดแต่กระทรวงการคลังเห็นว่าต้องรับผิด อายุความ 1 ปีนับแต่วันที่หน่วยงานมีคำสั่งตามความเห็นกระทรวงการคลัง",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-010-2",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 10",
+    "factTh": "ถ้าเจ้าหน้าที่ทำละเมิดต่อหน่วยงานของรัฐโดยมิใช่การปฏิบัติหน้าที่ ให้บังคับตามประมวลกฎหมายแพ่งและพาณิชย์ แต่ถ้าเป็นการปฏิบัติหน้าที่ให้นำมาตรา 8 มาใช้โดยอนุโลม",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-011-1",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 11",
+    "factTh": "ผู้เสียหายอาจยื่นคำขอต่อหน่วยงานของรัฐให้ชดใช้ค่าสินไหมทดแทนได้ หน่วยงานต้องพิจารณาให้แล้วเสร็จภายใน 180 วัน และรัฐมนตรีเจ้าสังกัดอนุมัติขยายเวลาได้อีกไม่เกิน 180 วัน",
+    "trapTh": "180 + 180 วัน อย่าสับสนกับเวลาอุทธรณ์คำสั่งทางปกครอง 15 วัน",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-011-2",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 11",
+    "factTh": "ผู้เสียหายที่ไม่พอใจผลการวินิจฉัยของหน่วยงานของรัฐใช้สิทธิโต้แย้งได้ภายใน 90 วันนับแต่วันที่ได้รับแจ้งผล ซึ่งตัวบทเขียนว่าร้องทุกข์ต่อคณะกรรมการวินิจฉัยร้องทุกข์ แต่มาตรา 14 ให้ถือเป็นสิทธิฟ้องคดีต่อศาลปกครองเมื่อมีการจัดตั้งศาลปกครองแล้ว",
+    "trapTh": "ปัจจุบันไม่ใช่การร้องทุกข์ต่อคณะกรรมการวินิจฉัยร้องทุกข์",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-012-1",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 12",
+    "factTh": "หน่วยงานของรัฐที่เสียหายมีอำนาจออกคำสั่งเรียกให้เจ้าหน้าที่ชำระค่าสินไหมทดแทนภายในเวลาที่กำหนดได้เอง",
+    "trapTh": "ไม่จำเป็นต้องฟ้องศาลก่อนจึงจะเรียกให้ชำระ",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "tort-013-1",
+    "law": "พระราชบัญญัติความรับผิดทางละเมิดของเจ้าหน้าที่ พ.ศ. 2539",
+    "lawKey": "tort",
+    "section": "มาตรา 13",
+    "factTh": "คณะรัฐมนตรีต้องจัดให้มีระเบียบให้เจ้าหน้าที่ที่ต้องรับผิดผ่อนชำระได้ โดยคำนึงถึงรายได้ ฐานะ ครอบครัวและความรับผิดชอบ และพฤติการณ์แห่งกรณี",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YkdJaEdEajZYZjFYeXlXa094KzY1UT09",
+      "https://legardy.com/thai-law/state-officials-tort-liability/state-officials-tort-liability-act-1996"
+    ]
+  },
+  {
+    "id": "crim-001-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 1(16)",
+    "factTh": "\"เจ้าพนักงาน\" หมายความว่า บุคคลซึ่งกฎหมายบัญญัติว่าเป็นเจ้าพนักงาน หรือได้รับแต่งตั้งตามกฎหมายให้ปฏิบัติหน้าที่ราชการ ไม่ว่าเป็นประจำหรือครั้งคราว และไม่ว่าจะได้รับค่าตอบแทนหรือไม่",
+    "trapTh": "นิยามนี้เพิ่มโดยฉบับที่ 22 พ.ศ. 2558 ผู้ปฏิบัติหน้าที่ชั่วคราวหรือไม่ได้ค่าตอบแทนก็เป็นเจ้าพนักงานได้",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_22)_%E0%B8%9E.%E0%B8%A8._2558"
+    ]
+  },
+  {
+    "id": "crim-147-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 147",
+    "factTh": "เจ้าพนักงานที่มีหน้าที่ซื้อ ทำ จัดการ หรือรักษาทรัพย์ เบียดบังทรัพย์นั้นเป็นของตนหรือของผู้อื่นโดยทุจริต หรือโดยทุจริตยอมให้ผู้อื่นเอาทรัพย์นั้นเสีย มีความผิดฐานเจ้าพนักงานยักยอก ต้องระวางโทษจำคุกตั้งแต่ 5 ปีถึง 20 ปี หรือจำคุกตลอดชีวิต และปรับตั้งแต่ 100,000 บาทถึง 400,000 บาท",
+    "trapTh": "ไม่มีโทษประหารชีวิต ต่างจากมาตรา 148 และ 149",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section147",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-148-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 148",
+    "factTh": "เจ้าพนักงานใช้อำนาจในตำแหน่งโดยมิชอบ ข่มขืนใจหรือจูงใจให้บุคคลมอบหรือหามาให้ซึ่งทรัพย์สินหรือประโยชน์อื่นใด ต้องระวางโทษจำคุกตั้งแต่ 5 ปีถึง 20 ปี หรือจำคุกตลอดชีวิต และปรับตั้งแต่ 100,000 บาทถึง 400,000 บาท หรือประหารชีวิต",
+    "trapTh": "มาตรา 148 เน้นการข่มขืนใจหรือจูงใจโดยใช้อำนาจโดยมิชอบ ส่วนมาตรา 149 เน้นการเรียก รับ หรือยอมจะรับ",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section148",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-149-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 149",
+    "factTh": "เจ้าพนักงาน สมาชิกสภานิติบัญญัติแห่งรัฐ สมาชิกสภาจังหวัด หรือสมาชิกสภาเทศบาล เรียก รับ หรือยอมจะรับทรัพย์สินหรือประโยชน์อื่นใดโดยมิชอบ เพื่อกระทำการหรือไม่กระทำการในตำแหน่ง มีความผิดไม่ว่าการนั้นจะชอบหรือมิชอบด้วยหน้าที่",
+    "trapTh": "แม้การที่ทำจะถูกต้องตามหน้าที่ก็ผิด และเพียงเรียกหรือยอมจะรับก็เข้าองค์ประกอบ",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section149",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-149-2",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 149",
+    "factTh": "ความผิดฐานเจ้าพนักงานเรียก รับ หรือยอมจะรับสินบนตามมาตรา 149 ต้องระวางโทษจำคุกตั้งแต่ 5 ปีถึง 20 ปี หรือจำคุกตลอดชีวิต และปรับตั้งแต่ 100,000 บาทถึง 400,000 บาท หรือประหารชีวิต",
+    "trapTh": "ในกลุ่มมาตรา 147-166 มีโทษประหารชีวิตเฉพาะมาตรา 148 และ 149",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section149",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-150-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 150",
+    "factTh": "เจ้าพนักงานกระทำการหรือไม่กระทำการในตำแหน่งโดยเห็นแก่ทรัพย์สินหรือประโยชน์ที่ตนเรียก รับ หรือยอมจะรับไว้ก่อนได้รับแต่งตั้งเป็นเจ้าพนักงานในตำแหน่งนั้น ต้องระวางโทษจำคุกตั้งแต่ 5 ปีถึง 20 ปี หรือจำคุกตลอดชีวิต และปรับตั้งแต่ 100,000 บาทถึง 400,000 บาท",
+    "trapTh": "ต่างจากมาตรา 149 ตรงที่รับไว้ก่อนได้รับแต่งตั้ง และไม่มีโทษประหารชีวิต",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section150",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-151-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 151",
+    "factTh": "เจ้าพนักงานที่มีหน้าที่ซื้อ ทำ จัดการ หรือรักษาทรัพย์ ใช้อำนาจในตำแหน่งโดยทุจริตอันเป็นการเสียหายแก่รัฐ เทศบาล สุขาภิบาล หรือเจ้าของทรัพย์ ต้องระวางโทษจำคุกตั้งแต่ 5 ปีถึง 20 ปี หรือจำคุกตลอดชีวิต และปรับตั้งแต่ 100,000 บาทถึง 400,000 บาท",
+    "trapTh": "มาตรา 147 คือเบียดบังตัวทรัพย์ มาตรา 151 คือใช้อำนาจในตำแหน่งโดยทุจริต เช่น ในการจัดซื้อ",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section151",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-152-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 152",
+    "factTh": "เจ้าพนักงานที่มีหน้าที่จัดการหรือดูแลกิจการใด เข้ามีส่วนได้เสียเพื่อประโยชน์สำหรับตนเองหรือผู้อื่นเนื่องด้วยกิจการนั้น ต้องระวางโทษจำคุกตั้งแต่ 1 ปีถึง 10 ปี และปรับตั้งแต่ 20,000 บาทถึง 200,000 บาท",
+    "trapTh": "โทษจำคุก \"และ\" ปรับ ต่างจากมาตรา 157 ที่เป็น \"หรือ\"",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section152",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-154-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 154",
+    "factTh": "เจ้าพนักงานที่มีหน้าที่หรือแสดงว่าตนมีหน้าที่เรียกเก็บหรือตรวจสอบภาษีอากรหรือค่าธรรมเนียม โดยทุจริตเรียกเก็บหรือละเว้นไม่เรียกเก็บ หรือทำให้ผู้มีหน้าที่เสียไม่ต้องเสียหรือเสียน้อยลง ต้องระวางโทษจำคุกตั้งแต่ 5 ปีถึง 20 ปี หรือจำคุกตลอดชีวิต และปรับตั้งแต่ 100,000 บาทถึง 400,000 บาท",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section154",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-157-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 157",
+    "factTh": "เจ้าพนักงานปฏิบัติหรือละเว้นการปฏิบัติหน้าที่โดยมิชอบเพื่อให้เกิดความเสียหายแก่ผู้หนึ่งผู้ใด หรือปฏิบัติหรือละเว้นการปฏิบัติหน้าที่โดยทุจริต มีความผิดตามมาตรา 157",
+    "trapTh": "มี 2 กรณีแยกกัน คือ โดยมิชอบเพื่อให้เกิดความเสียหาย กับ โดยทุจริต",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section157",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-157-2",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 157",
+    "factTh": "ความผิดตามมาตรา 157 ต้องระวางโทษจำคุกตั้งแต่ 1 ปีถึง 10 ปี หรือปรับตั้งแต่ 20,000 บาทถึง 200,000 บาท หรือทั้งจำทั้งปรับ",
+    "trapTh": "อัตราโทษปัจจุบันเป็นไปตามฉบับที่ 26 พ.ศ. 2560 หนังสือที่พิมพ์ก่อนหน้านั้นใช้ค่าปรับเดิม",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section157",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-158-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 158",
+    "factTh": "เจ้าพนักงานทำให้เสียหาย ทำลาย ซ่อนเร้น เอาไปเสีย หรือทำให้สูญหายซึ่งทรัพย์หรือเอกสารที่ตนมีหน้าที่ปกครองหรือรักษาไว้ หรือยินยอมให้ผู้อื่นทำเช่นนั้น ต้องระวางโทษจำคุกไม่เกิน 7 ปี และปรับไม่เกิน 140,000 บาท",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section158",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-160-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 160",
+    "factTh": "เจ้าพนักงานที่มีหน้าที่รักษาหรือใช้ดวงตราหรือรอยตราของราชการหรือของผู้อื่น ใช้ดวงตรานั้นโดยมิชอบด้วยหน้าที่หรือยินยอมให้ผู้อื่นใช้ ซึ่งอาจทำให้ผู้อื่นหรือประชาชนเสียหาย ต้องระวางโทษจำคุกไม่เกิน 5 ปี หรือปรับไม่เกิน 100,000 บาท หรือทั้งจำทั้งปรับ",
+    "trapTh": null,
+    "importance": 1,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section160",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-161-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 161",
+    "factTh": "เจ้าพนักงานที่มีหน้าที่ทำเอกสาร กรอกข้อความลงในเอกสาร หรือดูแลรักษาเอกสาร ปลอมเอกสารโดยอาศัยโอกาสที่ตนมีหน้าที่นั้น ต้องระวางโทษจำคุกไม่เกิน 10 ปี และปรับไม่เกิน 200,000 บาท",
+    "trapTh": "มาตรา 161 คือปลอมเอกสาร ส่วนมาตรา 162 คือรับรองข้อความเท็จในเอกสารตามหน้าที่",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section161",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-162-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 162",
+    "factTh": "เจ้าพนักงานที่มีหน้าที่ทำเอกสาร รับเอกสาร หรือกรอกข้อความลงในเอกสาร รับรองเป็นหลักฐานซึ่งความเท็จ หรือละเว้นไม่จดหรือจดเปลี่ยนแปลงข้อความที่ตนมีหน้าที่ต้องรับจด ต้องระวางโทษจำคุกไม่เกิน 7 ปี และปรับไม่เกิน 140,000 บาท",
+    "trapTh": "โทษเบากว่าการปลอมเอกสารตามมาตรา 161",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section162",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-164-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 164",
+    "factTh": "เจ้าพนักงานที่รู้หรืออาจรู้ความลับในราชการ กระทำโดยประการใด ๆ อันมิชอบด้วยหน้าที่ให้ผู้อื่นล่วงรู้ความลับนั้น ต้องระวางโทษจำคุกไม่เกิน 5 ปี หรือปรับไม่เกิน 100,000 บาท หรือทั้งจำทั้งปรับ",
+    "trapTh": null,
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section164",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-165-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 165",
+    "factTh": "เจ้าพนักงานที่มีหน้าที่ปฏิบัติการให้เป็นไปตามกฎหมายหรือคำสั่ง ป้องกันหรือขัดขวางมิให้การเป็นไปตามกฎหมายหรือคำสั่งนั้น ต้องระวางโทษจำคุกไม่เกิน 1 ปี หรือปรับไม่เกิน 20,000 บาท หรือทั้งจำทั้งปรับ",
+    "trapTh": "โทษจำคุกขั้นสูงต่ำที่สุดในกลุ่มมาตรา 147-166",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section165",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-166-1",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 166",
+    "factTh": "เจ้าพนักงานร่วมกันตั้งแต่ 5 คนขึ้นไป ละทิ้งงานหรือกระทำการเพื่อให้งานหยุดชะงักหรือเสียหาย ต้องระวางโทษจำคุกไม่เกิน 5 ปี หรือปรับไม่เกิน 100,000 บาท หรือทั้งจำทั้งปรับ",
+    "trapTh": "จำนวนขั้นต่ำคือ 5 คน ไม่ใช่ 3 คนหรือ 10 คน",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section166",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "crim-166-2",
+    "law": "ประมวลกฎหมายอาญา",
+    "lawKey": "criminal",
+    "section": "มาตรา 166",
+    "factTh": "ถ้าเจ้าพนักงานตั้งแต่ 5 คนขึ้นไปร่วมกันละทิ้งงานเพื่อให้เกิดการเปลี่ยนแปลงในกฎหมายแผ่นดิน เพื่อบังคับรัฐบาล หรือเพื่อข่มขู่ประชาชน ต้องระวางโทษจำคุกไม่เกิน 10 ปี และปรับไม่เกิน 200,000 บาท",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/K2dTMURyaDllOXJVWVZqZGJLK09pdz09",
+      "https://drthawip.com/book/export/html/500",
+      "https://legardy.com/thai-law/criminal-law-section-107-166-4/criminal-law-section166",
+      "https://th.wikisource.org/wiki/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%95%E0%B8%B4%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%AD%E0%B8%B2%E0%B8%8D%E0%B8%B2_(%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88_26)_%E0%B8%9E.%E0%B8%A8._2560"
+    ]
+  },
+  {
+    "id": "eth-003-1",
+    "law": "พระราชบัญญัติมาตรฐานทางจริยธรรม พ.ศ. 2562",
+    "lawKey": "ethics",
+    "section": "มาตรา 3",
+    "factTh": "\"หน่วยงานของรัฐ\" ตามพระราชบัญญัติมาตรฐานทางจริยธรรม หมายถึงหน่วยงานในฝ่ายบริหาร รวมถึงราชการส่วนท้องถิ่น รัฐวิสาหกิจ และองค์การมหาชน แต่ไม่รวมหน่วยงานธุรการของรัฐสภา องค์กรอิสระ ศาล และองค์กรอัยการ",
+    "trapTh": "ศาลและองค์กรอัยการไม่อยู่ในนิยาม แต่ให้นำมาตรฐานตามมาตรา 5 ไปใช้ประกอบการจัดทำประมวลของตน (มาตรา 7)",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/cm9RMUlxOVg5RU12NFZvTnBLbXRuZz09",
+      "https://aidfunds.org/ita/o16.pdf"
+    ]
+  },
+  {
+    "id": "eth-005-1",
+    "law": "พระราชบัญญัติมาตรฐานทางจริยธรรม พ.ศ. 2562",
+    "lawKey": "ethics",
+    "section": "มาตรา 5",
+    "factTh": "มาตรฐานทางจริยธรรมมี 7 ข้อ คือ ยึดมั่นในสถาบันหลักของประเทศ ซื่อสัตย์สุจริตมีจิตสำนึกที่ดีและรับผิดชอบต่อหน้าที่ กล้าตัดสินใจและกระทำในสิ่งที่ถูกต้องชอบธรรม คิดถึงประโยชน์ส่วนรวมมากกว่าส่วนตัวและมีจิตสาธารณะ มุ่งผลสัมฤทธิ์ของงาน ปฏิบัติหน้าที่อย่างเป็นธรรมและไม่เลือกปฏิบัติ และดำรงตนเป็นแบบอย่างที่ดีและรักษาภาพลักษณ์ของทางราชการ",
+    "trapTh": "อย่าใช้ค่านิยมหรือรายการจากประมวลจริยธรรมข้าราชการพลเรือน พ.ศ. 2552 ซึ่งถูกแทนที่แล้ว",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/cm9RMUlxOVg5RU12NFZvTnBLbXRuZz09",
+      "https://aidfunds.org/ita/o16.pdf"
+    ]
+  },
+  {
+    "id": "eth-005-2",
+    "law": "พระราชบัญญัติมาตรฐานทางจริยธรรม พ.ศ. 2562",
+    "lawKey": "ethics",
+    "section": "มาตรา 5",
+    "factTh": "สถาบันหลักของประเทศตามมาตรฐานทางจริยธรรมข้อแรก ได้แก่ ชาติ ศาสนา พระมหากษัตริย์ และการปกครองระบอบประชาธิปไตยอันมีพระมหากษัตริย์ทรงเป็นประมุข",
+    "trapTh": "มี 4 อย่าง มักจำเพียงชาติ ศาสนา พระมหากษัตริย์",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/cm9RMUlxOVg5RU12NFZvTnBLbXRuZz09",
+      "https://aidfunds.org/ita/o16.pdf"
+    ]
+  },
+  {
+    "id": "eth-006-1",
+    "law": "พระราชบัญญัติมาตรฐานทางจริยธรรม พ.ศ. 2562",
+    "lawKey": "ethics",
+    "section": "มาตรา 6",
+    "factTh": "ให้องค์กรกลางบริหารงานบุคคลของหน่วยงานของรัฐจัดทำประมวลจริยธรรมสำหรับเจ้าหน้าที่ของรัฐในความรับผิดชอบ เช่น ก.พ. จัดทำของข้าราชการพลเรือน",
+    "trapTh": "ก.ม.จ. กำหนดหลักเกณฑ์ ไม่ได้เป็นผู้จัดทำประมวลของแต่ละกลุ่ม",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/cm9RMUlxOVg5RU12NFZvTnBLbXRuZz09",
+      "https://aidfunds.org/ita/o16.pdf"
+    ]
+  },
+  {
+    "id": "eth-006-2",
+    "law": "พระราชบัญญัติมาตรฐานทางจริยธรรม พ.ศ. 2562",
+    "lawKey": "ethics",
+    "section": "มาตรา 6",
+    "factTh": "เมื่อไม่มีองค์กรกลางบริหารงานบุคคล ผู้จัดทำประมวลจริยธรรมคือ คณะรัฐมนตรีสำหรับข้าราชการการเมือง สภากลาโหมสำหรับข้าราชการทหารและข้าราชการพลเรือนกลาโหม สำนักงานคณะกรรมการนโยบายรัฐวิสาหกิจสำหรับรัฐวิสาหกิจ และคณะกรรมการพัฒนาและส่งเสริมองค์การมหาชนสำหรับองค์การมหาชน",
+    "trapTh": null,
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/cm9RMUlxOVg5RU12NFZvTnBLbXRuZz09",
+      "https://aidfunds.org/ita/o16.pdf"
+    ]
+  },
+  {
+    "id": "eth-006-3",
+    "law": "พระราชบัญญัติมาตรฐานทางจริยธรรม พ.ศ. 2562",
+    "lawKey": "ethics",
+    "section": "มาตรา 6",
+    "factTh": "หน่วยงานของรัฐอาจจัดทำข้อกำหนดจริยธรรมเพิ่มเติมจากประมวลจริยธรรมให้เหมาะสมแก่ภารกิจที่มีลักษณะเฉพาะได้",
+    "trapTh": "\"ประมวลจริยธรรม\" ทำโดยองค์กรกลาง ส่วน \"ข้อกำหนดจริยธรรม\" ทำโดยหน่วยงาน",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/cm9RMUlxOVg5RU12NFZvTnBLbXRuZz09",
+      "https://aidfunds.org/ita/o16.pdf"
+    ]
+  },
+  {
+    "id": "eth-008-1",
+    "law": "พระราชบัญญัติมาตรฐานทางจริยธรรม พ.ศ. 2562",
+    "lawKey": "ethics",
+    "section": "มาตรา 8",
+    "factTh": "คณะกรรมการมาตรฐานทางจริยธรรม (ก.ม.จ.) มีนายกรัฐมนตรีหรือรองนายกรัฐมนตรีที่นายกรัฐมนตรีมอบหมายเป็นประธาน ผู้แทน ก.พ. เป็นรองประธาน และเลขาธิการ ก.พ. เป็นกรรมการและเลขานุการ",
+    "trapTh": "รองประธานคือผู้แทน ก.พ. ไม่ใช่เลขาธิการ ก.พ.",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/cm9RMUlxOVg5RU12NFZvTnBLbXRuZz09",
+      "https://aidfunds.org/ita/o16.pdf"
+    ]
+  },
+  {
+    "id": "eth-010-1",
+    "law": "พระราชบัญญัติมาตรฐานทางจริยธรรม พ.ศ. 2562",
+    "lawKey": "ethics",
+    "section": "มาตรา 10",
+    "factTh": "กรรมการผู้ทรงคุณวุฒิใน ก.ม.จ. มีวาระคราวละ 3 ปี และดำรงตำแหน่งติดต่อกันเกิน 2 วาระไม่ได้",
+    "trapTh": "กรรมการผู้ทรงคุณวุฒิใน ก.พ.ร. มีวาระ 4 ปี",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/cm9RMUlxOVg5RU12NFZvTnBLbXRuZz09",
+      "https://aidfunds.org/ita/o16.pdf"
+    ]
+  },
+  {
+    "id": "eth-015-1",
+    "law": "พระราชบัญญัติมาตรฐานทางจริยธรรม พ.ศ. 2562",
+    "lawKey": "ethics",
+    "section": "มาตรา 15",
+    "factTh": "ก.ม.จ. ต้องจัดให้มีการทบทวนมาตรฐานทางจริยธรรมทุก 5 ปี หรือเร็วกว่านั้นเมื่อจำเป็นหรือสถานการณ์เปลี่ยนแปลงไป",
+    "trapTh": "สับสนกับวาระกรรมการ 3 ปี",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/cm9RMUlxOVg5RU12NFZvTnBLbXRuZz09",
+      "https://aidfunds.org/ita/o16.pdf"
+    ]
+  },
+  {
+    "id": "eth-019-1",
+    "law": "พระราชบัญญัติมาตรฐานทางจริยธรรม พ.ศ. 2562",
+    "lawKey": "ethics",
+    "section": "มาตรา 19",
+    "factTh": "หน่วยงานของรัฐต้องกำหนดผู้รับผิดชอบการรักษาจริยธรรม ดำเนินกิจกรรมส่งเสริมจริยธรรม และจัดทำรายงานประจำปีเสนอต่อ ก.ม.จ. ทุกสิ้นปีงบประมาณ ผ่านองค์กรกลางบริหารงานบุคคลหรือองค์กรที่รับผิดชอบ",
+    "trapTh": "ทุกสิ้นปีงบประมาณ ไม่ใช่สิ้นปีปฏิทิน",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/cm9RMUlxOVg5RU12NFZvTnBLbXRuZz09",
+      "https://aidfunds.org/ita/o16.pdf"
+    ]
+  },
+  {
+    "id": "eth-020-1",
+    "law": "พระราชบัญญัติมาตรฐานทางจริยธรรม พ.ศ. 2562",
+    "lawKey": "ethics",
+    "section": "มาตรา 20",
+    "factTh": "องค์กรกลางบริหารงานบุคคลมีหน้าที่กำกับดูแลกระบวนการรักษาจริยธรรม และกำหนดทั้งมาตรการจูงใจและมาตรการที่ใช้กับเจ้าหน้าที่ซึ่งฝ่าฝืนมาตรฐานทางจริยธรรม โดยอาจใช้มาตรการในการบริหารงานบุคคล",
+    "trapTh": "ตัวบทพระราชบัญญัตินี้ไม่ได้บัญญัติว่าการฝ่าฝืนเป็นความผิดวินัยโดยอัตโนมัติ",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/cm9RMUlxOVg5RU12NFZvTnBLbXRuZz09",
+      "https://aidfunds.org/ita/o16.pdf"
+    ]
+  },
+  {
+    "id": "eth-code-01-1",
+    "law": "ประมวลจริยธรรมข้าราชการพลเรือน พ.ศ. 2564",
+    "lawKey": "ethics",
+    "section": "ข้อ 1",
+    "factTh": "ประมวลจริยธรรมข้าราชการพลเรือนฉบับปัจจุบันจัดทำโดย ก.พ. ประกาศในราชกิจจานุเบกษาวันที่ 20 พฤษภาคม 2564 และใช้บังคับตั้งแต่วันถัดจากวันประกาศ",
+    "trapTh": "ประมวลฉบับ พ.ศ. 2552 เป็นฉบับเก่า",
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://www.dsi.go.th/Upload/cef4e63087f0f024a5caa49676bf2183.pdf",
+      "https://www.tmd.go.th/media/personnel/hr/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%88%E0%B8%A3%E0%B8%A2%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%82%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%A5%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%99.pdf"
+    ]
+  },
+  {
+    "id": "eth-code-02-4-1",
+    "law": "ประมวลจริยธรรมข้าราชการพลเรือน พ.ศ. 2564",
+    "lawKey": "ethics",
+    "section": "ข้อ 2 (4)",
+    "factTh": "ตามประมวลจริยธรรมข้าราชการพลเรือน ข้าราชการพึงคิดถึงประโยชน์ส่วนรวมมากกว่าประโยชน์ส่วนตัว ไม่มีผลประโยชน์ทับซ้อน และแยกเรื่องส่วนตัวออกจากหน้าที่การงาน",
+    "trapTh": null,
+    "importance": 3,
+    "verified": true,
+    "sources": [
+      "https://www.dsi.go.th/Upload/cef4e63087f0f024a5caa49676bf2183.pdf",
+      "https://www.tmd.go.th/media/personnel/hr/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%88%E0%B8%A3%E0%B8%A2%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%82%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%A5%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%99.pdf"
+    ]
+  },
+  {
+    "id": "eth-code-02-3-1",
+    "law": "ประมวลจริยธรรมข้าราชการพลเรือน พ.ศ. 2564",
+    "lawKey": "ethics",
+    "section": "ข้อ 2 (3)",
+    "factTh": "ตามประมวลจริยธรรมข้าราชการพลเรือน ความกล้าตัดสินใจรวมถึงการกล้าคัดค้านในสิ่งที่ไม่ถูกต้อง และกล้าเปิดเผยหรือรายงานการทุจริตประพฤติมิชอบต่อผู้มีหน้าที่รับผิดชอบ",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://www.dsi.go.th/Upload/cef4e63087f0f024a5caa49676bf2183.pdf",
+      "https://www.tmd.go.th/media/personnel/hr/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%88%E0%B8%A3%E0%B8%A2%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%82%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%A5%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%99.pdf"
+    ]
+  },
+  {
+    "id": "eth-code-02-6-1",
+    "law": "ประมวลจริยธรรมข้าราชการพลเรือน พ.ศ. 2564",
+    "lawKey": "ethics",
+    "section": "ข้อ 2 (6)",
+    "factTh": "ตามประมวลจริยธรรมข้าราชการพลเรือน ข้าราชการต้องปฏิบัติหน้าที่ด้วยความเที่ยงธรรม ไม่เลือกปฏิบัติ และรักษาความเป็นกลางทางการเมือง โดยไม่อาศัยตำแหน่งหน้าที่ให้คุณให้โทษแก่นักการเมืองและพรรคการเมือง",
+    "trapTh": "ความเป็นกลางทางการเมืองอยู่ในข้อ (6) เรื่องความเป็นธรรม ไม่ใช่ข้อ (1)",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://www.dsi.go.th/Upload/cef4e63087f0f024a5caa49676bf2183.pdf",
+      "https://www.tmd.go.th/media/personnel/hr/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%88%E0%B8%A3%E0%B8%A2%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%82%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%A5%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%99.pdf"
+    ]
+  },
+  {
+    "id": "eth-code-05-1",
+    "law": "ประมวลจริยธรรมข้าราชการพลเรือน พ.ศ. 2564",
+    "lawKey": "ethics",
+    "section": "ข้อ 5",
+    "factTh": "กรรมการ พนักงานราชการ พนักงาน ลูกจ้าง และผู้ปฏิบัติงานอื่น ต้องยึดถือปฏิบัติตามประมวลจริยธรรมข้าราชการพลเรือนด้วย",
+    "trapTh": "ไม่ได้ใช้เฉพาะข้าราชการ",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://www.dsi.go.th/Upload/cef4e63087f0f024a5caa49676bf2183.pdf",
+      "https://www.tmd.go.th/media/personnel/hr/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%A7%E0%B8%A5%E0%B8%88%E0%B8%A3%E0%B8%A2%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%82%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9E%E0%B8%A5%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%99.pdf"
+    ]
+  },
+  {
+    "id": "adm-008bis-2",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 8 ทวิ",
+    "factTh": "เมื่อรวมหรือโอนส่วนราชการโดยพระราชกฤษฎีกา สำนักงาน ก.พ. และสำนักงบประมาณต้องดูแลมิให้เพิ่มตำแหน่งหรืออัตราจนกว่าจะครบ 3 ปีนับแต่วันที่พระราชกฤษฎีกามีผลใช้บังคับ",
+    "trapTh": "หน่วยงานที่ดูแลคือสำนักงาน ก.พ. กับสำนักงบประมาณ ไม่ใช่สำนักงาน ก.พ.ร.",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-011-2",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 11",
+    "factTh": "นายกรัฐมนตรีแต่งตั้งข้าราชการจากกระทรวงหนึ่งไปดำรงตำแหน่งในอีกกระทรวงหนึ่งได้ แต่ถ้าเป็นตำแหน่งอธิบดีหรือเทียบเท่าขึ้นไปต้องได้รับอนุมัติจากคณะรัฐมนตรี",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-021-2",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 21",
+    "factTh": "ส่วนราชการระดับกรมตั้งแต่ 2 ส่วนราชการขึ้นไปอาจจัดอยู่ในกลุ่มภารกิจเดียวกันได้โดยออกกฎกระทรวง และหัวหน้ากลุ่มภารกิจต้องดำรงตำแหน่งไม่ต่ำกว่าอธิบดี",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-031-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 31",
+    "factTh": "กรมอาจแบ่งส่วนราชการเป็น สำนักงานเลขานุการกรม และกองหรือส่วนราชการที่มีฐานะเทียบกอง โดยอาจมีส่วนราชการอื่นเพิ่มได้ถ้าจำเป็น",
+    "trapTh": null,
+    "importance": 1,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "adm-064-1",
+    "law": "พระราชบัญญัติระเบียบบริหารราชการแผ่นดิน พ.ศ. 2534 และที่แก้ไขเพิ่มเติม",
+    "lawKey": "admin-org",
+    "section": "มาตรา 64",
+    "factTh": "ถ้าไม่มีผู้ดำรงตำแหน่งนายอำเภอ ให้ผู้ว่าราชการจังหวัดแต่งตั้งผู้รักษาราชการแทน แต่ถ้ามีนายอำเภออยู่แต่ปฏิบัติราชการไม่ได้ ให้นายอำเภอเป็นผู้แต่งตั้ง โดยเลือกจากปลัดอำเภอหรือหัวหน้าส่วนราชการประจำอำเภอผู้มีอาวุโส",
+    "trapTh": "สลับผู้แต่งตั้งระหว่างสองกรณี",
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/NDRNRnR5SEZtdktCK2J5a2dOQ2s2QT09",
+      "https://www.drthawip.com/book/export/html/3329"
+    ]
+  },
+  {
+    "id": "gg-005-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 5",
+    "factTh": "นายกรัฐมนตรีเป็นผู้รักษาการตามพระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี",
+    "trapTh": "ไม่ใช่ ก.พ.ร. หรือเลขาธิการ ก.พ.ร.",
+    "importance": 1,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-008-2",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 8",
+    "factTh": "ถ้าภารกิจใดจะมีผลกระทบต่อประชาชน ส่วนราชการต้องรับฟังความคิดเห็นของประชาชนหรือชี้แจงทำความเข้าใจก่อนเริ่มดำเนินการ",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-010-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 10",
+    "factTh": "ภารกิจที่เกี่ยวข้องกับหลายส่วนราชการ หรือใกล้เคียงหรือต่อเนื่องกัน ให้ส่วนราชการที่เกี่ยวข้องกำหนดแนวทางเพื่อให้เกิดการบริหารราชการแบบบูรณาการร่วมกัน",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-031-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 31",
+    "factTh": "การยื่นคำร้องหรือคำขอต่อศูนย์บริการร่วม ให้ถือว่าเป็นการยื่นต่อส่วนราชการที่เกี่ยวข้องทั้งหมดตามที่ระบุไว้ในกฎหมายหรือกฎแล้ว",
+    "trapTh": null,
+    "importance": 2,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-036-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 36",
+    "factTh": "ถ้าส่วนราชการไม่เห็นชอบด้วยกับข้อเสนอแนะของสำนักงานคณะกรรมการกฤษฎีกาให้แก้ไขหรือยกเลิกกฎหมาย ให้เสนอคณะรัฐมนตรีพิจารณาวินิจฉัย",
+    "trapTh": null,
+    "importance": 1,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  },
+  {
+    "id": "gg-046-1",
+    "law": "พระราชกฤษฎีกาว่าด้วยหลักเกณฑ์และวิธีการบริหารกิจการบ้านเมืองที่ดี พ.ศ. 2546 และที่แก้ไขเพิ่มเติม (ฉบับที่ 2) พ.ศ. 2562",
+    "lawKey": "good-gov",
+    "section": "มาตรา 46",
+    "factTh": "การประเมินภาพรวมของผู้บังคับบัญชาแต่ละระดับหรือหน่วยงานในส่วนราชการ ต้องทำเป็นความลับและเป็นไปเพื่อประโยชน์แห่งความสามัคคีของข้าราชการ",
+    "trapTh": null,
+    "importance": 1,
+    "verified": true,
+    "sources": [
+      "https://searchlaw.ocs.go.th/council-of-state/#/public/doc/c2dsS0E0ZUVxbnZscmN0MFh5VWdZQT09",
+      "https://infocenter.oic.go.th/FILEWEB/CABINFOCENTER18/DRAWER063/GENERAL/DATA0000/00000497.PDF"
+    ]
+  }
+]

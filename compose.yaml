@@ -1,0 +1,17 @@
+name: korpor
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.1-pg17
+    environment:
+      POSTGRES_USER: korpor
+      POSTGRES_PASSWORD: korpor_local_only
+      POSTGRES_DB: korpor
+    ports: ['127.0.0.1:54331:5432']
+    volumes: ['data:/var/lib/postgresql/data']
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U korpor -d korpor']
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  data:
