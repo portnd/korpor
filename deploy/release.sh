@@ -10,8 +10,8 @@ set -eu
 umask 077
 
 ROOT=${KORPOR_ROOT:-$HOME/korpor}
-REPO=https://github.com/portnd/korpor.git
-IMAGE=ghcr.io/portnd/korpor
+REPO=${KORPOR_REPO:-https://github.com/portnd/korpor.git}
+IMAGE=${KORPOR_IMAGE:-ghcr.io/portnd/korpor}
 cd "$ROOT"
 mkdir -p backups docker-config
 # An empty Docker config: the image is public and no other project's login is used.
@@ -40,8 +40,11 @@ case $want in ''|*[!0-9a-f]*) exit 0 ;; esac
 now=$(sed -n 's/^KORPOR_VERSION=//p' .env)
 [ "$want" != "$now" ] || exit 0
 [ "$want" != "$(cat .failed 2>/dev/null || true)" ] || exit 0
-# No image yet means the tests are still running, or failed.
-docker pull -q "$IMAGE:$want" > /dev/null 2>&1 || exit 0
+# No image yet means the tests are still running, or failed. Any other problem is worth a line.
+if ! problem=$(docker pull -q "$IMAGE:$want" 2>&1); then
+  case $problem in *'not found'*|*'manifest unknown'*) ;; *) log "pull failed, will retry: $problem" ;; esac
+  exit 0
+fi
 
 log "release $want (was ${now:-nothing})"
 switch() {
