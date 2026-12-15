@@ -27,7 +27,7 @@ async function Result({ view, userId }: { view: SessionView; userId: string }): 
   return (
     <Shell active="/home">
       <p className="text-soft">{view.title}</p>
-      <h1>{mock ? (r.passed ? 'ผ่านครบสามวิชาในชุดนี้' : `ชุดนี้ยังไม่ผ่าน ${failed.length === SUBJECT_IDS.length ? 'ทั้งสามวิชา' : `ติดที่วิชา${failed.map((s) => SUBJECTS[s].shortTh).join('และวิชา')}`}`) : view.kind === 'diagnostic' ? 'รู้จุดเริ่มต้นแล้ว' : `ถูก ${String(right)} จาก ${String(view.total)} ข้อ`}</h1>
+      <h1>{mock ? (r.passed ? 'ผ่านครบสามวิชาในชุดนี้' : <>ชุดนี้ยังไม่ผ่าน <span className="inline-block">{failed.length === SUBJECT_IDS.length ? 'ทั้งสามวิชา' : `ติดที่วิชา${failed.map((s) => SUBJECTS[s].shortTh).join('และวิชา')}`}</span></>) : view.kind === 'diagnostic' ? 'รู้จุดเริ่มต้นแล้ว' : `ถูก ${String(right)} จาก ${String(view.total)} ข้อ`}</h1>
       <div className="mt-6 space-y-8">
         {mock && (
           <section className="sheet space-y-5 p-5 sm:p-7" aria-label="คะแนนรายวิชา">
@@ -56,7 +56,7 @@ async function Result({ view, userId }: { view: SessionView; userId: string }): 
           <section>
             <h2 className="mb-3">แยกตามหัวข้อ</h2>
             <div className="sheet overflow-x-auto"><table className="w-full text-left tabular-nums"><thead><tr className="text-sm text-soft"><th scope="col" className="px-4 py-2 font-normal sm:px-6">หัวข้อ</th><th scope="col" className="px-2 py-2 text-right font-normal">ถูก</th><th scope="col" className="px-4 py-2 text-right font-normal sm:px-6">เวลา</th></tr></thead>
-              <tbody>{r.skills.map((s) => <tr key={s.skill} className="border-t border-rule"><th scope="row" className="px-4 py-2.5 font-normal sm:px-6"><Link className="link" href={`/lesson/${s.skill}`}>{SKILLS[s.skill].nameTh}</Link></th><td className="px-2 py-2.5 text-right">{s.correct}/{s.total}</td><td className="whitespace-nowrap px-4 py-2.5 text-right sm:px-6">{minutesText(s.seconds)}{s.overPace > 30 && <span className="block text-sm text-wrong">เกิน {minutesText(s.overPace)}</span>}</td></tr>)}</tbody></table></div>
+              <tbody>{r.skills.map((s) => <tr key={s.skill} className="border-t border-rule"><th scope="row" className="px-4 font-normal sm:px-6"><Link className="link flex min-h-12 items-center" href={`/lesson/${s.skill}`}>{SKILLS[s.skill].nameTh}</Link></th><td className="px-2 py-2.5 text-right">{s.correct}/{s.total}</td><td className="whitespace-nowrap px-4 py-2.5 text-right sm:px-6">{minutesText(s.seconds)}{s.overPace > 30 && <span className="block text-sm text-wrong">เกิน {minutesText(s.overPace)}</span>}</td></tr>)}</tbody></table></div>
           </section>
         )}
         <ReviewList sessionId={view.id} items={view.items} />

@@ -1,8 +1,9 @@
 'use client';
-import { Fragment, type ReactNode } from 'react';
+import { Fragment, useEffect, useRef, useState, type ReactNode } from 'react';
 import { describeFigure } from '@/engine/generators/figure';
 import type { Stimulus } from '@/engine/item';
 import type { Feedback, PublicItem } from '@/server/study';
+import { Drawer } from './Drawer';
 import { Figure } from './Figure';
 import { LETTERS } from './format';
 
@@ -16,15 +17,15 @@ export function Marked({ text }: { text: string }): ReactNode {
 
 export function StimulusView({ s }: { s: Stimulus }): ReactNode {
   return (
-    <section className="rounded-lg border border-rule bg-paper p-4 sm:p-5" aria-label={s.title}>
+    <section className="rounded-lg border border-rule bg-paper p-3.5 sm:p-5" aria-label={s.title}>
       <p className="mb-2 font-semibold text-print">{s.title}</p>
       {s.text !== undefined && <p className="read">{s.text}</p>}
       {s.table !== undefined && (
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[18rem] border-collapse tabular-nums">
+          <table className="w-full border-collapse tabular-nums">
             <caption className="pb-2 text-left text-sm text-soft">{s.table.caption} หน่วย: {s.table.unit}</caption>
-            <thead><tr>{s.table.head.map((h, i) => <th key={h} scope="col" className={`border-b-2 border-rule px-2 py-1.5 font-semibold ${i === 0 ? 'text-left' : 'text-right'}`}>{h}</th>)}</tr></thead>
-            <tbody>{s.table.rows.map((r) => <tr key={r[0]}>{r.map((c, i) => i === 0 ? <th key={i} scope="row" className="border-b border-rule px-2 py-1.5 text-left font-normal">{c}</th> : <td key={i} className="border-b border-rule px-2 py-1.5 text-right">{c}</td>)}</tr>)}</tbody>
+            <thead><tr>{s.table.head.map((h, i) => <th key={h} scope="col" className={`border-b-2 border-rule px-1.5 py-1.5 sm:px-2 font-semibold ${i === 0 ? 'text-left' : 'text-right'}`}>{h}</th>)}</tr></thead>
+            <tbody>{s.table.rows.map((r) => <tr key={r[0]}>{r.map((c, i) => i === 0 ? <th key={i} scope="row" className="border-b border-rule px-1.5 py-1.5 sm:px-2 text-left font-normal">{c}</th> : <td key={i} className="border-b border-rule px-1.5 py-1.5 sm:px-2 text-right">{c}</td>)}</tr>)}</tbody>
           </table>
         </div>
       )}
@@ -38,19 +39,37 @@ export function StimulusView({ s }: { s: Stimulus }): ReactNode {
   );
 }
 
-interface Props { item: PublicItem; choice: number | null; feedback: Feedback | null; onChoose?: ((i: number) => void) | undefined; name: string }
-
-export function Question({ item, choice, feedback, onChoose, name }: Props): ReactNode {
+/** The material a question is about. Beside the question where there is room; otherwise above it, and one tap away once most of it has scrolled off. */
+function Material({ s, peek }: { s: Stimulus; peek: boolean }): ReactNode {
+  const box = useRef<HTMLDivElement>(null), drawer = useRef<HTMLDialogElement>(null);
+  const [gone, setGone] = useState(false);
+  useEffect(() => {
+    if (!peek || box.current === null) return;
+    const watch = new IntersectionObserver(([e]) => { setGone(e !== undefined && !e.isIntersecting && e.boundingClientRect.top < 0); }, { rootMargin: '-50% 0px 0px' });
+    watch.observe(box.current);
+    return () => { watch.disconnect(); };
+  }, [peek]);
   return (
+    <div ref={box} className="split:sticky split:top-(--beside-top) split:max-h-[calc(100dvh-var(--beside-top)-var(--beside-bottom))] split:overflow-y-auto split:overscroll-contain split:rounded-lg">
+      <StimulusView s={s} />
+      {peek && gone && <button type="button" className="fixed inset-x-0 top-(--bar,0px) z-[9] flex min-h-11 items-center justify-center gap-2 border-b border-rule bg-tint font-semibold text-print split:hidden" onClick={() => { drawer.current?.showModal(); }}>{s.table !== undefined ? 'ดูตารางอีกครั้ง' : s.figures !== undefined ? 'ดูชุดรูปอีกครั้ง' : 'ดูข้อความอีกครั้ง'}</button>}
+      {peek && <Drawer ref={drawer} title="ข้อมูลของข้อนี้"><StimulusView s={s} /></Drawer>}
+    </div>
+  );
+}
+
+interface Props { item: PublicItem; choice: number | null; feedback: Feedback | null; onChoose?: ((i: number) => void) | undefined; name: string; peek?: boolean; children?: ReactNode }
+
+export function Question({ item, choice, feedback, onChoose, name, peek = false, children }: Props): ReactNode {
+  const ask = (
     <div className="space-y-5">
-      {item.stimulus !== undefined && <StimulusView s={item.stimulus} />}
       <fieldset disabled={onChoose === undefined}>
         <legend className="read mb-4 font-[600]"><Marked text={item.stem} /></legend>
         <div className="grid gap-2.5">
           {item.choices.map((text, i) => {
             const right = feedback?.answer === i, wrong = feedback !== null && choice === i && !right, figure = item.choiceFigures?.[i];
             return (
-              <label key={i} className={`flex min-h-12 items-center gap-3 rounded-lg border px-3 py-2 ${right ? 'border-print bg-tint' : wrong ? 'border-wrong bg-wrong-tint' : choice === i ? 'border-lead bg-sheet' : 'border-rule bg-sheet'} ${onChoose === undefined ? 'cursor-default' : 'hover:border-print'} has-focus-visible:outline-3 has-focus-visible:outline-pencil`}>
+              <label key={i} className={`flex min-h-13 items-center gap-3 rounded-lg border px-3 py-2 short:min-h-11 short:py-1 ${right ? 'border-print bg-tint' : wrong ? 'border-wrong bg-wrong-tint' : choice === i ? 'border-lead bg-sheet' : 'border-rule bg-sheet'} ${onChoose === undefined ? 'cursor-default' : 'hover:border-print active:bg-tint'} has-focus-visible:outline-3 has-focus-visible:outline-pencil`}>
                 <input type="radio" name={name} value={i} checked={choice === i} onChange={() => onChoose?.(i)} className="sr-only" />
                 <span className={`bubble ${choice === i ? 'bubble-on' : ''}`} aria-hidden="true">{LETTERS[i]}</span>
                 <span className="read grow !leading-relaxed">{figure === undefined ? text : <><span className="sr-only">{text}</span><Figure figure={figure} /></>}</span>
@@ -61,8 +80,11 @@ export function Question({ item, choice, feedback, onChoose, name }: Props): Rea
           })}
         </div>
       </fieldset>
+      {children}
     </div>
   );
+  if (item.stimulus === undefined) return ask;
+  return <div className="space-y-5 split:grid split:grid-cols-2 split:items-start split:gap-8 split:space-y-0"><Material s={item.stimulus} peek={peek} />{ask}</div>;
 }
 
 export function Solution({ f }: { f: Feedback }): ReactNode {

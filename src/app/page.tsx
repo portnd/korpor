@@ -23,13 +23,13 @@ export default async function Page(): Promise<ReactNode> {
   const demo = itemByRef(DEMO);
   return (
     <>
-      <header className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6"><Mark /><Link className="link inline-flex min-h-11 items-center" href="/login">เข้าสู่ระบบ</Link></header>
-      <main className="mx-auto max-w-6xl space-y-16 px-4 pb-14 sm:px-6">
-        <section className="grid items-start gap-9 pt-5 lg:grid-cols-2 lg:gap-14 lg:pt-12">
+      <header className="edge mx-auto flex max-w-6xl items-center justify-between py-3"><Mark /><Link className="link inline-flex min-h-11 items-center" href="/login">เข้าสู่ระบบ</Link></header>
+      <main className="edge mx-auto max-w-6xl space-y-16 pb-14">
+        <section className="grid items-start gap-9 pt-5 split:grid-cols-2 lg:grid-cols-2 lg:gap-14 lg:pt-12">
           <div>
-            <h1 className="!text-[clamp(2rem,1.4rem+2.6vw,3.2rem)]">สอบ ก.พ. ภาค ก ต้องผ่านให้ครบทั้งสามวิชา</h1>
+            <h1 className="!text-[clamp(2rem,1.4rem+2.6vw,3.2rem)]"><span className="whitespace-nowrap">สอบ ก.พ. ภาค ก</span> ต้องผ่านให้<span className="whitespace-nowrap">ครบทั้งสามวิชา</span></h1>
             <p className="mt-5 max-w-xl text-lg">เก่งสองวิชาแต่ตกหนึ่งวิชาก็ไม่ผ่าน Korpor วัดว่าคุณขาดตรงไหน แล้วจัดแผนฝึกแต่ละวันให้ตรงจุดนั้น จนถึงวันสอบ</p>
-            <div className="mt-7 flex flex-wrap gap-3"><Link href="/signup" className="btn btn-main">เริ่มวัดระดับ</Link><Link href="/forecast" className="btn btn-plain">ดูแนวข้อสอบปี 2570</Link></div>
+            <div className="mt-7 grid gap-3 min-[26rem]:flex min-[26rem]:flex-wrap"><Link href="/signup" className="btn btn-main">เริ่มวัดระดับ</Link><Link href="/forecast" className="btn btn-plain">ดูแนวข้อสอบปี 2570</Link></div>
           </div>
           {demo !== null && <DemoQuestion solution={{ answer: demo.answer, steps: demo.steps, trap: demo.trap ?? null, source: demo.source ?? null }}
             item={{ position: 0, skill: demo.skill, stem: demo.stem, choices: demo.choices, stimulus: demo.stimulus, choice: null, guessed: false, flagged: false, seconds: 0, feedback: null }} />}
@@ -58,7 +58,7 @@ export default async function Page(): Promise<ReactNode> {
         </section>
         <section className="rounded-xl bg-tint p-6 sm:p-9"><h2 className="!text-2xl">เริ่มจากรู้ว่าตอนนี้อยู่ตรงไหน</h2><p className="mb-5 mt-1">ใช้เวลาราว 25 นาที เสร็จแล้วได้แผนฝึกของวันแรกทันที</p><Link href="/signup" className="btn btn-main">เริ่มวัดระดับ</Link></section>
       </main>
-      <footer className="border-t border-rule bg-sheet"><div className="mx-auto max-w-6xl px-4 py-6 sm:px-6"><Disclaimer /></div></footer>
+      <footer className="border-t border-rule bg-sheet"><div className="edge mx-auto max-w-6xl py-6"><Disclaimer /></div></footer>
     </>
   );
 }

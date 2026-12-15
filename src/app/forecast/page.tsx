@@ -65,11 +65,11 @@ export default async function Page(): Promise<ReactNode> {
           <li>หลายแหล่งลอกกันต่อ ๆ มา เรานับแหล่งที่มาจากต้นเดียวกันเป็นแหล่งเดียวเท่าที่ตรวจพบ ความแม่นยำย้อนหลังจึงอาจดูดีกว่าความจริง</li>
           <li>ขอบเขตวิชาในประกาศกว้างกว่าที่เคยออก หัวข้อที่คาดว่าออกน้อยยังมีบทเรียนและข้อฝึกให้</li>
         </ul>
-        <details><summary className="link w-fit py-1">ดูแหล่งข้อมูลทั้งหมด</summary><ul className="mt-2 space-y-1 text-sm">{CLAIM_SOURCES.map((u) => <li key={u} className="truncate">{/^https?:/.test(u) ? <a className="link" href={u} rel="noreferrer nofollow">{decodeURI(u)}</a> : u}</li>)}</ul></details>
+        <details><summary className="link flex min-h-11 w-fit items-center">ดูแหล่งข้อมูลทั้งหมด</summary><ul className="mt-2 text-sm">{CLAIM_SOURCES.map((u) => <li key={u} className="flex min-h-11 items-center">{/^https?:/.test(u) ? <a className="link truncate py-3" href={u} rel="noreferrer nofollow">{decodeURI(u)}</a> : u}</li>)}</ul></details>
       </section>
       <Disclaimer />
     </div>
   );
   if (user !== null) return <Shell active="/forecast">{body}</Shell>;
-  return <><header className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4 sm:px-6"><Link href="/"><Mark /></Link><Link className="btn btn-main" href="/signup">เริ่มวัดระดับ</Link></header><main className="mx-auto max-w-5xl px-4 pb-14 pt-5 sm:px-6">{body}</main></>;
+  return <><header className="edge mx-auto flex max-w-5xl items-center justify-between py-3"><Link href="/" className="inline-flex min-h-11 items-center"><Mark /></Link><Link className="btn btn-main" href="/signup">เริ่มวัดระดับ</Link></header><main className="edge mx-auto max-w-5xl pb-14 pt-5">{body}</main></>;
 }

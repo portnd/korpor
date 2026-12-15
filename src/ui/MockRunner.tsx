@@ -4,7 +4,9 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { finishAction, saveMockAction } from '@/app/actions';
 import { SKILLS, SUBJECTS, SUBJECT_IDS } from '@/engine/taxonomy';
 import type { SessionView } from '@/server/study';
+import { Drawer } from './Drawer';
 import { clock } from './format';
+import { nextMatch } from './next-match';
 import { Question } from './Question';
 
 interface Mark { choice: number | null; guessed: boolean; flagged: boolean; seconds: number }
@@ -92,17 +94,31 @@ export function MockRunner({ session }: { session: SessionView }): ReactNode {
 
   const item = items[at], mark = marks[at];
   if (item === undefined || mark === undefined) return null;
-  const blank = marks.filter((m) => m.choice === null).length, flagged = marks.filter((m) => m.flagged).length;
+  const blank = marks.filter((m) => m.choice === null).length, flagged = marks.filter((m) => m.flagged).length, last = at === items.length - 1;
+  const openSheet = (): void => { sheet.current?.showModal(); sheet.current?.querySelector('[aria-current=true]')?.scrollIntoView({ block: 'center' }); };
+  const ask = (): void => { sheet.current?.close(); dialog.current?.showModal(); };
+  /** To the next question that still needs something. */
+  const jump = (wanted: (m: Mark) => boolean): void => {
+    const n = nextMatch(marks, at, wanted);
+    if (n === undefined) return;
+    if (n === at) sheet.current?.close(); else go(n);
+  };
   const grid = (
-    <div className="space-y-4">
+    <div className="space-y-4" data-grid>
+      {(blank > 0 || flagged > 0) && (
+        <div className="flex flex-wrap gap-2">
+          {blank > 0 && <button type="button" className="btn btn-plain !min-h-11 grow !px-3 text-sm" onClick={() => { jump((m) => m.choice === null); }}>ไปข้อที่ยังไม่ตอบ ({blank})</button>}
+          {flagged > 0 && <button type="button" className="btn btn-plain !min-h-11 grow !px-3 text-sm" onClick={() => { jump((m) => m.flagged); }}><span aria-hidden="true" className="size-2.5 rounded-full bg-pencil" />ไปข้อที่ปักไว้ ({flagged})</button>}
+        </div>
+      )}
       {SUBJECT_IDS.map((s) => (
         <section key={s} aria-label={SUBJECTS[s].nameTh}>
           <p className="mb-1.5 text-sm font-semibold">{SUBJECTS[s].shortTh}</p>
-          <div className="grid grid-cols-10 gap-1 lg:grid-cols-5 xl:grid-cols-10">
+          <div className="grid grid-cols-[repeat(auto-fill,minmax(2.75rem,1fr))] gap-1.5">
             {items.map((q, n) => SKILLS[q.skill].subject === s && (
               <button key={n} type="button" onClick={() => { go(n); }} aria-current={n === at} aria-label={`ข้อ ${String(n + 1)} ${marks[n]?.choice === null ? 'ยังไม่ตอบ' : 'ตอบแล้ว'}${marks[n]?.flagged === true ? ' ปักไว้' : ''}`}
-                className={`relative grid aspect-square place-items-center rounded-full border text-[0.7rem] tracking-tight tabular-nums ${marks[n]?.choice === null ? 'border-print text-print' : 'border-lead bg-lead text-sheet'} ${n === at ? 'ring-3 ring-pencil' : ''}`}>
-                {n + 1}{marks[n]?.flagged === true && <span className="absolute -right-0.5 -top-0.5 size-2.5 rounded-full border border-sheet bg-pencil" />}
+                className={`relative grid aspect-square place-items-center rounded-full border text-sm tabular-nums ${marks[n]?.choice === null ? 'border-print text-print' : 'border-lead bg-lead text-sheet'} ${n === at ? 'ring-3 ring-pencil' : ''}`}>
+                {n + 1}{marks[n]?.flagged === true && <span className="absolute right-0 top-0 size-3 rounded-full border-2 border-sheet bg-pencil" />}
               </button>
             ))}
           </div>
@@ -111,40 +127,44 @@ export function MockRunner({ session }: { session: SessionView }): ReactNode {
     </div>
   );
   return (
-    <div className="pb-32">
+    <div className="pb-32 short:pb-20 [--bar:3.25rem] [--beside-bottom:6rem] [--beside-top:4.75rem] short:[--beside-bottom:4.5rem] short:[--beside-top:3.5rem]">
       <header className="sticky top-0 z-10 border-b border-rule bg-sheet">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 py-2.5 sm:px-6">
-          <h1 className="!text-base">{SUBJECTS[SKILLS[item.skill].subject].shortTh} <span className="font-normal text-soft">ข้อ {at + 1}</span></h1>
-          <p className="text-sm text-soft" role="status">{failed ? <span className="text-wrong">บันทึกไม่ได้ กำลังลองใหม่</span> : pending.size > 0 ? 'กำลังบันทึก' : 'บันทึกแล้ว'}</p>
-          <p className={`text-lg font-semibold tabular-nums ${left < 600 ? 'text-wrong' : ''}`} aria-label="เวลาที่เหลือ">{clock(left)}</p>
+        <div className="edge mx-auto flex min-h-13 max-w-7xl items-center justify-between gap-x-4 short:min-h-11">
+          <h1 className="!text-base">{SUBJECTS[SKILLS[item.skill].subject].shortTh} <span className="whitespace-nowrap font-normal text-soft">ข้อ {at + 1}</span></h1>
+          <p className="shrink-0 text-sm text-soft" role="status">{failed ? <span className="text-wrong">บันทึกไม่ได้ กำลังลองใหม่</span> : pending.size > 0 ? 'กำลังบันทึก' : 'บันทึกแล้ว'}</p>
+          <p className={`shrink-0 text-lg font-semibold tabular-nums ${left < 600 ? 'text-wrong' : ''}`} aria-label="เวลาที่เหลือ">{clock(left)}</p>
         </div>
       </header>
-      <div className="mx-auto grid max-w-6xl gap-8 px-4 pt-6 sm:px-6 lg:grid-cols-[minmax(0,1fr)_17rem]">
-        <main key={at} className="space-y-4">
-          <Question item={item} choice={mark.choice} feedback={null} onChoose={sending ? undefined : (c) => { update(at, { choice: c }); }} name={`q${String(at)}`} />
-          <div className="flex flex-wrap gap-x-6 gap-y-1">
-            <label className="flex min-h-11 items-center gap-2.5"><input type="checkbox" className="size-5 accent-print" checked={mark.flagged} onChange={(e) => { update(at, { flagged: e.target.checked }); }} />ปักไว้กลับมาดู</label>
-            <label className="flex min-h-11 items-center gap-2.5"><input type="checkbox" className="size-5 accent-print" checked={mark.guessed} onChange={(e) => { update(at, { guessed: e.target.checked }); }} />ข้อนี้เดา</label>
-            {mark.choice !== null && <button type="button" className="link min-h-11" onClick={() => { update(at, { choice: null }); }}>ล้างคำตอบ</button>}
-          </div>
+      <div className="edge mx-auto grid max-w-7xl gap-8 pt-6 short:pt-3 xl:grid-cols-[minmax(0,1fr)_20rem]">
+        <main key={at} className={item.stimulus === undefined ? 'mx-auto w-full max-w-3xl' : ''}>
+          <Question item={item} choice={mark.choice} feedback={null} onChoose={sending ? undefined : (c) => { update(at, { choice: c }); }} name={`q${String(at)}`} peek>
+            <div className="flex flex-wrap gap-x-6 gap-y-1">
+              <label className="flex min-h-11 items-center gap-2.5"><input type="checkbox" className="size-5 accent-print" checked={mark.flagged} onChange={(e) => { update(at, { flagged: e.target.checked }); }} />ปักไว้กลับมาดู</label>
+              <label className="flex min-h-11 items-center gap-2.5"><input type="checkbox" className="size-5 accent-print" checked={mark.guessed} onChange={(e) => { update(at, { guessed: e.target.checked }); }} />ข้อนี้เดา</label>
+              {mark.choice !== null && <button type="button" className="link min-h-11" onClick={() => { update(at, { choice: null }); }}>ล้างคำตอบ</button>}
+            </div>
+          </Question>
         </main>
-        <aside className="sheet hidden h-fit p-4 lg:sticky lg:top-20 lg:block">{grid}</aside>
+        <aside className="sheet sticky top-19 hidden h-fit max-h-[calc(100dvh-11rem)] overflow-y-auto overscroll-contain p-4 xl:block">{grid}</aside>
       </div>
-      <footer className="fixed inset-x-0 bottom-0 border-t border-rule bg-sheet pb-[env(safe-area-inset-bottom)]">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3 sm:px-6">
+      <footer className="dock">
+        {/* Back and forward sit under the two thumbs of someone holding a tablet. */}
+        <div className="edge mx-auto flex max-w-7xl items-center justify-between gap-2 py-3 short:py-1.5">
+          <button type="button" className="btn btn-plain !px-3 sm:min-w-36" disabled={at === 0} onClick={() => { go(at - 1); }}>ก่อนหน้า</button>
           <div className="flex gap-2">
-            <button type="button" className="btn btn-plain !px-3.5" disabled={at === 0} onClick={() => { go(at - 1); }}>ก่อนหน้า</button>
-            <button type="button" className="btn btn-plain !px-3.5" disabled={at === items.length - 1} onClick={() => { go(at + 1); }}>ถัดไป</button>
-            <button type="button" className="btn btn-plain !px-3.5 lg:hidden" onClick={() => { sheet.current?.showModal(); }}>ทุกข้อ</button>
+            <button type="button" className="btn btn-plain !px-3 tabular-nums xl:hidden" aria-label={`กระดาษคำตอบ ตอบแล้ว ${String(items.length - blank)} จาก ${String(items.length)} ข้อ`} onClick={openSheet}><span className="hidden min-[22.5rem]:inline">ตอบแล้ว</span>{items.length - blank}/{items.length}</button>
+            {!last && <button type="button" className="btn btn-plain hidden sm:inline-flex" disabled={sending} onClick={ask}>{sending ? 'กำลังส่ง' : 'ส่งข้อสอบ'}</button>}
           </div>
-          <button type="button" className="btn btn-main" disabled={sending} onClick={() => { dialog.current?.showModal(); }}>{sending ? 'กำลังส่ง' : <>ส่ง<span className="hidden sm:-ml-2 sm:inline">ข้อสอบ</span></>}</button>
+          {last
+            ? <button type="button" className="btn btn-main !px-3 sm:min-w-36" disabled={sending} onClick={ask}>{sending ? 'กำลังส่ง' : 'ส่งข้อสอบ'}</button>
+            : <button type="button" className="btn btn-main min-w-24 !px-3 sm:min-w-36" disabled={sending} onClick={() => { go(at + 1); }}>ถัดไป</button>}
         </div>
       </footer>
-      <dialog ref={sheet} aria-label="กระดาษคำตอบ" className="m-auto w-[min(26rem,calc(100vw-2rem))] rounded-xl border border-rule bg-sheet p-5 text-ink backdrop:bg-black/50">{grid}<button type="button" className="btn btn-plain mt-4 w-full" onClick={() => { sheet.current?.close(); }}>ปิด</button></dialog>
+      <Drawer ref={sheet} title="กระดาษคำตอบ" foot={<button type="button" className="btn btn-main w-full" disabled={sending} onClick={ask}>ส่งข้อสอบ</button>}>{grid}</Drawer>
       <dialog ref={dialog} aria-labelledby="hand-in" className="m-auto w-[min(26rem,calc(100vw-2rem))] rounded-xl border border-rule bg-sheet p-6 text-ink backdrop:bg-black/50">
         <h2 id="hand-in">ส่งข้อสอบเลยไหม</h2>
         <p className="mt-2 text-soft">{blank === 0 ? 'ตอบครบทุกข้อแล้ว' : `ยังไม่ตอบ ${String(blank)} ข้อ ข้อที่เว้นไว้ไม่ได้คะแนน`}{flagged > 0 && ` ปักไว้ ${String(flagged)} ข้อ`} ส่งแล้วแก้คำตอบไม่ได้</p>
-        <div className="mt-5 flex justify-end gap-2">
+        <div className="mt-5 grid grid-cols-2 gap-2">
           <button type="button" className="btn btn-plain" onClick={() => { dialog.current?.close(); }}>ทำต่อ</button>
           <button type="button" className="btn btn-main" onClick={() => { dialog.current?.close(); void handIn(); }}>ส่งข้อสอบ</button>
         </div>

@@ -14,9 +14,16 @@
   --lead: light-dark(#333d44, #d6dde0);
   --pencil: light-dark(#f4b92f, #f0b938);
   --pencil-ink: #231a02;
+  /* Space kept free above and below material that stays beside a question. */
+  --beside-top: 5.5rem;
+  --beside-bottom: 1rem;
   --wrong: light-dark(#b3261e, #ff9a8f);
   --wrong-tint: light-dark(#fbe7e4, #3a201d);
 }
+/* Room for two columns side by side: tablets and phones held sideways, and any desktop. */
+@custom-variant split (@media (min-width: 50rem) and (orientation: landscape));
+/* A phone held sideways: bars shrink so the question keeps the height. */
+@custom-variant short (@media (max-height: 30rem) and (orientation: landscape));
 @theme inline {
   --color-paper: var(--paper);
   --color-sheet: var(--sheet);
@@ -36,12 +43,16 @@
 }
 @layer base {
   * { min-width: 0; border-color: var(--rule); }
-  html { scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+  html { scroll-padding: 5rem 0 6rem; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+  html:has(dialog[open]) { overflow: hidden; }
+  /* A tablet is read from further away than a phone. */
+  @media (min-width: 48rem) and (min-height: 30.01rem) { html { font-size: 106.25%; } }
   body { background: var(--paper); color: var(--ink); font-family: var(--font-sans); font-size: 1rem; line-height: 1.65; overflow-x: clip; }
   h1, h2, h3 { font-weight: 600; line-height: 1.3; text-wrap: balance; }
   h1 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.3rem); }
   h2 { font-size: 1.25rem; }
   h3 { font-size: 1.05rem; }
+  a, button, summary, label, input, select { touch-action: manipulation; }
   button, summary, label:has(input) { cursor: pointer; }
   button:disabled { cursor: default; }
   :focus-visible { outline: 3px solid var(--pencil); outline-offset: 2px; border-radius: 4px; }
@@ -50,18 +61,52 @@
 @layer components {
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.9rem; padding: .55rem 1.25rem; border-radius: .5rem; border: 1px solid transparent; font-weight: 600; text-align: center; flex: none; }
   .btn-main { background: var(--print); color: var(--print-ink); }
-  .btn-main:hover:not(:disabled) { background: color-mix(in oklab, var(--print) 88%, var(--ink)); }
   .btn-plain { border-color: var(--rule); background: var(--sheet); color: var(--ink); }
-  .btn-plain:hover:not(:disabled) { border-color: var(--print); }
+  /* Hover only where there is a pointer, or the colour sticks after a tap. */
+  @media (hover: hover) {
+    .btn-main:hover:not(:disabled) { background: color-mix(in oklab, var(--print) 88%, var(--ink)); }
+    .btn-plain:hover:not(:disabled) { border-color: var(--print); }
+  }
+  .btn-main:active:not(:disabled) { background: color-mix(in oklab, var(--print) 80%, var(--ink)); }
+  .btn-plain:active:not(:disabled) { background: var(--tint); }
   .btn:disabled { opacity: .5; }
   .sheet { background: var(--sheet); border: 1px solid var(--rule); border-radius: .75rem; }
   .field { display: block; width: 100%; min-height: 2.9rem; padding: .5rem .8rem; border: 1px solid var(--rule); border-radius: .5rem; background: var(--sheet); color: var(--ink); font-size: 1rem; }
   .link { color: var(--print); text-decoration: underline; text-underline-offset: 3px; }
   .read { font-family: var(--font-read); font-size: 1.08rem; line-height: 1.85; white-space: pre-line; overflow-wrap: break-word; }
+  /* Page edges that stay clear of a notch or a rounded corner. */
+  .edge { padding-inline: max(1rem, env(safe-area-inset-left)) max(1rem, env(safe-area-inset-right)); }
+  @media (min-width: 40rem) { .edge { padding-inline: max(1.5rem, env(safe-area-inset-left)) max(1.5rem, env(safe-area-inset-right)); } }
+  /* The bar under the thumbs. */
+  .dock { position: fixed; inset: auto 0 0; z-index: 10; border-top: 1px solid var(--rule); background: var(--sheet); padding-bottom: env(safe-area-inset-bottom); }
+  /* A panel over the page: up from the bottom on a phone, in from the right on a tablet. */
+  .drawer { margin: auto 0 0; width: 100%; max-width: none; max-height: 88dvh; border-top: 1px solid var(--rule); border-radius: 1rem 1rem 0 0; background: var(--sheet); color: var(--ink); overflow: hidden; padding-bottom: env(safe-area-inset-bottom); }
+  .drawer[open] { display: flex; flex-direction: column; }
+  .drawer::backdrop { background: rgb(0 0 0 / .5); }
+  @media (min-width: 48rem), (orientation: landscape) and (min-width: 40rem) {
+    .drawer { margin: 0 0 0 auto; width: min(26rem, 60vw); height: 100dvh; max-height: none; border: 0; border-left: 1px solid var(--rule); border-radius: 0; padding-right: env(safe-area-inset-right); }
+  }
+  /* A table of sentences reads as cards on a phone: each cell carries its column's name. */
+  @media (max-width: 39.99rem) {
+    .cards, .cards tbody, .cards tr, .cards td { display: block; }
+    .cards thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .cards tr { padding: .8rem 1rem; border-bottom: 1px solid var(--rule); }
+    .cards tr:last-child { border-bottom: 0; }
+    .cards td { padding: 0 !important; border: 0 !important; }
+    .cards td:first-child { font-weight: 600; }
+    .cards td + td { margin-top: .3rem; }
+    .cards td + td::before { content: attr(data-head); display: block; font-size: .875rem; color: var(--soft); }
+  }
   .bubble { display: inline-grid; place-items: center; flex: none; width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 1.5px solid var(--print); color: var(--print); font-weight: 600; font-size: .95rem; line-height: 1; }
   .bubble-on { background: var(--lead); border-color: var(--lead); color: var(--sheet); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .fade-in { animation: fade .25s ease-out; }
+  .drawer[open] { animation: rise .22s ease-out; }
+  .drawer[open]::backdrop { animation: dim .22s ease-out; }
+  @media (min-width: 48rem), (orientation: landscape) and (min-width: 40rem) { .drawer[open] { animation-name: slide; } }
+  @keyframes rise { from { transform: translateY(30%); } }
+  @keyframes slide { from { transform: translateX(30%); } }
+  @keyframes dim { from { opacity: 0; } }
   @keyframes fade { from { opacity: 0; transform: translateY(6px); } }
 }

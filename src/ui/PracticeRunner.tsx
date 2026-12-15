@@ -1,4 +1,5 @@
 'use client';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { answerAction, finishAction } from '@/app/actions';
@@ -19,7 +20,7 @@ export function PracticeRunner({ session }: { session: SessionView }): ReactNode
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [over, setOver] = useState(false);
-  const heading = useRef<HTMLHeadingElement>(null);
+  const heading = useRef<HTMLHeadingElement>(null), result = useRef<HTMLDivElement>(null);
   const seconds = useVisibleSeconds(at);
   const item = items[at], check = session.kind === 'diagnostic';
   const feedback = item?.feedback ?? null;
@@ -47,6 +48,14 @@ export function PracticeRunner({ session }: { session: SessionView }): ReactNode
     if (over || open < 0) router.refresh(); else move(open);
   }, [items, at, over, router, move]);
 
+  // On a phone the verdict and the method land below the fold, so bring them up.
+  const shown = feedback !== null;
+  useEffect(() => {
+    const top = result.current?.getBoundingClientRect().top;
+    if (!shown || top === undefined || top < window.innerHeight * 0.6) return;
+    result.current?.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }, [shown, at]);
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent): void => {
       if (e.ctrlKey || e.metaKey || e.altKey || (e.target instanceof HTMLElement && e.target.closest('textarea, select, summary, a, button') !== null)) return;
@@ -60,37 +69,42 @@ export function PracticeRunner({ session }: { session: SessionView }): ReactNode
 
   if (item === undefined) return null;
   const leave = async (): Promise<void> => { setBusy(true); await finishAction(session.id); router.refresh(); };
+  const width = item.stimulus === undefined ? 'max-w-3xl' : 'max-w-3xl split:max-w-6xl';
   return (
-    <div className="mx-auto max-w-3xl px-4 pb-36 pt-5 sm:px-6">
-      <header className="mb-5 space-y-2">
-        <div className="flex items-baseline justify-between gap-3 text-sm text-soft">
-          <h1 ref={heading} tabIndex={-1} className="!text-base !outline-none">{check ? 'วัดระดับ' : SKILLS[item.skill].nameTh}</h1>
-          <span className="tabular-nums">ข้อ {at + 1} จาก {session.total}</span>
-        </div>
-        <div className="h-1.5 rounded-full bg-rule" role="progressbar" aria-label="ทำไปแล้ว" aria-valuenow={at} aria-valuemin={0} aria-valuemax={session.total}><div className="h-full rounded-full bg-print" style={{ width: `${String((100 * at) / session.total)}%` }} /></div>
-        {check && at === 0 && <p className="text-soft">ข้อต่อไปจะยากขึ้นหรือง่ายลงตามคำตอบของคุณ ข้อไหนไม่รู้ให้ติ๊กว่าเดา แผนเรียนจะแม่นขึ้น</p>}
-      </header>
-      <div key={item.position} className="fade-in space-y-5">
-        <Question item={item} choice={feedback === null ? choice : item.choice} feedback={feedback} onChoose={feedback === null && !busy ? setChoice : undefined} name={`q${String(item.position)}`} />
-        {feedback !== null && (
-          <div className="space-y-4">
-            <p role="status" className={`text-lg font-semibold ${feedback.correct ? 'text-print' : 'text-wrong'}`}>{feedback.correct ? (item.guessed ? 'ถูก แต่ยังนับว่าเดา ดูวิธีคิดให้แน่ใจ' : 'ถูกต้อง') : 'ยังไม่ถูก ดูวิธีคิดด้านล่าง'}</p>
-            <Solution f={feedback} />
-            <Report sessionId={session.id} position={item.position} />
+    <div className="pb-32 short:pb-20 [--beside-bottom:6rem] [--beside-top:1rem] short:[--beside-bottom:4.5rem]">
+      <div className={`edge mx-auto ${width}`}>
+        <header className="space-y-1.5 pb-5 pt-2 short:pb-3 short:pt-1">
+          <div className="flex items-center justify-between gap-3 text-sm text-soft">
+            <Link href="/home" className="-ml-2 inline-flex min-h-11 shrink-0 items-center px-2 font-semibold text-print" aria-label="ออกไปหน้าวันนี้ ทำต่อทีหลังได้">ออก</Link>
+            <h1 ref={heading} tabIndex={-1} className="truncate !text-base !outline-none">{check ? 'วัดระดับ' : SKILLS[item.skill].nameTh}</h1>
+            <span className="shrink-0 tabular-nums">ข้อ {at + 1} จาก {session.total}</span>
           </div>
-        )}
+          <div className="h-1.5 rounded-full bg-rule" role="progressbar" aria-label="ทำไปแล้ว" aria-valuenow={at} aria-valuemin={0} aria-valuemax={session.total}><div className="h-full rounded-full bg-print" style={{ width: `${String((100 * at) / session.total)}%` }} /></div>
+          {check && at === 0 && <p className="pt-1 text-soft">ข้อต่อไปจะยากขึ้นหรือง่ายลงตามคำตอบของคุณ ข้อไหนไม่รู้ให้ติ๊กว่าเดา แผนเรียนจะแม่นขึ้น</p>}
+        </header>
+        <div key={item.position} className="fade-in">
+          <Question item={item} choice={feedback === null ? choice : item.choice} feedback={feedback} onChoose={feedback === null && !busy ? setChoice : undefined} name={`q${String(item.position)}`} peek>
+            {feedback !== null && (
+              <div ref={result} className="scroll-mt-14 space-y-4">
+                <p role="status" className={`text-lg font-semibold ${feedback.correct ? 'text-print' : 'text-wrong'}`}>{feedback.correct ? (item.guessed ? 'ถูก แต่ยังนับว่าเดา ดูวิธีคิดให้แน่ใจ' : 'ถูกต้อง') : 'ยังไม่ถูก ดูวิธีคิดด้านล่าง'}</p>
+                <Solution f={feedback} />
+                <Report sessionId={session.id} position={item.position} />
+              </div>
+            )}
+          </Question>
+        </div>
       </div>
-      <footer className="fixed inset-x-0 bottom-0 border-t border-rule bg-sheet pb-[env(safe-area-inset-bottom)]">
-        {error !== null && <p role="alert" className="mx-auto max-w-3xl px-4 pt-2 text-wrong sm:px-6">{error}</p>}
-        <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <footer className="dock">
+        {error !== null && <p role="alert" className={`edge mx-auto pt-2 text-wrong ${width}`}>{error}</p>}
+        <div className={`edge mx-auto flex items-center justify-between gap-3 py-3 short:py-1.5 ${width}`}>
           {feedback === null
-            ? <label className="flex min-h-11 items-center gap-2.5"><input type="checkbox" checked={guessed} onChange={(e) => { setGuessed(e.target.checked); }} className="size-5 accent-print" />ข้อนี้เดา</label>
-            : <span />}
-          <div className="flex gap-2">
-            {!check && feedback === null && at > 0 && <button type="button" className="btn btn-plain" disabled={busy} onClick={() => void leave()}>พอแค่นี้</button>}
+            ? <label className="flex min-h-11 shrink-0 items-center gap-2.5 pr-2"><input type="checkbox" checked={guessed} onChange={(e) => { setGuessed(e.target.checked); }} className="size-5 accent-print" />ข้อนี้เดา</label>
+            : <strong aria-hidden="true" className={feedback.correct ? 'text-print' : 'text-wrong'}>{feedback.correct ? 'ถูกต้อง' : 'ยังไม่ถูก'}</strong>}
+          <div className="flex grow justify-end gap-2">
+            {!check && feedback === null && at > 0 && <button type="button" className="btn btn-plain !px-3.5" disabled={busy} onClick={() => void leave()}>พอแค่นี้</button>}
             {feedback === null
-              ? <button type="button" className="btn btn-main" disabled={choice === null || busy} onClick={() => void submit()}>{busy ? 'กำลังส่ง' : check ? 'ตอบ' : 'ตรวจคำตอบ'}</button>
-              : <button type="button" className="btn btn-main" onClick={next}>{over ? 'ดูสรุปผล' : 'ข้อต่อไป'}</button>}
+              ? <button type="button" className="btn btn-main grow !px-3.5 sm:min-w-44 sm:grow-0" disabled={choice === null || busy} onClick={() => void submit()}>{busy ? 'กำลังส่ง' : check ? 'ตอบ' : 'ตรวจคำตอบ'}</button>
+              : <button type="button" className="btn btn-main max-w-72 grow sm:min-w-44 sm:grow-0" onClick={next}>{over ? 'ดูสรุปผล' : 'ข้อต่อไป'}</button>}
           </div>
         </div>
       </footer>

@@ -8,7 +8,7 @@ export function ReadinessPanel({ r }: { r: Readiness }): ReactNode {
   return (
     <section aria-labelledby="ready" className="sheet p-5 sm:p-7">
       <h2 id="ready">ถ้าสอบวันนี้</h2>
-      <p className="mt-1"><span className="text-2xl font-semibold">โอกาสผ่านครบสามวิชา {chanceText(r.pass)}</span></p>
+      <p className="mt-1"><span className="text-xl font-semibold sm:text-2xl">โอกาสผ่านครบสามวิชา <span className="whitespace-nowrap">{chanceText(r.pass)}</span></span></p>
       <div className="mt-5 space-y-5">
         {SUBJECT_IDS.map((s) => {
           const x = r.subjects[s], low = Math.max(0, Math.round(x.expected - 1.28 * x.sd)), high = Math.min(x.total, Math.round(x.expected + 1.28 * x.sd));

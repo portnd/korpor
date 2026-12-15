@@ -8,9 +8,9 @@ export function AuthForm({ mode }: { mode: 'in' | 'up' }): ReactNode {
   const up = mode === 'up';
   const [state, action, pending] = useActionState(up ? signUpAction : signInAction, { error: null });
   return (
-    <main className="mx-auto max-w-sm px-4 py-12">
-      <Link href="/"><Mark /></Link>
-      <h1 className="mb-6 mt-8">{up ? 'สร้างบัญชี' : 'เข้าสู่ระบบ'}</h1>
+    <main className="mx-auto max-w-sm px-4 py-8 sm:py-16 short:py-4">
+      <Link href="/" className="inline-flex min-h-11 items-center"><Mark /></Link>
+      <h1 className="mb-6 mt-5">{up ? 'สร้างบัญชี' : 'เข้าสู่ระบบ'}</h1>
       <form action={action} className="space-y-4">
         {up && <label className="block">ชื่อที่อยากให้เรียก<input className="field mt-1" name="name" autoComplete="nickname" required maxLength={60} /></label>}
         <label className="block">อีเมล<input className="field mt-1" name="email" type="email" autoComplete="email" required maxLength={254} /></label>

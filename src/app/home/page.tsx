@@ -39,16 +39,16 @@ export default async function Page(): Promise<ReactNode> {
     <Shell active="/home">
       <p className="text-soft">{round === undefined ? 'ยังไม่ได้เลือกรอบสอบ' : home.daysToExam !== null && home.daysToExam > 0 ? <>{round.label} <strong className="text-ink">อีก {home.daysToExam} วัน</strong></> : <>สอบ {round.label} แล้ว <Link className="link" href="/setup">แจ้งผลสอบ</Link></>}</p>
       <h1 className="mt-1">{next < 0 ? `วันนี้ครบแล้ว คุณ${user.name}` : `สวัสดีคุณ${user.name} วันนี้ทำตามนี้`}</h1>
-      {home.openMock !== null && <p className="mt-4 rounded-lg border-2 border-pencil bg-sheet p-4">มีข้อสอบเสมือนจริงที่ยังไม่ส่ง เวลายังเดินอยู่ <Link className="link font-semibold" href={`/session/${home.openMock}`}>กลับไปทำต่อ</Link></p>}
-      {home.unfinished !== null && <p className="mt-4 rounded-lg border border-rule bg-sheet p-4">ทำค้างไว้: {home.unfinished.title} <Link className="link font-semibold" href={`/session/${home.unfinished.id}`}>ทำต่อ</Link></p>}
+      {home.openMock !== null && <Link href={`/session/${home.openMock}`} className="mt-4 flex items-center justify-between gap-4 rounded-lg border-2 border-pencil bg-sheet p-4 active:bg-tint"><span>มีข้อสอบเสมือนจริงที่ยังไม่ส่ง เวลายังเดินอยู่</span><span className="link shrink-0 font-semibold">กลับไปทำต่อ</span></Link>}
+      {home.unfinished !== null && <Link href={`/session/${home.unfinished.id}`} className="mt-4 flex items-center justify-between gap-4 rounded-lg border border-rule bg-sheet p-4 active:bg-tint"><span>ทำค้างไว้: {home.unfinished.title}</span><span className="link shrink-0 font-semibold">ทำต่อ</span></Link>}
       <ol className="sheet mt-5 divide-y divide-rule">
         {plan.map(({ step, done }, i) => {
           const d = describe(step);
           return (
-            <li key={i} className={`flex items-center gap-4 p-4 sm:px-6 sm:py-5 ${done ? 'text-soft' : ''}`}>
-              <span className={`bubble ${done ? 'bubble-on' : ''}`} aria-hidden="true">{i + 1}</span>
-              <div className="grow"><h2 className="!text-lg">{d.title}</h2><p className="text-soft">{d.why}</p><p className="text-sm text-soft">ราว {step.minutes} นาที</p></div>
-              {done ? <strong className="shrink-0 text-print">เสร็จแล้ว</strong> : <div className="shrink-0"><Go s={step} plain={i !== next} /></div>}
+            <li key={i} className={`flex flex-wrap items-center gap-x-4 gap-y-3 p-4 sm:flex-nowrap sm:px-6 sm:py-5 ${done ? 'text-soft' : ''}`}>
+              <span className={`bubble self-start sm:self-center ${done ? 'bubble-on' : ''}`} aria-hidden="true">{i + 1}</span>
+              <div className="flex-1"><h2 className="!text-lg">{d.title}</h2><p className="text-soft">{d.why}</p><p className="text-sm text-soft">ราว {step.minutes} นาที</p></div>
+              {done ? <strong className="shrink-0 text-print">เสร็จแล้ว</strong> : <div className="w-full shrink-0 sm:w-auto [&_.btn]:w-full sm:[&_.btn]:min-w-24"><Go s={step} plain={i !== next} /></div>}
             </li>
           );
         })}
@@ -57,11 +57,11 @@ export default async function Page(): Promise<ReactNode> {
       {profile.diagnosed && (
         <div className="mt-8 grid items-start gap-6 lg:grid-cols-[3fr_2fr]">
           <ReadinessPanel r={home.readiness} />
-          <div className="space-y-6">
+          <div className="grid items-start gap-6 md:grid-cols-2 lg:grid-cols-1">
             <section className="sheet p-5 sm:p-6">
               <h2>ฝึกเรื่องไหนคุ้มที่สุดตอนนี้</h2>
               <ul className="mt-3 divide-y divide-rule">
-                {ranked.slice(0, 5).map((v) => <li key={v.skill} className="flex min-h-11 items-center justify-between gap-3 py-2"><Link className="link" href={`/lesson/${v.skill}`}>{SKILLS[v.skill].nameTh}</Link><span className="shrink-0 text-sm tabular-nums text-soft">ทำได้ราว {Math.round(masteryOf(learner[SKILLS[v.skill].subject], v.skill).expected * 10) * 10}%</span></li>)}
+                {ranked.slice(0, 5).map((v) => <li key={v.skill}><Link className="flex min-h-12 items-center justify-between gap-3 py-2 active:bg-tint" href={`/lesson/${v.skill}`}><span className="link">{SKILLS[v.skill].nameTh}</span><span className="shrink-0 text-sm tabular-nums text-soft">ทำได้ราว {Math.round(masteryOf(learner[SKILLS[v.skill].subject], v.skill).expected * 10) * 10}%</span></Link></li>)}
               </ul>
               <p className="mt-2 text-sm text-soft">เรียงจากคะแนนที่น่าจะเพิ่ม น้ำหนักในข้อสอบ และเวลาที่ต้องใช้</p>
             </section>

@@ -18,7 +18,7 @@ export function DeleteForm(): ReactNode {
   const [state, action, pending] = useActionState(deleteAccountAction, { error: null });
   return (
     <details>
-      <summary className="link w-fit">ลบบัญชี</summary>
+      <summary className="link flex min-h-11 w-fit items-center">ลบบัญชี</summary>
       <form action={action} className="mt-3 max-w-sm space-y-3">
         <p>ลบบัญชี คำตอบ และผลสอบทั้งหมดทันที กู้คืนไม่ได้</p>
         <label className="block">รหัสผ่าน<input className="field mt-1" type="password" name="password" autoComplete="current-password" required maxLength={200} /></label>
