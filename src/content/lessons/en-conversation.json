@@ -1,7 +1,7 @@
 {
   "skill": "en-conversation",
   "title": "บทสนทนา: อ่านประโยคหลังช่องว่างก่อนเลือก",
-  "minutes": 10,
+  "minutes": 17,
   "goal": "เลือกคำตอบที่เข้ากับทั้งประโยคหน้าและประโยคหลังช่องว่างได้ ในสถานการณ์ที่ทำงาน โทรศัพท์ ร้านค้า และการเดินทาง",
   "sections": [
     {
@@ -16,6 +16,36 @@
         "อ่านประโยคก่อนช่องว่าง: เขาถาม ขอ เสนอ ชวน หรือขอโทษ",
         "อ่านประโยคหลังช่องว่าง: เขาขอบคุณ ตกลง เปลี่ยนแผน หรือแปลกใจ",
         "ใส่คำตอบลงไปแล้วอ่านทั้งเรื่องอีกรอบ"
+      ],
+      "examples": [
+        {
+          "show": "ที่ร้านกาแฟ\nClerk: Would you like some cake? (รับเค้กไหมคะ)\nCustomer: _____\nClerk: OK. Just the coffee, then. (ได้ค่ะ งั้นรับแค่กาแฟนะคะ)\n(Yes, please. / No, thank you.)",
+          "notes": [
+            "Clerk คือพนักงาน Customer คือลูกค้า ช่องว่างนี้ลูกค้าพูด",
+            "ประโยคก่อนช่องว่าง พนักงานเสนอเค้ก ลูกค้าจะรับหรือไม่รับก็ได้ ยังตัดสินไม่ได้",
+            "ประโยคหลังช่องว่าง Just the coffee แปลว่าแค่กาแฟ ลูกค้าจึงไม่เอาเค้ก",
+            "ใส่ Yes, please. (เอาค่ะ) แล้วอ่านต่อ จะได้ว่า เอาค่ะ ตามด้วย งั้นรับแค่กาแฟนะคะ ซึ่งขัดกัน"
+          ],
+          "answer": "No, thank you. (ไม่เอาค่ะ ขอบคุณ)"
+        },
+        {
+          "show": "ที่ร้านกาแฟ\nClerk: Would you like some cake? (รับเค้กไหมคะ)\nCustomer: _____\nClerk: Chocolate or banana? (ช็อกโกแลตหรือกล้วยดีคะ)\n(Yes, please. / No, thank you.)",
+          "notes": [
+            "ประโยคก่อนช่องว่างเหมือนตัวอย่างที่แล้วทุกคำ ต่างกันแค่ประโยคหลัง",
+            "พนักงานถามต่อว่าเอารสไหน แปลว่าลูกค้าตอบรับแล้ว",
+            "ถ้าลูกค้าตอบ No, thank you. พนักงานก็ไม่ต้องถามรส"
+          ],
+          "answer": "Yes, please. (เอาค่ะ) ประโยคหลังเปลี่ยน คำตอบก็เปลี่ยน"
+        },
+        {
+          "show": "ที่ช่องขายตั๋วรถ\nPassenger: One ticket to Rayong, please. (ขอตั๋วไประยองหนึ่งใบ)\nClerk: _____\nPassenger: At nine, please. (เก้าโมงค่ะ)\n(How much is the ticket? / What time would you like to leave?)",
+          "notes": [
+            "Passenger คือผู้โดยสาร ช่องว่างนี้คนขายตั๋วพูด",
+            "How much is the ticket? แปลว่าตั๋วราคาเท่าไร ประโยคนี้คนซื้อเป็นคนถาม ไม่ใช่คนขาย",
+            "ประโยคหลังตอบเป็นเวลา At nine คนขายจึงต้องถามเรื่องเวลา"
+          ],
+          "answer": "What time would you like to leave? (อยากออกเดินทางกี่โมง)"
+        }
       ]
     },
     {
@@ -38,7 +68,7 @@
             "I'm sorry, but ..."
           ],
           [
-            "Would you mind + V-ing ...?",
+            "Would you mind + กริยาเติม ing ...?",
             "ขอให้คุณทำให้ (รังเกียจไหม)",
             "Not at all. / Of course not.",
             "I'm sorry, but ..."
@@ -62,7 +92,47 @@
             "I'd rather not."
           ]
         ]
-      }
+      },
+      "examples": [
+        {
+          "show": "A: Would you mind closing the door? (ช่วยปิดประตูหน่อยได้ไหม)\nB: _____ I'll do it now. (เดี๋ยวปิดให้เลย)\n(Not at all. / Yes, I would.)",
+          "notes": [
+            "closing คือ close (ปิด) เติม ing หลัง Would you mind ใช้กริยารูปนี้",
+            "mind แปลว่ารังเกียจ ประโยคนี้ถามตรงตัวว่า คุณรังเกียจที่จะปิดประตูไหม",
+            "Not at all. คือ ไม่รังเกียจเลย แปลว่ายินดีทำให้ ส่วน Yes, I would. คือ รังเกียจ แปลว่าไม่อยากทำ",
+            "ประโยคต่อมาบอกว่าจะปิดให้เดี๋ยวนี้ จึงต้องเป็นคำตอบที่ไม่รังเกียจ"
+          ],
+          "answer": "Not at all. คำว่า not ตรงนี้คือการตอบตกลง"
+        },
+        {
+          "show": "B กำลังยกกล่องหลายใบ\nA: Those boxes look heavy. (กล่องพวกนั้นดูหนักนะ) _____\nB: Yes, please. Could you take this one? (ช่วยถือใบนี้ทีได้ไหม)\n(Could you help me? / Shall I help you?)",
+          "notes": [
+            "ถามก่อนว่าใครจะลงมือช่วย ตอนนี้ B ยกของหนักอยู่ คนที่ช่วยได้คือ A",
+            "Could you help me? คือ คุณช่วยฉันหน่อยได้ไหม แบบนี้ B ต้องเป็นคนช่วย",
+            "Shall I help you? คือ ให้ฉันช่วยคุณไหม แบบนี้ A เป็นคนช่วย",
+            "B ตอบ Yes, please. แล้วส่งกล่องให้ถือ จึงเข้ากับ Shall I"
+          ],
+          "answer": "Shall I help you? เป็นการเสนอ คนพูดลงมือเอง"
+        },
+        {
+          "show": "A กำลังยกกล่องหลายใบ\nA: My hands are full. (มือฉันไม่ว่างเลย) _____\nB: Sure. I'll open it now. (ได้เลย เดี๋ยวเปิดให้)\n(Could you open the door for me? / Shall I open the door for you?)",
+          "notes": [
+            "คราวนี้คนพูดเป็นคนที่มือไม่ว่างเอง จึงต้องขอให้ B ช่วย",
+            "Could you ... for me? คือขอให้ B เปิดให้ ส่วน Shall I ... for you? คือ A จะเปิดให้ B",
+            "B ตอบว่า I'll open it now. คนเปิดคือ B"
+          ],
+          "answer": "Could you open the door for me? เป็นการขอ อีกฝ่ายลงมือ"
+        },
+        {
+          "show": "A: Would you like to have lunch with us today? (วันนี้ไปกินข้าวเที่ยงกับพวกเราไหม)\nB: _____ but I have a meeting at noon. (แต่ฉันมีประชุมตอนเที่ยง)\n(Yes, please, / I'd love to,)",
+          "notes": [
+            "หลัง Would you like เป็น to have lunch คือชวนไปทำบางอย่าง ไม่ใช่เสนอของ",
+            "Yes, please. ใช้รับของหรือรับความช่วยเหลือ เช่น รับน้ำหรือกาแฟ",
+            "I'd love to แปลว่าอยากไปมาก ตามด้วย but แล้วบอกเหตุผล เป็นการปฏิเสธคำชวนอย่างสุภาพ"
+          ],
+          "answer": "I'd love to, but I have a meeting at noon. (อยากไปนะ แต่มีประชุม)"
+        }
+      ]
     },
     {
       "heading": "คำตอบสั้นที่คนไทยสลับบ่อย",
@@ -107,12 +177,49 @@
             "Long time no see."
           ]
         ]
-      }
+      },
+      "examples": [
+        {
+          "show": "ที่จุดบริการ\nVisitor: Thank you. The map was very useful. (ขอบคุณครับ แผนที่มีประโยชน์มาก)\nOfficer: _____ Have a nice day. (ขอให้เป็นวันที่ดีนะคะ)\n(You're welcome. / Never mind.)",
+          "notes": [
+            "Visitor คือผู้มาติดต่อ เขาพูดขอบคุณ",
+            "Never mind. แปลว่าช่างเถอะ ไม่ต้องสนใจแล้ว ไม่ใช่คำตอบรับคำขอบคุณ",
+            "You're welcome. แปลว่ายินดีค่ะ ใช้ตอบคำขอบคุณ"
+          ],
+          "answer": "You're welcome."
+        },
+        {
+          "show": "ที่จุดบริการ\nVisitor: I'm sorry. I took the wrong form. (ขอโทษครับ ผมหยิบแบบฟอร์มผิด)\nOfficer: _____ Here is the right one. (นี่ค่ะ ใบที่ถูก)\n(You're welcome. / That's all right.)",
+          "notes": [
+            "คราวนี้เขาพูดขอโทษ ไม่ได้ขอบคุณ",
+            "ภาษาไทยตอบว่า ไม่เป็นไร ได้ทั้งสองแบบ แต่อังกฤษใช้คนละคำ",
+            "That's all right. แปลว่าไม่เป็นไร ใช้ตอบคำขอโทษ"
+          ],
+          "answer": "That's all right."
+        },
+        {
+          "show": "A: My English test starts in ten minutes. (อีกสิบนาทีฉันจะสอบภาษาอังกฤษ)\nB: _____\nA: Thanks. I'll do my best. (ขอบใจ จะทำให้เต็มที่)\n(Good luck! / Congratulations!)",
+          "notes": [
+            "ดูว่าเรื่องเกิดแล้วหรือยัง คำว่า in ten minutes คืออีกสิบนาที ยังไม่ได้สอบ",
+            "Good luck! แปลว่าขอให้โชคดี ใช้ก่อนเรื่องจะเกิด"
+          ],
+          "answer": "Good luck!"
+        },
+        {
+          "show": "A: My team won the game last night! (เมื่อคืนทีมฉันชนะ)\nB: _____\nA: Thanks. We practised every day. (ขอบใจ พวกเราซ้อมกันทุกวัน)\n(Good luck! / Congratulations!)",
+          "notes": [
+            "won แปลว่าชนะแล้ว last night คือเมื่อคืน เรื่องนี้จบไปแล้ว",
+            "Congratulations! แปลว่ายินดีด้วย ใช้หลังมีข่าวดี",
+            "ถ้าตอบ Good luck! จะเป็นการอวยพรให้ชนะ ทั้งที่ชนะไปแล้ว"
+          ],
+          "answer": "Congratulations!"
+        }
+      ]
     },
     {
       "heading": "เห็นด้วยและไม่เห็นด้วย",
       "paragraphs": [
-        "ประโยคหน้าเป็นบอกเล่า ใช้ So ประโยคหน้ามี not ใช้ Neither แล้วดึงกริยาช่วยตัวเดิมมาใช้ ถ้าไม่มีกริยาช่วย ใช้ do, does, did"
+        "ถ้าเขาพูดประโยคธรรมดาที่ไม่มี not ให้ตอบด้วย So ถ้าประโยคของเขามี not ให้ตอบด้วย Neither แล้วหยิบคำอย่าง am, is, can, will จากประโยคของเขามาวางต่อ ถ้าไม่มีคำพวกนี้ ให้ใช้ do, does หรือ did ส่วน have ที่แปลว่า มี ก็ใช้ do เช่น I have a car. ตอบว่า So do I."
       ],
       "list": [
         "I like tea. ตอบว่า So do I. (ฉันก็ชอบ)",
@@ -121,6 +228,44 @@
         "I couldn't agree more. แปลว่า เห็นด้วยที่สุด ไม่ใช่ไม่เห็นด้วย",
         "You can say that again. แปลว่า เห็นด้วยเต็มที่ ไม่ใช่ขอให้พูดซ้ำ",
         "I'm not sure about that. คือไม่เห็นด้วยแบบสุภาพ"
+      ],
+      "examples": [
+        {
+          "show": "A: I can swim. (ฉันว่ายน้ำเป็น)\nB: _____ Let's go to the pool. (ไปสระว่ายน้ำกัน)\n(So can I. / So do I.)",
+          "notes": [
+            "ประโยคของ A ไม่มี not จึงขึ้นต้นด้วย So",
+            "can อยู่หน้ากริยา swim คำที่ช่วยกริยาแบบนี้เรียกว่ากริยาช่วย",
+            "หยิบ can ตัวเดิมมาวางหลัง So แล้วตามด้วย I"
+          ],
+          "answer": "So can I. (ฉันก็ว่ายเป็น)"
+        },
+        {
+          "show": "A: I can't drive. (ฉันขับรถไม่เป็น)\nB: _____ Let's take a taxi. (นั่งแท็กซี่กันเถอะ)\n(So can I. / Neither can I.)",
+          "notes": [
+            "can't คือ can + not ประโยคของ A จึงเป็นปฏิเสธ",
+            "ประโยคที่มี not ใช้ Neither แล้วหยิบ can มาวางต่อ",
+            "Neither มีคำว่า not รวมอยู่แล้ว จึงใช้ can ไม่ใช้ can't"
+          ],
+          "answer": "Neither can I. (ฉันก็ขับไม่เป็น)"
+        },
+        {
+          "show": "A: I work near the river. (ฉันทำงานใกล้แม่น้ำ)\nB: _____ Which building are you in? (คุณอยู่ตึกไหน)\n(So am I. / So do I.)",
+          "notes": [
+            "ประโยคของ A มีแค่ work ซึ่งเป็นกริยาธรรมดา ไม่มี am หรือ can",
+            "ไม่มีกริยาช่วยให้หยิบ ก็ใช้ do",
+            "So am I. ใช้เมื่อประโยคแรกมี am เช่น I am hungry."
+          ],
+          "answer": "So do I. (ฉันก็ทำงานแถวนั้น)"
+        },
+        {
+          "show": "A: The new coffee is terrible. (กาแฟตัวใหม่แย่มาก)\nB: I couldn't agree more.\nคำถาม: B คิดว่ากาแฟเป็นอย่างไร (terrible แย่มาก / good ดี)",
+          "notes": [
+            "เห็น couldn't แล้วอย่าเพิ่งคิดว่าไม่เห็นด้วย",
+            "agree แปลว่าเห็นด้วย more แปลว่ามากกว่านี้",
+            "แปลทั้งประโยคว่า เห็นด้วยมากกว่านี้ไม่ได้อีกแล้ว คือเห็นด้วยเต็มที่"
+          ],
+          "answer": "terrible เพราะ B เห็นด้วยกับ A เต็มที่"
+        }
       ]
     },
     {
@@ -171,7 +316,36 @@
             "คุณโทรผิด"
           ]
         ]
-      }
+      },
+      "examples": [
+        {
+          "show": "บนสายโทรศัพท์\nA: Good morning, City Library. (สวัสดีค่ะ ห้องสมุดค่ะ)\nB: Good morning. _____\nA: Hold on, please. (ถือสายรอสักครู่นะคะ)\n(May I speak to Mr. Dan? / May I take a message?)",
+          "notes": [
+            "A บอกชื่อสถานที่ก่อน A คือคนรับสาย ดังนั้น B คือคนโทร",
+            "May I take a message? คือ จะฝากข้อความไหม ประโยคนี้คนรับสายเป็นคนพูด ตัดทิ้ง",
+            "A ให้ถือสายรอ แปลว่า B ขอสายใครบางคน"
+          ],
+          "answer": "May I speak to Mr. Dan? (ขอสายคุณแดนครับ)"
+        },
+        {
+          "show": "บนสายโทรศัพท์\nA: Can I speak to Mr. Dan, please? (ขอสายคุณแดนครับ)\nB: I'm sorry. He is out today. (ขอโทษค่ะ วันนี้เขาไม่อยู่) _____\nA: Yes, please. Tell him the books are here. (ครับ ฝากบอกเขาว่าหนังสือมาแล้ว)\n(Could I leave a message? / May I take a message?)",
+          "notes": [
+            "A ขอสาย A คือคนโทร ช่องว่างนี้ B พูด และ B คือคนรับสาย",
+            "leave a message คือฝากข้อความไว้ คนโทรเป็นคนพูด",
+            "take a message คือรับข้อความ คนรับสายเป็นคนพูด"
+          ],
+          "answer": "May I take a message? (จะฝากข้อความไว้ไหมคะ)"
+        },
+        {
+          "show": "บนสายโทรศัพท์\nA: Could I speak to Nida, please? (ขอสายคุณนิดาครับ)\nB: Speaking.\nA: _____\n(Oh, hi, Nida. It's Tom. / OK. When will she be back?)",
+          "notes": [
+            "Speaking. ตรงตัวแปลว่ากำลังพูดอยู่ ทางโทรศัพท์คือ กำลังพูดสายค่ะ",
+            "B จึงเป็นนิดาเอง",
+            "When will she be back? แปลว่าเธอจะกลับมาเมื่อไร ใช้ตอนที่นิดาไม่อยู่ จึงไม่เข้ากับเรื่อง"
+          ],
+          "answer": "Oh, hi, Nida. It's Tom. (อ้าว นิดา นี่ทอมเองนะ)"
+        }
+      ]
     },
     {
       "heading": "คำถามขึ้นต้นด้วย How และ What ต้องตอบให้ตรง",
@@ -182,6 +356,42 @@
         "How far ...? ถามว่าไกลแค่ไหน ตอบเป็นเวลาได้ เช่น Ten minutes on foot.",
         "What do you do? ถามอาชีพ",
         "What are you doing? ถามว่าตอนนี้กำลังทำอะไร"
+      ],
+      "examples": [
+        {
+          "show": "A: How long was the training? (อบรมนานเท่าไร)\nB: _____\n(Two days. / Very useful.)",
+          "notes": [
+            "How long ถามความนาน คำตอบต้องเป็นช่วงเวลา",
+            "Two days. คือสองวัน เป็นช่วงเวลา",
+            "Very useful. คือมีประโยชน์มาก บอกว่าดีหรือไม่ดี ไม่ได้บอกว่านานแค่ไหน"
+          ],
+          "answer": "Two days."
+        },
+        {
+          "show": "A: How was the training? (การอบรมเป็นอย่างไรบ้าง)\nB: _____\n(Two days. / Very useful.)",
+          "notes": [
+            "คำถามเหลือแค่ How was ไม่มีคำว่า long แล้ว",
+            "How was ... ? ถามว่าเป็นอย่างไร ดีไหม",
+            "คำตอบต้องบอกความรู้สึกหรือความเห็น"
+          ],
+          "answer": "Very useful. (มีประโยชน์มาก)"
+        },
+        {
+          "show": "A: What do you do?\nB: _____\nA: Which school do you work at? (คุณทำงานที่โรงเรียนไหน)\n(I'm a teacher. / I'm reading a book.)",
+          "notes": [
+            "What do you do? แปลทีละคำเหมือนถามว่าทำอะไร แต่ใช้ถามอาชีพ",
+            "ประโยคหลังถามถึงโรงเรียนที่ทำงาน ยิ่งยืนยันว่าคุยเรื่องอาชีพ"
+          ],
+          "answer": "I'm a teacher. (ฉันเป็นครู)"
+        },
+        {
+          "show": "A: What are you doing?\nB: _____\nA: Who wrote it? (ใครเขียน)\n(I'm a teacher. / I'm reading a book.)",
+          "notes": [
+            "are ... doing คือกำลังทำอยู่ คำถามนี้ถามถึงตอนนี้ ไม่ได้ถามอาชีพ",
+            "ประโยคหลังถามว่าใครเขียน คำว่า it จึงหมายถึงหนังสือ"
+          ],
+          "answer": "I'm reading a book. (กำลังอ่านหนังสืออยู่)"
+        }
       ]
     },
     {
@@ -195,6 +405,42 @@
         "an hour later คือช้าลงหนึ่งชั่วโมง ส่วน an hour earlier คือเร็วขึ้นหนึ่งชั่วโมง",
         "Sorry, what time did you say? ขอให้พูดเวลาซ้ำ",
         "Do you mean ...? ถามว่าคุณหมายถึงแบบนี้ใช่ไหม"
+      ],
+      "examples": [
+        {
+          "show": "A: Can we meet at two on Monday? (เจอกันวันจันทร์บ่ายสองได้ไหม)\nB: I'm afraid _____ How about Tuesday instead? (เปลี่ยนเป็นวันอังคารแทนได้ไหม)\n(I can't make it. / I'm free then.)",
+          "notes": [
+            "I'm afraid ตรงนี้แปลว่าเกรงว่า ตามด้วยข่าวที่อีกฝ่ายไม่อยากได้ยิน",
+            "instead แปลว่าแทน B เสนอวันใหม่ แปลว่าวันจันทร์ไม่ได้",
+            "I'm free then. แปลว่าตอนนั้นว่าง ถ้าว่างก็ไม่ต้องเปลี่ยนวัน"
+          ],
+          "answer": "I'm afraid I can't make it. (เกรงว่าจะไปไม่ได้)"
+        },
+        {
+          "show": "A: The meeting was planned for ten. (เดิมประชุมนัดไว้สิบโมง) It will now start an hour later.\nคำถาม: ประชุมจะเริ่มกี่โมง (nine เก้าโมง / eleven สิบเอ็ดโมง)",
+          "notes": [
+            "later แปลว่าช้ากว่าเดิม an hour คือหนึ่งชั่วโมง",
+            "เวลาเดิมคือ 10 โมง ช้าลงหนึ่งชั่วโมง คือ 10 + 1 = 11"
+          ],
+          "answer": "eleven ประชุมเริ่มสิบเอ็ดโมง"
+        },
+        {
+          "show": "A: The meeting was planned for ten. (เดิมประชุมนัดไว้สิบโมง) It will now start an hour earlier.\nคำถาม: ประชุมจะเริ่มกี่โมง (nine เก้าโมง / eleven สิบเอ็ดโมง)",
+          "notes": [
+            "ต่างจากตัวอย่างที่แล้วคำเดียว earlier แปลว่าเร็วกว่าเดิม",
+            "เวลาเดิมคือ 10 โมง เร็วขึ้นหนึ่งชั่วโมง คือ 10 - 1 = 9"
+          ],
+          "answer": "nine ประชุมเริ่มเก้าโมง"
+        },
+        {
+          "show": "A: Please give this letter to Anan. (ช่วยเอาจดหมายนี้ให้อนันต์ที)\nB: _____\nA: No, Anan in the finance section. (ไม่ใช่ อนันต์ฝ่ายการเงิน)\n(Do you mean Anan at the front desk? / Sorry, what name did you say?)",
+          "notes": [
+            "Sorry, what name did you say? คือ ขอโทษ เมื่อกี้ชื่ออะไรนะ คำตอบควรเป็นชื่อ ไม่ใช่ No",
+            "A ตอบว่า No (ไม่ใช่) แล้วบอกว่าเป็นอนันต์คนไหน",
+            "B จึงต้องถามว่าใช่คนนี้ไหม ซึ่งขึ้นต้นด้วย Do you mean"
+          ],
+          "answer": "Do you mean Anan at the front desk? (หมายถึงอนันต์ที่โต๊ะประชาสัมพันธ์ใช่ไหม)"
+        }
       ]
     }
   ],

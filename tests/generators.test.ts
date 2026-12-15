@@ -88,8 +88,9 @@ describe('maths, re-solved from the printed text', () => {
 });
 
 const parseExpr = (s: string): Expr => {
+  // In sixths, so halves and thirds stay whole; comparisons do not change when both sides grow alike.
   const out: Record<string, number> = {};
-  for (const part of s.split('+')) { const m = /^\s*(\d*)([A-Z])\s*$/.exec(part); if (!m) throw new Error(`cannot read ${s}`); out[m[2] ?? ''] = Number(m[1] === '' ? 1 : m[1]); }
+  for (const part of s.split('+')) { const m = /^\s*(\d*)([A-Z])(?:\/([23]))?\s*$/.exec(part); if (!m) throw new Error(`cannot read ${s}`); out[m[2] ?? ''] = (6 * Number(m[1] === '' ? 1 : m[1])) / Number(m[3] ?? 1); }
   return out;
 };
 const parseChain = (s: string): Statement[] => {
@@ -99,7 +100,7 @@ const parseChain = (s: string): Statement[] => {
 
 describe('symbolic conditions', () => {
   it('agrees with exhaustive search over small whole numbers, reading only the printed text', () => {
-    for (const level of [1, 2, 3, 4, 5] as Level[]) for (const seed of seeds.slice(0, 40)) for (const item of generateSet('symbolic', level, seed)) {
+    for (const t of TEMPLATES.filter((x) => x.skill === 'symbolic')) for (const level of t.levels) for (const seed of seeds.slice(0, 40)) for (const item of generateSet(t.id, level, seed)) {
       const conditions = (item.stimulus?.text ?? '').split('\n').flatMap((l) => parseChain(l.replace(/^\d+\.\s+/, '')));
       const claims = item.stem.split('\n').map((l) => parseChain(l.replace(/^ข้อสรุปที่ \d\s+/, ''))[0] as Statement);
       const names = [...new Set(conditions.flatMap((s) => [...Object.keys(s.left), ...Object.keys(s.right)]))];
@@ -121,6 +122,14 @@ describe('symbolic conditions', () => {
       const verdicts = claims.map((c) => judge(conditions, c)) as [Verdict, Verdict];
       expect(item.choices[item.answer]).toBe(VERDICT_CHOICES[verdictChoice(...verdicts)]);
     }
+  });
+  it('always asks about what its lesson adds', () => {
+    const uses: Record<string, RegExp> = { 'symbolic-or-equal': /[≥≤]/, 'symbolic-struck': /[≯≮]/, 'symbolic-part': /ข้อสรุป[^\n]*\+/, 'symbolic-times': /ข้อสรุป[^\n]*(\d[A-Z]|\/)/, 'symbolic-sum': /ข้อสรุป[^\n]*\+/, 'symbolic-pair': /ข้อสรุป[^\n]*\+[^\n]*\+/ };
+    for (const [id, sign] of Object.entries(uses)) each(id, (i) => { expect(`${i.stimulus?.text ?? ''}\n${i.stem}`).toMatch(sign); });
+    // Plain conditions: only the conclusion holds a sum.
+    each('symbolic-part', (i) => { expect(i.stimulus?.text).not.toContain('+'); });
+    // Sums inside the conditions, but never one on each side of a conclusion: that is the next lesson.
+    each('symbolic-sum', (i) => { expect(i.stimulus?.text).toContain('+'); expect(i.stem).not.toMatch(/\+[^\n]*\+/); });
   });
   it('proves and refutes simple facts', () => {
     const c = parseChain('A > B ≥ C');
@@ -240,7 +249,7 @@ describe('quantity, sufficiency and figures', () => {
     });
   }, 300_000);
   it('gives every fixed option a fair share', () => {
-    for (const id of ['quantity', 'sufficiency', 'symbolic', 'puzzle']) {
+    for (const id of ['quantity', 'sufficiency', 'symbolic', 'symbolic-or-equal', 'symbolic-struck', 'symbolic-part', 'symbolic-times', 'symbolic-sum', 'symbolic-pair', 'puzzle']) {
       const hits = [0, 0, 0, 0];
       each(id, (i) => { hits[i.answer] = (hits[i.answer] ?? 0) + 1; });
       for (const h of hits) expect(h / hits.reduce((a, b) => a + b, 0), `${id} ${hits.join('/')}`).toBeGreaterThan(0.1);

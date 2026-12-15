@@ -101,7 +101,7 @@ export function PracticeRunner({ session }: { session: SessionView }): ReactNode
             ? <label className="flex min-h-11 shrink-0 items-center gap-2.5 pr-2"><input type="checkbox" checked={guessed} onChange={(e) => { setGuessed(e.target.checked); }} className="size-5 accent-print" />ข้อนี้เดา</label>
             : <strong aria-hidden="true" className={feedback.correct ? 'text-print' : 'text-wrong'}>{feedback.correct ? 'ถูกต้อง' : 'ยังไม่ถูก'}</strong>}
           <div className="flex grow justify-end gap-2">
-            {!check && feedback === null && at > 0 && <button type="button" className="btn btn-plain !px-3.5" disabled={busy} onClick={() => void leave()}>พอแค่นี้</button>}
+            {!check && session.kind !== 'unit' && feedback === null && at > 0 && <button type="button" className="btn btn-plain !px-3.5" disabled={busy} onClick={() => void leave()}>พอแค่นี้</button>}
             {feedback === null
               ? <button type="button" className="btn btn-main grow !px-3.5 sm:min-w-44 sm:grow-0" disabled={choice === null || busy} onClick={() => void submit()}>{busy ? 'กำลังส่ง' : check ? 'ตอบ' : 'ตรวจคำตอบ'}</button>
               : <button type="button" className="btn btn-main max-w-72 grow sm:min-w-44 sm:grow-0" onClick={next}>{over ? 'ดูสรุปผล' : 'ข้อต่อไป'}</button>}

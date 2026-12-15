@@ -1,0 +1,1183 @@
+{
+  "id": "en-inference",
+  "skill": "en-reading",
+  "order": 307,
+  "title": "infer, probably: สรุปจากเบาะแส โดยไม่เดาเกินเรื่อง",
+  "minutes": 14,
+  "goal": "ตอบโจทย์ inferred กับ probably ได้ โดยชี้เบาะแสในเรื่องที่พาไปถึงคำตอบ",
+  "patterns": [
+    "en-reading.inference"
+  ],
+  "stimuli": [
+    {
+      "id": "ein-lesson-bridge",
+      "title": "E-mail: On the bridge",
+      "text": "Dear Mr Kamol,\n\nI am sorry that I am not at the office yet. My bus stopped on the bridge, and we have been standing at the side of the road for twenty minutes. The driver says that another bus is coming for us.\n\nCould you start the meeting without me? My notes are on your desk.\n\nRin"
+    },
+    {
+      "id": "ein-lesson-door",
+      "title": "Notice on a shop door",
+      "text": "We are closed today because of a family wedding. If you ordered bread for today, you can collect it from the flower shop next door. Please take your receipt with you.\n\nWe will open again tomorrow at 6 a.m. There will be no cream cakes until Friday, when our cook comes back from her holiday."
+    },
+    {
+      "id": "ein-lesson-guitar",
+      "title": "E-mail: The guitar",
+      "text": "Hi Boon,\n\nThe guitar that you sold me is wonderful. I have played it every evening since Sunday.\n\nLast night my neighbour knocked on the door. I thought that she was going to complain, but she gave me a piece of cake and asked for one more song.\n\nThank you again,\nDao"
+    },
+    {
+      "id": "ein-lesson-umbrellas",
+      "title": "Memo: Lost umbrellas",
+      "text": "To: All staff\nFrom: The front desk\nSubject: Lost umbrellas\n\nPeople have left 14 umbrellas at the front desk since January, and only three people have come back for theirs. The box is full, and the rainy season has just begun.\n\nWe will give any umbrellas that are still here on 31 May to the temple."
+    },
+    {
+      "id": "ein-lesson-kitchen",
+      "title": "Note: Your kitchen",
+      "text": "Dear Khun Lek,\n\nThe kitchen walls are finished, and they should be dry by tonight. Please keep the windows open until then. I had some blue left, so I did the back door too. There is no extra charge for that.\n\nI will come back for my ladder tomorrow morning.\n\nSomkid"
+    },
+    {
+      "id": "ein-lesson-store",
+      "title": "E-mail: The store room",
+      "text": "Dear Tik,\n\nI will be away from Thursday to Sunday. There are only two keys to the store room. I have one, and I will take it with me. Mana has the other, but he is ill at home this week and will not be back before Monday.\n\nPlease take the paper that you need by Wednesday evening.\n\nOrn"
+    },
+    {
+      "id": "ein-lesson-quiet",
+      "title": "Article: The quiet room",
+      "text": "An office turned one of its rooms into a quiet room, with no telephones and no talking. Staff could use it when they needed to think.\n\nIn the first month, hardly anyone went there. Then the office moved the big printer out of that room. Now people have to book a place one day before."
+    },
+    {
+      "id": "ein-lesson-photo",
+      "title": "Letter: The photograph",
+      "text": "Dear Ms Orawan,\n\nThank you for the photographs. My mother has put one of them on the wall beside her bed. It is the one of you and her in the garden.\n\nShe cannot see it very well now, so she asks me to describe it to her. She smiles every time. She still talks about your visit in April. Please come again soon.\n\nYours,\nWipa"
+    }
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "passage": "ein-lesson-bridge",
+      "task": {
+        "type": "choose",
+        "prompt": "What can be inferred from the e-mail?\n(จากอีเมลนี้ สรุปอะไรได้)",
+        "options": [
+          {
+            "text": "Rin is often late for work.",
+            "why": "รู้แค่ว่าวันนี้สาย อีเมลไม่ได้บอกว่าวันอื่นเป็นอย่างไร"
+          },
+          {
+            "text": "The meeting has been cancelled.",
+            "why": "Rin ขอให้เริ่มประชุมไปก่อนโดยไม่ต้องรอ ประชุมจึงยังมีอยู่"
+          },
+          {
+            "text": "Rin's bus has probably broken down.",
+            "why": "รถหยุดบนสะพาน ผู้โดยสารลงมายืนข้างถนน และมีรถอีกคันกำลังมารับ ไม่มีคำว่ารถเสีย แต่เบาะแสสามอย่างบอกแบบนั้น"
+          },
+          {
+            "text": "Rin has forgotten to write her notes.",
+            "why": "โน้ตเขียนเสร็จและวางอยู่บนโต๊ะของ Mr Kamol แล้ว"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "infer คืออ่านสิ่งที่เรื่องบอกใบ้ไว้",
+      "paragraphs": [
+        "ถ้ากลับบ้านแล้วเห็นรองเท้าน้องวางอยู่หน้าประตู เรารู้ว่าน้องกลับมาแล้ว ทั้งที่ไม่มีใครบอก infer (อนุมาน) คือแบบนี้ เอาเบาะแสที่เห็นมาสรุปสิ่งที่ไม่ได้เขียนตรง ๆ",
+        "โจทย์แบบนี้จึงหาคำตอบเป็นประโยคเป๊ะ ๆ ในเรื่องไม่เจอ แต่ต้องชี้เบาะแสได้เสมอ"
+      ],
+      "examples": [
+        {
+          "show": "ในเรื่อง: Nid came in and put her wet umbrella beside the door.\n(นิดเดินเข้ามา แล้ววางร่มเปียก ๆ ไว้ข้างประตู)\nตัวเลือก: It was probably raining outside. (ข้างนอกน่าจะฝนตก)",
+          "notes": [
+            "เรื่องไม่มีคำว่า rain เลย",
+            "เบาะแสคือ wet umbrella (ร่มเปียก)",
+            "ร่มเปียกตอนเดินเข้ามา เพราะเพิ่งกางกันฝน"
+          ],
+          "answer": "อนุมานได้ ชี้เบาะแสได้ที่ wet umbrella"
+        },
+        {
+          "show": "ในเรื่อง: Please speak quietly. The baby has just gone to sleep.\n(ช่วยพูดเบา ๆ ลูกเพิ่งหลับ)\nตัวเลือก: Loud talking might wake the baby. (คุยเสียงดังอาจทำให้ลูกตื่น)",
+          "notes": [
+            "เรื่องไม่ได้พูดว่าลูกจะตื่น",
+            "แต่ขอให้พูดเบา ๆ แล้วบอกทันทีว่าลูกเพิ่งหลับ",
+            "สองประโยคนี้วางคู่กันเพราะกลัวว่าลูกจะตื่น"
+          ],
+          "answer": "อนุมานได้ จากสองประโยคที่วางคู่กัน"
+        },
+        {
+          "show": "ในเรื่อง: Nid came in and put her wet umbrella beside the door.\n(นิดเดินเข้ามา แล้ววางร่มเปียก ๆ ไว้ข้างประตู)\nตัวเลือก: Nid does not like the rain. (นิดไม่ชอบฝน)",
+          "notes": [
+            "หาเบาะแสว่าชอบหรือไม่ชอบ ไม่มีสักคำ",
+            "คนกางร่มเพราะไม่อยากเปียก ไม่ได้แปลว่าไม่ชอบฝน"
+          ],
+          "answer": "อนุมานไม่ได้ ชี้เบาะแสไม่ได้"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ก้าวเดียวพอ ก้าวที่สองมักเป็นการเดา",
+      "paragraphs": [
+        "ตัวลวงที่แรงที่สุดมักเริ่มจากเบาะแสจริง แล้วเดินต่อไปอีกก้าว เราเผลอเลือกเพราะครึ่งแรกมันถูก",
+        "วิธีเช็ก: สมมติว่าเรื่องเป็นจริงทุกคำ แล้วถามว่า ข้อนี้ยังผิดได้ไหม ถ้านึกออกง่าย ๆ ว่าผิดได้อย่างไร แปลว่าไกลเกินไป"
+      ],
+      "examples": [
+        {
+          "show": "ในเรื่อง: All 30 seats on the trip were taken by Monday.\n(ที่นั่งไปเที่ยวทั้ง 30 ที่เต็มตั้งแต่วันจันทร์)\nตัวเลือก: A person who asks on Tuesday will probably not get a seat.\n(คนที่มาขอวันอังคารน่าจะไม่ได้ที่นั่ง)",
+          "notes": [
+            "ที่เต็มแล้ววันจันทร์ วันอังคารจึงไม่มีที่เหลือ",
+            "ก้าวเดียวจากเรื่อง",
+            "อาจมีคนยกเลิกก็ได้ ตัวเลือกจึงใช้ probably (น่าจะ) ไว้ พอดีกับหลักฐาน"
+          ],
+          "answer": "เลือกได้"
+        },
+        {
+          "show": "ในเรื่อง: All 30 seats on the trip were taken by Monday.\nตัวเลือก: The trip was cheaper than last year.\n(ทริปนี้ถูกกว่าปีที่แล้ว)",
+          "notes": [
+            "ก้าวแรก: ที่เต็มเร็ว แปลว่าคนอยากไป",
+            "ก้าวที่สอง: คนอยากไปเพราะราคาถูก ก้าวนี้เราเติมเอง",
+            "ถามว่าผิดได้ไหม ได้ คนอาจอยากไปเพราะที่เที่ยวสวย"
+          ],
+          "answer": "ไกลเกินไป"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "passage": "ein-lesson-bridge",
+      "task": {
+        "type": "sort",
+        "prompt": "กลับไปดูอีเมลของ Rin แล้วแยกว่าแต่ละข้อเป็นแบบไหน",
+        "groups": [
+          "อนุมานได้",
+          "ไกลเกินไป",
+          "ขัดกับเรื่อง"
+        ],
+        "items": [
+          {
+            "text": "Rin expects Mr Kamol to be at the meeting.",
+            "group": 0,
+            "why": "Rin ขอให้เขาเริ่มประชุมแทน แปลว่าคิดไว้แล้วว่าเขาจะอยู่ที่นั่น expect แปลว่าคาดไว้"
+          },
+          {
+            "text": "The bus company has very old buses.",
+            "group": 1,
+            "why": "รถคันนี้หยุดกลางทางจริง แต่รถใหม่ก็เสียได้ ส่วนคันอื่นของบริษัทเราไม่รู้"
+          },
+          {
+            "text": "Rin is still sitting on the bus.",
+            "group": 2,
+            "why": "เธอยืนอยู่ข้างถนน \"standing at the side of the road\""
+          },
+          {
+            "text": "Other people were on the bus with Rin.",
+            "group": 0,
+            "why": "เบาะแสคือ we กับ us ถ้าอยู่คนเดียวคงเขียนว่า I"
+          },
+          {
+            "text": "Mr Kamol will be angry with Rin.",
+            "group": 1,
+            "why": "มาสายแล้วโดนโกรธเป็นไปได้ แต่ไม่มีคำไหนบอกว่าเขารู้สึกอย่างไร"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "โจทย์ probably: ใคร ที่ไหน ทำไม ให้รวมเบาะแส",
+      "paragraphs": [
+        "วงคำที่เป็นเบาะแสอย่างน้อยสองคำ แล้วหาตัวเลือกที่เข้าได้กับทุกคำ ถ้าเข้าได้แค่คำเดียว ให้ตัดทิ้ง"
+      ],
+      "table": {
+        "head": [
+          "คำในโจทย์",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "What can be inferred ...?",
+            "อนุมานอะไรได้"
+          ],
+          [
+            "What does the writer suggest?",
+            "ผู้เขียนบอกเป็นนัยว่าอะไร"
+          ],
+          [
+            "Where / Who / Why ... probably?",
+            "ที่ไหน ใคร ทำไม ที่น่าจะใช่ที่สุด"
+          ],
+          [
+            "Who is the writer, most likely?",
+            "ผู้เขียนน่าจะเป็นใครที่สุด"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ในเรื่อง: Your soup is coming. Would you like more water? Here is the menu for desserts.\n(ซุปกำลังมา รับน้ำเพิ่มไหม นี่เมนูของหวาน)\nคำถาม: Who is speaking, probably?",
+          "notes": [
+            "วงเบาะแส: soup, more water, menu (ซุป น้ำเพิ่ม เมนู)",
+            "คนทำอาหารเข้าได้กับซุป แต่ไม่ได้มายืนถามเรื่องน้ำ",
+            "พนักงานเสิร์ฟเข้าได้ทุกคำ"
+          ],
+          "answer": "A waiter (พนักงานเสิร์ฟ)"
+        },
+        {
+          "show": "ในเรื่อง: Please take a number and sit down. The doctor will see you soon.\n(กรุณารับบัตรคิวแล้วนั่งรอ อีกสักครู่หมอจะตรวจคุณ)\nคำถาม: Where are they, probably?",
+          "notes": [
+            "คำว่า take a number (รับบัตรคิว) มีได้ทั้งธนาคาร ไปรษณีย์ และคลินิก",
+            "พอรวมกับ The doctor will see you จึงเหลือที่เดียว"
+          ],
+          "answer": "At a clinic (ที่คลินิก) ถ้าใช้เบาะแสแรกคำเดียว อาจตอบว่าธนาคาร"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ต่อสองประโยคเข้าด้วยกัน",
+      "paragraphs": [
+        "คำตอบหลายข้อได้จากสองประโยคที่อยู่คนละที่ ประโยคหนึ่งบอกกฎหรือเวลา อีกประโยคบอกเรื่องของคนในเรื่อง ให้เขียนสองอย่างนี้คู่กัน แล้วถามว่ารวมกันได้อะไร"
+      ],
+      "examples": [
+        {
+          "show": "The film ends at 9.15 p.m. The last bus leaves at 9 p.m. Som always goes home by bus.\n(หนังจบ 21.15 น. รถเมล์เที่ยวสุดท้ายออก 21.00 น. ส้มกลับบ้านด้วยรถเมล์เสมอ)",
+          "notes": [
+            "เขียนคู่กัน: หนังจบ 21.15 กับ รถออก 21.00",
+            "พอหนังจบ รถไปแล้ว 15 นาที",
+            "รวมกับที่ส้มกลับรถเมล์เสมอ"
+          ],
+          "answer": "ถ้าส้มดูหนังจนจบ จะกลับรถเมล์ไม่ได้"
+        },
+        {
+          "show": "Members pay 50 baht. Other people pay 80 baht. Chai paid 80 baht.\n(สมาชิกจ่าย 50 บาท คนอื่นจ่าย 80 บาท ชัยจ่าย 80 บาท)",
+          "notes": [
+            "กฎ: 80 บาทคือราคาของคนที่ไม่ใช่สมาชิก",
+            "เรื่องของชัย: จ่าย 80"
+          ],
+          "answer": "ชัยไม่ได้เป็นสมาชิก"
+        },
+        {
+          "show": "Members pay 50 baht. Other people pay 80 baht. Two people paid 130 baht together.\n(สมาชิกจ่าย 50 บาท คนอื่นจ่าย 80 บาท สองคนจ่ายรวมกัน 130 บาท)\nตัวเลือก: Both of them are members. (ทั้งสองคนเป็นสมาชิก)",
+          "notes": [
+            "ถ้าเป็นสมาชิกทั้งคู่ ต้องจ่าย 50 + 50 = 100",
+            "จ่ายจริง 130 คือ 50 + 80"
+          ],
+          "answer": "ผิด มีสมาชิกแค่คนเดียว ต่อประโยคแล้วต้องคิดเลขให้จบ"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำเล็กที่ซ่อนเรื่องไว้อีกหนึ่งเรื่อง",
+      "paragraphs": [
+        "ถ้าเพื่อนบอกว่า วันนี้รถเสียอีกแล้ว เรารู้ทันทีว่าเคยเสียมาก่อน คำว่า อีกแล้ว ซ่อนเรื่องเก่าไว้ ภาษาอังกฤษก็มีคำแบบนี้"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ซ่อนเรื่องว่า"
+        ],
+        "rows": [
+          [
+            "again, once again",
+            "อีกครั้ง",
+            "เคยเกิดมาก่อน"
+          ],
+          [
+            "once, used to",
+            "เมื่อก่อน, เคย",
+            "ตอนนี้มักไม่เป็นแล้ว"
+          ],
+          [
+            "still",
+            "ยัง",
+            "เริ่มมาก่อน และตอนนี้ยังเป็นอยู่"
+          ],
+          [
+            "not ... until Friday",
+            "ยังไม่ ... จนกว่าจะวันศุกร์",
+            "ก่อนวันศุกร์ไม่มี วันศุกร์จึงมี"
+          ],
+          [
+            "as soon as he signs",
+            "ทันทีที่เขาเซ็น",
+            "ตอนนี้เขายังไม่ได้เซ็น"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The lift is out of order again.\n(ลิฟต์เสียอีกแล้ว)",
+          "notes": [
+            "again ซ่อนเรื่องว่าเคยเสียมาก่อน",
+            "แต่ไม่ได้บอกว่ากี่ครั้ง หรือเสียทุกสัปดาห์"
+          ],
+          "answer": "This lift has had problems before. (ลิฟต์ตัวนี้เคยมีปัญหามาก่อน)"
+        },
+        {
+          "show": "I will pay you as soon as I get my salary.\n(ฉันจะจ่ายคุณทันทีที่ได้เงินเดือน)",
+          "notes": [
+            "as soon as ซ่อนเรื่องว่าเงินเดือนยังไม่มา",
+            "เงินจึงยังไม่ได้จ่ายด้วย"
+          ],
+          "answer": "The writer has not been paid yet. (คนเขียนยังไม่ได้เงินเดือน)"
+        },
+        {
+          "show": "Noi used to live near the market.\n(น้อยเคยอยู่แถวตลาด)\nตัวเลือก: Noi has moved to another province.\n(น้อยย้ายไปอีกจังหวัดแล้ว)",
+          "notes": [
+            "used to บอกว่าตอนนี้ไม่ได้อยู่แถวตลาดแล้ว นี่คือก้าวเดียว",
+            "ย้ายไปไหน คำนี้ไม่ได้บอก อาจอยู่จังหวัดเดิมก็ได้"
+          ],
+          "answer": "ไกลเกินไป รู้แค่ว่าไม่ได้อยู่แถวตลาดแล้ว"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ระวังคำที่เหมาหมด และเหตุผลที่เติมเอง",
+      "paragraphs": [
+        "เจอคำว่า all, every, always, never, often (ทั้งหมด ทุก เสมอ ไม่เคย บ่อย ๆ) ให้ถามว่าในเรื่องมีหลักฐานพอไหม ข้อแรกสุดของบทนี้มีตัวเลือก Rin is often late for work (Rin มาทำงานสายบ่อย) แต่เรารู้แค่ว่าวันนี้สาย วันเดียวยังไม่ใช่บ่อย ๆ",
+        "เจอตัวเลือกที่บอกเหตุผลหรือความรู้สึก ให้ชี้คำในเรื่องที่พูดถึงเหตุผลหรือความรู้สึกนั้น ถ้าชี้ไม่ได้ให้ตัดทิ้ง"
+      ],
+      "examples": [
+        {
+          "show": "ในเรื่อง: Mr Wit left the party at eight.\n(คุณวิทย์ออกจากงานเลี้ยงตอนสองทุ่ม)\nตัวเลือก: Mr Wit did not enjoy the party.\n(คุณวิทย์ไม่สนุกกับงานเลี้ยง)",
+          "notes": [
+            "เรารู้เวลา แต่ไม่รู้ความรู้สึก",
+            "เขาอาจสนุก แต่ต้องไปรับลูกก็ได้"
+          ],
+          "answer": "ไกลเกินไป เหตุผลนี้เราเติมเอง"
+        },
+        {
+          "show": "ในเรื่อง: The room has one door. Nok has the only key.\n(ห้องนี้มีประตูเดียว นกมีกุญแจดอกเดียวที่มีอยู่)\nตัวเลือก: Nobody can unlock the room without Nok's key.\n(ไม่มีใครไขห้องได้ถ้าไม่มีกุญแจของนก)",
+          "notes": [
+            "Nobody แปลว่าไม่มีใครเลย เป็นคำเหมาหมด ให้หาว่ามีทางอื่นเข้าห้องได้ไหม",
+            "มีประตูเดียว และกุญแจมีดอกเดียว จึงไม่มีทางอื่น"
+          ],
+          "answer": "เลือกได้ คำเหมาหมดใช้ได้ ถ้าในเรื่องไม่เหลือข้อยกเว้นเลย"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ทำทั้งข้อ: เช็กทีละข้อว่าก้าวเดียวหรือเกิน",
+      "passage": "ein-lesson-door",
+      "question": "What can be inferred from the notice?\n(1) The cook is getting married today.\n(2) The shop will stay closed until Friday.\n(3) Nobody else in the shop makes the cream cakes.\n(4) The flower shop sells bread every day.",
+      "steps": [
+        "โจทย์มีคำว่า inferred จึงหาข้อที่มีเบาะแส และไปจากเรื่องแค่ก้าวเดียว",
+        "ข้อ (1) มีงานแต่งจริง และแม่ครัวไม่อยู่จริง แต่เรื่องบอกว่าเธอไปพักผ่อน \"comes back from her holiday\" เราเอาสองเรื่องมาผูกกันเอง ไกลเกินไป",
+        "ข้อ (2) ร้านเปิดพรุ่งนี้หกโมง \"open again tomorrow\" วันศุกร์เป็นเรื่องของเค้กครีม ข้อนี้ขัดกับเรื่อง",
+        "ข้อ (4) วันนี้ร้านดอกไม้แค่รับฝากขนมปังที่สั่งไว้ คำว่า every day เหมาหมดเกินหลักฐาน",
+        "ข้อ (3) วงคำว่า until: ไม่มีเค้กครีมจนกว่าแม่ครัวจะกลับ ถ้ามีคนอื่นทำได้ พรุ่งนี้ร้านเปิดก็มีขาย ก้าวเดียวถึง"
+      ],
+      "answer": "ข้อ (3) Nobody else in the shop makes the cream cakes. (ในร้านไม่มีคนอื่นทำเค้กครีม)"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "passage": "ein-lesson-guitar",
+      "question": "What can be inferred from the e-mail?",
+      "given": [
+        "วงเบาะแสเรื่องเพื่อนบ้าน: เคาะประตู เอาเค้กมาให้ และ \"asked for one more song\" (ขออีกเพลง)",
+        "Dao คิดว่าจะโดนต่อว่าเรื่องเสียงดัง แต่คำว่า but พลิกเรื่องไปอีกทาง",
+        "คนที่ขอฟังต่ออีกเพลง รู้สึกอย่างไรกับเสียงกีตาร์"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ข้อไหนไปจากเรื่องแค่ก้าวเดียว",
+        "options": [
+          {
+            "text": "Dao's neighbour enjoys the music.",
+            "why": "ขอฟังต่ออีกเพลงและเอาเค้กมาให้ ก็คือชอบ ก้าวเดียวพอดี"
+          },
+          {
+            "text": "Dao's neighbour wants to learn the guitar.",
+            "why": "ชอบฟังไม่ได้แปลว่าอยากหัดเล่น นี่คือก้าวที่สอง"
+          },
+          {
+            "text": "Boon does not play music any more.",
+            "why": "Boon ขายกีตาร์ตัวนี้ แต่อาจมีอีกตัวก็ได้ เรื่องไม่ได้บอก"
+          },
+          {
+            "text": "Dao plays the guitar too loudly.",
+            "why": "Dao กลัวว่าเพื่อนบ้านจะมาต่อว่า แต่เพื่อนบ้านไม่ได้ต่อว่า แถมขอฟังอีก"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้ให้แค่ขั้นแรก",
+      "passage": "ein-lesson-umbrellas",
+      "question": "What can be inferred about the umbrellas?",
+      "given": [
+        "วงตัวเลขกับคำเล็กก่อน: 14 umbrellas และ only three people (แค่สามคน)"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "อนุมานเรื่องร่มได้ว่าอย่างไร",
+        "options": [
+          {
+            "text": "They all belong to members of staff.",
+            "why": "memo ส่งถึงเจ้าหน้าที่ก็จริง แต่คนลืมร่มอาจเป็นผู้มาติดต่อก็ได้ คำว่า all จึงเกินหลักฐาน"
+          },
+          {
+            "text": "They are too old to be used again.",
+            "why": "ถ้าเก่าจนใช้ไม่ได้คงไม่เอาไปให้วัด และเรื่องไม่ได้พูดถึงสภาพร่ม"
+          },
+          {
+            "text": "They were left there on the same day.",
+            "why": "ทยอยมีมาตั้งแต่เดือนมกราคม \"since January\""
+          },
+          {
+            "text": "Most of them are still at the front desk.",
+            "why": "มี 14 คัน มีคนมารับแค่สามคน ร่มส่วนใหญ่จึงยังอยู่ และกล่องก็เต็ม"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "ein-lesson-kitchen",
+      "task": {
+        "type": "choose",
+        "prompt": "What is Somkid's job, most likely?",
+        "options": [
+          {
+            "text": "He cooks food in people's homes.",
+            "why": "คำว่า kitchen พาไปคิดเรื่องอาหาร แต่สิ่งที่เสร็จแล้วคือผนังครัว"
+          },
+          {
+            "text": "He paints houses.",
+            "why": "ผนังเสร็จแล้วรอแห้ง มีสีฟ้าเหลือเลยทำประตูหลังให้ และมีบันได เบาะแสเข้าทุกคำ ทั้งที่ไม่มีคำว่า paint"
+          },
+          {
+            "text": "He cleans windows.",
+            "why": "หน้าต่างให้เปิดไว้เพื่อให้แห้งเร็ว บันไดเข้าได้ แต่ I had some blue left เข้าไม่ได้"
+          },
+          {
+            "text": "He sells doors and ladders.",
+            "why": "บันไดเป็นของเขาเองที่จะกลับมาเอา ไม่ได้เอามาขาย"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "ein-lesson-store",
+      "task": {
+        "type": "choose",
+        "prompt": "What can be inferred from the e-mail?",
+        "options": [
+          {
+            "text": "Tik has her own key to the store room.",
+            "why": "กุญแจมีแค่สองดอก อยู่กับ Orn และ Mana ไม่ได้อยู่กับ Tik"
+          },
+          {
+            "text": "Mana became ill because he worked too hard.",
+            "why": "ป่วยจริง แต่เหตุผลที่ป่วยเราเติมเอง"
+          },
+          {
+            "text": "The store room cannot be opened on Friday.",
+            "why": "วันศุกร์ Orn ไม่อยู่และเอากุญแจไปด้วย ส่วน Mana ป่วยถึงวันจันทร์ กุญแจทั้งสองดอกจึงไม่อยู่ที่ทำงาน"
+          },
+          {
+            "text": "There is no paper left in the store room.",
+            "why": "ถ้ากระดาษหมดแล้ว Orn คงไม่บอกให้มาเอาภายในวันพุธ"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "ein-lesson-quiet",
+      "task": {
+        "type": "choose",
+        "prompt": "What can be inferred from the article?",
+        "options": [
+          {
+            "text": "The printer had probably disturbed people in the room.",
+            "why": "ก่อนย้ายแทบไม่มีคนใช้ หลังย้ายต้องจองล่วงหน้า สิ่งที่เปลี่ยนมีอย่างเดียวคือเครื่องพิมพ์ disturb แปลว่ารบกวน"
+          },
+          {
+            "text": "All the staff now work in the quiet room every day.",
+            "why": "ต้องจองแปลว่าคนอยากใช้มาก แต่ All กับ every day ไกลเกินหลักฐาน"
+          },
+          {
+            "text": "The office will soon make a second quiet room.",
+            "why": "ห้องเต็มแล้วน่าจะทำเพิ่ม ฟังเข้าท่า แต่บทความไม่ได้พูดถึงแผนนี้"
+          },
+          {
+            "text": "Staff did not know about the room in the first month.",
+            "why": "เป็นเหตุผลที่เป็นไปได้ แต่เรื่องไม่ได้ใบ้ไว้ สิ่งที่ใบ้ไว้คือคนเริ่มมาหลังย้ายเครื่องพิมพ์"
+          }
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองพูดว่า ผิดได้ไหม กับทุกตัวเลือก",
+    "passage": "ein-lesson-photo",
+    "question": "What can be inferred from the letter?\n(1) Wipa's mother cannot see anything at all.\n(2) Orawan visits Wipa's mother every April.\n(3) Wipa's mother enjoyed Orawan's visit.\n(4) Wipa took the photographs in the garden.",
+    "steps": [
+      "ให้ถามทีละข้อว่า ถ้าจดหมายเป็นจริงทุกคำ ข้อนี้ยังผิดได้ไหม",
+      "ข้อ (1) ผิดได้ เรื่องบอกว่า \"cannot see it very well\" คือเห็นไม่ค่อยชัด ไม่ใช่มองไม่เห็นเลย",
+      "ข้อ (2) ผิดได้ เรารู้ว่ามาเมื่อเดือนเมษายนครั้งหนึ่ง ไม่รู้ว่ามาทุกปี",
+      "ข้อ (4) ผิดได้ ใครเป็นคนถ่ายเรื่องไม่ได้บอก คนส่งรูปมาคือ Orawan",
+      "ข้อ (3) ผิดยาก แม่ติดรูปไว้ข้างเตียง ยิ้มทุกครั้ง และ \"still talks about your visit\" ยังพูดถึงอยู่ สามเบาะแสชี้ว่าเธอมีความสุขกับวันนั้น"
+    ],
+    "answer": "ข้อ (3) Wipa's mother enjoyed Orawan's visit. (แม่ของ Wipa มีความสุขที่ Orawan มาเยี่ยม)"
+  },
+  "gate": {
+    "stimuli": [
+      {
+        "id": "ein-text-01",
+        "title": "A card on a table",
+        "text": "Breakfast is served on the ground floor from 6.30 to 10 a.m. If you would like us to clean your room, please hang the green card on your door. Leave your key at the front desk when you go out. On the day that you leave, please be out of your room by noon. We hope that you sleep well."
+      },
+      {
+        "id": "ein-text-02",
+        "title": "E-mail: Your umbrella",
+        "text": "Hi Ann,\n\nThank you for lending me your umbrella yesterday. It was raining so hard that I would have been wet through before I reached the bus stop. I have put it beside your desk, under your coat. I will buy you a coffee this week to say thank you.\n\nMay"
+      },
+      {
+        "id": "ein-text-03",
+        "title": "Letter: Ton",
+        "text": "Dear Mrs Somporn,\n\nTon has worked hard in class this year. He enjoys reading aloud, and the other children like to listen to him. He still needs more practice with numbers. When you go shopping together, please let him count the money. We will see how he does in the test at the end of term.\n\nYours sincerely,\nKanda"
+      },
+      {
+        "id": "ein-text-04",
+        "title": "Notice: Boats to the island",
+        "text": "Boats to the island leave every hour from 7 a.m. The journey takes 40 minutes. The last boat back leaves the island at 5 p.m. Please do not miss it, because there is no hotel on the island. Tickets are sold on the boat. In bad weather, there may be fewer boats, so please call us before you come."
+      },
+      {
+        "id": "ein-text-05",
+        "title": "Article: Coffee on River Street",
+        "text": "The old post office on River Street has a new life. People still climb the same stone steps, but now they come for coffee and cake. Anan, the owner, has kept the long wooden counter where his grandfather once sold stamps. Old postcards hang on the walls, and the cakes are named after faraway cities."
+      },
+      {
+        "id": "ein-text-06",
+        "title": "E-mail: Monday's meeting",
+        "text": "Dear all,\n\nMonday's meeting will start at 9.30 instead of 9 a.m. The director is coming by train. Her train arrives at 8.50, and the station is half an hour from our office. Please read the report before you come. We will have only one hour, because another group needs the room at 10.30.\n\nNipa"
+      },
+      {
+        "id": "ein-text-07",
+        "title": "For sale: A child's bicycle",
+        "text": "FOR SALE\n\nA child's bicycle, in blue. We paid 2,500 baht for it two years ago, and we are asking for 900. The tyres are new, and the brakes work well. Our son has loved it, but his knees now touch the handlebars when he rides. His sister's old bicycle is just right for him. Call Nid after 6 p.m."
+      },
+      {
+        "id": "ein-text-08",
+        "title": "Notice: The staff canteen",
+        "text": "TO ALL STAFF\n\nThe canteen will not serve hot food this week, because the stove is being repaired. Sandwiches, fruit and cold drinks will be on sale as usual, from 11 a.m. to 2 p.m. The stove should be ready by Friday evening. We are sorry for the trouble, and we thank you for waiting.\n\nCanteen Manager"
+      },
+      {
+        "id": "ein-text-09",
+        "title": "Memo: The kitchen sink",
+        "text": "To: All staff\nSubject: The kitchen sink\n\nOnce again, cups were left in the sink over the weekend, and this time there were ants. The sign above the sink does not seem to help. From this week, one person will check the kitchen every Friday before going home. You will find your name and your date on the list on the door."
+      },
+      {
+        "id": "ein-text-10",
+        "title": "Letter: Your office chairs",
+        "text": "Dear Mr Wira,\n\nThank you for your order of ten office chairs. Delivery is free inside the city and costs 300 baht everywhere else. As your office is in the next province, our driver will need about two hours to reach you. The chairs will leave our shop on 4 May. The driver will call you when he is near your office.\n\nSales Section"
+      },
+      {
+        "id": "ein-text-11",
+        "title": "Article: Pim at the bakery",
+        "text": "When Pim started work at the bakery, she was afraid to talk to customers. She hid in the kitchen when the shop was busy. That was three years ago. Last week, a man asked for her advice about a birthday cake, and they talked for half an hour. In the end, the owner had to remind her that other people were waiting."
+      },
+      {
+        "id": "ein-text-12",
+        "title": "Notice: Next week at the shop",
+        "text": "From Monday to Wednesday next week, we will open at 10 a.m. instead of 8 a.m., because our staff will be learning to use a new payment machine. The old one has already been taken away, so please bring cash on those three days. From Thursday, you can pay by card again, and we will open at the usual time."
+      },
+      {
+        "id": "ein-text-13",
+        "title": "E-mail: Your report",
+        "text": "Hi Nat,\n\nI read your report last night. The first half is very clear, and the tables are excellent. I read the second half twice, though, and I am still not sure what you want the committee to do. Could we talk for ten minutes before you send it to them? I am free after lunch.\n\nKaew"
+      },
+      {
+        "id": "ein-text-14",
+        "title": "Article: The mango tree",
+        "text": "Last year, the mango tree behind the library gave almost no fruit. Some of the staff wanted to cut it down and use the space for cars. The librarian asked them to wait for one more year. This April, the tree gave so much fruit that people carried home bags of mangoes every day. Nobody has talked about parking since then."
+      },
+      {
+        "id": "ein-text-15",
+        "title": "Note: From Room 402",
+        "text": "Dear neighbour,\n\nI am sorry about the noise this morning. The workers had to start at six, because water was already coming through our kitchen ceiling. They have found the broken pipe, and they say that they will finish before dark. We will try to be very quiet tonight.\n\nRoom 402"
+      },
+      {
+        "id": "ein-text-16",
+        "title": "E-mail: Your trip",
+        "text": "Dear Dr Suree,\n\nI have nearly all the papers for your trip next month. The only problem is your passport, which expires next week. The passport office is open until 4.30 p.m. today, and you have no meetings after lunch. I have put the form and two photographs on your desk.\n\nBest regards,\nJin"
+      },
+      {
+        "id": "ein-text-17",
+        "title": "Article: A free computer course",
+        "text": "Thirty people started the free computer course at our community centre in January, and 24 of them finished it. Most of the people who left said that 8 a.m. was too early for them. Nobody said that the lessons were too hard. The next course will begin in June. The lessons will be the same, but they will start at 6 p.m."
+      },
+      {
+        "id": "ein-text-18",
+        "title": "Letter: Payments for the printer",
+        "text": "Dear Khun Preeda,\n\nThank you for your second payment for the printer. As you know, the printer will belong to your office after the sixth payment. Please send us the next one by 1 October. Until all the payments are made, please do not let another company repair the printer. Our own technician will come free of charge.\n\nYours sincerely,\nAccounts Section"
+      },
+      {
+        "id": "ein-text-19",
+        "title": "Article: A busy library",
+        "text": "A town library counted its visitors for a month. In the morning, there were a few older readers, and many chairs were empty. After 4 p.m., students filled every table, and some of them sat on the floor. The library now has enough money for ten more tables or for longer opening hours in the morning, but not for both."
+      },
+      {
+        "id": "ein-text-20",
+        "title": "E-mail: Thank you for Saturday",
+        "text": "Dear team,\n\nThank you for coming in last Saturday to move the files. I know that it was your day off. Because of you, we opened the new office on Monday as we had planned. I have asked for one extra day off for everyone who came. I will let you know as soon as the director signs the form.\n\nLadda"
+      }
+    ],
+    "items": [
+      {
+        "id": "ein-001",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-01",
+        "stem": "Where would you probably read this?",
+        "choices": [
+          "In a hospital",
+          "In a restaurant",
+          "In an office",
+          "In a hotel"
+        ],
+        "answer": 3,
+        "steps": [
+          "วงเบาะแส: breakfast, clean your room, leave your key, sleep well",
+          "ถามว่าที่ไหนมีครบทุกอย่าง",
+          "ที่อื่นเข้าได้แค่บางข้อ โรงแรมเข้าได้ทุกข้อ"
+        ],
+        "trap": "ตอบจากเบาะแสแรกคือ breakfast แล้วหยุดอ่าน",
+        "why": [
+          "โรงพยาบาลมีห้องและอาหารก็จริง แต่คนไข้ไม่ได้ฝากกุญแจแล้วออกไปข้างนอก",
+          "อาหารเช้าเข้ากับร้านอาหาร แต่เรื่องห้องกับเรื่องนอนหลับไม่เข้าเลย",
+          "ที่ทำงานมีกุญแจและคนทำความสะอาด แต่ไม่มีใครบอกว่า sleep well",
+          "มีอาหารเช้า มีคนทำความสะอาดห้อง ฝากกุญแจ และต้องออกจากห้องก่อนเที่ยง เบาะแสทั้งสี่อย่างตรงกับโรงแรม"
+        ]
+      },
+      {
+        "id": "ein-002",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-02",
+        "stem": "What can be inferred about May?",
+        "choices": [
+          "She did not have an umbrella with her yesterday.",
+          "She got very wet before she reached the bus stop.",
+          "She often forgets to bring things to work with her.",
+          "She has already bought Ann a cup of coffee."
+        ],
+        "answer": 0,
+        "steps": [
+          "เบาะแสคือ lending me your umbrella (ให้ฉันยืมร่ม)",
+          "คนที่ต้องยืมร่มตอนฝนตก ก็คือคนที่ไม่มีร่มติดตัว ก้าวเดียวถึง",
+          "often (บ่อย ๆ) ต้องมีหลักฐานหลายวัน แต่เรื่องนี้มีวันเดียว"
+        ],
+        "trap": "เปลี่ยนเหตุการณ์ครั้งเดียวให้เป็นนิสัย",
+        "why": [
+          "เธอขอบคุณที่ให้ยืมร่ม และบอกว่าถ้าไม่มีร่มคงเปียกหมด แปลว่าเมื่อวานเธอไม่มีร่มติดตัว",
+          "\"I would have been wet through\" แปลว่าคงจะเปียกถ้าไม่มีร่ม ของจริงคือไม่เปียก",
+          "รู้แค่เรื่องเมื่อวานวันเดียว จะบอกว่าลืมบ่อยยังไม่ได้",
+          "\"I will buy you a coffee\" will แปลว่าจะ ตอนนี้จึงยังไม่ได้ซื้อ"
+        ]
+      },
+      {
+        "id": "ein-003",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-03",
+        "stem": "Who is Kanda, most likely?",
+        "choices": [
+          "Ton's doctor",
+          "Ton's sister",
+          "Ton's teacher",
+          "Ton's classmate"
+        ],
+        "answer": 2,
+        "steps": [
+          "วงเบาะแส: in class, reading aloud, the test at the end of term",
+          "ทุกคำเป็นเรื่องโรงเรียน และคนเขียนรู้ว่า Ton เก่งอะไร อ่อนอะไร",
+          "ขึ้นต้นแบบเป็นทางการว่า Dear Mrs จึงไม่ใช่คนในบ้าน"
+        ],
+        "trap": "เห็นว่าเขียนถึงแม่ของ Ton แล้วคิดว่าเป็นคนในครอบครัว",
+        "why": [
+          "ไม่มีเรื่องสุขภาพหรือการรักษาเลย",
+          "พี่น้องไม่เขียนถึงแม่ว่า Dear Mrs Somporn และไม่ได้เห็น Ton ในห้องเรียน",
+          "พูดถึงผลงานในห้องเรียน การอ่านออกเสียง และการสอบปลายภาค คนที่เห็นครบคือครู",
+          "เพื่อนร่วมห้องไม่ใช่คนที่จะบอกแม่ว่า Ton ต้องฝึกอะไรเพิ่ม"
+        ]
+      },
+      {
+        "id": "ein-004",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-04",
+        "stem": "What can be inferred from the notice?",
+        "choices": [
+          "Nobody lives on the island at any time of year.",
+          "The last boat back arrives before 6 p.m.",
+          "The boats do not run when it rains.",
+          "Visitors must buy tickets the day before."
+        ],
+        "answer": 1,
+        "steps": [
+          "ต่อสองประโยค: ใช้เวลา 40 นาที กับ ลำสุดท้ายออก 5 p.m.",
+          "5 โมงเย็นบวก 40 นาที ได้ 5.40",
+          "ไม่มีโรงแรม กับ ไม่มีคนอยู่ เป็นคนละเรื่อง"
+        ],
+        "trap": "ไม่มีโรงแรมแล้วสรุปเลยว่าเป็นเกาะร้าง",
+        "why": [
+          "เรื่องบอกแค่ว่าไม่มีโรงแรม อาจมีชาวบ้านอยู่ก็ได้",
+          "ออก 5 p.m. ใช้เวลา 40 นาที จึงถึงราว 5.40 p.m. ก่อนหกโมง",
+          "อากาศไม่ดีอาจมีเรือน้อยลง \"fewer boats\" ไม่ได้แปลว่าไม่มีเรือ",
+          "ตั๋วขายบนเรือ \"Tickets are sold on the boat\" จึงซื้อวันนั้นได้"
+        ]
+      },
+      {
+        "id": "ein-005",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-05",
+        "stem": "It can be inferred from the passage that ______.",
+        "choices": [
+          "Anan used to sell stamps when he was young",
+          "Anan has travelled to many faraway cities",
+          "Anan's grandfather worked at the post office",
+          "Anan built the stone steps in front of the shop"
+        ],
+        "answer": 2,
+        "steps": [
+          "once ตรงนี้แปลว่าเมื่อก่อน บอกเรื่องในอดีต",
+          "ร้านนี้เคยเป็นไปรษณีย์ และคุณปู่หรือคุณตาเคยขายแสตมป์ที่นี่",
+          "ต่อสองอย่างได้ว่าท่านเคยทำงานที่ไปรษณีย์"
+        ],
+        "trap": "จับ stamps กับ Anan มาคู่กัน โดยข้ามคำว่า grandfather",
+        "why": [
+          "คนขายแสตมป์คือรุ่นปู่ย่าตายาย ไม่ใช่ Anan",
+          "ชื่อเมืองไกล ๆ เป็นแค่ชื่อเค้ก ไม่ได้บอกว่าเขาเคยไป",
+          "\"the long wooden counter where his grandfather once sold stamps\" ปู่หรือตาของเขาเคยขายแสตมป์ที่เคาน์เตอร์นี้ ที่นี่เคยเป็นไปรษณีย์",
+          "บันไดเป็นของเดิม \"the same stone steps\""
+        ]
+      },
+      {
+        "id": "ein-006",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-06",
+        "stem": "What can be inferred about Monday morning?",
+        "choices": [
+          "The director will reach the office after nine.",
+          "The director has not read the report yet.",
+          "The meeting will finish before ten o'clock.",
+          "The meeting will be held at the station."
+        ],
+        "answer": 0,
+        "steps": [
+          "จดเวลา: รถไฟถึง 8.50 และสถานีห่างครึ่งชั่วโมง",
+          "บวกกันได้ 9.20",
+          "นี่คือเหตุที่เลื่อนจาก 9.00 เป็น 9.30 ทุกอย่างเข้ากันพอดี"
+        ],
+        "trap": "เห็น 8.50 แล้วคิดว่าผู้อำนวยการมาถึงก่อนเก้าโมง แต่นั่นคือเวลาถึงสถานี",
+        "why": [
+          "รถไฟถึง 8.50 บวกอีกครึ่งชั่วโมง ได้ 9.20 จึงถึงที่ทำงานหลังเก้าโมง",
+          "คนที่ถูกขอให้อ่านรายงานคือผู้รับอีเมล เรื่องไม่ได้บอกว่าผู้อำนวยการอ่านหรือยัง",
+          "เริ่ม 9.30 ประชุมหนึ่งชั่วโมง จึงเลิกราว 10.30",
+          "สถานีคือที่ที่ผู้อำนวยการลงรถไฟ ส่วนการประชุมใช้ห้องที่มีอีกกลุ่มรออยู่"
+        ]
+      },
+      {
+        "id": "ein-007",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-07",
+        "stem": "Why is Nid probably selling the bicycle?",
+        "choices": [
+          "Her son no longer likes cycling.",
+          "It is not safe to ride any more.",
+          "She needs money for a new one.",
+          "Her son is now too big for it."
+        ],
+        "answer": 3,
+        "steps": [
+          "หาเบาะแสหลังคำว่า but มักเป็นเหตุผล",
+          "เข่าแตะแฮนด์รถตอนปั่น คนตัวใหญ่กว่ารถถึงจะเป็นแบบนี้",
+          "อีกคัน \"just right for him\" พอดีตัว ยืนยันว่าปัญหาคือขนาด"
+        ],
+        "trap": "นึกเหตุผลที่คนทั่วไปขายรถ แทนที่จะหาเบาะแสในเรื่อง",
+        "why": [
+          "เขายังปั่นอยู่ แค่เปลี่ยนไปใช้คันเก่าของพี่หรือน้องสาว",
+          "ยางใหม่และเบรกดี \"the brakes work well\" ตัวรถยังใช้ได้",
+          "มีคันเก่าที่พอดีตัวอยู่แล้ว จึงไม่ต้องซื้อใหม่",
+          "\"his knees now touch the handlebars\" เข่าชนแฮนด์รถ แปลว่าตัวโตเกินรถแล้ว"
+        ]
+      },
+      {
+        "id": "ein-008",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-08",
+        "stem": "What can be inferred about the canteen?",
+        "choices": [
+          "It will stay closed until Friday evening.",
+          "It needs the stove to make its hot food.",
+          "It will sell hot food at a lower price soon.",
+          "It buys its sandwiches from another shop."
+        ],
+        "answer": 1,
+        "steps": [
+          "because บอกเหตุ: ไม่มีอาหารร้อน เพราะเตากำลังซ่อม",
+          "ถ้าทำอาหารร้อนได้โดยไม่ใช้เตา ก็ไม่ต้องหยุดขาย",
+          "ดังนั้นโรงอาหารต้องใช้เตาทำอาหารร้อน"
+        ],
+        "trap": "อ่านเจอ will not serve แล้วคิดว่าปิดทั้งโรงอาหาร",
+        "why": [
+          "ยังเปิดขายแซนด์วิช ผลไม้ และน้ำเย็น \"as usual\"",
+          "เตาเสียแล้วไม่มีอาหารร้อน แปลว่าอาหารร้อนต้องทำจากเตานี้",
+          "ไม่มีการพูดถึงราคาเลย",
+          "แซนด์วิชยังขายได้เพราะไม่ต้องใช้เตา จะซื้อมาหรือทำเองเรื่องไม่ได้บอก"
+        ]
+      },
+      {
+        "id": "ein-009",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-09",
+        "stem": "What does the memo suggest?",
+        "choices": [
+          "The sign above the sink has fallen down.",
+          "The cleaners no longer work on Fridays.",
+          "The same person leaves the cups every time.",
+          "Cups have been left in the sink before."
+        ],
+        "answer": 3,
+        "steps": [
+          "suggest ในโจทย์แปลว่าบอกเป็นนัย",
+          "วงคำเล็ก Once again (อีกครั้ง) และ this time (คราวนี้)",
+          "คำทั้งสองบอกว่าเรื่องแบบนี้เคยเกิดมาแล้ว"
+        ],
+        "trap": "อ่านข้ามคำว่า Once again เพราะเป็นคำเปิดประโยค",
+        "why": [
+          "ป้ายยังอยู่ แต่ไม่ช่วยให้คนล้างแก้ว \"does not seem to help\"",
+          "วันศุกร์มีคนผลัดกันตรวจครัว แต่ไม่มีคำไหนพูดถึงแม่บ้าน",
+          "memo ไม่ได้บอกว่าใครทิ้งไว้ จะชี้ว่าเป็นคนเดิมยังไม่ได้",
+          "\"Once again\" แปลว่าอีกครั้งแล้ว ถ้าอีกครั้ง ก็ต้องเคยมีครั้งก่อน"
+        ]
+      },
+      {
+        "id": "ein-010",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-10",
+        "stem": "What can be inferred about Mr Wira?",
+        "choices": [
+          "He will go to the shop to collect the chairs.",
+          "He will have to pay 300 baht for delivery.",
+          "He has bought furniture from this shop before.",
+          "He has moved his office to the next province."
+        ],
+        "answer": 1,
+        "steps": [
+          "ต่อสองประโยค: นอกเมืองค่าส่ง 300 บาท กับ ที่ทำงานอยู่จังหวัดถัดไป",
+          "จังหวัดถัดไปคือนอกเมือง จึงเข้ากฎ 300 บาท",
+          "จดหมายไม่ได้เขียนว่า คุณต้องจ่าย 300 แต่เรื่องนี้ต้องเป็นจริง"
+        ],
+        "trap": "เห็นคำว่า free แล้วหยุด ไม่ได้อ่านเงื่อนไข inside the city",
+        "why": [
+          "ร้านให้คนขับรถไปส่งถึงที่",
+          "ส่งฟรีเฉพาะในเมือง ที่อื่น 300 บาท และที่ทำงานเขาอยู่จังหวัดถัดไป จึงต้องจ่าย",
+          "จดหมายขอบคุณเรื่องคำสั่งซื้อครั้งนี้ ไม่ได้พูดถึงครั้งก่อน",
+          "ที่ทำงานอยู่จังหวัดถัดไปจริง แต่เรื่องไม่ได้บอกว่าเพิ่งย้ายไป"
+        ]
+      },
+      {
+        "id": "ein-011",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-11",
+        "stem": "What can be inferred about Pim?",
+        "choices": [
+          "She has become the new owner of the bakery.",
+          "She always spends half an hour with each customer.",
+          "She is more confident with customers than before.",
+          "She did not notice that the man wanted some advice."
+        ],
+        "answer": 2,
+        "steps": [
+          "เทียบสองช่วงเวลา: สามปีก่อน afraid (กลัว) กับสัปดาห์ก่อน talked for half an hour",
+          "ความต่างของสองช่วงคือสิ่งที่โจทย์อยากให้เห็น",
+          "คำว่า always กับ each ทำให้เหตุการณ์ครั้งเดียวกลายเป็นทุกครั้ง"
+        ],
+        "trap": "เลือกข้อที่มีคำว่า half an hour เพราะเห็นในเรื่อง",
+        "why": [
+          "เจ้าของร้านเป็นอีกคน เพราะ \"the owner had to remind her\"",
+          "ครึ่งชั่วโมงเป็นเรื่องของลูกค้าคนเดียวเมื่อสัปดาห์ก่อน",
+          "เมื่อก่อนหลบในครัว ตอนนี้คุยกับลูกค้าครึ่งชั่วโมง เห็นได้ว่ากล้าขึ้น confident แปลว่ามั่นใจ",
+          "ชายคนนั้นขอคำแนะนำตรง ๆ และเธอก็คุยด้วยนานมาก"
+        ]
+      },
+      {
+        "id": "ein-012",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-12",
+        "stem": "What is probably true about next Tuesday?",
+        "choices": [
+          "Customers will not be able to pay by card.",
+          "The shop will open at eight in the morning.",
+          "The shop will get back its old machine.",
+          "New staff will start to work in the shop."
+        ],
+        "answer": 0,
+        "steps": [
+          "วันอังคารอยู่ใน Monday to Wednesday ให้ดูว่าช่วงนั้นเป็นอย่างไร",
+          "ต้องใช้เงินสด เพราะเครื่องเก่าไม่อยู่แล้ว",
+          "\"From Thursday, you can pay by card again\" แปลว่าก่อนวันพฤหัสบดีจ่ายบัตรไม่ได้"
+        ],
+        "trap": "จับคำว่า new กับ staff ที่อยู่ใกล้กันมารวมเป็นพนักงานใหม่",
+        "why": [
+          "วันอังคารอยู่ในช่วงจันทร์ถึงพุธ เครื่องเก่าเอาออกไปแล้ว และจ่ายบัตรได้อีกทีวันพฤหัสบดี",
+          "ช่วงจันทร์ถึงพุธเปิดสิบโมง",
+          "เครื่องเก่าถูกเอาไปแล้ว และพนักงานกำลังเรียนใช้เครื่องใหม่",
+          "สิ่งที่ใหม่คือเครื่องรับเงิน ไม่ใช่พนักงาน"
+        ]
+      },
+      {
+        "id": "ein-013",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-13",
+        "stem": "What does Kaew probably think about the report?",
+        "choices": [
+          "The tables should be taken out.",
+          "The committee will not agree with it.",
+          "It is already good enough to send out.",
+          "The second half should be clearer."
+        ],
+        "answer": 3,
+        "steps": [
+          "อีเมลเขียนสุภาพ จึงไม่พูดตรง ๆ ว่าไม่ดี ให้ดูหลังคำว่า though (แต่)",
+          "\"read the second half twice\" และ \"still not sure\" คือเบาะแสว่าอ่านแล้วไม่เข้าใจ",
+          "ขอคุยก่อนส่ง แปลว่าอยากให้แก้ก่อน"
+        ],
+        "trap": "เห็นคำชมตอนต้นแล้วคิดว่าชอบทั้งฉบับ",
+        "why": [
+          "ตารางเป็นส่วนที่ชม \"the tables are excellent\"",
+          "Kaew เองยังไม่เข้าใจว่าขออะไร จึงบอกไม่ได้ว่าคณะกรรมการจะเห็นด้วยไหม",
+          "ถ้าดีพอแล้วคงไม่ขอคุยก่อนส่ง",
+          "อ่านครึ่งหลังสองรอบแล้วยังไม่แน่ใจว่าจะให้คณะกรรมการทำอะไร แปลว่าส่วนนี้ยังไม่ชัด"
+        ]
+      },
+      {
+        "id": "ein-014",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-14",
+        "stem": "What can be inferred about the mango tree?",
+        "choices": [
+          "It was cut down to make space for cars.",
+          "The staff did not cut it down last year.",
+          "It gives a lot of fruit every year.",
+          "The librarian sells the fruit from it."
+        ],
+        "answer": 1,
+        "steps": [
+          "เรียงเวลา: ปีที่แล้วมีคนอยากตัดต้นไม้ และบรรณารักษ์ขอให้รออีกหนึ่งปี",
+          "เรื่องไม่ได้บอกตรง ๆ ว่าทุกคนยอมรอไหม ให้หาเบาะแสต่อ",
+          "เมษายนปีนี้ต้นเดิมออกผลเยอะ ต้นไม้ที่ถูกตัดแล้วออกผลไม่ได้ จึงรู้ว่าปีที่แล้วไม่ได้ตัด"
+        ],
+        "trap": "อ่านเจอ wanted to cut it down (อยากตัด) แล้วคิดว่าตัดไปแล้ว",
+        "why": [
+          "ถ้าตัดไปแล้ว เมษายนปีนี้จะไม่มีมะม่วงจากต้นนี้ให้เอากลับบ้าน",
+          "เดือนเมษายนปีนี้ต้นไม้ยังออกผล \"the tree gave so much fruit\" ปีที่แล้วจึงยังไม่มีใครตัด",
+          "ปีที่แล้วแทบไม่มีผล \"gave almost no fruit\" จึงไม่ใช่ทุกปี",
+          "เรื่องบอกว่าคนเอามะม่วงกลับบ้าน ไม่มีคำไหนพูดถึงการขาย"
+        ]
+      },
+      {
+        "id": "ein-015",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-15",
+        "stem": "What can be inferred from the note?",
+        "choices": [
+          "The neighbour has complained about the noise.",
+          "The workers broke a pipe in the kitchen.",
+          "The writer had a water leak at home.",
+          "The work will go on for a few more days."
+        ],
+        "answer": 2,
+        "steps": [
+          "วงเบาะแส: น้ำไหลผ่านเพดาน และ ท่อแตก",
+          "สองอย่างนี้รวมกันคือ water leak (น้ำรั่ว)",
+          "คำว่า already (แล้ว) บอกว่าน้ำไหลอยู่ก่อนที่ช่างจะเริ่มงาน"
+        ],
+        "trap": "เห็นคำว่า sorry แล้วคิดว่าต้องมีคนมาต่อว่าก่อน",
+        "why": [
+          "คนเขียนขอโทษก่อนเอง ไม่มีคำไหนบอกว่าเพื่อนบ้านมาต่อว่า",
+          "ท่อแตกก่อนช่างจะมา ช่างเป็นคนหาเจอ \"have found the broken pipe\"",
+          "\"water was already coming through our kitchen ceiling\" น้ำไหลลงมาจากเพดานครัว ก็คือน้ำรั่วในบ้านคนเขียน",
+          "ช่างบอกว่าจะเสร็จก่อนมืด \"finish before dark\" คือเสร็จวันนี้"
+        ]
+      },
+      {
+        "id": "ein-016",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-16",
+        "stem": "What does Jin probably want Dr Suree to do this afternoon?",
+        "choices": [
+          "Go and apply for a new passport",
+          "Change the date of her trip",
+          "Take some new photographs",
+          "Meet the staff after lunch"
+        ],
+        "answer": 0,
+        "steps": [
+          "Jin ไม่ได้สั่งตรง ๆ แต่วางเบาะแสไว้หลายอย่าง",
+          "ปัญหาคือหนังสือเดินทางใกล้หมดอายุ สำนักงานเปิดถึงสี่โมงครึ่ง และบ่ายนี้ว่าง",
+          "ต่อกันแล้วคืออยากให้ไปทำเล่มใหม่วันนี้"
+        ],
+        "trap": "หยิบของที่พูดถึงในเรื่องมาตอบ โดยไม่ถามว่าวางไว้เพื่ออะไร",
+        "why": [
+          "expires แปลว่าหมดอายุ หนังสือเดินทางหมดอายุสัปดาห์หน้า สำนักงานเปิดถึง 4.30 p.m. บ่ายนี้ว่าง และวางแบบฟอร์มไว้ให้แล้ว เบาะแสชี้ไปทางเดียวกัน",
+          "ทริปยังเป็นเดือนหน้า และ Jin กำลังเตรียมเอกสารให้ไปตามเดิม",
+          "รูปถ่ายวางไว้บนโต๊ะให้แล้วสองใบ",
+          "หลังเที่ยงไม่มีประชุม \"you have no meetings after lunch\""
+        ]
+      },
+      {
+        "id": "ein-017",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-17",
+        "stem": "What can be inferred about the people who left the course?",
+        "choices": [
+          "All of them found the lessons too hard.",
+          "They did not want to pay for the lessons.",
+          "At least four of them found 8 a.m. too early.",
+          "Twenty-four of them will come back in June."
+        ],
+        "answer": 2,
+        "steps": [
+          "หาจำนวนคนที่เลิกเรียนก่อน: 30 ลบ 24 เหลือ 6 คน",
+          "\"Most of the people who left said that 8 a.m. was too early\" most แปลว่าส่วนใหญ่ คือเกินครึ่ง",
+          "ครึ่งของ 6 คือ 3 เกินครึ่งจึงเป็น 4 คนขึ้นไป ตรงกับ at least four (อย่างน้อยสี่คน)"
+        ],
+        "trap": "เห็นเลข 24 ในเรื่องแล้วหยิบมาตอบ โดยไม่ดูว่าเป็นคนที่เรียนจบ",
+        "why": [
+          "ขัดกับ \"Nobody said that the lessons were too hard\" ไม่มีใครบอกว่ายาก",
+          "คอร์สนี้เรียนฟรี \"free computer course\" จึงไม่มีค่าเรียนให้จ่าย",
+          "มาเรียน 30 คน เรียนจบ 24 คน จึงมีคนเลิกเรียน 6 คน ส่วนใหญ่ของ 6 คนต้องเกินครึ่ง คือ 4 คนขึ้นไป",
+          "คนที่เลิกเรียนมีแค่ 6 คน ส่วน 24 คือจำนวนคนที่เรียนจบ และเรื่องไม่ได้บอกว่าใครจะกลับมา"
+        ]
+      },
+      {
+        "id": "ein-018",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-18",
+        "stem": "What can be inferred from the letter?",
+        "choices": [
+          "Preeda's office was late with its second payment.",
+          "The printer is not yet the property of Preeda's office.",
+          "The printer has already been repaired several times.",
+          "Preeda's office will make its last payment in October."
+        ],
+        "answer": 1,
+        "steps": [
+          "นับงวด: จ่ายแล้วสอง ต้องครบหก",
+          "\"will belong to your office after the sixth payment\" เป็นของสำนักงานหลังงวดที่หก",
+          "ยังไม่ครบ จึงยังไม่เป็นเจ้าของ"
+        ],
+        "trap": "เห็นคำว่า next one กับ 1 October แล้วคิดว่าเป็นงวดสุดท้าย",
+        "why": [
+          "จดหมายขอบคุณที่จ่ายงวดสอง ไม่ได้บอกว่าช้า",
+          "จะเป็นของสำนักงานหลังจ่ายครบหกงวด ตอนนี้จ่ายไปสองงวด จึงยังไม่ใช่เจ้าของ property แปลว่าทรัพย์สิน",
+          "เรื่องซ่อมพูดเผื่อไว้ ไม่ได้บอกว่าเคยเสีย",
+          "ตุลาคมคืองวดที่สาม ยังเหลืออีกสามงวดหลังจากนั้น"
+        ]
+      },
+      {
+        "id": "ein-019",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-19",
+        "stem": "What can be inferred about the library?",
+        "choices": [
+          "Older readers come in the morning to avoid the students.",
+          "It has already decided to buy ten more tables.",
+          "Students would come in the morning if it opened earlier.",
+          "It is short of seats at some times but not at others."
+        ],
+        "answer": 3,
+        "steps": [
+          "เขียนสองช่วงไว้คู่กัน: ตอนเช้าเก้าอี้ว่างเยอะ หลังสี่โมงเย็นโต๊ะเต็มจนมีคนนั่งพื้น",
+          "ช่วงเช้าที่นั่งพอ ช่วงเย็นที่นั่งไม่พอ",
+          "รวมสองช่วงได้ว่า ที่นั่งขาดบางเวลา ไม่ได้ขาดทั้งวัน"
+        ],
+        "trap": "อยากเห็นตอนจบ เลยตอบว่าห้องสมุดเลือกซื้อโต๊ะไปแล้ว",
+        "why": [
+          "รู้แค่ว่าคนสูงอายุมาตอนเช้า ไม่รู้ว่ามาเพราะอะไร เหตุผลนี้ต้องแต่งเอง",
+          "เงินพอสำหรับอย่างใดอย่างหนึ่ง แต่เรื่องไม่ได้บอกว่าเลือกแล้ว",
+          "ไม่มีอะไรบอกว่าเปิดเร็วขึ้นแล้วนักเรียนจะมา รู้แค่ว่าตอนนี้นักเรียนมาหลังสี่โมงเย็น",
+          "ตอนเช้า \"many chairs were empty\" เก้าอี้ว่างเยอะ แต่หลังสี่โมงเย็นโต๊ะเต็มและบางคนต้องนั่งพื้น ที่นั่งจึงขาดแค่บางเวลา short of แปลว่ามีไม่พอ"
+        ]
+      },
+      {
+        "id": "ein-020",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-text-20",
+        "stem": "What can be inferred about the extra day off?",
+        "choices": [
+          "The team cannot be sure of it yet.",
+          "It has been given to all the staff.",
+          "It will be on the following Saturday.",
+          "The director does not agree with it."
+        ],
+        "answer": 0,
+        "steps": [
+          "แยกสิ่งที่เกิดแล้วกับยังไม่เกิด: ขอแล้ว แต่ยังไม่ได้เซ็น",
+          "\"as soon as the director signs the form\" แปลว่าทันทีที่ผู้อำนวยการเซ็น ตอนนี้จึงยังรออยู่",
+          "ยังรออยู่ก็คือยังไม่แน่ อาจได้หรือไม่ได้ก็ได้"
+        ],
+        "trap": "ตีความว่ายังไม่เซ็นคือปฏิเสธ ซึ่งไกลไปอีกก้าว",
+        "why": [
+          "\"I have asked for\" แค่ขอไปแล้ว และ \"as soon as the director signs\" แปลว่าผู้อำนวยการยังไม่ได้เซ็น จึงยังไม่แน่นอน",
+          "ขอให้เฉพาะคนที่มาวันเสาร์ และตอนนี้ยังไม่ได้ให้ใคร",
+          "วันเสาร์ในเรื่องคือวันที่มาขนแฟ้ม ไม่ได้บอกว่าวันหยุดเพิ่มจะเป็นวันไหน",
+          "ยังไม่เซ็นไม่ได้แปลว่าไม่เห็นด้วย แค่ยังไม่รู้ผล"
+        ]
+      }
+    ]
+  }
+}

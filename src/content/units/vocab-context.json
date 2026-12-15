@@ -1,0 +1,1157 @@
+{
+  "id": "vocab-context",
+  "order": 402,
+  "title": "เดาคำในช่องว่างจากคำบอกใบ้ในประโยค",
+  "minutes": 14,
+  "goal": "หาคำบอกใบ้รอบช่องว่าง เช่น because, but, such as แล้วเลือกคำที่เข้ากับทั้งประโยคได้",
+  "patterns": [
+    "en-vocabulary.in-context"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "Although the bag looks ______, it weighs only one kilo.",
+        "options": [
+          {
+            "text": "heavy",
+            "why": "Although แปลว่าถึงแม้ กระเป๋าหนักแค่หนึ่งกิโล ของจริงจึงเบา คำที่เติมต้องกลับด้าน คือกระเป๋าดูหนัก"
+          },
+          {
+            "text": "light",
+            "why": "light แปลว่าเบา ตรงกับหนึ่งกิโลพอดี แต่มีคำว่า Although (ถึงแม้) สองส่วนของประโยคจึงต้องขัดกัน"
+          },
+          {
+            "text": "new",
+            "why": "new แปลว่าใหม่ กระเป๋าใหม่หนักหนึ่งกิโลก็เป็นเรื่องปกติ ไม่มีอะไรขัดกัน"
+          },
+          {
+            "text": "clean",
+            "why": "clean แปลว่าสะอาด ไม่เกี่ยวกับน้ำหนัก"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ขีดเส้นใต้คำบอกใบ้ก่อน แล้วค่อยดูตัวเลือก",
+      "paragraphs": [
+        "ข้อสอบแบบนี้เว้นช่องว่างไว้หนึ่งช่อง แล้วให้เลือกคำที่เข้ากับเรื่อง รอบ ๆ ช่องว่างมักมีคำบอกใบ้ว่าเรื่องจะไปต่ออย่างไร"
+      ],
+      "table": {
+        "head": [
+          "คำบอกใบ้",
+          "บอกอะไร",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "because (เพราะ)",
+            "ข้างหลังคือเหตุผล",
+            "I stayed in bed because I was sick. (ฉันนอนอยู่บนเตียงเพราะป่วย)"
+          ],
+          [
+            "so (จึง เลย)",
+            "ข้างหลังคือผล",
+            "I was sick, so I stayed in bed. (ฉันป่วย เลยนอนอยู่บนเตียง)"
+          ],
+          [
+            "so ... that (มากจน)",
+            "หลัง that คือผล",
+            "It was so dark that I could not see. (มืดมากจนมองไม่เห็น)"
+          ],
+          [
+            "but, however (แต่)",
+            "เรื่องกลับด้าน",
+            "I was sick, but I went to work. (ฉันป่วย แต่ก็ไปทำงาน)"
+          ],
+          [
+            "although (ถึงแม้)",
+            "สองส่วนของประโยคขัดกัน",
+            "Although I was sick, I went to work. (ถึงแม้จะป่วย ฉันก็ไปทำงาน)"
+          ],
+          [
+            "such as, for example (เช่น)",
+            "ข้างหลังคือตัวอย่าง",
+            "I like sour fruit, such as green mangoes. (ฉันชอบผลไม้เปรี้ยว เช่น มะม่วงดิบ)"
+          ]
+        ]
+      },
+      "list": [
+        "ขั้นที่ 1 อ่านให้จบทั้งประโยค ข้ามช่องว่างไปก่อน",
+        "ขั้นที่ 2 ขีดเส้นใต้คำบอกใบ้ เช่น because, but",
+        "ขั้นที่ 3 เดาคำที่หายไปเป็นภาษาไทย ก่อนดูตัวเลือก",
+        "ขั้นที่ 4 เลือกคำที่ตรงกับที่เดา แล้วอ่านทวนทั้งประโยค"
+      ],
+      "examples": [
+        {
+          "show": "He was tired, so he went to bed ______. (early / late)\nเขาเหนื่อย เลยเข้านอน ...",
+          "notes": [
+            "คำบอกใบ้คือ so แปลว่าเลย ข้างหลังคือผลของความเหนื่อย",
+            "คนเหนื่อยก็อยากนอนเร็ว"
+          ],
+          "answer": "early (เร็ว)"
+        },
+        {
+          "show": "He was tired, but he went to bed ______. (early / late)\nเขาเหนื่อย แต่เข้านอน ...",
+          "notes": [
+            "ประโยคเหมือนข้อที่แล้ว เปลี่ยนแค่ so เป็น but",
+            "but แปลว่าแต่ เรื่องข้างหลังจึงกลับด้านกับที่คิดไว้",
+            "ปกติเหนื่อยแล้วนอนเร็ว พอมี แต่ จึงกลายเป็นนอนดึก"
+          ],
+          "answer": "late (ดึก)"
+        },
+        {
+          "show": "Although he went to bed late, he got up ______. (early / late)\nถึงแม้เขาจะเข้านอนดึก เขาก็ตื่น ...",
+          "notes": [
+            "Although แปลว่าถึงแม้ อยู่หน้าประโยคก็ได้ ความหมายยังกลับด้านเหมือน but",
+            "ปกตินอนดึกก็ตื่นสาย พอมี ถึงแม้ จึงกลายเป็นตื่นเช้า"
+          ],
+          "answer": "early (เช้า)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "because กับ so: เหตุกับผลต้องไปทางเดียวกัน",
+      "paragraphs": [
+        "ถ้าเหตุเป็นเรื่องไม่ดี ผลก็มักไม่ดีตาม ลองเดาทิศทางก่อนว่าดีหรือไม่ดี แล้วค่อยเลือกคำ",
+        "บทนี้มีคำใหม่ 18 คำ เริ่มจากคำบอกการกระทำ 6 คำ ทั้งหมดนี้เป็นคำชุดแรก ยังไม่ใช่คำทั้งหมดที่ข้อสอบใช้"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "avoid",
+            "หลีกเลี่ยง หลบ",
+            "I avoid sweet drinks. (ฉันเลี่ยงน้ำหวาน)"
+          ],
+          [
+            "prevent",
+            "ป้องกัน กันไม่ให้เกิด",
+            "This fence prevents accidents. (รั้วนี้ช่วยป้องกันอุบัติเหตุ)"
+          ],
+          [
+            "improve",
+            "ดีขึ้น ทำให้ดีขึ้น",
+            "My cooking has improved. (ฉันทำอาหารเก่งขึ้น)"
+          ],
+          [
+            "damage",
+            "ทำให้เสียหาย",
+            "The storm damaged the roof. (พายุทำให้หลังคาเสียหาย)"
+          ],
+          [
+            "refuse",
+            "ปฏิเสธ ไม่ยอม",
+            "He refused my help. (เขาไม่ยอมให้ฉันช่วย)"
+          ],
+          [
+            "recover",
+            "หายป่วย กลับมาเป็นปกติ",
+            "She recovered from a cold. (เธอหายจากหวัดแล้ว)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Water got into his phone and ______ it, so he had to buy a new one. (damaged / improved)\nน้ำเข้าโทรศัพท์แล้ว ... มัน เขาเลยต้องซื้อเครื่องใหม่",
+          "notes": [
+            "คำบอกใบ้คือ so ผลคือต้องซื้อใหม่",
+            "ต้องซื้อใหม่เพราะเครื่องเดิมเสีย เดาเป็นไทยว่า ทำให้เสียหาย"
+          ],
+          "answer": "damaged (ทำให้เสียหาย)"
+        },
+        {
+          "show": "The main road was under water, so we took another road to ______ it. (avoid / prevent)\nถนนใหญ่น้ำท่วม เราเลยใช้อีกทางเพื่อ ...",
+          "notes": [
+            "avoid คือเราหลบ สิ่งนั้นยังอยู่ ส่วน prevent คือทำให้สิ่งนั้นไม่เกิดขึ้น",
+            "น้ำท่วมไปแล้ว เราห้ามไม่ให้ท่วมไม่ได้ ทำได้แค่ขับหลบ"
+          ],
+          "answer": "avoid (หลีกเลี่ยง)"
+        },
+        {
+          "show": "This gate ______ the dog from running into the road. (avoids / prevents)\nประตูรั้วนี้ ... ไม่ให้หมาวิ่งออกถนน",
+          "notes": [
+            "ประตูรั้วไม่ได้หลบหมา แต่ทำให้หมาออกไปไม่ได้",
+            "ดูรูปประโยคช่วยได้ด้วย prevent + คนหรือสัตว์ + from แปลว่ากันไม่ให้ทำ ส่วน avoid ใช้กับ from แบบนี้ไม่ได้"
+          ],
+          "answer": "prevents (กันไม่ให้)"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Her English has ______ because she practises with her neighbour every day.",
+        "options": [
+          {
+            "text": "damaged",
+            "why": "damaged แปลว่าทำให้เสียหาย การฝึกทุกวันไม่ทำให้ภาษาแย่ลง"
+          },
+          {
+            "text": "improved",
+            "why": "เหตุคือฝึกทุกวัน ผลจึงควรเป็นภาษาดีขึ้น ตรงกับ improved"
+          },
+          {
+            "text": "refused",
+            "why": "refused แปลว่าปฏิเสธ ภาษาอังกฤษปฏิเสธใครไม่ได้"
+          },
+          {
+            "text": "recovered",
+            "why": "recovered แปลว่าหายป่วยหรือกลับมาเป็นปกติ ประโยคไม่ได้บอกว่าภาษาของเธอเคยแย่ลงมาก่อน"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "but, however, although: เรื่องต้องกลับด้าน",
+      "paragraphs": [
+        "อ่านส่วนที่ไม่มีช่องว่างก่อน แล้วบอกตัวเองว่าเป็นเรื่องดีหรือไม่ดี ง่ายหรือยาก จากนั้นกลับด้าน"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "narrow",
+            "แคบ",
+            "The bridge is narrow. (สะพานแคบ)"
+          ],
+          [
+            "nervous",
+            "ประหม่า กังวล",
+            "I was nervous before the exam. (ฉันประหม่าก่อนสอบ)"
+          ],
+          [
+            "exhausted",
+            "เหนื่อยมาก หมดแรง",
+            "We were exhausted after the race. (เราหมดแรงหลังแข่งวิ่ง)"
+          ],
+          [
+            "complicated",
+            "ซับซ้อน ยุ่งยาก",
+            "This form is complicated. (แบบฟอร์มนี้ยุ่งยาก)"
+          ],
+          [
+            "familiar",
+            "คุ้นเคย คุ้นตา",
+            "Your face looks familiar. (หน้าคุณคุ้น ๆ)"
+          ],
+          [
+            "suitable",
+            "เหมาะสม",
+            "These shoes are suitable for running. (รองเท้านี้เหมาะกับการวิ่ง)"
+          ],
+          [
+            "generous",
+            "ใจกว้าง ชอบแบ่งปัน",
+            "My aunt is generous. (ป้าของฉันชอบให้ของคนอื่น)"
+          ],
+          [
+            "available",
+            "ว่าง มีให้ใช้",
+            "Is this table available? (โต๊ะนี้ว่างไหม)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Everyone said the machine was ______, but my grandmother learned to use it in five minutes. (complicated / simple)\nทุกคนบอกว่าเครื่องนี้ ... แต่ยายหัดใช้ได้ในห้านาที",
+          "notes": [
+            "หลัง but คือยายหัดใช้ได้เร็ว แปลว่าใช้ง่าย",
+            "but ทำให้เรื่องกลับด้าน ที่ทุกคนบอกไว้จึงเป็นว่าใช้ยาก"
+          ],
+          "answer": "complicated (ซับซ้อน ยุ่งยาก)"
+        },
+        {
+          "show": "The machine was ______, so my grandmother learned to use it in five minutes. (complicated / simple)\nเครื่องนี้ ... ยายเลยหัดใช้ได้ในห้านาที",
+          "notes": [
+            "ยายหัดใช้ได้เร็วเหมือนเดิม แต่คำบอกใบ้เปลี่ยนเป็น so",
+            "so บอกว่าเป็นเหตุเป็นผลกัน หัดได้เร็วเพราะเครื่องใช้ง่าย"
+          ],
+          "answer": "simple (ง่าย ไม่ซับซ้อน)"
+        },
+        {
+          "show": "The room is cheap and clean. However, it is not ______ for a family of six. (suitable / familiar)\nห้องนี้ถูกและสะอาด แต่ไม่ ... สำหรับครอบครัวหกคน",
+          "notes": [
+            "However ขึ้นประโยคใหม่ก็ได้ ทำหน้าที่เหมือน but",
+            "ข้างหน้าเป็นข้อดี ข้างหลังจึงเป็นข้อเสีย เดาว่า ไม่เหมาะ",
+            "ในประโยคมี not อยู่แล้ว คำที่เติมจึงต้องแปลว่าเหมาะ"
+          ],
+          "answer": "suitable (เหมาะสม)"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Nida speaks to large groups every week, but she still feels ______ before each talk.",
+        "options": [
+          {
+            "text": "generous",
+            "why": "generous แปลว่าใจกว้าง ชอบแบ่งปัน ไม่ใช่ความรู้สึกก่อนขึ้นพูด"
+          },
+          {
+            "text": "available",
+            "why": "available แปลว่าว่าง การว่างไม่ได้ขัดกับการพูดทุกสัปดาห์"
+          },
+          {
+            "text": "nervous",
+            "why": "พูดทุกสัปดาห์น่าจะชินแล้ว but ทำให้กลับด้าน เธอจึงยังประหม่าอยู่"
+          },
+          {
+            "text": "relaxed",
+            "why": "relaxed แปลว่าสบาย ๆ คนพูดบ่อยก็ควรสบาย ๆ อยู่แล้ว จึงไม่กลับด้านตาม but"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "such as, for example, and other: ดูตัวอย่าง แล้วหาชื่อกลุ่ม",
+      "paragraphs": [
+        "ถ้าตัวอย่างอยู่ในประโยคแล้ว ช่องว่างมักเป็นคำที่ใช้เรียกของเหล่านั้นรวมกัน"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "furniture",
+            "เฟอร์นิเจอร์ เช่น โต๊ะ เตียง",
+            "We need some furniture. (เราต้องหาเฟอร์นิเจอร์มาใช้)"
+          ],
+          [
+            "vehicle",
+            "ยานพาหนะ เช่น รถเมล์ รถบรรทุก",
+            "This vehicle is too long. (รถคันนี้ยาวเกินไป)"
+          ],
+          [
+            "equipment",
+            "อุปกรณ์ เครื่องมือ",
+            "The gym has good equipment. (โรงยิมมีอุปกรณ์ดี)"
+          ],
+          [
+            "ingredient",
+            "วัตถุดิบ ส่วนผสมของอาหาร",
+            "Rice is the main ingredient. (ข้าวเป็นวัตถุดิบหลัก)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The kitchen has new ______, such as an oven and a fridge. (equipment / ingredients)\nครัวมี ... ใหม่ เช่น เตาอบและตู้เย็น",
+          "notes": [
+            "หลัง such as คือตัวอย่าง ได้แก่ เตาอบกับตู้เย็น",
+            "ถามตัวเองว่าสองอย่างนี้รวมเรียกว่าอะไร ได้คำตอบว่าอุปกรณ์"
+          ],
+          "answer": "equipment (อุปกรณ์)"
+        },
+        {
+          "show": "The kitchen has fresh ______, such as eggs and vegetables. (equipment / ingredients)\nครัวมี ... สด ๆ เช่น ไข่และผัก",
+          "notes": [
+            "เรื่องครัวเหมือนกัน แต่ตัวอย่างเปลี่ยนเป็นไข่กับผัก",
+            "ไข่กับผักคือของที่เอามาทำอาหาร จึงเป็นวัตถุดิบ"
+          ],
+          "answer": "ingredients (วัตถุดิบ)"
+        },
+        {
+          "show": "Buses, trucks and other ______ use this bridge. (vehicles / furniture)\nรถเมล์ รถบรรทุก และ ... อื่น ๆ ใช้สะพานนี้",
+          "notes": [
+            "and other แปลว่า และ...อื่น ๆ ตัวอย่างจึงอยู่ข้างหน้าช่องว่าง",
+            "รถเมล์กับรถบรรทุกรวมเรียกว่ายานพาหนะ"
+          ],
+          "answer": "vehicles (ยานพาหนะ)"
+        },
+        {
+          "show": "Somchai is very ______. For example, he gives half of his lunch to a friend. (generous / nervous)\nสมชาย ... มาก ตัวอย่างเช่น เขาแบ่งข้าวกลางวันครึ่งหนึ่งให้เพื่อน",
+          "notes": [
+            "For example ยกตัวอย่างนิสัยได้ด้วย ไม่ใช่แค่สิ่งของ",
+            "คนที่แบ่งข้าวให้เพื่อนคือคนใจกว้าง"
+          ],
+          "answer": "generous (ใจกว้าง)"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำบอกใบ้ในแต่ละประโยคบอกอะไร",
+        "groups": [
+          "เหตุหรือผล",
+          "เรื่องกลับด้าน",
+          "ตัวอย่าง"
+        ],
+        "items": [
+          {
+            "text": "I closed the window because it was cold.",
+            "group": 0,
+            "why": "because (เพราะ) บอกเหตุผลที่ปิดหน้าต่าง คืออากาศหนาว"
+          },
+          {
+            "text": "Although the house is old, it is very clean.",
+            "group": 1,
+            "why": "Although (ถึงแม้) บ้านเก่าแต่สะอาด สองส่วนขัดกัน"
+          },
+          {
+            "text": "She grows herbs, such as mint and basil.",
+            "group": 2,
+            "why": "such as (เช่น) ข้างหลังคือตัวอย่างสมุนไพร ได้แก่ สะระแหน่และโหระพา"
+          },
+          {
+            "text": "The film was so long that I fell asleep.",
+            "group": 0,
+            "why": "so ... that (มากจน) หนังยาวมาก ผลคือฉันหลับ"
+          },
+          {
+            "text": "The shop is small. However, it sells everything.",
+            "group": 1,
+            "why": "However (แต่) ร้านเล็ก แต่ขายทุกอย่าง"
+          },
+          {
+            "text": "Pens, paper and other items are in the box.",
+            "group": 2,
+            "why": "and other (และอื่น ๆ) ปากกากับกระดาษเป็นตัวอย่างของสิ่งของในกล่อง"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "สองเรื่องที่ทำให้ตอบผิด: คำที่เข้ากับหัวข้อ และคำว่า not",
+      "paragraphs": [
+        "ก่อนตอบ ให้ดูว่าหน้าช่องว่างมี not ไหม ถ้ามี ให้เอา ไม่ ไปวางหน้าคำที่เลือก แล้วอ่านอีกครั้ง"
+      ],
+      "examples": [
+        {
+          "show": "The children were hungry, but the hospital shop was closed, so we could not buy any ______. (medicine / snacks)\nเด็ก ๆ หิว แต่ร้านในโรงพยาบาลปิด เราเลยซื้อ ... ไม่ได้",
+          "notes": [
+            "เห็น hospital (โรงพยาบาล) แล้วมักรีบตอบ medicine (ยา) เพราะเข้ากับหัวข้อ",
+            "แต่ต้นประโยคบอกว่าเด็ก ๆ หิว ของที่อยากซื้อจึงเป็นของกิน",
+            "ก่อนตอบต้องชี้คำบอกใบ้ได้ ในข้อนี้คือ hungry (หิว)"
+          ],
+          "answer": "snacks (ขนม ของว่าง)"
+        },
+        {
+          "show": "The path was so ______ that only one person could pass at a time. (wide / narrow)\nทางเดิน ... มากจนผ่านได้ทีละคน",
+          "notes": [
+            "ผลคือผ่านได้ทีละคน ทางจึงต้องแคบ"
+          ],
+          "answer": "narrow (แคบ)"
+        },
+        {
+          "show": "The path was not ______, so only one person could pass at a time. (wide / narrow)\nทางเดินไม่ ... เลยผ่านได้ทีละคน",
+          "notes": [
+            "ทางยังแคบเหมือนเดิม แต่คราวนี้มี not (ไม่) อยู่หน้าช่องว่าง",
+            "ไม่ + กว้าง = แคบ จึงต้องเติม wide ถ้าเติม narrow จะกลายเป็น ไม่แคบ"
+          ],
+          "answer": "wide (กว้าง)"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำเต็มข้อ",
+      "question": "My father had never been to London before, but the streets looked ______ to him because he had seen them in so many films.\n\n(1) strange   (2) familiar   (3) narrow   (4) dangerous",
+      "steps": [
+        "อ่านให้จบโดยข้ามช่องว่าง: พ่อไม่เคยไปลอนดอนมาก่อน แต่ถนนดู ... สำหรับพ่อ เพราะเคยเห็นในหนังหลายเรื่อง",
+        "คำบอกใบ้มีสองคำ คือ but (แต่) และ because (เพราะ)",
+        "ปกติที่ที่ไม่เคยไปจะดูแปลกตา พอมี but จึงกลับด้านเป็นดูคุ้นตา ข้อ (1) strange แปลว่าแปลก จึงตัดทิ้ง",
+        "ดู because ซ้ำอีกที เคยเห็นในหนังหลายเรื่อง ก็เป็นเหตุผลที่ทำให้คุ้นตา",
+        "ข้อ (3) narrow คือแคบ ข้อ (4) dangerous คืออันตราย การเคยดูหนังไม่ได้ทำให้ถนนแคบ และประโยคไม่ได้พูดถึงอันตราย"
+      ],
+      "answer": "ข้อ (2) familiar (คุ้นตา)"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "This cinema has cheap tickets. However, the last bus leaves before the film ends, so the place is not ______ for people without a car.",
+      "given": [
+        "อ่านให้จบ: โรงหนังนี้ตั๋วถูก แต่รถเมล์เที่ยวสุดท้ายออกก่อนหนังจบ เลยไม่ ... สำหรับคนที่ไม่มีรถ",
+        "คำบอกใบ้คือ However (แต่) และ so (เลย) ข้างหลังจึงเป็นข้อเสีย",
+        "เดาเป็นไทยว่า ไม่เหมาะ หน้าช่องว่างมี not แล้ว จึงหาคำที่แปลว่าเหมาะ"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "คำไหนแปลว่าเหมาะ",
+        "options": [
+          {
+            "text": "complicated",
+            "why": "complicated แปลว่าซับซ้อน ใส่แล้วได้ ไม่ซับซ้อน กลายเป็นข้อดี"
+          },
+          {
+            "text": "nervous",
+            "why": "nervous แปลว่าประหม่า ใช้กับความรู้สึกของคน ใช้กับโรงหนังไม่ได้"
+          },
+          {
+            "text": "suitable",
+            "why": "suitable แปลว่าเหมาะสม รวมกับ not แล้วได้ ไม่เหมาะกับคนไม่มีรถ"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้ให้แค่ขั้นแรก",
+      "question": "The nurse told him to rest, but he ______ to stay in bed and went back to work the same day.",
+      "given": [
+        "คำบอกใบ้คือ but (แต่) พยาบาลบอกให้พัก เรื่องหลัง but จึงต้องกลับด้าน"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เติมคำไหน",
+        "options": [
+          {
+            "text": "refused",
+            "why": "refused แปลว่าไม่ยอม เขาไม่ยอมนอนพัก แล้วกลับไปทำงานวันนั้นเลย"
+          },
+          {
+            "text": "agreed",
+            "why": "agreed แปลว่าตกลง ถ้าตกลงนอนพัก ก็จะไม่กลับไปทำงานวันเดียวกัน"
+          },
+          {
+            "text": "recovered",
+            "why": "recovered แปลว่าหายป่วย เข้ากับเรื่องพยาบาล แต่หลังช่องว่างเป็น to stay in bed ต่อกันแล้วไม่ได้ความหมาย"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "After carrying boxes up six floors, the men were so ______ that they fell asleep on the floor.",
+        "options": [
+          {
+            "text": "nervous",
+            "why": "nervous แปลว่าประหม่า คนประหม่ามักนอนไม่หลับ"
+          },
+          {
+            "text": "generous",
+            "why": "generous แปลว่าใจกว้าง ไม่ทำให้หลับคาพื้น"
+          },
+          {
+            "text": "available",
+            "why": "available แปลว่าว่าง การว่างไม่ทำให้หลับคาพื้น ต้นประโยคเล่าว่าแบกกล่องขึ้นหกชั้นจนเหนื่อย"
+          },
+          {
+            "text": "exhausted",
+            "why": "so ... that บอกผลว่าหลับไปบนพื้น เหตุก็คือหมดแรง ตรงกับ exhausted"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The heavy rain did not ______ the rice fields, because the farmers had built a low wall around them.",
+        "options": [
+          {
+            "text": "improve",
+            "why": "improve แปลว่าทำให้ดีขึ้น เขาสร้างกำแพงไว้กันความเสียหาย ไม่ใช่กันไม่ให้นาดีขึ้น"
+          },
+          {
+            "text": "damage",
+            "why": "มีกำแพงกั้นไว้ ฝนจึงไม่ทำให้นาเสียหาย not + damage พอดีกับเหตุผล"
+          },
+          {
+            "text": "avoid",
+            "why": "avoid แปลว่าหลบ ฝนหลบนาข้าวไม่ได้"
+          },
+          {
+            "text": "prevent",
+            "why": "prevent แปลว่ากันไม่ให้เกิด สิ่งที่กันคือกำแพง ไม่ใช่ฝน และนาข้าวไม่ใช่สิ่งที่ต้องกันไม่ให้เกิด"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The doctor is busy all morning, but she will be ______ after two o'clock.",
+        "options": [
+          {
+            "text": "available",
+            "why": "ช่วงเช้าหมอยุ่ง but ทำให้กลับด้าน หลังบ่ายสองหมอจึงว่าง"
+          },
+          {
+            "text": "exhausted",
+            "why": "exhausted แปลว่าหมดแรง ยุ่งทั้งเช้าแล้วเหนื่อยก็ไปทางเดียวกัน ไม่ได้กลับด้านตาม but"
+          },
+          {
+            "text": "familiar",
+            "why": "familiar แปลว่าคุ้นเคย ไม่ใช่เรื่องตรงข้ามกับยุ่ง"
+          },
+          {
+            "text": "complicated",
+            "why": "complicated แปลว่าซับซ้อน ใช้กับงานหรือเครื่องมือ ไม่ได้บอกว่าหมอว่างหรือไม่"
+          }
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองตัดประโยคเป็นสองท่อน",
+    "question": "Although the old chairs are not beautiful, they are ______ for the garden because rain cannot damage them.\n\n(1) nervous   (2) narrow   (3) suitable   (4) exhausted",
+    "steps": [
+      "ท่อนแรก: ถึงแม้เก้าอี้เก่าจะไม่สวย ท่อนนี้เป็นข้อเสีย",
+      "มี Although (ถึงแม้) ท่อนหลังจึงต้องเป็นข้อดี",
+      "ท่อนหลังมี because บอกเหตุผลว่า ฝนทำให้มันเสียหายไม่ได้ เก้าอี้แบบนี้ตั้งไว้ในสวนได้สบาย",
+      "เดาเป็นไทยว่า เหมาะ แล้วค่อยดูตัวเลือก (1) ประหม่า (2) แคบ (3) เหมาะสม (4) หมดแรง",
+      "ใส่ข้อ (3) แล้วอ่านทวน ถึงแม้เก้าอี้จะไม่สวย แต่เหมาะกับสวน เพราะฝนทำให้เสียหายไม่ได้"
+    ],
+    "answer": "ข้อ (3) suitable (เหมาะสม)"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "vco-001",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Two cars cannot pass each other on this road because it is too ______.",
+        "choices": [
+          "wide",
+          "narrow",
+          "long",
+          "straight"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำบอกใบ้คือ because ช่องว่างเป็นเหตุผลที่รถสวนกันไม่ได้",
+          "เดาเป็นไทยว่า แคบ",
+          "narrow = แคบ"
+        ],
+        "trap": "จำความหมายของ narrow สลับกับ wide",
+        "why": [
+          "wide แปลว่ากว้าง ถ้าถนนกว้าง รถก็สวนกันได้",
+          "narrow แปลว่าแคบ ถนนแคบ รถจึงสวนกันไม่ได้",
+          "long แปลว่ายาว ถนนยาวแค่ไหนรถก็สวนกันได้",
+          "straight แปลว่าตรง ถนนตรงหรือโค้งก็ยังไม่ใช่เหตุที่รถสวนกันไม่ได้"
+        ]
+      },
+      {
+        "id": "vco-002",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "The shop on the corner sells second-hand ______, such as beds, tables and bookshelves.",
+        "choices": [
+          "vehicles",
+          "ingredients",
+          "clothes",
+          "furniture"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำบอกใบ้คือ such as (เช่น)",
+          "ตัวอย่างคือเตียง โต๊ะ ชั้นหนังสือ",
+          "รวมเรียกว่า furniture (เฟอร์นิเจอร์)"
+        ],
+        "trap": "เห็น second-hand แล้วตอบของมือสองที่นึกออก โดยไม่ดูตัวอย่าง",
+        "why": [
+          "vehicles แปลว่ายานพาหนะ มือสองก็มีขาย แต่ตัวอย่างไม่ใช่รถ",
+          "ingredients แปลว่าวัตถุดิบทำอาหาร เตียงกับโต๊ะเอามาทำอาหารไม่ได้",
+          "clothes แปลว่าเสื้อผ้า มือสองมีขายมาก แต่ตัวอย่างในประโยคเป็นเตียงกับโต๊ะ",
+          "เตียง โต๊ะ ชั้นหนังสือ รวมเรียกว่าเฟอร์นิเจอร์"
+        ]
+      },
+      {
+        "id": "vco-003",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "We walked for nine hours without a rest, so we were ______ when we got home.",
+        "choices": [
+          "exhausted",
+          "generous",
+          "familiar",
+          "available"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำบอกใบ้คือ so (เลย) ช่องว่างเป็นผล",
+          "เดินเก้าชั่วโมงไม่ได้พัก ก็ต้องเหนื่อยมาก",
+          "exhausted = หมดแรง"
+        ],
+        "trap": "ไม่ได้ใช้ครึ่งแรกของประโยคช่วยเดา",
+        "why": [
+          "exhausted แปลว่าหมดแรง เป็นผลของการเดินเก้าชั่วโมงไม่ได้พัก",
+          "generous แปลว่าใจกว้าง การเดินนานไม่ทำให้ใจกว้าง",
+          "familiar แปลว่าคุ้นเคย ประโยคไม่ได้พูดถึงความคุ้นเคย",
+          "available แปลว่าว่าง คนถึงบ้านแล้วอาจว่าง แต่ไม่ใช่ผลของการเดินโดยไม่พัก"
+        ]
+      },
+      {
+        "id": "vco-004",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "The old bridge was ______ by the flood, so nobody can use it now.",
+        "choices": [
+          "improved",
+          "refused",
+          "damaged",
+          "avoided"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำบอกใบ้คือ so ผลคือไม่มีใครใช้สะพานได้",
+          "เหตุต้องเป็นเรื่องไม่ดี เดาว่า ทำให้เสียหาย",
+          "damage = ทำให้เสียหาย"
+        ],
+        "trap": "เดาทิศทางผิด ทั้งที่ผลบอกว่าเป็นเรื่องไม่ดี",
+        "why": [
+          "improved แปลว่าทำให้ดีขึ้น ถ้าสะพานดีขึ้น คนก็ยังใช้ได้",
+          "refused แปลว่าปฏิเสธ น้ำท่วมปฏิเสธสะพานไม่ได้",
+          "ใช้สะพานไม่ได้แล้ว เพราะน้ำท่วมทำให้สะพานเสียหาย",
+          "avoided แปลว่าหลบ คนหลบสะพานได้ แต่น้ำท่วมหลบไม่ได้"
+        ]
+      },
+      {
+        "id": "vco-005",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "My grandmother was in hospital for a week, but now she has ______ and is back at home.",
+        "choices": [
+          "recovered",
+          "refused",
+          "damaged",
+          "avoided"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำบอกใบ้คือ but ข้างหน้าเป็นเรื่องไม่ดี ยายอยู่โรงพยาบาล",
+          "ข้างหลังจึงเป็นเรื่องดี ยายกลับบ้านแล้ว เดาว่า หายป่วย",
+          "recover = หายป่วย"
+        ],
+        "trap": "รู้ว่าต้องเป็นเรื่องดี แต่ไม่รู้ความหมายของ recover",
+        "why": [
+          "ก่อนหน้านี้ยายป่วย but ทำให้กลับด้าน ตอนนี้จึงหายและกลับบ้านแล้ว",
+          "refused แปลว่าไม่ยอม ประโยคไม่ได้บอกว่ายายไม่ยอมทำอะไร",
+          "damaged แปลว่าทำให้เสียหาย ต้องบอกต่อด้วยว่าทำอะไรเสียหาย",
+          "avoided แปลว่าหลีกเลี่ยง ต้องบอกต่อด้วยว่าเลี่ยงอะไร"
+        ]
+      },
+      {
+        "id": "vco-006",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "The instructions were so ______ that even the engineer could not follow them.",
+        "choices": [
+          "simple",
+          "useful",
+          "familiar",
+          "complicated"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำบอกใบ้คือ so ... that (มากจน) ผลคือวิศวกรยังทำตามไม่ได้",
+          "เดาเป็นไทยว่า ยุ่งยากมาก",
+          "complicated = ซับซ้อน ยุ่งยาก"
+        ],
+        "trap": "อ่านข้ามคำว่า could not แล้วเลือก simple",
+        "why": [
+          "simple แปลว่าง่าย คำแนะนำง่าย ๆ วิศวกรต้องทำตามได้",
+          "useful แปลว่ามีประโยชน์ ถ้ามีประโยชน์ก็น่าจะช่วยให้ทำตามได้",
+          "familiar แปลว่าคุ้นเคย ถ้าคุ้นอยู่แล้วก็ต้องทำตามได้",
+          "แม้แต่วิศวกรยังทำตามไม่ได้ คำแนะนำจึงซับซ้อนมาก"
+        ]
+      },
+      {
+        "id": "vco-007",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Buy all the ______, such as flour, eggs and sugar, before you start to bake.",
+        "choices": [
+          "equipment",
+          "ingredients",
+          "furniture",
+          "vegetables"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำบอกใบ้คือ such as (เช่น)",
+          "ตัวอย่างคือแป้ง ไข่ น้ำตาล ใช้ทำขนม",
+          "รวมเรียกว่า ingredients (ส่วนผสม)"
+        ],
+        "trap": "เห็น bake (อบ) แล้วนึกถึงเครื่องมือ จึงเลือก equipment",
+        "why": [
+          "equipment แปลว่าอุปกรณ์ ใช้กับเตาอบหรือเครื่องตี ไม่ใช่แป้งกับไข่",
+          "แป้ง ไข่ น้ำตาล เป็นส่วนผสมของขนม จึงเรียกว่า ingredients",
+          "furniture แปลว่าเฟอร์นิเจอร์ เช่น โต๊ะ เตียง",
+          "vegetables แปลว่าผัก เป็นของในครัวก็จริง แต่แป้ง ไข่ น้ำตาล ไม่ใช่ผัก"
+        ]
+      },
+      {
+        "id": "vco-008",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "He was offered a better job in another city, but he ______ it because he wanted to stay near his parents.",
+        "choices": [
+          "accepted",
+          "damaged",
+          "refused",
+          "improved"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำบอกใบ้มี but และ because",
+          "ได้งานดีกว่า แต่... เพราะอยากอยู่ใกล้พ่อแม่ เดาว่า ไม่รับ",
+          "refuse = ปฏิเสธ ไม่ยอม"
+        ],
+        "trap": "อ่านแค่ better job แล้วคิดว่าเขาต้องรับ",
+        "why": [
+          "accepted แปลว่ารับไว้ ถ้ารับงานก็ต้องไปอยู่ไกลพ่อแม่",
+          "damaged แปลว่าทำให้เสียหาย ใช้กับงานที่เขาเสนอมาไม่ได้",
+          "อยากอยู่ใกล้พ่อแม่ จึงไม่รับงานที่อยู่อีกเมือง",
+          "improved แปลว่าทำให้ดีขึ้น อยากอยู่ใกล้พ่อแม่ไม่ได้ทำให้งานดีขึ้น"
+        ]
+      },
+      {
+        "id": "vco-009",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Although it was her first time on stage, the girl did not look ______ at all.",
+        "choices": [
+          "calm",
+          "nervous",
+          "generous",
+          "available"
+        ],
+        "answer": 1,
+        "steps": [
+          "Although (ถึงแม้) ทำให้สองส่วนขัดกัน",
+          "ครั้งแรกบนเวทีน่าจะประหม่า แต่เธอกลับไม่เป็นแบบนั้น",
+          "หน้าช่องว่างมี not แล้ว จึงเติม nervous (ประหม่า)"
+        ],
+        "trap": "ลืมว่ามี not แล้วเลือก calm",
+        "why": [
+          "calm แปลว่าใจเย็น นิ่ง ใส่แล้วได้ ดูไม่นิ่งเลย ซึ่งเป็นเรื่องปกติของครั้งแรก ไม่กลับด้านตาม Although",
+          "ขึ้นเวทีครั้งแรกน่าจะประหม่า Although ทำให้กลับด้าน เธอจึงดูไม่ประหม่าเลย",
+          "generous แปลว่าใจกว้าง การขึ้นเวทีครั้งแรกไม่เกี่ยวกับการแบ่งปัน",
+          "available แปลว่าว่าง เด็กกำลังอยู่บนเวที ประโยคไม่ได้พูดว่าเธอว่างหรือไม่"
+        ]
+      },
+      {
+        "id": "vco-010",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "We left home at five in the morning to ______ the heavy traffic that starts at six.",
+        "choices": [
+          "avoid",
+          "prevent",
+          "improve",
+          "damage"
+        ],
+        "answer": 0,
+        "steps": [
+          "รถเริ่มติดหกโมง เราออกตีห้า",
+          "รถยังติดอยู่ เราแค่หลบ จึงเป็น avoid",
+          "prevent ใช้เมื่อทำให้สิ่งนั้นไม่เกิดขึ้น"
+        ],
+        "trap": "จำได้แค่ว่าสองคำนี้ใช้กับเรื่องที่ไม่อยากเจอ จึงสลับ avoid (หลบ) กับ prevent (ทำให้ไม่เกิด)",
+        "why": [
+          "รถยังติดตอนหกโมงเหมือนเดิม แต่เราออกก่อนเพื่อหลบ",
+          "prevent คือทำให้รถไม่ติดเลย ครอบครัวเดียวออกเช้าทำแบบนั้นไม่ได้",
+          "improve แปลว่าทำให้ดีขึ้น เราออกเช้าแล้วรถก็ยังติดตอนหกโมง",
+          "damage แปลว่าทำให้เสียหาย ใช้กับรถติดไม่ได้"
+        ]
+      },
+      {
+        "id": "vco-011",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "The town put a fence along the river to ______ small children from falling in.",
+        "choices": [
+          "avoid",
+          "refuse",
+          "recover",
+          "prevent"
+        ],
+        "answer": 3,
+        "steps": [
+          "รั้วริมแม่น้ำมีไว้กันเด็กตกน้ำ",
+          "หลังช่องว่างมี from ตรงกับรูป prevent + คน + from",
+          "avoid แปลว่าหลบ และใช้กับ from แบบนี้ไม่ได้"
+        ],
+        "trap": "ไม่ดูคำว่า from ที่อยู่หลังช่องว่าง",
+        "why": [
+          "avoid แปลว่าหลบ ใช้แบบ avoid + คน + from ไม่ได้",
+          "refuse แปลว่าปฏิเสธ รั้วปฏิเสธเด็กไม่ได้",
+          "recover แปลว่าหายป่วยหรือกลับมาเป็นปกติ ไม่ใช่หน้าที่ของรั้ว",
+          "prevent + คน + from แปลว่ากันไม่ให้ทำ รั้วกันไม่ให้เด็กตกน้ำ"
+        ]
+      },
+      {
+        "id": "vco-012",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "These shoes are beautiful. However, they are not ______ for a long walk in the mountains.",
+        "choices": [
+          "available",
+          "familiar",
+          "suitable",
+          "dangerous"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำบอกใบ้คือ However (แต่) ข้างหน้าเป็นข้อดี ข้างหลังเป็นข้อเสีย",
+          "เดาว่า ไม่เหมาะกับการเดินเขา",
+          "หน้าช่องว่างมี not แล้ว จึงเติม suitable (เหมาะสม)"
+        ],
+        "trap": "ลืมว่ามี not แล้วเลือกคำที่เป็นข้อเสียอยู่แล้ว",
+        "why": [
+          "available แปลว่ามีให้ใช้ รองเท้ามีอยู่แล้ว ปัญหาคือไม่เหมาะกับการเดินเขา",
+          "familiar แปลว่าคุ้นเคย การเดินเขาไม่เกี่ยวกับความคุ้นตา",
+          "ข้างหน้าชม ข้างหลัง However จึงเป็นข้อเสีย รองเท้าไม่เหมาะกับการเดินเขา",
+          "ใส่แล้วได้ ไม่อันตราย กลายเป็นข้อดี จึงไม่กลับด้านตาม However"
+        ]
+      },
+      {
+        "id": "vco-013",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "I did not need a map of the town. It was ______ to me because I had lived there as a child.",
+        "choices": [
+          "strange",
+          "complicated",
+          "familiar",
+          "available"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำบอกใบ้คือ because เหตุผลคือเคยอยู่ที่นั่นตอนเด็ก",
+          "ประโยคแรกช่วยยืนยัน ไม่ต้องใช้แผนที่",
+          "familiar = คุ้นเคย คุ้นตา"
+        ],
+        "trap": "ไม่ได้ใช้ประโยคแรกช่วยตรวจ",
+        "why": [
+          "strange แปลว่าแปลก ไม่คุ้น ถ้าไม่คุ้นก็ต้องใช้แผนที่",
+          "complicated แปลว่าซับซ้อน ถ้าทางซับซ้อนก็น่าจะต้องใช้แผนที่",
+          "เคยอยู่ตอนเด็ก เมืองจึงคุ้นตา ไม่ต้องใช้แผนที่",
+          "available แปลว่าว่าง มีให้ใช้ การเคยอยู่ตอนเด็กไม่ทำให้เมืองว่าง"
+        ]
+      },
+      {
+        "id": "vco-014",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "My aunt is very ______. For example, she pays the school fees of three children in her village.",
+        "choices": [
+          "careful",
+          "generous",
+          "exhausted",
+          "strict"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำบอกใบ้คือ For example ข้างหลังคือตัวอย่างของนิสัย",
+          "ตัวอย่างคือจ่ายค่าเรียนให้เด็กสามคน",
+          "คนแบบนี้เรียกว่า generous (ใจกว้าง ชอบแบ่งปัน)"
+        ],
+        "trap": "เห็นเรื่องโรงเรียนแล้วเลือกคำที่เข้ากับหัวข้อ",
+        "why": [
+          "careful แปลว่าระมัดระวัง คนระวังเรื่องเงินอาจไม่จ่ายให้คนอื่นด้วยซ้ำ",
+          "จ่ายค่าเรียนให้เด็กสามคน เป็นตัวอย่างของคนใจกว้าง",
+          "exhausted แปลว่าหมดแรง ตัวอย่างพูดถึงการให้เงิน ไม่ได้พูดถึงความเหนื่อย",
+          "strict แปลว่าเข้มงวด เห็น school แล้วอาจนึกถึงครูที่เข้มงวด แต่ตัวอย่างคือการให้เงิน"
+        ]
+      },
+      {
+        "id": "vco-015",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "The hall is not ______ on Friday evening because another group has already booked it.",
+        "choices": [
+          "available",
+          "busy",
+          "familiar",
+          "complicated"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำบอกใบ้คือ because เหตุผลคือมีกลุ่มอื่นจองแล้ว",
+          "เดาว่า ห้องไม่ว่าง หน้าช่องว่างมี not แล้ว",
+          "จึงเติม available (ว่าง)"
+        ],
+        "trap": "ลืมว่ามี not แล้วเลือก busy",
+        "why": [
+          "มีกลุ่มอื่นจองแล้ว ห้องโถงจึงไม่ว่าง not + available",
+          "busy แปลว่ายุ่ง ใส่แล้วได้ ไม่ยุ่ง ขัดกับเหตุผลที่ว่ามีคนจองแล้ว",
+          "familiar แปลว่าคุ้นตา การจองไม่ทำให้ห้องคุ้นหรือไม่คุ้น",
+          "complicated แปลว่าซับซ้อน การจองไม่ได้ทำให้ห้องซับซ้อนหรือไม่ซับซ้อน"
+        ]
+      },
+      {
+        "id": "vco-016",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Cars, motorcycles and other ______ may not enter this street while the market is open.",
+        "choices": [
+          "drivers",
+          "equipment",
+          "furniture",
+          "vehicles"
+        ],
+        "answer": 3,
+        "steps": [
+          "and other แปลว่า และ...อื่น ๆ ตัวอย่างอยู่ข้างหน้า",
+          "ตัวอย่างคือรถยนต์กับมอเตอร์ไซค์",
+          "รวมเรียกว่า vehicles (ยานพาหนะ)"
+        ],
+        "trap": "เลือก drivers เพราะเป็นเรื่องรถเหมือนกัน",
+        "why": [
+          "drivers แปลว่าคนขับ เข้ากับเรื่องรถ แต่รถยนต์กับมอเตอร์ไซค์ไม่ใช่คนขับ",
+          "equipment แปลว่าอุปกรณ์ ใช้เรียกเครื่องมือ ไม่ใช้เรียกรถที่วิ่งบนถนน",
+          "furniture แปลว่าเฟอร์นิเจอร์ เช่น โต๊ะ เตียง",
+          "รถยนต์กับมอเตอร์ไซค์รวมเรียกว่ายานพาหนะ"
+        ]
+      },
+      {
+        "id": "vco-017",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "At first the new ticket system caused many problems, but the service has ______ a lot since the staff were trained.",
+        "choices": [
+          "improved",
+          "worsened",
+          "refused",
+          "fallen"
+        ],
+        "answer": 0,
+        "steps": [
+          "ข้างหน้า but เป็นเรื่องไม่ดี คือมีปัญหามาก",
+          "ข้างหลังจึงเป็นเรื่องดี และพนักงานได้รับการอบรมแล้ว",
+          "improve = ดีขึ้น"
+        ],
+        "trap": "จำคำว่า problems ได้ แล้วเลือกคำที่เป็นเรื่องไม่ดีต่อ",
+        "why": [
+          "ตอนแรกมีปัญหา but ทำให้กลับด้าน หลังอบรมแล้วบริการดีขึ้น",
+          "worsened แปลว่าแย่ลง เป็นเรื่องไม่ดีเหมือนข้างหน้า จึงไม่กลับด้านตาม but",
+          "refused แปลว่าปฏิเสธ บริการปฏิเสธใครเองไม่ได้",
+          "fallen แปลว่าตกลง เป็นเรื่องไม่ดีเหมือนกัน ไม่เข้ากับ but"
+        ]
+      },
+      {
+        "id": "vco-018",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "The village clinic has good doctors but no modern ______, so patients who need an X-ray have to go to the city.",
+        "choices": [
+          "vehicles",
+          "furniture",
+          "equipment",
+          "ingredients"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำบอกใบ้มี but และ so",
+          "ผลคือคนที่ต้องเอกซเรย์ต้องเข้าเมือง คลินิกจึงขาดเครื่องมือ",
+          "equipment = อุปกรณ์ เครื่องมือ"
+        ],
+        "trap": "เห็น go to the city แล้วเลือกคำเกี่ยวกับรถ",
+        "why": [
+          "ประโยคพูดถึงการเข้าเมือง จึงชวนให้นึกถึงรถ แต่สิ่งที่ขาดคือเครื่องเอกซเรย์",
+          "furniture แปลว่าเฟอร์นิเจอร์ โต๊ะเก้าอี้ใหม่ก็ยังเอกซเรย์ไม่ได้",
+          "ต้องเข้าเมืองไปเอกซเรย์ เพราะคลินิกไม่มีเครื่องมือทันสมัย",
+          "ingredients แปลว่าวัตถุดิบทำอาหาร ไม่เกี่ยวกับการตรวจคนไข้"
+        ]
+      },
+      {
+        "id": "vco-019",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Although the first question looked ______, most students answered it correctly in less than a minute.",
+        "choices": [
+          "simple",
+          "familiar",
+          "short",
+          "complicated"
+        ],
+        "answer": 3,
+        "steps": [
+          "Although (ถึงแม้) สองส่วนต้องขัดกัน",
+          "ส่วนหลังคือตอบถูกและเร็ว แปลว่าง่าย",
+          "ส่วนแรกจึงต้องดูยาก complicated = ซับซ้อน"
+        ],
+        "trap": "เห็นว่านักเรียนตอบได้เร็ว จึงเลือก simple โดยไม่ดู Although",
+        "why": [
+          "simple แปลว่าง่าย ดูง่ายแล้วตอบได้เร็วก็ไปทางเดียวกัน ไม่ขัดกันตาม Although",
+          "familiar แปลว่าคุ้นตา ดูคุ้นแล้วตอบได้เร็วก็เป็นเรื่องปกติ ไม่ขัดกัน",
+          "short แปลว่าสั้น คำถามสั้นแล้วตอบเร็วก็ไม่ขัดกัน",
+          "ตอบถูกในไม่ถึงนาที แปลว่าจริง ๆ ง่าย Although ทำให้กลับด้าน ตอนแรกจึงดูซับซ้อน"
+        ]
+      },
+      {
+        "id": "vco-020",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "The seats by the window are usually taken by noon, so I was surprised to find one still ______ at half past one.",
+        "choices": [
+          "taken",
+          "available",
+          "familiar",
+          "narrow"
+        ],
+        "answer": 1,
+        "steps": [
+          "ปกติที่นั่งริมหน้าต่างมีคนนั่งหมดตั้งแต่ก่อนเที่ยง",
+          "surprised (แปลกใจ) บอกว่าสิ่งที่เจอไม่เป็นไปตามปกติ",
+          "ไม่ปกติคือยังว่างอยู่ available = ว่าง"
+        ],
+        "trap": "เลือก taken เพราะเพิ่งเห็นคำนี้ในประโยคเดียวกัน",
+        "why": [
+          "taken ในที่นี้แปลว่ามีคนนั่งแล้ว ที่นั่งมีคนนั่งเป็นเรื่องปกติ ไม่มีอะไรให้แปลกใจ",
+          "ปกติเต็มก่อนเที่ยง แต่บ่ายโมงครึ่งยังเจอที่ว่าง จึงแปลกใจ",
+          "familiar แปลว่าคุ้นตา ประโยคพูดว่าที่นั่งมีคนหรือไม่มีคน",
+          "narrow แปลว่าแคบ ที่นั่งแคบเท่าเดิมทั้งวัน ไม่เกี่ยวกับเวลาบ่ายโมงครึ่ง"
+        ]
+      }
+    ]
+  },
+  "skill": "en-vocabulary"
+}

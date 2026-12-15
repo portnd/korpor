@@ -1,0 +1,1134 @@
+{
+  "id": "en-main-idea",
+  "skill": "en-reading",
+  "order": 304,
+  "title": "หาใจความสำคัญและชื่อเรื่องที่เหมาะที่สุด ในเรื่องภาษาอังกฤษ",
+  "minutes": 14,
+  "goal": "บอกได้ว่าเรื่องทั้งเรื่องพูดถึงอะไร และตัดตัวเลือกที่แคบไป กว้างไป หรือเรื่องไม่ได้บอกออกได้",
+  "patterns": [
+    "en-reading.main-idea"
+  ],
+  "stimuli": [
+    {
+      "id": "emi-lesson-list",
+      "title": "Article",
+      "text": "Nida used to spend too much money at the market. Now she writes a list at home before she goes. She buys only what is on the list, so she does not come back with things that she already has. She also finishes in half the time."
+    },
+    {
+      "id": "emi-lesson-table",
+      "title": "Article",
+      "text": "There is a table by the door of our office where people leave things they no longer need. Anyone may take them home. Last month, a fan, two lamps and many books found new owners. We throw away less, and nobody has to pay for anything."
+    },
+    {
+      "id": "emi-lesson-cook",
+      "title": "Article",
+      "text": "Many people say that they are too tired to cook after work. But cooking at home does not have to take long. You can cut the vegetables on Sunday and keep them in the fridge. Rice and an egg are ready in a few minutes."
+    },
+    {
+      "id": "emi-lesson-form",
+      "title": "E-mail to all staff",
+      "text": "From Monday, please ask for leave on our website. You do not need to print a form or walk to the third floor. Your head of section will see your request at once and can answer on the same day."
+    },
+    {
+      "id": "emi-lesson-radio",
+      "title": "Article",
+      "text": "My father still uses a radio that is 30 years old. When it stops working, he opens it and cleans the parts. Once he made a new button from a piece of wood. He says that he would rather repair a thing ten times than buy a new one."
+    },
+    {
+      "id": "emi-lesson-garden",
+      "title": "Notice",
+      "text": "The garden behind the library is open again. There are new chairs under the trees, and lamps for the evening. You may take any library book outside with you. If it starts to rain, please bring the books in first."
+    },
+    {
+      "id": "emi-lesson-gift",
+      "title": "Article",
+      "text": "It is nice to get a free cup with a box of tea. However, look at the price again. The same tea without the cup may cost much less in the shop next door. Ask yourself if you would buy the cup. If not, the gift is not really free."
+    },
+    {
+      "id": "emi-lesson-desk",
+      "title": "Article",
+      "text": "At the end of each day, Anan takes five minutes to clear his desk. He puts papers back in their files and throws away old notes. Then he writes down the first job for the next morning. When he arrives, he can start work at once."
+    },
+    {
+      "id": "emi-lesson-train",
+      "title": "Article",
+      "text": "Some people choose the night train to save the cost of a hotel. Others like to wake up and see rice fields outside the window. Families enjoy it because the children can walk around. It is slower than a plane, but many passengers say that the journey is the best part of the trip."
+    }
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "passage": "emi-lesson-list",
+      "task": {
+        "type": "choose",
+        "prompt": "What is this text mainly about?",
+        "options": [
+          {
+            "text": "What Nida buys at the market",
+            "why": "เรื่องไม่ได้บอกเลยว่านิดาซื้ออะไรบ้าง"
+          },
+          {
+            "text": "How a list helps Nida shop",
+            "why": "ทุกประโยคพูดถึงรายการของที่จดไว้ และผลดีของมัน คือไม่ซื้อเกิน ไม่ซื้อของซ้ำ และเสร็จเร็ว"
+          },
+          {
+            "text": "How Nida finishes in half the time",
+            "why": "เรื่องนี้จริง แต่อยู่แค่ประโยคสุดท้าย ยังไม่รวมเรื่องไม่ซื้อเกินกับไม่ซื้อของซ้ำ"
+          },
+          {
+            "text": "Why food at the market is expensive",
+            "why": "ประโยคแรกบอกว่านิดาเคยใช้เงินมากไป ไม่ได้บอกว่าของแพง"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ใจความสำคัญคือเรื่องที่ทุกประโยคช่วยกันบอก",
+      "paragraphs": [
+        "เวลาเพื่อนเล่าอะไรยาว ๆ แล้วมีคนถามว่า เมื่อกี้เล่าเรื่องอะไร เราจะตอบสั้น ๆ ประโยคเดียว ประโยคนั้นคือใจความสำคัญ ภาษาอังกฤษเรียกว่า main idea",
+        "อ่านจบแล้วให้ตอบ 2 คำถามนี้เป็นภาษาไทยก่อนดูตัวเลือก"
+      ],
+      "list": [
+        "ทุกประโยคพูดถึงใครหรืออะไร",
+        "เรื่องบอกอะไรเกี่ยวกับสิ่งนั้น"
+      ],
+      "examples": [
+        {
+          "show": "เพื่อนส่งข้อความมาว่า: เมื่อเช้าฝนตกหนัก รถติดมาก ฉันไปถึงสถานีช้าไป 10 นาที รถไฟออกไปแล้ว",
+          "notes": [
+            "ทุกประโยคพูดถึงใคร ก็คือเพื่อน ตอนเดินทางเมื่อเช้า",
+            "บอกอะไร ฝนตกกับรถติดเป็นสาเหตุ ทั้งหมดพาไปที่เรื่องเดียว คือไปไม่ทันรถไฟ"
+          ],
+          "answer": "ใจความคือ เพื่อนตกรถไฟ ไม่ใช่ ฝนตก"
+        },
+        {
+          "show": "Bananas are cheap. You can buy them all year. They are also easy to eat, because you do not need a knife.",
+          "notes": [
+            "ทุกประโยคพูดถึง bananas (กล้วย)",
+            "บอกว่าราคาถูก ซื้อได้ทั้งปี กินง่ายไม่ต้องใช้มีด ทั้งหมดเป็นข้อดี"
+          ],
+          "answer": "ใจความคือ กล้วยมีข้อดีหลายอย่าง Bananas are a good fruit to buy."
+        },
+        {
+          "show": "Bananas are cheap. You can buy them all year. Mangoes cost more, and you have to wait for the right season.",
+          "notes": [
+            "สองประโยคแรกเหมือนเดิม แต่ประโยคสุดท้ายพูดถึง mangoes (มะม่วง) ว่าแพงกว่าและต้องรอหน้า",
+            "คราวนี้ทุกประโยคไม่ได้พูดถึงกล้วยอย่างเดียวแล้ว แต่เทียบผลไม้สองอย่าง"
+          ],
+          "answer": "ใจความคือ กล้วยหาซื้อง่ายกว่ามะม่วง Bananas are easier to buy than mangoes. ต้องอ่านให้ครบทุกประโยคก่อนสรุป"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "โจทย์ถามได้ 3 แบบ แต่ใช้วิธีเดียวกัน",
+      "paragraphs": [
+        "ทั้งสามแบบให้หาข้อที่คลุมทั้งเรื่อง ต่างกันที่หน้าตาของคำตอบ"
+      ],
+      "table": {
+        "head": [
+          "โจทย์",
+          "แปลว่า",
+          "คำตอบหน้าตาแบบไหน"
+        ],
+        "rows": [
+          [
+            "What is this text mainly about?",
+            "ส่วนใหญ่พูดถึงเรื่องอะไร",
+            "กลุ่มคำสั้น ๆ"
+          ],
+          [
+            "What is the main idea?",
+            "ใจความสำคัญคืออะไร",
+            "ประโยคเต็ม"
+          ],
+          [
+            "What is the best title?",
+            "ชื่อเรื่องไหนเหมาะที่สุด",
+            "ชื่อสั้น ๆ มักขึ้นต้นแต่ละคำด้วยตัวใหญ่"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The new bus card saves time. You do not need to look for coins, so the queue moves faster. You can also use the card on the river boats.\n\nWhat is this text mainly about?",
+          "notes": [
+            "บัตรรถเมล์ใหม่ประหยัดเวลา ไม่ต้องหาเหรียญ แถวเดินเร็วขึ้น และใช้กับเรือได้ด้วย",
+            "ทุกประโยคพูดถึงบัตรใหม่ และบอกว่าทำให้เดินทางสะดวก"
+          ],
+          "answer": "The good points of the new bus card (ข้อดีของบัตรรถเมล์ใหม่)"
+        },
+        {
+          "show": "(เรื่องบัตรรถเมล์เรื่องเดิม)\n\nWhat is the main idea of this text?",
+          "notes": [
+            "ใจความเท่าเดิม แค่เขียนเป็นประโยคเต็ม มีทั้งบัตร และบอกว่าบัตรทำอะไร"
+          ],
+          "answer": "The new bus card makes travel easier. (บัตรรถเมล์ใหม่ทำให้เดินทางง่ายขึ้น)"
+        },
+        {
+          "show": "(เรื่องบัตรรถเมล์เรื่องเดิม)\n\nWhat is the best title for this text?",
+          "notes": [
+            "ใจความเท่าเดิมอีก คราวนี้ย่อให้สั้นแบบชื่อเรื่อง"
+          ],
+          "answer": "One Card for an Easier Trip (บัตรเดียว เดินทางง่ายขึ้น)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ตัวลวง 3 แบบที่เจอบ่อย",
+      "paragraphs": [
+        "ตัวลวงคือตัวเลือกที่ผิด แต่ดูน่าเลือก อ่านตัวเลือกแต่ละข้อแล้วให้ถามว่า ข้อนี้คลุมครบทุกประโยคไหม",
+        "ตัวลวงที่หลอกเก่งที่สุดคือแบบแคบไป เพราะเป็นเรื่องจริงและมีคำเหมือนในเรื่อง คนจึงรีบเลือก"
+      ],
+      "table": {
+        "head": [
+          "แบบ",
+          "หน้าตา",
+          "วิธีจับ"
+        ],
+        "rows": [
+          [
+            "แคบไป",
+            "จริงตามเรื่อง แต่อยู่แค่ประโยคเดียว",
+            "ลองชี้ประโยค ถ้าชี้ได้แค่ประโยคเดียว และประโยคอื่นไม่เกี่ยว ให้ตัดทิ้ง"
+          ],
+          [
+            "กว้างไป",
+            "ใหญ่กว่าเรื่อง มักมีคำอย่าง all, every, world",
+            "ถามว่า เรื่องนี้พูดถึงขนาดนั้นเลยไหม"
+          ],
+          [
+            "เรื่องไม่ได้บอก",
+            "มีคำจากในเรื่อง แต่บอกสิ่งที่ไม่มี หรือบอกสวนทาง",
+            "หาประโยคมายืนยันไม่ได้"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The new bus card saves time. You do not need to look for coins, so the queue moves faster. You can also use the card on the river boats.\n\nตัวเลือก: The card can be used on river boats. (ใช้บัตรกับเรือได้)",
+          "notes": [
+            "ชี้ได้ที่ประโยคสุดท้าย เป็นเรื่องจริง",
+            "แต่ประโยคที่หนึ่งกับสองพูดเรื่องประหยัดเวลา ไม่เกี่ยวกับเรือ"
+          ],
+          "answer": "แคบไป"
+        },
+        {
+          "show": "(เรื่องบัตรรถเมล์เรื่องเดิม)\n\nตัวเลือก: Public transport around the world (การขนส่งสาธารณะทั่วโลก)",
+          "notes": [
+            "ในเรื่องมีแค่บัตรใบเดียว ใช้กับรถเมล์และเรือ ไม่ได้พูดถึงประเทศอื่น"
+          ],
+          "answer": "กว้างไป"
+        },
+        {
+          "show": "(เรื่องบัตรรถเมล์เรื่องเดิม)\n\nตัวเลือก: Buses no longer take coins. (รถเมล์ไม่รับเหรียญแล้ว)",
+          "notes": [
+            "มีคำว่า coins (เหรียญ) ในเรื่องจริง แต่เรื่องบอกว่าคนมีบัตรไม่ต้องหาเหรียญ",
+            "ไม่มีประโยคไหนบอกว่ารถเมล์เลิกรับเหรียญ"
+          ],
+          "answer": "เรื่องไม่ได้บอก"
+        },
+        {
+          "show": "(เรื่องบัตรรถเมล์เรื่องเดิม)\n\nตัวเลือก: The new card makes travel easier. (บัตรใหม่ทำให้เดินทางง่ายขึ้น)",
+          "notes": [
+            "ประหยัดเวลา ไม่ต้องหาเหรียญ ใช้กับเรือได้ ทุกประโยคทำให้เดินทางง่ายขึ้นทั้งนั้น"
+          ],
+          "answer": "พอดี ข้อนี้คือคำตอบ"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "passage": "emi-lesson-table",
+      "task": {
+        "type": "sort",
+        "prompt": "ถ้าจะตอบว่าเรื่องนี้ mainly about อะไร แต่ละข้อเป็นแบบไหน",
+        "groups": [
+          "พอดี",
+          "แคบไป",
+          "กว้างไป",
+          "เรื่องไม่ได้บอก"
+        ],
+        "items": [
+          {
+            "text": "Two lamps that found new owners",
+            "group": 1,
+            "why": "โคมไฟ 2 ดวงมีจริง แต่เป็นแค่ตัวอย่างในประโยคที่สาม"
+          },
+          {
+            "text": "A table where people share old things",
+            "group": 0,
+            "why": "วางของที่ไม่ใช้ ใครอยากได้ก็หยิบไป และผลดีที่ตามมา คลุมครบทุกประโยค"
+          },
+          {
+            "text": "Ways to cut waste in every country",
+            "group": 2,
+            "why": "เรื่องนี้มีโต๊ะตัวเดียวในสำนักงานเดียว ไม่ได้พูดถึงทุกประเทศ"
+          },
+          {
+            "text": "Why the office bought a new table",
+            "group": 3,
+            "why": "เรื่องไม่ได้บอกว่าโต๊ะซื้อมาใหม่ และไม่ได้บอกเหตุผลที่ซื้อ"
+          },
+          {
+            "text": "The price of used books",
+            "group": 3,
+            "why": "หนังสือมีในเรื่อง แต่ไม่มีใครต้องจ่ายเงิน จึงไม่มีเรื่องราคา"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "เจอ But หรือ However ให้ตั้งใจอ่านประโยคนั้น",
+      "paragraphs": [
+        "However กับ Yet แปลว่า แต่ เหมือน But ผู้เขียนมักเล่าสิ่งที่คนทั่วไปคิดก่อน แล้วใช้คำนี้เพื่อบอกสิ่งที่ตัวเองอยากพูดจริง ๆ",
+        "บางเรื่องสรุปไว้ในประโยคแรกหรือประโยคสุดท้าย เจอแล้วให้ตรวจด้วยว่าประโยคอื่นไปทางเดียวกันไหม"
+      ],
+      "examples": [
+        {
+          "show": "Many people think that a good fan must be expensive. However, a cheap fan that is clean works better than an expensive one full of dust. Clean your fan once a month.",
+          "notes": [
+            "ประโยคแรกคือสิ่งที่คนทั่วไปคิด ว่าพัดลมดีต้องแพง",
+            "หลัง However คือสิ่งที่ผู้เขียนอยากบอก พัดลมถูกที่สะอาดทำงานดีกว่าพัดลมแพงที่ฝุ่นเต็ม",
+            "ประโยคสุดท้ายไปทางเดียวกัน คือให้ล้างพัดลมเดือนละครั้ง"
+          ],
+          "answer": "ใจความคือ ล้างพัดลมสำคัญกว่าราคา"
+        },
+        {
+          "show": "The market opens every day. You can buy fruit, fish and clothes there. It is small, but the sellers are friendly. Many families go there at weekends.",
+          "notes": [
+            "แปลว่า ตลาดเปิดทุกวัน มีผลไม้ ปลา และเสื้อผ้าขาย ตลาดเล็ก แต่คนขายเป็นมิตร หลายครอบครัวไปวันหยุด",
+            "มี but เหมือนกัน แต่ตรงนี้เชื่อมแค่สองอย่างในประโยคเดียว คือตลาดเล็ก กับคนขายเป็นมิตร",
+            "อีกสามประโยคไม่ได้พูดถึงคนขายเลย แต่พูดถึงตลาด ว่าเปิดเมื่อไร ขายอะไร ใครไป"
+          ],
+          "answer": "ใจความคือ ตลาดแห่งนี้เป็นอย่างไร ไม่ใช่แค่คนขายเป็นมิตร เจอ but แล้วต้องดูประโยคอื่นด้วย"
+        },
+        {
+          "show": "Tom puts his phone in another room at ten. He turns off the big lights and reads a book. These small habits help him sleep well.",
+          "notes": [
+            "สองประโยคแรกแปลว่า ตอนสี่ทุ่มทอมเอาโทรศัพท์ไปไว้อีกห้อง แล้วปิดไฟดวงใหญ่และอ่านหนังสือ",
+            "These small habits แปลว่านิสัยเล็ก ๆ เหล่านี้ หมายถึงทุกอย่างที่เล่ามาข้างหน้า",
+            "ประโยคสุดท้ายจึงสรุปทั้งเรื่องไว้ให้แล้ว"
+          ],
+          "answer": "ใจความอยู่ประโยคสุดท้าย นิสัยเล็ก ๆ ช่วยให้ทอมหลับดี"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "passage": "emi-lesson-cook",
+      "heading": "ดูวิธีทำเต็ม ๆ หนึ่งข้อ",
+      "question": "What is the best title for this text?\n(1) Why People Are Tired After Work\n(2) How to Keep Vegetables Fresh\n(3) Quick Meals at Home\n(4) The Best Food in the World",
+      "steps": [
+        "ประโยคแรกบอกว่าหลายคนเหนื่อยจนไม่อยากทำอาหารหลังเลิกงาน ประโยคที่สองมี But แปลว่าสิ่งที่ผู้เขียนอยากบอกอยู่ตรงนี้",
+        "\"cooking at home does not have to take long\" แปลว่าทำอาหารที่บ้านไม่จำเป็นต้องใช้เวลานาน",
+        "สองประโยคท้ายยกตัวอย่าง หั่นผักไว้วันอาทิตย์ และข้าวกับไข่เสร็จในไม่กี่นาที ไปทางเดียวกัน",
+        "สรุปเป็นไทยก่อนว่า ทำอาหารกินเองที่บ้านได้เร็ว แล้วดูตัวเลือก ข้อ 3 Quick Meals at Home แปลว่ามื้อเร็วที่บ้าน ตรงกัน",
+        "ข้อ 1 อยู่แค่ประโยคแรกก่อน But ข้อ 2 อยู่แค่ประโยคที่สาม จึงแคบไป ข้อ 4 อาหารที่ดีที่สุดในโลก กว้างไป"
+      ],
+      "answer": "ข้อ 3 Quick Meals at Home"
+    },
+    {
+      "kind": "finish",
+      "passage": "emi-lesson-form",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "What is this e-mail mainly about?",
+      "given": [
+        "ประโยคแรก ให้ขอลาบนเว็บไซต์ตั้งแต่วันจันทร์ ประโยคที่สอง ไม่ต้องพิมพ์แบบฟอร์มหรือเดินไปชั้น 3 ประโยคที่สาม หัวหน้าเห็นคำขอทันที",
+        "ทุกประโยคพูดถึงการขอลา และบอกว่าวิธีใหม่ทำบนเว็บไซต์ สะดวกและเร็ว"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ข้อไหนคลุมทั้งเรื่อง",
+        "options": [
+          {
+            "text": "A new way to ask for leave",
+            "why": "วิธีใหม่ในการขอลา คลุมทั้งขอบนเว็บ ไม่ต้องพิมพ์ และได้คำตอบเร็ว"
+          },
+          {
+            "text": "The work of a head of section",
+            "why": "หัวหน้ามีแค่ในประโยคสุดท้าย เป็นคนตอบคำขอ"
+          },
+          {
+            "text": "How many days staff can take",
+            "why": "leave แปลว่าวันลา แต่เรื่องไม่ได้บอกว่าลาได้กี่วัน"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "passage": "emi-lesson-radio",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "What is the main idea of this text?",
+      "given": [
+        "ประโยคแรกถึงประโยคที่สามเล่าว่าพ่อซ่อมวิทยุเก่าใช้เองมาตลอด อ่านประโยคสุดท้ายอีกครั้ง แล้วดูว่าพ่อคิดอย่างไร"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ข้อไหนคลุมทั้งเรื่อง ไม่ใช่แค่ประโยคเดียว",
+        "options": [
+          {
+            "text": "Old radios were made better than new ones.",
+            "why": "เรื่องบอกว่าวิทยุเก่าเสียแล้วพ่อซ่อม ไม่ได้บอกว่าของเก่าผลิตดีกว่า"
+          },
+          {
+            "text": "The writer's father made a button from wood.",
+            "why": "เรื่องจริงจากประโยคที่สาม แต่เป็นแค่ตัวอย่างหนึ่งของการซ่อม จึงแคบไป"
+          },
+          {
+            "text": "The writer's father likes to repair his things.",
+            "why": "เปิดมาทำความสะอาด ทำปุ่มใหม่ และประโยคสุดท้ายบอกว่าซ่อมสิบครั้งก็ยังดีกว่าซื้อใหม่"
+          },
+          {
+            "text": "Everyone should learn to repair a radio.",
+            "why": "everyone (ทุกคน) กว้างไป เรื่องนี้เล่าถึงพ่อคนเดียว และไม่ได้แนะนำใคร"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "emi-lesson-garden",
+      "task": {
+        "type": "choose",
+        "prompt": "What is this notice mainly about?",
+        "options": [
+          {
+            "text": "New chairs for the library",
+            "why": "เก้าอี้ใหม่มีแค่ในประโยคที่สอง เป็นของอย่างหนึ่งในสวน"
+          },
+          {
+            "text": "Library books that got wet",
+            "why": "เรื่องขอให้เก็บหนังสือก่อนถ้าฝนตก ไม่ได้บอกว่ามีหนังสือเปียก"
+          },
+          {
+            "text": "Reading places in the city",
+            "why": "กว้างไป ประกาศพูดถึงสวนหลังห้องสมุดที่เดียว"
+          },
+          {
+            "text": "A garden that readers can use",
+            "why": "สวนเปิดแล้ว มีเก้าอี้ มีไฟ และเอาหนังสือออกไปอ่านได้ ทุกประโยคพูดถึงการใช้สวนนี้"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "emi-lesson-desk",
+      "task": {
+        "type": "choose",
+        "prompt": "What is the best title for this text?",
+        "options": [
+          {
+            "text": "Five Minutes for a Better Morning",
+            "why": "ใช้ห้านาทีก่อนกลับบ้านเก็บโต๊ะและจดงาน เช้าวันต่อมาจึงเริ่มงานได้ทันที คลุมทั้งเรื่อง"
+          },
+          {
+            "text": "How to Throw Away Old Notes",
+            "why": "การทิ้งโน้ตเก่าเป็นแค่ส่วนหนึ่งของประโยคที่สอง"
+          },
+          {
+            "text": "Why Anan Arrives Late",
+            "why": "เรื่องบอกว่าเขามาถึงแล้วเริ่มงานได้เลย ไม่ได้บอกว่ามาสาย"
+          },
+          {
+            "text": "Working in an Office",
+            "why": "กว้างไป งานในสำนักงานมีหลายเรื่อง แต่เรื่องนี้พูดถึงการเก็บโต๊ะก่อนกลับบ้าน"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "emi-lesson-gift",
+      "task": {
+        "type": "choose",
+        "prompt": "What is the main idea of this text?",
+        "options": [
+          {
+            "text": "Getting a free gift makes people happy.",
+            "why": "คล้ายกับประโยคแรก แต่หลัง However ผู้เขียนพาไปอีกทาง คือให้ดูราคาก่อน"
+          },
+          {
+            "text": "Tea is cheaper in the shop next door.",
+            "why": "may cost much less แปลว่าอาจถูกกว่า เป็นแค่ตัวอย่างที่ช่วยให้คิดเรื่องราคา"
+          },
+          {
+            "text": "A free gift may cost you more than you think.",
+            "why": "ของชิ้นเดียวกันที่ไม่มีของแถมอาจถูกกว่ามาก และประโยคสุดท้ายบอกว่าของแถมไม่ได้ฟรีจริง"
+          },
+          {
+            "text": "Shops should stop giving gifts to customers.",
+            "why": "ผู้เขียนพูดกับคนซื้อ ไม่ได้บอกให้ร้านเลิกแจก"
+          }
+        ],
+        "answer": 2
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี ติดป้ายสั้น ๆ ให้ทุกประโยค",
+    "passage": "emi-lesson-train",
+    "question": "What is this text mainly about?\n(1) The cost of hotels\n(2) Why people like the night train\n(3) Trains and planes in every country\n(4) What children do on a train",
+    "steps": [
+      "คราวนี้ให้เขียนป้ายสั้น ๆ เป็นไทยข้างแต่ละประโยค ประโยคแรก \"save the cost of a hotel\" ติดป้ายว่า ประหยัดค่าโรงแรม",
+      "ประโยคที่สอง \"see rice fields\" ติดป้ายว่า วิวทุ่งนา ประโยคที่สาม \"the children can walk around\" ติดป้ายว่า เด็กเดินเล่นได้ ประโยคที่สี่ ติดป้ายว่า ช้า แต่คนชอบการเดินทาง",
+      "เอาป้ายทั้งสี่มาวางเรียงกัน แล้วถามว่าเป็นคำตอบของคำถามอะไร ก็คือ ทำไมคนชอบรถไฟกลางคืน",
+      "ตรวจตัวเลือก ข้อ 1 มีแค่ป้ายที่หนึ่ง ข้อ 4 มีแค่ป้ายที่สาม จึงแคบไป ข้อ 3 ทุกประเทศ กว้างไป"
+    ],
+    "answer": "ข้อ 2 Why people like the night train"
+  },
+  "gate": {
+    "stimuli": [
+      {
+        "id": "emi-text-01",
+        "title": "Notice",
+        "text": "Please take a shower before you enter the pool. Do not run on the wet floor or bring glass bottles inside. Children under ten must swim with an adult. If you see someone in trouble in the water, call the lifeguard at once."
+      },
+      {
+        "id": "emi-text-02",
+        "title": "Article",
+        "text": "My grandmother grows vegetables in old boxes behind her house. She has tomatoes in one, onions in another and herbs near the kitchen door. She waters them every morning and gives some to her neighbours. She says that you do not need much land to grow your own food."
+      },
+      {
+        "id": "emi-text-03",
+        "title": "Article",
+        "text": "When you learn a new word, do not only read it. Say it aloud, write a short sentence with it and use it when you talk to a friend. Look at the word again after a few days. A word that you use often will stay with you."
+      },
+      {
+        "id": "emi-text-04",
+        "title": "Memo to all staff",
+        "text": "The company will pay half the price of a yearly bus pass for every member of staff. To get the money, show your pass and your receipt to the finance section before 31 March. Staff who walk or cycle to work can ask for a free rain jacket instead."
+      },
+      {
+        "id": "emi-text-05",
+        "title": "Article",
+        "text": "Many people keep every e-mail because they are afraid of losing something. However, when there are 5,000 messages in the box, it is hard to find the one you need. Delete notices that are out of date. Put the rest in a few folders with clear names. Then you can find a message in seconds."
+      },
+      {
+        "id": "emi-text-06",
+        "title": "Article",
+        "text": "Mali sells noodles from a small cart near the bus station. By seven in the morning there is already a queue. Many customers have come to her for years, and she knows what each of them likes. When she is ill, they ask the other sellers about her."
+      },
+      {
+        "id": "emi-text-07",
+        "title": "Letter",
+        "text": "Dear Mr. Krit,\n\nThank you for coming to our school fair on Saturday. You arrived before anyone else and carried all the tables. The children loved the games that you made for them. You even stayed until nine to clean the hall with us."
+      },
+      {
+        "id": "emi-text-08",
+        "title": "Article",
+        "text": "An empty rice bag is strong and costs nothing. Farmers use it to carry fruit, and shop owners fill it with sand to stop water at the door. Some people sew a few bags together to make a shopping bag. In our village, very few rice bags are thrown away."
+      },
+      {
+        "id": "emi-text-09",
+        "title": "Article",
+        "text": "Keep a torch where you can find it in the dark. Charge your phone before a storm comes, and write important numbers on paper. When the lights go out, turn off the iron and the fan. Do not open the fridge too often, so that the food stays cold."
+      },
+      {
+        "id": "emi-text-10",
+        "title": "Article",
+        "text": "Children often want to stop a game as soon as they lose. Parents may feel that they should let them win every time, but losing teaches something too. A child who loses learns to wait, to try a different plan and to be glad for a friend. These lessons are useful long after the game is over."
+      },
+      {
+        "id": "emi-text-11",
+        "title": "E-mail to all staff",
+        "text": "The printer on the second floor uses more paper than all the others together. Please check your document on the screen before you print it. Print on both sides when you can. Put pages with mistakes in the blue box, so that we can use the back for notes."
+      },
+      {
+        "id": "emi-text-12",
+        "title": "Article",
+        "text": "At the new service counter, visitors take a number and sit down. Nobody has to stand in a line, and older people get a seat near the front. A screen shows the next number in large letters. Visitors still wait about 20 minutes, but few of them complain now."
+      },
+      {
+        "id": "emi-text-13",
+        "title": "Article",
+        "text": "The first bridge in our village was made of bamboo, and the river took it away every rainy season. The second was made of wood and stood for 40 years. Then trucks became too heavy for it. Today, everyone crosses on a wide concrete bridge, and you can still see the old wooden posts beside it."
+      },
+      {
+        "id": "emi-text-14",
+        "title": "Article",
+        "text": "A new chair or a bigger desk will not help much if you sit still for eight hours. Stand up when you talk on the phone. Walk over to a colleague instead of sending a message. Use a small glass for your water, so that you have to get up and fill it often."
+      },
+      {
+        "id": "emi-text-15",
+        "title": "Article",
+        "text": "Four shops in our street have closed, and people blame online shopping. But the owners tell another story. The baker stopped because he was 70. The tailor moved to live near his daughter. The rent of the flower shop doubled. Only the toy shop lost its customers to the internet."
+      },
+      {
+        "id": "emi-text-16",
+        "title": "Article",
+        "text": "Ask for directions in a small town and you will often hear, \"Turn left at the big tree\" or \"Go past the blue house.\" Few people give you the name of a road. Trees can fall and houses can be painted, but visitors still arrive. For many of us, a thing that we can see is easier to follow than a name."
+      },
+      {
+        "id": "emi-text-17",
+        "title": "Notice",
+        "text": "The town hall is looking for people who can read aloud. Every Thursday afternoon, you will sit with older people who cannot see well and read them the news or a story. You do not need any experience, only a clear voice and two free hours. Please call Ms. Orn if you are interested."
+      },
+      {
+        "id": "emi-text-18",
+        "title": "Article",
+        "text": "In some families, everyone looks at a phone during dinner and nobody speaks. In our house, all the phones go into a basket before we sit down. At first my sons did not like it. Now they tell us about their day at school, and dinner takes twice as long."
+      },
+      {
+        "id": "emi-text-19",
+        "title": "Article",
+        "text": "Put heavy books at the bottom of a box and light clothes on top. Write the name of a room on each box. Keep the kettle, some cups and your papers in a separate bag, so that you can find them on the first night. Start a week early, and ask a friend to help."
+      },
+      {
+        "id": "emi-text-20",
+        "title": "Article",
+        "text": "Nobody likes to get a complaint. We often want to explain at once why we are right. Yet a customer who complains is still talking to us and gives us time to put things right. The customers to worry about are the ones who say nothing and never come back."
+      }
+    ],
+    "items": [
+      {
+        "id": "emi-001",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-01",
+        "stem": "What is this notice mainly about?",
+        "choices": [
+          "When the pool is open",
+          "How to teach children to swim",
+          "How to use the pool safely",
+          "Why the pool floor is wet"
+        ],
+        "answer": 2,
+        "steps": [
+          "ถามทีละประโยคว่าพูดเรื่องอะไร อาบน้ำก่อนลงสระ ห้ามวิ่ง ห้ามขวดแก้ว เด็กต้องมีผู้ใหญ่ เรียกคนเฝ้าสระเมื่อเห็นคนกำลังแย่ในน้ำ",
+          "ทุกข้อคือวิธีใช้สระให้ปลอดภัย จึงตรงกับ How to use the pool safely"
+        ],
+        "trap": "เห็นคำว่า children หรือ wet floor แล้วเลือกข้อที่มีคำนั้น",
+        "why": [
+          "ประกาศไม่ได้บอกเวลาเปิดปิดเลย",
+          "พูดถึงเด็กประโยคเดียว และบอกว่าต้องมีผู้ใหญ่อยู่ด้วย ไม่ได้สอนว่ายน้ำ",
+          "ทุกประโยคเป็นข้อปฏิบัติให้ปลอดภัย ทั้งห้ามวิ่ง ห้ามนำขวดแก้วเข้า และให้เรียก lifeguard (คนเฝ้าสระ)",
+          "พื้นเปียกเป็นคำในประโยคเดียว และไม่ได้อธิบายว่าเปียกเพราะอะไร"
+        ]
+      },
+      {
+        "id": "emi-002",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-02",
+        "stem": "What is the best title for this text?",
+        "choices": [
+          "A Garden in a Small Space",
+          "How to Cook with Herbs",
+          "My Grandmother's Neighbours",
+          "Farms Around the World"
+        ],
+        "answer": 0,
+        "steps": [
+          "ทุกประโยคพูดถึงผักที่ยายปลูกในกล่องหลังบ้าน",
+          "ประโยคสุดท้าย \"you do not need much land to grow your own food\" แปลว่าไม่ต้องมีที่ดินมากก็ปลูกอาหารกินเองได้",
+          "รวมกันได้ว่า สวนในที่เล็ก ๆ"
+        ],
+        "trap": "เลือกชื่อเรื่องจากคำที่เจอแค่ประโยคเดียว",
+        "why": [
+          "ปลูกผักในกล่องเก่าหลังบ้าน และประโยคสุดท้ายบอกว่าไม่ต้องมีที่ดินมาก",
+          "herbs (สมุนไพร) เป็นผักอย่างหนึ่งที่ปลูก เรื่องไม่ได้พูดถึงการทำอาหาร",
+          "เพื่อนบ้านโผล่มาครั้งเดียว ตอนที่ยายแบ่งผักให้",
+          "กว้างเกินไป เรื่องนี้มีแค่สวนหลังบ้านของยาย"
+        ]
+      },
+      {
+        "id": "emi-003",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-03",
+        "stem": "What is the main idea of this text?",
+        "choices": [
+          "Reading is the best way to learn new words.",
+          "A friend can correct your English.",
+          "New words are easy to forget after a few days.",
+          "Using a new word helps you remember it."
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคที่สองบอกให้ออกเสียง เขียน และใช้คุย ทั้งหมดคือการเอาคำไปใช้",
+          "ประโยคสุดท้ายรวมทุกอย่างไว้ \"A word that you use often will stay with you\" แปลว่าคำที่ใช้บ่อยจะติดตัวเรา",
+          "stay with you ก็คือจำได้ ตรงกับ helps you remember it"
+        ],
+        "trap": "ตอบตามที่เคยได้ยินมาว่าอ่านมาก ๆ แล้วจะจำได้",
+        "why": [
+          "ขัดกับประโยคแรก \"do not only read it\" แปลว่าอย่าแค่อ่าน",
+          "ให้ใช้คำนั้นตอนคุยกับเพื่อน แต่ไม่ได้บอกว่าเพื่อนจะแก้ให้",
+          "a few days ในเรื่องคือเวลาที่ให้กลับมาดูคำเดิม เรื่องไม่ได้สรุปว่าลืมง่าย",
+          "ออกเสียง เขียนประโยค ใช้คุย ล้วนเป็นการใช้คำ และประโยคท้ายบอกว่าคำที่ใช้บ่อยจะอยู่กับเรา"
+        ]
+      },
+      {
+        "id": "emi-004",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-04",
+        "stem": "What is this memo mainly about?",
+        "choices": [
+          "A new bus line to the office",
+          "Help for staff with getting to work",
+          "The last day to hand in a receipt",
+          "Ways to stay dry in the rain"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคแรก บริษัทออกค่าบัตรรถเมล์ให้ครึ่งหนึ่ง ประโยคที่สอง วิธีขอเงิน ประโยคที่สาม คนเดินหรือปั่นจักรยานขอเสื้อกันฝนได้",
+          "สิ่งที่มีร่วมกันคือบริษัทช่วยเรื่องการมาทำงาน",
+          "ข้อที่พูดถึงวันสุดท้ายถูกตามเรื่อง แต่คลุมแค่ประโยคเดียว"
+        ],
+        "trap": "เลือกข้อที่จริงตามเรื่อง แต่เป็นแค่รายละเอียดหนึ่งอย่าง",
+        "why": [
+          "เรื่องพูดถึงบัตรโดยสาร ไม่ได้บอกว่ามีรถสายใหม่",
+          "ช่วยค่าบัตรรถเมล์ครึ่งหนึ่ง และให้เสื้อกันฝนคนที่เดินหรือปั่นจักรยาน ทั้งสองอย่างคือช่วยเรื่องเดินทางมาทำงาน",
+          "วันที่ 31 มีนาคมเป็นเรื่องจริง แต่อยู่แค่ในประโยคที่สอง แคบเกินไป",
+          "เสื้อกันฝนมีแค่ในประโยคสุดท้าย และให้เฉพาะบางคน"
+        ]
+      },
+      {
+        "id": "emi-005",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-05",
+        "stem": "What is the main idea of this text?",
+        "choices": [
+          "Every e-mail may be useful one day.",
+          "Most people get too many messages from work.",
+          "Keeping your e-mail in order saves time.",
+          "Folders should have clear names."
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคแรกเป็นความคิดของคนทั่วไป แล้วมี However (แต่) ใจความจึงน่าจะอยู่หลังจากนั้น",
+          "หลัง However บอกปัญหาว่าหาอีเมลยาก แล้วบอกวิธีแก้ คือลบ และจัดใส่แฟ้ม",
+          "ประโยคสุดท้ายบอกผล หาเจอในไม่กี่วินาที รวมแล้วคือจัดอีเมลให้เป็นระเบียบแล้วประหยัดเวลา"
+        ],
+        "trap": "เลือกความคิดในประโยคแรก ทั้งที่ผู้เขียนยกมาเพื่อแย้ง",
+        "why": [
+          "เป็นความคิดของคนทั่วไปในประโยคแรก แต่หลัง However ผู้เขียนไม่เห็นด้วย",
+          "เรื่องพูดถึงการเก็บอีเมล ไม่ได้บอกว่าใครส่งมามากเกินไป",
+          "ลบของเก่า จัดใส่แฟ้ม แล้วหาเจอในไม่กี่วินาที ทุกประโยคหลัง However พาไปที่ข้อนี้",
+          "จริงตามเรื่อง แต่เป็นแค่วิธีหนึ่งในประโยคที่สี่"
+        ]
+      },
+      {
+        "id": "emi-006",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-06",
+        "stem": "What is the best title for this text?",
+        "choices": [
+          "A Noodle Seller People Love",
+          "A Busy Morning at the Bus Station",
+          "How to Make Good Noodles",
+          "When Mali Was Ill"
+        ],
+        "answer": 0,
+        "steps": [
+          "แต่ละประโยคพูดถึงมะลิกับลูกค้า มีคิว มาหลายปี เธอจำได้ว่าใครชอบอะไร และลูกค้าถามหา",
+          "ทุกอย่างบอกว่าลูกค้าชอบเธอมาก",
+          "ชื่อเรื่องจึงต้องมีทั้งคนขายก๋วยเตี๋ยวและความชอบของลูกค้า"
+        ],
+        "trap": "เลือกชื่อเรื่องจากสถานที่หรือเหตุการณ์เดียว",
+        "why": [
+          "มีคนต่อคิว ลูกค้ามาหลายปี และถามหาเมื่อเธอป่วย แปลว่าคนรักแม่ค้าคนนี้",
+          "สถานีรถเป็นแค่ที่ตั้งของรถเข็น",
+          "ไม่มีประโยคไหนบอกวิธีทำก๋วยเตี๋ยว",
+          "เรื่องป่วยมีแค่ประโยคสุดท้าย ใช้บอกว่าลูกค้าห่วงเธอ"
+        ]
+      },
+      {
+        "id": "emi-007",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-07",
+        "stem": "What is this letter mainly about?",
+        "choices": [
+          "The games that children like best",
+          "The tables in the school hall",
+          "The plan for the next school fair",
+          "The help that Mr. Krit gave"
+        ],
+        "answer": 3,
+        "steps": [
+          "ไล่ทีละประโยค มาก่อนใครและยกโต๊ะ ทำเกมให้เด็ก อยู่ช่วยทำความสะอาดถึงสามทุ่ม",
+          "ทั้งหมดคือสิ่งที่คุณกฤตช่วยโรงเรียน"
+        ],
+        "trap": "หยิบของชิ้นหนึ่งในเรื่อง เช่น เกมหรือโต๊ะ มาเป็นใจความ",
+        "why": [
+          "เกมเป็นแค่อย่างหนึ่งที่คุณกฤตทำให้ และไม่ได้เทียบว่าเด็กชอบอะไรที่สุด",
+          "โต๊ะอยู่ในประโยคเดียว เป็นสิ่งที่เขาช่วยยก",
+          "เรื่องเล่าถึงงานที่ผ่านไปแล้ว ไม่ได้พูดถึงครั้งหน้า",
+          "ยกโต๊ะ ทำเกม ช่วยเก็บกวาด ทุกประโยคบอกว่าเขาช่วยอะไรบ้าง"
+        ]
+      },
+      {
+        "id": "emi-008",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-08",
+        "stem": "What is this text mainly about?",
+        "choices": [
+          "How to stop water at the door",
+          "The many uses of an old bag",
+          "The price of rice in the village",
+          "The problem of rubbish in villages"
+        ],
+        "answer": 1,
+        "steps": [
+          "ทุกประโยคพูดถึงถุงข้าวเปล่า คนทำสวนใส่ผลไม้ เจ้าของร้านใส่ทราย บางคนเย็บเป็นถุง",
+          "ถามต่อว่าบอกอะไรเกี่ยวกับถุง ก็คือเอาไปใช้ได้หลายอย่าง",
+          "ตรวจข้อกันน้ำที่ประตู จริงตามเรื่อง แต่เป็นแค่หนึ่งในสามอย่าง"
+        ],
+        "trap": "เลือกวิธีใช้แบบเดียว แทนที่จะเลือกข้อที่คลุมทุกแบบ",
+        "why": [
+          "เป็นการใช้ถุงแบบหนึ่งในประโยคที่สอง ยังไม่คลุมเรื่องใส่ผลไม้กับเย็บเป็นถุงใหม่",
+          "ใส่ผลไม้ ใส่ทรายกันน้ำ เย็บเป็นถุงใหม่ ทั้งหมดคือวิธีใช้ถุงข้าวเก่า",
+          "costs nothing พูดถึงถุงเปล่า ไม่ใช่ราคาข้าว",
+          "เรื่องบอกตรงกันข้ามว่าถุงข้าวแทบไม่ถูกทิ้ง และไม่ได้พูดถึงขยะอย่างอื่น"
+        ]
+      },
+      {
+        "id": "emi-009",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-09",
+        "stem": "What is the best title for this text?",
+        "choices": [
+          "How to Keep Food Cold",
+          "Ways to Use Less Electricity",
+          "Be Ready for a Power Cut",
+          "Why Storms Come Every Year"
+        ],
+        "answer": 2,
+        "steps": [
+          "หาสิ่งที่ทุกประโยคมีร่วมกัน ไฟฉาย ชาร์จโทรศัพท์ ปิดเตารีดเมื่อ \"the lights go out\" (ไฟดับ) และอย่าเปิดตู้เย็นบ่อย",
+          "ทุกประโยคบอกว่าต้องทำอะไรก่อนไฟดับและตอนไฟดับ",
+          "ข้อ Ways to Use Less Electricity แปลว่าวิธีใช้ไฟให้น้อยลง ไม่ตรง เพราะไฟฉาย ชาร์จโทรศัพท์ และจดเบอร์โทร ไม่ใช่การประหยัดไฟ"
+        ],
+        "trap": "เห็นประโยคที่ให้ปิดเตารีดกับพัดลม แล้วคิดว่าเป็นเรื่องประหยัดไฟ",
+        "why": [
+          "เรื่องตู้เย็นมีแค่ประโยคสุดท้าย แคบเกินไป",
+          "เห็น turn off the iron and the fan (ปิดเตารีดกับพัดลม) แล้วนึกถึงการประหยัดไฟได้ แต่เรื่องให้ปิดตอนไฟดับ และไฟฉายกับการจดเบอร์โทรไม่ช่วยประหยัดไฟ",
+          "power cut แปลว่าไฟดับ ไฟฉาย ชาร์จโทรศัพท์ ปิดเตารีด ล้วนเป็นการเตรียมตัวและรับมือตอนไฟดับ",
+          "พายุถูกพูดถึงแค่ว่าให้ชาร์จโทรศัพท์ก่อนมา ไม่ได้อธิบายว่าเกิดจากอะไร"
+        ]
+      },
+      {
+        "id": "emi-010",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-10",
+        "stem": "What is the main idea of this text?",
+        "choices": [
+          "Losing a game can teach children good things.",
+          "Parents should let their children win.",
+          "Children stop playing when they lose.",
+          "Games are a good way to make new friends."
+        ],
+        "answer": 0,
+        "steps": [
+          "กลางประโยคที่สองมี but ตามด้วย \"losing teaches something too\" แปลว่าการแพ้ก็สอนบางอย่างเหมือนกัน",
+          "ประโยคต่อมายกตัวอย่างว่าสอนอะไร และประโยคสุดท้ายบอกว่าบทเรียนนั้นมีประโยชน์",
+          "ใจความคือ การแพ้สอนสิ่งดีให้เด็กได้"
+        ],
+        "trap": "หยุดอ่านก่อนถึง but แล้วเลือกข้อที่ให้เด็กชนะ",
+        "why": [
+          "รู้จักรอ ลองวิธีใหม่ ยินดีกับเพื่อน คือสิ่งดีที่เด็กได้จากการแพ้",
+          "เป็นความคิดที่อยู่หน้า but แล้วผู้เขียนแย้ง",
+          "อยู่ในประโยคแรก เป็นแค่จุดเริ่มเรื่อง ยังไม่ใช่สิ่งที่ผู้เขียนอยากบอก",
+          "มีคำว่า friend จริง แต่เรื่องพูดถึงการยินดีกับเพื่อนที่ชนะ ไม่ใช่การหาเพื่อนใหม่"
+        ]
+      },
+      {
+        "id": "emi-011",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-11",
+        "stem": "What is this e-mail mainly about?",
+        "choices": [
+          "Where to find the blue box",
+          "How to repair the printer",
+          "Mistakes in staff documents",
+          "Ways to use less paper"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคแรกบอกปัญหา เครื่องพิมพ์ชั้น 2 ใช้กระดาษมากกว่าเครื่องอื่นรวมกัน",
+          "อีกสามประโยคขอให้ตรวจก่อนพิมพ์ พิมพ์สองหน้า และเก็บหน้าที่ผิดไว้ใช้ด้านหลัง",
+          "ทุกข้อเป็นวิธีใช้กระดาษให้น้อยลง"
+        ],
+        "trap": "เห็น printer ในประโยคแรกแล้วคิดว่าเป็นเรื่องเครื่องเสีย",
+        "why": [
+          "กล่องสีน้ำเงินมีแค่ในประโยคสุดท้าย และไม่ได้บอกด้วยว่าอยู่ที่ไหน",
+          "เครื่องพิมพ์ไม่ได้เสีย แค่ใช้กระดาษมาก",
+          "หน้าที่พิมพ์ผิดถูกพูดถึงเพราะจะเอาด้านหลังมาใช้ต่อ",
+          "ตรวจก่อนพิมพ์ พิมพ์สองหน้า ใช้ด้านหลังกระดาษ ทุกอย่างช่วยประหยัดกระดาษ"
+        ]
+      },
+      {
+        "id": "emi-012",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-12",
+        "stem": "What is the main idea of this text?",
+        "choices": [
+          "Visitors no longer have to wait.",
+          "The new counter makes waiting more comfortable.",
+          "The new counter serves older people before others.",
+          "The screen shows the next number in large letters."
+        ],
+        "answer": 1,
+        "steps": [
+          "ไล่ดู ได้นั่ง ไม่ต้องยืน คนสูงอายุนั่งใกล้ด้านหน้า จอตัวเลขใหญ่ ทุกข้อทำให้คนรอสบายขึ้น",
+          "ประโยคสุดท้าย \"still wait about 20 minutes\" แปลว่ายังต้องรอประมาณ 20 นาที จึงตัดข้อที่ว่าไม่ต้องรอแล้ว",
+          "เหลือ The new counter makes waiting more comfortable"
+        ],
+        "trap": "สรุปเกินไปว่าไม่ต้องรอแล้ว เพราะเรื่องฟังดูดีขึ้นทุกอย่าง",
+        "why": [
+          "เกินเรื่อง ประโยคสุดท้ายบอกว่ายังรอประมาณ 20 นาที",
+          "ได้นั่ง ไม่ต้องยืนต่อแถว เห็นเลขชัด และคนบ่นน้อยลง แปลว่ารอสบายขึ้น แม้จะยังต้องรอ",
+          "คนสูงอายุได้ที่นั่งใกล้ด้านหน้า แต่เรื่องไม่ได้บอกว่าได้รับบริการก่อน",
+          "จริงทุกคำตามเรื่อง แต่เป็นแค่รายละเอียดของประโยคที่สาม"
+        ]
+      },
+      {
+        "id": "emi-013",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-13",
+        "stem": "What is the best title for this text?",
+        "choices": [
+          "Why Wooden Bridges Break",
+          "Famous Bridges of the World",
+          "Three Bridges in One Village",
+          "Life in the Rainy Season"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคแรก สะพานไม้ไผ่ ประโยคที่สองกับสาม สะพานไม้ ประโยคสุดท้าย สะพานคอนกรีต",
+          "ทุกประโยคพูดถึงสะพานของหมู่บ้านนี้ เรียงจากเก่าไปใหม่",
+          "ชื่อเรื่องต้องคลุมทั้งสามสะพาน"
+        ],
+        "trap": "เลือกชื่อที่พูดถึงสะพานเดียว เพราะสะพานไม้ถูกพูดถึงหลายครั้ง",
+        "why": [
+          "สะพานไม้เป็นแค่สะพานที่สอง ยังขาดสะพานไม้ไผ่กับสะพานคอนกรีต",
+          "กว้างเกินไป เรื่องนี้อยู่ในหมู่บ้านเดียว",
+          "ไล่จากไม้ไผ่ ไม้ ไปจนถึงคอนกรีต ครบทั้งสามสะพาน",
+          "ฤดูฝนอยู่ในประโยคแรก ใช้บอกว่าสะพานไม้ไผ่พังเพราะอะไร"
+        ]
+      },
+      {
+        "id": "emi-014",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-14",
+        "stem": "What is the main idea of this text?",
+        "choices": [
+          "A good chair is what office workers need most.",
+          "Talking to people is better than sending messages.",
+          "Office workers should drink more water.",
+          "Office workers should find small ways to move."
+        ],
+        "answer": 3,
+        "steps": [
+          "เรื่องนี้ไม่มีประโยคไหนสรุปใจความไว้ ต้องหาสิ่งที่ทุกประโยคมีร่วมกันเอง",
+          "ยืนตอนคุยโทรศัพท์ เดินไปหาเพื่อนร่วมงาน ลุกไปเติมน้ำ ทุกอย่างคือการลุกขึ้นขยับ",
+          "ประโยคแรกก็บอกว่าปัญหาคือ \"you sit still for eight hours\" แปลว่านั่งนิ่ง 8 ชั่วโมง"
+        ],
+        "trap": "ดูทีละคำแนะนำแล้วเลือกข้อที่พูดถึงน้ำหรือการคุย โดยไม่ถามว่าแนะนำเพื่ออะไร",
+        "why": [
+          "ประโยคแรกบอกตรงข้าม ว่าเก้าอี้ใหม่ช่วยได้ไม่มากถ้านั่งนิ่งทั้งวัน",
+          "เดินไปหาเพื่อนร่วมงานในที่นี้เพื่อให้ได้ลุก ไม่ใช่เพราะการคุยดีกว่า",
+          "แก้วเล็กมีไว้ให้ต้องลุกไปเติมบ่อย ๆ เรื่องไม่ได้บอกให้ดื่มมากขึ้น",
+          "ยืนคุยโทรศัพท์ เดินไปหาเพื่อน ลุกไปเติมน้ำ ทุกอย่างทำให้ได้ขยับตัว"
+        ]
+      },
+      {
+        "id": "emi-015",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-15",
+        "stem": "What is the main idea of this text?",
+        "choices": [
+          "Online shopping was not the main reason the shops closed.",
+          "Online shopping has closed all the old shops in the street.",
+          "The shops in the street closed because rents had doubled.",
+          "Shop owners should learn to sell their goods on the internet."
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคแรกคือสิ่งที่คนทั่วไปคิด ว่าร้านปิดเพราะการซื้อของออนไลน์ แล้วมี But มาแย้ง",
+          "ไล่เหตุผลทีละร้าน อายุมาก ย้ายไปอยู่ใกล้ลูกสาว ค่าเช่าขึ้น และมีร้านเดียวที่เสียลูกค้าให้อินเทอร์เน็ต",
+          "ใจความจึงคือ การซื้อของออนไลน์ไม่ใช่สาเหตุหลัก"
+        ],
+        "trap": "จำแต่ประโยคแรก หรือหยิบเหตุผลของร้านเดียวมาใช้กับทุกร้าน",
+        "why": [
+          "สามในสี่ร้านปิดเพราะเรื่องอื่น มีร้านของเล่นร้านเดียวที่ปิดเพราะอินเทอร์เน็ต",
+          "เป็นสิ่งที่คนทั่วไปคิด แล้วผู้เขียนแย้งด้วย But the owners tell another story",
+          "ค่าเช่าขึ้นเกิดกับร้านดอกไม้ร้านเดียว",
+          "ฟังเป็นคำแนะนำที่ดี แต่เรื่องไม่ได้แนะนำอะไรเลย"
+        ]
+      },
+      {
+        "id": "emi-016",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-16",
+        "stem": "What is the best title for this text?",
+        "choices": [
+          "Why Every Road Needs a Name",
+          "Finding the Way by What We See",
+          "Big Trees in Small Towns",
+          "Getting Lost in a Strange Place"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคแรกยกตัวอย่างการบอกทางด้วยต้นไม้และบ้าน ประโยคที่สองบอกว่าไม่ค่อยมีใครบอกชื่อถนน",
+          "ประโยคสุดท้ายรวมไว้ว่า สิ่งที่มองเห็นทำตามง่ายกว่าชื่อ",
+          "ชื่อเรื่องจึงต้องมีทั้งการหาทาง และการใช้สิ่งที่เห็น"
+        ],
+        "trap": "เลือกชื่อจากตัวอย่าง คือต้นไม้ แทนที่จะดูว่าตัวอย่างนั้นใช้บอกอะไร",
+        "why": [
+          "สวนทางกับเรื่อง ที่บอกว่าไม่ต้องใช้ชื่อถนนคนก็ไปถึง",
+          "ต้นไม้ใหญ่ บ้านสีฟ้า คือสิ่งที่มองเห็น และประโยคสุดท้ายบอกว่าสิ่งที่เห็นทำตามง่ายกว่าชื่อ",
+          "ต้นไม้เป็นแค่ตัวอย่างหนึ่งของจุดที่ใช้บอกทาง",
+          "ในเรื่อง visitors still arrive แปลว่าคนมาเยือนก็ยังไปถึง ไม่ได้หลง"
+        ]
+      },
+      {
+        "id": "emi-017",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-17",
+        "stem": "What is this notice mainly about?",
+        "choices": [
+          "A class for people who cannot read",
+          "News that older people enjoy",
+          "A chance to help by reading to others",
+          "A free afternoon at the town hall"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคแรก \"looking for people who can read aloud\" แปลว่ากำลังหาคนที่อ่านออกเสียงได้",
+          "ประโยคต่อมาบอกว่าอ่านให้ใคร ต้องมีอะไร และติดต่อใคร",
+          "ทุกประโยคจึงอยู่ในเรื่องเดียวกัน คือชวนคนมาช่วยอ่านให้คนอื่นฟัง"
+        ],
+        "trap": "เห็นคำว่า cannot กับ read แล้วคิดว่าเป็นชั้นเรียนสอนอ่าน",
+        "why": [
+          "คนฟังคือคนสูงอายุที่มองไม่ค่อยเห็น ไม่ใช่คนที่อ่านหนังสือไม่ออก และไม่ใช่ชั้นเรียน",
+          "ข่าวเป็นหนึ่งในสิ่งที่อ่านให้ฟัง ประกาศไม่ได้บอกว่าชอบข่าวแบบไหน",
+          "ประกาศหาคนมาอ่านให้คนสูงอายุฟัง บอกทั้งวัน เวลา และวิธีสมัคร",
+          "บ่ายวันพฤหัสเป็นเวลาที่ต้องมาอ่าน ไม่ใช่เวลาว่างของศาลากลาง"
+        ]
+      },
+      {
+        "id": "emi-018",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-18",
+        "stem": "What is the main idea of this text?",
+        "choices": [
+          "Putting phones away at dinner helps the family talk.",
+          "Children should not bring their phones to school.",
+          "Dinner should take as little time as possible.",
+          "The sons in this family still want their phones back."
+        ],
+        "answer": 0,
+        "steps": [
+          "เรื่องเทียบสองแบบ บ้านที่ทุกคนดูโทรศัพท์แล้วไม่มีใครพูด กับบ้านผู้เขียนที่เก็บโทรศัพท์ก่อน",
+          "ดูผลในประโยคสุดท้าย \"they tell us about their day at school\" แปลว่าลูกเล่าเรื่องที่โรงเรียนให้ฟัง",
+          "ใจความคือ เก็บโทรศัพท์แล้วครอบครัวได้คุยกัน"
+        ],
+        "trap": "เลือกสิ่งที่เกิดตอนแรก at first ทั้งที่เรื่องเปลี่ยนไปแล้วตอนท้าย",
+        "why": [
+          "เก็บโทรศัพท์ลงตะกร้า แล้วลูก ๆ เล่าเรื่องโรงเรียนให้ฟัง นี่คือสิ่งที่เรื่องเล่าตั้งแต่ต้นจนจบ",
+          "โรงเรียนเป็นเรื่องที่ลูกเล่า ส่วนโทรศัพท์ในเรื่องนี้พูดถึงตอนกินข้าว",
+          "สวนทางกับเรื่อง ผู้เขียนเล่าว่ากินข้าวนานขึ้นเพราะได้คุยกัน",
+          "ที่ไม่ชอบคือตอนแรก at first ส่วนตอนนี้ลูกมาเล่าเรื่องให้ฟังแล้ว"
+        ]
+      },
+      {
+        "id": "emi-019",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-19",
+        "stem": "What is the best title for this text?",
+        "choices": [
+          "Choosing Books for a New Home",
+          "A Friend Who Always Helps",
+          "All About Houses",
+          "Packing for a Move"
+        ],
+        "answer": 3,
+        "steps": [
+          "ทุกประโยคบอกวิธีทำ ใส่ของหนักไว้ล่าง เขียนชื่อห้องบนกล่อง แยกของที่ต้องใช้ \"on the first night\" (คืนแรก)",
+          "กล่อง ชื่อห้อง และคืนแรก บอกว่ากำลังย้ายบ้าน",
+          "ชื่อที่คลุมทุกข้อคือ Packing for a Move แปลว่าเก็บของเพื่อย้ายบ้าน"
+        ],
+        "trap": "หาคำว่า move ในเรื่องไม่เจอ แล้วไม่กล้าเลือก",
+        "why": [
+          "หนังสือเป็นแค่ของหนักอย่างหนึ่งที่ต้องใส่กล่อง",
+          "เพื่อนอยู่ในประโยคสุดท้าย เป็นคำแนะนำข้อเดียว",
+          "กว้างเกินไป เรื่องนี้พูดถึงการเก็บของลงกล่องเท่านั้น",
+          "ใส่ของลงกล่อง เขียนชื่อห้อง แยกของใช้คืนแรก ทั้งหมดคือการเก็บของย้ายบ้าน"
+        ]
+      },
+      {
+        "id": "emi-020",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-text-20",
+        "stem": "What is the main idea of this text?",
+        "choices": [
+          "Customers who complain never come back.",
+          "A complaint is better than silence.",
+          "We should explain why we are right.",
+          "Most customers are afraid to complain."
+        ],
+        "answer": 1,
+        "steps": [
+          "Yet ในที่นี้แปลว่า แต่ ใจความจึงอยู่หลังคำนี้",
+          "หลัง Yet บอกว่าลูกค้าที่บ่นยังคุยกับเรา และให้เวลาเราแก้ไข แล้วเทียบกับลูกค้าที่ไม่พูดอะไรและไม่กลับมาอีก",
+          "สรุปว่า ได้ยินคำบ่นยังดีกว่าลูกค้าเงียบหาย silence แปลว่าความเงียบ"
+        ],
+        "trap": "สลับลูกค้าสองกลุ่ม คนบ่นกับคนที่หายไป",
+        "why": [
+          "คนที่ไม่กลับมาคือคนที่ say nothing (ไม่พูดอะไร) ไม่ใช่คนที่บ่น",
+          "คนที่บ่นยังคุยกับเราและให้โอกาสแก้ไข ส่วนคนที่เงียบหายไปเลย คือคนที่น่าห่วงกว่า",
+          "เป็นสิ่งที่เรามักอยากทำ แต่หลัง Yet ผู้เขียนชวนให้คิดอีกแบบ",
+          "เรื่องไม่ได้บอกว่าลูกค้ากลัวหรือไม่กลัว"
+        ]
+      }
+    ]
+  }
+}

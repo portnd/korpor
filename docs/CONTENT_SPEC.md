@@ -6,6 +6,7 @@ Authored content lives in JSON and is validated by `src/content/schema.ts` (read
 ## Files
 - Questions: `src/content/bank/<file>.json` = `{ "stimuli": [...], "items": [...] }`
 - Lessons: `src/content/lessons/<skill>.json` = one lesson object
+- Units: `src/content/units/<id>.json` = one unit object, see below
 
 ## Questions
 - Original work only. Never copy a past paper, a tutor's question, or a published passage. Write every passage yourself.
@@ -17,6 +18,28 @@ Authored content lives in JSON and is validated by `src/content/schema.ts` (read
 - `steps`: the reasoning a good tutor would say out loud, 2-4 short steps, including why the tempting wrong choice fails. In Thai, for English questions too (quote the English words).
 - `trap`: the mistake in one sentence, when there is one.
 - `id`: `<prefix>-<three digits>`, unique.
+
+## Lessons
+- Every section has 2 to 4 `examples` under the same rules as in units (below), and the schema refuses a section without them.
+- A term is explained where it first appears.
+- Examples go through a blind second solve before they ship: a second solver answers from `show` alone, then checks every line of `notes`. Arithmetic and logic are also proved by script, and law rests on verified entries in `docs/research/law-facts.json`.
+
+## Units
+A unit teaches one exam method in one sitting: 12 to 15 steps, 15 minutes at most. A unit that needs more is split, not squeezed. What each topic must teach: `docs/CURRICULUM.md`. Plan and reasons: `docs/LESSON_PLAN.md`.
+
+- `steps` in this order: `try` (not scored), `rule`, `example`, two `finish` (the first leaves only the last step to the learner), three or more `do`. A unit may add a `rule` where the next task needs it.
+- **Every `rule` shows 2 to 4 `examples`; text alone is refused by the schema.** Each has `show` (a real sentence, condition or case, never a description of one), `notes` (how to think, step by step) and `answer`. Include one that looks similar but comes out differently. Explain a new word by showing it in use, with an everyday case first when the topic is abstract. Keep paragraphs to what the examples cannot show. Write out every move: "put `key` where `it` was: She found the key", never "try substituting it". Give the Thai meaning of English that carries the point, and say what a grammar term means the first time.
+- One idea per screen. A table only where it carries meaning. Teach everything the test asks: check each test question against the rules before saving.
+- Four task types: `choose`, `number`, `sort`, `order`. Every option and every sorted item has its own `why`.
+- `again` is a different full example for learners who miss the test.
+- `gate` is the test. Either `levels` of the topic's generator, with the `template` that always asks what this unit adds, or at least 20 written items (four rounds of five) that appear nowhere else. A passage shared by several questions is served whole, so a unit that teaches one kind of question gives each question its own short passage.
+- Keys fall evenly over the four positions, in an order of the unit's own.
+- Test items follow every rule for questions, and `why` gives one reason per choice, in the order of the choices: what makes this choice wrong, not only what the right answer is.
+- The key must not be the odd one out, such as the only singular verb among three plural ones. Try to answer from the choices alone; if that works, rewrite them.
+- An inference key must be forced by the text, not only likely. A choice that could be defended is rewritten, even when the key is better.
+- A title says what the unit adds in words the exam uses. `>`, `≥` and the like may stand in it.
+- Guided tasks and test items both go through the blind second solve: `npx tsx scripts/blind-check.ts export <out> units/<id>.json`. A question changed afterwards is solved again by someone who has not seen its key.
+- A topic is listed in `src/content/complete.ts` only when every question pattern, generator template and level of it is taught by a unit; the content check enforces this, and until then the screens say more units are coming.
 
 ## Thai wording
 Short, plain sentences a person would say. No stacked clauses, no translated-sounding phrases. Exam stems use the neutral tone of a real government paper. Explanations speak to the learner directly and never scold.

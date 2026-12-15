@@ -1,0 +1,1163 @@
+{
+  "id": "en-true",
+  "skill": "en-reading",
+  "order": 306,
+  "title": "TRUE, NOT true, NOT mentioned: แยกข้อจริง ข้อเท็จ กับข้อที่เรื่องไม่ได้พูด",
+  "minutes": 13,
+  "goal": "แยกได้ว่าตัวเลือกไหนตรงกับเรื่อง ตัวไหนขัดกับเรื่อง และตัวไหนเรื่องไม่ได้พูดถึง",
+  "patterns": [
+    "en-reading.not-true"
+  ],
+  "stimuli": [
+    {
+      "id": "etr-lesson-cooking",
+      "title": "E-mail: Cooking class",
+      "text": "Dear members,\n\nOur cooking class begins on 5 June. There are six lessons, one every Thursday from 5.30 to 7.30 p.m.\n\nWe will provide the food and the pots. Please bring an apron, and a box to take your food home. You can join even if you have never cooked before.\n\nCommunity Centre"
+    },
+    {
+      "id": "etr-lesson-bicycles",
+      "title": "Notice: Office bicycles",
+      "text": "The office has four bicycles that staff can use for short trips. Ask the guard for a key and write your name in his book.\n\nThe bicycles are free, but you must bring them back on the same day. If a bicycle is damaged, tell the guard at once. There are helmets in the cupboard behind his desk."
+    },
+    {
+      "id": "etr-lesson-market",
+      "title": "Article: The night market",
+      "text": "The night market on Canal Road opened in March. It runs every Friday and Saturday, from 5 to 10 p.m.\n\nMost of the sellers live near the road, and many of them sell food that they cook at home. Cars are not allowed on the road during market hours. On rainy evenings, the market moves into the school hall."
+    },
+    {
+      "id": "etr-lesson-tour",
+      "title": "Advertisement: Three old towns",
+      "text": "SEE THREE OLD TOWNS IN ONE DAY\n\nOur bus leaves the clock tower at 7 a.m. and returns at about 6 p.m. The price is 650 baht for adults and 400 baht for children, and it includes lunch. Your guide speaks Thai and English.\n\nPlease book at least two days before you travel."
+    },
+    {
+      "id": "etr-lesson-desk",
+      "title": "Notice: The help desk",
+      "text": "The computer help desk has moved to Room 110. It is open from Monday to Friday, 8.30 a.m. to 4 p.m.\n\nIf your computer stops working, call us first, because we can solve many problems by phone. Bring the computer to Room 110 only if we ask you to. We do not repair telephones."
+    },
+    {
+      "id": "etr-lesson-school",
+      "title": "Article: A school garden",
+      "text": "Two years ago, the children at a small school began to grow vegetables behind their classroom. At first, almost everything died, because nobody watered the garden during the holidays. Now the parents take turns to do it.\n\nThe school kitchen uses most of the vegetables. The rest are sold to parents on Friday, and the money pays for new seeds."
+    },
+    {
+      "id": "etr-lesson-lockers",
+      "title": "Memo: Staff lockers",
+      "text": "To: All staff\nFrom: Building Services\nSubject: Lockers\n\nEach member of staff may have one locker on the first floor. Bring your own lock. Do not leave food in your locker at night.\n\nAll lockers must be empty by 30 December, because they will be painted. The only exceptions are the six lockers beside the stairs, which are new."
+    },
+    {
+      "id": "etr-lesson-clock",
+      "title": "Article: The clock repairer",
+      "text": "Uncle Chuen has repaired clocks in the same small shop for 40 years. He works alone, and he closes only on Sundays. Old wall clocks are his favourites, although most customers bring him watches.\n\nHe keeps every clock for a week after he repairs it. \"I want to be sure that it will not stop again,\" he says."
+    }
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "passage": "etr-lesson-cooking",
+      "task": {
+        "type": "choose",
+        "prompt": "According to the e-mail, which statement is TRUE?\n(ตามอีเมลนี้ ข้อไหนเป็นจริง)",
+        "options": [
+          {
+            "text": "Students must buy the food for the class.",
+            "why": "ศูนย์เตรียมให้ \"We will provide the food and the pots\" ข้อนี้ขัดกับเรื่อง"
+          },
+          {
+            "text": "The class is popular with young people.",
+            "why": "อาจจะจริงก็ได้ แต่อีเมลไม่ได้พูดว่าใครชอบมาเรียน ถ้าไม่มีประโยคให้ชี้ ก็ยังเลือกไม่ได้"
+          },
+          {
+            "text": "People who cannot cook may join the class.",
+            "why": "ตรงกับ \"You can join even if you have never cooked before\" แปลว่าไม่เคยทำอาหารเลยก็มาเรียนได้"
+          },
+          {
+            "text": "There is a cooking lesson every day.",
+            "why": "เรียนทุกวันพฤหัสบดี สัปดาห์ละครั้ง \"one every Thursday\""
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ตัวเลือกมีสามกอง: จริง เท็จ และไม่ได้พูด",
+      "paragraphs": [
+        "สมมติป้ายหน้าร้านเขียนว่า เปิดแปดโมงทุกวัน ถ้าเพื่อนบอกว่าร้านเปิดเที่ยง เรารู้ว่าผิด แต่ถ้าเพื่อนบอกว่าร้านนี้อร่อย ป้ายตอบไม่ได้ว่าจริงหรือไม่ สองอย่างนี้ไม่เหมือนกัน",
+        "ให้เขียนเครื่องหมายกำกับทุกตัวเลือก T คือ true (จริง มีประโยคยืนยัน) F คือ false (เท็จ มีประโยคที่ขัดกัน) และ ? คือไม่ได้พูดถึง"
+      ],
+      "examples": [
+        {
+          "show": "ในเรื่อง: The shop opens at 8 a.m. every day.\n(ร้านเปิดแปดโมงเช้าทุกวัน)\nตัวเลือก: The shop is open on Sunday. (ร้านเปิดวันอาทิตย์)",
+          "notes": [
+            "every day แปลว่าทุกวัน วันอาทิตย์ก็รวมอยู่ในนั้น",
+            "มีประโยคยืนยัน ถึงจะไม่มีคำว่า Sunday ในเรื่อง"
+          ],
+          "answer": "T จริง"
+        },
+        {
+          "show": "ในเรื่อง: The shop opens at 8 a.m. every day.\n(ร้านเปิดแปดโมงเช้าทุกวัน)\nตัวเลือก: The shop opens at noon. (ร้านเปิดเที่ยง)",
+          "notes": [
+            "ในเรื่องเปิดแปดโมง ตัวเลือกบอกว่าเที่ยง",
+            "ชี้ได้ว่าขัดกับคำไหน คือ 8 a.m."
+          ],
+          "answer": "F เท็จ"
+        },
+        {
+          "show": "ในเรื่อง: The shop opens at 8 a.m. every day.\n(ร้านเปิดแปดโมงเช้าทุกวัน)\nตัวเลือก: The shop is busy in the morning. (ตอนเช้าร้านคนแน่น)",
+          "notes": [
+            "เรารู้แค่เวลาเปิด ไม่รู้ว่าคนมากหรือน้อย",
+            "หาประโยคที่ยืนยันก็ไม่เจอ หาประโยคที่ขัดก็ไม่เจอ",
+            "ร้านเปิดเช้าอาจจะคนแน่นจริงก็ได้ แต่นั่นเราเดาเอง"
+          ],
+          "answer": "? เรื่องไม่ได้พูดถึง"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "passage": "etr-lesson-cooking",
+      "task": {
+        "type": "sort",
+        "prompt": "อ่านอีเมลเดิมอีกครั้ง แล้วแยกประโยคเป็นสามกอง",
+        "groups": [
+          "T ตรงกับเรื่อง",
+          "F ขัดกับเรื่อง",
+          "? ไม่ได้พูดถึง"
+        ],
+        "items": [
+          {
+            "text": "The class has six lessons.",
+            "group": 0,
+            "why": "มีประโยคยืนยันตรง ๆ \"There are six lessons\""
+          },
+          {
+            "text": "The lessons are in the morning.",
+            "group": 1,
+            "why": "เรียน 5.30 ถึง 7.30 p.m. คำว่า p.m. คือหลังเที่ยง จึงเป็นช่วงเย็น"
+          },
+          {
+            "text": "The teacher is a famous cook.",
+            "group": 2,
+            "why": "อีเมลไม่ได้พูดถึงครูเลย จะบอกว่าจริงหรือเท็จก็ไม่ได้"
+          },
+          {
+            "text": "Students can take their food home.",
+            "group": 0,
+            "why": "\"a box to take your food home\" ให้เอากล่องมาใส่อาหารกลับบ้าน"
+          },
+          {
+            "text": "The class costs 500 baht.",
+            "group": 2,
+            "why": "หาราคาไม่เจอ ตัวเลขที่มีคือวัน เวลา และจำนวนครั้ง"
+          },
+          {
+            "text": "Students should bring their own pots.",
+            "group": 1,
+            "why": "หม้อทางศูนย์มีให้ \"We will provide the food and the pots\""
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "อ่านโจทย์ก่อน ว่าให้หากองไหน",
+      "paragraphs": [
+        "เรื่องเดียวกัน ถ้าโจทย์เปลี่ยน คำตอบก็เปลี่ยน ให้วงคำว่า TRUE หรือ NOT ในโจทย์ไว้ก่อนเสมอ"
+      ],
+      "table": {
+        "head": [
+          "โจทย์",
+          "แปลว่า",
+          "เลือกข้อที่ได้"
+        ],
+        "rows": [
+          [
+            "Which statement is TRUE?",
+            "ข้อไหนจริง",
+            "T"
+          ],
+          [
+            "Which statement is NOT true?",
+            "ข้อไหนไม่จริง",
+            "F คือข้อที่ขัดกับเรื่อง"
+          ],
+          [
+            "Which is NOT mentioned? / NOT given?",
+            "ข้อไหนไม่ได้พูดถึง / ไม่ได้ให้ไว้",
+            "?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ในเรื่อง: The café is open from Monday to Friday. Tea costs 25 baht.\n(ร้านกาแฟเปิดจันทร์ถึงศุกร์ ชาราคา 25 บาท)\nโจทย์: Which statement is TRUE?\n(1) The café is open on Saturday. (เปิดวันเสาร์)\n(2) Tea is 25 baht. (ชา 25 บาท)\n(3) Many students come here. (นักเรียนมาเยอะ)",
+          "notes": [
+            "(1) ขัดกับ Monday to Friday ได้ F",
+            "(2) ตรงกับเรื่อง ได้ T",
+            "(3) เรื่องไม่ได้พูดถึงลูกค้าเลย ได้ ?",
+            "โจทย์หา TRUE จึงเลือกข้อที่ได้ T"
+          ],
+          "answer": "ข้อ (2)"
+        },
+        {
+          "show": "ในเรื่อง: The café is open from Monday to Friday. Tea costs 25 baht.\n(ร้านกาแฟเปิดจันทร์ถึงศุกร์ ชาราคา 25 บาท)\nโจทย์: Which statement is NOT true?\n(1) The café is open on Saturday. (เปิดวันเสาร์)\n(2) Tea is 25 baht. (ชา 25 บาท)\n(3) Many students come here. (นักเรียนมาเยอะ)",
+          "notes": [
+            "ตัวเลือกเดิมทุกคำ จึงยังได้ F, T และ ? ตามลำดับ",
+            "โจทย์มี NOT true ต้องเลือกข้อที่ขัดกับเรื่อง",
+            "(1) ชี้คำที่ขัดกันได้ คือ Monday to Friday",
+            "(3) ไม่มีคำไหนขัดกัน นักเรียนอาจมาเยอะจริงก็ได้ จึงยังบอกไม่ได้ว่าไม่จริง"
+          ],
+          "answer": "ข้อ (1) ไม่ใช่ข้อ (3)"
+        },
+        {
+          "show": "ในเรื่อง: The café is open from Monday to Friday. Tea costs 25 baht.\n(ร้านกาแฟเปิดจันทร์ถึงศุกร์ ชาราคา 25 บาท)\nโจทย์: What is NOT mentioned?\n(1) the opening days (วันที่เปิด)\n(2) the price of tea (ราคาชา)\n(3) the number of customers (จำนวนลูกค้า)",
+          "notes": [
+            "(1) มี Monday to Friday บอกวันเปิดไว้แล้ว",
+            "(2) มี 25 baht บอกราคาไว้แล้ว",
+            "(3) หาทั้งเรื่องก็ไม่เจอว่าลูกค้ามากหรือน้อย"
+          ],
+          "answer": "ข้อ (3) เรื่องที่ไม่ได้พูดถึงเป็นคำตอบของโจทย์ NOT mentioned"
+        }
+      ],
+      "list": [
+        "เจอข้อที่ได้ ? ให้อ่านหาอีกรอบ เพราะเรื่องอาจพูดไว้ด้วยคำอื่น",
+        "โจทย์ NOT true ให้ตรวจครบทุกข้อก่อน แล้วเลือกข้อที่ชี้คำที่ขัดกันได้"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ข้อจริงมักเปลี่ยนคำ อย่าเพิ่งตัดเพราะคำไม่เหมือน",
+      "paragraphs": [
+        "ให้แปลความหมายทั้งสองประโยค แล้วถามว่าเหตุการณ์เดียวกันไหม อย่าเทียบแค่ตัวสะกด"
+      ],
+      "examples": [
+        {
+          "show": "ในเรื่อง: The bus costs less than the train.\n(รถเมล์ราคาถูกกว่ารถไฟ)\nตัวเลือก: The train is more expensive than the bus.\n(รถไฟแพงกว่ารถเมล์)",
+          "notes": [
+            "ตัวเลือกสลับเอารถไฟขึ้นก่อน และใช้ expensive (แพง) แทน costs less (ราคาถูกกว่า)",
+            "รถเมล์ถูกกว่ารถไฟ ก็คือรถไฟแพงกว่ารถเมล์"
+          ],
+          "answer": "T จริง พูดกลับข้างแต่เรื่องเดียวกัน"
+        },
+        {
+          "show": "ในเรื่อง: You may bring up to three friends.\n(พาเพื่อนมาได้ไม่เกินสามคน)\nตัวเลือก: You may not bring four friends.\n(พาเพื่อนมาสี่คนไม่ได้)",
+          "notes": [
+            "up to three แปลว่าไม่เกินสาม คือหนึ่ง สอง หรือสาม",
+            "สี่เกินสาม จึงพามาไม่ได้จริง"
+          ],
+          "answer": "T จริง ถึงตัวเลขจะไม่เหมือนกัน"
+        },
+        {
+          "show": "ในเรื่อง: The café does not open until ten.\n(ร้านกาแฟยังไม่เปิดจนกว่าจะสิบโมง)\nตัวเลือก: The café does not open at ten.\n(ร้านกาแฟไม่ได้เปิดตอนสิบโมง)",
+          "notes": [
+            "คำเหมือนกันเกือบทั้งประโยค ต่างแค่ until กับ at",
+            "not open until ten แปลว่าก่อนสิบโมงปิด พอสิบโมงจึงเปิด",
+            "ตัวเลือกบอกว่าสิบโมงไม่เปิด จึงขัดกัน"
+          ],
+          "answer": "F เท็จ คำเหมือนเกือบหมดก็ผิดได้"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำเล็กคำเดียว ทำให้ทั้งประโยคผิดได้",
+      "paragraphs": [
+        "เจอคำในตารางนี้ในตัวเลือก ให้วงไว้ แล้วกลับไปหาข้อยกเว้นในเรื่อง ข้อยกเว้นมักอยู่หลัง but (แต่) except (ยกเว้น) หรือ unless (เว้นแต่)"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ถามตัวเองว่า"
+        ],
+        "rows": [
+          [
+            "all, every",
+            "ทั้งหมด, ทุก",
+            "มีใครหรืออะไรที่ไม่รวมไหม"
+          ],
+          [
+            "always, only",
+            "เสมอ, เท่านั้น",
+            "มีบางครั้งหรือบางอย่างที่ไม่ใช่ไหม"
+          ],
+          [
+            "must กับ may, can",
+            "ต้อง กับ ทำได้",
+            "เรื่องบังคับ หรือแค่อนุญาต"
+          ],
+          [
+            "before กับ after, now",
+            "ก่อน กับ หลัง, ตอนนี้",
+            "เรื่องเกิดช่วงไหนกันแน่"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ในเรื่อง: All staff wear a blue shirt, except the guards.\n(เจ้าหน้าที่ทุกคนใส่เสื้อสีฟ้า ยกเว้นยาม)\nตัวเลือก: Every member of staff wears a blue shirt.\n(เจ้าหน้าที่ทุกคนใส่เสื้อสีฟ้า)",
+          "notes": [
+            "วงคำว่า Every แล้วหาข้อยกเว้น",
+            "เจอ except the guards (ยกเว้นยาม) ยามไม่ได้ใส่สีฟ้า"
+          ],
+          "answer": "F เท็จ ผิดที่ Every"
+        },
+        {
+          "show": "ในเรื่อง: You may pay by card.\n(จ่ายด้วยบัตรก็ได้)\nตัวเลือก: You must pay by card.\n(ต้องจ่ายด้วยบัตร)",
+          "notes": [
+            "may แปลว่าทำได้ จะจ่ายวิธีอื่นก็ยังได้",
+            "must แปลว่าต้อง ห้ามใช้วิธีอื่น"
+          ],
+          "answer": "F เท็จ ผิดที่ must"
+        },
+        {
+          "show": "ในเรื่อง: We are closed on Sunday. We are open on all other days.\n(เราปิดวันอาทิตย์ วันอื่นเปิดทุกวัน)\nตัวเลือก: The shop closes only on Sunday.\n(ร้านปิดแค่วันอาทิตย์)",
+          "notes": [
+            "วงคำว่า only แล้วหาวันอื่นที่ปิด",
+            "ประโยคที่สองบอกว่าวันอื่นเปิดหมด จึงไม่มีข้อยกเว้น"
+          ],
+          "answer": "T จริง มี only ไม่ได้แปลว่าผิดเสมอ ต้องกลับไปเช็กก่อน"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "NOT mentioned: ติ๊กข้อที่เจอ ข้อที่ไม่มีติ๊กคือคำตอบ",
+      "paragraphs": [
+        "mention แปลว่าพูดถึง โจทย์แบบนี้ไม่ได้ถามว่าจริงหรือเท็จ ถามแค่ว่าเรื่องพูดถึงไหม ให้ถือว่าคุณรู้เท่าที่เรื่องเขียนไว้ ความรู้จากข้างนอกยังไม่ใช้"
+      ],
+      "examples": [
+        {
+          "show": "ในเรื่อง: Our umbrella is light and strong. It costs 200 baht.\n(ร่มของเราเบาและแข็งแรง ราคา 200 บาท)\nโจทย์: What is NOT mentioned?\n(1) the price (ราคา) (2) the weight (น้ำหนัก) (3) the size (ขนาด)",
+          "notes": [
+            "(1) เจอ 200 baht ติ๊ก",
+            "(2) ไม่มีคำว่า weight แต่มี light (เบา) ซึ่งบอกเรื่องน้ำหนัก ติ๊ก",
+            "(3) ไม่มีคำไหนบอกว่าใหญ่หรือเล็ก ไม่มีติ๊ก"
+          ],
+          "answer": "ข้อ (3) the size"
+        },
+        {
+          "show": "ในเรื่อง: I ride a bicycle to work. It is quick, and I do not need to find a parking space.\n(ฉันปั่นจักรยานไปทำงาน เร็วดี และไม่ต้องหาที่จอดรถ)\nโจทย์: Which reason is NOT mentioned?\n(1) It saves time. (ประหยัดเวลา)\n(2) It is good exercise. (ได้ออกกำลัง)",
+          "notes": [
+            "(1) quick แปลว่าเร็ว ก็คือประหยัดเวลา ติ๊ก",
+            "(2) เรารู้อยู่แล้วว่าปั่นจักรยานได้ออกกำลัง แต่คนเขียนไม่ได้พูด จึงไม่มีติ๊ก"
+          ],
+          "answer": "ข้อ (2) จริงในชีวิต แต่ไม่ได้อยู่ในเรื่อง"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ทำทั้งข้อ: เขียน T, F, ? ให้ครบก่อนเลือก",
+      "passage": "etr-lesson-bicycles",
+      "question": "According to the notice, which statement is NOT true?\n(1) Staff do not have to pay for the bicycles.\n(2) Staff may keep a bicycle until the next day.\n(3) Staff can get a key from the guard.\n(4) Staff should report any damage.",
+      "steps": [
+        "วงคำว่า NOT ในโจทย์ก่อน แปลว่าหาข้อที่ได้ F",
+        "ข้อ (1) ไม่ต้องจ่ายเงิน ตรงกับ \"The bicycles are free\" ได้ T",
+        "ข้อ (2) เก็บไว้ถึงวันรุ่งขึ้นได้ ขัดกับ \"you must bring them back on the same day\" ที่ให้คืนภายในวันเดียวกัน ได้ F",
+        "ข้อ (3) รับกุญแจจากยามได้ ตรงกับ \"Ask the guard for a key\" ได้ T",
+        "ข้อ (4) report แปลว่าแจ้ง ตรงกับ \"tell the guard at once\" ที่ให้บอกยามทันที ได้ T",
+        "ได้ T สามข้อ F หนึ่งข้อ โจทย์หา NOT true จึงเลือกข้อที่ได้ F"
+      ],
+      "answer": "ข้อ (2) Staff may keep a bicycle until the next day."
+    },
+    {
+      "kind": "finish",
+      "heading": "ตรวจให้แล้วสองข้อ คุณตรวจสองข้อที่เหลือ",
+      "passage": "etr-lesson-market",
+      "question": "According to the article, which statement is TRUE?\n(1) The market is open every evening.\n(2) Most sellers come from other towns.\n(3) The food is cheaper than in a shop.\n(4) The market can open when it rains.",
+      "given": [
+        "โจทย์หา TRUE จึงหาข้อที่ได้ T",
+        "ข้อ (1) ขัดกับ \"every Friday and Saturday\" เปิดแค่สองวัน ได้ F",
+        "ข้อ (2) ขัดกับ \"Most of the sellers live near the road\" คนขายส่วนใหญ่อยู่แถวนั้น ได้ F"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เหลือข้อ (3) กับ (4) ข้อไหนได้ T",
+        "options": [
+          {
+            "text": "(3) The food is cheaper than in a shop.",
+            "why": "เรื่องบอกว่าทำอาหารมาจากบ้าน เราเลยนึกว่าน่าจะถูก แต่ไม่มีคำไหนพูดถึงราคา ข้อนี้ได้ ?"
+          },
+          {
+            "text": "(4) The market can open when it rains.",
+            "why": "วันฝนตกตลาดย้ายเข้าหอประชุมโรงเรียน \"the market moves into the school hall\" ก็คือยังเปิดได้ ข้อนี้ได้ T"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้ให้แค่ขั้นแรก",
+      "passage": "etr-lesson-tour",
+      "question": "Which information about the tour is NOT mentioned?",
+      "given": [
+        "โจทย์ถามว่าอะไรไม่ได้พูดถึง ให้ติ๊กข้อที่เจอในโฆษณา ข้อที่ไม่มีติ๊กคือคำตอบ"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ข้อไหนไม่มีในโฆษณา",
+        "options": [
+          {
+            "text": "Where the bus starts",
+            "why": "มีบอกไว้ รถออกจากหอนาฬิกา \"leaves the clock tower\""
+          },
+          {
+            "text": "What the price includes",
+            "why": "เจอในประโยคเดียวกับราคา \"it includes lunch\" รวมมื้อเที่ยง"
+          },
+          {
+            "text": "Which languages the guide speaks",
+            "why": "guide คือมัคคุเทศก์ คนนำเที่ยว โฆษณาบอกว่าพูดไทยกับอังกฤษได้"
+          },
+          {
+            "text": "What the three towns are called",
+            "why": "โฆษณาพูดว่าสามเมืองเก่า แต่ไม่ได้บอกชื่อเมืองสักเมือง"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "etr-lesson-desk",
+      "task": {
+        "type": "choose",
+        "prompt": "According to the notice, which statement is NOT true?\n(ข้อไหนขัดกับประกาศ)",
+        "options": [
+          {
+            "text": "The help desk is busy on Mondays.",
+            "why": "ประกาศไม่ได้บอกว่าวันไหนคนเยอะ ข้อนี้ได้ ? เพราะไม่มีคำที่ขัดกัน โจทย์ให้หาข้อที่ขัด จึงต้องตรวจข้ออื่นต่อ"
+          },
+          {
+            "text": "Staff should take a broken computer there first.",
+            "why": "\"call us first\" ให้โทรก่อน และเอาเครื่องไปเมื่อเขาขอเท่านั้น ข้อนี้ขัดกับเรื่อง ได้ F"
+          },
+          {
+            "text": "The help desk is closed on Saturdays.",
+            "why": "เปิด Monday to Friday วันเสาร์จึงปิด ข้อนี้ได้ T"
+          },
+          {
+            "text": "Some problems can be solved by phone.",
+            "why": "ตรงกับ \"we can solve many problems by phone\" ข้อนี้ได้ T"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "etr-lesson-school",
+      "task": {
+        "type": "choose",
+        "prompt": "Which statement is TRUE, according to the article?",
+        "options": [
+          {
+            "text": "The garden did well from the beginning.",
+            "why": "ตอนแรกผักตายเกือบหมด \"At first, almost everything died\""
+          },
+          {
+            "text": "The children water the garden in the holidays.",
+            "why": "ช่วงปิดเทอมพ่อแม่ผลัดกันรดน้ำ \"the parents take turns to do it\""
+          },
+          {
+            "text": "The school pays for seeds with money from its garden.",
+            "why": "ผักที่เหลือขายให้ผู้ปกครอง \"the money pays for new seeds\" เงินนั้นเอาไปซื้อเมล็ด"
+          },
+          {
+            "text": "All the vegetables are used in the school kitchen.",
+            "why": "ในเรื่องใช้คำว่า most (ส่วนใหญ่) ที่เหลือเอาไปขาย จึงใช้ All ไม่ได้"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "etr-lesson-lockers",
+      "task": {
+        "type": "choose",
+        "prompt": "According to the memo, which statement is NOT true?",
+        "options": [
+          {
+            "text": "Every locker must be empty by 30 December.",
+            "why": "มีข้อยกเว้น คือหกตู้ข้างบันได \"The only exceptions are the six lockers beside the stairs\" คำว่า Every จึงผิด"
+          },
+          {
+            "text": "The lockers beside the stairs are new.",
+            "why": "ข้อนี้จริง ท้าย memo บอกว่า \"which are new\""
+          },
+          {
+            "text": "Staff have to bring a lock for their lockers.",
+            "why": "ตรงกับ \"Bring your own lock\" ให้เอาแม่กุญแจมาเอง"
+          },
+          {
+            "text": "Staff may not use two lockers.",
+            "why": "\"may have one locker\" ได้คนละหนึ่งตู้ สองตู้จึงไม่ได้ ข้อนี้จริง"
+          }
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองชี้นิ้วที่ประโยคก่อน แล้วค่อยเขียน T, F, ?",
+    "passage": "etr-lesson-clock",
+    "question": "Which statement about Uncle Chuen is TRUE?\n(1) He learned his work from his father.\n(2) Most of his customers bring him wall clocks.\n(3) He gives a clock back on the day he repairs it.\n(4) He works six days a week.",
+    "steps": [
+      "ข้อ (1) เรียนงานมาจากพ่อ ลองวางนิ้วบนประโยคที่พูดถึงพ่อ ไม่มีที่ให้วาง ได้ ?",
+      "ข้อ (2) วางนิ้วที่ \"most customers bring him watches\" ลูกค้าส่วนใหญ่เอานาฬิกาข้อมือมา นาฬิกาแขวนคือแบบที่ลุงชอบ ได้ F",
+      "ข้อ (3) วางนิ้วที่ \"He keeps every clock for a week after he repairs it\" ซ่อมเสร็จแล้วยังเก็บไว้อีกหนึ่งสัปดาห์ ได้ F",
+      "ข้อ (4) วางนิ้วที่ \"he closes only on Sundays\" ปิดแค่วันอาทิตย์ หนึ่งสัปดาห์มีเจ็ดวัน จึงทำงานหกวัน ได้ T",
+      "โจทย์หา TRUE จึงเลือกข้อที่ได้ T ทั้งที่ในเรื่องไม่มีคำว่า six เลย"
+    ],
+    "answer": "ข้อ (4) He works six days a week. (ทำงานสัปดาห์ละหกวัน)"
+  },
+  "gate": {
+    "stimuli": [
+      {
+        "id": "etr-text-01",
+        "title": "Notice: The town museum",
+        "text": "The town museum is open from Tuesday to Sunday, 9 a.m. to 4 p.m. Adults pay 50 baht, and children under 12 enter free. You may take photographs, but you must not use a flash. Please leave your bags in the lockers near the entrance. There is no charge for the lockers."
+      },
+      {
+        "id": "etr-text-02",
+        "title": "E-mail: The new coffee machine",
+        "text": "Dear all,\n\nThe new coffee machine is on the second floor, next to the lift. Coffee is free for all staff, but please bring your own cup. The machine makes hot drinks only. At the end of the day, the last person to leave should turn it off and empty the tray.\n\nOffice Services"
+      },
+      {
+        "id": "etr-text-03",
+        "title": "Advertisement: A desk fan",
+        "text": "THE BREEZE DESK FAN\n\nThis little fan fits on any desk. It has three speeds, and it makes almost no noise, so it will not disturb the people around you. It weighs less than one kilogram. Choose from white, green or black.\n\nOnly 390 baht at our shop on the ground floor."
+      },
+      {
+        "id": "etr-text-04",
+        "title": "E-mail: Your new glasses",
+        "text": "Dear Khun Arun,\n\nYour new glasses are ready. You can collect them from our shop on any day before 7 p.m. Please bring the blue receipt that we gave you. If you cannot come yourself, a friend may collect them for you, but he or she must also bring the receipt. We will keep the glasses for 30 days."
+      },
+      {
+        "id": "etr-text-05",
+        "title": "Article: Bamboo",
+        "text": "Bamboo grows very quickly. Some kinds can be cut after three to five years, while many trees need much longer. People make baskets, furniture and even houses from it. It is light, so it is easy to carry. However, insects may damage bamboo if it is not treated before it is used."
+      },
+      {
+        "id": "etr-text-06",
+        "title": "Memo: Fire drill",
+        "text": "To: All staff\nSubject: Fire drill\n\nWe will practise leaving the building on Thursday morning. We are not going to tell you the exact time. When you hear the bell, leave your things on your desk, walk down the stairs and wait in front of the main gate. Do not use the lifts. The practice should take about 20 minutes."
+      },
+      {
+        "id": "etr-text-07",
+        "title": "Article: The morning walking group",
+        "text": "Many older people in our town have joined the morning walking group. They say that they feel safer on the road when they are together, and they enjoy talking on the way. Some of them walk more often than before, because friends are waiting for them. The group is free, and new members can join on any day."
+      },
+      {
+        "id": "etr-text-08",
+        "title": "Notice: Train tickets by phone",
+        "text": "You can now buy your train ticket on your phone. Choose your train and your seat, and then pay. Show the ticket on your screen to the officer on the train. There is no need to print it. You can change a ticket up to two hours before the train leaves, but you cannot get your money back. The ticket office at the station is still open."
+      },
+      {
+        "id": "etr-text-09",
+        "title": "Article: A second-hand bookshop",
+        "text": "Somchai opened his second-hand bookshop five years ago with 300 of his own books. Today the shop has more than 4,000. Customers can sell him their old books, or exchange two of them for one from his shelves. Children's books sell fastest, so he always needs more of them. He does not take school textbooks, because new ones come out so often."
+      },
+      {
+        "id": "etr-text-10",
+        "title": "Notice: Garden plots",
+        "text": "GARDEN PLOTS\n\nThere are 20 small garden plots behind the community centre for people who live in this area. A plot costs 200 baht a year, and the price includes water. Please bring your own tools. You may eat or give away anything that you grow, but you may not sell it. All the plots are taken until the end of May."
+      },
+      {
+        "id": "etr-text-11",
+        "title": "Article: One printer on each floor",
+        "text": "Last year, every room in our office had its own printer. Now there is one large printer on each floor. The new machines use less paper, because they print on both sides. They cost less to repair, and the rooms feel bigger without the old printers. Some staff complained at first, as they had to walk further, but most are used to it now."
+      },
+      {
+        "id": "etr-text-12",
+        "title": "Notice: Buses on Market Street",
+        "text": "Because of road works on Market Street, Buses 5 and 9 will not stop at the hospital from 3 to 17 July. Bus 5 will stop in front of the fire station instead. Bus 9 will turn left at the temple and will not enter Market Street. Night buses will run as usual, because the work will stop at 8 p.m. each day."
+      },
+      {
+        "id": "etr-text-13",
+        "title": "E-mail: Travel money",
+        "text": "Hi all,\n\nPlease use the new online form to ask for your travel money. We will accept paper forms until the end of June, but they take about two weeks longer. Send a photo of your tickets with the form. If you are asking for less than 100 baht, no photo is needed. We pay on the 15th and on the last day of every month."
+      },
+      {
+        "id": "etr-text-14",
+        "title": "Article: Mali's noodle shop",
+        "text": "At four every morning, Mali lights the stove in her small noodle shop. The soup has to cook for three hours before the first customers arrive. She closes when the soup is finished, which is usually before noon. People often ask her to open a bigger shop, but she always says no. \"Here, I know everyone's name,\" she says."
+      },
+      {
+        "id": "etr-text-15",
+        "title": "Letter: Trees along the canal",
+        "text": "Dear neighbours,\n\nOn Sunday 8 June at 8 a.m., we are going to plant trees along the canal. We have the trees, but we need more hands. Please wear old clothes and bring a hat. We will give you gloves and drinking water. After the work, there will be a simple lunch at the temple hall. Children are welcome if a parent comes with them."
+      },
+      {
+        "id": "etr-text-16",
+        "title": "Memo: The staff trip",
+        "text": "To: All staff\nSubject: The staff trip\n\nThis year we will go to the sea on 20 and 21 November. The office will pay for the bus and the hotel. Meals are not included, except breakfast on the second day. You may bring your family, but you will have to pay for them. Sign up by 31 October. If fewer than 30 people sign up, there will be no trip."
+      },
+      {
+        "id": "etr-text-17",
+        "title": "Article: No more free bags",
+        "text": "When our market stopped giving out free plastic bags, some sellers thought that they would lose customers. In the first two weeks, sales fell a little. After that, most customers began to bring their own bags, and sales returned to normal. People who sell fish and soup still use plastic. Even so, the market throws away much less rubbish than before."
+      },
+      {
+        "id": "etr-text-18",
+        "title": "Letter: Your camera",
+        "text": "Dear Ms Duang,\n\nThank you for sending us your camera. It is not broken. The battery was put in the wrong way round. We have cleaned the camera for you free of charge. As it works well, we cannot give you your money back. However, if you would rather have another model at the same price, you may exchange it within 14 days."
+      },
+      {
+        "id": "etr-text-19",
+        "title": "Article: Wednesdays at home",
+        "text": "Since January, the staff in one section have worked at home on Wednesdays. They save time because they do not have to travel, and nobody interrupts them when they write reports. Their meetings are shorter now, because everyone plans them more carefully. The only problem is that new staff learn more slowly when the others are not near them."
+      },
+      {
+        "id": "etr-text-20",
+        "title": "Notice: Parcels for staff",
+        "text": "When a parcel arrives for you, the front desk will send you a message. Please show your staff card when you collect it. If you do not come within seven days, we will send the parcel back, unless you have told us that you are away. Food is kept for one day only, because we have no fridge. Please do not ask us to pay for your parcels."
+      }
+    ],
+    "items": [
+      {
+        "id": "etr-001",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-01",
+        "stem": "According to the notice, which statement is TRUE?",
+        "choices": [
+          "The museum is open every day of the week.",
+          "Visitors are not allowed to take photographs.",
+          "A child of ten can enter without paying.",
+          "The lockers are too small for large bags."
+        ],
+        "answer": 2,
+        "steps": [
+          "โจทย์หาข้อจริง จึงต้องมีประโยคในเรื่องยืนยัน",
+          "เทียบเด็กสิบขวบกับ \"children under 12 enter free\" สิบน้อยกว่าสิบสอง จึงเข้าฟรี",
+          "เรื่องขนาดตู้หาเท่าไรก็ไม่เจอ จัดเป็นข้อที่เรื่องไม่ได้พูด"
+        ],
+        "trap": "เห็นคำว่า must not ใกล้คำว่า photographs แล้วคิดว่าห้ามถ่ายรูป",
+        "why": [
+          "เปิดวันอังคารถึงวันอาทิตย์ วันจันทร์จึงปิด ข้อนี้ขัดกับเรื่อง",
+          "ถ่ายรูปได้ \"You may take photographs\" ที่ห้ามคือแฟลช",
+          "\"children under 12 enter free\" เด็กอายุต่ำกว่า 12 เข้าฟรี สิบขวบจึงไม่ต้องจ่าย",
+          "เรื่องบอกว่าตู้อยู่ใกล้ทางเข้าและไม่เสียเงิน ไม่ได้บอกขนาดตู้เลย"
+        ]
+      },
+      {
+        "id": "etr-002",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-02",
+        "stem": "Which statement about the coffee machine is NOT true?",
+        "choices": [
+          "The machine is on the ground floor.",
+          "Staff do not have to pay for coffee.",
+          "Staff should bring their own cups.",
+          "The machine cannot make iced coffee."
+        ],
+        "answer": 0,
+        "steps": [
+          "NOT true คือให้หาข้อที่ขัดกับเรื่อง",
+          "ตรวจทีละข้อ สามข้อมีประโยคยืนยัน",
+          "เหลือเรื่องชั้น ในเรื่อง second floor แต่ตัวเลือกเขียน ground floor (ชั้นล่าง)"
+        ],
+        "trap": "ลืมคำว่า NOT แล้วเลือกข้อจริงข้อแรกที่เจอ",
+        "why": [
+          "ในเรื่องอยู่ชั้นสอง \"on the second floor\" ข้อนี้ขัดกับเรื่อง จึงเป็นคำตอบ",
+          "จริงตามเรื่อง เพราะ \"Coffee is free for all staff\"",
+          "ข้อนี้ตรงกับ \"please bring your own cup\" จึงไม่ใช่ข้อที่หา",
+          "\"hot drinks only\" แปลว่าทำได้เฉพาะเครื่องดื่มร้อน กาแฟเย็นจึงทำไม่ได้ ข้อนี้จริง"
+        ]
+      },
+      {
+        "id": "etr-003",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-03",
+        "stem": "What is NOT mentioned about the fan?",
+        "choices": [
+          "Its weight",
+          "Its price",
+          "Its colours",
+          "Its power use"
+        ],
+        "answer": 3,
+        "steps": [
+          "NOT mentioned แปลว่าไม่ได้พูดถึง ให้ติ๊กข้อที่เจอในเรื่อง",
+          "เจอน้ำหนัก ราคา และสี ครบสามข้อ",
+          "ข้อที่ไม่มีติ๊กคือเรื่องการใช้ไฟ"
+        ],
+        "trap": "คิดเอาเองว่าโฆษณาพัดลมต้องบอกเรื่องไฟ",
+        "why": [
+          "มีบอกไว้ \"It weighs less than one kilogram\" หนักไม่ถึงหนึ่งกิโลกรัม",
+          "อยู่บรรทัดท้าย \"Only 390 baht\"",
+          "มีสามสีให้เลือก \"white, green or black\"",
+          "อ่านทั้งโฆษณาไม่มีคำไหนพูดเรื่องกินไฟเท่าไร"
+        ]
+      },
+      {
+        "id": "etr-004",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-04",
+        "stem": "Which of the following is TRUE about Arun's glasses?",
+        "choices": [
+          "The shop will send them to his home.",
+          "Someone else may pick them up.",
+          "A friend can get them without a receipt.",
+          "He has to collect them within a week."
+        ],
+        "answer": 1,
+        "steps": [
+          "ข้อจริงมักเปลี่ยนคำ a friend ในเรื่องกลายเป็น someone else (คนอื่น)",
+          "may แปลว่าทำได้ ทั้งในเรื่องและในตัวเลือก",
+          "ข้อที่พูดถึงเพื่อนเหมือนกันผิดที่คำว่า without (โดยไม่มี)"
+        ],
+        "trap": "เห็นคำว่า friend แล้วเลือก โดยไม่อ่านต่อถึง without a receipt",
+        "why": [
+          "เรื่องพูดถึงการมารับที่ร้านเท่านั้น ไม่ได้บอกว่าจะส่งถึงบ้าน",
+          "\"a friend may collect them for you\" เพื่อนมารับแทนได้ collect กับ pick up แปลว่าไปรับเหมือนกัน",
+          "เพื่อนมารับได้ แต่ต้องมีใบเสร็จ \"must also bring the receipt\"",
+          "ร้านเก็บไว้ให้ 30 วัน ไม่ใช่หนึ่งสัปดาห์"
+        ]
+      },
+      {
+        "id": "etr-005",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-05",
+        "stem": "Which statement is NOT true according to the passage?",
+        "choices": [
+          "Some people build houses from bamboo.",
+          "Insects can harm untreated bamboo.",
+          "Bamboo grows more slowly than many trees.",
+          "Bamboo is not heavy to carry."
+        ],
+        "answer": 2,
+        "steps": [
+          "หาข้อที่ขัดกับเรื่อง ตรวจทีละข้อ",
+          "not heavy คือ light เปลี่ยนคำแต่ความหมายเท่าเดิม จึงเป็นข้อจริง",
+          "เรื่องความเร็ว ในเรื่องไผ่เร็วกว่า ตัวเลือกบอกว่าช้ากว่า"
+        ],
+        "trap": "เห็นคำไม่ตรงกับเรื่อง เช่น harm กับ damage แล้วคิดว่าเป็นข้อผิด",
+        "why": [
+          "จริงตามเรื่อง \"People make baskets, furniture and even houses from it\"",
+          "ตรงกับเรื่อง untreated คือยังไม่ผ่านการรักษาเนื้อไม้ ความหมายเท่ากับ \"if it is not treated\"",
+          "ในเรื่องไผ่โตเร็ว ส่วน \"many trees need much longer\" ต้นไม้หลายชนิดใช้เวลานานกว่า ข้อนี้จึงกลับด้าน",
+          "ข้อนี้จริง เพราะ \"It is light, so it is easy to carry\" light แปลว่าเบา"
+        ]
+      },
+      {
+        "id": "etr-006",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-06",
+        "stem": "According to the memo, which of the following is TRUE?",
+        "choices": [
+          "Staff do not know when the bell will ring.",
+          "Staff should take their bags downstairs.",
+          "Staff should meet behind the building.",
+          "Staff who are slow will have to repeat it."
+        ],
+        "answer": 0,
+        "steps": [
+          "หาข้อที่มีประโยคยืนยัน",
+          "\"not going to tell you the exact time\" เท่ากับเจ้าหน้าที่ไม่รู้เวลา",
+          "ข้อคนช้าต้องทำใหม่ฟังเหมือนกฎจริง แต่ไม่มีในเรื่อง"
+        ],
+        "trap": "leave your things แปลว่าวางของทิ้งไว้ ไม่ใช่หยิบออกไปด้วย",
+        "why": [
+          "\"We are not going to tell you the exact time\" ไม่บอกเวลาที่แน่นอน เจ้าหน้าที่จึงไม่รู้ว่าระฆังจะดังตอนไหน",
+          "ให้วางของไว้ที่โต๊ะ \"leave your things on your desk\" ข้อนี้ขัดกับเรื่อง",
+          "จุดรอคือหน้าประตูใหญ่ \"in front of the main gate\"",
+          "memo ไม่ได้พูดถึงคนที่ลงมาช้าเลย"
+        ]
+      },
+      {
+        "id": "etr-007",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-07",
+        "stem": "Which good point of the walking group is NOT mentioned?",
+        "choices": [
+          "Members feel safer on the road.",
+          "Members can talk to each other.",
+          "Members do not have to pay.",
+          "Members sleep better at night."
+        ],
+        "answer": 3,
+        "steps": [
+          "ติ๊กข้อที่หาเจอในเรื่อง",
+          "good point แปลว่าข้อดี ปลอดภัยกว่า ได้คุยกัน และไม่เสียเงิน มีครบทั้งสามข้อ",
+          "เรื่องนอนหลับดีเป็นความรู้จากข้างนอก ไม่ได้มาจากบทความ"
+        ],
+        "trap": "ติ๊กว่ามีในเรื่อง เพราะรู้มาเองว่าเดินแล้วหลับดี",
+        "why": [
+          "พูดไว้ตรง ๆ \"they feel safer on the road when they are together\"",
+          "อยู่ในเรื่อง \"they enjoy talking on the way\"",
+          "มีในประโยคท้าย \"The group is free\" free ตรงนี้แปลว่าไม่เสียเงิน",
+          "ไม่มีประโยคไหนพูดถึงการนอน ถึงจะฟังเป็นไปได้ก็ตาม"
+        ]
+      },
+      {
+        "id": "etr-008",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-08",
+        "stem": "Which of these statements about the tickets is NOT true?",
+        "choices": [
+          "Passengers can choose where they will sit.",
+          "Passengers can return a ticket for a refund.",
+          "Passengers do not need a ticket on paper.",
+          "Passengers can still buy a ticket at the station."
+        ],
+        "answer": 1,
+        "steps": [
+          "โจทย์ให้หาข้อที่ขัดกับเรื่อง",
+          "เปลี่ยนตั๋วได้ แต่ขอเงินคืนไม่ได้ สองเรื่องนี้อยู่ในประโยคเดียวกัน",
+          "ตัวเลือกที่พูดว่าขอเงินคืนได้จึงไม่จริง"
+        ],
+        "trap": "จำได้ว่า change a ticket ทำได้ แล้วคิดว่าคืนเงินก็ได้ด้วย",
+        "why": [
+          "จริง เพราะ \"Choose your train and your seat\"",
+          "refund แปลว่าเงินคืน ในเรื่องบอกว่า \"you cannot get your money back\" จึงขัดกัน",
+          "ตรงกับเรื่อง \"There is no need to print it\" ไม่ต้องพิมพ์ออกมา",
+          "\"The ticket office at the station is still open\" ช่องขายตั๋วที่สถานียังเปิดอยู่ ข้อนี้จึงจริง"
+        ]
+      },
+      {
+        "id": "etr-009",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-09",
+        "stem": "What is TRUE about Somchai's bookshop?",
+        "choices": [
+          "Customers can get a book without paying money.",
+          "It opened with more than 4,000 books.",
+          "Children's books are the cheapest books there.",
+          "Students can sell their old textbooks there."
+        ],
+        "answer": 0,
+        "steps": [
+          "ตรวจทีละข้อ แล้วเขียน T, F หรือ ? กำกับ",
+          "exchange แปลว่าแลก แลกหนังสือกันก็คือได้หนังสือโดยไม่จ่ายเงิน",
+          "ขายเร็วที่สุดไม่ได้แปลว่าถูกที่สุด ข้อนั้นจึงได้ ?"
+        ],
+        "trap": "โยง sell fastest ไปเป็น cheapest เพราะคิดว่าของขายดีต้องราคาถูก",
+        "why": [
+          "\"exchange two of them for one from his shelves\" เอาหนังสือเก่าสองเล่มแลกหนึ่งเล่มได้ จึงไม่ต้องใช้เงิน",
+          "ตอนเปิดมี 300 เล่ม ส่วน 4,000 คือจำนวนวันนี้",
+          "เรื่องบอกว่าหนังสือเด็กขายเร็วที่สุด \"sell fastest\" ไม่ได้พูดถึงราคา",
+          "ขัดกับ \"He does not take school textbooks\" เขาไม่รับหนังสือเรียน"
+        ]
+      },
+      {
+        "id": "etr-010",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-10",
+        "stem": "According to the notice, which statement about the plots is NOT true?",
+        "choices": [
+          "Members do not pay extra money for water.",
+          "Members have to use tools of their own.",
+          "No plots are available before the end of May.",
+          "Members may sell the vegetables that they grow."
+        ],
+        "answer": 3,
+        "steps": [
+          "หาข้อที่ขัดกับเรื่อง",
+          "includes water เท่ากับไม่ต้องจ่ายค่าน้ำเพิ่ม และ taken until เท่ากับยังไม่ว่าง สองข้อนี้แค่เปลี่ยนคำ",
+          "กินหรือแจกได้ แต่ขายไม่ได้ ข้อที่บอกว่าขายได้จึงผิด"
+        ],
+        "trap": "อ่านเจอ may eat or give away (กินหรือแจกได้) แล้วเหมาว่าขายได้ด้วย",
+        "why": [
+          "ข้อนี้จริง \"the price includes water\" ราคารวมน้ำแล้ว จึงไม่ต้องจ่ายเพิ่ม",
+          "จริง เพราะให้เอาเครื่องมือมาเอง \"Please bring your own tools\"",
+          "\"All the plots are taken until the end of May\" มีคนใช้เต็มถึงสิ้นพฤษภาคม จึงไม่มีแปลงว่าง available แปลว่าว่างให้ใช้ ข้อนี้จึงจริง",
+          "\"you may not sell it\" ห้ามขาย ตัวเลือกบอกว่าขายได้ จึงขัดกับเรื่อง"
+        ]
+      },
+      {
+        "id": "etr-011",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-11",
+        "stem": "Which advantage of the new printers is NOT mentioned?",
+        "choices": [
+          "They save paper.",
+          "They print more quickly.",
+          "They are cheaper to repair.",
+          "They leave more space in the rooms."
+        ],
+        "answer": 1,
+        "steps": [
+          "advantage แปลว่าข้อดี ให้ไล่หาข้อดีในเรื่องทีละข้อ",
+          "ประหยัดกระดาษ ซ่อมถูกลง ห้องกว้างขึ้น เจอครบสามข้อแต่ใช้คนละคำ",
+          "เหลือเรื่องพิมพ์เร็วขึ้น ไม่มีในเรื่อง"
+        ],
+        "trap": "หาเฉพาะคำที่สะกดเหมือนกัน พอไม่เจอ more space ก็คิดว่าไม่ได้พูดถึง",
+        "why": [
+          "มีในเรื่อง \"use less paper\" ใช้กระดาษน้อยลงก็คือประหยัดกระดาษ",
+          "ไม่มีคำไหนพูดถึงความเร็วในการพิมพ์",
+          "พูดไว้แล้ว \"They cost less to repair\" cost less กับ cheaper ความหมายเท่ากัน",
+          "\"the rooms feel bigger without the old printers\" ห้องดูกว้างขึ้น ก็คือมีที่ว่างมากขึ้น"
+        ]
+      },
+      {
+        "id": "etr-012",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-12",
+        "stem": "Which of these statements about the road works and the buses is TRUE?",
+        "choices": [
+          "Bus 9 will stop in front of the fire station.",
+          "The hospital will be closed for two weeks.",
+          "The road works will stop every evening.",
+          "The road works will last until the end of July."
+        ],
+        "answer": 2,
+        "steps": [
+          "ในเรื่องมีรถสองสาย ให้จดว่าสายไหนทำอะไร สาย 5 จอดหน้าสถานีดับเพลิง สาย 9 เลี้ยวซ้ายที่วัด",
+          "ตัดข้อที่สลับเบอร์ และข้อที่วันผิด",
+          "ประโยคท้าย \"stop at 8 p.m. each day\" ยืนยันข้อที่เหลือ"
+        ],
+        "trap": "จำได้ว่ามี fire station ในเรื่อง แต่ไม่ได้กลับไปดูว่าเป็นรถสายไหน",
+        "why": [
+          "คันที่จอดหน้าสถานีดับเพลิงคือสาย 5 ข้อนี้สลับเบอร์รถ",
+          "ที่เปลี่ยนคือป้ายรถ ประกาศไม่ได้บอกว่าโรงพยาบาลปิด",
+          "\"the work will stop at 8 p.m. each day\" each day กับ every ความหมายเท่ากัน และสองทุ่มคือช่วงค่ำ",
+          "งานถนนมีผลถึงวันที่ 17 กรกฎาคม ไม่ใช่สิ้นเดือน"
+        ]
+      },
+      {
+        "id": "etr-013",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-13",
+        "stem": "Which of the following is NOT true, according to the e-mail?",
+        "choices": [
+          "Paper forms can still be used until the end of June.",
+          "Every form must be sent with a photo of the tickets.",
+          "Travel money is paid twice a month.",
+          "It is quicker to use the online form than a paper one."
+        ],
+        "answer": 1,
+        "steps": [
+          "เจอคำว่า Every ให้หาข้อยกเว้นในเรื่องทันที",
+          "\"If you are asking for less than 100 baht, no photo is needed\" คือข้อยกเว้น",
+          "มีข้อยกเว้นแล้วจึงพูดว่า Every ไม่ได้"
+        ],
+        "trap": "อ่านเจอ Send a photo of your tickets แล้วหยุด ไม่ได้อ่านประโยคถัดไป",
+        "why": [
+          "จริง \"We will accept paper forms until the end of June\" accept แปลว่ารับ",
+          "ผิดที่คำว่า Every ถ้าขอไม่ถึง 100 บาทไม่ต้องมีรูป \"no photo is needed\"",
+          "จ่ายวันที่ 15 กับวันสุดท้ายของเดือน นับได้สองครั้ง ข้อนี้จึงจริง",
+          "แบบกระดาษนานกว่าราวสองสัปดาห์ \"they take about two weeks longer\" แบบออนไลน์จึงเร็วกว่า ตรงกัน"
+        ]
+      },
+      {
+        "id": "etr-014",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-14",
+        "stem": "Which statement about Mali's shop is TRUE?",
+        "choices": [
+          "It is always open until noon.",
+          "Its first customers come at four.",
+          "It is cheaper than the other shops.",
+          "It closes when there is no soup left."
+        ],
+        "answer": 3,
+        "steps": [
+          "ดูเวลาทั้งสามจุดในเรื่อง: ตีสี่จุดเตา อีกสามชั่วโมงลูกค้ามา ปิดเมื่อซุปหมด",
+          "คำว่า always (เสมอ) ใช้ไม่ได้ เพราะเรื่องใช้ usually (ปกติ) และเป็นก่อนเที่ยง",
+          "ข้อที่พูดว่าซุปหมดแล้วปิดมีประโยคยืนยัน"
+        ],
+        "trap": "หยิบตัวเลขเวลาที่มีจริงในเรื่องไปจับกับเหตุการณ์ผิดอย่าง",
+        "why": [
+          "เรื่องบอกว่า \"usually before noon\" ปกติปิดก่อนเที่ยง ข้อนี้จึงขัดกับเรื่อง",
+          "ตีสี่คือเวลาจุดเตา ซุปต้องเคี่ยวอีกสามชั่วโมงก่อนลูกค้ามา",
+          "ไม่มีการพูดถึงราคาหรือร้านอื่นเลย",
+          "\"She closes when the soup is finished\" finished ตรงนี้แปลว่าหมดแล้ว ตรงกับ no soup left"
+        ]
+      },
+      {
+        "id": "etr-015",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-15",
+        "stem": "Which information is NOT given in the letter?",
+        "choices": [
+          "How many trees will be planted",
+          "What clothes people should wear",
+          "Where people will have lunch",
+          "Whether children are allowed to come"
+        ],
+        "answer": 0,
+        "steps": [
+          "โจทย์ใช้คำว่า NOT given (ไม่ได้ให้ไว้) ความหมายเท่ากับ NOT mentioned",
+          "ตัวเลือกขึ้นต้นด้วยคำถาม ให้ลองตอบแต่ละข้อจากจดหมาย",
+          "ใส่อะไร กินที่ไหน เด็กมาได้ไหม ตอบได้หมด แต่กี่ต้นตอบไม่ได้"
+        ],
+        "trap": "เห็นคำว่า trees ในจดหมายหลายครั้ง แล้วคิดว่าบอกจำนวนไว้แล้ว",
+        "why": [
+          "จดหมายบอกแค่ว่า \"We have the trees\" ไม่ได้บอกจำนวน",
+          "บอกไว้ให้ใส่เสื้อผ้าเก่า \"Please wear old clothes\"",
+          "มีในเรื่อง กินที่หอประชุมวัด \"at the temple hall\"",
+          "พูดถึงแล้ว เด็กมาได้ถ้ามีพ่อหรือแม่มาด้วย"
+        ]
+      },
+      {
+        "id": "etr-016",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-16",
+        "stem": "According to the memo, which of these statements is TRUE?",
+        "choices": [
+          "Staff can bring their families for free.",
+          "The office will pay for all the meals.",
+          "Staff will have to buy most of their meals.",
+          "Thirty people have already signed up."
+        ],
+        "answer": 2,
+        "steps": [
+          "except แปลว่ายกเว้น ให้อ่านทั้งหน้าและหลังคำนี้",
+          "หน้า except บอกว่าไม่รวมอาหาร หลัง except บอกว่ามื้อเช้าวันที่สองรวม",
+          "รวมแค่มื้อเดียว มื้อส่วนใหญ่จึงต้องซื้อเอง"
+        ],
+        "trap": "เห็นเลข 30 แล้วคิดว่ามีคนลงชื่อแล้ว 30 คน",
+        "why": [
+          "พาครอบครัวมาได้ แต่ต้องจ่ายเอง \"you will have to pay for them\"",
+          "ที่สำนักงานจ่ายคือรถกับโรงแรม อาหารฟรีแค่มื้อเดียว",
+          "\"Meals are not included, except breakfast on the second day\" ฟรีแค่มื้อเช้าวันที่สอง มื้ออื่นต้องจ่ายเอง",
+          "30 คือจำนวนขั้นต่ำที่ต้องมี memo ไม่ได้บอกว่าตอนนี้มีกี่คน"
+        ]
+      },
+      {
+        "id": "etr-017",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-17",
+        "stem": "Which of the following statements about the market is NOT true?",
+        "choices": [
+          "Sales are lower now than before the change.",
+          "Some sellers were afraid of losing customers.",
+          "Some sellers in the market still use plastic.",
+          "The market produces less rubbish than it did."
+        ],
+        "answer": 0,
+        "steps": [
+          "ในเรื่องมีหลายช่วงเวลา ให้แยกว่าตอนแรกกับตอนนี้ต่างกันอย่างไร",
+          "ตอนแรกยอดขายตก \"In the first two weeks, sales fell a little\"",
+          "ตอนหลังกลับมาปกติ ตัวเลือกมีคำว่า now (ตอนนี้) แต่เอาเหตุการณ์ตอนแรกมาพูด"
+        ],
+        "trap": "เจอ sales fell แล้วคิดว่าตรง โดยไม่ดูว่าเป็นช่วงสองสัปดาห์แรก",
+        "why": [
+          "ยอดขายตกแค่สองสัปดาห์แรก แล้ว \"sales returned to normal\" กลับมาเท่าเดิม ข้อนี้จึงขัดกับเรื่อง",
+          "จริง \"some sellers thought that they would lose customers\"",
+          "ตรงกับเรื่อง คนขายปลากับซุปยังใช้พลาสติกอยู่",
+          "ข้อนี้จริง \"throws away much less rubbish than before\""
+        ]
+      },
+      {
+        "id": "etr-018",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-18",
+        "stem": "Which of the following is TRUE according to the letter?",
+        "choices": [
+          "Ms Duang paid for the camera to be cleaned.",
+          "Ms Duang can choose a different camera.",
+          "Ms Duang will get her money back in 14 days.",
+          "Ms Duang bought the battery from another shop."
+        ],
+        "answer": 1,
+        "steps": [
+          "คืนเงินกับแลกสินค้าเป็นคนละเรื่อง ให้แยกก่อน",
+          "คืนเงินไม่ได้ แต่หลัง However บอกว่าแลกได้",
+          "exchange ในเรื่องกับ choose a different camera ในตัวเลือกไปด้วยกัน"
+        ],
+        "trap": "เห็นเลข 14 วันในตัวเลือกแล้วเชื่อ โดยไม่ดูว่า 14 วันนั้นใช้กับเรื่องไหน",
+        "why": [
+          "ร้านทำความสะอาดให้ฟรี \"free of charge\" แปลว่าไม่คิดเงิน",
+          "\"you may exchange it within 14 days\" แลกเป็นรุ่นอื่นราคาเท่ากันได้",
+          "14 วันคือเวลาสำหรับแลกกล้อง ส่วนเงินคืนไม่ได้ \"we cannot give you your money back\"",
+          "จดหมายบอกแค่ว่าใส่แบตเตอรี่กลับด้าน ไม่ได้บอกว่าซื้อมาจากไหน"
+        ]
+      },
+      {
+        "id": "etr-019",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-19",
+        "stem": "Which result of working at home is NOT mentioned in the article?",
+        "choices": [
+          "Staff spend less time in meetings.",
+          "Staff can write without being disturbed.",
+          "The office pays less for electricity.",
+          "New staff need more time to learn."
+        ],
+        "answer": 2,
+        "steps": [
+          "result แปลว่าผล รวมทั้งผลดีและผลเสีย",
+          "ประชุมสั้นลง ไม่มีคนกวน คนใหม่เรียนรู้ช้าลง มีครบแต่เปลี่ยนคำทั้งหมด",
+          "ค่าไฟเป็นสิ่งที่เราคิดต่อเอง เรื่องไม่ได้พูด"
+        ],
+        "trap": "มองข้ามผลเสีย แล้วตอบว่าเรื่องคนใหม่ไม่มีในบทความ",
+        "why": [
+          "มีในเรื่อง \"Their meetings are shorter now\" ประชุมสั้นลง",
+          "ตรงกับ \"nobody interrupts them when they write reports\" interrupt กับ disturb คือรบกวน",
+          "ฟังเข้าท่า แต่บทความไม่ได้พูดถึงค่าไฟของสำนักงาน",
+          "พูดไว้ในประโยคท้าย \"new staff learn more slowly\" เรียนรู้ช้าลงก็คือใช้เวลานานขึ้น"
+        ]
+      },
+      {
+        "id": "etr-020",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-text-20",
+        "stem": "Which statement about parcels is NOT true, according to the notice?",
+        "choices": [
+          "Staff need to show a card to collect a parcel.",
+          "The desk may keep a parcel longer if staff are away.",
+          "Staff must not ask the desk to pay for a parcel.",
+          "All parcels are kept for a week or more."
+        ],
+        "answer": 3,
+        "steps": [
+          "เจอคำว่า All ให้หาข้อยกเว้น",
+          "ของทั่วไปเก็บเจ็ดวัน แต่ของกินเก็บวันเดียว จึงไม่ใช่ทุกชิ้น",
+          "unless แปลว่าเว้นแต่ คนที่แจ้งไว้ว่าไม่อยู่จึงได้เวลามากกว่าเจ็ดวัน"
+        ],
+        "trap": "อ่านเจอ within seven days แล้วคิดว่าใช้กับของทุกอย่าง",
+        "why": [
+          "ข้อนี้จริง \"Please show your staff card when you collect it\"",
+          "จริง \"unless you have told us that you are away\" ถ้าแจ้งไว้ว่าไม่อยู่ ของจะยังไม่ถูกส่งคืนเมื่อครบเจ็ดวัน",
+          "ตรงกับเรื่อง \"Please do not ask us to pay for your parcels\"",
+          "ผิดที่ All เพราะ \"Food is kept for one day only\" ของกินเก็บแค่วันเดียว"
+        ]
+      }
+    ]
+  }
+}

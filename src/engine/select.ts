@@ -11,7 +11,7 @@ export type Catalog = ReadonlyMap<SkillId, readonly (readonly Item[])[]>;
 /** Question references this learner has met, with how many answers ago. */
 export type Seen = ReadonlyMap<string, number>;
 
-const nearestLevel = (levels: readonly Level[], difficulty: number): Level =>
+export const nearestLevel = (levels: readonly Level[], difficulty: number): Level =>
   [...levels].sort((a, b) => Math.abs(levelToDifficulty(a) - difficulty) - Math.abs(levelToDifficulty(b) - difficulty))[0] ?? 3;
 
 const average = (list: number[]): number => list.reduce((a, b) => a + b, 0) / Math.max(1, list.length);
@@ -42,11 +42,12 @@ export function pickItems({ skill, count, difficulty, seen, rng, catalog, spread
   }
   const templates = templatesFor(skill);
   if (templates.length === 0) return [];
-  let order = rng.shuffle(templates);
+  // Some templates draw one level only. Those more than about a level further off than the best would swamp the round, so they wait.
+  const miss = (t: (typeof templates)[number]): number => Math.abs(levelToDifficulty(nearestLevel(t.levels, difficulty)) - difficulty);
+  const best = Math.min(...templates.map(miss)), near = templates.filter((t) => miss(t) - best <= 1);
+  let order: typeof near = [];
   for (let turn = 0; out.length < count && turn < count * 6; turn++) {
-    if (order.length === 0) order = rng.shuffle(templates);
-    // Prefer templates that can reach the wanted difficulty, without dropping the others for good.
-    order.sort((a, b) => Math.abs(levelToDifficulty(nearestLevel(a.levels, difficulty)) - difficulty) - Math.abs(levelToDifficulty(nearestLevel(b.levels, difficulty)) - difficulty));
+    if (order.length === 0) order = rng.shuffle(near).sort((a, b) => miss(a) - miss(b));
     const template = order.shift();
     if (template === undefined) break;
     const level = nearestLevel(template.levels, difficulty + (rng.next() - 0.5) * 2 * spread);

@@ -1,0 +1,1120 @@
+{
+  "id": "reading-evidence",
+  "skill": "en-reading",
+  "order": 301,
+  "title": "อ่านอังกฤษ: หาคำตอบให้เจอ แล้วชี้ประโยคที่ยืนยันได้",
+  "minutes": 15,
+  "goal": "ตอบคำถามว่าใคร ที่ไหน เมื่อไร ทำไม จากเรื่องภาษาอังกฤษได้ และชี้ได้ว่าประโยคไหนบอกคำตอบ",
+  "patterns": [
+    "en-reading.detail"
+  ],
+  "stimuli": [
+    {
+      "id": "eru-lesson-van",
+      "title": "Notice: Staff van",
+      "text": "From 1 July, the staff van will leave the train station at 7.40 a.m. instead of 7.30 a.m. It will no longer stop at the market, because the road there is narrow. It will still reach the office before 8 a.m.\n\nStaff who get on at the market should walk to the temple gate. The van will stop there at 7.45 a.m. The evening van is not changing."
+    },
+    {
+      "id": "eru-lesson-folder",
+      "title": "E-mail: A blue folder",
+      "text": "Dear all,\n\nA blue folder was found in the meeting room yesterday afternoon. It contains travel forms but no name. If it is yours, please collect it from Nida at the front desk by Friday. After that, she will send it to the records office.\n\nBuilding Services"
+    },
+    {
+      "id": "eru-lesson-door",
+      "title": "E-mail: The door of Room 3",
+      "text": "Dear all,\n\nThis morning, nobody could open the door of Room 3. Before the guard called Mr. Somsak, our repairman, he had tried every key. Mr. Somsak came an hour later and changed the lock.\n\nThe door opens easily now, but the old keys no longer work. Before you use Room 3 again, please get a new key from the front desk.\n\nBuilding Services"
+    },
+    {
+      "id": "eru-lesson-stairs",
+      "title": "Article: Taking the stairs",
+      "text": "Many people in one office wanted to move more, but few of them had time for sport. The office tried a simple idea. It put a small table with free fruit and water next to the stairs, and nothing near the lifts.\n\nIn the first month, more people began to use the stairs. Some came only for the fruit, but others said that they enjoyed the walk. The lifts are still open to everyone.\n\nThe idea costs less than the old sports club, which closed because few people joined."
+    }
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "passage": "eru-lesson-van",
+      "task": {
+        "type": "choose",
+        "prompt": "From 1 July, where should staff who now get on at the market wait for the van?",
+        "options": [
+          {
+            "text": "At the market",
+            "why": "ตอนนี้ขึ้นที่ตลาดก็จริง แต่ในเรื่องบอกว่า \"It will no longer stop at the market\" แปลว่ารถจะไม่จอดที่ตลาดแล้ว"
+          },
+          {
+            "text": "At the train station",
+            "why": "สถานีรถไฟคือจุดที่รถออก ส่วนคนที่เคยขึ้นที่ตลาดมีจุดใหม่บอกไว้ในย่อหน้าที่สอง"
+          },
+          {
+            "text": "At the temple gate",
+            "why": "ประโยคที่บอกคือ \"Staff who get on at the market should walk to the temple gate\" แปลว่าคนที่ขึ้นที่ตลาดให้เดินไปที่ประตูวัด"
+          },
+          {
+            "text": "At the office",
+            "why": "ที่ทำงานคือปลายทาง รถไปถึงก่อน 8 โมง ไม่ใช่จุดรอขึ้นรถ"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ก่อนตอบ ให้ชี้ประโยคที่บอกคำตอบ",
+      "paragraphs": [
+        "ข้อที่เพิ่งลองทำถามสิ่งที่เขียนไว้ในเรื่องอยู่แล้ว เราเรียกว่าคำถามรายละเอียด ไม่ต้องใช้ความรู้รอบตัว และไม่ต้องแปลทุกคำ",
+        "ประโยคในเรื่องที่บอกคำตอบ เราจะเรียกว่าหลักฐาน ให้ทำตาม 4 ขั้นนี้"
+      ],
+      "list": [
+        "อ่านคำถามก่อน แล้วเลือกคำสำคัญ 1 ถึง 2 คำ เช่น ชื่อคน สถานที่ วันเวลา หรือสิ่งที่โจทย์ถามถึง",
+        "กวาดตาหาคำนั้นในเรื่อง ถ้าไม่เจอ ให้หาคำที่ความหมายใกล้กัน",
+        "เจอแล้วอ่านให้จบประโยค และอ่านประโยคถัดไปด้วย",
+        "เอานิ้วชี้หลักฐานได้แล้วจึงตอบ ถ้ายังชี้ไม่ได้แปลว่ายังเดาอยู่"
+      ],
+      "examples": [
+        {
+          "show": "ในเรื่อง: The shop is closed today. It will open again on Monday at 9 a.m.\nคำถาม: When will the shop open again? (ร้านจะเปิดอีกครั้งเมื่อไร)",
+          "notes": [
+            "คำสำคัญในคำถามคือ open again (เปิดอีกครั้ง)",
+            "กวาดตาหาคำนี้ เจอในประโยคที่สอง It will open again on Monday at 9 a.m.",
+            "แปลว่าร้านจะเปิดอีกครั้งวันจันทร์ 9 โมงเช้า ประโยคนี้คือหลักฐาน"
+          ],
+          "answer": "On Monday at 9 a.m. (วันจันทร์ 9 โมงเช้า)"
+        },
+        {
+          "show": "ในเรื่อง: Tom did not take the bus. The road was under water.\nคำถาม: Why did Tom not take the bus? (ทำไมทอมไม่ขึ้นรถเมล์)",
+          "notes": [
+            "คำสำคัญคือ bus เจอในประโยคแรก แต่ประโยคนี้บอกว่าทอมไม่ได้ขึ้นรถเมล์ ยังไม่บอกว่าทำไม",
+            "อ่านประโยคถัดไป The road was under water. แปลว่าน้ำท่วมถนน นี่คือเหตุผล"
+          ],
+          "answer": "เพราะน้ำท่วมถนน หลักฐานอยู่ในประโยคถัดจากคำสำคัญ"
+        },
+        {
+          "show": "ในเรื่อง: The library opens at 9 a.m. The coffee shop inside opens at 11 a.m.\nคำถาม: When does the coffee shop open? (ร้านกาแฟเปิดกี่โมง)",
+          "notes": [
+            "ถ้าจำแค่คำว่า open จะเจอ 9 a.m. ก่อน แล้วรีบตอบผิด",
+            "9 a.m. เป็นเวลาเปิดของ library (ห้องสมุด) แต่โจทย์ถามถึง coffee shop (ร้านกาแฟ)",
+            "ให้ใช้ coffee shop เป็นคำสำคัญ จะเจอประโยคที่สอง บอกว่าเปิด 11 a.m."
+          ],
+          "answer": "At 11 a.m. (11 โมง) ดูด้วยว่าตัวเลขนั้นเป็นของอะไร"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ดูคำถาม แล้วรู้ว่าต้องมองหาอะไร",
+      "paragraphs": [
+        "คำแรกของคำถามบอกเราว่าต้องหาอะไรในเรื่อง"
+      ],
+      "table": {
+        "head": [
+          "คำถาม",
+          "ถามว่า",
+          "มองหา"
+        ],
+        "rows": [
+          [
+            "Who",
+            "ใคร",
+            "ชื่อคน หรือตำแหน่ง"
+          ],
+          [
+            "Where",
+            "ที่ไหน",
+            "ชื่อสถานที่ และคำบอกที่ตั้ง เช่น in, at, next to"
+          ],
+          [
+            "When",
+            "เมื่อไร",
+            "วัน เวลา และคำว่า before, after"
+          ],
+          [
+            "How much, How many",
+            "เท่าไร กี่อัน",
+            "ตัวเลข"
+          ],
+          [
+            "How",
+            "อย่างไร",
+            "วิธีทำ หรือขั้นตอน"
+          ],
+          [
+            "Why",
+            "ทำไม",
+            "because (เพราะ) และ so (ดังนั้น)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ในเรื่อง: The office is closed on Friday because the staff have a training day.\nคำถาม: Why is the office closed on Friday? (ทำไมสำนักงานปิดวันศุกร์)",
+          "notes": [
+            "ถามด้วย Why จึงมองหาคำว่า because",
+            "เหตุผลอยู่หลัง because คือ the staff have a training day แปลว่าพนักงานมีอบรม"
+          ],
+          "answer": "เพราะพนักงานมีอบรม"
+        },
+        {
+          "show": "ในเรื่อง: The staff have a training day on Friday, so the office is closed.\nคำถาม: Why is the office closed on Friday?",
+          "notes": [
+            "เรื่องเดิม คำถามเดิม แต่คราวนี้ใช้ so แปลว่า ดังนั้น",
+            "หลัง so คือผล ได้แก่ the office is closed (สำนักงานปิด) ตรงนี้ไม่ใช่เหตุผล",
+            "เหตุผลอยู่หน้า so คือ The staff have a training day"
+          ],
+          "answer": "เพราะพนักงานมีอบรม เจอ because ให้อ่านข้างหลัง เจอ so ให้อ่านข้างหน้า"
+        },
+        {
+          "show": "ในเรื่อง: A ticket costs 80 baht. Children pay half.\nคำถาม: How much does a child pay? (เด็กจ่ายเท่าไร)",
+          "notes": [
+            "ถามด้วย How much จึงมองหาตัวเลข เจอ 80 baht",
+            "อ่านประโยคถัดไปด้วย Children pay half. แปลว่าเด็กจ่ายครึ่งเดียว",
+            "ครึ่งหนึ่งของ 80 คือ 40"
+          ],
+          "answer": "40 baht ตัวเลขที่เจอตัวแรกอาจยังไม่ใช่คำตอบ"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "passage": "eru-lesson-folder",
+      "task": {
+        "type": "choose",
+        "prompt": "คำถามคือ Who has the folder now? (ตอนนี้แฟ้มอยู่กับใคร)\n\nประโยคไหนเป็นหลักฐาน",
+        "options": [
+          {
+            "text": "A blue folder was found in the meeting room yesterday afternoon.",
+            "why": "แปลว่ามีคนพบแฟ้มในห้องประชุมเมื่อวานตอนบ่าย บอกว่าพบที่ไหน ไม่ได้บอกว่าตอนนี้อยู่กับใคร"
+          },
+          {
+            "text": "It contains travel forms but no name.",
+            "why": "บอกว่าในแฟ้มมีแบบฟอร์มเดินทาง แต่ไม่มีชื่อเจ้าของ ไม่ได้บอกว่าใครเก็บไว้"
+          },
+          {
+            "text": "If it is yours, please collect it from Nida at the front desk by Friday.",
+            "why": "collect it from Nida แปลว่าไปรับแฟ้มจากนิดา ตอนนี้แฟ้มจึงอยู่กับนิดา"
+          },
+          {
+            "text": "After that, she will send it to the records office.",
+            "why": "ประโยคนี้บอกว่าหลังวันศุกร์จะส่งแฟ้มไปไหน เป็นเรื่องที่ยังไม่เกิด แต่โจทย์ถามว่า now (ตอนนี้)"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "คำตอบมักใช้คนละคำกับในเรื่อง",
+      "paragraphs": [
+        "ตัวเลือกที่ถูกมักไม่ได้ลอกประโยคในเรื่องมาตรง ๆ แต่เขียนใหม่ด้วยคำอื่นที่ความหมายเท่ากัน",
+        "ตัวเลือกที่มีคำเหมือนในเรื่องจึงไม่ได้ถูกเสมอไป ให้แปลทั้งสองประโยคเป็นไทย แล้วดูว่าบอกเรื่องเดียวกันไหม"
+      ],
+      "table": {
+        "head": [
+          "ในเรื่อง",
+          "ในตัวเลือก",
+          "ทั้งคู่แปลว่า"
+        ],
+        "rows": [
+          [
+            "It is free of charge.",
+            "You do not have to pay.",
+            "ไม่ต้องเสียเงิน"
+          ],
+          [
+            "The gate is no longer used.",
+            "People have stopped using the gate.",
+            "ไม่ใช้ประตูนี้แล้ว"
+          ],
+          [
+            "It is next to the door.",
+            "It is beside the door.",
+            "อยู่ข้างประตู"
+          ],
+          [
+            "Come no earlier than 9 a.m.",
+            "Come at 9 a.m. or later.",
+            "มาตั้งแต่ 9 โมงเป็นต้นไป"
+          ],
+          [
+            "It starts at 8.10 instead of 8.00.",
+            "It starts ten minutes later than before.",
+            "เริ่มช้ากว่าเดิม 10 นาที"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ในเรื่อง: Everyone except Tom has a key.\nตัวเลือก: Tom does not have a key.",
+          "notes": [
+            "except แปลว่า ยกเว้น ประโยคในเรื่องจึงแปลว่า ทุกคนมีกุญแจ ยกเว้นทอม",
+            "ตัวเลือกแปลว่า ทอมไม่มีกุญแจ",
+            "ใช้คนละคำ แต่บอกเรื่องเดียวกัน"
+          ],
+          "answer": "ตัวเลือกนี้ถูก"
+        },
+        {
+          "show": "ในเรื่อง: The pool is not open on Sunday.\nตัวเลือก: The pool is open on Sunday.",
+          "notes": [
+            "ในเรื่องบอกว่าสระไม่เปิดวันอาทิตย์ แต่ตัวเลือกบอกว่าเปิด",
+            "คำเหมือนกันเกือบทุกคำ ต่างกันที่ not คำเดียว ความหมายจึงตรงข้าม"
+          ],
+          "answer": "ตัวเลือกนี้ผิด แม้หน้าตาจะเหมือนในเรื่องมาก"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "อ่านแต่ละคู่ แล้วบอกว่าสองประโยคบอกเรื่องเดียวกันไหม",
+        "groups": [
+          "เรื่องเดียวกัน",
+          "ไม่ตรงกัน"
+        ],
+        "items": [
+          {
+            "text": "เรื่อง: Nobody was late.\nตัวเลือก: Everyone was on time.",
+            "group": 0,
+            "why": "Nobody was late แปลว่าไม่มีใครมาสาย ทุกคนจึงมาตรงเวลา"
+          },
+          {
+            "text": "เรื่อง: The meeting is at 2 p.m. instead of 1 p.m.\nตัวเลือก: The meeting is one hour earlier than before.",
+            "group": 1,
+            "why": "instead of 1 p.m. แปลว่าแทนเวลาเดิมคือบ่ายโมง จากบ่ายโมงเป็นบ่ายสองคือช้าลง แต่ earlier แปลว่าเร็วขึ้น"
+          },
+          {
+            "text": "เรื่อง: The tea costs less than the coffee.\nตัวเลือก: The coffee costs more than the tea.",
+            "group": 0,
+            "why": "ชาถูกกว่ากาแฟ ก็คือกาแฟแพงกว่าชา สลับที่กันแต่ความหมายเท่าเดิม"
+          },
+          {
+            "text": "เรื่อง: The room can hold up to ten people.\nตัวเลือก: Twelve people can use the room together.",
+            "group": 1,
+            "why": "up to ten แปลว่าไม่เกิน 10 คน 12 คนจึงเกิน"
+          },
+          {
+            "text": "เรื่อง: Do not pay until the bill arrives.\nตัวเลือก: Pay before you get the bill.",
+            "group": 1,
+            "why": "ในเรื่องบอกว่าอย่าเพิ่งจ่ายจนกว่าบิลจะมา แต่ตัวเลือกให้จ่ายก่อนได้บิล"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ถามว่าอะไรเกิดก่อน อะไรเกิดหลัง",
+      "paragraphs": [
+        "โจทย์อาจถามว่าเกิดอะไรขึ้น before (ก่อน) หรือ after (หลัง) เหตุการณ์หนึ่ง ระวังว่าสิ่งที่เขียนไว้ต้นประโยคอาจเกิดทีหลังก็ได้",
+        "ให้เขียนเลข 1 บนสิ่งที่เกิดก่อน และเลข 2 บนสิ่งที่เกิดทีหลัง แล้วค่อยตอบ"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ประโยค",
+          "ลำดับ"
+        ],
+        "rows": [
+          [
+            "before",
+            "ก่อน",
+            "Wash your hands before you eat.",
+            "1 ล้างมือ 2 กิน"
+          ],
+          [
+            "after",
+            "หลังจาก",
+            "After you eat, wash the plate.",
+            "1 กิน 2 ล้างจาน"
+          ],
+          [
+            "then, after that",
+            "จากนั้น หลังจากนั้น",
+            "Boil the water. Then add the rice.",
+            "1 ต้มน้ำ 2 ใส่ข้าว"
+          ],
+          [
+            "until",
+            "จนกว่า",
+            "Wait here until the bus comes.",
+            "1 รอ 2 รถมา"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "After Tom locked the door, he left.\nคำถาม: What did Tom do first? (ทอมทำอะไรก่อน)",
+          "notes": [
+            "After อยู่หน้า locked the door (ล็อกประตู) แปลว่า หลังจากล็อกประตู",
+            "เขียนเลข 1 บน locked และเลข 2 บน left (ออกไป)"
+          ],
+          "answer": "ล็อกประตูก่อน"
+        },
+        {
+          "show": "Before Tom left, he locked the door.\nคำถาม: What did Tom do first?",
+          "notes": [
+            "ประโยคนี้เขียน left ไว้ข้างหน้า แต่มีคำว่า Before แปลว่า ก่อนที่ทอมจะออกไป",
+            "เลข 1 จึงยังอยู่ที่ locked the door และเลข 2 อยู่ที่ left"
+          ],
+          "answer": "ล็อกประตูก่อนเหมือนเดิม ให้ดูคำว่า before ไม่ใช่ดูว่าเขียนอะไรก่อน"
+        },
+        {
+          "show": "Nida called the shop. Nobody answered, so she went there on foot.\nคำถาม: What happened after Nida had called the shop? (เกิดอะไรขึ้นหลังจากนิดาโทรไปที่ร้าน)",
+          "notes": [
+            "had called ในคำถามบอกว่าการโทรเกิดก่อน ให้เป็นเลข 1",
+            "ในเรื่องไม่มีคำว่า after จึงอ่านประโยคที่ต่อจากการโทร",
+            "Nobody answered แปลว่าไม่มีคนรับสาย แล้ว she went there on foot แปลว่าเธอเดินไปที่ร้าน"
+          ],
+          "answer": "ไม่มีคนรับสาย นิดาจึงเดินไปที่ร้าน"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "passage": "eru-lesson-door",
+      "task": {
+        "type": "order",
+        "prompt": "อ่านย่อหน้าแรก แล้วเรียงเหตุการณ์ตามลำดับที่เกิดจริง",
+        "items": [
+          "ไม่มีใครเปิดประตูห้อง 3 ได้",
+          "ยามลองกุญแจทุกดอก",
+          "ยามเรียกคุณสมศักดิ์",
+          "คุณสมศักดิ์มาเปลี่ยนตัวล็อก"
+        ],
+        "why": "จุดที่พลาดง่ายคือ \"Before the guard called Mr. Somsak, ... he had tried every key\" แปลว่าก่อนยามจะเรียกคุณสมศักดิ์ ยามลองกุญแจทุกดอกแล้ว การลองกุญแจจึงมาก่อน แม้จะเขียนไว้ท้ายประโยค"
+      }
+    },
+    {
+      "kind": "example",
+      "passage": "eru-lesson-folder",
+      "heading": "ดูวิธีทำเต็ม ๆ หนึ่งข้อ",
+      "question": "What will happen to the folder if nobody collects it by Friday?\n(1) Nida will keep it at the front desk.\n(2) It will go to another office.\n(3) It will be put back in the meeting room.\n(4) Nida will look for a name in it.",
+      "steps": [
+        "คำถามแปลว่า ถ้าไม่มีใครมารับแฟ้มภายในวันศุกร์ จะเกิดอะไรขึ้น ใช้ Friday เป็นคำสำคัญ",
+        "เจอ \"please collect it from Nida at the front desk by Friday\" แปลว่าให้มารับจากนิดาภายในวันศุกร์ ยังไม่บอกว่าจะเกิดอะไรต่อ",
+        "อ่านประโยคถัดไป \"After that, she will send it to the records office\" แปลว่าหลังจากนั้น เธอจะส่งไปที่ห้องเก็บเอกสาร ประโยคนี้คือหลักฐาน",
+        "หาตัวเลือกที่ความหมายเท่ากัน ข้อ 2 go to another office แปลว่าไปอยู่อีกห้องหนึ่ง ตรงกัน แม้ไม่มีคำว่า records",
+        "ข้อ 1 มีคำว่า Nida กับ front desk เหมือนในเรื่อง แต่นั่นคือก่อนวันศุกร์ ข้อ 3 กับข้อ 4 ไม่มีประโยคไหนบอกไว้"
+      ],
+      "answer": "ข้อ 2 It will go to another office."
+    },
+    {
+      "kind": "finish",
+      "passage": "eru-lesson-door",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "What should staff do before they use Room 3 again?",
+      "given": [
+        "คำถามแปลว่า พนักงานควรทำอะไรก่อนใช้ห้อง 3 อีกครั้ง คำสำคัญคือ before กับ Room 3",
+        "เจอในย่อหน้าที่สอง \"Before you use Room 3 again, please get a new key from the front desk\" แปลว่าก่อนใช้ห้อง 3 อีก ให้ไปรับกุญแจใหม่ที่โต๊ะด้านหน้า"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ตัวเลือกไหนความหมายเท่ากับหลักฐาน",
+        "options": [
+          {
+            "text": "Pick up another key",
+            "why": "pick up แปลว่าไปรับ another key คืออีกดอกหนึ่ง ก็คือ get a new key นั่นเอง"
+          },
+          {
+            "text": "Change the lock",
+            "why": "การเปลี่ยนตัวล็อกเป็นงานของคุณสมศักดิ์ และทำเสร็จไปแล้ว"
+          },
+          {
+            "text": "Call Mr. Somsak",
+            "why": "คนที่เรียกคุณสมศักดิ์คือยาม และเกิดขึ้นตั้งแต่ตอนเช้า"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "passage": "eru-lesson-stairs",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "What did the office put near the lifts?",
+      "given": [
+        "คำถามแปลว่า สำนักงานวางอะไรไว้ใกล้ลิฟต์ คำสำคัญคือ lifts (ลิฟต์) ให้หาคำนี้ในย่อหน้าแรก"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "อ่านประโยคที่มีคำว่า lifts ให้จบ แล้วเลือกคำตอบ",
+        "options": [
+          {
+            "text": "A table with fruit",
+            "why": "โต๊ะผลไม้อยู่ \"next to the stairs\" คือข้างบันได ไม่ใช่ใกล้ลิฟต์"
+          },
+          {
+            "text": "Bottles of water",
+            "why": "น้ำวางอยู่บนโต๊ะเดียวกับผลไม้ คือข้างบันได"
+          },
+          {
+            "text": "Nothing at all",
+            "why": "ประโยคเดียวกันบอกต่อว่า \"and nothing near the lifts\" แปลว่าไม่ได้วางอะไรไว้ใกล้ลิฟต์"
+          },
+          {
+            "text": "A sign about sport",
+            "why": "เรื่องพูดถึง sport (กีฬา) ก็จริง แต่ไม่มีประโยคไหนพูดถึงป้าย"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "eru-lesson-van",
+      "task": {
+        "type": "choose",
+        "prompt": "What will change at the train station from 1 July?",
+        "options": [
+          {
+            "text": "The van will no longer stop there.",
+            "why": "ที่ที่รถจะไม่จอดแล้วคือ the market (ตลาด) ไม่ใช่สถานีรถไฟ"
+          },
+          {
+            "text": "The van will leave ten minutes later.",
+            "why": "\"at 7.40 a.m. instead of 7.30 a.m.\" แปลว่าออก 7.40 น. แทนเวลาเดิม 7.30 น. จึงช้าลง 10 นาที"
+          },
+          {
+            "text": "The van will leave ten minutes earlier.",
+            "why": "ตัวเลข 10 นาทีถูกแล้ว แต่ทิศกลับกัน เวลาหลัง instead of คือเวลาเดิม รถจึงออกช้าลง ไม่ใช่เร็วขึ้น"
+          },
+          {
+            "text": "The evening van will leave at 7.40.",
+            "why": "7.40 a.m. เป็นเวลาเช้า ส่วนรถเที่ยวเย็น \"is not changing\" แปลว่าไม่เปลี่ยน"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "eru-lesson-stairs",
+      "task": {
+        "type": "choose",
+        "prompt": "What happened after the fruit table had been put by the stairs?",
+        "options": [
+          {
+            "text": "The office closed its lifts.",
+            "why": "เรื่องบอกว่า \"The lifts are still open to everyone\" แปลว่าทุกคนยังใช้ลิฟต์ได้"
+          },
+          {
+            "text": "More people joined the sports club.",
+            "why": "ชมรมกีฬาปิดไปแล้ว เพราะมีคนสมัครน้อย"
+          },
+          {
+            "text": "Nobody came for the fruit.",
+            "why": "ตรงกันข้าม \"Some came only for the fruit\" แปลว่าบางคนมาเพื่อผลไม้อย่างเดียว"
+          },
+          {
+            "text": "The stairs became busier.",
+            "why": "อ่านต่อจากเรื่องโต๊ะ จะเจอ \"more people began to use the stairs\" แปลว่ามีคนใช้บันไดมากขึ้น busier แปลว่ามีคนพลุกพล่านขึ้น จึงเป็นเรื่องเดียวกัน"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "eru-lesson-stairs",
+      "task": {
+        "type": "choose",
+        "prompt": "Why did the sports club close?",
+        "options": [
+          {
+            "text": "It did not have many members.",
+            "why": "หลัง because คือ \"few people joined\" แปลว่ามีคนสมัครน้อย ก็คือมีสมาชิกไม่มาก"
+          },
+          {
+            "text": "The office needed the money for fruit.",
+            "why": "ฟังดูเป็นไปได้ เพราะเรื่องบอกว่าโต๊ะผลไม้ถูกกว่าชมรม แต่ไม่ได้บอกว่าปิดชมรมเพื่อเอาเงินมาซื้อผลไม้"
+          },
+          {
+            "text": "People liked using the stairs better.",
+            "why": "เรื่องบอกว่าบางคนชอบเดินขึ้นบันได แต่ไม่ได้บอกว่านั่นทำให้ชมรมปิด"
+          },
+          {
+            "text": "It was too far from the office.",
+            "why": "ไม่มีประโยคไหนบอกว่าชมรมอยู่ที่ไหน ข้อนี้เราคิดเอง"
+          }
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี เริ่มจากตัวเลือกแล้วย้อนไปหาเรื่อง",
+    "passage": "eru-lesson-van",
+    "question": "Why will the van stop going to the market?\n(1) Few people get on there.\n(2) The market closes in the morning.\n(3) The road there is not wide enough.\n(4) The temple gate is closer to the office.",
+    "steps": [
+      "คำถามแปลว่า ทำไมรถจะเลิกไปที่ตลาด คราวนี้ลองหยิบตัวเลือกทีละข้อ แล้วถามว่า ชี้ประโยคในเรื่องได้ไหม",
+      "ข้อ 1 คนขึ้นน้อย กวาดตาทั้งเรื่องแล้ว ไม่มีประโยคบอกจำนวนคน ตัดทิ้ง",
+      "ข้อ 2 ตลาดปิดตอนเช้า ไม่มีประโยคบอกเวลาของตลาด ตัดทิ้ง",
+      "ข้อ 3 ถนนไม่กว้างพอ ชี้ได้ที่ \"because the road there is narrow\" คำว่า narrow แปลว่าแคบ ก็คือไม่กว้าง",
+      "ข้อ 4 ในเรื่องมีคำว่า temple gate จริง แต่ไม่ได้บอกว่าใกล้ที่ทำงานกว่า ตัดทิ้ง"
+    ],
+    "answer": "ข้อ 3 The road there is not wide enough."
+  },
+  "gate": {
+    "stimuli": [
+      {
+        "id": "eru-text-01",
+        "title": "Notice: Car park closed",
+        "text": "From Monday 3 June, the car park behind Building 2 will be closed for six weeks while a new roof is built.\n\nStaff who normally park there may use the field opposite the main gate. It is free, but it has only 40 spaces, and it is locked at 7 p.m. If you plan to stay later than that, please use the public car park on River Road. It is open all night and costs 40 baht a day. Give your ticket to the finance office, which will pay you back at the end of the month.\n\nMotorcycles are not affected, because they are kept in front of Building 1.\n\nThe field will be too wet to use after heavy rain. On those days, a sign will be put up at the main gate before 7 a.m."
+      },
+      {
+        "id": "eru-text-02",
+        "title": "E-mail: Your order of chairs",
+        "text": "Dear Ms. Ratana,\n\nThank you for your order of 30 folding chairs. We are writing because we can send only 20 of them this week. The other ten will come from our factory in Saraburi, and they should reach you by 18 August.\n\nYou do not have to pay for the second delivery. If you would rather receive all the chairs on the same day, please let us know by Wednesday, and we will keep the first 20 until the others arrive.\n\nWe also noticed that the order form says grey, but your e-mail mentioned blue chairs to match your meeting room. The price is the same for both colours. Please tell us today which colour you want, because we will pack the chairs tomorrow. If we do not hear from you, we will send the colour on the order form.\n\nYours sincerely,\nWichai\nSales Department"
+      },
+      {
+        "id": "eru-text-03",
+        "title": "Article: Signs that work",
+        "text": "Our office used to have more than twenty signs on its walls. When they were new, everyone read them. After a few weeks, people stopped seeing them, and the lights were left on all night again.\n\nSo a small team looked at each sign. One problem was the place. A sign about lights is useful next to the switch, but ours was on the door of the toilet. After the team had moved it, the lights were off almost every evening.\n\nThe other problem was the words. \"Please save water\" asks for something good, but it does not say how. The new sign says, \"Close the tap while you brush your teeth.\" It tells people exactly what to do. It is longer, yet it is easier to follow.\n\nBefore the team put up any new signs, they took all the old ones down. Today there are only six."
+      },
+      {
+        "id": "eru-text-04",
+        "title": "Instructions: How to borrow a projector",
+        "text": "1. Look at the calendar on the door of Room 5 to see if a projector is free on your day.\n2. Write your name and the time in the calendar. A booking without a name will be crossed out.\n3. Collect the projector from Room 5. Come no earlier than 30 minutes before your meeting. Show your staff card. The officer will not keep it, but she will write down the number.\n4. Test the projector before you leave the room. If it does not work, the officer will give you another one.\n5. Bring the projector back by 4.30 p.m. on the same day. If your meeting ends later, leave it with the guard at the front desk, not outside Room 5.\n\nYou may borrow one projector at a time. To use it outside the building, you need a letter signed by your head of section. Cables can be kept for up to three days."
+      }
+    ],
+    "items": [
+      {
+        "id": "eru-001",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-01",
+        "stem": "Why will the car park behind Building 2 be closed?",
+        "choices": [
+          "The ground is too wet.",
+          "It is moving to River Road.",
+          "It is getting a new roof.",
+          "It has too few spaces."
+        ],
+        "answer": 2,
+        "steps": [
+          "คำสำคัญคือ closed (ปิด) อยู่ในประโยคแรก",
+          "ประโยคเดียวกันบอกต่อว่า \"while a new roof is built\" แปลว่าระหว่างที่สร้างหลังคาใหม่",
+          "ส่วนพื้นเปียกกับที่จอดน้อยเป็นเรื่องของสนามอีกที่หนึ่ง"
+        ],
+        "trap": "หยิบเรื่องของที่จอดรถอีกแห่งมาตอบ",
+        "why": [
+          "พื้นเปียกเป็นเรื่องของสนามตรงข้ามประตูใหญ่ ไม่ใช่ลานจอดหลังอาคาร 2",
+          "ที่ River Road เป็นที่จอดรถสาธารณะอีกแห่ง ไม่มีประโยคไหนบอกว่าจะย้าย",
+          "ตรงกับ \"while a new roof is built\" แปลว่าระหว่างที่สร้างหลังคาใหม่",
+          "ที่จอดมีแค่ 40 คันเป็นเรื่องของสนาม ไม่ใช่เหตุที่ปิดลานนี้"
+        ]
+      },
+      {
+        "id": "eru-002",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-01",
+        "stem": "Where should staff who will work until 9 p.m. park?",
+        "choices": [
+          "Behind Building 2",
+          "On River Road",
+          "In front of Building 1",
+          "In the field"
+        ],
+        "answer": 1,
+        "steps": [
+          "สนาม \"is locked at 7 p.m.\" แปลว่าล็อกตอน 1 ทุ่ม คนที่อยู่ถึง 3 ทุ่มจึงใช้ไม่ได้",
+          "ประโยคถัดไปบอกว่า ถ้าจะอยู่ช้ากว่านั้น ให้ใช้ที่จอดรถสาธารณะบน River Road"
+        ],
+        "trap": "เจอเรื่องสนามก่อนแล้วตอบเลย โดยไม่ดูเวลาปิด",
+        "why": [
+          "ตรงนี้คือลานที่กำลังจะปิด",
+          "อยู่หลัง 7 p.m. ให้ใช้ที่นี่ \"If you plan to stay later than that, please use the public car park on River Road\"",
+          "หน้าอาคาร 1 เป็นที่จอดมอเตอร์ไซค์",
+          "สนามล็อกตอน 7 p.m. คนที่เลิกงาน 9 p.m. จะเอารถออกไม่ได้"
+        ]
+      },
+      {
+        "id": "eru-005",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-01",
+        "stem": "How will staff know that the field cannot be used?",
+        "choices": [
+          "They will see a sign at Building 2.",
+          "The field will be locked at 7 a.m.",
+          "The finance office will send them an e-mail.",
+          "There will be a sign at the main gate."
+        ],
+        "answer": 3,
+        "steps": [
+          "คำสำคัญคือ field (สนาม) กับ cannot be used (ใช้ไม่ได้) ในเรื่องเขียนว่า \"too wet to use\" แปลว่าเปียกเกินกว่าจะใช้",
+          "ประโยคถัดไปบอกว่าวันแบบนั้นจะติดป้ายที่ main gate (ประตูใหญ่)",
+          "ตัวเลือกที่พูดถึงป้ายมีสองข้อ ต้องดูว่าป้ายอยู่ตรงไหน"
+        ],
+        "trap": "จำได้ว่ามีป้าย แต่ไม่ได้ดูว่าติดตรงไหน",
+        "why": [
+          "มีป้ายจริง แต่ติดที่ประตูใหญ่ ไม่ใช่อาคาร 2",
+          "7 a.m. ในเรื่องคือเวลาที่ป้ายจะติดเสร็จ ส่วนสนามล็อกตอน 7 p.m.",
+          "งานของฝ่ายการเงินในเรื่องนี้คือคืนเงินค่าจอดรถ ไม่มีเรื่องส่งอีเมล",
+          "ย่อหน้าสุดท้ายบอกว่า \"a sign will be put up at the main gate\" แปลว่าจะติดป้ายที่ประตูใหญ่"
+        ]
+      },
+      {
+        "id": "eru-021",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-01",
+        "stem": "What should staff do to get back the money they pay on River Road?",
+        "choices": [
+          "Hand in their parking ticket",
+          "Show a staff card at the main gate",
+          "Park there until the end of the month",
+          "Ask the car park for a lower price"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำสำคัญคือ get back the money (ได้เงินคืน) ในเรื่องใช้คำว่า \"pay you back\"",
+          "อ่านทั้งประโยค \"Give your ticket to the finance office, which will pay you back at the end of the month\" แปลว่าให้ส่งตั๋วให้ฝ่ายการเงิน แล้วฝ่ายการเงินจะคืนเงินตอนสิ้นเดือน",
+          "end of the month บอกว่าได้เงินเมื่อไร ไม่ได้บอกว่าต้องทำอะไร"
+        ],
+        "trap": "เห็นคำว่า end of the month ในตัวเลือก แล้วเลือกเพราะคำเหมือนในเรื่อง",
+        "why": [
+          "hand in แปลว่าส่งให้ ตรงกับ \"Give your ticket to the finance office, which will pay you back\"",
+          "ประกาศพูดถึงประตูใหญ่เฉพาะเรื่องที่ตั้งสนามกับป้าย ไม่ได้ให้แสดงบัตรที่นั่น",
+          "สิ้นเดือนคือเวลาที่ได้เงินคืน ไม่ใช่ระยะเวลาที่ต้องจอด",
+          "ราคาคือวันละ 40 บาท ประกาศไม่ได้บอกว่าขอลดได้"
+        ]
+      },
+      {
+        "id": "eru-022",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-01",
+        "stem": "What will happen to staff who come to work by motorcycle?",
+        "choices": [
+          "They will have to park in the field.",
+          "They will pay 40 baht a day.",
+          "They will park where they do now.",
+          "They will have to leave before 7 p.m."
+        ],
+        "answer": 2,
+        "steps": [
+          "หาคำว่า motorcycle เจอในย่อหน้าที่สาม \"Motorcycles are not affected, because they are kept in front of Building 1\"",
+          "แปลว่ามอเตอร์ไซค์ไม่ได้รับผล เพราะจอดอยู่หน้าอาคาร 1",
+          "ไม่ได้รับผลก็คือทำเหมือนเดิม จึงตรงกับ park where they do now (จอดที่เดิม)"
+        ],
+        "trap": "เอากฎของรถยนต์มาใช้กับมอเตอร์ไซค์",
+        "why": [
+          "สนามมีไว้ให้รถที่เคยจอดหลังอาคาร 2 มอเตอร์ไซค์ไม่ต้องย้ายมา",
+          "40 บาทเป็นค่าจอดที่ River Road",
+          "not affected แปลว่าไม่ได้รับผล และตอนนี้จอดหน้าอาคาร 1 อยู่แล้ว จึงจอดที่เดิมต่อได้",
+          "7 p.m. เป็นเวลาล็อกสนาม ใช้กับคนที่จอดรถในสนามเท่านั้น"
+        ]
+      },
+      {
+        "id": "eru-006",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-02",
+        "stem": "What is the problem with the order?",
+        "choices": [
+          "Ms. Ratana has not paid for it yet.",
+          "Only part of it can be sent this week.",
+          "The factory can no longer make the chairs.",
+          "The chairs cost more than expected."
+        ],
+        "answer": 1,
+        "steps": [
+          "ผู้เขียนบอกเหตุที่เขียนมาตั้งแต่ย่อหน้าแรก \"We are writing because we can send only 20 of them this week\"",
+          "สั่ง 30 ตัว ส่งได้ 20 ตัว ก็คือส่งได้แค่บางส่วน (only part of it)"
+        ],
+        "trap": "เลือกปัญหาที่มักเจอตอนซื้อของ แต่เรื่องนี้ไม่ได้พูดถึง",
+        "why": [
+          "อีเมลไม่ได้พูดว่าเธอค้างจ่าย",
+          "สั่ง 30 ตัว แต่ \"we can send only 20 of them this week\" แปลว่าสัปดาห์นี้ส่งได้แค่ 20 ตัว",
+          "อีก 10 ตัวจะมาจากโรงงานที่ Saraburi โรงงานจึงยังส่งของได้",
+          "เรื่องราคามีประโยคเดียว คือสองสีราคาเท่ากัน ไม่ได้บอกว่าแพงขึ้น"
+        ]
+      },
+      {
+        "id": "eru-008",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-02",
+        "stem": "What should Ms. Ratana do if she wants all the chairs to come together?",
+        "choices": [
+          "Collect the chairs from Saraburi",
+          "Send the company a new order form",
+          "Contact the company by Wednesday",
+          "Pay the cost of the second delivery"
+        ],
+        "answer": 2,
+        "steps": [
+          "come together (มาพร้อมกัน) ในคำถาม คือ \"receive all the chairs on the same day\" (ได้ของวันเดียวกัน) ในเรื่อง",
+          "ประโยคเดียวกันบอกต่อว่า \"please let us know by Wednesday\" แปลว่ากรุณาบอกเราภายในวันพุธ"
+        ],
+        "trap": "หาคำว่า together ในเรื่องไม่เจอ แล้วคิดว่าเรื่องไม่ได้บอก",
+        "why": [
+          "Saraburi คือที่ตั้งโรงงาน อีเมลไม่ได้ให้เธอไปรับเอง",
+          "ไม่ต้องสั่งใหม่ อีเมลขอให้แจ้งบริษัทเท่านั้น",
+          "let us know แปลว่าบอกให้เรารู้ ก็คือติดต่อบริษัท และต้องทำภายในวันพุธ",
+          "ตรงข้ามกับ \"You do not have to pay for the second delivery\" แปลว่าไม่ต้องจ่ายค่าส่งรอบสอง"
+        ]
+      },
+      {
+        "id": "eru-009",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-02",
+        "stem": "What colour will the chairs be if Ms. Ratana does not reply?",
+        "choices": [
+          "Blue",
+          "Grey",
+          "The cheaper colour",
+          "Some grey and some blue"
+        ],
+        "answer": 1,
+        "steps": [
+          "does not reply (ไม่ตอบกลับ) คือ \"If we do not hear from you\" ในเรื่อง ท้ายประโยคบอกว่าจะส่ง \"the colour on the order form\" แปลว่าสีตามใบสั่ง",
+          "ยังไม่รู้ว่าสีอะไร จึงหาคำว่า order form อีกครั้ง เจอ \"the order form says grey\"",
+          "ต่อสองประโยคเข้าด้วยกัน จึงได้สีเทา"
+        ],
+        "trap": "อ่านประโยคเดียวแล้วจำสีสลับกัน ข้อนี้ต้องใช้สองประโยค",
+        "why": [
+          "สีน้ำเงินอยู่ในอีเมลที่เธอเคยส่งมา แต่บริษัทจะส่งตามใบสั่ง",
+          "บริษัทจะส่งสีตามใบสั่ง และ \"the order form says grey\" แปลว่าใบสั่งเขียนว่าสีเทา",
+          "ไม่มีสีไหนถูกกว่า \"The price is the same for both colours\"",
+          "ไม่มีประโยคไหนบอกว่าจะส่งสองสีปนกัน"
+        ]
+      },
+      {
+        "id": "eru-023",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-02",
+        "stem": "If Ms. Ratana asks for one delivery, what will happen to the first 20 chairs?",
+        "choices": [
+          "They will stay with the company for now.",
+          "They will be sent to her office this week.",
+          "They will go back to the factory in Saraburi.",
+          "They will be changed to another colour."
+        ],
+        "answer": 0,
+        "steps": [
+          "หา first 20 ในย่อหน้าที่สอง เจอ \"we will keep the first 20 until the others arrive\"",
+          "until แปลว่าจนกว่า เหตุการณ์จึงเรียงว่า 1 บริษัทเก็บไว้ 2 อีก 10 ตัวมาถึง",
+          "ระหว่างรอ เก้าอี้ 20 ตัวแรกจึงยังอยู่กับบริษัท"
+        ],
+        "trap": "จำประโยคแรกที่บอกว่าส่งได้สัปดาห์นี้ แล้วลืมว่าโจทย์เปลี่ยนเงื่อนไขเป็นส่งรอบเดียว",
+        "why": [
+          "ตรงกับ \"we will keep the first 20 until the others arrive\" แปลว่าจะเก็บ 20 ตัวแรกไว้จนกว่าอีก 10 ตัวจะมา",
+          "ส่งสัปดาห์นี้คือกรณีที่แบ่งส่งสองรอบ แต่โจทย์บอกว่าเธอขอส่งรอบเดียว",
+          "ของที่เกี่ยวกับ Saraburi คืออีก 10 ตัวที่จะมาจากโรงงาน",
+          "เรื่องสีอยู่คนละย่อหน้า และไม่ได้ขึ้นกับจำนวนรอบที่ส่ง"
+        ]
+      },
+      {
+        "id": "eru-024",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-02",
+        "stem": "Why does the company need to know the colour today?",
+        "choices": [
+          "The price will go up soon.",
+          "One of the colours has almost run out.",
+          "The factory needs a week to paint them.",
+          "It is going to pack the chairs tomorrow."
+        ],
+        "answer": 3,
+        "steps": [
+          "ถามด้วย Why จึงมองหา because ในประโยคที่มีคำว่า today",
+          "เจอ \"Please tell us today which colour you want, because we will pack the chairs tomorrow\"",
+          "แปลว่าช่วยบอกสีวันนี้ เพราะพรุ่งนี้จะแพ็กของแล้ว"
+        ],
+        "trap": "คิดเหตุผลเองจากประสบการณ์ซื้อของ ไม่ได้อ่านหลัง because",
+        "why": [
+          "เรื่องราคาบอกแค่ว่าสองสีราคาเท่ากัน ไม่ได้บอกว่าจะขึ้น",
+          "ไม่มีประโยคไหนบอกว่าสีใดใกล้หมด",
+          "เรื่องไม่ได้พูดถึงการทาสี",
+          "หลัง because คือ \"we will pack the chairs tomorrow\" แปลว่าพรุ่งนี้บริษัทจะแพ็กเก้าอี้"
+        ]
+      },
+      {
+        "id": "eru-011",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-03",
+        "stem": "According to the article, where should a sign about lights be?",
+        "choices": [
+          "On the door",
+          "On a wall with other signs",
+          "Near the tap",
+          "Beside the switch"
+        ],
+        "answer": 3,
+        "steps": [
+          "หาคำว่า lights ในย่อหน้าที่สอง",
+          "\"A sign about lights is useful next to the switch\" แปลว่าป้ายเรื่องไฟมีประโยชน์เมื่ออยู่ข้างสวิตช์",
+          "หลัง but คือที่เดิมของป้าย ไม่ใช่ที่ที่ควรอยู่"
+        ],
+        "trap": "เห็นคำว่า door ในเรื่องแล้วเลือกเลย",
+        "why": [
+          "ป้ายเคยติดตรงนี้แล้วไม่ได้ผล \"but ours was on the door of the toilet\" แปลว่าแต่ป้ายของเราอยู่ที่ประตูห้องน้ำ",
+          "เรื่องไม่ได้แนะนำให้ติดรวมกับป้ายอื่น และทีมยังลดจำนวนป้ายลงด้วย",
+          "ก๊อกน้ำเป็นเรื่องของป้ายประหยัดน้ำ",
+          "beside กับ next to แปลว่าข้าง ๆ เหมือนกัน ในเรื่องเขียนว่า \"useful next to the switch\""
+        ]
+      },
+      {
+        "id": "eru-013",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-03",
+        "stem": "Why is \"Close the tap while you brush your teeth\" easier to follow?",
+        "choices": [
+          "It is in a place that is easier to see.",
+          "It sounds more polite.",
+          "Its instruction is clear.",
+          "It is much shorter."
+        ],
+        "answer": 2,
+        "steps": [
+          "หาข้อความบนป้ายนี้ในย่อหน้าที่สาม แล้วอ่านประโยคถัดไป",
+          "\"It tells people exactly what to do\" แปลว่าบอกคนอย่างชัดเจนว่าให้ทำอะไร ตรงกับ clear instruction (คำสั่งที่ชัด)",
+          "ประโยคต่อมาบอกว่ายาวกว่า จึงตัดข้อที่ว่าสั้นกว่าทิ้ง"
+        ],
+        "trap": "ตอบตามความรู้สึกว่าป้ายสั้นหรือสุภาพย่อมดีกว่า ไม่ได้ดูว่าเรื่องบอกอะไร",
+        "why": [
+          "เรื่องตำแหน่งอยู่ในย่อหน้าก่อน และเป็นป้ายเรื่องไฟ",
+          "เรื่องไม่ได้บอกว่าป้ายไหนสุภาพกว่า",
+          "\"It tells people exactly what to do\" แปลว่าบอกชัดว่าต้องทำอะไร",
+          "กลับกัน ในเรื่องเขียนว่า \"It is longer\" แปลว่ายาวกว่า"
+        ]
+      },
+      {
+        "id": "eru-025",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-03",
+        "stem": "What happened after the signs had been on the walls for a few weeks?",
+        "choices": [
+          "Nobody noticed them any more.",
+          "Everyone read them.",
+          "The office put up twenty more.",
+          "Somebody took them home."
+        ],
+        "answer": 0,
+        "steps": [
+          "คำสำคัญคือ a few weeks (สองสามสัปดาห์) อยู่ในย่อหน้าแรก",
+          "\"After a few weeks, people stopped seeing them\" หลังผ่านไปสองสามสัปดาห์ คนก็เลิกสังเกตป้าย",
+          "ส่วน everyone read them เกิดก่อน ตอนป้ายยังใหม่"
+        ],
+        "trap": "หยิบสิ่งที่เกิดก่อนมาตอบ ทั้งที่โจทย์ถามว่า after",
+        "why": [
+          "\"people stopped seeing them\" แปลว่าคนเลิกมองเห็นป้าย ก็คือไม่มีใครสังเกตแล้ว",
+          "ทุกคนอ่านตอนที่ป้ายยังใหม่ \"When they were new, everyone read them\"",
+          "20 กว่าป้ายคือจำนวนที่มีอยู่แต่แรก ไม่ได้ติดเพิ่ม",
+          "ทีมเป็นคนเอาป้ายเก่าลงในตอนท้าย ไม่มีใครเอากลับบ้าน"
+        ]
+      },
+      {
+        "id": "eru-026",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-03",
+        "stem": "What happened after the team had moved the sign about lights?",
+        "choices": [
+          "The lights were left on all night again.",
+          "Staff turned the lights off more often.",
+          "People started to save more water.",
+          "The sign was put on the toilet door."
+        ],
+        "answer": 1,
+        "steps": [
+          "หาคำว่า moved ในย่อหน้าที่สอง \"After the team had moved it, the lights were off almost every evening\"",
+          "แปลว่าหลังจากทีมย้ายป้าย ไฟก็ปิดเกือบทุกเย็น",
+          "เทียบกับย่อหน้าแรกที่ไฟเปิดทิ้งทั้งคืน แปลว่าคนปิดไฟบ่อยขึ้น",
+          "ไฟเปิดทิ้งทั้งคืนกับป้ายบนประตูห้องน้ำ เกิดก่อนย้ายทั้งคู่"
+        ],
+        "trap": "ตัวเลือกที่เป็นเรื่องจริงแต่เกิดก่อน จะดูเหมือนถูกถ้าไม่ดูคำว่า after",
+        "why": [
+          "เรื่องนี้เกิดก่อนทีมจะย้ายป้าย อยู่ในย่อหน้าแรก",
+          "\"the lights were off almost every evening\" แปลว่าไฟปิดเกือบทุกเย็น ต่างจากเดิมที่เปิดทิ้งทั้งคืน",
+          "น้ำเป็นเรื่องของอีกป้ายหนึ่งในย่อหน้าที่สาม",
+          "ประตูห้องน้ำคือที่เดิมก่อนย้าย ไม่ใช่ที่ใหม่"
+        ]
+      },
+      {
+        "id": "eru-027",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-03",
+        "stem": "What did the team do before they put up new signs?",
+        "choices": [
+          "They read every sign to the staff.",
+          "They asked staff to write the words.",
+          "They counted six signs on the walls.",
+          "They removed all the old signs."
+        ],
+        "answer": 3,
+        "steps": [
+          "คำสำคัญคือ before กับ new signs เจอในย่อหน้าสุดท้าย",
+          "\"Before the team put up any new signs, they took all the old ones down\" แปลว่าก่อนติดป้ายใหม่ ทีมเอาป้ายเก่าลงหมด",
+          "เลข 1 คือเอาป้ายเก่าลง เลข 2 คือติดป้ายใหม่"
+        ],
+        "trap": "เห็นเลข 6 ในย่อหน้าเดียวกันแล้วเลือก ทั้งที่เป็นผลตอนท้าย",
+        "why": [
+          "ทีมดูป้ายทีละป้ายจริง แต่ไม่ได้อ่านให้พนักงานฟัง",
+          "เรื่องไม่ได้บอกว่าให้พนักงานช่วยคิดคำ",
+          "6 ป้ายคือจำนวนในวันนี้ หลังทำทุกอย่างเสร็จแล้ว",
+          "remove แปลว่าเอาออก ตรงกับ \"they took all the old ones down\""
+        ]
+      },
+      {
+        "id": "eru-016",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-04",
+        "stem": "How can staff find out if a projector is free?",
+        "choices": [
+          "By showing a staff card",
+          "By looking at the calendar",
+          "By asking the guard",
+          "By writing to the head of section"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำสำคัญคือ free ในที่นี้แปลว่าว่าง เจอในข้อ 1 ของวิธียืม",
+          "\"Look at the calendar on the door of Room 5 to see if a projector is free\" แปลว่าให้ดูปฏิทินที่ประตูห้อง 5 ว่ามีเครื่องว่างไหม"
+        ],
+        "trap": "เห็นชื่อคนในเรื่องแล้วคิดว่าต้องไปถามคนนั้น",
+        "why": [
+          "ต้องแสดงบัตรตอนมารับเครื่อง ไม่ใช่ตอนดูว่าเครื่องว่างไหม",
+          "อยู่ในข้อ 1 ของวิธียืม \"Look at the calendar ... to see if a projector is free\"",
+          "ยามรับเครื่องคืนในวันที่ประชุมเลิกช้า",
+          "หัวหน้าเกี่ยวข้องเมื่อจะนำเครื่องออกนอกอาคาร"
+        ]
+      },
+      {
+        "id": "eru-018",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-04",
+        "stem": "What should a person do with the projector if a meeting ends at 6 p.m.?",
+        "choices": [
+          "Leave it with the guard",
+          "Leave it outside Room 5",
+          "Keep it until the next morning",
+          "Give it to the head of section"
+        ],
+        "answer": 0,
+        "steps": [
+          "กำหนดคืนคือ 4.30 p.m. แต่ประชุมเลิก 6 p.m. จึงช้ากว่ากำหนด",
+          "หาประโยคที่พูดถึงกรณีนี้ \"If your meeting ends later, leave it with the guard\" แปลว่าถ้าเลิกช้ากว่านั้น ให้ฝากไว้กับยาม",
+          "ท้ายประโยคมี \"not outside Room 5\" ระวังคำว่า not"
+        ],
+        "trap": "เห็นคำว่า Room 5 ในเรื่องแล้วเลือกเลย ทั้งที่ข้างหน้ามี not",
+        "why": [
+          "6 p.m. เลยกำหนดคืน 4.30 p.m. จึงใช้ประโยค \"leave it with the guard at the front desk\"",
+          "ข้างหน้ามีคำว่า not \"not outside Room 5\" แปลว่าห้ามวางไว้หน้าห้อง 5",
+          "ต้องคืน on the same day คือภายในวันเดียวกัน",
+          "หัวหน้ามีหน้าที่เซ็นหนังสือเท่านั้น ไม่ได้รับคืนเครื่อง"
+        ]
+      },
+      {
+        "id": "eru-020",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-04",
+        "stem": "Your meeting starts at 10 a.m. When can you collect the projector?",
+        "choices": [
+          "At 9.15 a.m.",
+          "At 8.30 a.m.",
+          "At 9.40 a.m.",
+          "At 9 a.m."
+        ],
+        "answer": 2,
+        "steps": [
+          "หลักฐานคือ \"Come no earlier than 30 minutes before your meeting\" แปลว่าอย่ามาก่อนเวลาประชุมเกิน 30 นาที",
+          "ประชุม 10.00 น. ย้อนไป 30 นาทีคือ 9.30 น. จึงมารับได้ตั้งแต่ 9.30 น.",
+          "ดูตัวเลือกที่อยู่หลัง 9.30 น. มี 9.40 a.m. ข้อเดียว"
+        ],
+        "trap": "แปล no earlier than ผิดเป็น ต้องมาก่อนอย่างน้อย",
+        "why": [
+          "ยังเร็วไป ก่อนประชุมถึง 45 นาที",
+          "ก่อนประชุมชั่วโมงครึ่ง เร็วกว่าที่กำหนดมาก",
+          "ก่อนประชุม 20 นาที อยู่ในช่วงตั้งแต่ 9.30 น. ถึงเวลาประชุม จึงรับได้",
+          "ถ้าแปล no earlier than ว่าต้องมาก่อนอย่างน้อย 30 นาที จะเลือกข้อนี้ แต่ความหมายจริงคือห้ามมาเร็วกว่า 30 นาที"
+        ]
+      },
+      {
+        "id": "eru-028",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-04",
+        "stem": "What should staff do after they get the projector but before they leave Room 5?",
+        "choices": [
+          "Write their name in the calendar",
+          "Give their staff card to the officer to keep",
+          "Get a letter from their head of section",
+          "Make sure that it works"
+        ],
+        "answer": 3,
+        "steps": [
+          "โจทย์ถามช่วงหลังรับเครื่อง แต่ก่อนออกจากห้อง ให้หาประโยคที่มี before you leave the room",
+          "เจอ \"Test the projector before you leave the room\" คำว่า test แปลว่าลองดู",
+          "make sure that it works แปลว่าดูให้แน่ใจว่าใช้งานได้ ความหมายเท่ากัน"
+        ],
+        "trap": "ทุกตัวเลือกมีคำจากในเรื่อง แต่เกิดคนละช่วงเวลา",
+        "why": [
+          "ทำตั้งแต่ตอนจอง ก่อนวันมารับเครื่อง",
+          "บัตรแค่แสดงให้ดู \"The officer will not keep it\" แปลว่าเจ้าหน้าที่ไม่ได้เก็บบัตรไว้",
+          "ต้องมีหนังสือเฉพาะตอนนำเครื่องออกนอกอาคาร",
+          "ตรงกับ \"Test the projector before you leave the room\" แปลว่าลองเครื่องก่อนออกจากห้อง"
+        ]
+      },
+      {
+        "id": "eru-029",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.detail",
+        "stimulusId": "eru-text-04",
+        "stem": "Who needs a letter signed by the head of section?",
+        "choices": [
+          "Someone who will show slides in another building",
+          "Someone whose meeting will end after 4.30 p.m.",
+          "Someone who wants to keep the cables for three days",
+          "Someone who has been given a projector that is broken"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำสำคัญคือ letter (หนังสือ) เจอในย่อหน้าสุดท้าย \"To use it outside the building, you need a letter signed by your head of section\"",
+          "outside the building แปลว่านอกอาคาร",
+          "ไล่ดูว่าใครใช้เครื่องนอกอาคาร in another building แปลว่าในอีกตึกหนึ่ง จึงเข้ากรณีนี้"
+        ],
+        "trap": "เลือกคนที่ทำอะไรไม่เหมือนคนอื่น โดยไม่กลับไปดูว่าหนังสือใช้กับกรณีไหน",
+        "why": [
+          "\"To use it outside the building, you need a letter\" แปลว่าถ้าจะใช้นอกอาคาร ต้องมีหนังสือ ตึกอื่นก็คือนอกอาคาร",
+          "คนที่ประชุมเลิกช้าให้ฝากเครื่องไว้กับยาม ไม่ต้องมีหนังสือ",
+          "สายเก็บไว้ได้ไม่เกิน 3 วันอยู่แล้ว ไม่ต้องขอหนังสือ",
+          "ถ้าเครื่องเสีย เจ้าหน้าที่จะเปลี่ยนเครื่องให้"
+        ]
+      }
+    ]
+  }
+}

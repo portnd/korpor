@@ -1,7 +1,7 @@
 {
   "skill": "en-reading",
   "title": "การอ่าน: อ่านคำถามก่อน แล้วหาหลักฐาน",
-  "minutes": 15,
+  "minutes": 18,
   "goal": "อ่านข้อความสั้นภาษาอังกฤษแล้วตอบได้โดยชี้ประโยคที่เป็นหลักฐาน ไม่ต้องแปลทุกคำ",
   "sections": [
     {
@@ -9,6 +9,26 @@
       "paragraphs": [
         "หลายคนหมดเวลาเพราะแปลทีละคำตั้งแต่บรรทัดแรก ข้อสอบไม่ได้ให้คะแนนการแปล ให้คะแนนการหาคำตอบเจอ",
         "ถ้าเจอคำที่ไม่รู้จัก ให้ข้ามไปก่อน หลายคำไม่มีผลกับคำตอบเลย"
+      ],
+      "examples": [
+        {
+          "show": "The pharmacy is adjacent to the bank. It opens at 8 a.m.\nคำถาม: What time does the pharmacy open? (ร้านยาเปิดกี่โมง)",
+          "notes": [
+            "สมมติว่าไม่รู้จักคำว่า adjacent ให้ข้ามไปก่อน",
+            "คำถามถามเวลาเปิด หาคำว่า open ในเรื่อง เจอในประโยคที่สอง It opens at 8 a.m.",
+            "ได้คำตอบแล้ว คำว่า adjacent ไม่มีผลกับข้อนี้เลย"
+          ],
+          "answer": "At 8 a.m. (แปดโมงเช้า)"
+        },
+        {
+          "show": "The pharmacy is adjacent to the bank. The two buildings share one wall.\nคำถาม: Where is the pharmacy? (ร้านยาอยู่ตรงไหน)\n(next to the bank ติดกับธนาคาร / far from the bank ไกลจากธนาคาร)",
+          "notes": [
+            "คราวนี้ถามว่าอยู่ตรงไหน ประโยคแรกตอบเรื่องนี้ คำว่า adjacent จึงข้ามไม่ได้",
+            "ไม่รู้คำแปลก็อ่านประโยคถัดไป share one wall แปลว่าใช้ผนังเดียวกัน",
+            "สองตึกใช้ผนังเดียวกันได้ ต้องอยู่ติดกัน adjacent to จึงแปลว่าอยู่ติดกับ"
+          ],
+          "answer": "next to the bank ข้ามคำยากได้เฉพาะตอนที่คำถามไม่ได้ถามถึงมัน"
+        }
       ]
     },
     {
@@ -19,6 +39,30 @@
         "อ่านเรื่องผ่าน ๆ หนึ่งรอบ ให้รู้ว่าแต่ละย่อหน้าพูดเรื่องอะไร",
         "กลับไปหาคำสำคัญของคำถาม แล้วอ่านประโยคนั้นกับประโยคข้าง ๆ ให้ละเอียด",
         "ตัดตัวเลือกที่ไม่มีหลักฐาน แล้วเลือกข้อที่ชี้ประโยคยืนยันได้"
+      ],
+      "examples": [
+        {
+          "show": "E-mail: Team lunch\nHi all,\nOur team lunch is on Friday at noon. We will meet at the Thai restaurant behind the office. Please tell Mali by Wednesday if you cannot eat seafood.\nTom\n\nWhat should staff who cannot eat seafood do?\n1) Go to another restaurant\n2) Tell Mali by Wednesday\n3) Meet Tom on Friday morning",
+          "notes": [
+            "ขั้น 1 ดูรูปแบบ: เป็นอีเมล เรื่อง Team lunch (กินข้าวเที่ยงกับทีม)",
+            "ขั้น 2 อ่านคำถาม: คนที่กินอาหารทะเลไม่ได้ต้องทำอะไร คำสำคัญคือ seafood",
+            "ขั้น 3 อ่านผ่านหนึ่งรอบ: บอกวัน บอกที่ แล้วขอให้แจ้งเรื่องอาหาร",
+            "ขั้น 4 หา seafood: เจอ Please tell Mali by Wednesday if you cannot eat seafood. แปลว่าให้บอกมะลิภายในวันพุธ",
+            "ขั้น 5 ตัดข้อ 1 และ 3 เพราะไม่มีประโยคไหนบอกแบบนั้น"
+          ],
+          "answer": "ข้อ 2 Tell Mali by Wednesday"
+        },
+        {
+          "show": "Notice: Summer book sale\nAll children's books are half price this week. Other books are 10% cheaper. The sale ends on Sunday. The shop is closed on Monday.\n\nWhat is the last day of the sale?\n1) Sunday\n2) Monday",
+          "notes": [
+            "ขั้น 1 ดูรูปแบบ: เป็นประกาศลดราคาหนังสือ",
+            "ขั้น 2 อ่านคำถาม: วันสุดท้ายของการลดราคาคือวันไหน คำสำคัญคือ last day",
+            "ขั้น 3 อ่านผ่าน: สองประโยคแรกเรื่องส่วนลด สองประโยคหลังเรื่องวัน",
+            "ขั้น 4 ในเรื่องไม่มีคำว่า last day แต่มี The sale ends on Sunday. ซึ่ง ends แปลว่าจบ",
+            "ขั้น 5 ตัด Monday เพราะเรื่องบอกแค่ว่าร้านปิดวันจันทร์"
+          ],
+          "answer": "ข้อ 1 Sunday (วันอาทิตย์)"
+        }
       ]
     },
     {
@@ -56,7 +100,37 @@
             "ต้นเรื่อง ประโยคแรกของแต่ละย่อหน้า และท้ายเรื่อง"
           ]
         ]
-      }
+      },
+      "examples": [
+        {
+          "show": "Dear Mr. Lee,\nThank you for staying at our hotel. We would like to ask you about your stay. Please answer five short questions on our website.\n\nคำถาม: โรงแรมอยากให้คุณลีทำอะไร",
+          "notes": [
+            "ขึ้นต้นด้วย Dear เป็นจดหมายหรืออีเมล ให้หาว่าผู้เขียนอยากให้ทำอะไร",
+            "ประโยคแรกเป็นแค่คำขอบคุณ ยังไม่ใช่สิ่งที่ขอ",
+            "มองหา please เจอ Please answer five short questions on our website. แปลว่ากรุณาตอบคำถามสั้น ๆ ห้าข้อบนเว็บไซต์"
+          ],
+          "answer": "ตอบคำถามห้าข้อบนเว็บไซต์ของโรงแรม"
+        },
+        {
+          "show": "BIKES FOR RENT (จักรยานให้เช่า)\n100 baht a day. Helmet included. Lock: 20 baht extra.\n\nคำถาม: เช่าจักรยานหนึ่งวัน เอาหมวกกันน็อกและที่ล็อกด้วย จ่ายเท่าไร",
+          "notes": [
+            "เป็นโฆษณา ให้ดูตัวเลขและคำเงื่อนไข",
+            "Helmet included แปลว่ารวมหมวกกันน็อกแล้ว ไม่ต้องจ่ายเพิ่ม",
+            "20 baht extra แปลว่าจ่ายเพิ่มอีก 20 บาท สำหรับที่ล็อก",
+            "100 + 20 = 120"
+          ],
+          "answer": "120 บาท"
+        },
+        {
+          "show": "HOW TO USE THE GATE (วิธีใช้ประตู)\n1. Put your card on the reader.\n2. Wait for the green light.\n3. If the light is red, go to the front desk. Do not push the gate.\n\nคำถาม: ไฟขึ้นสีแดง ต้องทำอย่างไร",
+          "notes": [
+            "เป็นวิธีทำทีละขั้น คำถามเป็นเหตุการณ์ ให้หาข้อที่มี if",
+            "เจอ If the light is red (ถ้าไฟเป็นสีแดง)",
+            "อ่านต่อ go to the front desk แปลว่าไปที่โต๊ะด้านหน้า และ Do not push the gate แปลว่าอย่าดันประตู"
+          ],
+          "answer": "ไปที่โต๊ะด้านหน้า และไม่ดันประตู"
+        }
+      ]
     },
     {
       "heading": "คำถามแต่ละแบบมีวิธีหาคำตอบ",
@@ -75,7 +149,7 @@
           [
             "What is the purpose?",
             "เขียนเพื่ออะไร",
-            "ถามว่าผู้เขียนอยากให้ผู้อ่านรู้หรือทำอะไร"
+            "ถามตัวเองว่า อ่านจบแล้ว ผู้เขียนอยากให้ผู้อ่านรู้อะไรหรือทำอะไร"
           ],
           [
             "How much / When / Why?",
@@ -85,12 +159,12 @@
           [
             "The word \"they\" refers to ...",
             "คำนี้หมายถึงอะไร",
-            "ส่วนมากย้อนไปหาคำนามข้างหน้า แล้วลองใส่แทน"
+            "ส่วนมากย้อนไปหาคำนามข้างหน้า แล้วเอาคำนั้นไปวางแทน อ่านดูว่ารู้เรื่องไหม"
           ],
           [
             "The word ... is closest in meaning to",
             "ความหมายในเรื่องนี้",
-            "ลองใส่ตัวเลือกแทน แล้วดูว่าเข้ากับประโยครอบ ๆ ไหม"
+            "เอาตัวเลือกทีละข้อไปวางตรงคำที่ถาม แล้วอ่านทั้งประโยค ข้อที่เข้ากับประโยครอบ ๆ คือคำตอบ"
           ],
           [
             "What can be inferred?",
@@ -103,7 +177,47 @@
             "ตรวจทีละข้อ ข้อที่ขัดกับเรื่องคือคำตอบ"
           ]
         ]
-      }
+      },
+      "examples": [
+        {
+          "show": "Walking is good for your heart. It also helps you sleep well. Best of all, it costs nothing.\n\nWhat is the best title? (ชื่อเรื่องที่เหมาะที่สุด)\n1) How to Sleep Better\n2) Why Walking Is a Good Choice\n3) All Kinds of Sport",
+          "notes": [
+            "ทั้งสามประโยคบอกข้อดีของการเดิน คือดีต่อหัวใจ ช่วยให้หลับดี และไม่เสียเงิน",
+            "ข้อ 1 แปลว่าทำอย่างไรให้หลับดีขึ้น พูดถึงแค่ประโยคที่สอง แคบเกินไป",
+            "ข้อ 3 แปลว่ากีฬาทุกชนิด เรื่องนี้พูดแค่การเดิน กว้างเกินไป",
+            "ข้อ 2 แปลว่าทำไมการเดินจึงเป็นทางเลือกที่ดี คลุมครบทั้งสามประโยค"
+          ],
+          "answer": "ข้อ 2 Why Walking Is a Good Choice"
+        },
+        {
+          "show": "Nida bought two mangoes for her neighbours. They were still green and hard.\n\nThe word \"They\" refers to _____. (คำว่า They หมายถึงอะไร)\n1) the mangoes (มะม่วง)\n2) her neighbours (เพื่อนบ้าน)",
+          "notes": [
+            "ประโยคเดิมคือ They were still green and hard. แปลว่า ยังเขียวและแข็งอยู่",
+            "เอา her neighbours ไปวางตรง They จะได้ Her neighbours were still green and hard. แปลว่าเพื่อนบ้านยังเขียวและแข็ง ฟังไม่รู้เรื่อง",
+            "เอา The mangoes ไปวางตรง They จะได้ The mangoes were still green and hard. แปลว่ามะม่วงยังเขียวและแข็ง รู้เรื่อง",
+            "คำนามที่อยู่ใกล้ที่สุดคือ neighbours แต่ไม่ใช่คำตอบ จึงต้องวางแทนแล้วอ่านดูทุกครั้ง"
+          ],
+          "answer": "ข้อ 1 the mangoes"
+        },
+        {
+          "show": "The box was very light. I could lift it with one finger.\n(ฉันยกมันได้ด้วยนิ้วเดียว)\n\nThe word \"light\" is closest in meaning to _____.\n1) bright (สว่าง)\n2) not heavy (ไม่หนัก)",
+          "notes": [
+            "light มีหลายความหมาย ทั้งสว่างและเบา ต้องดูในเรื่องนี้",
+            "เอาข้อ 1 ไปวางแทน light: The box was very bright. แปลว่ากล่องสว่างมาก ไม่เกี่ยวกับการยกด้วยนิ้วเดียว",
+            "เอาข้อ 2 ไปวางแทน: The box was not heavy. แปลว่ากล่องไม่หนัก จึงยกด้วยนิ้วเดียวได้"
+          ],
+          "answer": "ข้อ 2 not heavy"
+        },
+        {
+          "show": "The library opens at nine. Tom got there at half past eight and waited outside.\n(ทอมไปถึงแปดโมงครึ่ง แล้วรออยู่ข้างนอก)\n\nWhat can be inferred? (สรุปอะไรได้)\n1) Tom arrived before the library opened.\n2) Tom goes to the library every day.",
+          "notes": [
+            "จุดที่หนึ่ง ห้องสมุดเปิดเก้าโมง จุดที่สอง ทอมไปถึงแปดโมงครึ่ง",
+            "ต่อสองจุด: แปดโมงครึ่งมาก่อนเก้าโมง ทอมจึงไปถึงก่อนห้องสมุดเปิด แม้ในเรื่องไม่ได้เขียนตรง ๆ",
+            "ข้อ 2 บอกว่าไปทุกวัน ในเรื่องพูดถึงแค่ครั้งนี้ จึงเดาเกินเรื่อง"
+          ],
+          "answer": "ข้อ 1 Tom arrived before the library opened."
+        }
+      ]
     },
     {
       "heading": "กวาดตาหาคำ (scanning)",
@@ -134,7 +248,38 @@
             "from Monday to Friday"
           ]
         ]
-      }
+      },
+      "examples": [
+        {
+          "show": "Room 1: English, 9 a.m.\nRoom 2: Computer, 10 a.m.\nRoom 3: First aid, 1 p.m.\nRoom 4: Cooking, 3 p.m.\n\nคำถาม: Which room is for the first aid class? (อบรมปฐมพยาบาลอยู่ห้องไหน)",
+          "notes": [
+            "สิ่งที่ต้องหามีอย่างเดียวคือ First aid (ปฐมพยาบาล)",
+            "บรรทัดแรกเขียนว่า English ไม่ใช่คำที่หา เลื่อนลงบรรทัดต่อไป",
+            "บรรทัดที่สองเขียนว่า Computer ยังไม่ใช่ เลื่อนลงอีก",
+            "บรรทัดที่สามเขียนว่า First aid เจอแล้ว หยุดตรงนี้",
+            "ดูต้นบรรทัดเดียวกัน เขียนว่า Room 3 ไม่ต้องอ่านบรรทัดที่เหลือ"
+          ],
+          "answer": "Room 3"
+        },
+        {
+          "show": "ในเรื่อง: Each visitor can bring up to two bags.\n\nข้อไหนความหมายตรงกัน\n1) Visitors can bring two bags or fewer.\n2) Visitors can bring two bags or more.",
+          "notes": [
+            "up to two แปลว่าไม่เกินสอง คือมากที่สุดสองใบ น้อยกว่านั้นก็ได้",
+            "two or fewer แปลว่าสองหรือน้อยกว่า ตรงกัน",
+            "two or more แปลว่าสองหรือมากกว่า สามใบก็ได้ ไม่ตรง"
+          ],
+          "answer": "ข้อ 1 ใช้คนละคำ แต่ความหมายเท่ากัน"
+        },
+        {
+          "show": "ในเรื่อง: Each visitor must bring at least two photos.\n\nข้อไหนความหมายตรงกัน\n1) Visitors must bring two photos or fewer.\n2) Visitors must bring two photos or more.",
+          "notes": [
+            "ประโยคคล้ายตัวอย่างที่แล้ว แต่คำหน้าเลขเปลี่ยนเป็น at least",
+            "at least two แปลว่าอย่างน้อยสอง คือสองรูปขึ้นไป",
+            "ตรงกับ two or more (สองหรือมากกว่า)"
+          ],
+          "answer": "ข้อ 2 เจอตัวเลขแล้วต้องอ่านคำหน้าตัวเลขด้วย"
+        }
+      ]
     },
     {
       "heading": "ตัวเลือกผิดมีหน้าตาซ้ำ ๆ",
@@ -146,6 +291,44 @@
         "พูดเกินเรื่อง มีคำอย่าง \"all\", \"always\", \"never\" หรือ \"only\" ทั้งที่เรื่องมีข้อยกเว้น",
         "จริงในชีวิตทั่วไป แต่ในเรื่องไม่ได้พูดถึง",
         "เป็นรายละเอียดเล็ก ๆ แต่คำถามถามใจความทั้งเรื่อง"
+      ],
+      "examples": [
+        {
+          "show": "ในเรื่อง: The shop closes at six. The café next door closes at four.\n(ร้านปิดหกโมง ส่วนร้านกาแฟข้าง ๆ ปิดสี่โมง)\n\nตัวเลือก: The shop closes at four.\nตัวเลือกนี้ถูกหรือผิด",
+          "notes": [
+            "shop, closes และ four มีในเรื่องทุกคำ จึงดูเหมือนถูก",
+            "กลับไปดูว่า four เป็นเวลาของใคร เรื่องบอกว่าเป็นเวลาของ café (ร้านกาแฟ)",
+            "ตัวเลือกเอาเวลาของร้านกาแฟมาใส่ให้ร้านแรก"
+          ],
+          "answer": "ผิด เป็นการสลับเวลา ร้านปิด at six (หกโมง)"
+        },
+        {
+          "show": "เรื่อง ก: Most buses stop here, but Bus 9 does not.\nเรื่อง ข: Every bus stops here.\n\nตัวเลือก: All buses stop here. (รถเมล์ทุกสายจอดที่นี่)\nตัวเลือกนี้ตรงกับเรื่องไหน",
+          "notes": [
+            "เรื่อง ก Most แปลว่าส่วนใหญ่ และบอกว่าสาย 9 ไม่จอด จึงพูดว่า All (ทั้งหมด) ไม่ได้",
+            "เรื่อง ข Every แปลว่าทุก ไม่มีข้อยกเว้น จึงตรงกับ All",
+            "คำว่า all ไม่ได้ผิดเสมอไป ให้กลับไปหาข้อยกเว้นในเรื่องก่อน"
+          ],
+          "answer": "ตรงกับเรื่อง ข ส่วนเรื่อง ก ตัวเลือกนี้พูดเกินเรื่อง"
+        },
+        {
+          "show": "ในเรื่อง: Mr. Dee grows vegetables behind his house. He gives some of them to his neighbours.\n(คุณดีปลูกผักหลังบ้าน แล้วแบ่งให้เพื่อนบ้าน)\n\nWhat does the text say about Mr. Dee?\n1) He shares his vegetables.\n2) He knows that vegetables are good for health.",
+          "notes": [
+            "ข้อ 2 แปลว่าเขารู้ว่าผักดีต่อสุขภาพ ฟังแล้วน่าจะจริง",
+            "แต่ในเรื่องไม่มีคำไหนพูดถึงสุขภาพเลย ชี้หลักฐานไม่ได้",
+            "ข้อ 1 shares แปลว่าแบ่งปัน ตรงกับ He gives some of them to his neighbours."
+          ],
+          "answer": "ข้อ 1 ส่วนข้อ 2 เรื่องไม่ได้พูดถึง"
+        },
+        {
+          "show": "Our office now uses less power. We turn off the lights at noon. We also use fans more than air conditioners.\n\nWhat is the main idea? (ใจความสำคัญคืออะไร)\n1) The office turns off the lights at noon.\n2) The office has found ways to save power.",
+          "notes": [
+            "ข้อ 1 แปลว่าที่ทำงานปิดไฟตอนเที่ยง เป็นเรื่องจริงในประโยคที่สอง",
+            "แต่คำถามถามทั้งเรื่อง ข้อ 1 ไม่คลุมเรื่องพัดลม",
+            "ข้อ 2 แปลว่าที่ทำงานมีวิธีประหยัดไฟ คลุมทั้งเรื่องปิดไฟและใช้พัดลม"
+          ],
+          "answer": "ข้อ 2 ส่วนข้อ 1 จริงแต่เป็นแค่รายละเอียด"
+        }
       ]
     },
     {
@@ -159,6 +342,43 @@
         "\"unless\" เว้นแต่ว่า เช่น \"Do not drink it unless it is treated.\" คือดื่มได้เมื่อบำบัดแล้วเท่านั้น",
         "\"instead of\" แทนที่ ดูให้ดีว่าอะไรเก่า อะไรใหม่",
         "\"by Friday\" ไม่เกินวันศุกร์ ส่วน \"until Friday\" จนถึงวันศุกร์"
+      ],
+      "examples": [
+        {
+          "show": "Bus 12 no longer stops at the hospital. Bus 15 still stops there.\n\nคำถาม: จะไปโรงพยาบาล ต้องขึ้นสายไหน",
+          "notes": [
+            "สองประโยคมีคำว่า stops (จอด) และพูดถึงโรงพยาบาลเหมือนกัน",
+            "no longer แปลว่าไม่อีกต่อไป สาย 12 เคยจอด แต่ตอนนี้ไม่จอดแล้ว",
+            "still แปลว่ายังคง สาย 15 ยังจอดอยู่"
+          ],
+          "answer": "Bus 15"
+        },
+        {
+          "show": "Visitors cannot park here unless they have a blue card. Tom is a visitor. He only has a red card.\n\nคำถาม: ทอมจอดรถตรงนี้ได้ไหม",
+          "notes": [
+            "unless แปลว่าเว้นแต่ว่า แปลทั้งประโยคว่า ผู้มาติดต่อจอดตรงนี้ไม่ได้ เว้นแต่จะมีบัตรสีฟ้า",
+            "ข้อยกเว้นมีอย่างเดียวคือมีบัตรสีฟ้า",
+            "ทอมมีแต่บัตรสีแดง จึงไม่เข้าข้อยกเว้น"
+          ],
+          "answer": "จอดไม่ได้"
+        },
+        {
+          "show": "The class will meet in Room 5 instead of Room 2.\n\nคำถาม: ต้องไปเรียนห้องไหน",
+          "notes": [
+            "instead of แปลว่าแทนที่ คำที่ตามหลังคือของเดิมที่ไม่ใช้แล้ว",
+            "หลัง instead of คือ Room 2 จึงเป็นห้องเดิม",
+            "ห้องใหม่คือ Room 5 อย่าตอบเลขที่เห็นเป็นตัวสุดท้าย"
+          ],
+          "answer": "Room 5"
+        },
+        {
+          "show": "ป้าย ก: Please return this book by Friday.\nป้าย ข: Please keep this book until Friday.\n\nคำถาม: วันนี้วันพุธ อ่านจบแล้ว เอาหนังสือไปคืนวันนี้ได้ตามป้ายไหน",
+          "notes": [
+            "ป้าย ก return แปลว่าคืน by Friday แปลว่าไม่เกินวันศุกร์ คืนวันพุธก็ยังทันกำหนด",
+            "ป้าย ข keep แปลว่าเก็บไว้ until Friday แปลว่าจนถึงวันศุกร์ วันพุธยังต้องเก็บไว้ก่อน"
+          ],
+          "answer": "ป้าย ก"
+        }
       ]
     }
   ],

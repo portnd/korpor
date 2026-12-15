@@ -2,10 +2,12 @@ import type { ReactNode } from 'react';
 
 /** Widest cell per column, added up: past this many letters a phone cannot show the columns side by side. */
 const FITS_A_PHONE = 30;
+/** Thai vowels and tone marks above or below a letter take no width. */
+const width = (s: string): number => s.replace(/\p{M}/gu, '').length;
 
 /** Short tables stay tables everywhere. Tables of sentences become cards on a phone; the roles keep them tables for screen readers. */
 export function LessonTable({ head, rows }: { head: string[]; rows: string[][] }): ReactNode {
-  const widest = head.reduce((sum, h, i) => sum + Math.max(h.length, ...rows.map((r) => r[i]?.length ?? 0)), 0);
+  const widest = head.reduce((sum, h, i) => sum + Math.max(width(h), ...rows.map((r) => width(r[i] ?? ''))), 0);
   return (
     <div className="overflow-x-auto rounded-lg border border-rule bg-sheet">
       <table role="table" className={`w-full text-left ${widest > FITS_A_PHONE ? 'cards' : ''}`}>

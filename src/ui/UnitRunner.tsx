@@ -1,0 +1,117 @@
+'use client';
+import Link from 'next/link';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { reachUnitAction } from '@/app/actions';
+import type { Unit, UnitStep } from '@/content/schema';
+import { GATE_PASS, GATE_SIZE, type UnitStage } from '@/engine/units';
+import { Examples } from './Examples';
+import { LessonTable } from './LessonTable';
+import { Marked, Material } from './Question';
+import { StartButton } from './StartButton';
+import { blankAnswer, isReady, isRight, type TaskAnswer } from './unit-task';
+import { Steps, UnitTask } from './UnitTask';
+
+/** The unit without its gate: those questions and keys never reach the page. */
+export type OpenUnit = Pick<Unit, 'id' | 'skill' | 'title' | 'goal' | 'minutes' | 'steps' | 'again' | 'stimuli' | 'source'>;
+interface Props { unit: OpenUnit; /** Topic and place in it, such as "เงื่อนไขสัญลักษณ์ บทที่ 2 จาก 5". */ topic: string; at: number | 'again'; stage: UnitStage; waiting: string | null }
+
+const LABEL: Record<UnitStep['kind'], string> = { try: 'ลองก่อน ยังไม่คิดคะแนน', rule: 'หลักที่ต้องจำ', example: 'ดูวิธีทำ', finish: 'ทำต่อให้จบ', do: 'ทำเอง' };
+const NONE: TaskAnswer = { picks: [], typed: '' };
+
+/** One screen at a time: try, read one rule, follow a solution, finish one, do some alone, then the test. */
+export function UnitRunner({ unit, topic, at: start, stage, waiting }: Props): ReactNode {
+  const last = unit.steps.length;
+  const [at, setAt] = useState(start);
+  const [answer, setAnswer] = useState<TaskAnswer | null>(null);
+  const [checked, setChecked] = useState(false);
+  const [guessed, setGuessed] = useState(false);
+  const [shown, setShown] = useState(1);
+  const heading = useRef<HTMLHeadingElement>(null), result = useRef<HTMLDivElement>(null);
+  const step = at === 'again' ? { kind: 'example' as const, ...unit.again } : unit.steps[at];
+  const task = step !== undefined && 'task' in step ? step.task : null;
+  const current = task === null ? NONE : answer ?? blankAnswer(task);
+  const passage = step !== undefined && 'passage' in step ? unit.stimuli.find((s) => s.id === step.passage) : undefined;
+
+  const move = (to: number | 'again'): void => {
+    setAt(to); setAnswer(null); setChecked(false); setGuessed(false); setShown(1);
+    window.scrollTo({ top: 0 }); heading.current?.focus({ preventScroll: true });
+    // Losing one save costs a screen at most, and the next screen saves again.
+    if (typeof to === 'number') void reachUnitAction(unit.id, to).catch(() => undefined);
+  };
+  // On a phone the reasons land below the fold, so bring them up.
+  useEffect(() => {
+    if (!checked) return;
+    const top = result.current?.getBoundingClientRect();
+    if (top !== undefined && top.bottom > window.innerHeight - 90) result.current?.scrollIntoView({ block: 'nearest', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }, [checked, shown]);
+
+  const width = passage === undefined ? 'max-w-3xl' : 'max-w-3xl split:max-w-6xl';
+  const knows = step?.kind === 'try' && checked && task !== null && isRight(task, current) && !guessed;
+  const content = step === undefined ? null : (
+    <div className="space-y-5">
+      <p className="text-sm font-semibold text-print">{at === 'again' ? 'ยังไม่ผ่าน ไม่เป็นไร ดูวิธีทำอีกแบบก่อน' : LABEL[step.kind]}</p>
+      {'heading' in step && <h2>{step.heading}</h2>}
+      {step.kind === 'rule' && (
+        <>
+          {step.paragraphs?.map((p) => <p key={p} className="read">{p}</p>)}
+          {step.table !== undefined && <LessonTable head={step.table.head} rows={step.table.rows} />}
+          {step.list !== undefined && <ul className="list-disc space-y-2 pl-5 marker:text-print">{step.list.map((l) => <li key={l} className="read">{l}</li>)}</ul>}
+          <Examples list={step.examples} />
+          {unit.source !== undefined && <p className="text-sm text-soft">อ้างอิง: {unit.source}</p>}
+        </>
+      )}
+      {(step.kind === 'example' || step.kind === 'finish') && <p className="read font-[600]"><Marked text={step.question} /></p>}
+      {step.kind === 'example' && <><Steps list={step.steps} shown={shown} />{shown >= step.steps.length && <p className="read fade-in rounded-lg bg-tint p-4"><strong>คำตอบ </strong>{step.answer}</p>}</>}
+      {step.kind === 'finish' && <Steps list={step.given} shown={step.given.length} />}
+      {task !== null && <div className="scroll-mb-28"><UnitTask key={String(at)} task={task} skill={unit.skill} answer={current} checked={checked} onAnswer={setAnswer} name={`u${String(at)}`} seed={typeof at === 'number' ? at : last} /></div>}
+      <div ref={result} className="scroll-mb-28" />
+    </div>
+  );
+
+  const next = (): void => { move(at === 'again' ? last : at + 1); };
+  const back = at === 'again' || at === 0 ? null : <button type="button" className="btn btn-plain !px-3.5" onClick={() => { move(at - 1); }}>ย้อนกลับ</button>;
+  const action = ((): ReactNode => {
+    const main = 'btn btn-main grow !px-3.5 sm:min-w-44 sm:grow-0';
+    if (task !== null && !checked) return <button type="button" className={main} disabled={!isReady(task, current)} onClick={() => { setChecked(true); }}>ตรวจคำตอบ</button>;
+    if (step?.kind === 'example' && shown < step.steps.length) return <button type="button" className={main} onClick={() => { setShown(shown + 1); }}>ดูขั้นต่อไป</button>;
+    if (knows) return <><button type="button" className="btn btn-plain !px-3.5" onClick={next}>เรียนต่อ</button><button type="button" className={main} onClick={() => { move(last); }}>ทำได้แล้ว ไปทดสอบ</button></>;
+    return <button type="button" className={main} onClick={next}>ต่อไป</button>;
+  })();
+
+  return (
+    <main className="pb-32 short:pb-20 [--beside-bottom:6rem] [--beside-top:1rem] short:[--beside-bottom:4.5rem]">
+      <div className={`edge mx-auto ${width}`}>
+        <header className="space-y-1.5 pb-5 pt-2 short:pb-3 short:pt-1">
+          <div className="flex items-center justify-between gap-3 text-sm text-soft">
+            <Link href={`/lesson/${unit.skill}`} className="-ml-2 inline-flex min-h-11 shrink-0 items-center px-2 font-semibold text-print" aria-label="ออกจากบทนี้ กลับมาเรียนต่อได้">ออก</Link>
+            <h1 ref={heading} tabIndex={-1} className="truncate !text-base !outline-none">{unit.title}</h1>
+            <span className="shrink-0 tabular-nums">{typeof at === 'number' && at < last ? `${String(at + 1)} จาก ${String(last)}` : ''}</span>
+          </div>
+          {at === 0 && <p className="text-sm font-semibold text-print">{topic}</p>}
+          <div className="h-1.5 rounded-full bg-rule" role="progressbar" aria-label="เรียนไปแล้ว" aria-valuenow={typeof at === 'number' ? at : last} aria-valuemin={0} aria-valuemax={last}><div className="h-full rounded-full bg-print" style={{ width: `${String((100 * (typeof at === 'number' ? at : last)) / last)}%` }} /></div>
+        </header>
+        {step === undefined
+          ? (
+            <section className="sheet fade-in p-5 sm:p-7">
+              <h2 className="!text-2xl">{stage === 3 ? 'บทนี้แม่นแล้ว' : stage > 0 ? 'ผ่านบทนี้แล้ว' : 'ทดสอบท้ายบท'}</h2>
+              <p className="mt-2">{stage > 0 ? waiting ?? 'ถึงเวลาเช็กว่ายังทำได้อยู่ไหม' : `ข้อใหม่ ${String(GATE_SIZE)} ข้อ ถูก ${String(GATE_PASS)} ข้อขึ้นไปคือผ่าน ข้อที่ติ๊กว่าเดาไม่นับว่าถูก`}</p>
+              {stage === 0 && waiting !== null && <p className="mt-2 text-soft">{waiting}</p>}
+              <div className="mt-5 flex flex-wrap gap-3">
+                <StartButton kind="unit" unit={unit.id} plain={waiting !== null}>{stage > 0 ? `ทำข้อใหม่ ${String(GATE_SIZE)} ข้อ` : 'เริ่มทดสอบ'}</StartButton>
+                <button type="button" className="btn btn-plain" onClick={() => { move(0); }}>เรียนบทนี้ตั้งแต่ต้น</button>
+              </div>
+            </section>
+          )
+          : passage === undefined ? <div key={String(at)} className="fade-in">{content}</div>
+            : <div key={String(at)} className="fade-in space-y-5 split:grid split:grid-cols-2 split:items-start split:gap-8 split:space-y-0"><Material s={passage} peek />{content}</div>}
+        {at === 0 && !checked && <p className="mt-6 text-sm text-soft">บทนี้ใช้เวลาราว {unit.minutes} นาที เรียนจบแล้ว{unit.goal}</p>}
+      </div>
+      {step !== undefined && (
+        <footer className="dock"><div className={`edge mx-auto flex items-center justify-between gap-2 py-3 short:py-1.5 ${width}`}>
+          {step.kind === 'try' && !checked ? <label className="flex min-h-11 shrink-0 items-center gap-2.5 pr-2"><input type="checkbox" checked={guessed} onChange={(e) => { setGuessed(e.target.checked); }} className="size-5 accent-print" />ข้อนี้เดา</label> : back}
+          <div className="flex grow justify-end gap-2">{action}</div>
+        </div></footer>
+      )}
+    </main>
+  );
+}

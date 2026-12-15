@@ -1,4 +1,5 @@
 'use client';
+import Link from 'next/link';
 import { Fragment, useEffect, useRef, useState, type ReactNode } from 'react';
 import { describeFigure } from '@/engine/generators/figure';
 import type { Stimulus } from '@/engine/item';
@@ -40,7 +41,7 @@ export function StimulusView({ s }: { s: Stimulus }): ReactNode {
 }
 
 /** The material a question is about. Beside the question where there is room; otherwise above it, and one tap away once most of it has scrolled off. */
-function Material({ s, peek }: { s: Stimulus; peek: boolean }): ReactNode {
+export function Material({ s, peek }: { s: Stimulus; peek: boolean }): ReactNode {
   const box = useRef<HTMLDivElement>(null), drawer = useRef<HTMLDialogElement>(null);
   const [gone, setGone] = useState(false);
   useEffect(() => {
@@ -90,10 +91,12 @@ export function Question({ item, choice, feedback, onChoose, name, peek = false,
 export function Solution({ f }: { f: Feedback }): ReactNode {
   return (
     <section className="space-y-3 rounded-lg border border-rule bg-paper p-4 sm:p-5">
+      {f.why !== null && <p className="read !text-base"><strong className="text-wrong">ข้อที่คุณเลือก </strong>{f.why}</p>}
       <h3>วิธีคิด</h3>
       <ol className="list-decimal space-y-1.5 pl-5">{f.steps.map((s, i) => <li key={i} className="read !text-base">{s}</li>)}</ol>
       {f.trap !== null && <p className="read !text-base"><strong>จุดพลาด </strong>{f.trap}</p>}
       {f.source !== null && <p className="text-sm text-soft">อ้างอิง: {f.source}</p>}
+      {f.learn !== null && <p className="border-t border-rule pt-3">ยังไม่แน่ใจ <Link className="link inline-flex min-h-11 items-center font-semibold" href={f.learn.href}>เรียนเรื่อง{f.learn.label}</Link></p>}
     </section>
   );
 }

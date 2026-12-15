@@ -25,6 +25,11 @@ P0 = must hold in R1. P1 = private beta. P2 = later. "Check" is how we prove it.
 | LRN-5 | P0 | A learner can say "I guessed"; a guessed hit does not count as knowledge | Unit test |
 | LRN-6 | P0 | Difficulty follows the learner, aiming at about 78% success | Unit test and simulation |
 | LRN-7 | P0 | Skills are mixed within a session once introduced | Unit test on session assembly |
+| LRN-8 | P0 | A unit teaches one method: try, rule, full example, part-done solutions, own practice, then a test | Unit schema; content check |
+| LRN-9 | P0 | A unit is passed only by 4 of 5 new questions right, guesses not counted, and is asked again on two later days | Unit and integration tests |
+| LRN-10 | P0 | Answers given with help inside a unit never raise the ability estimate; the test questions do count | Integration test |
+| LRN-11 | P0 | In a unit's test every wrong choice has its own reason; any missed question links to where its topic is taught | Content check; integration test |
+| LRN-12 | P0 | Lessons can be found from the front page, the home screen and the menu, and a learner may start with a lesson before the first check | Browser test |
 
 ## 2. Question engine
 

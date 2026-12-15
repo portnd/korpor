@@ -1,0 +1,1181 @@
+{
+  "id": "en-context",
+  "skill": "en-reading",
+  "order": 302,
+  "title": "เดาความหมายของคำที่ไม่รู้ จากประโยครอบ ๆ",
+  "minutes": 13,
+  "goal": "หาความหมายของคำที่โจทย์ถามได้ แม้ไม่เคยเห็นคำนั้น หรือเป็นคำง่ายที่ใช้อีกความหมายหนึ่ง",
+  "patterns": [
+    "en-reading.vocabulary-in-context"
+  ],
+  "stimuli": [
+    {
+      "id": "eco-lesson-boat",
+      "title": "Notice: River boat tour",
+      "text": "The boat tour leaves every Saturday at 9 a.m. The boat is small and has only 12 seats. Please book your seat by Thursday, or there may be no place for you. You can pay in cash when you arrive."
+    },
+    {
+      "id": "eco-lesson-boxes",
+      "title": "E-mail: Boxes for the move",
+      "text": "We are moving to the new building next week. Please put your files in the boxes near the lift. The boxes are sturdy, so you can fill them with heavy books. Do not use the old plastic bags, because they break easily."
+    },
+    {
+      "id": "eco-lesson-canteen",
+      "title": "Notice: The staff canteen",
+      "text": "The staff canteen is now in a temporary building behind the car park. It will stay there for only six weeks. When the new kitchen on the first floor is ready, we will move back."
+    },
+    {
+      "id": "eco-lesson-lunch",
+      "title": "E-mail: Team lunch",
+      "text": "Tom is ill, so we have to cancel the team lunch on Thursday. Please do not go to the restaurant that day, because nobody will be there. We will choose a new date when he is better."
+    },
+    {
+      "id": "eco-lesson-train",
+      "title": "E-mail: New staff",
+      "text": "Four new officers will join us on Monday. Mr. Preecha will train them in the first week. He has worked here for 20 years and knows every step of the job. The lessons will be in Room 2 every morning."
+    },
+    {
+      "id": "eco-lesson-clinic",
+      "title": "Article: A morning at the clinic",
+      "text": "The queue at the clinic was long on Monday, but everyone was patient. Nobody pushed or complained. Some people read a book, and others talked quietly. The nurse thanked them all when the doctor was ready."
+    },
+    {
+      "id": "eco-lesson-mail",
+      "title": "Article: Writing a good e-mail",
+      "text": "A good work e-mail is concise. Most readers are busy, so they stop after the first few lines. Say what you need at the beginning, and leave out the things that the reader already knows. If you need three pages, it is better to meet."
+    },
+    {
+      "id": "eco-lesson-carpet",
+      "title": "Notice: Food in the meeting room",
+      "text": "Please do not eat in the meeting room. After the party last week, there were stains on the carpet. The cleaners washed it three times, but we can still see where the coffee was spilled. Next time, please use the kitchen."
+    }
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "passage": "eco-lesson-boat",
+      "task": {
+        "type": "choose",
+        "prompt": "The word \"book\" in the third sentence means ______.",
+        "options": [
+          {
+            "text": "read about",
+            "why": "book ที่แปลว่าหนังสือทำให้นึกถึงการอ่าน แต่ประโยคนี้พูดถึงที่นั่งบนเรือ อ่านที่นั่งไม่ได้"
+          },
+          {
+            "text": "reserve",
+            "why": "reserve แปลว่าจอง ที่นั่งมีแค่ 12 ที่ จึงต้องจองภายในวันพฤหัส ไม่อย่างนั้นอาจไม่มีที่ให้"
+          },
+          {
+            "text": "pay for",
+            "why": "ใส่แทนแล้วพออ่านได้ แต่ประโยคสุดท้ายบอกว่าจ่ายเงินตอนมาถึงได้ จึงไม่ใช่การจ่าย"
+          },
+          {
+            "text": "clean",
+            "why": "ไม่มีประโยคไหนให้ผู้โดยสารทำความสะอาด"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "หาคำที่โจทย์ถามให้เจอ แล้วอ่านทั้งประโยค",
+      "paragraphs": [
+        "โจทย์แบบนี้หยิบคำหนึ่งในเรื่องมาถามความหมาย และตัวเลือกก็เป็นภาษาอังกฤษ ในโจทย์ \"means\" แปลว่าหมายความว่า และ \"closest in meaning to\" แปลว่าความหมายใกล้ที่สุดกับ",
+        "ในกระดาษข้อสอบ โจทย์จะบอกเลขบรรทัด เช่น in line 6 ส่วนในแอปนี้แต่ละเครื่องตัดบรรทัดไม่เท่ากัน โจทย์จึงบอกเป็นลำดับประโยคแทน"
+      ],
+      "table": {
+        "head": [
+          "โจทย์เขียนว่า",
+          "แปลว่า",
+          "หาอย่างไร"
+        ],
+        "rows": [
+          [
+            "in line 6",
+            "ในบรรทัดที่ 6",
+            "นับบรรทัดจากบนลงล่าง ถ้าไม่เจอ ให้ดูบรรทัดก่อนหน้าและถัดไป"
+          ],
+          [
+            "the underlined word",
+            "คำที่ขีดเส้นใต้",
+            "มองหาเส้นใต้ในเรื่อง"
+          ],
+          [
+            "in the second sentence",
+            "ในประโยคที่สอง",
+            "ประโยคหนึ่งจบที่จุด . แล้วคำถัดไปขึ้นต้นด้วยตัวใหญ่"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Our shop is small. It sells tea and cakes. The staff are friendly.\n\nโจทย์: The word \"friendly\" in the third sentence means ______.",
+          "notes": [
+            "ประโยคที่หนึ่งจบที่ small. ประโยคที่สองจบที่ cakes.",
+            "ประโยคที่สามคือ The staff are friendly. แปลว่าพนักงานเป็นมิตร"
+          ],
+          "answer": "อ่านประโยค The staff are friendly."
+        },
+        {
+          "show": "Mr. Lee came at 9 a.m. with his son. They sat by the door.\n\nประโยคที่สองคือประโยคไหน",
+          "notes": [
+            "จุดหลัง Mr. และใน a.m. เป็นจุดของคำย่อ ประโยคยังไม่จบ",
+            "ประโยคแรกจบที่ with his son. (กับลูกชายของเขา)"
+          ],
+          "answer": "They sat by the door. (พวกเขานั่งข้างประตู)"
+        },
+        {
+          "show": "บรรทัด 1: Our office will move next month.\nบรรทัด 2: The new place is near the park, and\nบรรทัด 3: it has a large hall for meetings.\n\nโจทย์: The word \"hall\" (in line 3) means ______.",
+          "notes": [
+            "คำว่า hall อยู่บรรทัด 3 แต่ประโยคเริ่มตั้งแต่บรรทัด 2 ที่ The new place",
+            "ให้ย้อนไปอ่านตั้งแต่ต้นประโยค ที่ใหม่อยู่ใกล้สวน และมี large hall for meetings คือมีห้องใหญ่ไว้ประชุม"
+          ],
+          "answer": "hall คือห้องโถงใหญ่ ต้องอ่านทั้งประโยค ไม่ใช่แค่บรรทัดเดียว"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ปิดคำที่ไม่รู้ แล้วดูว่าประโยครอบ ๆ บอกอะไร",
+      "paragraphs": [
+        "ไม่รู้คำแปลก็ยังทำข้อนี้ได้ เพราะเรื่องมักบอกใบ้ไว้ในประโยคเดียวกันหรือประโยคถัดไป"
+      ],
+      "list": [
+        "เอานิ้วปิดคำที่โจทย์ถาม แล้วอ่านทั้งประโยค",
+        "อ่านประโยคก่อนหน้าและประโยคถัดไป แล้วเดาเป็นไทยว่าช่องที่ปิดไว้น่าจะแปลว่าอะไร",
+        "เอาตัวเลือกทีละข้อมาวางตรงช่องนั้น แล้วอ่านใหม่ทั้งสองประโยค"
+      ],
+      "examples": [
+        {
+          "show": "The road was narrow. Two cars could not pass each other.\n1) wide (กว้าง)   2) not wide (ไม่กว้าง)",
+          "notes": [
+            "ปิดคำว่า narrow จะได้ ถนนนั้น... รถสองคันสวนกันไม่ได้",
+            "วางข้อ 1: The road was wide. Two cars could not pass each other. ถนนกว้าง รถสวนกันไม่ได้ สองประโยคนี้ขัดกัน",
+            "วางข้อ 2: The road was not wide. Two cars could not pass each other. ถนนไม่กว้าง รถสวนกันไม่ได้ เข้ากันดี"
+          ],
+          "answer": "ข้อ 2 narrow แปลว่าแคบ"
+        },
+        {
+          "show": "Mali was exhausted. She had worked for 14 hours without a break.\n1) very happy (มีความสุขมาก)   2) very tired (เหนื่อยมาก)",
+          "notes": [
+            "วางในประโยคแรกอย่างเดียว Mali was very happy. กับ Mali was very tired. อ่านรู้เรื่องทั้งคู่ ยังเลือกไม่ได้",
+            "อ่านประโยคถัดไป แปลว่าเธอทำงานมา 14 ชั่วโมง ไม่ได้พักเลย",
+            "คนทำงานนานขนาดนั้นย่อมเหนื่อย"
+          ],
+          "answer": "ข้อ 2 exhausted แปลว่าเหนื่อยมาก ต้องอ่านเลยไปอีกประโยคจึงตอบได้"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The box was too heavy for one person, so Tom and Anan lifted it together.\n\nThe word \"lifted\" means ______.",
+        "options": [
+          {
+            "text": "raised",
+            "why": "raised แปลว่ายกขึ้น กล่องหนักเกินกว่าคนเดียวจะยก สองคนจึงช่วยกันยก"
+          },
+          {
+            "text": "rode",
+            "why": "rode แปลว่าขี่หรือนั่งไป คำว่า lift ที่เราเรียกว่าลิฟต์ทำให้นึกถึงการโดยสาร แต่คนขี่กล่องไม่ได้"
+          },
+          {
+            "text": "opened",
+            "why": "เปิดกล่องคนเดียวก็ได้ แม้กล่องจะหนัก คำใบ้คือ too heavy (หนักเกินไป)"
+          },
+          {
+            "text": "painted",
+            "why": "น้ำหนักของกล่องไม่เกี่ยวกับการทาสี"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "คำเล็ก ๆ ที่ช่วยบอกความหมาย",
+      "paragraphs": [
+        "บางคำบอกเราว่าสองส่วนของประโยคไปทางเดียวกันหรือตรงข้ามกัน เจอคำเหล่านี้ใกล้คำที่โจทย์ถาม ให้ใช้เป็นตัวช่วย"
+      ],
+      "table": {
+        "head": [
+          "คำช่วย",
+          "บอกว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "so, because",
+            "เป็นเหตุกับผลกัน",
+            "The floor was slippery, so Tom fell. พื้นทำให้ทอมล้ม slippery จึงแปลว่าลื่น"
+          ],
+          [
+            "but, instead of",
+            "ต่างกันหรือตรงข้ามกัน",
+            "The old fan was noisy, but the new one is silent. ตัวเก่าเสียงดัง ตัวใหม่จึงเงียบ"
+          ],
+          [
+            "such as",
+            "ยกตัวอย่าง",
+            "We sell stationery such as pens, paper and glue. มีปากกา กระดาษ กาว stationery จึงแปลว่าเครื่องเขียน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The first test was tough, but the second one was easy.\nคำว่า tough แปลว่าอะไร",
+          "notes": [
+            "ครึ่งหลัง the second one was easy แปลว่าครั้งที่สองง่าย",
+            "มี but (แต่) คั่นอยู่ ครั้งแรกจึงตรงข้ามกับง่าย"
+          ],
+          "answer": "tough แปลว่ายาก (สอบครั้งแรกยาก แต่ครั้งที่สองง่าย)"
+        },
+        {
+          "show": "The first test was tough, and the second one was hard too.\nคำว่า tough แปลว่าอะไร",
+          "notes": [
+            "คราวนี้ไม่มี but แต่มี and (และ) กับ too (ด้วยเหมือนกัน)",
+            "the second one was hard too แปลว่าครั้งที่สองก็ยากด้วยเหมือนกัน ครั้งแรกจึงยากไปด้วย"
+          ],
+          "answer": "tough แปลว่ายากเหมือนเดิม แต่คราวนี้ต้องคิดว่าคล้ายกัน ไม่ใช่ตรงข้าม"
+        },
+        {
+          "show": "The soup was bland, so I added some salt.\nคำว่า bland แปลว่าอะไร",
+          "notes": [
+            "ครึ่งหลัง so I added some salt แปลว่าฉันจึงเติมเกลือ",
+            "ถามตัวเองว่า ซุปแบบไหนทำให้ต้องเติมเกลือ"
+          ],
+          "answer": "bland แปลว่าจืด (ซุปจืด ฉันจึงเติมเกลือ)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำง่ายที่รู้จักอยู่แล้ว อาจมีอีกความหมาย",
+      "paragraphs": [
+        "โจทย์อาจถามคำที่เรานึกว่ารู้แล้ว อย่าง book ในข้อแรก ถ้าใส่ความหมายที่จำได้แล้วประโยคฟังแปลก แปลว่าตรงนี้ใช้อีกความหมายหนึ่ง"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "ความหมายที่คุ้น",
+          "อีกความหมาย"
+        ],
+        "rows": [
+          [
+            "book",
+            "หนังสือ",
+            "จอง"
+          ],
+          [
+            "fine",
+            "สบายดี",
+            "ค่าปรับ"
+          ],
+          [
+            "change",
+            "เปลี่ยน",
+            "เงินทอน"
+          ],
+          [
+            "kind",
+            "ใจดี",
+            "ชนิด ประเภท"
+          ],
+          [
+            "miss",
+            "คิดถึง",
+            "ไปไม่ทัน พลาด"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Tom was ill last week, but he is fine now.\nคำว่า fine แปลว่าอะไร",
+          "notes": [
+            "ลองใช้ความหมายที่คุ้น สัปดาห์ก่อนทอมป่วย แต่ตอนนี้สบายดีแล้ว",
+            "อ่านรู้เรื่อง และเข้ากับ but"
+          ],
+          "answer": "สบายดี"
+        },
+        {
+          "show": "Tom parked on the bridge and had to pay a fine of 500 baht.\nคำว่า fine แปลว่าอะไร",
+          "notes": [
+            "ลองใช้ความหมายที่คุ้น ทอมต้องจ่ายสบายดี 500 บาท ฟังแปลก",
+            "คำข้างหน้าคือ pay a (จ่าย) ข้างหลังคือ of 500 baht จึงเป็นเงินที่ต้องจ่ายเพราะจอดรถบนสะพาน"
+          ],
+          "answer": "ค่าปรับ คำเดียวกัน แต่ประโยคบอกคนละความหมาย"
+        },
+        {
+          "show": "I got up late and missed the bus.\nคำว่า missed แปลว่าอะไร",
+          "notes": [
+            "ลองใช้ความหมายที่คุ้น ฉันตื่นสาย แล้วคิดถึงรถเมล์ ฟังแปลก",
+            "ตื่นสายแล้วเกิดอะไรกับรถเมล์ ก็คือขึ้นไม่ทัน"
+          ],
+          "answer": "ไปไม่ทัน"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำว่า leave ในแต่ละประโยคแปลว่าอะไร",
+        "groups": [
+          "ออกจากที่นั้น",
+          "วางไว้ ทิ้งไว้",
+          "วันลา"
+        ],
+        "items": [
+          {
+            "text": "The bus leaves the station at 8 a.m.",
+            "group": 0,
+            "why": "รถเมล์ออกจากสถานีตอน 8 โมง"
+          },
+          {
+            "text": "Please leave your shoes outside the door.",
+            "group": 1,
+            "why": "กรุณาวางรองเท้าไว้นอกประตู มีของ (shoes) และมีที่วาง (outside the door)"
+          },
+          {
+            "text": "Nida is on leave until Friday.",
+            "group": 2,
+            "why": "นิดาลาถึงวันศุกร์ on leave แปลว่าอยู่ในช่วงลา"
+          },
+          {
+            "text": "Do not leave your bag on the seat.",
+            "group": 1,
+            "why": "อย่าวางกระเป๋าทิ้งไว้บนที่นั่ง"
+          },
+          {
+            "text": "Staff can take ten days of leave a year.",
+            "group": 2,
+            "why": "พนักงานลาได้ปีละ 10 วัน มีจำนวนวันอยู่ข้างหน้า"
+          },
+          {
+            "text": "We leave the office at five.",
+            "group": 0,
+            "why": "เราออกจากที่ทำงานตอนห้าโมง"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "example",
+      "passage": "eco-lesson-boxes",
+      "heading": "ดูวิธีทำเต็ม ๆ หนึ่งข้อ",
+      "question": "The word \"sturdy\" in the third sentence is closest in meaning to ______.\n(1) cheap\n(2) strong\n(3) light\n(4) full",
+      "steps": [
+        "นับไปที่ประโยคที่สาม \"The boxes are sturdy, so you can fill them with heavy books\"",
+        "ปิดคำว่า sturdy จะได้ กล่องพวกนี้... ดังนั้นคุณใส่หนังสือหนัก ๆ ได้ มีคำช่วยคือ so (ดังนั้น)",
+        "ถามตัวเองว่า กล่องแบบไหนใส่ของหนักได้ ก็คือกล่องแข็งแรง",
+        "อ่านประโยคถัดไปด้วย ถุงพลาสติกห้ามใช้ \"because they break easily\" เพราะขาดง่าย กล่องจึงตรงข้ามกับขาดง่าย",
+        "วางตัวเลือก The boxes are strong, so you can fill them with heavy books. แปลว่ากล่องแข็งแรง จึงใส่หนังสือหนักได้ ส่วน cheap (ถูก) light (เบา) full (เต็ม) ไม่ใช่เหตุผลที่ทำให้ใส่ของหนักได้"
+      ],
+      "answer": "ข้อ 2 strong (แข็งแรง)"
+    },
+    {
+      "kind": "finish",
+      "passage": "eco-lesson-canteen",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "The word \"temporary\" in the first sentence is closest in meaning to ______.",
+      "given": [
+        "ปิดคำว่า temporary จะได้ ตอนนี้โรงอาหารอยู่ในอาคาร... หลังลานจอดรถ ยังเดาไม่ได้ ต้องอ่านต่อ",
+        "ประโยคที่สอง \"It will stay there for only six weeks\" แปลว่าโรงอาหารจะอยู่ตรงนั้นแค่ 6 สัปดาห์",
+        "ประโยคที่สาม \"we will move back\" แปลว่าพอครัวใหม่เสร็จจะย้ายกลับ อาคารนี้จึงใช้แค่ช่วงหนึ่ง"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ตัวเลือกไหนตรงกับที่เดาไว้",
+        "options": [
+          {
+            "text": "used for a short time",
+            "why": "ใช้แค่ 6 สัปดาห์แล้วย้ายกลับ ก็คือใช้ชั่วคราว"
+          },
+          {
+            "text": "built a long time ago",
+            "why": "เรื่องบอกว่าจะอยู่นานเท่าไร ไม่ได้บอกว่าอาคารสร้างเมื่อไร"
+          },
+          {
+            "text": "larger than the old one",
+            "why": "ไม่มีประโยคไหนเทียบขนาดของสองที่"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "passage": "eco-lesson-lunch",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "The word \"cancel\" in the first sentence means ______.",
+      "given": [
+        "ปิดคำว่า cancel จะได้ ทอมป่วย ดังนั้นเราต้อง... มื้อเที่ยงของทีมวันพฤหัส"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ตัวเลือกไหนใส่แทน cancel แล้วเข้ากับประโยคถัดไปด้วย",
+        "options": [
+          {
+            "text": "cook",
+            "why": "ทีมกินกันที่ร้านอาหาร จึงไม่มีใครต้องทำอาหารเอง"
+          },
+          {
+            "text": "arrive late for",
+            "why": "ถ้าแค่ไปสาย ก็ยังต้องไปที่ร้าน แต่ประโยคถัดไปบอกว่าไม่ต้องไป"
+          },
+          {
+            "text": "pay for",
+            "why": "ทอมป่วยไม่ใช่เหตุผลให้จ่ายค่าอาหาร"
+          },
+          {
+            "text": "decide not to have",
+            "why": "ประโยคถัดไปบอกว่า \"Please do not go to the restaurant\" แปลว่าไม่ต้องไปที่ร้าน งานวันนั้นจึงไม่มีแล้ว"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "eco-lesson-train",
+      "task": {
+        "type": "choose",
+        "prompt": "The word \"train\" in the second sentence is closest in meaning to ______.",
+        "options": [
+          {
+            "text": "travel with",
+            "why": "train ที่แปลว่ารถไฟทำให้นึกถึงการเดินทาง แต่เรื่องนี้ไม่มีใครเดินทาง"
+          },
+          {
+            "text": "wait for",
+            "why": "คุณปรีชาไม่ได้รอเฉย ๆ เพราะมีเรียนทุกเช้าที่ห้อง 2"
+          },
+          {
+            "text": "teach",
+            "why": "เขารู้งานทุกขั้นตอน และประโยคสุดท้ายพูดถึง the lessons (บทเรียน) จึงเป็นการสอนงาน"
+          },
+          {
+            "text": "choose",
+            "why": "เจ้าหน้าที่ใหม่ 4 คนได้งานแล้ว ไม่ต้องคัดเลือกอีก"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "eco-lesson-clinic",
+      "task": {
+        "type": "choose",
+        "prompt": "What does \"patient\" in the first sentence mean?",
+        "options": [
+          {
+            "text": "Very ill",
+            "why": "patient ที่แปลว่าคนไข้ทำให้นึกถึงการป่วย ยิ่งอยู่ในคลินิกยิ่งชวนให้เลือก แต่ประโยคถัดไปพูดถึงวิธีที่คนรอ ไม่ได้พูดถึงอาการ"
+          },
+          {
+            "text": "In a hurry",
+            "why": "ถ้ารีบ คนคงบ่นหรือแซงคิว แต่เรื่องบอกว่า \"Nobody pushed or complained\" แปลว่าไม่มีใครดันหรือบ่น"
+          },
+          {
+            "text": "Calm while waiting",
+            "why": "คิวยาว แต่ไม่มีใครดันหรือบ่น บางคนอ่านหนังสือรอ จึงแปลว่าอดทน รอได้อย่างใจเย็น"
+          },
+          {
+            "text": "New to the place",
+            "why": "ไม่มีประโยคไหนบอกว่าใครเพิ่งมาครั้งแรก"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "eco-lesson-mail",
+      "task": {
+        "type": "choose",
+        "prompt": "The word \"concise\" in the first sentence is closest in meaning to ______.",
+        "options": [
+          {
+            "text": "short and clear",
+            "why": "ผู้อ่านหยุดอ่านหลังไม่กี่บรรทัด และให้ตัดเรื่องที่รู้แล้วออก อีเมลที่ดีจึงสั้นและชัด"
+          },
+          {
+            "text": "friendly and polite",
+            "why": "ฟังดูเป็นอีเมลที่ดีก็จริง แต่ไม่มีประโยคไหนพูดถึงความสุภาพ"
+          },
+          {
+            "text": "full of details",
+            "why": "ตรงข้ามกับเรื่อง ประโยคที่สามให้ตัดสิ่งที่ผู้อ่านรู้อยู่แล้วออก"
+          },
+          {
+            "text": "sent in the morning",
+            "why": "เรื่องไม่ได้พูดถึงเวลาส่งอีเมล"
+          }
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี นึกภาพตามเรื่อง",
+    "passage": "eco-lesson-carpet",
+    "question": "The word \"stains\" in the second sentence means ______.\n(1) new chairs\n(2) lost keys\n(3) dirty spots\n(4) paper plates",
+    "steps": [
+      "คราวนี้ยังไม่ต้องดูตัวเลือก ให้นึกภาพห้องประชุมหลังงานเลี้ยงสัปดาห์ก่อน มี stains อยู่บนพรม (carpet)",
+      "ประโยคถัดไป \"The cleaners washed it three times\" แปลว่าแม่บ้านซักพรมสามครั้ง ถ้าเป็นของวางอยู่บนพรม ก็แค่หยิบออก ไม่ต้องซัก",
+      "อ่านต่อ \"we can still see where the coffee was spilled\" แปลว่ายังเห็นตรงที่กาแฟหก ภาพในหัวจึงเป็นรอยเปื้อน",
+      "ค่อยดูตัวเลือก dirty spots แปลว่าจุดที่เปื้อน ตรงกับภาพ ส่วนเก้าอี้ กุญแจ จานกระดาษ ซักออกไม่ได้"
+    ],
+    "answer": "ข้อ 3 dirty spots (รอยเปื้อน)"
+  },
+  "gate": {
+    "stimuli": [
+      {
+        "id": "eco-text-01",
+        "title": "Notice: Desks on the third floor",
+        "text": "Two desks near the window on the third floor are vacant. The people who used them moved to the finance section last week. If you would like to sit there, please tell Mr. Anan. The first two people who ask will get them."
+      },
+      {
+        "id": "eco-text-04",
+        "title": "Instructions: Sending things by post",
+        "text": "Put every fragile thing in its own box. Cups, plates and glasses need soft paper around them, because they can be damaged on the way. Then write \"glass\" in red on the top of the box. Books and clothes do not need this special care."
+      },
+      {
+        "id": "eco-text-05",
+        "title": "Article: The market behind the temple",
+        "text": "Every Sunday there is a small market behind the temple. Ten women from the village run it. They choose the sellers, collect the rent and make sure the area is clean at the end of the day. The money that is left pays for school lunches."
+      },
+      {
+        "id": "eco-text-10",
+        "title": "E-mail: Noise on the second floor",
+        "text": "Three people have written to us about the noise from the second floor. We will address the problem this week. First, we will move the printing machine to the ground floor. Then we will hang thick curtains in the meeting room. Please tell us next Monday if it is quieter."
+      },
+      {
+        "id": "eco-text-21",
+        "title": "Notice: The new town hall",
+        "text": "The new town hall is huge. More than 1,000 people can sit in the main room, and you need ten minutes to walk around the building. There are maps beside every door. If you cannot find your meeting room, please ask an officer in a yellow shirt."
+      },
+      {
+        "id": "eco-text-07",
+        "title": "E-mail: Sports day",
+        "text": "Sports day has been postponed because of the heavy rain this week. It will now be held on 12 December instead of 28 November. The teams and the starting time are the same. If you cannot come on the new date, please tell your team leader."
+      },
+      {
+        "id": "eco-text-08",
+        "title": "Notice: Day trip for staff",
+        "text": "The day trip to the waterfall costs 600 baht for each person. The price covers the bus, lunch and the entrance ticket. Drinks are not part of it, so please bring some money for them. If you would like to come, please pay Nida before Friday."
+      },
+      {
+        "id": "eco-text-26",
+        "title": "Article: From paper to screen",
+        "text": "At first, some staff were reluctant to use the new online form. They said that paper was easier, and they asked the manager to wait another year. After a short lesson, they changed their minds. Now nobody wants to go back to paper."
+      },
+      {
+        "id": "eco-text-11",
+        "title": "Notice: Safety training",
+        "text": "The safety training on 5 May is mandatory. Everyone must come, even people who joined it last year. If you are ill on that day, you have to join the next group on 19 May. The computer class in the same week is different. You can decide for yourself if you want to go."
+      },
+      {
+        "id": "eco-text-22",
+        "title": "E-mail: Chairs after the show",
+        "text": "Thank you for your help at the school show. Please store the folding chairs in the small room behind the stage. Put them against the wall, so that people can still open the door. We will not need them again until July."
+      },
+      {
+        "id": "eco-text-03",
+        "title": "Notice: First-aid class",
+        "text": "There will be a first-aid class in the main hall on Tuesday. It will start at 1 p.m. and last for three hours. Please bring a pen, because you will need to write some notes. Tea and coffee will be ready outside the hall at 2.30 p.m."
+      },
+      {
+        "id": "eco-text-13",
+        "title": "Report: Visitors to the town library",
+        "text": "More people came to our library this year. In January we had 900 visitors, and in June we had 1,400. These figures do not include the children who come with their schools. We write down the school groups on a different page."
+      },
+      {
+        "id": "eco-text-14",
+        "title": "Article: Water in the dry months",
+        "text": "In some villages, water is scarce from March to May. People there stop washing their cars, and they keep the water from washing rice for their plants. Some families walk to the next village to fill their jars. When the rain comes back, life is easy again."
+      },
+      {
+        "id": "eco-text-16",
+        "title": "Travel notice: The island ferry",
+        "text": "The ferry to the island leaves from Gate 4 at 8.15 a.m. Passengers can board from 7.50 a.m. and choose any seat. The gate closes five minutes before the ferry leaves. Please have your ticket ready, because an officer will check it at the gate."
+      },
+      {
+        "id": "eco-text-24",
+        "title": "Notice: Book fair",
+        "text": "The annual book fair will open on 2 November in the school hall. Last November it was in the park, and the November before that it was at the bus station. This time we have more space, so twenty shops will join us. Please bring your own bag."
+      },
+      {
+        "id": "eco-text-17",
+        "title": "E-mail: Thank you, Mr. Somchai",
+        "text": "Mr. Somchai has driven our office van for ten years. He is always punctual. In all that time, we have never had to wait for him, even on rainy mornings. He will stop working at the end of this month, so we would like to thank him with a lunch on the 30th."
+      },
+      {
+        "id": "eco-text-23",
+        "title": "Article: A river for everyone",
+        "text": "Our river is deep near the bridge, and big boats can pass there. By the old temple it is shallow, but it is wide and clean. Small children play in that part, and the water comes up only to their knees."
+      },
+      {
+        "id": "eco-text-18",
+        "title": "Article: Choosing a school bag",
+        "text": "Many parents buy the cheapest bag in the shop, and three months later they have to buy another one. A more durable bag may cost twice as much, but a child can use it for years. Before you pay, look at the bottom and the straps, because those parts usually break first."
+      },
+      {
+        "id": "eco-text-20",
+        "title": "Article: Start small",
+        "text": "Saving money is easier if you start small. Put away 20 baht a day in the first month, 30 baht in the second and 40 baht in the third. When the amount rises gradually, you hardly feel it. If you start with 200 baht a day, you may give up after a week."
+      },
+      {
+        "id": "eco-text-25",
+        "title": "Article: The Saturday night market",
+        "text": "The Saturday night market draws many visitors to our small town. People drive for two hours to eat there, and every hotel is full. Local farmers sell all their fruit in one evening. On other days, the same streets are almost empty."
+      }
+    ],
+    "items": [
+      {
+        "id": "eco-001",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-01",
+        "stem": "The word \"vacant\" in the first sentence is closest in meaning to ______.",
+        "choices": [
+          "badly broken",
+          "free to use",
+          "too small",
+          "nearly new"
+        ],
+        "answer": 1,
+        "steps": [
+          "ปิดคำว่า vacant ไว้ แล้วอ่านประโยคถัดไป \"The people who used them moved to the finance section\" แปลว่าคนที่เคยใช้ย้ายไปฝ่ายการเงินแล้ว",
+          "โต๊ะที่ไม่มีคนนั่งแล้ว คือโต๊ะว่าง",
+          "ใส่แทน ได้ Two desks are free to use. แปลว่ามีโต๊ะ 2 ตัวว่างให้ใช้ เข้ากับประโยคที่ชวนให้มาขอ"
+        ],
+        "trap": "ไม่รู้จักคำนี้แล้วเดาเลย โดยไม่อ่านประโยคถัดไป",
+        "why": [
+          "ถ้าโต๊ะพังจะเชิญให้คนมานั่งไม่ได้ แต่เรื่องบอกว่าใครขอก่อนได้ก่อน",
+          "คนที่เคยนั่งย้ายไปแล้ว โต๊ะจึงว่าง free to use แปลว่าว่างให้ใช้ได้",
+          "ไม่มีประโยคไหนพูดถึงขนาดโต๊ะ",
+          "มีคนเคยใช้โต๊ะนี้มาก่อน และเรื่องไม่ได้บอกว่าเก่าหรือใหม่"
+        ]
+      },
+      {
+        "id": "eco-004",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-04",
+        "stem": "What does \"fragile\" in the first sentence mean?",
+        "choices": [
+          "Heavy to carry",
+          "Hard to find",
+          "Easy to break",
+          "Cheap to buy"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคถัดไปยกของตัวอย่างไว้ คือ cups, plates and glasses (ถ้วย จาน แก้ว)",
+          "ตามด้วยเหตุผลหลัง because ว่าของพวกนี้เสียหายระหว่างทางได้",
+          "ของที่ต้องห่อกระดาษนุ่มคือของแตกง่าย easy to break"
+        ],
+        "trap": "ดูแค่คำว่า box แล้วคิดถึงน้ำหนัก",
+        "why": [
+          "หนังสือก็หนัก แต่เรื่องบอกว่าหนังสือไม่ต้องดูแลพิเศษ",
+          "ถ้วยกับจานเป็นของที่หาง่าย",
+          "ตัวอย่างคือถ้วย จาน แก้ว และ \"they can be damaged on the way\" แปลว่าเสียหายระหว่างทางได้",
+          "เรื่องไม่ได้พูดถึงราคาเลย"
+        ]
+      },
+      {
+        "id": "eco-005",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-05",
+        "stem": "The word \"run\" in the second sentence is closest in meaning to ______.",
+        "choices": [
+          "hurry to",
+          "shop at",
+          "walk past",
+          "manage"
+        ],
+        "answer": 3,
+        "steps": [
+          "run ในประโยคนี้ตามด้วย it คือ the market (ตลาด) คนวิ่งตลาดไม่ได้ จึงต้องมีความหมายอื่น",
+          "อ่านประโยคถัดไป \"They choose the sellers, collect the rent\" แปลว่าเลือกคนขายและเก็บค่าเช่า",
+          "งานแบบนี้คือการบริหารจัดการ ตรงกับ manage"
+        ],
+        "trap": "แปล run ว่าวิ่ง แล้วหาตัวเลือกที่เกี่ยวกับการเดินทาง",
+        "why": [
+          "run ที่แปลว่าวิ่งทำให้นึกถึงความรีบ แต่ประโยคถัดไปพูดถึงงานที่ทำ ไม่ใช่การเดินทาง",
+          "ผู้หญิงกลุ่มนี้เลือกคนขายและเก็บค่าเช่า จึงไม่ใช่คนมาซื้อของ",
+          "คนที่แค่เดินผ่านจะไม่มีหน้าที่เก็บค่าเช่า",
+          "เลือกคนขาย เก็บค่าเช่า ดูแลความสะอาด ทั้งหมดนี้คือการดูแลจัดการตลาด"
+        ]
+      },
+      {
+        "id": "eco-010",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-10",
+        "stem": "The word \"address\" in the second sentence is closest in meaning to ______.",
+        "choices": [
+          "try to solve",
+          "write a letter about",
+          "find the place of",
+          "wait for the end of"
+        ],
+        "answer": 0,
+        "steps": [
+          "address ที่รู้จักกันคือ ที่อยู่ แต่ในประโยคนี้อยู่หลัง will จึงเป็นสิ่งที่จะทำ และทำกับ the problem (ปัญหา)",
+          "อ่านต่อว่าทำอะไรบ้าง First ย้ายเครื่องพิมพ์ลงชั้นล่าง Then แขวนม่านหนา",
+          "ทั้งสองอย่างคือการแก้ปัญหาเสียงดัง จึงตรงกับ try to solve"
+        ],
+        "trap": "ยึดความหมายที่จำได้ว่าที่อยู่ แล้วเลือกตัวเลือกเรื่องจดหมายหรือสถานที่",
+        "why": [
+          "สองประโยคถัดไปบอกวิธีแก้ คือย้ายเครื่องพิมพ์ และแขวนม่านหนา",
+          "address ที่แปลว่าที่อยู่ทำให้นึกถึงจดหมาย แต่คนที่เขียนมาคือคน 3 คนนั้น ส่วนเรากำลังลงมือทำ",
+          "รู้อยู่แล้วว่าเสียงมาจากชั้น 2 ไม่ต้องหาที่",
+          "ผู้เขียนไม่ได้รอให้เสียงหายเอง แต่จะย้ายเครื่องในสัปดาห์นี้"
+        ]
+      },
+      {
+        "id": "eco-021",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-21",
+        "stem": "The word \"huge\" in the first sentence means ______.",
+        "choices": [
+          "very quiet",
+          "very old",
+          "very far",
+          "very big"
+        ],
+        "answer": 3,
+        "steps": [
+          "ปิดคำว่า huge แล้วอ่านประโยคถัดไป \"More than 1,000 people can sit in the main room\" แปลว่าห้องหลักมีที่นั่งให้คนมากกว่า 1,000 คน",
+          "อ่านต่อ \"you need ten minutes to walk around the building\" แปลว่าเดินรอบอาคารต้องใช้ 10 นาที",
+          "อาคารแบบนี้ต้องใหญ่มาก ใส่แทนได้ The new town hall is very big. (ศาลากลางใหม่ใหญ่มาก)"
+        ],
+        "trap": "เห็น ten minutes to walk แล้วคิดว่าอยู่ไกล ทั้งที่เป็นการเดินรอบอาคาร",
+        "why": [
+          "เรื่องบอกจำนวนที่นั่งกับเวลาเดินรอบอาคาร ไม่มีประโยคไหนพูดถึงเสียง",
+          "ประโยคเดียวกันมีคำว่า new (ใหม่) ศาลากลางนี้จึงไม่เก่า",
+          "เรื่องบอกเวลาเดินรอบอาคาร ไม่ได้บอกว่าอาคารอยู่ไกล",
+          "จุคนได้มากกว่า 1,000 คน และเดินรอบอาคารใช้เวลา 10 นาที จึงใหญ่มาก"
+        ]
+      },
+      {
+        "id": "eco-007",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-07",
+        "stem": "In the first sentence, \"postponed\" means ______.",
+        "choices": [
+          "made shorter than before",
+          "moved to a later date",
+          "planned by a new team",
+          "moved into a building"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคถัดไปบอกว่าเปลี่ยนอะไร \"It will now be held on 12 December instead of 28 November\"",
+          "จากเดิม 28 พฤศจิกายน เป็น 12 ธันวาคม คือช้าออกไป",
+          "postponed จึงแปลว่าเลื่อนออกไป ตรงกับ moved to a later date"
+        ],
+        "trap": "เห็นคำว่าฝนแล้วคิดต่อเองว่าย้ายไปจัดในอาคาร",
+        "why": [
+          "เวลาเริ่มเหมือนเดิม และไม่มีประโยคไหนบอกว่าจะแข่งสั้นลง",
+          "วันที่ 12 ธันวาคมมาหลังวันที่ 28 พฤศจิกายน งานจึงเลื่อนไปจัดทีหลัง",
+          "\"The teams and the starting time are the same\" แปลว่าทีมและเวลาเริ่มยังเหมือนเดิม",
+          "ฝนตกทำให้นึกถึงการย้ายเข้าในร่ม แต่เรื่องบอกแค่เปลี่ยนวัน"
+        ]
+      },
+      {
+        "id": "eco-008",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-08",
+        "stem": "What does \"covers\" in the second sentence mean?",
+        "choices": [
+          "hides",
+          "protects",
+          "includes",
+          "changes"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำที่อยู่หน้า covers คือ the price (ราคา) ข้างหลังคือ the bus, lunch and the entrance ticket",
+          "ประโยคถัดไปบอกว่า \"Drinks are not part of it\" แปลว่าเครื่องดื่มไม่ได้เป็นส่วนหนึ่งของราคานี้",
+          "แปลว่าสามอย่างแรกเป็นส่วนหนึ่งของราคา covers จึงแปลว่ารวม ตรงกับ includes"
+        ],
+        "trap": "ใช้ความหมายแรกที่จำได้ คือปิดหรือคลุม",
+        "why": [
+          "cover แปลว่าปิดหรือบังได้ เช่น cover your face แต่ราคาบังรถกับอาหารไม่ได้",
+          "ราคาไม่ได้ปกป้องรถหรืออาหาร",
+          "ราคา 600 บาทรวมค่ารถ อาหารกลางวัน และค่าเข้าแล้ว",
+          "ราคาไม่ได้ทำให้รถหรืออาหารเปลี่ยนไป"
+        ]
+      },
+      {
+        "id": "eco-026",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-26",
+        "stem": "In the first sentence, \"reluctant\" is closest in meaning to ______.",
+        "choices": [
+          "not allowed",
+          "in a hurry",
+          "not willing",
+          "well prepared"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคแรกไม่มีคำช่วย ให้ดูว่าพนักงานพูดและทำอะไร \"They said that paper was easier\" แปลว่าเขาบอกว่ากระดาษง่ายกว่า",
+          "\"they asked the manager to wait another year\" แปลว่าขอให้ผู้จัดการรออีกปี",
+          "ประโยคถัดมา \"they changed their minds\" แปลว่าเปลี่ยนใจ แล้วตอนนี้ไม่มีใครอยากกลับไปใช้กระดาษ ตอนแรกจึงเป็นตรงข้าม คือไม่อยากใช้ not willing"
+        ],
+        "trap": "อ่านแค่ประโยคแรก แล้วคิดว่ามีคนห้ามใช้",
+        "why": [
+          "ถ้าถูกห้ามใช้ ก็ไม่ต้องขอเลื่อนออกไปอีกปี",
+          "ขอให้รออีกปีหนึ่ง แปลว่าไม่ได้รีบเลย",
+          "บอกว่ากระดาษง่ายกว่า และขอให้รอไปก่อน แปลว่ายังไม่อยากใช้",
+          "พวกเขาได้เรียนทีหลัง ตอนแรกจึงยังไม่พร้อม"
+        ]
+      },
+      {
+        "id": "eco-011",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-11",
+        "stem": "The word \"mandatory\" in the first sentence means ______.",
+        "choices": [
+          "very popular",
+          "not difficult",
+          "free of charge",
+          "required"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคถัดไปคือ \"Everyone must come\" แปลว่าทุกคนต้องมา",
+          "ท้ายเรื่องเทียบกับชั้นเรียนคอมพิวเตอร์ที่ different (ต่างกัน) ตรงที่เลือกเองได้ว่าจะไปไหม",
+          "mandatory จึงตรงข้ามกับเลือกเองได้ คือบังคับ ตรงกับ required"
+        ],
+        "trap": "คิดถึงการอบรมทั่วไปว่าน่าจะฟรีหรือคนสนใจมาก แทนที่จะดูประโยคถัดไป",
+        "why": [
+          "คนจำนวนมากต้องมาจริง แต่มาเพราะ must (ต้อง) ไม่ใช่เพราะชอบ",
+          "เรื่องไม่ได้บอกว่ายากหรือง่าย",
+          "ไม่มีประโยคไหนพูดถึงเงิน",
+          "Everyone must come แปลว่าทุกคนต้องมา ก็คือเป็นการอบรมที่บังคับ"
+        ]
+      },
+      {
+        "id": "eco-022",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-22",
+        "stem": "The word \"store\" in the second sentence is closest in meaning to ______.",
+        "choices": [
+          "sell",
+          "keep",
+          "paint",
+          "count"
+        ],
+        "answer": 1,
+        "steps": [
+          "store ที่คุ้นคือร้านค้า แต่ในประโยคนี้อยู่หลัง Please จึงเป็นสิ่งที่ขอให้ทำ",
+          "\"Put them against the wall\" แปลว่าวางพิงผนังไว้ และ \"We will not need them again until July\" แปลว่าจะไม่ใช้อีกจนถึงเดือนกรกฎาคม",
+          "ใส่แทนได้ Please keep the folding chairs in the small room. (กรุณาเก็บเก้าอี้พับไว้ในห้องเล็ก)"
+        ],
+        "trap": "แปล store ว่าร้านค้า แล้วเลือกคำที่เกี่ยวกับการขาย",
+        "why": [
+          "store ที่แปลว่าร้านค้าทำให้นึกถึงการขาย แต่โรงเรียนยังต้องใช้เก้าอี้อีกในเดือนกรกฎาคม",
+          "วางเก้าอี้ไว้ในห้องเล็กจนกว่าจะใช้อีกครั้ง ก็คือเก็บไว้",
+          "เรื่องไม่ได้พูดถึงการทาสีเก้าอี้",
+          "ไม่มีประโยคไหนบอกจำนวนเก้าอี้ หรือขอให้นับ"
+        ]
+      },
+      {
+        "id": "eco-003",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-03",
+        "stem": "The word \"last\" in the second sentence means ______.",
+        "choices": [
+          "continue",
+          "come at the end",
+          "arrive late",
+          "finish early"
+        ],
+        "answer": 0,
+        "steps": [
+          "last ที่รู้จักกันคือ สุดท้าย แต่ประโยคนี้คือ \"It will start at 1 p.m. and last for three hours\"",
+          "ข้างหน้าบอกเวลาเริ่ม ข้างหลังบอกจำนวนชั่วโมง last จึงบอกว่าเรียนนานเท่าไร",
+          "continue แปลว่าดำเนินต่อไป เข้ากับ for three hours"
+        ],
+        "trap": "แปล last ว่าสุดท้ายทันที",
+        "why": [
+          "ใส่แทนแล้วได้ start at 1 p.m. and continue for three hours แปลว่าเริ่มบ่ายโมง และเรียนต่อเนื่อง 3 ชั่วโมง",
+          "last แปลว่าสุดท้ายได้ในที่อื่น เช่น the last bus แต่ตรงนี้ตามด้วย for three hours (เป็นเวลา 3 ชั่วโมง)",
+          "ไม่มีใครมาสายในเรื่อง และชั้นเรียน arrive late for three hours ไม่ได้",
+          "เรื่องบอกเวลาไว้ 3 ชั่วโมง ไม่ได้บอกว่าจะเลิกก่อนเวลา"
+        ]
+      },
+      {
+        "id": "eco-013",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-13",
+        "stem": "The word \"figures\" in the third sentence is closest in meaning to ______.",
+        "choices": [
+          "numbers",
+          "pictures",
+          "body shapes",
+          "famous people"
+        ],
+        "answer": 0,
+        "steps": [
+          "\"These figures\" แปลว่า figures เหล่านี้ ต้องมีอยู่ในประโยคก่อนหน้า",
+          "ประโยคก่อนหน้ามี 900 กับ 1,400 คือจำนวนผู้มาใช้ห้องสมุด",
+          "ใส่แทน ได้ These numbers do not include the children. แปลว่าตัวเลขนี้ไม่รวมเด็ก"
+        ],
+        "trap": "figure มีหลายความหมาย ถ้าไม่ย้อนดูว่า These ชี้ไปที่อะไรจะเลือกผิด",
+        "why": [
+          "These แปลว่าเหล่านี้ หมายถึง 900 กับ 1,400 ทั้งคู่เป็นตัวเลข",
+          "figure แปลว่ารูปในหนังสือได้ แต่เรื่องนี้ไม่ได้พูดถึงรูปเลย",
+          "figure แปลว่ารูปร่างของคนก็ได้ แต่เรื่องนี้นับจำนวนคน",
+          "ผู้มาห้องสมุดเป็นคนทั่วไป เรื่องไม่ได้บอกว่ามีชื่อเสียง"
+        ]
+      },
+      {
+        "id": "eco-014",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-14",
+        "stem": "What does \"scarce\" in the first sentence mean?",
+        "choices": [
+          "Good to drink",
+          "Warm to touch",
+          "Hard to get",
+          "Free to use"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคแรกไม่มีคำช่วย ให้ดูว่าคนทำอะไรเมื่อน้ำเป็นแบบนี้",
+          "\"stop washing their cars\" คือเลิกล้างรถ \"keep the water from washing rice\" คือเก็บน้ำซาวข้าวไว้ \"walk to the next village to fill their jars\" คือเดินไปเอาน้ำที่อื่น",
+          "ทุกอย่างบอกว่าน้ำมีไม่พอ scarce จึงแปลว่าหายาก มีน้อย"
+        ],
+        "trap": "เห็นเดือนมีนาคมถึงพฤษภาคมแล้วคิดถึงความร้อน แทนที่จะดูว่าคนทำอะไรกับน้ำ",
+        "why": [
+          "ถ้าน้ำดีและมีพอ คนคงไม่ต้องเดินไปเอาน้ำที่หมู่บ้านอื่น",
+          "หน้าร้อนทำให้นึกถึงน้ำอุ่น แต่สิ่งที่คนทำทั้งหมดคือการประหยัดน้ำ",
+          "เลิกล้างรถ เก็บน้ำซาวข้าวไว้ใช้ และเดินไปเอาน้ำไกล ๆ แปลว่าน้ำหายาก",
+          "คนประหยัดน้ำเพราะน้ำมีน้อย เรื่องไม่ได้พูดถึงค่าน้ำ"
+        ]
+      },
+      {
+        "id": "eco-016",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-16",
+        "stem": "The word \"board\" in the second sentence means ______.",
+        "choices": [
+          "write a list",
+          "get on",
+          "get off",
+          "stand outside"
+        ],
+        "answer": 1,
+        "steps": [
+          "board ที่คุ้นคือกระดาน แต่ตรงนี้อยู่หลัง can จึงเป็นสิ่งที่ผู้โดยสารทำได้",
+          "อ่านต่อ \"and choose any seat\" แปลว่าแล้วเลือกที่นั่งได้ตามใจ ต้องอยู่บนเรือแล้วจึงเลือกได้",
+          "เวลา 7.50 น. ยังไม่ถึงเวลาเรือออก จึงเป็นการขึ้นเรือ"
+        ],
+        "trap": "สับสน get on (ขึ้น) กับ get off (ลง)",
+        "why": [
+          "board ที่แปลว่ากระดานทำให้นึกถึงการเขียน แต่ผู้โดยสารมาเพื่อเดินทาง",
+          "ขึ้นเรือแล้วเลือกที่นั่ง เข้ากับ \"and choose any seat\"",
+          "ลงเรือต้องเกิดหลังเรือไปถึงเกาะ แต่ 7.50 น. เรือยังไม่ออก",
+          "ถ้ายืนรออยู่ข้างนอก จะเลือกที่นั่งยังไม่ได้"
+        ]
+      },
+      {
+        "id": "eco-024",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-24",
+        "stem": "The word \"annual\" in the first sentence is closest in meaning to ______.",
+        "choices": [
+          "held outdoors",
+          "free to enter",
+          "open all day",
+          "held every year"
+        ],
+        "answer": 3,
+        "steps": [
+          "ปิดคำว่า annual จะได้ งานหนังสือ... จะเปิดวันที่ 2 พฤศจิกายน ยังไม่รู้ความหมาย ต้องอ่านต่อ",
+          "\"Last November\" แปลว่าพฤศจิกายนปีที่แล้ว และ \"the November before that\" แปลว่าพฤศจิกายนก่อนหน้านั้นอีกปี",
+          "จัดปีละครั้งทุกปี ตรงกับ held every year"
+        ],
+        "trap": "จำแค่สถานที่ของปีก่อน แล้วเลือกว่าจัดกลางแจ้ง",
+        "why": [
+          "ปีที่แล้วจัดในสวนก็จริง แต่ปีนี้จัดในหอประชุมโรงเรียน",
+          "เรื่องไม่ได้พูดถึงค่าเข้างาน",
+          "มีแค่วันเปิดงาน ไม่มีประโยคไหนบอกว่าเปิดกี่โมงถึงกี่โมง",
+          "ปีนี้ ปีที่แล้ว และปีก่อนหน้านั้น จัดเดือนพฤศจิกายนทุกปี"
+        ]
+      },
+      {
+        "id": "eco-017",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-17",
+        "stem": "The word \"punctual\" in the second sentence is closest in meaning to ______.",
+        "choices": [
+          "in a hurry",
+          "in good health",
+          "on time",
+          "on holiday"
+        ],
+        "answer": 2,
+        "steps": [
+          "ปิดคำว่า punctual แล้วอ่านประโยคถัดไป \"we have never had to wait for him, even on rainy mornings\"",
+          "แปลว่าเราไม่เคยต้องรอเขา แม้แต่เช้าวันที่ฝนตก",
+          "คนที่ไม่เคยทำให้ใครรอ คือคนตรงเวลา on time"
+        ],
+        "trap": "เห็นว่าเป็นคนขับรถแล้วเลือกเรื่องความเร็ว",
+        "why": [
+          "ถึงตรงเวลาไม่ได้แปลว่ารีบ และเรื่องไม่ได้บอกว่าเขาขับเร็ว",
+          "ทำงานมา 10 ปีก็จริง แต่ไม่มีประโยคไหนพูดถึงสุขภาพ",
+          "we have never had to wait for him แปลว่าเราไม่เคยต้องรอเขาเลย เขาจึงมาตรงเวลา",
+          "ทั้งเรื่องพูดถึงตอนที่เขาทำงาน ไม่ใช่วันหยุด"
+        ]
+      },
+      {
+        "id": "eco-023",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-23",
+        "stem": "What does \"shallow\" in the second sentence mean?",
+        "choices": [
+          "Not deep",
+          "Not safe",
+          "Very dirty",
+          "Very cold"
+        ],
+        "answer": 0,
+        "steps": [
+          "เรื่องเทียบแม่น้ำสองช่วง ใกล้สะพาน \"deep\" (ลึก) เรือใหญ่ผ่านได้ ส่วนข้างวัดเป็นอีกแบบ",
+          "ประโยคสุดท้าย \"the water comes up only to their knees\" แปลว่าน้ำสูงแค่เข่าของเด็ก",
+          "น้ำแค่เข่าคือน้ำตื้น ตรงกับ not deep (ไม่ลึก)"
+        ],
+        "trap": "เห็น but แล้วคิดว่า shallow ต้องเป็นเรื่องไม่ดี เช่น ไม่ปลอดภัย",
+        "why": [
+          "น้ำสูงแค่เข่าของเด็กเล็ก จึงตื้น ต่างจากตรงสะพานที่ลึก",
+          "เด็กเล็กลงไปเล่นได้ และน้ำสูงแค่เข่า เรื่องไม่ได้บอกว่าอันตราย",
+          "ประโยคเดียวกันบอกว่า clean (สะอาด)",
+          "ไม่มีประโยคไหนพูดถึงความร้อนเย็นของน้ำ"
+        ]
+      },
+      {
+        "id": "eco-018",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-18",
+        "stem": "In the second sentence, \"durable\" is closest in meaning to ______.",
+        "choices": [
+          "long-lasting",
+          "good-looking",
+          "well-known",
+          "low-priced"
+        ],
+        "answer": 0,
+        "steps": [
+          "เรื่องเทียบกระเป๋าสองแบบ ใบถูก \"three months later they have to buy another one\" แปลว่า 3 เดือนก็ต้องซื้อใหม่",
+          "ใบที่ durable แพงกว่า แต่หลัง but บอกข้อดีว่า \"a child can use it for years\" แปลว่าเด็กใช้ได้หลายปี",
+          "จึงแปลว่าทน ใช้ได้นาน ตรงกับ long-lasting"
+        ],
+        "trap": "เห็น cost twice as much แล้วคิดถึงของสวยหรือของมียี่ห้อ",
+        "why": [
+          "for years แปลว่าหลายปี ตรงข้ามกับใบถูกที่ใช้ได้ 3 เดือน จึงแปลว่าทนทาน",
+          "เรื่องให้ดูก้นกระเป๋ากับสายสะพายว่าแข็งแรงไหม ไม่ได้พูดถึงความสวย",
+          "ไม่มีประโยคไหนพูดถึงยี่ห้อหรือชื่อเสียง",
+          "ใบนี้ may cost twice as much แปลว่าอาจแพงเป็นสองเท่า จึงไม่ใช่ราคาถูก"
+        ]
+      },
+      {
+        "id": "eco-020",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-20",
+        "stem": "What does \"gradually\" in the third sentence mean?",
+        "choices": [
+          "all at once",
+          "for no reason",
+          "now and then",
+          "little by little"
+        ],
+        "answer": 3,
+        "steps": [
+          "ดูตัวเลขในประโยคก่อนหน้า 20, 30, 40 บาท เพิ่มขึ้นเดือนละ 10 บาท",
+          "\"When the amount rises gradually, you hardly feel it\" แปลว่าเมื่อจำนวนเงินเพิ่มแบบนี้ เราแทบไม่รู้สึก",
+          "เพิ่มทีละน้อยจึงไม่รู้สึก ตรงกับ little by little"
+        ],
+        "trap": "ข้ามตัวเลขไป ทั้งที่ตัวเลขคือคำใบ้",
+        "why": [
+          "แปลว่าทีเดียวหมด ตรงข้ามกับ 20, 30, 40 ที่เพิ่มเดือนละ 10 บาท",
+          "แปลว่าโดยไม่มีเหตุผล แต่เรื่องบอกเหตุผลไว้แล้วว่าทำแบบนี้ง่ายกว่า",
+          "แปลว่านาน ๆ ครั้ง แต่ในเรื่องเพิ่มทุกเดือน",
+          "จาก 20 เป็น 30 เป็น 40 คือเพิ่มทีละน้อย"
+        ]
+      },
+      {
+        "id": "eco-025",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "eco-text-25",
+        "stem": "The word \"draws\" in the first sentence means ______.",
+        "choices": [
+          "makes pictures of",
+          "attracts",
+          "sends away",
+          "asks for money from"
+        ],
+        "answer": 1,
+        "steps": [
+          "ใส่ความหมายที่คุ้น ตลาดวาดรูปคนที่มาเที่ยว ฟังแปลก จึงเป็นอีกความหมาย",
+          "\"People drive for two hours to eat there, and every hotel is full\" แปลว่าคนขับรถสองชั่วโมงมากิน และโรงแรมเต็มทุกแห่ง",
+          "ตลาดทำให้คนอยากมา ตรงกับ attracts (ดึงดูด)"
+        ],
+        "trap": "แปล draw ว่าวาดรูป แล้วเลือกข้อที่มีคำว่า pictures",
+        "why": [
+          "draw ที่แปลว่าวาดรูปเป็นความหมายที่คุ้น แต่ตลาดวาดรูปคนไม่ได้",
+          "คนขับรถมาสองชั่วโมง โรงแรมเต็ม แปลว่าตลาดดึงดูดให้คนมา",
+          "ตรงกันข้าม ถ้าไล่คนออกไป โรงแรมคงไม่เต็ม",
+          "เรื่องบอกว่าคนมากิน แต่ไม่ได้บอกว่าตลาดเก็บเงินใคร"
+        ]
+      }
+    ]
+  }
+}

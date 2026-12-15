@@ -259,6 +259,11 @@ describe('selection', () => {
     const level = (d: number): number => { const g = pickItems({ skill: 'symbolic', count: 20, difficulty: d, seen: new Map(), rng: createRng(3), catalog }); return g.reduce((s, i) => s + i.level, 0) / g.length; };
     expect(level(1.5)).toBeGreaterThan(level(-1.4) + 2);
   });
+  it('keeps one-level templates away from learners they do not fit', () => {
+    const levels = (d: number): number[] => pickItems({ skill: 'symbolic', count: 20, difficulty: d, seen: new Map(), rng: createRng(5), catalog }).map((i) => i.level);
+    expect(Math.max(...levels(-1.4))).toBeLessThanOrEqual(2);
+    expect(Math.min(...levels(1.5))).toBeGreaterThanOrEqual(4);
+  });
   it('mixes skills but keeps shared material together', () => {
     const items = buildPractice({ skills: ['table', 'tort'], count: 12, learner: newLearner(), seen: new Map(), rng: createRng(4), catalog });
     expect(items).toHaveLength(12);
@@ -311,7 +316,7 @@ describe('exam result', () => {
 
 describe('daily plan', () => {
   const ranked = rankSkills(newLearner(), BLUEPRINT);
-  const base = { minutes: 45, diagnosed: true, due: 12, ranked, lessonsRead: new Set<SkillId>(), lessonMinutes: () => 6, daysToExam: 90, daysSinceMock: null, answered: 30 };
+  const base = { minutes: 45, diagnosed: true, due: 12, ranked, lessonsRead: new Set<SkillId>(), lessonMinutes: () => 6, units: [], daysToExam: 90, daysSinceMock: null, answered: 30 };
   it('starts with the level check', () => { expect(planDay({ ...base, diagnosed: false })).toMatchObject([{ kind: 'diagnostic' }]); });
   it('reviews, teaches one thing, then practises, inside the time', () => {
     for (const minutes of [15, 30, 45, 60, 120]) {
@@ -322,6 +327,18 @@ describe('daily plan', () => {
   });
   it('drops what is not needed', () => {
     expect(planDay({ ...base, due: 0, lessonsRead: new Set(SKILL_IDS) }).map((s) => s.kind)).toEqual(['practice']);
+  });
+  it('prefers a unit to a summary page, and practises what it taught', () => {
+    const [first, second, third, , , , , , far] = ranked.map((r) => r.skill);
+    if (first === undefined || second === undefined || third === undefined || far === undefined) throw new Error('not enough topics');
+    const unit = (skill: SkillId) => ({ id: `u-${skill}`, skill, minutes: 14, why: 'learn' as const });
+    const learn = (units: ReturnType<typeof unit>[]) => planDay({ ...base, due: 0, units });
+    expect(learn([unit(second)])[0]).toMatchObject({ kind: 'unit', unit: `u-${second}` });
+    const outside = learn([unit(third)]);
+    expect(outside[0]).toMatchObject({ kind: 'unit', unit: `u-${third}` });
+    expect(outside[1]).toMatchObject({ kind: 'practice', skills: expect.arrayContaining([third]) as unknown });
+    // A topic worth little today does not push out the page that is needed.
+    expect(learn([unit(far)])[0]).toMatchObject({ kind: 'lesson', skill: first });
   });
   it('offers mocks more often near the exam', () => {
     expect(mockDue({ daysToExam: 90, daysSinceMock: 12, answered: 200 })).toBe(false);

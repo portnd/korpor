@@ -1,0 +1,1156 @@
+{
+  "id": "en-reference",
+  "skill": "en-reading",
+  "order": 303,
+  "title": "he, she, it, they, this แทนใครหรืออะไร",
+  "minutes": 15,
+  "goal": "บอกได้ว่าคำสั้น ๆ อย่าง he, it, they, one, this ในเรื่อง หมายถึงใครหรืออะไร และตรวจคำตอบเองได้",
+  "patterns": [
+    "en-reading.reference"
+  ],
+  "stimuli": [
+    {
+      "id": "erf-lesson-bag",
+      "title": "Notice: A lost bag",
+      "text": "A visitor left a brown bag on a chair in the waiting room this morning. It has a phone and two books in it. If you know the owner, please call the front desk. The office closes at 5 p.m."
+    },
+    {
+      "id": "erf-lesson-ladder",
+      "title": "Article: The ladder",
+      "text": "Mr. Prasert borrowed a ladder from the school to clean the lamps above our gate. He stood it against the gate and went to get some water. When he came back, it was on the ground. Luckily, nobody was hurt."
+    },
+    {
+      "id": "eco-lesson-paint",
+      "title": "Notice: Painting the stairs",
+      "text": "The walls beside the stairs will be painted on Friday. Please use the lifts on that day. The paint needs one night to dry. Do not touch the walls before Saturday morning, because they will leave marks on your clothes."
+    },
+    {
+      "id": "erf-lesson-cards",
+      "title": "Notice: New staff cards",
+      "text": "All staff will get new cards next week. The old ones will stop working on Friday evening. Please bring your old card to Ms. Wanna in Room 4. She will give you the new one at once."
+    },
+    {
+      "id": "erf-lesson-swim",
+      "title": "Article: Learning to swim",
+      "text": "Krit asked his uncle to teach him to swim. They went to the pool together on Saturday. He showed Krit how to breathe in the water first. After an hour, Krit could swim across the pool without help."
+    },
+    {
+      "id": "eco-lesson-quiet",
+      "title": "Article: The quiet hour",
+      "text": "Between 10 and 11 a.m., nobody in our office makes phone calls or holds meetings. This gives everyone time to finish work that needs care. At first some people found the rule strange, but now most of them want a second quiet hour."
+    },
+    {
+      "id": "erf-lesson-lights",
+      "title": "Report: Street lights",
+      "text": "The lights in the new streets use less power than those in the old town. The town will change the old lights in March, when it has enough money. Until then, please carry a torch if you walk home late."
+    },
+    {
+      "id": "erf-lesson-cakes",
+      "title": "E-mail: Cakes for the visitors",
+      "text": "The cooks made small cakes for our visitors this morning. They are in the fridge on the second floor. Please do not eat any before the meeting starts. Nida will bring plates and cups at ten."
+    }
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "passage": "erf-lesson-bag",
+      "task": {
+        "type": "choose",
+        "prompt": "The word \"It\" in the second sentence refers to ______.",
+        "options": [
+          {
+            "text": "the chair",
+            "why": "เขียนแทนแล้วได้ The chair has a phone and two books in it. แปลว่าในเก้าอี้มีโทรศัพท์กับหนังสือสองเล่ม เก้าอี้ใส่ของข้างในไม่ได้"
+          },
+          {
+            "text": "the waiting room",
+            "why": "เขียนแทนแล้วได้ The waiting room has a phone and two books in it. แปลว่าในห้องรอมีโทรศัพท์กับหนังสือสองเล่ม อ่านได้ แต่ประกาศนี้ตามหาเจ้าของกระเป๋า จึงบอกว่าในกระเป๋ามีอะไร"
+          },
+          {
+            "text": "the brown bag",
+            "why": "เขียนแทนแล้วได้ The brown bag has a phone and two books in it. แปลว่าในกระเป๋าสีน้ำตาลมีโทรศัพท์กับหนังสือสองเล่ม รู้เรื่อง"
+          },
+          {
+            "text": "the visitor",
+            "why": "ผู้มาเยี่ยมเป็นคน ต้องใช้ he หรือ she ไม่ใช่ It"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "he, she, it, they แทนคนหรือของที่เพิ่งพูดถึง",
+      "paragraphs": [
+        "เมื่อพูดถึงคนหรือของเดิมอีกครั้ง ภาษาอังกฤษมักใช้คำสั้น ๆ แทนชื่อ โจทย์จะถามว่าคำนั้น \"refers to\" อะไร แปลว่าหมายถึงใครหรืออะไร",
+        "วิธีหาคือ ลบคำสั้นออก แล้วเขียนชื่อที่พูดถึงก่อนหน้าลงไปตรงที่เดิม เช่น I have a bag. It is red. ลบ It แล้วเขียน The bag ลงไป จะได้ The bag is red. (กระเป๋าสีแดง) อ่านรู้เรื่อง It จึงแทน the bag"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "ใช้แทน",
+          "ประโยคในเรื่อง",
+          "เขียนชื่อลงไปแทน"
+        ],
+        "rows": [
+          [
+            "he, him",
+            "ผู้ชายหนึ่งคน",
+            "Tom is ill. He is at home. (ทอมป่วย เขาอยู่บ้าน)",
+            "Tom is at home. (ทอมอยู่บ้าน)"
+          ],
+          [
+            "she, her",
+            "ผู้หญิงหนึ่งคน",
+            "Nida is busy. Please wait for her. (นิดายุ่งอยู่ กรุณารอเธอ)",
+            "Please wait for Nida. (กรุณารอนิดา)"
+          ],
+          [
+            "it",
+            "ของหรือเรื่องหนึ่งอย่าง",
+            "The door is open. Please close it. (ประตูเปิดอยู่ กรุณาปิดมัน)",
+            "Please close the door. (กรุณาปิดประตู)"
+          ],
+          [
+            "they, them",
+            "คนหรือของหลายอย่าง",
+            "The cups are dirty. Please wash them. (ถ้วยสกปรก กรุณาล้างมัน)",
+            "Please wash the cups. (กรุณาล้างถ้วย)"
+          ],
+          [
+            "his, her, its",
+            "ของคนหรือของสิ่งนั้น",
+            "Tom lost his key. (ทอมทำกุญแจของเขาหาย)",
+            "Tom lost Tom's key. (ทอมทำกุญแจของทอมหาย)"
+          ],
+          [
+            "their",
+            "ของหลายคนหรือหลายสิ่ง",
+            "The guards lost their keys. (ยามหลายคนทำกุญแจของพวกเขาหาย)",
+            "The guards lost the guards' keys. (ยามทำกุญแจของยามหาย)"
+          ]
+        ]
+      },
+      "list": [
+        "บางครั้ง It ไม่ได้แทนอะไรเลย เช่น It is raining. (ฝนตก) หรือ It is five o'clock. (ห้าโมงแล้ว) ไม่ต้องหาชื่อมาแทน"
+      ],
+      "examples": [
+        {
+          "show": "The keys are in the drawer. They are for Room 5.\n(กุญแจอยู่ในลิ้นชัก) คำว่า They แทนอะไร",
+          "notes": [
+            "They แทนหลายอย่าง keys มี s คือมีหลายดอก ส่วน the drawer คือลิ้นชักเดียว ถ้าแทนลิ้นชักต้องใช้ It",
+            "ก่อนแทน: They are for Room 5. (พวกมันเป็นของห้อง 5)",
+            "หลังแทน: The keys are for Room 5. (กุญแจพวกนี้เป็นของห้อง 5) อ่านรู้เรื่อง"
+          ],
+          "answer": "the keys แม้ drawer จะอยู่ใกล้ They มากกว่า"
+        },
+        {
+          "show": "Mali waited for the doctor. He was an hour late.\n(มะลิรอหมอ) คำว่า He แทนใคร",
+          "notes": [
+            "He แทนผู้ชายหนึ่งคน ในประโยคแรกมี Mali (มะลิ ชื่อผู้หญิง) กับ the doctor (หมอ)",
+            "ถ้าเป็น Mali ต้องใช้ She จึงลอง the doctor",
+            "ก่อนแทน: He was an hour late. (เขามาช้าหนึ่งชั่วโมง)",
+            "หลังแทน: The doctor was an hour late. (หมอมาช้าหนึ่งชั่วโมง) เข้ากับที่มะลิต้องรอ"
+          ],
+          "answer": "the doctor (หมอ) ถ้าประโยคเป็น She was tired. (เธอเหนื่อย) คำว่า She จะแทน Mali"
+        },
+        {
+          "show": "Nida put the cake on the table. It was very sweet.\n(นิดาวางเค้กบนโต๊ะ) คำว่า It แทนอะไร",
+          "notes": [
+            "It แทนของหนึ่งอย่าง ในประโยคแรกมีสองอย่าง คือ the cake (เค้ก) กับ the table (โต๊ะ) ต้องลองทั้งคู่",
+            "เขียน The table แทน It: The table was very sweet. แปลว่าโต๊ะหวานมาก ไม่รู้เรื่อง",
+            "เขียน The cake แทน It: The cake was very sweet. แปลว่าเค้กหวานมาก รู้เรื่อง"
+          ],
+          "answer": "the cake"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The officers gave the visitors maps because they did not know the way.\n\nThe word \"they\" refers to ______.",
+        "options": [
+          {
+            "text": "the officers",
+            "why": "เขียนแทนแล้วได้ The officers did not know the way. แปลว่าเจ้าหน้าที่ไม่รู้ทาง แต่เจ้าหน้าที่เป็นคนแจกแผนที่ คนที่ต้องใช้แผนที่คือคนไม่รู้ทาง"
+          },
+          {
+            "text": "the visitors",
+            "why": "เขียนแทนแล้วได้ The visitors did not know the way. ทั้งประโยคจึงแปลว่า เจ้าหน้าที่ให้แผนที่กับผู้มาเยี่ยม เพราะผู้มาเยี่ยมไม่รู้ทาง เหตุกับผลเข้ากัน"
+          },
+          {
+            "text": "the maps",
+            "why": "เขียนแทนแล้วได้ The maps did not know the way. แปลว่าแผนที่ไม่รู้ทาง อ่านไม่รู้เรื่อง แม้ maps จะอยู่ใกล้ they ที่สุด"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "one กับ ones แทนของชนิดเดียวกัน แต่คนละชิ้น",
+      "paragraphs": [
+        "it หมายถึงชิ้นเดิมที่เพิ่งพูดถึง ส่วน one หมายถึงอีกชิ้นหนึ่งที่เป็นของชนิดเดียวกัน ถ้ามีหลายชิ้นใช้ ones"
+      ],
+      "examples": [
+        {
+          "show": "I lost my umbrella, so I bought a new one.\n(ฉันทำร่มหาย) คำว่า one แทนอะไร",
+          "notes": [
+            "ก่อนแทน: I bought a new one. (ฉันซื้ออันใหม่)",
+            "หลังแทน: I bought a new umbrella. แปลว่าฉันซื้อร่มคันใหม่ รู้เรื่อง",
+            "ร่มที่ซื้อเป็นคนละคันกับที่หาย"
+          ],
+          "answer": "umbrella (ร่ม) คันใหม่ ไม่ใช่คันเดิม"
+        },
+        {
+          "show": "I lost my umbrella, but Tom found it.\n(ฉันทำร่มหาย) คำว่า it แทนอะไร",
+          "notes": [
+            "ครึ่งแรกเหมือนเดิม แต่คราวนี้ใช้ it",
+            "ก่อนแทน: Tom found it. (ทอมเจอมัน)",
+            "หลังแทน: Tom found my umbrella. (ทอมเจอร่มของฉัน)",
+            "ร่มที่เจอคือคันเดียวกับที่หาย"
+          ],
+          "answer": "my umbrella คันเดิม ใช้ it เมื่อเป็นชิ้นเดิม ใช้ one เมื่อเป็นอีกชิ้น"
+        },
+        {
+          "show": "The shoes in this shop are too small. Let us look for bigger ones.\n(รองเท้าในร้านนี้เล็กเกินไป) คำว่า ones แทนอะไร",
+          "notes": [
+            "ones แทนของหลายชิ้น ประโยคแรกมี shoes (รองเท้า) มี s ส่วน this shop คือร้านเดียว จึงไม่ใช่ร้าน",
+            "ก่อนแทน: Let us look for bigger ones. (ไปหาอันที่ใหญ่กว่านี้กัน)",
+            "หลังแทน: Let us look for bigger shoes. (ไปหารองเท้าที่ใหญ่กว่านี้กัน) รู้เรื่อง"
+          ],
+          "answer": "shoes (รองเท้า)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "this, that, these, those แทนของ หรือแทนทั้งเรื่อง",
+      "paragraphs": [
+        "this กับ that แทนหนึ่งอย่าง ส่วน these กับ those แทนหลายอย่าง",
+        "แต่ this กับ that ทำได้อีกอย่าง คือแทนทั้งเรื่องที่เพิ่งเล่าจบ เหมือนภาษาไทยพูดว่า เรื่องนี้ เช่น ฝนตกทั้งคืน เรื่องนี้ทำให้ถนนเปียก"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "ใช้แทน",
+          "ประโยคในเรื่อง",
+          "เขียนชื่อลงไปแทน"
+        ],
+        "rows": [
+          [
+            "this, that",
+            "หนึ่งอย่าง หรือทั้งเรื่องที่เพิ่งเล่า",
+            "It rained all night. This made the road wet. (ฝนตกทั้งคืน เรื่องนี้ทำให้ถนนเปียก)",
+            "The rain made the road wet. (ฝนทำให้ถนนเปียก)"
+          ],
+          [
+            "these, those",
+            "หลายอย่าง",
+            "Bring a pen and a card. You will need these. (เอาปากกากับบัตรมา คุณต้องใช้ของพวกนี้)",
+            "You will need a pen and a card. (คุณต้องใช้ปากกากับบัตร)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The lift stopped twice this morning. This made many people late.\n(ลิฟต์ค้างสองครั้งเมื่อเช้า) คำว่า This แทนอะไร",
+          "notes": [
+            "เขียนคำเดียวแทน This: The lift made many people late. แปลว่าลิฟต์ทำให้หลายคนสาย แต่ลิฟต์ที่ใช้ได้ปกติไม่ทำให้ใครสาย",
+            "สิ่งที่ทำให้คนสายคือเรื่องทั้งประโยคแรก คือลิฟต์ค้างสองครั้ง",
+            "เอาทั้งเรื่องมาแทน จะได้ว่า ลิฟต์ค้างสองครั้งเมื่อเช้า ทำให้หลายคนสาย รู้เรื่อง"
+          ],
+          "answer": "เรื่องที่ลิฟต์ค้างสองครั้ง This ที่ขึ้นต้นประโยคมักแทนทั้งเรื่องที่เพิ่งเล่า"
+        },
+        {
+          "show": "Tom sold his van and bought a bike. This bike is blue.\n(ทอมขายรถตู้แล้วซื้อจักรยาน) คำว่า This แทนทั้งเรื่องไหม",
+          "notes": [
+            "ดูคำที่อยู่หลัง This เป็นคำว่า bike (จักรยาน) ประโยคบอกชื่อไว้ให้แล้ว",
+            "แปลว่าจักรยานคันนี้สีฟ้า พูดถึงจักรยานคันเดียว ไม่ใช่เรื่องขายรถ"
+          ],
+          "answer": "ไม่ This bike คือจักรยานที่ทอมเพิ่งซื้อ"
+        },
+        {
+          "show": "Tom sold his van and bought a bike. This made his wife happy.\n(ทอมขายรถตู้แล้วซื้อจักรยาน) คำว่า This แทนอะไร",
+          "notes": [
+            "ประโยคแรกเหมือนเดิม แต่หลัง This เป็น made (ทำให้) ไม่มีชื่อของบอกไว้",
+            "ถามว่า อะไรทำให้ภรรยาดีใจ ก็คือเรื่องที่ทอมขายรถตู้แล้วซื้อจักรยาน"
+          ],
+          "answer": "ทั้งเรื่องในประโยคแรก หลัง This ไม่มีชื่อของ ให้คิดถึงทั้งเรื่องก่อน"
+        },
+        {
+          "show": "The rooms on this floor are larger than those on the first floor.\n(ห้องชั้นนี้ใหญ่กว่า those ที่ชั้นหนึ่ง) คำว่า those แทนอะไร",
+          "notes": [
+            "larger than แปลว่าใหญ่กว่า เป็นการเทียบของชนิดเดียวกัน ข้างหน้าคือ The rooms (ห้องหลายห้อง)",
+            "this floor คือชั้นเดียว แต่ those แทนหลายอย่าง จึงไม่ใช่ชั้น",
+            "หลังแทน: The rooms on this floor are larger than the rooms on the first floor. (ห้องชั้นนี้ใหญ่กว่าห้องชั้นหนึ่ง) รู้เรื่อง"
+          ],
+          "answer": "the rooms (ห้อง)"
+        }
+      ],
+      "list": [
+        "เจอ Because of this แปลว่า เพราะเรื่องนี้ this แทนทั้งเรื่องในประโยคก่อนหน้า เช่น The bus was late. Because of this, I missed the meeting. (รถเมล์มาช้า เพราะเรื่องนี้ ฉันจึงเข้าประชุมไม่ทัน)"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำแรกของประโยคที่สองแทนอะไร",
+        "groups": [
+          "หนึ่งอย่าง",
+          "หลายอย่าง",
+          "ทั้งเรื่องที่เพิ่งเล่า",
+          "ไม่ได้แทนอะไร"
+        ],
+        "items": [
+          {
+            "text": "The gate is broken. It does not close.",
+            "group": 0,
+            "why": "The gate does not close. แปลว่าประตูรั้วปิดไม่ได้ It แทนประตูรั้วบานเดียว"
+          },
+          {
+            "text": "The lamps are old. They use a lot of power.",
+            "group": 1,
+            "why": "The lamps use a lot of power. แปลว่าโคมไฟพวกนี้กินไฟมาก They แทนโคมไฟหลายดวง"
+          },
+          {
+            "text": "Nobody came to the class. This surprised the teacher.",
+            "group": 2,
+            "why": "แปลว่าไม่มีใครมาเรียน เรื่องนี้ทำให้ครูแปลกใจ สิ่งที่ทำให้แปลกใจคือเรื่องทั้งประโยคแรก"
+          },
+          {
+            "text": "Please close the window. It is very cold today.",
+            "group": 3,
+            "why": "It is very cold today. แปลว่าวันนี้หนาวมาก พูดถึงอากาศ ถ้าใส่ the window จะได้ว่าวันนี้หน้าต่างหนาวมาก ไม่รู้เรื่อง"
+          },
+          {
+            "text": "The van was late three times. That made the manager angry.",
+            "group": 2,
+            "why": "แปลว่ารถตู้มาสายสามครั้ง เรื่องนั้นทำให้ผู้จัดการโกรธ สิ่งที่ทำให้โกรธคือเรื่องทั้งประโยคแรก ไม่ใช่ตัวรถ"
+          },
+          {
+            "text": "Here are two forms. These must reach us by Friday.",
+            "group": 1,
+            "why": "These two forms must reach us by Friday. แปลว่าแบบฟอร์มสองใบนี้ต้องส่งถึงเราภายในวันศุกร์"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "example",
+      "passage": "erf-lesson-ladder",
+      "heading": "ดูวิธีทำเต็ม ๆ หนึ่งข้อ",
+      "question": "In \"When he came back, it was on the ground\", the word \"it\" refers to ______.\n(1) the school\n(2) the gate\n(3) the ladder\n(4) the water",
+      "steps": [
+        "อ่านทั้งประโยคก่อน \"When he came back, it was on the ground\" แปลว่าเมื่อเขากลับมา it อยู่บนพื้น",
+        "it แทนของหนึ่งอย่าง ทั้งสี่ข้อเป็นของอย่างเดียวหมด จำนวนช่วยตัดไม่ได้ ต้องเขียนแทนแล้วดูความหมาย",
+        "ข้อ 1 The school was on the ground. (โรงเรียนอยู่บนพื้น) กับข้อ 2 The gate was on the ground. (ประตูรั้วอยู่บนพื้น) สองอย่างนี้ตั้งอยู่ที่เดิมตลอด ไม่มีอะไรให้เล่า ข้อ 4 The water was on the ground. (น้ำอยู่บนพื้น) ก็ไม่เข้า เพราะน้ำอยู่กับเขา เขาเพิ่งไปเอามา",
+        "ข้อ 3 The ladder was on the ground. (บันไดอยู่บนพื้น) เข้ากับประโยคก่อนหน้า เขาเอาบันไดพิงประตูไว้ พอกลับมาบันไดก็ล้มลงมาแล้ว",
+        "ตรวจกับประโยคถัดไป \"Luckily, nobody was hurt\" แปลว่าโชคดีไม่มีใครเจ็บ เข้ากับบันไดล้ม"
+      ],
+      "answer": "ข้อ 3 the ladder (บันได)"
+    },
+    {
+      "kind": "finish",
+      "passage": "eco-lesson-paint",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "In \"because they will leave marks on your clothes\", the word \"they\" refers to ______.",
+      "given": [
+        "they แทนหลายอย่าง ในเรื่องมี the walls (ผนัง) the stairs (บันได) the lifts (ลิฟต์) แต่ประกาศบอกว่าทาสีแค่ผนังข้างบันได ไม่ได้ทาบันได",
+        "อ่านทั้งประโยค \"Do not touch the walls before Saturday morning, because they will leave marks on your clothes\" แปลว่าอย่าแตะผนังก่อนเช้าวันเสาร์ เพราะ they จะทำให้เสื้อผ้าเป็นรอย"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เขียนคำไหนแทน they แล้วอ่านรู้เรื่อง",
+        "options": [
+          {
+            "text": "the lifts",
+            "why": "เขียนแทนแล้วได้ The lifts will leave marks on your clothes. แปลว่าลิฟต์จะทำให้เสื้อผ้าเป็นรอย แต่ลิฟต์ไม่ได้ทาสี ประกาศให้ใช้ลิฟต์ด้วยซ้ำ"
+          },
+          {
+            "text": "the walls",
+            "why": "เขียนแทนแล้วได้ The walls will leave marks on your clothes. แปลว่าผนังจะทำให้เสื้อผ้าเป็นรอย เข้ากับผนังที่เพิ่งทาสีและยังไม่แห้ง"
+          },
+          {
+            "text": "your clothes",
+            "why": "เขียนแทนแล้วได้ Your clothes will leave marks on your clothes. แปลว่าเสื้อผ้าทำให้เสื้อผ้าเป็นรอย อ่านไม่รู้เรื่อง"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "passage": "erf-lesson-cards",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "In the second sentence, the word \"ones\" refers to ______.",
+      "given": [
+        "ones แทนของหลายชิ้นที่เป็นชนิดเดียวกับที่เพิ่งพูดถึง ให้ย้อนไปดูประโยคแรก"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เขียนคำไหนแทน ones แล้วเข้ากับประโยคแรก",
+        "options": [
+          {
+            "text": "staff",
+            "why": "เขียนแทนแล้วได้ The old staff will stop working. แปลว่าพนักงานเก่าจะเลิกทำงาน อ่านได้ แต่ประโยคแรกบอกว่าทุกคนได้ของใหม่ ไม่ได้บอกว่าใครออก"
+          },
+          {
+            "text": "weeks",
+            "why": "เขียนแทนแล้วได้ The old weeks will stop working. แปลว่าสัปดาห์เก่าจะใช้ไม่ได้ อ่านไม่รู้เรื่อง"
+          },
+          {
+            "text": "rooms",
+            "why": "เขียนแทนแล้วได้ The old rooms will stop working. แปลว่าห้องเก่าจะใช้ไม่ได้ แต่ประโยคแรกไม่ได้พูดถึงห้อง Room 4 เพิ่งมีในประโยคที่สาม"
+          },
+          {
+            "text": "cards",
+            "why": "เขียนแทนแล้วได้ The old cards will stop working on Friday evening. แปลว่าบัตรเก่าจะใช้ไม่ได้ตั้งแต่เย็นวันศุกร์ เข้ากับ new cards ในประโยคแรก"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "erf-lesson-swim",
+      "task": {
+        "type": "choose",
+        "prompt": "The word \"He\" in the third sentence refers to ______.",
+        "options": [
+          {
+            "text": "Krit",
+            "why": "เขียนแทนแล้วได้ Krit showed Krit how to breathe. แปลว่ากฤตสอนกฤตหายใจ คนเดียวกันสอนตัวเองไม่ได้"
+          },
+          {
+            "text": "Krit's uncle",
+            "why": "เขียนแทนแล้วได้ Krit's uncle showed Krit how to breathe. แปลว่าลุงสอนกฤตหายใจในน้ำ เข้ากับที่กฤตขอให้ลุงสอน"
+          },
+          {
+            "text": "Krit's friend",
+            "why": "มีคำว่า together (ด้วยกัน) แต่คนที่ไปสระกับกฤตคือลุง เรื่องไม่ได้พูดถึงเพื่อนเลย"
+          },
+          {
+            "text": "the pool",
+            "why": "สระว่ายน้ำเป็นสถานที่ ต้องใช้ it ไม่ใช่ He"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "eco-lesson-quiet",
+      "task": {
+        "type": "choose",
+        "prompt": "In the second sentence, the word \"This\" refers to ______.",
+        "options": [
+          {
+            "text": "holding meetings in the morning",
+            "why": "ตรงกันข้าม ช่วงนั้น nobody ... holds meetings แปลว่าไม่มีใครจัดประชุม"
+          },
+          {
+            "text": "having an hour without calls and meetings",
+            "why": "เขียนแทนแล้วได้ Having an hour without calls and meetings gives everyone time. แปลว่าการมีหนึ่งชั่วโมงที่ไม่มีใครโทรหรือประชุม ทำให้ทุกคนมีเวลาทำงานละเอียดให้เสร็จ"
+          },
+          {
+            "text": "finishing work that needs a lot of care",
+            "why": "แทนแล้วจะได้ว่า การทำงานให้เสร็จทำให้มีเวลาทำงานให้เสร็จ วนอยู่ที่เดิม เพราะข้อนี้เป็นผลที่อยู่หลังคำว่า This"
+          },
+          {
+            "text": "asking for a second quiet hour every day",
+            "why": "การขอเพิ่มอีกหนึ่งชั่วโมงอยู่ในประโยคสุดท้าย เกิดทีหลัง"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "erf-lesson-lights",
+      "task": {
+        "type": "choose",
+        "prompt": "In the first sentence, the word \"those\" refers to ______.",
+        "options": [
+          {
+            "text": "the lights",
+            "why": "เขียนแทนแล้วได้ less power than the lights in the old town แปลว่ากินไฟน้อยกว่าไฟในย่านเมืองเก่า เทียบไฟกับไฟ รู้เรื่อง"
+          },
+          {
+            "text": "the streets",
+            "why": "เขียนแทนแล้วได้ less power than the streets in the old town แปลว่ากินไฟน้อยกว่าถนนในย่านเมืองเก่า แต่ถนนไม่ได้กินไฟ สิ่งที่เทียบกันคือไฟสองกลุ่ม"
+          },
+          {
+            "text": "the people",
+            "why": "คนเดินกลับบ้านอยู่ในประโยคสุดท้าย และประโยคแรกไม่ได้พูดถึงคนเลย"
+          },
+          {
+            "text": "the torches",
+            "why": "ไฟฉายเพิ่งพูดถึงในประโยคสุดท้าย หลังคำว่า those"
+          }
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี เปลี่ยนประโยคเป็นคำถาม",
+    "passage": "erf-lesson-cakes",
+    "question": "The word \"They\" in the second sentence refers to ______.\n(1) the cooks\n(2) the visitors\n(3) the plates\n(4) the cakes",
+    "steps": [
+      "ประโยคที่สองคือ \"They are in the fridge on the second floor\" แปลว่า They อยู่ในตู้เย็นที่ชั้นสอง",
+      "เปลี่ยนเป็นคำถามภาษาไทยว่า อะไรอยู่ในตู้เย็น แล้วตอบจากประโยคก่อนหน้า",
+      "ประโยคก่อนหน้าแปลว่า พ่อครัวแม่ครัวทำขนมเค้กชิ้นเล็กให้ผู้มาเยี่ยม มีหลายอย่างอยู่สามกลุ่ม คือคนทำ ขนมเค้ก และผู้มาเยี่ยม",
+      "คนอยู่ในตู้เย็นไม่ได้ จึงตัดคนทำกับผู้มาเยี่ยม เหลือขนมเค้ก ส่วนจาน (plates) เพิ่งพูดถึงในประโยคสุดท้าย และนิดาจะเอามาตอนสิบโมง",
+      "เขียนแทนแล้วอ่านอีกครั้ง The cakes are in the fridge on the second floor. ขนมเค้กอยู่ในตู้เย็นที่ชั้นสอง รู้เรื่อง"
+    ],
+    "answer": "ข้อ 4 the cakes (ขนมเค้ก)"
+  },
+  "gate": {
+    "stimuli": [
+      {
+        "id": "erf-text-01",
+        "title": "E-mail: A new nurse",
+        "text": "Ms. Ploy will start work at our clinic on Monday. Mr. Dan, the manager, will show her the rooms and the computer system. Please say hello when you see her at lunch. She moved here last week and does not know many people in town."
+      },
+      {
+        "id": "eco-text-06",
+        "title": "Letter to parents: Two forms",
+        "text": "On Monday the teachers will give the children two forms. Please sign them and return them to the school by Thursday. One form is about the school trip, and the other is about lunch. If your child comes home without the forms, please call the school office."
+      },
+      {
+        "id": "erf-text-06",
+        "title": "Article: A room without chairs",
+        "text": "Last month we took all the chairs out of the small meeting room. This has made our morning talks much shorter. Nobody wants to stand for an hour, so people say only what matters. The chairs are now in the canteen, where we need them more."
+      },
+      {
+        "id": "erf-text-12",
+        "title": "Article: Two tailors",
+        "text": "There are two tailors in our street. The first is cheap and fast, but the trousers he makes soon need repair. The second takes a week longer and costs twice as much. My neighbours still go to him, because one good pair lasts longer than three bad ones."
+      },
+      {
+        "id": "eco-text-09",
+        "title": "E-mail: Old computers",
+        "text": "We have ten old computers in the store room. Three village schools have asked us for them, because they do not have enough money to buy new ones. The computers still work, but the batteries are weak. We will send everything to the schools next week."
+      },
+      {
+        "id": "eco-text-02",
+        "title": "Notice: The new fridge",
+        "text": "There is a new fridge in the staff kitchen. Please write your name on your food before you put it in the fridge. On Friday evening, the cleaner will throw away any food that has no name on it. Drinks may stay in the fridge for two weeks."
+      },
+      {
+        "id": "erf-text-03",
+        "title": "Instructions: Using the kettle",
+        "text": "Fill the kettle with cold water and press the red button. When the light goes off, pour the water into your cup slowly. Do not wash the kettle in the sink, because it must stay dry on the outside. Use a cloth to clean it."
+      },
+      {
+        "id": "erf-text-08",
+        "title": "Letter: A broken lamp",
+        "text": "I ordered a glass lamp from your shop, and it arrived yesterday in a large box. The box looked fine from the outside. When I opened it, I found small pieces of glass at the bottom. Please send me another lamp or return my money."
+      },
+      {
+        "id": "eco-text-19",
+        "title": "Notice: Umbrellas left on buses",
+        "text": "Passengers often leave umbrellas on our buses. The drivers hand them in at the station every evening, and the staff there keep them in a cupboard for one month. If nobody asks for them, they are given to local schools. Last year, schools received 80 of them."
+      },
+      {
+        "id": "erf-text-07",
+        "title": "Report: Two bus routes",
+        "text": "The buses on Route 5 are cleaner than those on Route 8. Staff at the north station wash them every night, but the south station has no water after 9 p.m. The company will put a large water tank there next month."
+      },
+      {
+        "id": "erf-text-02",
+        "title": "Notice: The reading room",
+        "text": "The chairs in the reading room are new. They came from a shop in Lampang last week. Please lift them when you move them, because the floor is made of soft wood. If you need a lamp, ask the officer at the front desk."
+      },
+      {
+        "id": "eco-text-12",
+        "title": "E-mail: A room for the training day",
+        "text": "We looked at two rooms for the training day. The room on River Road is cheaper, but it has no windows. The one near the station costs 500 baht more, and it is bright and quiet. We think it is worth the extra money."
+      },
+      {
+        "id": "eco-text-15",
+        "title": "Article: Bring your own cup",
+        "text": "Last year our office stopped buying paper cups, and everyone now brings a cup from home. This has cut the rubbish in the kitchen by half. The money we saved pays for better coffee. A few people still forget their cups, so we keep five clean ones on a shelf."
+      },
+      {
+        "id": "erf-text-14",
+        "title": "Article: The borrowed bicycle",
+        "text": "Anan lent his bicycle to Preecha on Friday. On the way home, one of the wheels broke. Preecha did not have enough money to repair it, so Anan paid the shop himself. The next day, he brought Anan a bag of mangoes to say thank you."
+      },
+      {
+        "id": "erf-text-09",
+        "title": "Article: Ducks in the rice field",
+        "text": "Some farmers let ducks walk in their rice fields. The ducks eat insects and weeds, so the farmers do not have to buy so many chemicals. They also leave droppings that help the rice grow. When the rice flowers, the farmers take the ducks out."
+      },
+      {
+        "id": "erf-text-04",
+        "title": "Message: Shirts for the team",
+        "text": "The blue shirts are too small for most of our team. The shop has green ones in larger sizes at the same price. I can change them this afternoon if nobody minds the colour. Please answer before 2 p.m., because the shop closes early today."
+      },
+      {
+        "id": "erf-text-10",
+        "title": "Notice: Open day at the school",
+        "text": "On open day, the pupils will show the visitors their paintings from this year's art class. Every painting has a number but no name. Visitors can write the number that they like best on a card. The winner will receive a box of colours."
+      },
+      {
+        "id": "erf-text-13",
+        "title": "Article: A street without cars",
+        "text": "Every Sunday evening, our town closes its main street to cars. At first, shop owners were angry and feared that they would lose money. Instead, families came to walk and eat, and the shops sold more than before. Because of this, the owners now want the street closed on Saturdays too."
+      },
+      {
+        "id": "erf-text-05",
+        "title": "Article: A first haircut",
+        "text": "My son was afraid of his first haircut. Mr. Boon, the barber, gave him a toy car to hold and talked about football. Ten minutes later, the haircut was finished. Now my son often asks when he can go back to the shop."
+      },
+      {
+        "id": "erf-text-11",
+        "title": "E-mail: Our phone number",
+        "text": "For two days, our website showed an old phone number, so nobody could reach us. That was our mistake, and we are sorry. The correct number is now on every page. If you called us on Monday or Tuesday, please try again today."
+      }
+    ],
+    "items": [
+      {
+        "id": "erf-001",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-01",
+        "stem": "In the second sentence, the word \"her\" refers to ______.",
+        "choices": [
+          "Ms. Ploy",
+          "Mr. Dan",
+          "the computer system",
+          "the people in town"
+        ],
+        "answer": 0,
+        "steps": [
+          "her แทนผู้หญิงหนึ่งคน ก่อนหน้านี้มีผู้หญิงคนเดียวคือ Ms. Ploy เพราะ Ms. ใช้กับผู้หญิง",
+          "ก่อนแทน Mr. Dan will show her the rooms. หลังแทน Mr. Dan will show Ms. Ploy the rooms.",
+          "แปลว่าคุณแดนจะพาคุณพลอยดูห้องต่าง ๆ รู้เรื่อง"
+        ],
+        "trap": "เลือก Mr. Dan เพราะอยู่ใกล้ her ที่สุด โดยไม่ดูว่าเป็นผู้ชาย",
+        "why": [
+          "เขียนแทนแล้วได้ Mr. Dan will show Ms. Ploy the rooms. แปลว่าคุณแดนจะพาคุณพลอยดูห้องต่าง ๆ เข้ากับคนที่เพิ่งมาทำงาน",
+          "Mr. ใช้กับผู้ชาย ถ้าแทนคุณแดนต้องใช้ him และเขาเป็นคนพาดูห้อง ไม่ใช่คนที่ถูกพาดู",
+          "ระบบคอมพิวเตอร์เป็นของ ต้องใช้ it ไม่ใช่ her",
+          "คนในเมืองมีหลายคน ต้องใช้ them"
+        ]
+      },
+      {
+        "id": "eco-006",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.reference",
+        "stimulusId": "eco-text-06",
+        "stem": "The word \"them\" in \"Please sign them\" refers to ______.",
+        "choices": [
+          "the two forms",
+          "the children",
+          "the teachers",
+          "the parents"
+        ],
+        "answer": 0,
+        "steps": [
+          "them แทนหลายคนหรือหลายอย่าง ประโยคก่อนหน้ามี the teachers, the children และ two forms",
+          "sign แปลว่าเซ็นชื่อ สิ่งที่เซ็นได้คือเอกสาร",
+          "ใส่แทน ได้ Please sign the two forms. อ่านรู้เรื่อง"
+        ],
+        "trap": "เห็น them แล้วคิดว่าต้องเป็นคน ทั้งที่ใช้แทนของได้ด้วย",
+        "why": [
+          "Please sign the two forms. แปลว่ากรุณาเซ็นแบบฟอร์มทั้งสองใบ เข้ากับเรื่อง",
+          "แทนแล้วได้ Please sign the children. แปลว่ากรุณาเซ็นเด็ก ๆ อ่านไม่รู้เรื่อง เด็กเป็นคนรับแบบฟอร์มไป",
+          "ครูเป็นคนแจกแบบฟอร์ม ไม่ใช่สิ่งที่ต้องเซ็น",
+          "ผู้ปกครองคือคนอ่านจดหมาย และเป็นคนเซ็น"
+        ]
+      },
+      {
+        "id": "erf-006",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-06",
+        "stem": "What does the word \"This\" in the second sentence refer to?",
+        "choices": [
+          "using a bigger meeting room",
+          "putting chairs in the canteen",
+          "taking the chairs out of the room",
+          "standing in the room for an hour"
+        ],
+        "answer": 2,
+        "steps": [
+          "This อยู่ต้นประโยคและไม่มีชื่อของตามหลัง จึงมักแทนทั้งเรื่องที่เพิ่งเล่า",
+          "ประโยคก่อนหน้าบอกว่าเอาเก้าอี้ทุกตัวออกจากห้องประชุมเล็ก",
+          "หลังแทน Taking the chairs out of the room has made our morning talks much shorter. แปลว่าการเอาเก้าอี้ออกทำให้คุยกันตอนเช้าสั้นลงมาก"
+        ],
+        "trap": "ไปหยิบเรื่องที่อยู่หลังคำว่า This มาตอบ",
+        "why": [
+          "ในเรื่องมีแต่ the small meeting room (ห้องประชุมเล็ก) ไม่มีใครย้ายไปห้องใหญ่",
+          "โรงอาหารอยู่ในประโยคสุดท้าย และการมีเก้าอี้ในโรงอาหารไม่ได้ทำให้คุยกันสั้นลง",
+          "เอาทั้งเรื่องมาแทนจะได้ว่า การเอาเก้าอี้ออกจากห้องทำให้คุยกันสั้นลง เพราะไม่มีใครอยากยืนนาน",
+          "เรื่องบอกว่าไม่มีใครอยากยืนเป็นชั่วโมง จึงไม่มีใครทำแบบนั้น"
+        ]
+      },
+      {
+        "id": "erf-012",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-12",
+        "stem": "In the last sentence, the word \"ones\" refers to ______.",
+        "choices": [
+          "tailors",
+          "pairs of trousers",
+          "weeks",
+          "neighbours"
+        ],
+        "answer": 1,
+        "steps": [
+          "ones แทนของชนิดเดียวกับที่เพิ่งพูดถึง ในประโยคเดียวกันมี \"one good pair\" คำว่า pair ใช้กับกางเกง คือ trousers",
+          "มี longer than (นานกว่า) จึงเป็นการเทียบ หนึ่งตัวที่ดี กับสามตัวที่ไม่ดี",
+          "หลังแทน one good pair lasts longer than three bad pairs of trousers แปลว่ากางเกงดีตัวเดียวใช้ได้นานกว่ากางเกงไม่ดีสามตัว"
+        ],
+        "trap": "ทั้งเรื่องเทียบช่างสองคน จึงเลือก tailors โดยไม่ดูว่าประโยคสุดท้ายเทียบอะไร",
+        "why": [
+          "เขียนแทนแล้วได้ one good pair lasts longer than three bad tailors แปลว่ากางเกงดีตัวเดียวทนกว่าช่างไม่ดีสามคน เทียบกางเกงกับคน อ่านไม่รู้เรื่อง",
+          "one good pair คือกางเกงดีหนึ่งตัว เทียบกับ three bad ones คือกางเกงไม่ดีสามตัว เป็นของชนิดเดียวกัน",
+          "week อยู่ในประโยคก่อน ใช้บอกเวลาที่ต้องรอ",
+          "เพื่อนบ้านเป็นคนเลือกช่าง เขียนแทนแล้วจะได้ว่าเพื่อนบ้านไม่ดีสามคน ไม่เข้ากับเรื่อง"
+        ]
+      },
+      {
+        "id": "eco-009",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stimulusId": "eco-text-09",
+        "stem": "In the second sentence, the word \"they\" refers to ______.",
+        "choices": [
+          "the old computers",
+          "the weak batteries",
+          "the three schools",
+          "the people in our office"
+        ],
+        "answer": 2,
+        "steps": [
+          "they แทนหลายคนหรือหลายสิ่ง ก่อนหน้ามี ten old computers กับ three village schools",
+          "ใส่แทน The old computers do not have enough money to buy new ones. แปลว่าคอมพิวเตอร์มีเงินไม่พอซื้อเครื่องใหม่ อ่านแล้วแปลก",
+          "ใส่แทน The three schools do not have enough money to buy new ones. แปลว่าโรงเรียนมีเงินไม่พอซื้อเครื่องใหม่ เข้ากับเหตุที่มาขอ"
+        ],
+        "trap": "ทั้งเรื่องพูดถึงคอมพิวเตอร์ จึงตอบคอมพิวเตอร์โดยไม่ลองใส่แทน",
+        "why": [
+          "คอมพิวเตอร์ไม่มีเงิน และไม่ได้เป็นคนซื้อของ",
+          "แบตเตอรี่เพิ่งพูดถึงในประโยคที่สาม หลังคำว่า they",
+          "โรงเรียนขอเครื่องเก่า เพราะโรงเรียนมีเงินไม่พอซื้อเครื่องใหม่",
+          "สำนักงานเราเป็นฝ่ายให้ ในประโยคนี้ใช้คำว่า us"
+        ]
+      },
+      {
+        "id": "eco-002",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.reference",
+        "stimulusId": "eco-text-02",
+        "stem": "In \"before you put it in the fridge\", the word \"it\" refers to ______.",
+        "choices": [
+          "your name",
+          "the kitchen",
+          "the new fridge",
+          "your food"
+        ],
+        "answer": 3,
+        "steps": [
+          "it แทนของหนึ่งอย่างที่พูดถึงก่อนหน้า ในประโยคนี้มี your name (ชื่อ) กับ your food (อาหาร)",
+          "ลองใส่ทีละคำ put your name in the fridge อ่านไม่รู้เรื่อง ส่วน put your food in the fridge แปลว่าเอาอาหารใส่ตู้เย็น",
+          "จึงเป็นอาหาร"
+        ],
+        "trap": "เลือก name เพราะเป็นคำแรกที่เจอ โดยไม่ลองใส่แทน",
+        "why": [
+          "ใส่แทนแล้วได้ before you put your name in the fridge แปลว่าก่อนเอาชื่อใส่ตู้เย็น อ่านไม่รู้เรื่อง",
+          "แทนแล้วได้ before you put the kitchen in the fridge แปลว่าก่อนเอาห้องครัวใส่ตู้เย็น เป็นไปไม่ได้",
+          "ตู้เย็นคือที่ที่เอาของไปใส่ ในประโยคเดียวกันเรียกว่า the fridge อยู่แล้ว",
+          "ใส่แทนแล้วได้ before you put your food in the fridge แปลว่าก่อนเอาอาหารใส่ตู้เย็น รู้เรื่อง"
+        ]
+      },
+      {
+        "id": "erf-003",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-03",
+        "stem": "In \"because it must stay dry on the outside\", the word \"it\" refers to ______.",
+        "choices": [
+          "the sink",
+          "the kettle",
+          "the water",
+          "your cup"
+        ],
+        "answer": 1,
+        "steps": [
+          "ในประโยคเดียวกันมีของอย่างเดียวสองชิ้น คือ the kettle (กาน้ำร้อน) กับ the sink (อ่างล้าง) จำนวนเท่ากัน ต้องดูความหมาย",
+          "the sink must stay dry แปลว่าอ่างต้องแห้ง ไม่สมเหตุผล",
+          "the kettle must stay dry on the outside แปลว่าด้านนอกกาต้องแห้ง เป็นเหตุผลที่ห้ามล้างในอ่าง"
+        ],
+        "trap": "เลือก the sink เพราะอยู่ติดกับ it ที่สุด",
+        "why": [
+          "เขียนแทนแล้วได้ The sink must stay dry. แปลว่าอ่างล้างต้องแห้ง แต่อ่างมีไว้ให้น้ำไหลลง จะให้แห้งตลอดไม่ได้",
+          "เขียนแทนแล้วได้ The kettle must stay dry on the outside. แปลว่าด้านนอกกาต้องแห้ง จึงห้ามล้างในอ่าง รู้เรื่อง",
+          "น้ำแห้งไม่ได้ เขียนแทนแล้วอ่านไม่รู้เรื่อง",
+          "แก้วอยู่ในประโยคก่อน และที่ห้ามล้างในอ่างไม่ใช่แก้ว"
+        ]
+      },
+      {
+        "id": "erf-008",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-08",
+        "stem": "In \"When I opened it\", the word \"it\" refers to ______.",
+        "choices": [
+          "the box",
+          "the lamp",
+          "the shop",
+          "the money"
+        ],
+        "answer": 0,
+        "steps": [
+          "it แทนของหนึ่งอย่าง ก่อนหน้านี้มี the lamp (โคมไฟ) the shop (ร้าน) และ the box (กล่อง) ต้องดูความหมาย",
+          "สิ่งที่ผู้เขียนทำกับ it คือเปิด (opened) แล้วเจอเศษแก้ว at the bottom (ที่ก้น) ของที่เปิดได้และมีก้นคือกล่อง",
+          "หลังแทน When I opened the box, I found small pieces of glass. แปลว่าเมื่อเปิดกล่อง ฉันเจอเศษแก้ว"
+        ],
+        "trap": "จดหมายพูดเรื่องโคมไฟ และ it ตัวแรกก็แทนโคมไฟ เลยคิดว่าทุกตัวแทนโคมไฟ",
+        "why": [
+          "เขียนแทนแล้วได้ When I opened the box แปลว่าเมื่อฉันเปิดกล่อง ก็เจอเศษแก้วที่ก้นกล่อง รู้เรื่อง",
+          "โคมไฟเป็นเรื่องหลักของจดหมาย แต่โคมไฟแตกเป็นชิ้นแล้ว สิ่งที่เปิดดูได้คือกล่อง",
+          "ผู้เขียนสั่งของจากร้าน และของมาส่งถึงบ้าน ไม่ได้ไปเปิดร้าน",
+          "เงินอยู่ในประโยคสุดท้าย และเป็นสิ่งที่ขอคืน ไม่ใช่สิ่งที่เปิด"
+        ]
+      },
+      {
+        "id": "eco-019",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.reference",
+        "stimulusId": "eco-text-19",
+        "stem": "In the third sentence, the word \"they\" refers to ______.",
+        "choices": [
+          "the drivers",
+          "the umbrellas",
+          "the passengers",
+          "the station staff"
+        ],
+        "answer": 1,
+        "steps": [
+          "they แทนหลายสิ่ง ในเรื่องมีทั้ง passengers, umbrellas, drivers, staff ต้องลองใส่แทน",
+          "ดูทั้งประโยค \"If nobody asks for them, they are given to local schools\" แปลว่าถ้าไม่มีใครมาถามหา จะยกให้โรงเรียนแถวนั้น",
+          "ใส่แทน If nobody asks for the umbrellas, the umbrellas are given to local schools. อ่านรู้เรื่อง และประโยคสุดท้ายก็บอกว่าโรงเรียนได้ไป 80 คัน"
+        ],
+        "trap": "เลือกพนักงานเพราะเป็นคน และอยู่ใกล้คำว่า they ที่สุด",
+        "why": [
+          "คนขับเป็นคนเอาของมาส่ง ไม่ใช่สิ่งที่ยกให้โรงเรียน",
+          "ร่มที่ไม่มีใครมาถามหา จะถูกยกให้โรงเรียน",
+          "ผู้โดยสารเป็นคนลืมของ และอยู่ไกลออกไปถึงประโยคแรก",
+          "แทนแล้วได้ The station staff are given to local schools. แปลว่ายกพนักงานให้โรงเรียน เป็นไปไม่ได้ แม้พนักงานจะอยู่ในประโยคก่อนหน้า"
+        ]
+      },
+      {
+        "id": "erf-007",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-07",
+        "stem": "In the first sentence, the word \"those\" refers to ______.",
+        "choices": [
+          "stations",
+          "buses",
+          "routes",
+          "staff"
+        ],
+        "answer": 1,
+        "steps": [
+          "those แทนหลายอย่างที่เพิ่งพูดถึง เพื่อไม่ต้องพูดคำเดิมซ้ำ",
+          "มี cleaner than (สะอาดกว่า) จึงเป็นการเทียบ ของที่เทียบกันต้องเป็นชนิดเดียวกัน ข้างหน้าคือ The buses",
+          "หลังแทน The buses on Route 5 are cleaner than the buses on Route 8. แปลว่ารถเมล์สาย 5 สะอาดกว่ารถเมล์สาย 8"
+        ],
+        "trap": "ดูแค่คำว่า Route ที่อยู่ทั้งสองข้าง แล้วเลือก routes",
+        "why": [
+          "เขียนแทนแล้วได้ The buses are cleaner than the stations. แปลว่ารถสะอาดกว่าสถานี แต่ประโยคนี้เทียบรถสองสาย และสถานีเพิ่งพูดถึงในประโยคที่สอง",
+          "เขียนแทนแล้วได้ cleaner than the buses on Route 8 แปลว่าสะอาดกว่ารถเมล์สาย 8 เทียบรถกับรถ รู้เรื่อง",
+          "เขียนแทนแล้วได้ the routes on Route 8 แปลว่าเส้นทางบนสาย 8 อ่านไม่รู้เรื่อง",
+          "พนักงานอยู่ในประโยคที่สอง และเป็นคนล้างรถ"
+        ]
+      },
+      {
+        "id": "erf-002",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-02",
+        "stem": "The word \"They\" in the second sentence refers to ______.",
+        "choices": [
+          "the floor",
+          "the shop",
+          "the chairs",
+          "the reading room"
+        ],
+        "answer": 2,
+        "steps": [
+          "They แทนหลายอย่าง ประโยคแรกมี The chairs (เก้าอี้หลายตัว) กับ the reading room (ห้องเดียว)",
+          "ก่อนแทน They came from a shop. หลังแทน The chairs came from a shop. แปลว่าเก้าอี้มาจากร้าน รู้เรื่อง"
+        ],
+        "trap": "เลือก the reading room เพราะอยู่ใกล้ They มากกว่า ทั้งที่มีห้องเดียว",
+        "why": [
+          "พื้นมีอย่างเดียว ต้องใช้ It และเพิ่งพูดถึงในประโยคที่สาม",
+          "ร้านมีร้านเดียว ต้องใช้ It และร้านเป็นที่ที่ของมาจาก",
+          "เขียนแทนแล้วได้ The chairs came from a shop in Lampang. แปลว่าเก้าอี้มาจากร้านที่ลำปาง รู้เรื่อง",
+          "ห้องอ่านหนังสือมีห้องเดียว ต้องใช้ It และห้องไม่ได้ซื้อมาจากร้าน"
+        ]
+      },
+      {
+        "id": "eco-012",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.reference",
+        "stimulusId": "eco-text-12",
+        "stem": "In the third sentence, the word \"one\" refers to a ______.",
+        "choices": [
+          "window",
+          "room",
+          "road",
+          "training day"
+        ],
+        "answer": 1,
+        "steps": [
+          "one ใช้แทนของชนิดเดียวกันกับที่เพิ่งพูดถึง เพื่อไม่ต้องพูดชื่อซ้ำ",
+          "ประโยคก่อนหน้าขึ้นต้นด้วย \"The room on River Road\" ประโยคนี้ขึ้นต้นด้วย \"The one near the station\" รูปเหมือนกัน",
+          "ใส่แทน ได้ The room near the station costs 500 baht more. แปลว่าห้องใกล้สถานีแพงกว่า 500 บาท"
+        ],
+        "trap": "เลือกของที่อยู่ใกล้ที่สุดคือ windows โดยไม่ลองใส่แทน",
+        "why": [
+          "แทนแล้วได้ The window near the station costs 500 baht more. แปลว่าหน้าต่างใกล้สถานีแพงกว่า 500 บาท แต่เรื่องนี้เลือกห้อง ไม่ได้เลือกหน้าต่าง",
+          "เรื่องเทียบห้องสองห้อง ห้องแรกอยู่ River Road อีกห้องอยู่ใกล้สถานี",
+          "ถนนไม่มีราคา แต่ในประโยคนี้บอกว่า costs 500 baht more",
+          "วันอบรมมีวันเดียว แต่ที่กำลังเทียบกันมีสองอย่าง"
+        ]
+      },
+      {
+        "id": "eco-015",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stimulusId": "eco-text-15",
+        "stem": "In the second sentence, the word \"This\" refers to ______.",
+        "choices": [
+          "buying better coffee with the money we saved",
+          "keeping clean cups on a shelf",
+          "throwing away less rubbish",
+          "changing from paper cups to cups from home"
+        ],
+        "answer": 3,
+        "steps": [
+          "This อยู่ต้นประโยคและไม่มีชื่อของอะไรตามมา จึงแทนเรื่องที่เพิ่งพูดจบทั้งเรื่อง",
+          "ประโยคก่อนหน้าบอกว่า เลิกซื้อแก้วกระดาษ และทุกคนเอาแก้วมาจากบ้าน",
+          "ใส่แทน ได้ Changing from paper cups to cups from home has cut the rubbish by half. แปลว่าการเปลี่ยนจากแก้วกระดาษมาใช้แก้วจากบ้าน ทำให้ขยะลดลงครึ่งหนึ่ง"
+        ],
+        "trap": "สลับเหตุกับผล เลือกผลที่อยู่หลังคำว่า This",
+        "why": [
+          "กาแฟดีขึ้นเป็นผลจากเงินที่เหลือ และเพิ่งพูดถึงในประโยคถัดไป",
+          "ชั้นวางแก้วอยู่ในประโยคสุดท้าย หลังคำว่า This",
+          "ขยะน้อยลงเป็นผล ใส่แทนแล้วจะได้ว่าขยะน้อยลงทำให้ขยะน้อยลง วนอยู่ที่เดิม",
+          "การเลิกซื้อแก้วกระดาษแล้วใช้แก้วจากบ้าน คือเรื่องทั้งประโยคแรก และเป็นสิ่งที่ทำให้ขยะลดลงครึ่งหนึ่ง"
+        ]
+      },
+      {
+        "id": "erf-014",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-14",
+        "stem": "In the last sentence, the word \"he\" refers to ______.",
+        "choices": [
+          "Anan",
+          "a fruit seller",
+          "Preecha",
+          "Anan's brother"
+        ],
+        "answer": 2,
+        "steps": [
+          "he แทนผู้ชายหนึ่งคน ในเรื่องมีผู้ชายสองคนคือ Anan กับ Preecha ต้องดูว่าใครทำอะไร",
+          "ประโยคเดียวกันบอกว่าเอามะม่วงมาให้ Anan เพื่อขอบคุณ คนให้จึงไม่ใช่ Anan",
+          "หลังแทน Preecha brought Anan a bag of mangoes to say thank you. แปลว่าปรีชาเอามะม่วงมาขอบคุณอนันต์ รู้เรื่อง"
+        ],
+        "trap": "เลือก Anan เพราะเป็นชื่อสุดท้ายที่พูดถึงก่อนคำว่า he",
+        "why": [
+          "เขียนแทนแล้วได้ Anan brought Anan a bag of mangoes. แปลว่าอนันต์เอามะม่วงมาให้อนันต์ คนเดียวกันขอบคุณตัวเองไม่ได้",
+          "มีคำว่า mangoes (มะม่วง) แต่เรื่องไม่มีคนขายผลไม้",
+          "เขียนแทนแล้วได้ Preecha brought Anan a bag of mangoes. ปรีชาได้ยืมรถ และอนันต์จ่ายค่าซ่อมให้ ปรีชาจึงเป็นคนมาขอบคุณ",
+          "เรื่องนี้มีแค่อนันต์กับปรีชา ไม่มีประโยคไหนพูดถึงพี่น้อง"
+        ]
+      },
+      {
+        "id": "erf-009",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-09",
+        "stem": "The word \"They\" in the third sentence refers to ______.",
+        "choices": [
+          "the farmers",
+          "the insects",
+          "the chemicals",
+          "the ducks"
+        ],
+        "answer": 3,
+        "steps": [
+          "They แทนหลายสิ่ง ก่อนหน้านี้มีทั้ง ducks, insects, weeds, farmers, chemicals มี s ทุกคำ จำนวนช่วยไม่ได้ ต้องดูความหมาย",
+          "มี also (ด้วย อีกอย่าง) แปลว่าบอกประโยชน์เพิ่มของสิ่งเดิม ประโยคก่อนหน้าบอกประโยชน์ของเป็ด คือกินแมลงกับวัชพืช",
+          "หลังแทน The ducks also leave droppings that help the rice grow. แปลว่าเป็ดยังทิ้งมูลที่ช่วยให้ข้าวโตด้วย"
+        ],
+        "trap": "เลือก the farmers หรือ chemicals เพราะอยู่ใกล้ They กว่าเป็ด",
+        "why": [
+          "ประโยคก่อนหน้ามีชาวนาก็จริง แต่สิ่งที่ทิ้งมูลไว้ในนา (droppings คือมูลสัตว์) ไม่ใช่ชาวนา",
+          "แมลงเป็นสิ่งที่เป็ดกิน ข้อความไม่ได้บอกว่าแมลงช่วยให้ข้าวโต",
+          "สารเคมีเป็นสิ่งที่ชาวนาซื้อน้อยลง และทิ้งมูลไว้ไม่ได้",
+          "เขียนแทนแล้วได้ The ducks also leave droppings แปลว่าเป็ดยังทิ้งมูลไว้ช่วยให้ข้าวโตด้วย เป็นประโยชน์อีกข้อของเป็ด"
+        ]
+      },
+      {
+        "id": "erf-004",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-04",
+        "stem": "The word \"ones\" in \"The shop has green ones\" refers to ______.",
+        "choices": [
+          "teams",
+          "sizes",
+          "shops",
+          "shirts"
+        ],
+        "answer": 3,
+        "steps": [
+          "ones แทนของหลายชิ้นที่เป็นชนิดเดียวกับที่เพิ่งพูดถึง ประโยคแรกพูดถึง The blue shirts (เสื้อสีน้ำเงิน)",
+          "ก่อนแทน The shop has green ones. หลังแทน The shop has green shirts. แปลว่าร้านมีเสื้อสีเขียว",
+          "เป็นเสื้อเหมือนกัน แต่คนละสี"
+        ],
+        "trap": "เห็น larger sizes อยู่ติดกันแล้วเลือก sizes",
+        "why": [
+          "ร้านไม่ได้ขายทีม และมีทีมเดียวคือทีมของผู้เขียน",
+          "เขียนแทนแล้วได้ green sizes in larger sizes แปลว่าขนาดสีเขียวในขนาดที่ใหญ่กว่า อ่านไม่รู้เรื่อง",
+          "เขียนแทนแล้วได้ The shop has green shops. แปลว่าร้านมีร้านสีเขียว ไม่รู้เรื่อง",
+          "เขียนแทนแล้วได้ The shop has green shirts in larger sizes. แปลว่าร้านมีเสื้อสีเขียวขนาดใหญ่กว่า รู้เรื่อง"
+        ]
+      },
+      {
+        "id": "erf-010",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-10",
+        "stem": "In the first sentence, the word \"their\" refers to ______.",
+        "choices": [
+          "the visitors",
+          "the teachers",
+          "the pupils",
+          "the winners"
+        ],
+        "answer": 2,
+        "steps": [
+          "their แปลว่าของพวกเขา ให้ถามว่า paintings (ภาพวาด) เป็นของใคร",
+          "ในประโยคมีคนสองกลุ่ม the pupils (นักเรียน) เป็นคนเอาภาพจากวิชาศิลปะมาโชว์ ส่วน the visitors (ผู้มาเยี่ยม) เป็นคนดู",
+          "หลังแทน the pupils will show the visitors the pupils' paintings แปลว่านักเรียนจะโชว์ภาพของนักเรียนให้ผู้มาเยี่ยมดู รู้เรื่อง"
+        ],
+        "trap": "เลือก the visitors เพราะอยู่ติดกับ their",
+        "why": [
+          "เขียนแทนแล้วจะเป็นภาพของผู้มาเยี่ยม แต่ภาพมาจาก art class (วิชาศิลปะ) ของโรงเรียน และผู้มาเยี่ยมเป็นคนเลือกภาพที่ชอบ",
+          "เรื่องไม่ได้พูดถึงครูเลย",
+          "their paintings คือภาพวาดของนักเรียน เขียนแทนได้ว่า นักเรียนจะเอาภาพวาดของนักเรียนให้ผู้มาเยี่ยมดู",
+          "ผู้ชนะมีคนเดียว และเพิ่งพูดถึงในประโยคสุดท้าย"
+        ]
+      },
+      {
+        "id": "erf-013",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-13",
+        "stem": "In the last sentence, the word \"this\" refers to the fact that ______.",
+        "choices": [
+          "the street was full of cars",
+          "the shop owners were angry",
+          "the shops were closed on Saturdays",
+          "the shops sold more than before"
+        ],
+        "answer": 3,
+        "steps": [
+          "Because of this แปลว่าเพราะเรื่องนี้ ให้ถามว่า เพราะอะไร เจ้าของร้านจึงอยากให้ปิดถนนวันเสาร์ด้วย",
+          "ประโยคก่อนหน้าบอกว่าครอบครัวมาเดินมากิน และ \"the shops sold more than before\" แปลว่าร้านขายได้มากกว่าเดิม",
+          "แทนแล้วได้ว่า เพราะร้านขายได้มากขึ้น เจ้าของร้านจึงอยากให้ปิดถนนเพิ่ม เหตุกับผลเข้ากัน"
+        ],
+        "trap": "ย้อนไปไกลถึงประโยคที่เจ้าของร้านโกรธ ทั้งที่เรื่องเปลี่ยนไปแล้ว",
+        "why": [
+          "ตรงข้ามกับเรื่อง เพราะเย็นวันอาทิตย์รถเข้าไม่ได้",
+          "ความโกรธเกิดตอนแรก ถ้ายังโกรธอยู่ เจ้าของร้านคงไม่ขอปิดถนนเพิ่ม",
+          "สิ่งที่อยากให้ปิดวันเสาร์คือถนน ไม่ใช่ร้าน และเป็นเรื่องที่ขอ ยังไม่เกิดขึ้น",
+          "ขายดีขึ้นเป็นเหตุผลที่ทำให้เจ้าของร้านเปลี่ยนใจ และอยู่ในประโยคก่อนหน้าพอดี"
+        ]
+      },
+      {
+        "id": "erf-005",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-05",
+        "stem": "In the second sentence, the word \"him\" refers to ______.",
+        "choices": [
+          "the writer's son",
+          "Mr. Boon",
+          "a football player",
+          "the toy car"
+        ],
+        "answer": 0,
+        "steps": [
+          "him แทนผู้ชายหนึ่งคน ในเรื่องมี My son (ลูกชายฉัน) กับ Mr. Boon (คุณบุญ)",
+          "คุณบุญเป็นคนให้ ดังนั้นคนรับต้องเป็นอีกคน",
+          "หลังแทน Mr. Boon gave my son a toy car to hold. แปลว่าคุณบุญให้รถของเล่นลูกชายฉันถือ รู้เรื่อง"
+        ],
+        "trap": "เลือก Mr. Boon เพราะอยู่ใกล้ และเป็นผู้ชายเหมือนกัน",
+        "why": [
+          "เขียนแทนแล้วได้ Mr. Boon gave my son a toy car. แปลว่าคุณบุญให้รถของเล่นลูกชายฉัน เข้ากับเด็กที่กำลังกลัว",
+          "เขียนแทนแล้วได้ Mr. Boon gave Mr. Boon a toy car. แปลว่าคุณบุญให้รถของเล่นคุณบุญ คนให้กับคนรับต้องเป็นคนละคน",
+          "เรื่องมีคำว่า football (ฟุตบอล) แต่ไม่มีนักฟุตบอลคนไหนอยู่ในร้าน",
+          "รถของเล่นเป็นของ ต้องใช้ it และเป็นสิ่งที่ถูกให้"
+        ]
+      },
+      {
+        "id": "erf-011",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-text-11",
+        "stem": "In the second sentence, the word \"That\" refers to ______.",
+        "choices": [
+          "showing an old number on the website",
+          "putting the correct number on every page",
+          "calling the office on Monday or Tuesday",
+          "asking people to try again today"
+        ],
+        "answer": 0,
+        "steps": [
+          "That อยู่ต้นประโยคและไม่มีชื่อของตามหลัง จึงแทนทั้งเรื่องที่เพิ่งเล่า",
+          "ประโยคก่อนหน้าบอกว่าเว็บไซต์ขึ้นเบอร์เก่าสองวัน",
+          "ตรวจกับ \"our mistake\" (ความผิดของเรา) หลังแทนจะได้ว่า การขึ้นเบอร์เก่าบนเว็บไซต์เป็นความผิดของเรา รู้เรื่อง"
+        ],
+        "trap": "เลือกเรื่องที่อยู่หลังคำว่า That แทนที่จะย้อนไปข้างหน้า",
+        "why": [
+          "เว็บไซต์ขึ้นเบอร์เก่าจนไม่มีใครติดต่อได้ เรื่องนี้เป็นความผิดที่สำนักงานขอโทษ",
+          "การใส่เบอร์ที่ถูกเป็นการแก้ไข ไม่ใช่ความผิด และอยู่หลังคำว่า That",
+          "คนที่โทรมาคือผู้อ่าน ไม่ได้ทำผิดอะไร",
+          "เป็นคำขอในประโยคสุดท้าย ไม่ใช่เรื่องที่ต้องขอโทษ"
+        ]
+      }
+    ]
+  }
+}

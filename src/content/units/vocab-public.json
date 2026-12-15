@@ -1,0 +1,1159 @@
+{
+  "id": "vocab-public",
+  "skill": "en-vocabulary",
+  "order": 409,
+  "title": "คำศัพท์บนป้ายและที่เคาน์เตอร์: เงิน บริการ สุขภาพ สิ่งแวดล้อม",
+  "minutes": 14,
+  "goal": "รู้คำที่ใช้บ่อยในงานบริการประชาชน 20 คำ และใช้คำใบ้ในประโยคเลือกคำเติมช่องว่างได้",
+  "patterns": [
+    "en-vocabulary.office",
+    "en-vocabulary.in-context"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "If you drive through a red light, you may have to pay a ______.",
+        "options": [
+          {
+            "text": "fare",
+            "why": "fare คือค่าโดยสาร จ่ายตอนขึ้นรถเมล์ รถไฟ หรือแท็กซี่ ไม่ใช่ตอนทำผิดกฎ"
+          },
+          {
+            "text": "refund",
+            "why": "refund คือเงินที่ร้านคืนให้เรา เราเป็นคนรับ ไม่ใช่คนจ่าย"
+          },
+          {
+            "text": "fine",
+            "why": "ขับรถฝ่าไฟแดง (red light) คือทำผิดกฎ เงินที่ต้องจ่ายคือค่าปรับ fine ในประโยคนี้ไม่ได้แปลว่าสบายดี"
+          },
+          {
+            "text": "receipt",
+            "why": "receipt คือใบเสร็จ เป็นกระดาษที่ได้หลังจ่ายเงิน"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "นึกถึงสถานที่ก่อน แล้วค่อยจำคำ: เรื่องเงิน",
+      "paragraphs": [
+        "ป้าย ประกาศ และเคาน์เตอร์บริการใช้คำซ้ำ ๆ กัน ให้ถามว่า เราอยู่ที่ไหน และใครจ่ายให้ใคร",
+        "จำคำคู่กับคำที่มาด้วยกันบ่อย เช่น bus fare, entrance fee แล้วเอามือบังคำแปล พูดเองก่อน ค่อยเปิดดู"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "fee",
+            "ค่าธรรมเนียม ค่าบริการ ค่าเข้า",
+            "The entrance fee is 50 baht. ค่าเข้า 50 บาท ถ้าเข้าฟรีจะเขียนว่า free of charge"
+          ],
+          [
+            "fare",
+            "ค่าโดยสาร",
+            "The bus fare is 15 baht. ค่ารถเมล์ 15 บาท"
+          ],
+          [
+            "fine",
+            "ค่าปรับ",
+            "He paid a fine. เขาจ่ายค่าปรับ"
+          ],
+          [
+            "receipt",
+            "ใบเสร็จ",
+            "Keep your receipt. เก็บใบเสร็จไว้"
+          ],
+          [
+            "refund",
+            "เงินคืน",
+            "The shop gave me a refund. ร้านคืนเงินให้ฉัน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "1) The bus ______ is 15 baht. (ค่ารถเมล์ 15 บาท)\n2) The entrance ______ is 50 baht. (ค่าเข้า 50 บาท)\n3) The ______ for speeding is 500 baht. (ค่าปรับขับเร็ว 500 บาท)\n(fare / fee / fine)",
+          "notes": [
+            "ภาษาไทยขึ้นต้นด้วย ค่า ทั้งหมด จึงต้องถามว่าจ่ายค่าอะไร",
+            "ข้อ 1 นั่งรถ คือ fare",
+            "ข้อ 2 จ่ายเพื่อเข้าสถานที่ คือ fee",
+            "ข้อ 3 ทำผิดกฎ ขับเร็วเกิน (speeding) คือ fine"
+          ],
+          "answer": "ข้อ 1 fare ข้อ 2 fee ข้อ 3 fine"
+        },
+        {
+          "show": "1) I am fine, thank you. (ฉัน _____ ขอบคุณ)\n2) I paid a fine. (ฉันจ่าย _____)",
+          "notes": [
+            "ข้อ 1 เป็นคำที่คุ้นเคย บอกว่าคนเป็นอย่างไร คือสบายดี",
+            "ข้อ 2 มี paid a นำหน้า สิ่งที่จ่ายได้คือเงิน จึงเป็นค่าปรับ"
+          ],
+          "answer": "ข้อ 1 สบายดี ข้อ 2 ค่าปรับ"
+        },
+        {
+          "show": "Show your receipt to get a refund.\n(แสดง _____ เพื่อรับ _____)",
+          "notes": [
+            "สองคำนี้ขึ้นต้น re เหมือนกัน และมักอยู่ในประกาศเดียวกัน",
+            "show (แสดง) ใช้กับกระดาษ receipt จึงเป็นใบเสร็จ",
+            "get (ได้รับ) ในที่นี้คือได้เงินกลับมา refund จึงเป็นเงินคืน"
+          ],
+          "answer": "receipt = ใบเสร็จ ส่วน refund = เงินคืน"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "แต่ละประโยคต้องใช้คำไหน",
+        "groups": [
+          "fee",
+          "fare",
+          "fine",
+          "refund"
+        ],
+        "items": [
+          {
+            "text": "The taxi ______ to the airport was 300 baht.",
+            "group": 1,
+            "why": "นั่งแท็กซี่ จ่ายค่าโดยสาร จึงเป็น fare"
+          },
+          {
+            "text": "She got a parking ______ for stopping in front of the fire exit.",
+            "group": 2,
+            "why": "จอดขวางทางหนีไฟ (fire exit) คือทำผิดกฎ จึงเป็น fine"
+          },
+          {
+            "text": "The yearly ______ for this sports club is 1,200 baht.",
+            "group": 0,
+            "why": "จ่ายเป็นรายปีเพื่อเป็นสมาชิกและใช้บริการ จึงเป็น fee"
+          },
+          {
+            "text": "The concert was cancelled, so everyone got a full ______.",
+            "group": 3,
+            "why": "คอนเสิร์ตยกเลิก ทุกคนจึงได้เงินคืนเต็มจำนวน คือ refund"
+          },
+          {
+            "text": "Children pay half ______ on this train.",
+            "group": 1,
+            "why": "เด็กนั่งรถไฟ (train) จ่ายครึ่งราคา เป็นค่าโดยสาร จึงเป็น fare"
+          },
+          {
+            "text": "Smoking in this building is against the rules. The ______ is 500 baht.",
+            "group": 2,
+            "why": "against the rules แปลว่าผิดกฎ เงินที่ต้องจ่ายเพราะทำผิดกฎคือ fine"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ที่เคาน์เตอร์และบนป้ายประกาศ",
+      "paragraphs": [
+        "expire กับ renew มักมาด้วยกัน บัตรหมดอายุเอง (expire) แล้วเราเป็นคนไปต่ออายุ (renew)",
+        "temporary คือชั่วคราว คำตรงข้ามคือ permanent แปลว่าถาวร จำไปพร้อมกัน"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "permit",
+            "ใบอนุญาต",
+            "You need a permit to fish here. ต้องมีใบอนุญาตจึงตกปลาที่นี่ได้"
+          ],
+          [
+            "expire",
+            "หมดอายุ",
+            "This card expires in May. บัตรนี้หมดอายุเดือนพฤษภาคม"
+          ],
+          [
+            "renew",
+            "ต่ออายุ",
+            "I renewed my card. ฉันต่ออายุบัตรแล้ว"
+          ],
+          [
+            "available",
+            "มีให้ใช้ ว่าง",
+            "Two rooms are available. มีห้องว่างสองห้อง"
+          ],
+          [
+            "temporary",
+            "ชั่วคราว (ตรงข้าม permanent ถาวร)",
+            "It is only a temporary job. เป็นแค่งานชั่วคราว"
+          ],
+          [
+            "complaint",
+            "คำร้องเรียน",
+            "We got a complaint about the noise. มีคนร้องเรียนเรื่องเสียงดัง"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "My card ______ on 30 June, so I must ______ it before then.\n(expires / renew)\nบัตรฉัน _____ วันที่ 30 มิถุนายน ฉันจึงต้องไป _____ ก่อนวันนั้น",
+          "notes": [
+            "ช่องแรก คนทำคือบัตร และมีวันที่ คือหมดอายุ",
+            "ช่องที่สอง คนทำคือฉัน ทำกับบัตร (it) คือต่ออายุ"
+          ],
+          "answer": "expires แล้ว renew"
+        },
+        {
+          "show": "1) The lift is available. (ลิฟต์ _____)\n2) The lift is not available today. (วันนี้ลิฟต์ _____)",
+          "notes": [
+            "available แปลว่ามีให้ใช้ ว่างให้ใช้",
+            "มี not เพิ่มมาคำเดียว ความหมายกลับกันทันที",
+            "ป้ายประกาศมักใช้แบบข้อ 2 เห็น available แล้วต้องมองหา not ด้วย"
+          ],
+          "answer": "ข้อ 1 ใช้ได้ ข้อ 2 ใช้ไม่ได้"
+        },
+        {
+          "show": "1) This is a temporary office. We will move out in May.\n2) This is our permanent office. We will stay here.\n(นี่คือที่ทำงาน _____)",
+          "notes": [
+            "ข้อ 1 จะย้ายออกเดือนพฤษภาคม คืออยู่แค่ช่วงหนึ่ง",
+            "ข้อ 2 จะอยู่ที่นี่ต่อไป (stay) คืออยู่ถาวร"
+          ],
+          "answer": "temporary = ชั่วคราว ส่วน permanent = ถาวร"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "อ่านป้ายนี้\n\nNOTICE: The car park is not available this week. Please use the temporary car park behind the market.\n\nสัปดาห์นี้คนที่ขับรถมาต้องทำอย่างไร",
+        "options": [
+          {
+            "text": "จอดที่ลานจอดรถเดิมได้ตามปกติ",
+            "why": "น่าจะเห็น available แล้วแปลว่าใช้ได้ แต่ข้างหน้ามี not ลานเดิมจึงใช้ไม่ได้"
+          },
+          {
+            "text": "ไปจอดหลังตลาด เป็นที่จอดชั่วคราว",
+            "why": "not available คือใช้ไม่ได้ และ temporary car park behind the market คือที่จอดชั่วคราวหลังตลาด"
+          },
+          {
+            "text": "ไปจอดหลังตลาด เพราะย้ายไปถาวรแล้ว",
+            "why": "ที่จอดถูกที่แล้ว แต่ temporary แปลว่าชั่วคราว ถ้าถาวรต้องเขียนว่า permanent"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ที่คลินิกและโรงพยาบาล",
+      "paragraphs": [
+        "เรียงตามลำดับที่คนไข้เจอ ป่วยมีอาการ นัดหมอ หมอเขียนใบสั่งยา ส่วนเหตุฉุกเฉินไม่ต้องนัด"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "symptom",
+            "อาการป่วย",
+            "A headache can be a symptom of a cold. ปวดหัวเป็นอาการหนึ่งของหวัดได้"
+          ],
+          [
+            "appointment",
+            "การนัด",
+            "Make an appointment first. นัดก่อนนะ"
+          ],
+          [
+            "prescription",
+            "ใบสั่งยา",
+            "Take this prescription to the chemist. เอาใบสั่งยานี้ไปร้านยา"
+          ],
+          [
+            "emergency",
+            "เหตุฉุกเฉิน",
+            "In an emergency, call for help at once. ถ้ามีเหตุฉุกเฉิน ให้เรียกคนช่วยทันที"
+          ],
+          [
+            "prevent",
+            "ป้องกันไม่ให้เกิด (ตามด้วยเรื่องที่ไม่อยากให้เกิด)",
+            "Lock the door to prevent theft. ล็อกประตูเพื่อกันขโมย"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "1) A cough is a ______. (อาการไอคือ _____)\n2) The doctor wrote a ______. (หมอเขียน _____)\n(symptom / prescription)",
+          "notes": [
+            "ข้อ 1 ไอเป็นสิ่งที่เกิดกับร่างกายตอนป่วย คืออาการ",
+            "ข้อ 2 หมอเขียนให้ เอาไปรับยาได้ คือใบสั่งยา มีคำว่า script ข้างใน คล้าย script ที่แปลว่าบท ซึ่งเป็นของที่เขียน"
+          ],
+          "answer": "ข้อ 1 symptom ข้อ 2 prescription"
+        },
+        {
+          "show": "1) Wear a hat to protect your head. (ใส่หมวกเพื่อ _____ หัว)\n2) Wear a hat to prevent sunburn. (ใส่หมวกเพื่อ _____ ผิวไหม้แดด)",
+          "notes": [
+            "ภาษาไทยใช้ ป้องกัน ได้ทั้งสองข้อ จึงสับสนง่าย",
+            "protect ตามด้วยสิ่งที่เราอยากเก็บให้ปลอดภัย คือหัว",
+            "prevent ตามด้วยสิ่งที่เราไม่อยากให้เกิด คือผิวไหม้ (sunburn)",
+            "prevent ใช้อีกแบบได้ คือ prevent + คนหรือสิ่งของ + from + การกระทำ เช่น The gate prevents dogs from coming in. (ประตูรั้วกันไม่ให้หมาเข้ามา)"
+          ],
+          "answer": "protect = ปกป้อง ส่วน prevent = ไม่ให้เกิด"
+        },
+        {
+          "show": "1) I have an appointment at ten. (ฉันมี _____ ตอนสิบโมง)\n2) This is an emergency! (นี่คือ _____)",
+          "notes": [
+            "ข้อ 1 มีเวลาบอก คือนัดไว้ล่วงหน้า",
+            "ข้อ 2 เกิดขึ้นกะทันหัน ต้องช่วยทันที รอนัดไม่ได้"
+          ],
+          "answer": "appointment = นัด ส่วน emergency = เหตุฉุกเฉิน"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เรื่องสิ่งแวดล้อม",
+      "paragraphs": [
+        "สิ่งแวดล้อมคือธรรมชาติรอบตัวเรา เช่น น้ำ อากาศ ต้นไม้ ข่าวและประกาศเรื่องนี้ใช้ 4 คำนี้บ่อย"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "pollution",
+            "มลพิษ น้ำหรืออากาศสกปรก",
+            "Air pollution is bad today. วันนี้มลพิษทางอากาศสูง"
+          ],
+          [
+            "waste",
+            "ของเสีย ขยะ หรือ ใช้ทิ้งขว้าง",
+            "Paper waste goes here. ขยะกระดาษทิ้งตรงนี้"
+          ],
+          [
+            "recycle",
+            "นำกลับมาใช้ใหม่ (รีไซเคิล)",
+            "We recycle old paper. เรานำกระดาษเก่ากลับมาใช้ใหม่"
+          ],
+          [
+            "shortage",
+            "การขาดแคลน มีไม่พอ",
+            "There is a shortage of nurses. พยาบาลขาดแคลน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "1) The factory put its ______ in the river. (โรงงานทิ้ง _____ ลงแม่น้ำ)\n2) Now the river has a ______ problem. (ตอนนี้แม่น้ำมีปัญหา _____)\n(waste / pollution)",
+          "notes": [
+            "ข้อ 1 เป็นของที่ทิ้งลงไป คือของเสีย",
+            "ข้อ 2 เป็นผลที่ตามมา น้ำสกปรก คือมลพิษ"
+          ],
+          "answer": "ข้อ 1 waste ข้อ 2 pollution"
+        },
+        {
+          "show": "1) Put food waste in the green bin. (ทิ้งเศษอาหารในถังเขียว)\n2) Do not waste water. (อย่าใช้น้ำทิ้งขว้าง)",
+          "notes": [
+            "คำเดียวกัน ข้อ 1 เป็นชื่อเรียกของที่ทิ้ง",
+            "ข้อ 2 อยู่หลัง Do not จึงเป็นการกระทำ คือใช้ทิ้งขว้าง เสียเปล่า"
+          ],
+          "answer": "ข้อ 1 ของเสีย ขยะ ข้อ 2 ใช้ทิ้งขว้าง"
+        },
+        {
+          "show": "1) There is a water shortage. (น้ำ _____)\n2) There is water pollution. (น้ำ _____)",
+          "notes": [
+            "ข้อ 1 short แปลว่าสั้น หรือขาด shortage คือมีไม่พอ",
+            "ข้อ 2 อาจมีน้ำเต็มคลอง แต่สกปรกจนใช้ไม่ได้"
+          ],
+          "answer": "ข้อ 1 ขาดแคลน ข้อ 2 สกปรก เป็นมลพิษ"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "ลองนึกเองโดยไม่เลื่อนกลับไปดูตาราง แต่ละคำเจอที่ไหน",
+        "groups": [
+          "เงิน",
+          "เอกสารและบริการ",
+          "สุขภาพ",
+          "สิ่งแวดล้อม"
+        ],
+        "items": [
+          {
+            "text": "fare",
+            "group": 0,
+            "why": "fare คือค่าโดยสาร"
+          },
+          {
+            "text": "permit",
+            "group": 1,
+            "why": "permit คือใบอนุญาต"
+          },
+          {
+            "text": "symptom",
+            "group": 2,
+            "why": "symptom คืออาการป่วย"
+          },
+          {
+            "text": "pollution",
+            "group": 3,
+            "why": "pollution คือมลพิษ"
+          },
+          {
+            "text": "refund",
+            "group": 0,
+            "why": "refund คือเงินคืน ถ้านึกถึงใบเสร็จ คำนั้นคือ receipt"
+          },
+          {
+            "text": "renew",
+            "group": 1,
+            "why": "renew คือต่ออายุบัตรหรือใบอนุญาต"
+          },
+          {
+            "text": "prescription",
+            "group": 2,
+            "why": "prescription คือใบสั่งยา"
+          },
+          {
+            "text": "recycle",
+            "group": 3,
+            "why": "recycle คือนำกลับมาใช้ใหม่"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "หาคำใบ้ในประโยค ก่อนดูตัวเลือก",
+      "paragraphs": [
+        "ในโจทย์มักมีคำที่ช่วยเดาช่องว่าง ให้ขีดเส้นใต้ because (เพราะ) so (ดังนั้น) but (แต่) such as (เช่น) แล้วอ่านส่วนที่อยู่ข้าง ๆ",
+        "เดาเป็นภาษาไทยก่อนว่าช่องว่างคืออะไร แล้วค่อยเปิดหาคำที่ตรงกัน"
+      ],
+      "examples": [
+        {
+          "show": "The shop had a ______ of rice because the trucks could not get through the flood.\n(shortage / refund)",
+          "notes": [
+            "ขีดเส้นใต้ because ข้างหลังบอกเหตุผล รถขนของผ่านน้ำท่วมมาไม่ได้",
+            "ของมาไม่ถึงร้าน เดาเป็นไทยว่า ขาด มีไม่พอ"
+          ],
+          "answer": "shortage"
+        },
+        {
+          "show": "Common ______, such as a sore throat and a cough, usually go away in a few days.\n(symptoms / appointments)",
+          "notes": [
+            "ขีดเส้นใต้ such as ข้างหลังคือตัวอย่าง เจ็บคอ (sore throat) กับไอ (cough)",
+            "ทั้งสองอย่างเป็นอาการ"
+          ],
+          "answer": "symptoms"
+        },
+        {
+          "show": "Common ______, such as 9 a.m. and 2 p.m., are usually full.\n(symptoms / appointments)",
+          "notes": [
+            "ขึ้นต้นเหมือนตัวอย่างบน แต่หลัง such as เปลี่ยนเป็นเวลา",
+            "สิ่งที่เป็นเวลาและเต็มได้ คือคิวนัด"
+          ],
+          "answer": "appointments"
+        }
+      ],
+      "list": [
+        "ตัวหลอกที่พบบ่อยคือคำจากสถานที่เดียวกัน เช่น receipt กับ refund หรือ fare กับ fine",
+        "20 คำในบทนี้เป็นชุดแรกเท่านั้น คำในข้อสอบจริงมีมากกว่านี้"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "The swimming pool is closed because of a water ______. The town has had almost no rain since January.\n1) pollution   2) waste   3) shortage   4) refund",
+      "steps": [
+        "ปิดตัวเลือก ขีดเส้นใต้ because of (เพราะ) สระปิดเพราะมีเรื่องเกี่ยวกับน้ำ",
+        "อ่านประโยคถัดไป almost no rain แปลว่าแทบไม่มีฝน น้ำจึงไม่พอ เดาเป็นไทยว่า ขาดแคลน",
+        "shortage คือการขาดแคลน ตรงกับที่เดา",
+        "pollution น่าเลือก เพราะ water pollution เจอบ่อย แต่น้ำสกปรกไม่เกี่ยวกับฝนน้อย และคำนี้ไม่ใช้กับ a",
+        "waste คือของเสีย ส่วน refund คือเงินคืน ไม่เข้ากับเรื่อง"
+      ],
+      "answer": "ข้อ 3 shortage"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "You cannot sell food here without a ______. Ask for one at the district office.",
+      "given": [
+        "ขายของกินที่นี่ไม่ได้ ถ้าไม่มี (without) สิ่งนี้",
+        "ขอได้ที่ district office คือสำนักงานเขตหรืออำเภอ",
+        "เดาเป็นไทยว่า ใบอนุญาต"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "คำไหนคือใบอนุญาต",
+        "options": [
+          {
+            "text": "prescription",
+            "why": "เป็นกระดาษที่ต้องมีก่อนเหมือนกัน แต่เป็นใบสั่งยา ได้จากหมอ"
+          },
+          {
+            "text": "permit",
+            "why": "permit คือใบอนุญาต ขอจากสำนักงานเขตก่อนขาย"
+          },
+          {
+            "text": "receipt",
+            "why": "receipt คือใบเสร็จ ได้หลังจ่ายเงิน ไม่ใช่สิ่งที่ต้องไปขอก่อนขายของ"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "ให้ขั้นแรกไว้ คุณทำต่อจนจบ",
+      "question": "Wash your hands often to ______ the spread of colds.",
+      "given": [
+        "the spread of colds คือการแพร่ของหวัด เป็นเรื่องที่เราไม่อยากให้เกิด"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เติมคำไหน",
+        "options": [
+          {
+            "text": "protect",
+            "why": "ไทยแปลว่าป้องกันเหมือนกัน แต่ protect ตามด้วยสิ่งที่เราอยากรักษาไว้ ไม่มีใครอยากรักษาการแพร่ของหวัดไว้"
+          },
+          {
+            "text": "renew",
+            "why": "renew คือต่ออายุ ถ้าต่ออายุหวัดก็ยิ่งแย่"
+          },
+          {
+            "text": "prevent",
+            "why": "prevent ตามด้วยเรื่องที่ไม่อยากให้เกิด ล้างมือเพื่อกันหวัดแพร่"
+          },
+          {
+            "text": "recycle",
+            "why": "recycle คือนำกลับมาใช้ใหม่ ใช้กับกระดาษหรือขวด"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The office has had many ______ about the long queue, so it will open two more counters next week.",
+        "options": [
+          {
+            "text": "complaints",
+            "why": "คนรอคิวนานจึงร้องเรียน สำนักงานเลยเปิดเคาน์เตอร์เพิ่ม complaints คือคำร้องเรียน"
+          },
+          {
+            "text": "appointments",
+            "why": "appointments คือการนัด ใช้กับ with คน ไม่ได้ตามด้วย about คิวยาว"
+          },
+          {
+            "text": "permits",
+            "why": "permits คือใบอนุญาต ไม่มีใบอนุญาตเรื่องคิวยาว"
+          },
+          {
+            "text": "refunds",
+            "why": "refunds คือเงินคืน คนเข้าคิวไม่ได้ขอเงินคืน"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Keep the ______ in a safe place. If the radio stops working, you will need it to get your money back.",
+        "options": [
+          {
+            "text": "refund",
+            "why": "refund คือเงินที่ได้คืน ก็คือ your money back อยู่แล้ว แต่ช่องนี้คือสิ่งที่ต้องใช้แลกเงินนั้น"
+          },
+          {
+            "text": "fine",
+            "why": "fine คือค่าปรับ จ่ายแล้วไม่ต้องเก็บไว้ใช้"
+          },
+          {
+            "text": "fare",
+            "why": "fare คือค่าโดยสาร ไม่เกี่ยวกับการซื้อวิทยุ"
+          },
+          {
+            "text": "receipt",
+            "why": "เก็บไว้ แล้วใช้ตอนขอเงินคืน คือใบเสร็จ"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The meeting room is closed, but this is only ______. It will be ______ to all staff again on Monday.",
+        "options": [
+          {
+            "text": "permanent / available",
+            "why": "ช่องหลังถูก แต่ permanent คือถาวร ขัดกับที่บอกว่าวันจันทร์จะเปิด"
+          },
+          {
+            "text": "temporary / available",
+            "why": "ปิดชั่วคราว แล้ววันจันทร์พนักงานทุกคนใช้ได้อีก เข้ากันทั้งสองช่อง"
+          },
+          {
+            "text": "available / temporary",
+            "why": "สลับกัน ห้องปิดอยู่ จึงยังไม่ available และวันจันทร์ห้องก็ไม่ได้กลายเป็นของชั่วคราว"
+          },
+          {
+            "text": "temporary / expired",
+            "why": "ช่องแรกถูก แต่ expired คือหมดอายุ ใช้กับบัตรหรือใบอนุญาต"
+          }
+        ],
+        "answer": 1
+      }
+    }
+  ],
+  "again": {
+    "heading": "ดูอีกตัวอย่าง คราวนี้เริ่มจากถามว่าอยู่ที่ไหน",
+    "question": "Passengers without a ticket must pay the full ______ and an extra 100 baht.\n1) fee   2) receipt   3) fare   4) permit",
+    "steps": [
+      "ถามว่าอยู่ที่ไหน passengers คือผู้โดยสาร จึงอยู่บนรถหรือเรือ",
+      "ถามว่าใครจ่ายอะไร คนไม่มีตั๋วต้องจ่ายเต็มจำนวน เดาเป็นไทยว่า ค่าโดยสาร",
+      "receipt คือใบเสร็จ ส่วน permit คือใบอนุญาต ทั้งสองอย่างเป็นกระดาษ ไม่ใช่เงิน",
+      "เหลือ fee กับ fare เป็นเงินทั้งคู่ fee ใช้กับค่าเข้าหรือค่าบริการ ส่วนค่าเดินทางใช้ fare"
+    ],
+    "answer": "ข้อ 3 fare"
+  },
+  "gate": {
+    "items": [
+      {
+        "id": "vpu-001",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.office",
+        "stem": "The bus ______ from the village to the city is 40 baht.",
+        "choices": [
+          "receipt",
+          "fare",
+          "refund",
+          "fine"
+        ],
+        "answer": 1,
+        "steps": [
+          "from the village to the city แปลว่าจากหมู่บ้านเข้าเมือง เป็นเรื่องเดินทาง",
+          "เงินค่าเดินทางคือ fare"
+        ],
+        "trap": "fare กับ fine เป็นเงินที่ต้องจ่ายเหมือนกัน แต่ fine จ่ายเพราะทำผิดกฎ",
+        "why": [
+          "receipt คือใบเสร็จ เป็นกระดาษ ไม่ใช่ราคา",
+          "เงินที่จ่ายเพื่อนั่งรถเมล์คือค่าโดยสาร bus fare",
+          "refund คือเงินที่ได้คืน แต่ประโยคนี้บอกราคานั่งรถ",
+          "fine คือค่าปรับ ขึ้นรถเมล์ตามปกติไม่ได้ทำผิดอะไร"
+        ]
+      },
+      {
+        "id": "vpu-002",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.office",
+        "stem": "The dentist is very busy, so please call first to make your ______.",
+        "choices": [
+          "symptom",
+          "waste",
+          "emergency",
+          "appointment"
+        ],
+        "answer": 3,
+        "steps": [
+          "very busy แปลว่ายุ่งมาก จึงขอให้โทรมาก่อน",
+          "โทรมาเพื่อนัดเวลา คือ make your appointment"
+        ],
+        "trap": "เห็นเรื่องหมอแล้วเลือกคำไหนก็ได้ในกลุ่มสุขภาพ โดยไม่ดูคำว่า make",
+        "why": [
+          "symptom คืออาการป่วย ไม่มีใครโทรไปทำอาการ",
+          "waste คือของเสีย ไม่เกี่ยวกับหมอฟัน",
+          "emergency คือเหตุฉุกเฉิน เกิดขึ้นเอง ไม่ใช่สิ่งที่โทรไปจองไว้",
+          "หมอฟันคิวแน่น จึงต้องโทรนัดก่อน make an appointment คือนัด"
+        ]
+      },
+      {
+        "id": "vpu-003",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.office",
+        "stem": "Please keep this ______. It shows that you have paid for the shoes.",
+        "choices": [
+          "receipt",
+          "complaint",
+          "symptom",
+          "shortage"
+        ],
+        "answer": 0,
+        "steps": [
+          "It shows that you have paid แปลว่ามันแสดงว่าคุณจ่ายแล้ว",
+          "สิ่งที่แสดงว่าจ่ายแล้วคือใบเสร็จ receipt"
+        ],
+        "trap": "ไม่คุ้นกับคำว่า receipt เพราะตัว p ในคำนี้ไม่ออกเสียง จึงตัดทิ้งไป",
+        "why": [
+          "กระดาษที่แสดงว่าจ่ายเงินแล้วคือใบเสร็จ",
+          "complaint คือคำร้องเรียน ไม่ได้แสดงว่าจ่ายเงินแล้ว",
+          "symptom คืออาการป่วย เก็บไว้เป็นหลักฐานไม่ได้",
+          "shortage คือการขาดแคลน ไม่ใช่สิ่งที่ร้านให้ลูกค้าเก็บ"
+        ]
+      },
+      {
+        "id": "vpu-004",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "My library card will ______ on 30 June, so I must get a new one before that day.",
+        "choices": [
+          "recycle",
+          "prevent",
+          "expire",
+          "renew"
+        ],
+        "answer": 2,
+        "steps": [
+          "so I must get a new one บอกว่าใบเดิมจะใช้ไม่ได้แล้ว",
+          "บัตรใช้ไม่ได้หลังวันที่กำหนดคือหมดอายุ",
+          "expire = หมดอายุ ส่วน renew = ต่ออายุ"
+        ],
+        "trap": "expire กับ renew อยู่ในเรื่องบัตรเหมือนกัน ต้องดูว่าบัตรหมดอายุเอง หรือคนไปต่ออายุ",
+        "why": [
+          "recycle คือนำกลับมาใช้ใหม่ บัตรทำเองไม่ได้ และไม่มีวันกำหนด",
+          "prevent คือป้องกันไม่ให้เกิด ต้องบอกว่าป้องกันอะไร",
+          "บัตรใช้ได้ถึงวันที่ 30 จึงต้องทำใบใหม่ก่อน expire คือหมดอายุ",
+          "renew คือต่ออายุ ถ้าบัตรต่ออายุแล้ว ก็ไม่ต้องรีบทำใบใหม่"
+        ]
+      },
+      {
+        "id": "vpu-005",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "The fan broke on the first day, so the shop gave me a full ______ of 900 baht.",
+        "choices": [
+          "fare",
+          "refund",
+          "fine",
+          "permit"
+        ],
+        "answer": 1,
+        "steps": [
+          "broke on the first day แปลว่าพังตั้งแต่วันแรก",
+          "ร้านให้เงิน 900 บาทเต็มจำนวน (full) จึงเป็นเงินคืน",
+          "refund = เงินคืน"
+        ],
+        "trap": "ไม่ได้ดูว่าใครเป็นคนจ่าย ครั้งนี้ร้านจ่ายให้ลูกค้า",
+        "why": [
+          "fare คือค่าโดยสาร ร้านขายพัดลมไม่ได้ให้ค่ารถ",
+          "พัดลมพังวันแรก ร้านจึงคืนเงิน 900 บาทเต็มจำนวน",
+          "fine คือค่าปรับ เป็นเงินที่คนทำผิดต้องจ่าย ร้านไม่ได้ให้ค่าปรับลูกค้า",
+          "permit คือใบอนุญาต ไม่ใช่เงิน 900 บาท"
+        ]
+      },
+      {
+        "id": "vpu-006",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "She threw rubbish into the canal and had to pay a ______ of 2,000 baht.",
+        "choices": [
+          "fare",
+          "refund",
+          "receipt",
+          "fine"
+        ],
+        "answer": 3,
+        "steps": [
+          "threw rubbish into the canal แปลว่าทิ้งขยะลงคลอง",
+          "ทำผิดแล้วต้องจ่าย คือค่าปรับ",
+          "pay a fine = จ่ายค่าปรับ"
+        ],
+        "trap": "นึกว่า fine แปลว่าสบายดีอย่างเดียว จึงตัดทิ้ง",
+        "why": [
+          "fare คือค่าโดยสาร ประโยคนี้ไม่มีการเดินทาง",
+          "refund คือเงินที่ได้คืน แต่เธอเป็นคนจ่าย",
+          "receipt คือใบเสร็จ ได้มาหลังจ่าย ไม่ใช่สิ่งที่เอาไปจ่าย",
+          "ทิ้งขยะลงคลองคือทำผิดกฎ เงินที่ต้องจ่ายคือค่าปรับ"
+        ]
+      },
+      {
+        "id": "vpu-007",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Please put glass bottles in the blue bin. A company collects them so that the glass can be ______ and made into new bottles.",
+        "choices": [
+          "recycled",
+          "expired",
+          "prevented",
+          "wasted"
+        ],
+        "answer": 0,
+        "steps": [
+          "made into new bottles แปลว่าทำเป็นขวดใหม่",
+          "ของเก่ากลายเป็นของใหม่ คือนำกลับมาใช้ใหม่",
+          "recycle = นำกลับมาใช้ใหม่"
+        ],
+        "trap": "เห็น bin (ถังขยะ) แล้วนึกถึงการทิ้ง จึงเลือก wasted",
+        "why": [
+          "แก้วเก่าถูกทำเป็นขวดใหม่ คือนำกลับมาใช้ใหม่",
+          "expired คือหมดอายุ ใช้กับบัตรหรืออาหาร แก้วไม่ต้องรอหมดอายุก่อน",
+          "prevented คือป้องกันไม่ให้เกิด ใช้กับเรื่องไม่ดี ไม่ใช้กับแก้ว",
+          "wasted คือทิ้งไปเปล่า ๆ ตรงข้ามกับการเอาไปทำขวดใหม่"
+        ]
+      },
+      {
+        "id": "vpu-008",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Do not use this door on normal days. Open it only in case of ______, such as a fire.",
+        "choices": [
+          "appointment",
+          "pollution",
+          "emergency",
+          "shortage"
+        ],
+        "answer": 2,
+        "steps": [
+          "such as แปลว่าเช่น ตัวอย่างคือไฟไหม้",
+          "ไฟไหม้เป็นเหตุที่เกิดกะทันหัน ต้องรีบออก",
+          "in case of emergency = เมื่อมีเหตุฉุกเฉิน"
+        ],
+        "trap": "ไม่ได้ใช้ตัวอย่างหลัง such as ช่วยเดา",
+        "why": [
+          "appointment คือการนัด ไฟไหม้ไม่ใช่เรื่องที่นัดไว้",
+          "ไฟทำให้เกิดควันได้ แต่ pollution คือมลพิษ ไม่ใช่เหตุที่ต้องหนีออกทางประตูนี้",
+          "such as a fire ยกไฟไหม้เป็นตัวอย่าง จึงเป็นเหตุฉุกเฉิน",
+          "shortage คือการขาดแคลน ไฟไหม้ไม่ใช่ตัวอย่างของการขาดแคลน"
+        ]
+      },
+      {
+        "id": "vpu-009",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "This desk is only ______. We will move back to the main hall when the repairs are finished.",
+        "choices": [
+          "permanent",
+          "available",
+          "expired",
+          "temporary"
+        ],
+        "answer": 3,
+        "steps": [
+          "move back แปลว่าย้ายกลับ when the repairs are finished คือเมื่อซ่อมเสร็จ",
+          "ใช้แค่ช่วงซ่อม คือชั่วคราว",
+          "temporary = ชั่วคราว ส่วน permanent = ถาวร"
+        ],
+        "trap": "จำ temporary กับ permanent สลับกัน",
+        "why": [
+          "permanent คือถาวร แต่ประโยคหลังบอกว่าจะย้ายกลับ",
+          "available คือมีให้ใช้ ไม่ได้บอกเหตุที่จะย้ายกลับ และ only ก็ไม่เข้ากัน",
+          "expired คือหมดอายุ ใช้กับบัตรหรืออาหาร ไม่ใช้กับโต๊ะ",
+          "ซ่อมเสร็จแล้วจะย้ายกลับ โต๊ะนี้จึงใช้แค่ชั่วคราว"
+        ]
+      },
+      {
+        "id": "vpu-010",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "Online booking is not ______ this week, so please come to the counter or call us.",
+        "choices": [
+          "temporary",
+          "available",
+          "permanent",
+          "recycled"
+        ],
+        "answer": 1,
+        "steps": [
+          "so (ดังนั้น) ให้มาที่เคาน์เตอร์หรือโทร แปลว่าจองออนไลน์ใช้ไม่ได้",
+          "หน้าช่องว่างมี not แล้ว ช่องนี้จึงแปลว่าใช้ได้",
+          "available = มีให้ใช้ not available = ใช้ไม่ได้"
+        ],
+        "trap": "เดาว่าช่องนี้แปลว่าใช้ไม่ได้ โดยลืมว่ามี not อยู่แล้ว",
+        "why": [
+          "not temporary คือไม่ใช่ชั่วคราว ไม่ได้บอกว่าทำไมต้องมาที่เคาน์เตอร์",
+          "จองออนไลน์ไม่ได้ จึงต้องมาเองหรือโทร not available คือไม่มีให้ใช้",
+          "not permanent คือไม่ถาวร ยังไม่ได้บอกว่าสัปดาห์นี้ใช้ได้หรือไม่",
+          "recycled คือนำกลับมาใช้ใหม่ ใช้กับกระดาษหรือขวด"
+        ]
+      },
+      {
+        "id": "vpu-011",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "The owner wants to build two more rooms, but he cannot start until the city gives him a ______.",
+        "choices": [
+          "permit",
+          "complaint",
+          "refund",
+          "fine"
+        ],
+        "answer": 0,
+        "steps": [
+          "cannot start until แปลว่าเริ่มไม่ได้จนกว่า",
+          "สิ่งที่เมืองให้แล้วเริ่มสร้างได้ คือใบอนุญาต",
+          "permit = ใบอนุญาต"
+        ],
+        "trap": "ไม่ได้ดู until ที่บอกว่าต้องมีสิ่งนี้ก่อน",
+        "why": [
+          "จะต่อเติมอาคารต้องรอเมืองอนุญาตก่อน permit คือใบอนุญาต",
+          "complaint คือคำร้องเรียน ถ้าได้คำร้องเรียน ยิ่งเริ่มไม่ได้",
+          "refund คือเงินคืน ประโยคนี้ไม่ได้พูดว่าเขาจ่ายเงินไปก่อน",
+          "fine คือค่าปรับ คนที่ยังไม่ได้ทำผิดไม่ต้องรอค่าปรับ"
+        ]
+      },
+      {
+        "id": "vpu-012",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Because so many drivers have left this year, the bus company now has a serious ______ of drivers, and some buses cannot run.",
+        "choices": [
+          "pollution",
+          "refund",
+          "shortage",
+          "emergency"
+        ],
+        "answer": 2,
+        "steps": [
+          "Because บอกเหตุผล คนขับออกไปหลายคน (many drivers have left)",
+          "ผลคือรถบางคันวิ่งไม่ได้ แปลว่าคนขับไม่พอ",
+          "a shortage of drivers = การขาดแคลนคนขับ"
+        ],
+        "trap": "เห็นว่าเป็นปัญหาใหญ่แล้วเลือก emergency โดยไม่ดูว่าตามด้วย of drivers",
+        "why": [
+          "รถเมล์ทำให้นึกถึงควันได้ แต่ pollution คือมลพิษ ใช้กับน้ำหรืออากาศ ไม่ใช้กับคนขับ",
+          "refund คือเงินคืน คนขับลาออกไม่ได้ทำให้มีเงินคืน",
+          "คนขับออกไปหลายคน จึงมีไม่พอ shortage คือการขาดแคลน",
+          "รถวิ่งไม่ได้ฟังดูเร่งด่วนก็จริง แต่ emergency คือเหตุฉุกเฉิน และไม่พูดว่า an emergency of drivers"
+        ]
+      },
+      {
+        "id": "vpu-013",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Smoke from old trucks is one cause of air ______ in big cities.",
+        "choices": [
+          "shortage",
+          "fare",
+          "refund",
+          "pollution"
+        ],
+        "answer": 3,
+        "steps": [
+          "smoke from old trucks แปลว่าควันจากรถบรรทุกเก่า",
+          "ควันเป็นสาเหตุ (cause) ของอากาศสกปรก",
+          "air pollution = มลพิษทางอากาศ"
+        ],
+        "trap": "รู้ว่าไม่ดีต่ออากาศ แต่สลับระหว่างอากาศสกปรกกับขาดแคลน",
+        "why": [
+          "shortage คือขาดแคลน ควันทำให้อากาศสกปรก ไม่ได้ทำให้อากาศหมด",
+          "air fare คือค่าตั๋วเครื่องบิน มีคำนี้จริง แต่ควันรถไม่ใช่สาเหตุของค่าตั๋ว",
+          "refund คือเงินคืน ไม่เกี่ยวกับควันรถ",
+          "ควัน (smoke) ทำให้อากาศสกปรก air pollution คือมลพิษทางอากาศ"
+        ]
+      },
+      {
+        "id": "vpu-014",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "A high temperature is one ______ of flu. Others are a cough and a sore throat.",
+        "choices": [
+          "symptom",
+          "prescription",
+          "appointment",
+          "emergency"
+        ],
+        "answer": 0,
+        "steps": [
+          "Others are ... ยกตัวอย่างเพิ่มคือไอกับเจ็บคอ",
+          "ทั้งหมดเป็นอาการของโรค",
+          "symptom = อาการ"
+        ],
+        "trap": "คำในเรื่องสุขภาพมีหลายคำ ต้องถามว่าเป็นอาการ กระดาษ หรือการนัด",
+        "why": [
+          "ตัวร้อน ไอ และเจ็บคอ เป็นอาการของไข้หวัดใหญ่ (flu)",
+          "prescription คือใบสั่งยา หมอเขียนให้หลังตรวจ ไม่ใช่สิ่งที่เกิดกับร่างกาย",
+          "appointment คือการนัด ตัวร้อนไม่ใช่การนัด",
+          "emergency คือเหตุฉุกเฉิน ตัวร้อนอย่างเดียวในประโยคนี้เป็นแค่สิ่งที่บอกว่าป่วย"
+        ]
+      },
+      {
+        "id": "vpu-015",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Please cover the food to ______ insects from landing on it.",
+        "choices": [
+          "protect",
+          "prevent",
+          "renew",
+          "recycle"
+        ],
+        "answer": 1,
+        "steps": [
+          "cover the food แปลว่าปิดอาหารไว้",
+          "ปิดไว้เพื่อไม่ให้แมลงมาเกาะ",
+          "หลังช่องว่างคือ insects เป็นตัวที่เราไม่อยากให้มา จึงใช้ prevent ไม่ใช่ protect"
+        ],
+        "trap": "ไทยแปล protect กับ prevent ว่าป้องกันทั้งคู่ ต้องดูว่าตามด้วยสิ่งที่อยากรักษาหรือสิ่งที่ไม่อยากให้เกิด",
+        "why": [
+          "protect insects คือปกป้องแมลง ที่ต้องปกป้องคืออาหาร ไม่ใช่แมลง",
+          "แมลงลงมาเกาะอาหารเป็นเรื่องที่ไม่อยากให้เกิด prevent ... from คือไม่ให้ทำ",
+          "renew คือต่ออายุ ไม่มีใครต่ออายุแมลง",
+          "recycle คือนำกลับมาใช้ใหม่ ใช้กับขวดหรือกระดาษ"
+        ]
+      },
+      {
+        "id": "vpu-016",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "Everyone can visit the park free of charge. There is no entrance ______.",
+        "choices": [
+          "fare",
+          "fine",
+          "fee",
+          "waste"
+        ],
+        "answer": 2,
+        "steps": [
+          "free of charge แปลว่าไม่เสียเงิน",
+          "ไม่มีเงินที่ต้องจ่ายตอนเข้า คือค่าเข้า",
+          "entrance fee = ค่าเข้า"
+        ],
+        "trap": "fee กับ fare แปลไทยว่าค่าเหมือนกัน แต่ fare ใช้กับการเดินทางเท่านั้น",
+        "why": [
+          "fare คือค่าโดยสาร ใช้กับการนั่งรถหรือเรือ ไม่ใช้กับการเดินเข้าสวน",
+          "fine คือค่าปรับ เข้าสวนตามปกติไม่ได้ทำผิดกฎ",
+          "entrance fee คือค่าเข้า ประโยคแรกบอกว่าเข้าฟรี จึงไม่มีค่าเข้า",
+          "waste คือของเสีย ใช้กับทางเข้า (entrance) ไม่ได้"
+        ]
+      },
+      {
+        "id": "vpu-017",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.office",
+        "stem": "Your driving licence ______ next week. If you ______ it today, you can still drive next month.",
+        "choices": [
+          "renews / expire",
+          "expires / prevent",
+          "recycles / renew",
+          "expires / renew"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องแรก คนทำคือใบขับขี่ และมีเวลา next week คือหมดอายุ",
+          "ช่องหลัง คนทำคือ you ทำกับ it คือต่ออายุ",
+          "expire แล้ว renew"
+        ],
+        "trap": "ไม่ได้แยกว่าช่องไหนเป็นเรื่องของบัตร ช่องไหนเป็นสิ่งที่คนทำ",
+        "why": [
+          "สลับกัน ใบขับขี่หมดอายุเอง ส่วนคุณเป็นคนไปต่ออายุ",
+          "ช่องแรกถูก แต่ prevent it คือป้องกันไม่ให้ใบขับขี่เกิดขึ้น ไม่เข้ากับเรื่อง",
+          "ช่องหลังถูก แต่ใบขับขี่ recycle ตัวเองไม่ได้",
+          "ใบขับขี่หมดอายุอาทิตย์หน้า ถ้าต่ออายุวันนี้ก็ขับต่อได้"
+        ]
+      },
+      {
+        "id": "vpu-018",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.office",
+        "stem": "The hotel was so noisy last night that the front desk received more than ten ______ from angry guests.",
+        "choices": [
+          "refunds",
+          "complaints",
+          "permits",
+          "fares"
+        ],
+        "answer": 1,
+        "steps": [
+          "noisy แปลว่าเสียงดัง guests คือแขก และแขกกำลังโกรธ",
+          "ดู from angry guests สิ่งนี้มาจากแขกที่โกรธ",
+          "complaints = คำร้องเรียน"
+        ],
+        "trap": "นึกว่าแขกโกรธแล้วต้องได้เงินคืน แต่ประโยคนี้โรงแรมเป็นฝ่ายได้รับ",
+        "why": [
+          "คนที่ได้เงินคืนคือแขก ไม่ใช่โรงแรม",
+          "แขกโกรธ (angry) เพราะเสียงดัง สิ่งที่โรงแรมได้รับจากแขกคือคำร้องเรียน",
+          "permits คือใบอนุญาต แขกไม่ได้ออกใบอนุญาตให้โรงแรม",
+          "fares คือค่าโดยสาร แขกโรงแรมไม่ได้จ่ายค่ารถ"
+        ]
+      },
+      {
+        "id": "vpu-019",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "The office wants to cut ______. Staff now print on both sides of the paper and take home food that nobody has eaten.",
+        "choices": [
+          "waste",
+          "traffic",
+          "fares",
+          "complaints"
+        ],
+        "answer": 0,
+        "steps": [
+          "cut ในประโยคนี้แปลว่าลด",
+          "ประโยคหลังยกสองอย่าง ใช้กระดาษสองหน้า กับเอาอาหารเหลือกลับบ้าน",
+          "ทั้งสองอย่างช่วยให้ทิ้งของน้อยลง คือลด waste"
+        ],
+        "trap": "คำใบ้อยู่ประโยคหลังทั้งหมด ถ้าอ่านแค่ประโยคแรกจะเดาไม่ได้",
+        "why": [
+          "พิมพ์สองหน้าและไม่ทิ้งอาหาร คือลดของที่เสียไปเปล่า ๆ",
+          "traffic คือการจราจร พิมพ์สองหน้าไม่ทำให้รถน้อยลง",
+          "fares คือค่าโดยสาร ประโยคหลังไม่ได้พูดถึงการเดินทาง",
+          "complaints คือคำร้องเรียน ในเรื่องนี้ไม่มีใครร้องเรียนอะไร"
+        ]
+      },
+      {
+        "id": "vpu-020",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.office",
+        "stem": "If you want a ______ for this broken fan, please bring the ______ that you got when you paid.",
+        "choices": [
+          "receipt / refund",
+          "refund / fine",
+          "refund / receipt",
+          "fare / receipt"
+        ],
+        "answer": 2,
+        "steps": [
+          "พัดลมพัง สิ่งที่ลูกค้าอยากได้คือเงินคืน คือ refund",
+          "สิ่งที่ได้ตอนจ่ายเงินคือใบเสร็จ คือ receipt",
+          "bring ... นำใบเสร็จมาแลกเงินคืน"
+        ],
+        "trap": "receipt กับ refund ขึ้นต้น re และอยู่ในเรื่องเดียวกัน จึงสลับช่องง่าย",
+        "why": [
+          "สลับกัน สิ่งที่อยากได้คือเงินคืน สิ่งที่ต้องเอามาคือใบเสร็จ",
+          "ช่องแรกถูก แต่ fine คือค่าปรับ จ่ายเงินซื้อของไม่ได้รับค่าปรับกลับมา",
+          "อยากได้เงินคืน ให้นำใบเสร็จที่ได้ตอนจ่ายเงินมาด้วย",
+          "ช่องหลังถูก แต่ fare คือค่าโดยสาร ไม่เกี่ยวกับพัดลมพัง"
+        ]
+      }
+    ]
+  }
+}

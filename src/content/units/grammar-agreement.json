@@ -1,0 +1,1213 @@
+{
+  "id": "grammar-agreement",
+  "skill": "en-grammar",
+  "order": 601,
+  "title": "is หรือ are: หาประธานให้เจอ แล้วเลือกกริยา",
+  "minutes": 15,
+  "goal": "บอกได้ว่าประโยคพูดถึงสิ่งเดียวหรือหลายสิ่ง แล้วเลือก is หรือ are, has หรือ have, works หรือ work ได้ถูก",
+  "patterns": [
+    "en-grammar.subject-verb"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "The keys to the old cabinet _____ on my desk.",
+        "options": [
+          {
+            "text": "is",
+            "why": "is ใช้กับของสิ่งเดียว ถ้าเลือกข้อนี้ แปลว่าเผลอดู cabinet (ตู้) ที่อยู่ติดช่องว่าง แต่สิ่งที่อยู่บนโต๊ะคือกุญแจ"
+          },
+          {
+            "text": "has",
+            "why": "has แปลว่ามี และใช้กับของสิ่งเดียว แต่ประโยคนี้บอกว่ากุญแจอยู่บนโต๊ะ"
+          },
+          {
+            "text": "are",
+            "why": "สิ่งที่อยู่บนโต๊ะคือ The keys (กุญแจหลายดอก) จึงใช้ are ส่วน to the old cabinet บอกแค่ว่าเป็นกุญแจของตู้ไหน"
+          },
+          {
+            "text": "have",
+            "why": "have ใช้กับของหลายอย่าง ตรงนี้ถูกแล้ว แต่ have แปลว่ามี ส่วนประโยคนี้บอกว่าอยู่ที่ไหน ต้องใช้ are"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ประธานมีหนึ่งหรือหลาย กริยาต้องเปลี่ยนตาม",
+      "paragraphs": [
+        "ประธานคือคนหรือสิ่งที่ประโยคพูดถึง กริยาคือคำที่บอกว่าประธานทำอะไรหรือเป็นอย่างไร เช่น The dog is hungry. (หมาหิว) ประธานคือ The dog กริยาคือ is",
+        "ประธานที่มีคนเดียวหรือสิ่งเดียว เรียกว่าเอกพจน์ ถ้ามีตั้งแต่สองขึ้นไป เรียกว่าพหูพจน์",
+        "ภาษาไทยพูดว่า หมาหิว เหมือนกันทั้งหมาตัวเดียวและหลายตัว แต่ภาษาอังกฤษต้องเปลี่ยนกริยา"
+      ],
+      "table": {
+        "head": [
+          "ความหมาย",
+          "ประธานเอกพจน์ (หนึ่ง)",
+          "ประธานพหูพจน์ (หลาย)"
+        ],
+        "rows": [
+          [
+            "เป็น อยู่ คือ (ตอนนี้)",
+            "is",
+            "are"
+          ],
+          [
+            "เป็น อยู่ คือ (ผ่านไปแล้ว)",
+            "was",
+            "were"
+          ],
+          [
+            "มี",
+            "has",
+            "have"
+          ]
+        ]
+      },
+      "list": [
+        "I กับ you ใช้ไม่เหมือนคำอื่น คือ I am, I have และ you are, you have"
+      ],
+      "examples": [
+        {
+          "show": "The dog _____ hungry. (is / are)",
+          "notes": [
+            "ประโยคพูดถึง The dog (หมา) ประธานคือ The dog",
+            "dog ไม่มี s คือหมาตัวเดียว เป็นเอกพจน์"
+          ],
+          "answer": "is"
+        },
+        {
+          "show": "The dogs _____ hungry. (is / are)",
+          "notes": [
+            "คราวนี้ประธานคือ The dogs มี s คือหมาหลายตัว เป็นพหูพจน์"
+          ],
+          "answer": "are"
+        },
+        {
+          "show": "The children _____ hungry. (is / are)",
+          "notes": [
+            "children ไม่มี s แต่แปลว่าเด็กหลายคน เด็กคนเดียวคือ child",
+            "คำแบบนี้มีไม่กี่คำที่เจอบ่อย คือ children (เด็กหลายคน) people (คนหลายคน) men (ผู้ชายหลายคน) women (ผู้หญิงหลายคน)"
+          ],
+          "answer": "are ไม่มี s ก็เป็นพหูพจน์ได้"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "s ท้ายกริยา กลับข้างกับ s ท้ายชื่อของ",
+      "paragraphs": [
+        "ชื่อคนหรือของที่เติม s แปลว่ามีหลาย แต่กริยาที่เติม s ใช้กับประธานเอกพจน์ จุดนี้คนสับสนมากที่สุด",
+        "จำง่าย ๆ ว่า ประธานหนึ่งเดียว กริยามี s ประธานหลายคนหรือหลายสิ่ง กริยาไม่มี s ยกเว้น I กับ you ที่กริยาไม่มี s เช่น I work, you work"
+      ],
+      "table": {
+        "head": [
+          "ประโยค",
+          "ประธาน",
+          "กริยา"
+        ],
+        "rows": [
+          [
+            "The guard works at night. (ยามทำงานกลางคืน)",
+            "guard คนเดียว ไม่มี s",
+            "works มี s"
+          ],
+          [
+            "The guards work at night. (ยามหลายคนทำงานกลางคืน)",
+            "guards หลายคน มี s",
+            "work ไม่มี s"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The shop _____ at nine. (open / opens)",
+          "notes": [
+            "shop ไม่มี s คือร้านเดียว เป็นเอกพจน์",
+            "กริยาของเอกพจน์ต้องมี s"
+          ],
+          "answer": "opens (ร้านเปิดเก้าโมง)"
+        },
+        {
+          "show": "The shops _____ at nine. (open / opens)",
+          "notes": [
+            "shops มี s คือหลายร้าน เป็นพหูพจน์",
+            "กริยาของพหูพจน์ไม่มี s"
+          ],
+          "answer": "open (ร้านหลายร้านเปิดเก้าโมง)"
+        },
+        {
+          "show": "The bus _____ here. (stop / stops)",
+          "notes": [
+            "bus ลงท้ายด้วย s ก็จริง แต่คำนี้สะกดแบบนี้อยู่แล้ว หมายถึงรถเมล์คันเดียว ถ้าหลายคันคือ buses",
+            "รถคันเดียวเป็นเอกพจน์ กริยาจึงมี s"
+          ],
+          "answer": "stops (รถเมล์จอดตรงนี้) ให้ถามว่ามีกี่คัน อย่าดูแค่ว่าคำลงท้ายด้วย s"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ขีดส่วนขยายทิ้ง แล้วประธานจะโผล่มา",
+      "paragraphs": [
+        "ส่วนขยายคือส่วนที่บอกเพิ่มว่าเป็นอันไหน ของใคร หรืออยู่ที่ไหน มักมาคั่นระหว่างประธานกับกริยา ทำให้คำที่ติดช่องว่างไม่ใช่ประธาน",
+        "ให้ขีดทิ้งตั้งแต่คำขึ้นต้นส่วนขยาย ไปจนถึงหน้าช่องว่าง แล้วอ่านส่วนที่เหลือ"
+      ],
+      "table": {
+        "head": [
+          "ส่วนขยายขึ้นต้นด้วย",
+          "ประโยคเต็ม",
+          "ขีดทิ้งแล้วเหลือ"
+        ],
+        "rows": [
+          [
+            "of, in, on, to, about, near, behind, next to",
+            "The box of old files is heavy. (กล่องแฟ้มเก่าหนัก)",
+            "The box is heavy."
+          ],
+          [
+            "who, which, whose",
+            "The man who sells books is here. (ชายที่ขายหนังสืออยู่ที่นี่)",
+            "The man is here."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The flowers in the garden _____ beautiful. (is / are)",
+          "notes": [
+            "ขีด in the garden (ในสวน) ทิ้ง เพราะขึ้นต้นด้วย in",
+            "เหลือ The flowers _____ beautiful.",
+            "flowers คือดอกไม้หลายดอก เป็นพหูพจน์"
+          ],
+          "answer": "are (ดอกไม้ในสวนสวย)"
+        },
+        {
+          "show": "The student who has two dogs _____ near here. (live / lives)",
+          "notes": [
+            "ขีด who has two dogs (ที่เลี้ยงหมาสองตัว) ทิ้ง เพราะขึ้นต้นด้วย who",
+            "เหลือ The student _____ near here.",
+            "student คือนักเรียนคนเดียว กริยาจึงมี s"
+          ],
+          "answer": "lives (นักเรียนที่เลี้ยงหมาสองตัวอยู่แถวนี้)"
+        },
+        {
+          "show": "The visitors who _____ by bus are often early. (come / comes)",
+          "notes": [
+            "คราวนี้ช่องว่างอยู่ข้างในส่วนขยาย หลังคำว่า who",
+            "who แทนคำที่อยู่ข้างหน้ามัน คือ visitors (ผู้มาเยี่ยมหลายคน)",
+            "visitors เป็นพหูพจน์ กริยาหลัง who จึงไม่มี s"
+          ],
+          "answer": "come (ผู้มาเยี่ยมที่นั่งรถเมล์มา มักมาถึงก่อนเวลา)"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำเต็ม ๆ หนึ่งข้อ",
+      "question": "The cost of the repairs to both bridges _____ very high.\n(1) are\n(2) have\n(3) is\n(4) has",
+      "steps": [
+        "คำที่ติดช่องว่างคือ bridges (สะพานหลายแห่ง) แต่อย่าเพิ่งเลือก ให้หาส่วนขยายก่อน",
+        "ขีด to both bridges (ของสะพานทั้งสอง) ทิ้ง แล้วขีด of the repairs (ของการซ่อม) ทิ้ง",
+        "เหลือ The cost _____ very high. ประธานคือ The cost แปลว่าค่าใช้จ่าย เป็นเอกพจน์ ตัด are กับ have ทิ้ง",
+        "เหลือ is กับ has ข้างหลังคือ very high (สูงมาก) บอกว่าค่าใช้จ่ายเป็นอย่างไร ไม่ได้บอกว่ามีอะไร จึงใช้ is"
+      ],
+      "answer": "ข้อ 3 is แปลว่า ค่าซ่อมสะพานทั้งสองแห่งสูงมาก"
+    },
+    {
+      "kind": "rule",
+      "heading": "คำที่แปลแล้วดูเหมือนหลาย แต่นับเป็นหนึ่ง",
+      "paragraphs": [
+        "กลุ่มนี้ให้จำตามตาราง เพราะแปลเป็นไทยแล้วชวนให้เลือกผิด",
+        "คำอย่าง news กับ information ภาษาอังกฤษไม่นับเป็นชิ้น จึงไม่มีรูปพหูพจน์ มีมากแค่ไหนก็ใช้ is, was, has"
+      ],
+      "table": {
+        "head": [
+          "เจอคำนี้",
+          "นับเป็น",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "Every, Each, Everyone (ทุก แต่ละ ทุกคน)",
+            "เอกพจน์",
+            "Every room has a fan. ทุกห้องมีพัดลม"
+          ],
+          [
+            "One of (หนึ่งใน)",
+            "เอกพจน์",
+            "One of the fans is old. พัดลมตัวหนึ่งเก่า"
+          ],
+          [
+            "news, information, money, furniture (ข่าว ข้อมูล เงิน เฟอร์นิเจอร์)",
+            "เอกพจน์",
+            "The information is wrong. ข้อมูลผิด"
+          ],
+          [
+            "The number of (จำนวนของ)",
+            "เอกพจน์",
+            "The number of rooms is small. จำนวนห้องมีน้อย"
+          ],
+          [
+            "A number of (หลาย)",
+            "พหูพจน์",
+            "A number of rooms are empty. หลายห้องว่าง"
+          ]
+        ]
+      },
+      "list": [
+        "เจอ A number of, Some of หรือ Most of อย่าเพิ่งขีด of ทิ้ง ให้ดูคำหลัง of เช่น Most of the rooms are empty. (ห้องส่วนใหญ่ว่าง)"
+      ],
+      "examples": [
+        {
+          "show": "Every child in these schools _____ a book. (has / have)",
+          "notes": [
+            "ขีด in these schools ทิ้ง เหลือ Every child",
+            "แปลว่าเด็กทุกคน ฟังดูหลายคน แต่ภาษาอังกฤษคิดทีละคน สังเกตว่าใช้ child ไม่ใช่ children"
+          ],
+          "answer": "has (เด็กทุกคนในโรงเรียนเหล่านี้มีหนังสือ)"
+        },
+        {
+          "show": "The news about the new roads _____ good. (is / are)",
+          "notes": [
+            "ขีด about the new roads (เรื่องถนนใหม่) ทิ้ง เหลือ The news",
+            "news (ข่าว) ลงท้ายด้วย s อยู่แล้ว ไม่ได้แปลว่าหลายข่าว",
+            "คำนี้นับเป็นเอกพจน์เสมอ"
+          ],
+          "answer": "is (ข่าวเรื่องถนนใหม่เป็นข่าวดี)"
+        },
+        {
+          "show": "The number of cars _____ small. (is / are)",
+          "notes": [
+            "The number of แปลว่าจำนวนของ ประโยคพูดถึงตัวเลขจำนวนเดียว",
+            "small (น้อย) ก็บอกถึงจำนวน ไม่ได้บอกว่ารถคันเล็ก"
+          ],
+          "answer": "is (จำนวนรถมีน้อย)"
+        },
+        {
+          "show": "A number of cars _____ outside. (is / are)",
+          "notes": [
+            "เปลี่ยนแค่ The เป็น A ความหมายเปลี่ยนเป็น หลาย",
+            "สิ่งที่อยู่ข้างนอกคือรถหลายคัน"
+          ],
+          "answer": "are (มีรถหลายคันอยู่ข้างนอก)"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "ถ้าเอาคำเหล่านี้ขึ้นต้นประโยค ต้องใช้ is หรือ are",
+        "groups": [
+          "is",
+          "are"
+        ],
+        "items": [
+          {
+            "text": "The price of these tables",
+            "group": 0,
+            "why": "ขีด of these tables ทิ้ง เหลือ The price (ราคา) อย่างเดียว"
+          },
+          {
+            "text": "A number of visitors",
+            "group": 1,
+            "why": "A number of แปลว่าหลาย จึงหมายถึงผู้มาเยี่ยมหลายคน"
+          },
+          {
+            "text": "Each of the rooms",
+            "group": 0,
+            "why": "Each แปลว่าแต่ละ คิดทีละห้อง จึงเป็นเอกพจน์"
+          },
+          {
+            "text": "The books on the top shelf",
+            "group": 1,
+            "why": "ขีด on the top shelf (บนชั้นบนสุด) ทิ้ง เหลือ The books หลายเล่ม"
+          },
+          {
+            "text": "The number of visitors",
+            "group": 0,
+            "why": "The number of แปลว่าจำนวนของ พูดถึงตัวเลขจำนวนเดียว"
+          },
+          {
+            "text": "The people in this photo",
+            "group": 1,
+            "why": "people ไม่มี s แต่แปลว่าคนหลายคน"
+          },
+          {
+            "text": "The information in these letters",
+            "group": 0,
+            "why": "ขีด in these letters (ในจดหมายเหล่านี้) ทิ้ง เหลือ The information (ข้อมูล) เป็นคำที่นับเป็นชิ้นไม่ได้ จึงใช้ is"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ประโยคที่มีคนสองฝ่าย",
+      "paragraphs": [
+        "ถ้ามีสองคนหรือสองสิ่งในประโยค ให้ดูว่าใช้คำไหนเชื่อม"
+      ],
+      "table": {
+        "head": [
+          "คำเชื่อม",
+          "ดูใคร",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "A and B (A กับ B)",
+            "นับรวมกัน เป็นพหูพจน์",
+            "Tom and Nida are here. ทอมกับนิดาอยู่ที่นี่"
+          ],
+          [
+            "A, together with B, หรือ A, as well as B, (A พร้อมกับ B)",
+            "ดู A อย่างเดียว",
+            "Tom, together with his sons, is here. ทอมอยู่ที่นี่พร้อมกับลูกชาย"
+          ],
+          [
+            "Either A or B (A หรือ B ฝ่ายใดฝ่ายหนึ่ง)",
+            "ดู B ที่อยู่ใกล้กริยา",
+            "Either Tom or his sons are here. ทอมหรือไม่ก็ลูกชายอยู่ที่นี่"
+          ],
+          [
+            "Neither A nor B (ทั้ง A และ B ไม่)",
+            "ดู B ที่อยู่ใกล้กริยา",
+            "Neither Tom nor his sons are here. ทั้งทอมและลูกชายไม่อยู่ที่นี่"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The nurse and the doctor _____ ready. (is / are)",
+          "notes": [
+            "and เชื่อมสองคน พยาบาลกับหมอ",
+            "นับรวมเป็นสองคน เป็นพหูพจน์ แม้ nurse กับ doctor ไม่มี s"
+          ],
+          "answer": "are (พยาบาลกับหมอพร้อมแล้ว)"
+        },
+        {
+          "show": "The nurse, together with the doctors, _____ ready. (is / are)",
+          "notes": [
+            "together with แปลว่าพร้อมกับ ความหมายคล้าย and แต่เป็นส่วนขยาย มีเครื่องหมาย , คั่นหัวท้าย",
+            "ขีดส่วนที่อยู่ระหว่าง , ทิ้ง เหลือ The nurse _____ ready."
+          ],
+          "answer": "is (พยาบาลพร้อมแล้ว พร้อมกับหมอหลายคน)"
+        },
+        {
+          "show": "Neither the nurse nor the doctors _____ ready. (is / are)",
+          "notes": [
+            "มี Neither ... nor ให้ดูตัวที่อยู่ใกล้ช่องว่าง",
+            "ตัวที่ใกล้คือ the doctors หมอหลายคน"
+          ],
+          "answer": "are (ทั้งพยาบาลและหมอยังไม่พร้อม)"
+        },
+        {
+          "show": "Neither the doctors nor the nurse _____ ready. (is / are)",
+          "notes": [
+            "คนกลุ่มเดิม แต่สลับที่กัน",
+            "คราวนี้ตัวที่ใกล้ช่องว่างคือ the nurse พยาบาลคนเดียว"
+          ],
+          "answer": "is ความหมายเท่าเดิม แต่กริยาเปลี่ยน เพราะตัวที่อยู่ใกล้เปลี่ยน"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "There is กับ There are: ประธานอยู่ข้างหลัง",
+      "paragraphs": [
+        "There is และ There are แปลว่า มี ใช้บอกว่ามีอะไรอยู่ที่ไหน ให้อ่านข้างหลังก่อน แล้วย้อนมาเลือก is หรือ are",
+        "คนไทยมักเขียน There has หรือ There have เพราะแปลว่ามีเหมือนกัน แต่บอกว่ามีของอยู่ที่ไหน ต้องใช้ is, are, was, were"
+      ],
+      "examples": [
+        {
+          "show": "There _____ a clock on the wall. (is / are)",
+          "notes": [
+            "ข้างหลังคือ a clock (นาฬิกาเรือนเดียว)"
+          ],
+          "answer": "is (มีนาฬิกาอยู่บนผนัง)"
+        },
+        {
+          "show": "There _____ two clocks on the wall. (is / are)",
+          "notes": [
+            "ข้างหลังคือ two clocks (นาฬิกาสองเรือน)"
+          ],
+          "answer": "are (มีนาฬิกาสองเรือนอยู่บนผนัง)"
+        },
+        {
+          "show": "The room _____ two clocks. (is / are / has / have)",
+          "notes": [
+            "แปลว่าห้องมีนาฬิกาสองเรือน มีคำว่ามีเหมือนกัน แต่ไม่ได้ขึ้นต้นด้วย There",
+            "ประธานคือ The room ห้องเดียว และห้องเป็นฝ่ายมีของ จึงใช้ has"
+          ],
+          "answer": "has ถ้าขึ้นต้นด้วย There ให้ใช้ is หรือ are ถ้าขึ้นต้นด้วยเจ้าของ ให้ใช้ has หรือ have"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "จำนวนถูกแล้ว แต่ยังเหลือสองตัวเลือก",
+      "paragraphs": [
+        "บางข้อมีตัวเลือกเอกพจน์สองข้อและพหูพจน์สองข้อ ตัดตามจำนวนแล้วยังเหลือสอง ให้ดูคำข้างหลังช่องว่างต่อ",
+        "โจทย์อีกแบบถามว่า \"Which marked part is NOT correct?\" แปลว่าส่วนที่ขีดเส้นใต้ส่วนไหนผิด ให้ดูกริยาที่ขีดเส้นใต้ก่อน แล้วย้อนหาประธานของมัน"
+      ],
+      "table": {
+        "head": [
+          "ใช้",
+          "เมื่อ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "is, are",
+            "บอกว่าเป็นอย่างไร หรืออยู่ที่ไหน",
+            "The box is heavy. กล่องหนัก"
+          ],
+          [
+            "has, have",
+            "บอกว่ามีอะไร",
+            "The box has a lid. กล่องมีฝา"
+          ],
+          [
+            "was, were",
+            "เรื่องผ่านไปแล้ว เช่น yesterday, last week",
+            "The box was here yesterday. เมื่อวานกล่องอยู่ตรงนี้"
+          ],
+          [
+            "works หรือ is working",
+            "บอกว่าทำอะไร ห้ามใช้ is work",
+            "Tom works here. ทอมทำงานที่นี่"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The office _____ two meeting rooms. (is / are / has / have)",
+          "notes": [
+            "ประธานคือ The office เป็นเอกพจน์ เหลือ is กับ has",
+            "ข้างหลังคือ two meeting rooms (ห้องประชุมสองห้อง) เป็นสิ่งที่สำนักงานมี"
+          ],
+          "answer": "has (สำนักงานมีห้องประชุมสองห้อง)"
+        },
+        {
+          "show": "The office _____ near the station. (is / are / has / have)",
+          "notes": [
+            "ประธานเดิม เหลือ is กับ has เหมือนเดิม",
+            "ข้างหลังคือ near the station (ใกล้สถานี) บอกว่าอยู่ที่ไหน"
+          ],
+          "answer": "is (สำนักงานอยู่ใกล้สถานี)"
+        },
+        {
+          "show": "Mali _____ in the garden every evening. (work / works / is work / are work)",
+          "notes": [
+            "Mali คนเดียว เหลือ works กับ is work",
+            "หลัง is ใช้ work เฉย ๆ ไม่ได้ ต้องเป็น is working",
+            "every evening (ทุกเย็น) เป็นเรื่องที่ทำประจำ ใช้ works"
+          ],
+          "answer": "works (มะลิทำงานในสวนทุกเย็น)"
+        },
+        {
+          "show": "[(A) The roads] near the river [(B) was] wet [(C) last night].\nส่วนไหนผิด",
+          "notes": [
+            "กริยาที่ขีดเส้นใต้คือ was ย้อนหาประธาน ขีด near the river ทิ้ง เหลือ The roads ถนนหลายสาย",
+            "last night (เมื่อคืน) เป็นเรื่องผ่านไปแล้ว พหูพจน์ต้องใช้ were"
+          ],
+          "answer": "(B) was ต้องแก้เป็น were"
+        }
+      ]
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "Each of the officers in these three rooms _____ a key.",
+      "given": [
+        "ขีด in these three rooms (ในสามห้องนี้) ทิ้ง แล้วขีด of the officers (ของเจ้าหน้าที่) ทิ้ง เหลือ Each _____ a key.",
+        "Each แปลว่าแต่ละคน นับเป็นเอกพจน์ จึงตัด are กับ have ทิ้ง เหลือ is กับ has"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "is",
+            "why": "จำนวนถูกแล้ว แต่ is a key แปลว่าเป็นกุญแจ คนเป็นกุญแจไม่ได้"
+          },
+          {
+            "text": "has",
+            "why": "ข้างหลังคือ a key (กุญแจหนึ่งดอก) เป็นสิ่งที่แต่ละคนมี จึงใช้ has"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "Neither the driver nor the passengers _____ at the station last night.",
+      "given": [
+        "เจอ Neither ... nor ... ให้ดูตัวที่อยู่ใกล้ช่องว่าง"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "was",
+            "why": "last night ใช้ was หรือ were ถูกแล้ว แต่ was ใช้กับคนเดียว ตัวที่ใกล้ช่องว่างคือ the passengers"
+          },
+          {
+            "text": "is",
+            "why": "is ใช้กับคนเดียว และใช้กับตอนนี้ แต่ประโยคมี last night (เมื่อคืน)"
+          },
+          {
+            "text": "are",
+            "why": "จำนวนถูกแล้ว แต่ are ใช้กับตอนนี้ ประโยคมี last night ต้องเป็นแบบที่ผ่านไปแล้ว"
+          },
+          {
+            "text": "were",
+            "why": "ตัวที่ใกล้ช่องว่างคือ the passengers (ผู้โดยสารหลายคน) และ last night เป็นเรื่องผ่านไปแล้ว"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "There _____ many old photographs on the wall of this room.",
+        "options": [
+          {
+            "text": "has",
+            "why": "แปลว่ามีเหมือนกัน แต่ขึ้นต้นด้วย There ใช้ has ไม่ได้"
+          },
+          {
+            "text": "is",
+            "why": "ถ้าเลือก is อาจเพราะดู the wall หรือ this room แต่สิ่งที่มีอยู่คือรูปถ่ายหลายใบ"
+          },
+          {
+            "text": "are",
+            "why": "ข้างหลังคือ many old photographs (รูปเก่าหลายใบ) เป็นพหูพจน์"
+          },
+          {
+            "text": "have",
+            "why": "จำนวนถูกแล้ว แต่ There have ใช้บอกว่ามีของอยู่ที่ไหนไม่ได้"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The number of applicants _____ very small last year.",
+        "options": [
+          {
+            "text": "was",
+            "why": "The number of แปลว่าจำนวนของ นับเป็นเอกพจน์ และ last year (ปีที่แล้ว) เป็นเรื่องผ่านไปแล้ว แปลว่าปีที่แล้วจำนวนผู้สมัครน้อยมาก"
+          },
+          {
+            "text": "were",
+            "why": "เวลาถูกแล้ว แต่ were ใช้กับพหูพจน์ ข้อนี้ชวนให้ดู applicants (ผู้สมัคร) ที่ติดช่องว่าง"
+          },
+          {
+            "text": "is",
+            "why": "จำนวนถูกแล้ว แต่ is ใช้กับตอนนี้ ในประโยคมี last year"
+          },
+          {
+            "text": "are",
+            "why": "are ใช้กับพหูพจน์ในตอนนี้ ผิดทั้งจำนวนและเวลา"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Which marked part is NOT correct?\nThe teacher, as well as the students who [(A) were] late, [(B) were] waiting [(C) in front of] the [(D) closed] gate.",
+        "options": [
+          {
+            "text": "(A) were",
+            "why": "กริยาตัวนี้อยู่หลัง who ให้ดูคำข้างหน้า who คือ the students นักเรียนหลายคน ใช้ were ถูกแล้ว"
+          },
+          {
+            "text": "(B) were",
+            "why": "ขีดส่วนที่อยู่ระหว่าง , ทิ้งทั้งก้อน เหลือ The teacher ครูคนเดียว ต้องใช้ was (ครูรออยู่หน้าประตูที่ปิด พร้อมกับนักเรียนที่มาสาย)"
+          },
+          {
+            "text": "(C) in front of",
+            "why": "in front of แปลว่าข้างหน้า ใช้ถูกแล้ว"
+          },
+          {
+            "text": "(D) closed",
+            "why": "closed gate แปลว่าประตูที่ปิดอยู่ ใช้ถูกแล้ว"
+          }
+        ],
+        "answer": 1
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี แทนประธานด้วย It หรือ They",
+    "question": "The plants beside the front door of the office _____ water every morning.\n(1) needs\n(2) need\n(3) is\n(4) are",
+    "steps": [
+      "ถามเป็นไทยว่า อะไรต้องการน้ำทุกเช้า ตอบว่าต้นไม้ ไม่ใช่ประตู และไม่ใช่สำนักงาน ประธานจึงเป็น The plants",
+      "แทนประธานทั้งก้อนด้วยคำเดียว ของสิ่งเดียวใช้ It ของหลายสิ่งใช้ They ต้นไม้มีหลายต้น จึงได้ They _____ water every morning.",
+      "เทียบกับคู่ที่คุ้นหู It is, It needs กับ They are, They need ประโยคนี้ขึ้นต้นด้วย They จึงตัด needs กับ is ทิ้ง",
+      "เหลือ need กับ are ข้างหลังคือ water (น้ำ) ถ้าใช้ are จะแปลว่าต้นไม้เป็นน้ำ จึงเหลือ need แปลว่าต้องการ",
+      "ถ้าเปลี่ยนเป็น The plant ต้นเดียว จะแทนด้วย It และได้ It needs water"
+    ],
+    "answer": "ข้อ 2 need แปลว่า ต้นไม้ข้างประตูหน้าสำนักงานต้องการน้ำทุกเช้า"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "egu-017",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "The shoes in that shop window _____ too expensive for me.",
+        "choices": [
+          "is",
+          "has",
+          "have",
+          "are"
+        ],
+        "answer": 3,
+        "steps": [
+          "ขีด in that shop window (ในตู้โชว์ร้านนั้น) ทิ้ง เหลือ The shoes",
+          "shoes เป็นพหูพจน์ เหลือ are กับ have",
+          "ข้างหลังคือ too expensive บอกว่าเป็นอย่างไร จึงใช้ are",
+          "ทั้งประโยคแปลว่า รองเท้าในตู้โชว์ร้านนั้นแพงเกินไปสำหรับฉัน"
+        ],
+        "trap": "ดู window ที่ติดช่องว่างเป็นประธาน",
+        "why": [
+          "is ใช้กับของสิ่งเดียว ข้อนี้ชวนให้ดู window (ตู้โชว์) ที่ติดช่องว่าง",
+          "has ใช้กับเอกพจน์ และแปลว่ามี ผิดทั้งจำนวนและความหมาย",
+          "จำนวนถูกแล้ว แต่ too expensive (แพงเกินไป) บอกว่ารองเท้าเป็นอย่างไร ต้องใช้ are",
+          "ประธานคือ The shoes (รองเท้า) มี s เป็นพหูพจน์ และข้างหลังบอกว่าแพงเกินไป"
+        ]
+      },
+      {
+        "id": "egu-021",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "My brother and his wife _____ a small shop in Rayong.",
+        "choices": [
+          "have",
+          "has",
+          "are",
+          "is"
+        ],
+        "answer": 0,
+        "steps": [
+          "ประธานคือ My brother and his wife (พี่ชายกับภรรยา) มี and นับรวมเป็นสองคน",
+          "พหูพจน์ เหลือ have กับ are",
+          "ข้างหลังคือ a small shop (ร้านเล็ก ๆ) เป็นสิ่งที่มี จึงใช้ have",
+          "ทั้งประโยคแปลว่า พี่ชายกับภรรยาของเขามีร้านเล็ก ๆ ที่ระยอง"
+        ],
+        "trap": "ดูแค่ wife ที่ติดช่องว่าง แล้วนับเป็นคนเดียว",
+        "why": [
+          "and รวมสองคนเป็นพหูพจน์ และ a small shop คือสิ่งที่เขามี",
+          "has ใช้กับคนเดียว ข้อนี้ชวนให้ดู his wife คนเดียว แต่มี and เชื่อมสองคน",
+          "จำนวนถูกแล้ว แต่ are a small shop แปลว่าเป็นร้านเล็ก ๆ คนเป็นร้านไม่ได้",
+          "is ใช้กับคนเดียว และแปลว่าเป็น ไม่ใช่มี"
+        ]
+      },
+      {
+        "id": "egu-002",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "The furniture in the two meeting rooms _____ very old.",
+        "choices": [
+          "are",
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": 3,
+        "steps": [
+          "ขีด in the two meeting rooms (ในห้องประชุมสองห้อง) ทิ้ง เหลือ The furniture",
+          "furniture มีกี่ชิ้นก็นับเป็นเอกพจน์ เหลือ is กับ has",
+          "ข้างหลังคือ very old บอกว่าเป็นอย่างไร จึงใช้ is",
+          "ทั้งประโยคแปลว่า เฟอร์นิเจอร์ในห้องประชุมสองห้องเก่ามาก"
+        ],
+        "trap": "คิดว่าเฟอร์นิเจอร์มีหลายชิ้น แล้วนับเป็นพหูพจน์",
+        "why": [
+          "are ใช้กับพหูพจน์ ข้อนี้ชวนให้ดู rooms ที่ติดช่องว่าง หรือคิดว่าเฟอร์นิเจอร์มีหลายชิ้น",
+          "have ใช้กับพหูพจน์ และแปลว่ามี ผิดทั้งจำนวนและความหมาย",
+          "จำนวนถูกแล้ว แต่ very old (เก่ามาก) บอกว่าเฟอร์นิเจอร์เป็นอย่างไร ไม่ได้บอกว่ามีอะไร",
+          "furniture (เฟอร์นิเจอร์) นับเป็นเอกพจน์เสมอ และข้างหลังบอกว่าเป็นอย่างไร"
+        ]
+      },
+      {
+        "id": "egu-003",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "Every student in these two classes _____ a library card.",
+        "choices": [
+          "need",
+          "is",
+          "needs",
+          "are"
+        ],
+        "answer": 2,
+        "steps": [
+          "ขีด in these two classes (ในสองห้องนี้) ทิ้ง เหลือ Every student",
+          "Every แปลว่าทุก แต่ภาษาอังกฤษนับเป็นเอกพจน์ เหลือ needs กับ is",
+          "ข้างหลังคือ a library card (บัตรห้องสมุด) เป็นสิ่งที่ต้องมี จึงใช้ needs (ต้องมี)",
+          "ทั้งประโยคแปลว่า นักเรียนทุกคนในสองห้องนี้ต้องมีบัตรห้องสมุด"
+        ],
+        "trap": "แปล Every ว่าทุกคน แล้วคิดว่าเป็นพหูพจน์",
+        "why": [
+          "need ไม่มี s ใช้กับพหูพจน์ แต่ Every นับเป็นเอกพจน์",
+          "จำนวนถูกแล้ว แต่ is a library card แปลว่าเป็นบัตรห้องสมุด คนเป็นบัตรไม่ได้",
+          "Every student คิดทีละคน เป็นเอกพจน์ กริยาจึงมี s",
+          "are ใช้กับพหูพจน์ และแปลว่าเป็น ผิดทั้งจำนวนและความหมาย"
+        ]
+      },
+      {
+        "id": "egu-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "One of the printers in our office _____ out of order.",
+        "choices": [
+          "is",
+          "work",
+          "are",
+          "works"
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีด of the printers in our office (ในบรรดาเครื่องพิมพ์ของสำนักงานเรา) ทิ้ง เหลือ One",
+          "One คือเครื่องเดียว เหลือ is กับ works",
+          "out of order แปลว่าเสีย บอกว่าเครื่องเป็นอย่างไร จึงใช้ is",
+          "ทั้งประโยคแปลว่า เครื่องพิมพ์ในสำนักงานเราเสียหนึ่งเครื่อง"
+        ],
+        "trap": "ดู printers เป็นประธาน ทั้งที่เสียแค่เครื่องเดียว",
+        "why": [
+          "One คือเครื่องเดียว และ out of order แปลว่าเสีย บอกว่าเครื่องเป็นอย่างไร",
+          "work ไม่มี s ใช้กับพหูพจน์ แต่ที่เสียมีเครื่องเดียว",
+          "are จะถูกถ้าเครื่องพิมพ์เสียหลายเครื่อง แต่ประโยคนี้ขึ้นต้นด้วย One",
+          "จำนวนถูกแล้ว แต่ works แปลว่าใช้งานได้ ส่วน out of order แปลว่าเสีย อยู่ด้วยกันไม่ได้"
+        ]
+      },
+      {
+        "id": "egu-022",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "There _____ two chairs in the hall yesterday, but today I can see only one.",
+        "choices": [
+          "were",
+          "was",
+          "are",
+          "is"
+        ],
+        "answer": 0,
+        "steps": [
+          "ขึ้นต้นด้วย There ให้อ่านข้างหลัง เจอ two chairs เป็นพหูพจน์ เหลือ were กับ are",
+          "มี yesterday (เมื่อวาน) เป็นเรื่องผ่านไปแล้ว จึงใช้ were",
+          "ครึ่งหลังพูดถึงวันนี้ แต่ช่องว่างอยู่ในครึ่งแรก",
+          "ทั้งประโยคแปลว่า เมื่อวานมีเก้าอี้สองตัวในห้องโถง แต่วันนี้ฉันเห็นแค่ตัวเดียว"
+        ],
+        "trap": "เห็น today กับ only one ท้ายประโยค แล้วเลือกตามครึ่งหลัง",
+        "why": [
+          "two chairs (เก้าอี้สองตัว) เป็นพหูพจน์ และ yesterday (เมื่อวาน) เป็นเรื่องผ่านไปแล้ว",
+          "เวลาถูกแล้ว แต่ was ใช้กับของสิ่งเดียว ตรงนี้มีเก้าอี้สองตัว",
+          "จำนวนถูกแล้ว แต่ are ใช้กับตอนนี้ ในประโยคมี yesterday",
+          "is ใช้กับของสิ่งเดียวในตอนนี้ ผิดทั้งจำนวนและเวลา"
+        ]
+      },
+      {
+        "id": "egu-025",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "There _____ only one lift for the three buildings behind the hospital.",
+        "choices": [
+          "is",
+          "has",
+          "are",
+          "have"
+        ],
+        "answer": 0,
+        "steps": [
+          "ขึ้นต้นด้วย There ให้อ่านข้างหลังทันที เจอ only one lift คือลิฟต์ตัวเดียว เหลือ is กับ has",
+          "บอกว่ามีของอยู่ที่ไหน ต้องใช้ There is ไม่ใช่ There has",
+          "ทั้งประโยคแปลว่า มีลิฟต์แค่ตัวเดียวสำหรับสามตึกหลังโรงพยาบาล"
+        ],
+        "trap": "แปลคำว่า มี เป็น has ตรงตัว",
+        "why": [
+          "ข้างหลังคือ only one lift (ลิฟต์ตัวเดียว) เป็นเอกพจน์",
+          "แปลว่ามีเหมือนกัน แต่ขึ้นต้นด้วย There ใช้ has ไม่ได้",
+          "are จะถูกถ้ามีลิฟต์หลายตัว ส่วน three buildings (สามตึก) อยู่ในส่วนขยายหลัง for",
+          "ผิดทั้งจำนวนและคำ เพราะมีลิฟต์ตัวเดียว และหลัง There ไม่ใช้ have"
+        ]
+      },
+      {
+        "id": "egu-014",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "Which marked part is NOT correct?\nA box of old photographs [(A) were] found [(B) under] the stairs [(C) when] the house [(D) was] repaired.",
+        "choices": [
+          "(A) were",
+          "(B) under",
+          "(C) when",
+          "(D) was"
+        ],
+        "answer": 0,
+        "steps": [
+          "กริยาที่ขีดเส้นใต้มีสองตัว คือ were กับ was ให้หาประธานทีละตัว",
+          "หน้า were ขีด of old photographs (รูปถ่ายเก่า) ทิ้ง เหลือ A box กล่องใบเดียว ต้องเป็น was found",
+          "หน้า was คือ the house บ้านหลังเดียว ถูกแล้ว",
+          "ทั้งประโยคแปลว่า มีคนพบกล่องรูปถ่ายเก่าใต้บันได ตอนที่ซ่อมบ้าน"
+        ],
+        "trap": "ดู photographs ที่ติดกริยา แล้วคิดว่า were ถูก",
+        "why": [
+          "ประธานคือ A box กล่องใบเดียว ต้องใช้ was found",
+          "under the stairs แปลว่าใต้บันได ใช้ถูกแล้ว",
+          "when แปลว่าตอนที่ เชื่อมสองเหตุการณ์ ใช้ถูกแล้ว",
+          "กริยาตัวนี้มีประธานเป็น the house บ้านหลังเดียว ใช้ was ถูกแล้ว"
+        ]
+      },
+      {
+        "id": "egu-027",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "The people who live near the two factories _____ at a meeting in the town hall last night.",
+        "choices": [
+          "is",
+          "were",
+          "was",
+          "are"
+        ],
+        "answer": 1,
+        "steps": [
+          "ขีด who live near the two factories (ที่อยู่ใกล้โรงงานสองแห่ง) ทิ้ง เหลือ The people",
+          "people ไม่มี s แต่แปลว่าคนหลายคน เป็นพหูพจน์ เหลือ were กับ are",
+          "ท้ายประโยคมี last night (เมื่อคืน) เป็นเรื่องผ่านไปแล้ว จึงใช้ were",
+          "ทั้งประโยคแปลว่า เมื่อคืนคนที่อยู่ใกล้โรงงานสองแห่งไปประชุมที่ศาลากลาง"
+        ],
+        "trap": "เห็น people ไม่มี s แล้วคิดว่าเป็นเอกพจน์",
+        "why": [
+          "is ใช้กับคนเดียวในตอนนี้ ผิดทั้งจำนวนและเวลา",
+          "people แปลว่าคนหลายคน เป็นพหูพจน์ และ last night (เมื่อคืน) เป็นเรื่องผ่านไปแล้ว",
+          "เวลาถูกแล้ว แต่ was ใช้กับคนเดียว ข้อนี้ชวนให้คิดว่า people ไม่มี s จึงเป็นคนเดียว",
+          "จำนวนถูกแล้ว แต่ are ใช้กับตอนนี้ ในประโยคมี last night"
+        ]
+      },
+      {
+        "id": "egu-026",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "The officer who checks the application forms _____ a desk near the door.",
+        "choices": [
+          "have",
+          "has",
+          "is",
+          "are"
+        ],
+        "answer": 1,
+        "steps": [
+          "ขีด who checks the application forms (ที่ตรวจใบสมัคร) ทิ้ง เหลือ The officer",
+          "เจ้าหน้าที่คนเดียว เหลือ has กับ is",
+          "ข้างหลังคือ a desk near the door (โต๊ะใกล้ประตู) เป็นสิ่งที่มี จึงใช้ has",
+          "ทั้งประโยคแปลว่า เจ้าหน้าที่ที่ตรวจใบสมัครมีโต๊ะอยู่ใกล้ประตู"
+        ],
+        "trap": "ดู forms ที่อยู่ในส่วนขยายเป็นประธาน",
+        "why": [
+          "have ใช้กับพหูพจน์ ข้อนี้ชวนให้ดู forms (แบบฟอร์ม) ที่ติดช่องว่าง",
+          "ประธานคือ The officer คนเดียว และ a desk (โต๊ะ) เป็นสิ่งที่เขามี",
+          "จำนวนถูกแล้ว แต่ is a desk แปลว่าเป็นโต๊ะ",
+          "are ใช้กับพหูพจน์ แต่เจ้าหน้าที่มีคนเดียว"
+        ]
+      },
+      {
+        "id": "egu-023",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "The number of complaints about the service _____ smaller this month.",
+        "choices": [
+          "have",
+          "are",
+          "has",
+          "is"
+        ],
+        "answer": 3,
+        "steps": [
+          "ดูคำหน้า number เป็น The แปลว่าจำนวนของ นับเป็นเอกพจน์ เหลือ is กับ has",
+          "ข้างหลังคือ smaller (น้อยลง) บอกว่าเป็นอย่างไร จึงใช้ is",
+          "ถ้าเป็น A number of จะแปลว่าหลาย และใช้ are",
+          "ทั้งประโยคแปลว่า เดือนนี้จำนวนคำร้องเรียนเรื่องการบริการน้อยลง"
+        ],
+        "trap": "สับสน The number of กับ A number of",
+        "why": [
+          "have ใช้กับพหูพจน์ แต่ The number of นับเป็นเอกพจน์",
+          "are จะเข้ากับ complaints (คำร้องเรียน) แต่สิ่งที่น้อยลงคือจำนวน",
+          "จำนวนถูกแล้ว แต่ smaller (น้อยลง) บอกว่าเป็นอย่างไร ต้องใช้ is",
+          "The number of แปลว่าจำนวนของ เป็นเอกพจน์ และ smaller บอกว่าจำนวนเป็นอย่างไร"
+        ]
+      },
+      {
+        "id": "egu-030",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "A number of employees _____ ill today.",
+        "choices": [
+          "has",
+          "are",
+          "is",
+          "have"
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูคำหน้า number เป็น A แปลว่าหลาย employees จึงหมายถึงพนักงานหลายคน เป็นพหูพจน์",
+          "เหลือ are กับ have",
+          "ข้างหลังคือ ill (ป่วย) บอกว่าเป็นอย่างไร จึงใช้ are",
+          "ทั้งประโยคแปลว่า วันนี้มีพนักงานป่วยหลายคน"
+        ],
+        "trap": "เห็นคำว่า number แล้วคิดว่าเป็นเอกพจน์ทุกครั้ง",
+        "why": [
+          "has ใช้กับเอกพจน์ และแปลว่ามี ผิดทั้งจำนวนและความหมาย",
+          "A number of แปลว่าหลาย จึงเป็นพหูพจน์ และ ill (ป่วย) บอกว่าเป็นอย่างไร",
+          "is จะถูกถ้าคนป่วยมีคนเดียว แต่ A number of employees คือพนักงานหลายคน",
+          "จำนวนถูกแล้ว แต่ ill แปลว่าป่วย บอกว่าเป็นอย่างไร ไม่ใช่ของที่มี ต้องใช้ are"
+        ]
+      },
+      {
+        "id": "egu-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "The director, together with her two assistants, _____ the meeting every month.",
+        "choices": [
+          "are",
+          "attend",
+          "is",
+          "attends"
+        ],
+        "answer": 3,
+        "steps": [
+          "together with her two assistants (พร้อมกับผู้ช่วยสองคน) อยู่ระหว่าง , ให้ขีดทิ้ง",
+          "เหลือ The director ผู้อำนวยการคนเดียว เป็นเอกพจน์ เหลือ attends กับ is",
+          "ข้างหลังคือ the meeting (การประชุม) เป็นสิ่งที่ผู้อำนวยการเข้าร่วม จึงใช้ attends",
+          "ทั้งประโยคแปลว่า ผู้อำนวยการเข้าประชุมทุกเดือนพร้อมกับผู้ช่วยสองคน"
+        ],
+        "trap": "คิดว่า together with ใช้เหมือน and",
+        "why": [
+          "are ใช้กับพหูพจน์ และ are the meeting แปลว่าเป็นการประชุม ผิดทั้งจำนวนและความหมาย",
+          "attend จะถูกถ้าเขียนว่า The director and her assistants แต่ข้อนี้ใช้ together with",
+          "จำนวนถูกแล้ว แต่ is the meeting แปลว่าเป็นการประชุม คนเป็นการประชุมไม่ได้",
+          "ประธานคือ The director คนเดียว กริยาจึงมี s และ attends แปลว่าเข้าร่วม"
+        ]
+      },
+      {
+        "id": "egu-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "Neither the manager nor the clerks _____ the code for this door.",
+        "choices": [
+          "knows",
+          "is",
+          "know",
+          "are"
+        ],
+        "answer": 2,
+        "steps": [
+          "มี Neither ... nor ให้ดูตัวที่อยู่ใกล้ช่องว่าง คือ the clerks",
+          "clerks มี s เป็นพหูพจน์ เหลือ know กับ are",
+          "ข้างหลังคือ the code (รหัส) เป็นสิ่งที่รู้ จึงใช้ know",
+          "ทั้งประโยคแปลว่า ทั้งผู้จัดการและเสมียนไม่รู้รหัสของประตูนี้"
+        ],
+        "trap": "ดู the manager ที่อยู่ต้นประโยค ทั้งที่อยู่ไกลช่องว่างกว่า",
+        "why": [
+          "knows ใช้กับคนเดียว จะถูกถ้า the manager อยู่ใกล้ช่องว่าง",
+          "is ใช้กับคนเดียว และ is the code แปลว่าเป็นรหัส ผิดทั้งจำนวนและความหมาย",
+          "ตัวที่ใกล้ช่องว่างคือ the clerks (เสมียนหลายคน) กริยาจึงไม่มี s",
+          "จำนวนถูกแล้ว แต่ are the code แปลว่าเป็นรหัส คนเป็นรหัสไม่ได้"
+        ]
+      },
+      {
+        "id": "egu-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "Which marked part is NOT correct?\nThe prices at the small restaurant which [(A) opens] only [(B) at] night [(C) has] not changed [(D) for] two years.",
+        "choices": [
+          "(A) opens",
+          "(B) at",
+          "(C) has",
+          "(D) for"
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาที่ขีดเส้นใต้มีสองตัว คือ opens กับ has ให้หาประธานทีละตัว",
+          "opens อยู่หลัง which ให้ดู restaurant ร้านเดียว ถูกแล้ว",
+          "หน้า has ขีด which opens only at night กับ at the small restaurant ทิ้ง เหลือ The prices มี s เป็นพหูพจน์ ต้องแก้ has เป็น have",
+          "ทั้งประโยคแปลว่า ราคาที่ร้านเล็ก ๆ ที่เปิดเฉพาะตอนกลางคืนไม่ได้เปลี่ยนมาสองปีแล้ว"
+        ],
+        "trap": "ดู restaurant เป็นประธานของกริยาทั้งสองตัว",
+        "why": [
+          "กริยาตัวนี้อยู่หลัง which ให้ดูคำข้างหน้า คือ the small restaurant ร้านเดียว ใช้ opens ถูกแล้ว",
+          "at night แปลว่าตอนกลางคืน ใช้ถูกแล้ว",
+          "ประธานคือ The prices หลายราคา ต้องใช้ have not changed",
+          "for two years แปลว่าเป็นเวลาสองปี ใช้ถูกแล้ว"
+        ]
+      },
+      {
+        "id": "egu-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "Which marked part is NOT correct?\nThe students, as well as the teacher who [(A) plans] the trip, [(B) has] decided [(C) to go] [(D) on] Saturday.",
+        "choices": [
+          "(A) plans",
+          "(B) has",
+          "(C) to go",
+          "(D) on"
+        ],
+        "answer": 1,
+        "steps": [
+          "กริยาที่ขีดเส้นใต้คือ plans กับ has ให้หาประธานทีละตัว",
+          "plans อยู่หลัง who ให้ดู the teacher ครูคนเดียว ถูกแล้ว",
+          "หน้า has ขีดส่วนที่อยู่ระหว่าง , ทิ้งทั้งก้อน เหลือ The students นักเรียนหลายคน ต้องแก้ has เป็น have",
+          "ทั้งประโยคแปลว่า นักเรียนและครูที่วางแผนการเดินทางตัดสินใจไปวันเสาร์"
+        ],
+        "trap": "ดู the teacher ที่อยู่ใกล้ has แล้วคิดว่า has ถูก",
+        "why": [
+          "กริยาตัวนี้อยู่หลัง who ให้ดูคำข้างหน้า คือ the teacher ครูคนเดียว ใช้ plans ถูกแล้ว",
+          "ประธานคือ The students หลายคน ต้องใช้ have",
+          "decided to go แปลว่าตัดสินใจไป ใช้ถูกแล้ว",
+          "หน้าวันใช้ on เช่น on Saturday ใช้ถูกแล้ว"
+        ]
+      },
+      {
+        "id": "egu-028",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "Either the two guards or the supervisor _____ at the gate last night.",
+        "choices": [
+          "were",
+          "is",
+          "was",
+          "are"
+        ],
+        "answer": 2,
+        "steps": [
+          "มี Either ... or ให้ดูตัวที่อยู่ใกล้ช่องว่าง คือ the supervisor คนเดียว เหลือ is กับ was",
+          "the two guards (ยามสองคน) อยู่ไกลกว่า จึงไม่ใช้เลือกกริยา",
+          "ท้ายประโยคมี last night (เมื่อคืน) เป็นเรื่องผ่านไปแล้ว จึงใช้ was",
+          "ทั้งประโยคแปลว่า เมื่อคืนยามสองคนหรือไม่ก็หัวหน้างานอยู่ที่ประตู"
+        ],
+        "trap": "นับรวมว่ามีสามคน แล้วเลือกแบบพหูพจน์",
+        "why": [
+          "เวลาถูกแล้ว แต่ were ใช้กับพหูพจน์ จะถูกถ้า the two guards อยู่ใกล้ช่องว่าง",
+          "จำนวนถูกแล้ว แต่ is ใช้กับตอนนี้ ในประโยคมี last night",
+          "ตัวที่ใกล้ช่องว่างคือ the supervisor (หัวหน้างาน) คนเดียว และ last night เป็นเรื่องผ่านไปแล้ว",
+          "are ใช้กับพหูพจน์ในตอนนี้ ผิดทั้งจำนวนและเวลา"
+        ]
+      },
+      {
+        "id": "egu-013",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "Which marked part is NOT correct?\nEach of the buses which [(A) leave] [(B) from] Gate 2 [(C) in] the morning [(D) carry] forty passengers.",
+        "choices": [
+          "(A) leave",
+          "(B) from",
+          "(C) in",
+          "(D) carry"
+        ],
+        "answer": 3,
+        "steps": [
+          "กริยาที่ขีดเส้นใต้มี leave กับ carry ตัวแรกอยู่หลัง which ให้ดู the buses รถหลายคัน จึงถูกแล้ว",
+          "หาประธานของ carry ขีด which leave from Gate 2 in the morning (ที่ออกจากประตู 2 ตอนเช้า) ทิ้ง แล้วขีด of the buses ทิ้ง เหลือ Each",
+          "Each เป็นเอกพจน์ กริยาต้องมี s จึงแก้ carry เป็น carries",
+          "ทั้งประโยคแปลว่า รถเมล์แต่ละคันที่ออกจากประตู 2 ตอนเช้าบรรทุกผู้โดยสารได้ 40 คน"
+        ],
+        "trap": "ใช้ the buses เป็นประธานของกริยาทั้งสองตัว",
+        "why": [
+          "กริยาตัวนี้อยู่หลัง which ให้ดูคำข้างหน้า คือ the buses รถหลายคัน ใช้ leave ถูกแล้ว",
+          "leave from Gate 2 แปลว่าออกจากประตู 2 ใช้ถูกแล้ว",
+          "in the morning แปลว่าตอนเช้า ใช้ถูกแล้ว",
+          "ประธานคือ Each นับเป็นเอกพจน์ ต้องใช้ carries"
+        ]
+      },
+      {
+        "id": "egu-029",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "The documents in the box next to the door _____ no dates on them.",
+        "choices": [
+          "has",
+          "have",
+          "are",
+          "is"
+        ],
+        "answer": 1,
+        "steps": [
+          "ส่วนขยายมีสองชั้น ขีด next to the door (ข้างประตู) ทิ้ง แล้วขีด in the box (ในกล่อง) ทิ้ง",
+          "เหลือ The documents มี s เป็นพหูพจน์ เหลือ have กับ are",
+          "ข้างหลังคือ no dates บอกว่าเอกสารไม่มีวันที่ เป็นเรื่องมีหรือไม่มี จึงใช้ have",
+          "ทั้งประโยคแปลว่า เอกสารในกล่องข้างประตูไม่มีวันที่เขียนไว้"
+        ],
+        "trap": "ขีดส่วนขยายทิ้งแค่ชั้นเดียว แล้วคิดว่า box เป็นประธาน",
+        "why": [
+          "ความหมายถูกแล้ว แต่ has ใช้กับเอกพจน์ ข้อนี้ชวนให้ดู box หรือ door ที่อยู่ในส่วนขยาย",
+          "ประธานคือ The documents (เอกสาร) หลายฉบับ และ no dates (ไม่มีวันที่) เป็นเรื่องมีหรือไม่มี",
+          "จำนวนถูกแล้ว แต่ are ใช้ได้ถ้าขึ้นต้นด้วย There เป็น There are no dates ข้อนี้ขึ้นต้นด้วยเอกสาร จึงต้องใช้ have",
+          "is ใช้กับเอกพจน์ และแปลว่าเป็น ผิดทั้งจำนวนและความหมาย"
+        ]
+      },
+      {
+        "id": "egu-015",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "Which marked part is NOT correct?\nThe number of visitors [(A) who] [(B) come] to the park [(C) have] doubled [(D) since] the new road opened.",
+        "choices": [
+          "(A) who",
+          "(B) come",
+          "(C) have",
+          "(D) since"
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาที่ขีดเส้นใต้มีสองตัว คือ come กับ have (have doubled แปลว่าเพิ่มเป็นสองเท่า)",
+          "come อยู่หลัง who ให้ดู visitors ที่อยู่หน้า who เป็นพหูพจน์ จึงถูกแล้ว",
+          "หน้า have ขีด who come to the park กับ of visitors ทิ้ง เหลือ The number เป็นเอกพจน์ ต้องแก้เป็น has doubled",
+          "ทั้งประโยคแปลว่า จำนวนคนที่มาสวนเพิ่มเป็นสองเท่า ตั้งแต่ถนนใหม่เปิด"
+        ],
+        "trap": "ใช้ visitors เป็นประธานของกริยาทั้งสองตัว",
+        "why": [
+          "who ใช้กับคน ในที่นี้คือ visitors (ผู้มาเยี่ยม) ใช้ถูกแล้ว",
+          "come อยู่หลัง who จึงดู visitors หลายคน กริยาไม่มี s ใช้ถูกแล้ว",
+          "ประธานคือ The number นับเป็นเอกพจน์ ต้องใช้ has doubled",
+          "since แปลว่าตั้งแต่ ใช้กับตอนที่ถนนใหม่เปิด ถูกแล้ว"
+        ]
+      }
+    ]
+  }
+}

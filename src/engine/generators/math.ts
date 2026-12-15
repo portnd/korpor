@@ -270,7 +270,7 @@ const numberSense: Template[] = [
     };
   }),
   template('math.draw-balls', 'math-number', [3, 4], (r) => {
-    const red = r.int(3, 7), blue = r.int(3, 7), total = red + blue;
+    const red = r.int(3, 10), blue = r.int(1, 10), total = red + blue;
     const favourable = choose2(red), all = choose2(total), percentValue = (favourable / all) * 100;
     if (!Number.isInteger(percentValue * 10)) return null;
     return {

@@ -1,0 +1,1144 @@
+{
+  "id": "en-passage",
+  "skill": "en-reading",
+  "order": 308,
+  "title": "เรื่องยาว 5 คำถาม: ทำข้อไหนก่อน และแบ่งเวลาอย่างไร",
+  "minutes": 15,
+  "goal": "ทำเรื่องยาวหนึ่งเรื่องห้าคำถามได้ตามลำดับ โดยดูออกว่าคำถามแต่ละแบบต้องไปหาคำตอบตรงไหน",
+  "patterns": [
+    "en-reading.detail",
+    "en-reading.reference",
+    "en-reading.vocabulary-in-context",
+    "en-reading.main-idea",
+    "en-reading.purpose",
+    "en-reading.not-true",
+    "en-reading.inference"
+  ],
+  "stimuli": [
+    {
+      "id": "epa-lesson-course",
+      "title": "Letter: The photography course",
+      "text": "Dear Mr Thawee,\n\nThank you for your letter of 2 August. I am glad that you enjoyed our photography course for beginners.\n\nYou asked if we could teach the next course on a weekday instead of Saturday. Several other students have asked for the same thing. Unfortunately, our teacher works in another town during the week, so we cannot do this yet. She will move here in January, and we plan to offer the course on Wednesday evenings from then on.\n\nUntil then, you may like to join our camera club. It meets on the first Monday of every month. Former students can come to two meetings before they decide whether to become members. Please bring some of your own pictures, because members enjoy talking about each other's work.\n\nIf you would like a place on the January course, please fill in the form on the back of this letter and return it by 30 November.\n\nYours sincerely,\nSiriporn K.\nCourse Manager"
+    },
+    {
+      "id": "epa-lesson-walk",
+      "title": "Article: A bus without wheels",
+      "text": "In one neighbourhood, twenty children go to school by \"bus\", but their bus has no wheels. It is a line of children who walk together with two adults, one at the front and one at the back. The line leaves the temple gate at 7 a.m. and stops at four corners, where more children are waiting.\n\nThe idea began because of the traffic. So many parents drove to the school that nothing could move on the narrow street in the morning. A grandmother who lived opposite the school suggested that neighbours could take turns to walk with the children.\n\nMany parents were doubtful at first. They worried about rainy days, and they were afraid that nobody would have time to help. Yellow raincoats solved the first problem. The second was never a problem at all. Retired people in the area were happy to help, and some of them still meet to walk in the school holidays.\n\nThere are still cars on the street, but now they move. The teachers say that the children arrive wide awake."
+    },
+    {
+      "id": "epa-lesson-files",
+      "title": "Memo: Old files",
+      "text": "To: All staff\nFrom: Ratchanee, Records Section\nSubject: Old files\n\nWe need more space in Room 12. We are therefore going to send our oldest files to a store outside the office. A van will collect them on 8 July.\n\nBefore that day, please look through the files in your section. Put a red sticker on any file that you still use every month. These files will stay in the office. You do not need to mark the others.\n\nAfter 8 July, you can still ask for a file from the store, but it will take about three days to reach you."
+    }
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "passage": "epa-lesson-course",
+      "task": {
+        "type": "choose",
+        "prompt": "Why can the course not be moved to a weekday yet?\n(ทำไมตอนนี้ยังย้ายคอร์สไปสอนวันธรรมดาไม่ได้)",
+        "options": [
+          {
+            "text": "The camera club uses the room on Mondays.",
+            "why": "ชมรมถ่ายภาพประชุมวันจันทร์จริง แต่จดหมายไม่ได้บอกว่าใช้ห้องเดียวกัน เรื่องนี้อยู่คนละย่อหน้ากับเหตุผล"
+          },
+          {
+            "text": "Not enough students have asked for it.",
+            "why": "มีหลายคนขอ \"Several other students have asked for the same thing\" ข้อนี้ขัดกับเรื่อง"
+          },
+          {
+            "text": "The course for beginners has not finished yet.",
+            "why": "คุณ Thawee เรียนคอร์สนั้นจบไปแล้ว จดหมายไม่ได้ใช้เรื่องนี้เป็นเหตุผล"
+          },
+          {
+            "text": "The teacher is in another town on weekdays.",
+            "why": "หลัง Unfortunately บอกว่า \"our teacher works in another town during the week\" วันธรรมดาครูอยู่อีกเมืองหนึ่ง"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "เรื่องยาวไม่ต้องจำทั้งเรื่อง ทำตามห้าขั้นนี้",
+      "paragraphs": [
+        "เวลาไปซื้อของ ถ้าจดรายการไว้ก่อน เราเดินไปหยิบได้เลย การอ่านคำถามก่อนก็คือการจดรายการว่าจะหาอะไรในเรื่อง",
+        "ขั้น 2 ให้อ่านแค่ตัวคำถาม ยังไม่ต้องอ่านตัวเลือก เพราะสามในสี่ข้อผิด อ่านก่อนแล้วจะจำเรื่องที่ผิดติดหัวไปด้วย"
+      ],
+      "list": [
+        "ดูหัวกับท้ายเรื่อง ว่าเป็นจดหมาย memo หรือบทความ ใครเขียนถึงใคร",
+        "อ่านเฉพาะตัวคำถามทั้งห้าข้อ แล้วจำคำสำคัญของแต่ละข้อ",
+        "อ่านเรื่องหนึ่งรอบ จดคำไทยสั้น ๆ ไว้ข้างแต่ละย่อหน้า",
+        "ทำข้อที่หาคำตอบได้จากจุดเดียวก่อน",
+        "ทำข้อที่ต้องดูทั้งเรื่องทีหลัง ตอนนั้นคุณกลับไปอ่านเรื่องมาหลายรอบแล้ว"
+      ],
+      "examples": [
+        {
+          "show": "คำถาม: When does the camera club meet?\n(ชมรมถ่ายภาพประชุมวันไหน)",
+          "notes": [
+            "คำสำคัญคือ camera club",
+            "When ถามเวลา จึงหาวันที่หรือชื่อวันใกล้คำนี้",
+            "หาจากจุดเดียวได้"
+          ],
+          "answer": "ทำก่อน"
+        },
+        {
+          "show": "คำถาม: What is the main purpose of this letter?\n(จุดประสงค์หลักของจดหมายนี้คืออะไร)",
+          "notes": [
+            "ไม่มีคำให้กวาดตาหา",
+            "ต้องรู้ก่อนว่าแต่ละย่อหน้าพูดอะไร"
+          ],
+          "answer": "เก็บไว้ทำทีหลัง ถึงจะเป็นข้อแรกของชุดก็ตาม"
+        },
+        {
+          "show": "คำถาม: What does the writer say about the form?\n(ผู้เขียนพูดถึงแบบฟอร์มว่าอย่างไร)",
+          "notes": [
+            "คำว่า the writer say ฟังเหมือนถามทั้งเรื่อง",
+            "แต่มีคำสำคัญคือ form ให้กวาดตาหาได้"
+          ],
+          "answer": "ทำก่อน มีคำให้หาก็คือข้อจุดเดียว"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ดูคำในโจทย์ แล้วรู้ว่าต้องไปหาตรงไหน",
+      "paragraphs": [
+        "ตารางนี้รวมวิธีจากบทก่อน ๆ ไว้ในที่เดียว เจอโจทย์แบบไหนก็ไปที่จุดนั้น"
+      ],
+      "table": {
+        "head": [
+          "คำในโจทย์",
+          "ถามอะไร",
+          "ไปหาตรงไหน"
+        ],
+        "rows": [
+          [
+            "Why, When, Who, How ...?",
+            "รายละเอียด",
+            "ประโยคที่มีคำสำคัญ และประโยคถัดไป"
+          ],
+          [
+            "The word \"...\" means",
+            "ความหมายของคำ",
+            "ประโยคที่มีคำนั้น และประโยคข้าง ๆ ถ้าความหมายที่จำได้ฟังแปลก ให้หาความหมายอื่น"
+          ],
+          [
+            "\"it\" refers to",
+            "คำนี้แทนอะไร",
+            "ประโยคก่อนหน้า แล้วลองใส่แทน"
+          ],
+          [
+            "TRUE, NOT true, NOT mentioned",
+            "ตรงกับเรื่องไหม",
+            "ตรวจทีละตัวเลือก ใส่ T, F หรือ ?"
+          ],
+          [
+            "inferred, probably, suggest",
+            "อนุมาน",
+            "เบาะแสในเรื่อง แล้วไปแค่ก้าวเดียว"
+          ],
+          [
+            "mainly about, best title",
+            "ใจความสำคัญ",
+            "เรื่องที่ทุกย่อหน้าพูดร่วมกัน"
+          ],
+          [
+            "purpose, Why did ... write",
+            "จุดประสงค์",
+            "ส่วนที่อยู่หลังคำขอบคุณ และประโยคที่มี please"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Why did the shop move?\n(ทำไมร้านถึงย้าย)",
+          "notes": [
+            "Why ถามเหตุผลของเหตุการณ์หนึ่งในเรื่อง",
+            "คำสำคัญคือ shop กับ move"
+          ],
+          "answer": "รายละเอียด หาประโยคที่พูดถึงการย้าย"
+        },
+        {
+          "show": "Why did the manager write this notice?\n(ทำไมผู้จัดการเขียนประกาศนี้)",
+          "notes": [
+            "ขึ้นต้นด้วย Why เหมือนกัน",
+            "แต่ถามเหตุผลที่เขียนทั้งฉบับ ดูจากคำว่า write this notice"
+          ],
+          "answer": "จุดประสงค์ ต้องดูทั้งเรื่อง"
+        },
+        {
+          "show": "Why did the shop probably move?\n(ทำไมร้านถึงน่าจะย้าย)",
+          "notes": [
+            "เหมือนข้อแรกเกือบทุกคำ แต่มี probably (น่าจะ)",
+            "แปลว่าเรื่องไม่ได้บอกเหตุผลไว้ตรง ๆ"
+          ],
+          "answer": "อนุมาน ต้องหาเบาะแส ไม่ใช่หาประโยคคำตอบ"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำถามเหล่านี้ต้องไปหาคำตอบแบบไหน",
+        "groups": [
+          "ดูจุดเดียว",
+          "ตรวจทีละตัวเลือก",
+          "ดูทั้งเรื่อง"
+        ],
+        "items": [
+          {
+            "text": "How many children joined the trip?",
+            "group": 0,
+            "why": "How many ถามจำนวน หาตัวเลขใกล้คำว่า children หรือ trip ได้เลย"
+          },
+          {
+            "text": "Which statement is NOT true?",
+            "group": 1,
+            "why": "โจทย์ไม่บอกว่าเรื่องอะไร จึงต้องเอาตัวเลือกไปเทียบกับเรื่องทีละข้อ"
+          },
+          {
+            "text": "What is the best title for this article?",
+            "group": 2,
+            "why": "ชื่อเรื่องต้องคลุมทุกย่อหน้า ดูจุดเดียวไม่พอ"
+          },
+          {
+            "text": "The word \"narrow\" in paragraph 2 means ______.",
+            "group": 0,
+            "why": "โจทย์บอกย่อหน้าให้แล้ว ไปอ่านประโยคที่มีคำนั้น"
+          },
+          {
+            "text": "What is NOT mentioned about the new room?",
+            "group": 1,
+            "why": "ให้ติ๊กตัวเลือกที่เจอในเรื่อง ข้อที่ไม่มีติ๊กคือคำตอบ"
+          },
+          {
+            "text": "Why did Mr Somsak write this letter?",
+            "group": 2,
+            "why": "ถามว่าเขียนมาทำไม จึงต้องรู้ก่อนว่าทั้งฉบับต้องการอะไร"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ฝึกจับเวลา: หนึ่งเรื่องห้าข้อ ลองตั้งไว้ 9 นาที",
+      "paragraphs": [
+        "การสอบด้วยคอมพิวเตอร์ (e-Exam) ปี 2570 ให้เวลา 3 ชั่วโมง คือ 180 นาที ส่วนจำนวนข้อ ประกาศรับสมัครไม่ได้บอกไว้ เว็บติวหลายแห่งรายงานว่า 100 ข้อ",
+        "ถ้าเป็น 100 ข้อจริง 180 หาร 100 ได้เฉลี่ยข้อละ 1.8 นาที ห้าข้อจึงเป็น 1.8 คูณ 5 เท่ากับ 9 นาที ใช้ตัวเลขนี้ตั้งเวลาฝึกไปก่อน",
+        "ก่อนสอบให้ดูเวลาและจำนวนข้อที่ประกาศสำหรับรอบของคุณ ถ้าต่างจากนี้ ให้หารใหม่ด้วยวิธีเดียวกัน"
+      ],
+      "table": {
+        "head": [
+          "ทำอะไร",
+          "ใช้กี่นาที",
+          "ครบแล้วควรได้อะไร"
+        ],
+        "rows": [
+          [
+            "ดูหัวเรื่อง และอ่านตัวคำถาม",
+            "1",
+            "รู้ว่าต้องหาอะไรบ้าง"
+          ],
+          [
+            "อ่านเรื่องหนึ่งรอบ",
+            "3",
+            "มีคำจดข้างทุกย่อหน้า"
+          ],
+          [
+            "ทำข้อที่ดูจุดเดียวก่อน แล้วข้อที่เหลือ",
+            "4",
+            "ตอบครบห้าข้อ"
+          ],
+          [
+            "ตรวจ",
+            "1",
+            "ดูซ้ำว่าข้อที่มี NOT ตอบถูกแบบ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "นาทีที่ 6 ยังติดอยู่ข้อเดียว เหลือสองตัวเลือกที่ตัดสินไม่ได้",
+          "notes": [
+            "กลับไปหาหลักฐานของสองข้อนี้อีกหนึ่งรอบ",
+            "ยังตัดสินไม่ได้ ให้เลือกข้อที่ชี้หลักฐานได้มากกว่า จดเลขข้อไว้ แล้วไปข้ออื่น",
+            "ข้ออื่นในชุดอาจทำให้ข้อนี้ชัดขึ้นเอง"
+          ],
+          "answer": "ไปต่อ แล้วกลับมาดูตอนตรวจ"
+        },
+        {
+          "show": "นาทีที่ 8 เหลือสองข้อ คือข้อความหมายของคำ กับข้อใจความสำคัญ",
+          "notes": [
+            "ข้อความหมายของคำ อ่านแค่ประโยคเดียวกับประโยคข้าง ๆ",
+            "ข้อใจความสำคัญ ใช้คำที่จดไว้ข้างย่อหน้า ไม่ต้องอ่านเรื่องใหม่"
+          ],
+          "answer": "ทำข้อคำก่อน แล้วตอบใจความจากคำที่จดไว้"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "number",
+        "prompt": "เหลือเวลา 20 นาที มีเรื่องยาวอีกสองเรื่อง เรื่องละห้าข้อ ถ้าใช้เรื่องละ 9 นาที จะเหลือเวลากลับไปดูข้อที่จดไว้กี่นาที",
+        "unit": "นาที",
+        "answer": 2,
+        "why": "สองเรื่อง เรื่องละ 9 นาที คือ 18 นาที เอา 20 ลบ 18 เหลือ 2 นาที",
+        "mistakes": [
+          {
+            "value": 11,
+            "why": "20 ลบ 9 ได้ 11 นี่คือเวลาที่เหลือหลังทำเรื่องแรก ยังมีเรื่องที่สองอีก 9 นาที"
+          },
+          {
+            "value": 18,
+            "why": "18 คือเวลาที่ใช้ทำสองเรื่อง โจทย์ถามเวลาที่เหลือ"
+          },
+          {
+            "value": 0,
+            "why": "ถ้าใช้เรื่องละ 10 นาทีจะหมดพอดี แต่โจทย์ให้เรื่องละ 9 นาที"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "จดคำเดียวข้างย่อหน้า แล้วใช้หาคำตอบ",
+      "paragraphs": [
+        "ระหว่างอ่านรอบแรก ให้หยุดท้ายย่อหน้าแล้วถามว่า ย่อหน้านี้พูดเรื่องอะไร จดเป็นคำไทยสั้น ๆ ไม่ต้องจดรายละเอียด",
+        "ถ้าสอบด้วยคอมพิวเตอร์ ให้จดลงกระดาษทด (รอบปี 2569 มีแจกในห้องสอบ) เขียนเลขย่อหน้าแล้วตามด้วยคำที่จด เช่น 1 เวลาเปิด"
+      ],
+      "examples": [
+        {
+          "show": "The new café opens at 7 a.m. and closes at 6 p.m. It is closed on public holidays.\n(ร้านกาแฟใหม่เปิดเจ็ดโมง ปิดหกโมงเย็น หยุดวันหยุดราชการ)",
+          "notes": [
+            "ทุกประโยคบอกเรื่องเวลา",
+            "จดว่า เวลาเปิด ไม่ต้องจดว่าเจ็ดโมงหรือหกโมง เพราะกลับมาดูได้"
+          ],
+          "answer": "เวลาเปิด"
+        },
+        {
+          "show": "Some people were worried that the café would be noisy. The owner has promised not to play music after four.\n(บางคนกังวลว่าร้านจะเสียงดัง เจ้าของสัญญาว่าหลังสี่โมงจะไม่เปิดเพลง)",
+          "notes": [
+            "ประโยคแรกบอกเรื่องที่กังวล ประโยคที่สองบอกวิธีแก้",
+            "จดว่า กลัวเสียงดัง และวิธีแก้"
+          ],
+          "answer": "กลัวเสียงดัง และวิธีแก้"
+        },
+        {
+          "show": "คำถาม: What has the owner agreed to do?\n(เจ้าของร้านตกลงว่าจะทำอะไร)",
+          "notes": [
+            "ดูคำที่จดไว้: ย่อหน้าหนึ่ง เวลาเปิด ย่อหน้าสอง กลัวเสียงดัง และวิธีแก้",
+            "คำว่า agreed to do (ตกลงจะทำ) เข้ากับวิธีแก้",
+            "กลับไปอ่านแค่ย่อหน้าที่สอง เจอ promised (สัญญา)"
+          ],
+          "answer": "ไม่เปิดเพลงหลังสี่โมง และไม่ต้องอ่านย่อหน้าแรกซ้ำ"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ตัวลวงของเรื่องยาว: ของจริงจากย่อหน้าอื่น",
+      "paragraphs": [
+        "เรื่องยาวมีคน วันที่ และตัวเลขเยอะ ตัวลวงจึงหยิบของที่มีจริงมาวางผิดที่ เราจำได้ว่าเคยเห็น ก็เลยรู้สึกว่าถูก",
+        "วิธีจับ: ชี้ประโยคที่ตัวเลือกนั้นมาจาก แล้วถามว่า ประโยคนี้ตอบคำถามข้อนี้หรือเปล่า ตัวอย่างใช้จดหมายเรื่องคอร์สถ่ายภาพที่คุณอ่านไปแล้ว"
+      ],
+      "examples": [
+        {
+          "show": "คำถาม: By what date must the form be returned?\n(ต้องส่งแบบฟอร์มคืนภายในวันไหน)\nตัวเลือก: 2 August",
+          "notes": [
+            "2 August มีในจดหมายจริง",
+            "ชี้ประโยคที่มา: \"Thank you for your letter of 2 August\" เป็นวันที่ของจดหมายฉบับก่อน",
+            "ประโยคนี้ไม่ได้พูดถึงแบบฟอร์ม"
+          ],
+          "answer": "ผิด ที่ถูกคือ 30 November จากย่อหน้าท้าย"
+        },
+        {
+          "show": "คำถาม: When will the January course be held?\n(คอร์สเดือนมกราคมจะเรียนวันไหน)\nตัวเลือก: On the first Monday of the month",
+          "notes": [
+            "first Monday มีในจดหมายจริง",
+            "ชี้ประโยคที่มา: \"It meets on the first Monday of every month\" It คือชมรมถ่ายภาพ ไม่ใช่คอร์ส"
+          ],
+          "answer": "ผิด ที่ถูกคือ On Wednesday evenings (เย็นวันพุธ)"
+        },
+        {
+          "show": "คำถาม: What should people bring to the camera club?\n(ไปชมรมถ่ายภาพควรเอาอะไรไป)\nตัวเลือก: Pictures that they have taken",
+          "notes": [
+            "ชี้ประโยคที่มา: \"Please bring some of your own pictures\"",
+            "ประโยคนี้อยู่ในย่อหน้าของชมรม และพูดเรื่องของที่ต้องเอาไปพอดี"
+          ],
+          "answer": "ถูก ประโยคที่ชี้ได้ตอบคำถามข้อนี้ตรง ๆ"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีเลือกลำดับ: สามข้อจากจดหมายฉบับเดียว",
+      "passage": "epa-lesson-course",
+      "question": "1. What is the main purpose of this letter?\n2. Which statement about the teacher is TRUE?\n    (a) She will live in this town next year. (b) She teaches on Wednesday evenings now.\n3. In the fourth paragraph, the word \"it\" in \"return it\" refers to ______.",
+      "steps": [
+        "อ่านตัวคำถามทั้งสาม ข้อ 3 บอกจุดมาแล้ว ข้อ 2 มีคำสำคัญคือ teacher ข้อ 1 ต้องดูทั้งฉบับ จึงทำ 3 แล้ว 2 แล้ว 1",
+        "อ่านจดหมายหนึ่งรอบแล้วจดข้างย่อหน้า: หนึ่ง ขอบคุณ, สอง ยังสอนวันธรรมดาไม่ได้ เริ่มมกราคม, สาม ชวนเข้าชมรม, สี่ ส่งแบบฟอร์ม",
+        "ข้อ 3: ดูข้างหน้าคำว่า it ในประโยคเดียวกัน \"fill in the form on the back of this letter and return it\" ลองใส่แทนได้ return the form (ส่งแบบฟอร์มคืน)",
+        "ข้อ 2: ไปย่อหน้าสองที่มี teacher เจอ \"She will move here in January\" ย้ายมาเดือนมกราคม ข้อ (a) จึงได้ T ส่วนวันพุธเริ่มหลังเดือนมกราคม ข้อ (b) ที่บอกว่าตอนนี้ จึงได้ F",
+        "ข้อ 1: ดูคำที่จดไว้ คุณ Thawee ถามมา จดหมายตอบว่าเมื่อไรได้ และระหว่างนั้นทำอะไรได้ ทั้งฉบับจึงเป็นการตอบคำขอเรื่องวันเรียน"
+      ],
+      "answer": "ข้อ 3: the form ข้อ 2: (a) ข้อ 1: To answer a request about the day of a course (ตอบคำขอเรื่องวันเรียน)"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "passage": "epa-lesson-course",
+      "question": "What can be inferred about Mr Thawee?",
+      "given": [
+        "โจทย์มีคำว่า inferred จึงหาเบาะแส แล้วไปแค่ก้าวเดียว",
+        "เบาะแสที่หนึ่ง อยู่ย่อหน้าแรก: \"you enjoyed our photography course for beginners\" เขาเรียนคอร์สเบื้องต้นจบแล้ว",
+        "เบาะแสที่สอง อยู่ย่อหน้าสาม: \"Former students can come to two meetings before they decide whether to become members\" อดีตนักเรียนมาได้สองครั้งก่อนตัดสินใจสมัคร"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ต่อเบาะแสสองอย่างเข้าด้วยกัน ได้ข้อไหน",
+        "options": [
+          {
+            "text": "He has already joined the camera club.",
+            "why": "จดหมายเพิ่งชวน \"you may like to join\" แปลว่ายังไม่ได้เป็นสมาชิก"
+          },
+          {
+            "text": "He can try the club before he joins it.",
+            "why": "เขาเป็นอดีตนักเรียน อดีตนักเรียนไปลองได้สองครั้ง เขาจึงไปลองก่อนสมัครได้"
+          },
+          {
+            "text": "He works in another town on weekdays.",
+            "why": "คนที่ทำงานอีกเมืองคือครู เป็นของจริงที่หยิบมาวางผิดคน"
+          },
+          {
+            "text": "He wants to become a photography teacher.",
+            "why": "เขาชอบเรียนถ่ายภาพ แต่เรื่องอยากเป็นครูไม่มีเบาะแส"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้ให้แค่ขั้นแรก",
+      "passage": "epa-lesson-course",
+      "question": "Which information is NOT given in the letter?",
+      "given": [
+        "โจทย์แบบ NOT given ให้ตรวจทีละตัวเลือก คำที่จดไว้ข้างย่อหน้าช่วยบอกว่าต้องไปดูย่อหน้าไหน"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ข้อไหนไม่มีในจดหมาย",
+        "options": [
+          {
+            "text": "The day when the camera club meets",
+            "why": "อยู่ย่อหน้าสาม ประชุมวันจันทร์แรกของเดือน"
+          },
+          {
+            "text": "The place where the form can be found",
+            "why": "อยู่ย่อหน้าสี่ แบบฟอร์มอยู่ด้านหลังจดหมาย \"on the back of this letter\""
+          },
+          {
+            "text": "The price of the course in January",
+            "why": "อ่านครบสี่ย่อหน้าแล้วไม่มีราคาของคอร์สเลย"
+          },
+          {
+            "text": "The reason for waiting until January",
+            "why": "อยู่ย่อหน้าสอง ตอนนี้ครูยังทำงานอยู่อีกเมือง จะย้ายมาเดือนมกราคม"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "epa-lesson-walk",
+      "task": {
+        "type": "choose",
+        "prompt": "ต่อไปนี้มีสี่ข้อจากเรื่องเดียว เริ่มจากข้อที่ดูจุดเดียวก่อน\n\nIn the third paragraph, the word \"doubtful\" means ______.",
+        "options": [
+          {
+            "text": "not sure that it would work",
+            "why": "ประโยคถัดไปบอกว่าพ่อแม่กังวลเรื่องฝน และกลัวว่าจะไม่มีคนช่วย ก็คือยังไม่แน่ใจว่าจะทำได้จริง"
+          },
+          {
+            "text": "very pleased with the idea",
+            "why": "ถ้าพอใจมาก ประโยคถัดไปคงไม่ใช่ worried (กังวล)"
+          },
+          {
+            "text": "too busy to listen to it",
+            "why": "พ่อแม่กลัวว่าจะไม่มีใครว่างมาช่วย ไม่ได้บอกว่าตัวเองไม่ว่างฟัง"
+          },
+          {
+            "text": "angry about the traffic",
+            "why": "รถติดอยู่ในย่อหน้าสอง เป็นของจริงแต่คนละเรื่องกับที่พ่อแม่กังวล"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "epa-lesson-walk",
+      "task": {
+        "type": "choose",
+        "prompt": "Who first had the idea of walking together?",
+        "options": [
+          {
+            "text": "A group of parents",
+            "why": "ตอนแรกพ่อแม่ยังไม่แน่ใจ จึงไม่ใช่คนเริ่มความคิดนี้"
+          },
+          {
+            "text": "The teachers at the school",
+            "why": "ครูอยู่ในย่อหน้าท้าย บอกว่าเด็กมาถึงแบบตื่นเต็มตา ไม่ได้เป็นคนเสนอ"
+          },
+          {
+            "text": "Retired people in the area",
+            "why": "คนวัยเกษียณมาช่วยเดินทีหลัง ไม่ได้เป็นคนเสนอ"
+          },
+          {
+            "text": "A woman who lived near the school",
+            "why": "\"A grandmother who lived opposite the school suggested\" คุณยายที่อยู่ตรงข้ามโรงเรียนเป็นคนเสนอ ตัวเลือกเปลี่ยน grandmother เป็น woman และ opposite เป็น near"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "epa-lesson-walk",
+      "task": {
+        "type": "choose",
+        "prompt": "According to the article, which statement is NOT true?",
+        "options": [
+          {
+            "text": "The children do not all start at the temple gate.",
+            "why": "ข้อนี้จริง แถวหยุดรับเด็กอีกสี่มุมถนน \"where more children are waiting\""
+          },
+          {
+            "text": "The children have something to wear in the rain.",
+            "why": "จริง เด็กมีเสื้อกันฝนสีเหลือง \"Yellow raincoats solved the first problem\""
+          },
+          {
+            "text": "Nobody drives on the street in the morning now.",
+            "why": "\"There are still cars on the street, but now they move\" ยังมีรถอยู่ แค่ไม่ติดแล้ว คำว่า Nobody จึงขัดกับเรื่อง"
+          },
+          {
+            "text": "An adult walks behind the line of children.",
+            "why": "ตรงกับ \"one at the front and one at the back\" มีผู้ใหญ่ข้างหน้าหนึ่งคน ข้างหลังหนึ่งคน"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "epa-lesson-walk",
+      "task": {
+        "type": "choose",
+        "prompt": "ข้อสุดท้ายของชุด ใช้คำที่จดไว้ข้างย่อหน้าช่วยตอบ\n\nWhat is the best title for this article?",
+        "options": [
+          {
+            "text": "How to Stay Dry on the Way to School",
+            "why": "เรื่องฝนอยู่ในย่อหน้าเดียว และเป็นแค่ปัญหาหนึ่ง แคบเกินไป"
+          },
+          {
+            "text": "Neighbours Who Walk Children to School",
+            "why": "ย่อหน้าหนึ่งคือแถวเดิน สองคือที่มา สามคือคนช่วย สี่คือผล ทุกย่อหน้าพูดถึงการพาเด็กเดินไปโรงเรียน"
+          },
+          {
+            "text": "Why Retired People Should Walk More",
+            "why": "คนวัยเกษียณมาช่วยและยังชอบเดิน แต่บทความไม่ได้แนะนำให้ใครเดินมากขึ้น"
+          },
+          {
+            "text": "A New School Bus for Twenty Children",
+            "why": "ย่อหน้าแรกใช้คำว่า bus ในเครื่องหมายคำพูด แล้วบอกว่าไม่มีล้อ ไม่ใช่รถจริง"
+          }
+        ],
+        "answer": 1
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกเรื่อง: ข้อจุดเดียวก่อน ทั้งเรื่องทีหลัง",
+    "passage": "epa-lesson-files",
+    "question": "1. What is the main purpose of this memo?\n2. In the second paragraph, \"These files\" refers to ______.\n3. What can be inferred about the files without a sticker?",
+    "steps": [
+      "เลือกลำดับก่อน: ข้อ 2 บอกจุดมาแล้ว ทำก่อน ข้อ 3 มีคำสำคัญคือ sticker ทำต่อ ข้อ 1 ต้องดูทั้งฉบับ ทำท้ายสุด",
+      "อ่านหนึ่งรอบ จดข้างย่อหน้า: หนึ่ง ส่งแฟ้มเก่าออกไป, สอง ติดสติกเกอร์, สาม ขอคืนได้",
+      "ข้อ 2: ประโยคก่อนหน้าคือ \"Put a red sticker on any file that you still use every month\" These files จึงคือแฟ้มที่ยังใช้ทุกเดือน และมีสติกเกอร์แดง",
+      "ข้อ 3: แฟ้มที่มีสติกเกอร์ \"will stay in the office\" ได้อยู่ที่เดิม แฟ้มที่ไม่มีจึงไม่ได้อยู่ ต่อกับย่อหน้าหนึ่งได้ว่าจะถูกส่งไปที่เก็บข้างนอก",
+      "ข้อ 1: รวมคำที่จดไว้ จะย้ายแฟ้มเก่า จึงขอให้ทุกคนตรวจแฟ้มและติดสติกเกอร์ก่อน 8 กรกฎาคม"
+    ],
+    "answer": "ข้อ 2: แฟ้มที่ยังใช้ทุกเดือน ข้อ 3: จะถูกส่งไปที่เก็บข้างนอก ข้อ 1: To ask staff to check their files before a move (ขอให้ตรวจแฟ้มก่อนย้าย)"
+  },
+  "gate": {
+    "stimuli": [
+      {
+        "id": "epa-text-01",
+        "title": "Letter: Your party in December",
+        "text": "Dear Ms Chutima,\n\nThank you for booking our riverside hall for your staff party on Saturday 16 December. We have received your deposit of 5,000 baht.\n\nI am sorry to say that we have a problem with the hall. Last week's storm damaged the roof, and the workers will not finish until 20 December. We would like to offer you two choices. You may use our garden restaurant on the same evening. It holds 80 people, which is enough for your group, and it has a roof, so the weather will not matter. The price will be the same, but we will give everyone free soft drinks. If you would rather have the hall, you could move your party to Saturday 23 December.\n\nIf neither choice suits you, we will return your deposit in full.\n\nPlease let me know your decision by 1 December, because another company is also interested in the garden restaurant.\n\nYours sincerely,\nNarong P.\nEvents Manager"
+      },
+      {
+        "id": "epa-text-02",
+        "title": "Article: A library of things",
+        "text": "Most homes have a ladder, a drill or a very large cooking pot that comes out only once or twice a year. In one small town, some neighbours asked a simple question. Why should every family buy the same things?\n\nThree years ago, they opened a \"library of things\" in an empty shop. Members pay 100 baht a year. They can borrow up to three things at a time and keep them for one week. At first, the shelves were almost bare, because people were slow to give things away. Then the group put a list on the door, showing what it needed. Within a month, neighbours had brought in more than 60 things.\n\nThe library has been full of surprises. The most popular thing is not a tool. It is a set of 50 plates, which people borrow for weddings and parties. Members have also begun to teach each other. If you borrow a sewing machine, the person who gave it to the library will often show you how to use it."
+      },
+      {
+        "id": "epa-text-03",
+        "title": "Memo: Booking an office car",
+        "text": "To: All staff\nFrom: Suchart, Transport Section\nSubject: Booking an office car\n\nWe have only five office cars, and on many days last month someone could not get one. When we looked at the records, we found that many cars had been booked but never used. We will therefore change the way that we book cars from 1 March.\n\nPlease book on the office website, not by phone. You must write where you are going and how many people will travel. If two groups are going to the same area, we will ask them to travel together. If your plans change, please cancel your booking by 4 p.m. on the day before. Anyone who fails to do this twice in a month will not be able to book a car for the next 30 days.\n\nIn an emergency, you may still call me. However, such calls should be rare, and your section head must sign a form afterwards.\n\nI will show you how to use the website on 25 February at 2 p.m. in the meeting room."
+      },
+      {
+        "id": "epa-text-04",
+        "title": "Article: The notebook beside the till",
+        "text": "Most of us type everything now: messages, lists and even birthday wishes. Typing is fast, and nobody has to struggle with our handwriting. So why do some people still carry a notebook?\n\nWichuda, who runs a busy flower shop, has a simple answer. Her phone is full of messages, and each new one pushes the old ones out of sight. Her notebook lies open beside the till, and nothing in it moves. \"When I write an order down, I see it until I cross it out,\" she says.\n\nWriting on paper also makes her choose. She cannot write as fast as her customers talk, so she listens for the things that matter: the colour, the date and the name on the card.\n\nShe does not tell other people to throw away their phones. She uses hers to photograph flowers and to send bills. But she has kept every notebook since the shop opened. When a customer says, \"The same as last year, please,\" she knows exactly where to look."
+      }
+    ],
+    "items": [
+      {
+        "id": "epa-001",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epa-text-01",
+        "stem": "The main purpose of this letter is to ______.",
+        "choices": [
+          "ask Ms Chutima to pay a deposit in full",
+          "thank Ms Chutima for a pleasant party",
+          "explain a problem and offer two choices",
+          "tell Ms Chutima about some higher prices"
+        ],
+        "answer": 2,
+        "steps": [
+          "ย่อหน้าแรกเป็นคำขอบคุณ ให้อ่านต่อ",
+          "\"I am sorry to say that we have a problem\" คือเรื่องที่ต้องเขียนมา",
+          "ต่อด้วยทางเลือกสองทาง และขอคำตอบภายใน 1 ธันวาคม"
+        ],
+        "trap": "หยุดที่ย่อหน้าแรก แล้วจับคำว่า Thank you หรือ deposit มาตอบ",
+        "why": [
+          "มัดจำจ่ายแล้ว \"We have received your deposit\" ส่วน in full ในเรื่องพูดถึงการคืนเงิน",
+          "งานเลี้ยงยังไม่ได้จัด ที่ขอบคุณคือเรื่องจองห้อง",
+          "ย่อหน้าสองบอกว่าหลังคาห้องจัดเลี้ยงเสีย แล้ว \"We would like to offer you two choices\" ให้เลือกสองทาง",
+          "ราคาเท่าเดิม \"The price will be the same\""
+        ]
+      },
+      {
+        "id": "epa-002",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.detail",
+        "stimulusId": "epa-text-01",
+        "stem": "Why can the hall not be used on 16 December?",
+        "choices": [
+          "Its roof needs to be repaired.",
+          "It is too small for the group.",
+          "Another company has booked it.",
+          "The river has flooded the floor."
+        ],
+        "answer": 0,
+        "steps": [
+          "คำสำคัญคือ hall กับ 16 December",
+          "ประโยคหลัง problem with the hall บอกเหตุ พายุทำหลังคาเสีย",
+          "ช่างเสร็จ 20 ธันวาคม หลังวันงาน"
+        ],
+        "trap": "หยิบเรื่องบริษัทอื่นจากย่อหน้าท้ายมาเป็นเหตุผล",
+        "why": [
+          "\"Last week's storm damaged the roof, and the workers will not finish until 20 December\" หลังคาเสียและยังซ่อมไม่เสร็จ",
+          "ที่พูดถึงขนาดคือร้านอาหารในสวน และบอกว่าพอสำหรับกลุ่มนี้",
+          "บริษัทอื่นสนใจร้านอาหารในสวน ไม่ใช่ห้องจัดเลี้ยง และยังไม่ได้จอง",
+          "riverside แปลว่าริมแม่น้ำ บอกแค่ว่าห้องอยู่ตรงไหน เรื่องไม่ได้พูดถึงน้ำท่วม"
+        ]
+      },
+      {
+        "id": "epa-003",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stimulusId": "epa-text-01",
+        "stem": "In the second paragraph, the word \"It\" in \"It holds 80 people\" refers to ______.",
+        "choices": [
+          "the same evening",
+          "the hall beside the river",
+          "the staff party",
+          "the garden restaurant"
+        ],
+        "answer": 3,
+        "steps": [
+          "ย้อนไปประโยคก่อนหน้า มี garden restaurant กับ the same evening",
+          "ลองใส่ทีละคำ สถานที่เท่านั้นที่จุคนได้",
+          "ท้ายประโยคบอกว่ามีหลังคา ฝนตกก็ไม่เป็นไร จึงไม่ใช่ห้องที่หลังคาเสีย"
+        ],
+        "trap": "เลือกคำที่อยู่ใกล้ที่สุดโดยไม่ลองใส่แทน",
+        "why": [
+          "อยู่ใกล้ It ที่สุด แต่ช่วงเย็นจุคนไม่ได้",
+          "ห้องริมแม่น้ำใช้ไม่ได้ในวันนั้น ประโยคนี้กำลังแนะนำที่แทน",
+          "งานเลี้ยงไม่ใช่สถานที่ และประโยคเดียวกันบอกต่อว่า it has a roof มีหลังคา",
+          "ประโยคก่อนหน้าคือ \"You may use our garden restaurant\" ใส่แทนแล้วได้ The garden restaurant holds 80 people (ร้านอาหารในสวนจุได้ 80 คน)"
+        ]
+      },
+      {
+        "id": "epa-004",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.inference",
+        "stimulusId": "epa-text-01",
+        "stem": "What can be inferred about Ms Chutima's party?",
+        "choices": [
+          "It is held on 16 December each year.",
+          "No more than 80 people will come.",
+          "It will have to be held in the rain.",
+          "It will be cheaper than she planned."
+        ],
+        "answer": 1,
+        "steps": [
+          "ต่อสองข้อมูลในประโยคเดียว: จุ 80 คน กับ พอสำหรับกลุ่มของคุณ",
+          "ถ้ากลุ่มมี 100 คน จะพูดว่าพอไม่ได้",
+          "ก้าวเดียวคือ คนมาไม่เกิน 80"
+        ],
+        "trap": "ได้ของฟรีแล้วสรุปว่าจ่ายน้อยลง",
+        "why": [
+          "รู้แค่ว่าปีนี้จองวันที่ 16 คำว่า each year ไม่มีหลักฐาน",
+          "ร้านจุ 80 คน และ \"enough for your group\" พอสำหรับกลุ่มนี้ คนที่มาจึงไม่เกิน 80",
+          "ร้านอาหารในสวนมีหลังคา ฝนตกก็ไม่เปียก",
+          "ราคาเท่าเดิม ได้เครื่องดื่มฟรีเพิ่ม แต่เงินที่จ่ายไม่ได้ลดลง"
+        ]
+      },
+      {
+        "id": "epa-005",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "epa-text-01",
+        "stem": "According to Narong's letter, which statement is NOT true?",
+        "choices": [
+          "Guests in the garden restaurant will get free soft drinks.",
+          "The hall will be ready for a party on 23 December.",
+          "Ms Chutima will lose her deposit if she cancels.",
+          "Ms Chutima should give an answer by 1 December."
+        ],
+        "answer": 2,
+        "steps": [
+          "หาข้อที่ได้ F",
+          "neither choice suits you แปลว่าทั้งสองทางไม่เหมาะกับคุณ กรณีนี้คืนเงินทั้งหมด",
+          "ตัวเลือกบอกว่าเสียมัดจำ จึงตรงข้ามกัน อีกสามข้อมีประโยคยืนยัน"
+        ],
+        "trap": "ใช้ความรู้ทั่วไปว่ายกเลิกแล้วมักไม่ได้มัดจำคืน",
+        "why": [
+          "จริง ร้านอาหารในสวนแถมเครื่องดื่มให้ทุกคน \"we will give everyone free soft drinks\"",
+          "ซ่อมเสร็จ 20 ธันวาคม และเขาเสนอให้ย้ายงานมาวันที่ 23 ข้อนี้จึงจริง",
+          "ถ้าไม่เอาทั้งสองทาง \"we will return your deposit in full\" คืนมัดจำเต็มจำนวน ข้อนี้จึงขัดกับเรื่อง",
+          "ตรงกับ \"Please let me know your decision by 1 December\" decision คือสิ่งที่ตัดสินใจ"
+        ]
+      },
+      {
+        "id": "epa-006",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "epa-text-02",
+        "stem": "What is the passage mainly about?",
+        "choices": [
+          "A shop where people buy old tools",
+          "A place where neighbours share things",
+          "A way to plan a wedding at home",
+          "A library that has too few books"
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูหัวใจของแต่ละย่อหน้า: ทำไมต้องซื้อซ้ำกัน, เปิดที่ยืมของ, เรื่องน่าแปลกใจของที่นี่",
+          "ทั้งสามย่อหน้ามีร่วมกันคือที่ที่เพื่อนบ้านแบ่งกันใช้ของ",
+          "share แปลว่าแบ่งกันใช้"
+        ],
+        "trap": "เห็นคำว่า library กับ shop แล้วตอบตามคำ",
+        "why": [
+          "ร้านว่างเป็นแค่สถานที่ ที่นี่ให้ยืม ไม่ได้ขาย",
+          "ทุกย่อหน้าพูดถึงที่ยืมของของเพื่อนบ้าน ตั้งแต่เหตุที่เริ่ม วิธีใช้ จนถึงสิ่งที่เกิดขึ้น",
+          "งานแต่งอยู่ในประโยคเดียว ตอนพูดถึงชุดจาน",
+          "ที่นี่ใช้ชื่อว่า library แต่ให้ยืมสิ่งของ ไม่ได้พูดถึงหนังสือเลย"
+        ]
+      },
+      {
+        "id": "epa-007",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "epa-text-02",
+        "stem": "The word \"bare\" in \"the shelves were almost bare\" is closest in meaning to ______.",
+        "choices": [
+          "dirty",
+          "heavy",
+          "broken",
+          "empty"
+        ],
+        "answer": 3,
+        "steps": [
+          "อ่านคำหลัง because: \"people were slow to give things away\" คนยังไม่ค่อยบริจาคของ",
+          "ของยังไม่มา ชั้นจึงเกือบว่าง",
+          "ประโยคถัดมาบอกว่าพอติดรายการแล้วได้ของกว่า 60 ชิ้น ยืนยันว่าก่อนหน้านั้นมีน้อย"
+        ],
+        "trap": "ข้ามคำว่า because ที่บอกคำตอบอยู่แล้ว",
+        "why": [
+          "คนไม่ให้ของไม่ได้ทำให้ชั้นสกปรก เหตุกับผลไม่เข้ากัน",
+          "ถ้าชั้นหนักต้องมีของเยอะ ซึ่งตรงข้ามกับเหตุผลในประโยค",
+          "ไม่มีคำไหนพูดว่าชั้นพัง และต่อมาก็ใช้ชั้นเดิมวางของได้",
+          "เพราะคนยังไม่ค่อยเอาของมาให้ ชั้นวางจึงแทบไม่มีของ empty แปลว่าว่างเปล่า"
+        ]
+      },
+      {
+        "id": "epa-008",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "epa-text-02",
+        "stem": "What helped the group to get more things for the library?",
+        "choices": [
+          "Showing people what it needed",
+          "Asking members to pay more money",
+          "Moving to a shop that was empty",
+          "Lending people a set of plates"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำสำคัญคือ more things หาช่วงที่ของเพิ่ม เจอ \"more than 60 things\"",
+          "ดูประโยคก่อนหน้าว่าทำอะไรไป เจอ list on the door",
+          "รายการที่บอกว่าต้องการอะไร ก็คือบอกให้คนรู้ว่าขาดอะไร"
+        ],
+        "trap": "หยิบเหตุการณ์จากย่อหน้าอื่นที่จริงแต่ไม่ได้ทำให้ของเพิ่ม",
+        "why": [
+          "\"the group put a list on the door, showing what it needed\" ติดรายการของที่ต้องการไว้หน้าประตู แล้วของก็เข้ามา",
+          "ค่าสมาชิก 100 บาทต่อปี ไม่มีการขึ้นราคา",
+          "ร้านว่างคือที่ที่เริ่มต้น ตอนนั้นชั้นวางยังแทบไม่มีของ",
+          "ชุดจานเป็นของที่คนยืมบ่อย ไม่ใช่วิธีหาของเพิ่ม"
+        ]
+      },
+      {
+        "id": "epa-009",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.inference",
+        "stimulusId": "epa-text-02",
+        "stem": "What can be inferred about the set of 50 plates?",
+        "choices": [
+          "It can only be used inside the library.",
+          "It was bought with the members' money.",
+          "It is borrowed more often than a sewing machine.",
+          "It is only for members who are getting married."
+        ],
+        "answer": 2,
+        "steps": [
+          "เบาะแสแรก: \"The most popular thing is not a tool. It is a set of 50 plates\" ชุดจานเป็นที่นิยมที่สุด",
+          "เบาะแสที่สอง: \"If you borrow a sewing machine\" ที่นี่มีจักรเย็บผ้าให้ยืมด้วย",
+          "ของที่นิยมที่สุดย่อมถูกยืมบ่อยกว่าของอื่น จักรเย็บผ้าก็เป็นหนึ่งในของอื่นนั้น"
+        ],
+        "trap": "เห็น weddings แล้วโยงไปว่ามีไว้ให้คนแต่งงานเท่านั้น",
+        "why": [
+          "คนยืมไปใช้ในงานแต่งและงานเลี้ยง ของที่ยืมก็เก็บไว้ได้หนึ่งสัปดาห์ จึงเอาออกไปใช้ข้างนอกได้",
+          "เรื่องบอกว่าเพื่อนบ้านเอาของมาให้ ไม่มีคำไหนบอกว่าเอาเงินสมาชิกไปซื้อจาน",
+          "ชุดจานเป็นของที่คนนิยมยืมที่สุด \"The most popular thing\" จึงถูกยืมบ่อยกว่าของชิ้นอื่นทุกชิ้น รวมทั้งจักรเย็บผ้า",
+          "ยืมไปใช้ในงานเลี้ยงก็ได้ \"for weddings and parties\" คำว่า only จึงผิด"
+        ]
+      },
+      {
+        "id": "epa-010",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "epa-text-02",
+        "stem": "Which statement about the library of things is NOT true?",
+        "choices": [
+          "Members may keep a tool for a whole year.",
+          "Members may take home two things together.",
+          "It has been open for about three years.",
+          "Some people teach others to use a machine."
+        ],
+        "answer": 0,
+        "steps": [
+          "หาข้อที่ได้ F โดยเฉพาะตัวเลขกับช่วงเวลา",
+          "ในเรื่องมี a year กับ one week แยกให้ออกว่าอันไหนเป็นของอะไร",
+          "100 บาทต่อปีคือค่าสมาชิก หนึ่งสัปดาห์คือเวลายืม"
+        ],
+        "trap": "จำได้ว่ามีคำว่า year ในเรื่อง แต่ไม่ได้กลับไปดูว่าใช้กับอะไร",
+        "why": [
+          "เก็บไว้ได้แค่หนึ่งสัปดาห์ \"keep them for one week\" หนึ่งปีคืออายุของค่าสมาชิก",
+          "ยืมได้ครั้งละไม่เกินสามชิ้น \"up to three things at a time\" สองชิ้นจึงได้ ข้อนี้จริง",
+          "ตรงกับ \"Three years ago, they opened\" เปิดเมื่อสามปีก่อน",
+          "จริง คนที่ให้จักรเย็บผ้ามามักสอนวิธีใช้ให้คนยืม"
+        ]
+      },
+      {
+        "id": "epa-011",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epa-text-03",
+        "stem": "What is the main purpose of this memo?",
+        "choices": [
+          "To ask staff to travel in their own cars",
+          "To invite staff to design a new website",
+          "To tell staff that the office needs more cars",
+          "To announce a new way of booking cars"
+        ],
+        "answer": 3,
+        "steps": [
+          "หาสิ่งที่เปลี่ยนกับวันที่ เจอ from 1 March",
+          "therefore แปลว่าดังนั้น หลังคำนี้คือสิ่งที่จะทำ",
+          "ย่อหน้าที่เหลืออธิบายวิธีจองแบบใหม่"
+        ],
+        "trap": "ประโยคแรกบอกว่ารถไม่พอ เลยคิดว่าเขียนมาขอรถเพิ่ม",
+        "why": [
+          "ไม่มีการขอให้ใช้รถส่วนตัว พูดถึงแต่รถของสำนักงาน",
+          "วันที่ 25 กุมภาพันธ์เป็นการสอนใช้เว็บ ไม่ได้ให้มาช่วยออกแบบ",
+          "มีรถแค่ห้าคันจริง แต่ปัญหาที่เจอคือจองแล้วไม่ใช้ และไม่ได้พูดว่าจะซื้อเพิ่ม",
+          "\"We will therefore change the way that we book cars from 1 March\" แล้วบอกวิธีใหม่ทั้งย่อหน้า"
+        ]
+      },
+      {
+        "id": "epa-012",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.detail",
+        "stimulusId": "epa-text-03",
+        "stem": "Why was it hard to get an office car last month?",
+        "choices": [
+          "Some of the five cars had to be repaired.",
+          "Some people booked cars but did not use them.",
+          "Some section heads did not sign the form.",
+          "Some groups were travelling to the same place."
+        ],
+        "answer": 1,
+        "steps": [
+          "คำสำคัญคือ last month เจอในย่อหน้าแรก",
+          "อ่านประโยคถัดไป \"When we looked at the records, we found ...\" คือสิ่งที่ตรวจเจอ",
+          "never used ตรงกับ did not use them"
+        ],
+        "trap": "หยิบกฎใหม่ในย่อหน้าสองมาเป็นเหตุของปัญหาเดือนที่แล้ว",
+        "why": [
+          "memo ไม่ได้พูดว่ารถคันไหนเสีย",
+          "\"many cars had been booked but never used\" จองไว้แต่ไม่ได้ใช้ คนอื่นจึงไม่มีรถ",
+          "ฟอร์มที่หัวหน้าต้องเซ็นเป็นเรื่องของเหตุฉุกเฉินในวิธีใหม่",
+          "เรื่องไปทางเดียวกันเป็นกฎใหม่ที่ให้ไปด้วยกัน ไม่ใช่สาเหตุของเดือนที่แล้ว"
+        ]
+      },
+      {
+        "id": "epa-013",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.reference",
+        "stimulusId": "epa-text-03",
+        "stem": "In the second paragraph, \"this\" in \"Anyone who fails to do this\" refers to ______.",
+        "choices": [
+          "cancelling a booking in time",
+          "travelling with another group",
+          "writing down the passengers",
+          "calling the transport section"
+        ],
+        "answer": 0,
+        "steps": [
+          "this แทนได้ทั้งการกระทำ ให้ดูประโยคก่อนหน้าทันที",
+          "ประโยคนั้นคือ \"please cancel your booking by 4 p.m. on the day before\"",
+          "ใส่แทนแล้วได้ว่า ใครไม่ยกเลิกให้ทันสองครั้งในหนึ่งเดือน เข้ากับปัญหาจองแล้วไม่ใช้ด้วย"
+        ],
+        "trap": "คิดว่า this ต้องแทนสิ่งของ เลยไปหาคำนามที่อยู่ไกล",
+        "why": [
+          "ประโยคก่อนหน้าให้ยกเลิกภายในสี่โมงเย็นของวันก่อนเดินทาง คนที่ไม่ทำสิ่งนี้สองครั้งจะจองไม่ได้ 30 วัน",
+          "อยู่ห่างไปอีกประโยค และการเดินทางรวมกันเกิดเมื่อฝ่ายรถขอเท่านั้น ไม่ใช่สิ่งที่ทุกคนต้องทำ",
+          "อยู่ไกลออกไปอีก ถ้าไม่เขียนจำนวนคนตั้งแต่แรกก็ยังจองไม่เสร็จ",
+          "การโทรอยู่ในย่อหน้าถัดไป ยังไม่ถูกพูดถึงตอนที่ใช้คำว่า this"
+        ]
+      },
+      {
+        "id": "epa-014",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "epa-text-03",
+        "stem": "In the third paragraph, the word \"rare\" is closest in meaning to ______.",
+        "choices": [
+          "polite",
+          "secret",
+          "unusual",
+          "cheap"
+        ],
+        "answer": 2,
+        "steps": [
+          "However แปลว่าแต่ บอกว่าประโยคนี้จำกัดสิ่งที่เพิ่งอนุญาต",
+          "โทรได้ แต่ควรเป็นอย่างไร คำตอบที่จำกัดการโทรคือ นาน ๆ ที",
+          "ลองใส่แทน: such calls should be unusual อ่านแล้วเข้ากัน"
+        ],
+        "trap": "เลือก polite เพราะคู่กับคำว่าโทรศัพท์ในชีวิตจริง",
+        "why": [
+          "โทรอย่างสุภาพก็ดี แต่ประโยคนี้พูดเรื่องโทรตอนไหน ไม่ใช่โทรอย่างไร",
+          "ถ้าเป็นความลับ คงไม่ให้หัวหน้าเซ็นฟอร์มตามหลัง",
+          "โทรได้เฉพาะตอนฉุกเฉิน และต้องมีคนเซ็นรับรอง จึงอยากให้เกิดนาน ๆ ครั้ง unusual แปลว่าไม่ค่อยเกิดขึ้น",
+          "ไม่มีการพูดถึงค่าโทรศัพท์เลย"
+        ]
+      },
+      {
+        "id": "epa-015",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "epa-text-03",
+        "stem": "Why must staff probably write where they are going?",
+        "choices": [
+          "So that they do not get lost",
+          "So that a section head can sign",
+          "So that Suchart can call them",
+          "So that groups can share a car"
+        ],
+        "answer": 3,
+        "steps": [
+          "วงสองประโยคที่อยู่ติดกัน: เขียนปลายทาง กับ ไปทางเดียวกันให้ไปด้วยกัน",
+          "ฝ่ายรถจะรู้ว่าใครไปทางเดียวกัน ก็ต้องรู้ปลายทางก่อน",
+          "ก้าวเดียวคือ เขียนปลายทางเพื่อจัดรถร่วมกัน"
+        ],
+        "trap": "นึกเหตุผลจากชีวิตจริงโดยไม่อ่านประโยคถัดไป",
+        "why": [
+          "เรื่องหลงทางเราเติมเอง ไม่มีเบาะแสในเรื่อง",
+          "หัวหน้าเซ็นแบบฟอร์มเฉพาะตอนโทรจองเพราะเหตุฉุกเฉิน ไม่เกี่ยวกับการเขียนปลายทางบนเว็บ",
+          "คนที่โทรคือเจ้าหน้าที่ โทรหา Suchart ตอนฉุกเฉิน",
+          "ประโยคถัดไปบอกว่าถ้าสองกลุ่มไปทางเดียวกัน \"we will ask them to travel together\" จะรู้ได้ต้องมีคนบอกปลายทาง"
+        ]
+      },
+      {
+        "id": "epa-016",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "epa-text-04",
+        "stem": "What is the best title for this passage?",
+        "choices": [
+          "Why We Should Give Up Our Phones",
+          "Why One Shop Owner Still Uses Paper",
+          "How to Make Your Writing Clearer",
+          "How to Sell More Flowers Each Year"
+        ],
+        "answer": 1,
+        "steps": [
+          "ย่อหน้าแรกจบด้วยคำถาม \"why do some people still carry a notebook?\"",
+          "อีกสามย่อหน้าเป็นคำตอบของเธอ: มองเห็นตลอด ต้องเลือกจด และย้อนดูได้",
+          "ชื่อที่ดีต้องคลุมทั้งคำถามและคำตอบ"
+        ],
+        "trap": "อ่านข้อดีของสมุดหลายข้อแล้วคิดว่าผู้เขียนให้เลิกใช้โทรศัพท์",
+        "why": [
+          "ผู้เขียนบอกเองว่าเธอไม่ได้ให้ใครทิ้งโทรศัพท์ และเธอก็ยังใช้อยู่",
+          "ทุกย่อหน้าตอบคำถามเดียวกันว่าทำไม Wichuda ยังใช้สมุด ทั้งที่มีโทรศัพท์",
+          "ลายมือพูดถึงแค่ครั้งเดียวในย่อหน้าแรก และไม่มีวิธีทำให้ลายมือดีขึ้น",
+          "ร้านดอกไม้เป็นฉากของเรื่อง แต่ไม่ได้สอนวิธีขาย"
+        ]
+      },
+      {
+        "id": "epa-017",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "epa-text-04",
+        "stem": "In the second paragraph, the word \"runs\" means ______.",
+        "choices": [
+          "hurries to",
+          "shops at",
+          "manages",
+          "passes by"
+        ],
+        "answer": 2,
+        "steps": [
+          "ลองความหมายที่จำได้ก่อน \"วิ่งร้านดอกไม้\" ฟังแปลก แปลว่าใช้อีกความหมาย",
+          "ดูว่าเธอทำอะไรในเรื่อง: จดคำสั่งซื้อ ส่งบิล",
+          "คนที่ทำทั้งหมดนี้คือคนดูแลร้าน"
+        ],
+        "trap": "ตอบตามความหมายแรกที่จำได้ของคำว่า run",
+        "why": [
+          "run ที่แปลว่าวิ่งเป็นความหมายที่คุ้นที่สุด แต่เธอทำงานอยู่ในร้าน ไม่ได้วิ่งไปหาร้าน",
+          "คนที่ซื้อของคือลูกค้า ส่วน Wichuda เป็นคนรับออเดอร์",
+          "run a shop แปลว่าดูแลกิจการร้าน เธอรับคำสั่งซื้อ ส่งใบเก็บเงิน เก็บสมุดตั้งแต่เปิดร้าน manages แปลว่าบริหารดูแล",
+          "passes by แปลว่าเดินผ่าน แต่เรื่องเล่าว่าเธอทำงานทุกอย่างในร้านนี้"
+        ]
+      },
+      {
+        "id": "epa-018",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "epa-text-04",
+        "stem": "What is good about writing more slowly than her customers talk?",
+        "choices": [
+          "She pays attention to the important details.",
+          "She gives herself more time to choose flowers.",
+          "She writes down every word that they say.",
+          "She makes her orders much easier to read."
+        ],
+        "answer": 0,
+        "steps": [
+          "คำสำคัญคือช้ากว่าที่ลูกค้าพูด เจอในย่อหน้าสาม \"She cannot write as fast as her customers talk\"",
+          "หลัง so บอกผล คือเธอฟังหาสิ่งที่สำคัญ",
+          "things that matter กับ important details ความหมายเท่ากัน"
+        ],
+        "trap": "เห็น choose ในเรื่องและในตัวเลือก แล้วไม่ดูว่าเลือกอะไร",
+        "why": [
+          "\"she listens for the things that matter\" เธอฟังเฉพาะสิ่งสำคัญ คือสี วันที่ และชื่อบนการ์ด",
+          "คำว่า choose ในเรื่องคือเลือกว่าจะจดอะไร ไม่ใช่เลือกดอกไม้",
+          "ตรงข้ามกัน เพราะเขียนไม่ทัน เธอจึงจดได้ไม่ครบทุกคำ",
+          "เรื่องไม่ได้พูดว่าเขียนช้าแล้วอ่านง่ายขึ้น"
+        ]
+      },
+      {
+        "id": "epa-019",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "epa-text-04",
+        "stem": "Which use of her phone is NOT mentioned in the passage?",
+        "choices": [
+          "Sending bills",
+          "Taking pictures",
+          "Getting messages",
+          "Buying flowers"
+        ],
+        "answer": 3,
+        "steps": [
+          "ติ๊กสิ่งที่เธอใช้โทรศัพท์ทำ",
+          "ย่อหน้าสี่มีถ่ายรูปกับส่งบิล ย่อหน้าสองมีข้อความ",
+          "หลักฐานอยู่คนละย่อหน้า ถ้าดูแค่ย่อหน้าสี่จะคิดว่าข้อความไม่มี"
+        ],
+        "trap": "ดูย่อหน้าเดียวแล้วหยุด ทั้งที่อีกข้ออยู่ในย่อหน้าก่อนหน้า",
+        "why": [
+          "พูดไว้ตรง ๆ \"to send bills\"",
+          "มีในเรื่อง \"to photograph flowers\" photograph เป็นกริยาแปลว่าถ่ายรูป",
+          "อยู่ในย่อหน้าสอง \"Her phone is full of messages\" มีข้อความเข้ามาเต็ม",
+          "ไม่มีประโยคไหนบอกว่าเธอสั่งซื้อดอกไม้ทางโทรศัพท์"
+        ]
+      },
+      {
+        "id": "epa-020",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.inference",
+        "stimulusId": "epa-text-04",
+        "stem": "What does the last sentence suggest?",
+        "choices": [
+          "Her customers order the same flowers every year.",
+          "Her old notebooks help her to repeat an order.",
+          "She remembers what each of her customers likes.",
+          "She keeps photographs of last year's flowers."
+        ],
+        "answer": 1,
+        "steps": [
+          "อ่านประโยคท้ายคู่กับประโยคก่อนหน้า \"she has kept every notebook since the shop opened\"",
+          "ที่ที่เธอรู้ว่าต้องดู จึงเป็นสมุดเก่า",
+          "look ตรงนี้แปลว่าเปิดหา ไม่ใช่นึกออกเอง"
+        ],
+        "trap": "อ่านประโยคสุดท้ายประโยคเดียว เลยคิดว่าเธอความจำดี",
+        "why": [
+          "มีลูกค้าบางคนขอแบบเดิม แต่ every year กับลูกค้าทุกคนเกินหลักฐาน",
+          "ลูกค้าขอแบบปีที่แล้ว แล้วเธอรู้ว่าต้องเปิดดูที่ไหน สมุดเก่าที่เก็บไว้ทุกเล่มคือที่ที่เธอจะดู",
+          "ถ้าจำได้คงไม่ต้องเปิดดู \"knows exactly where to look\" คือรู้ว่าต้องหาตรงไหน",
+          "เธอถ่ายรูปดอกไม้จริง แต่ประโยคก่อนหน้าพูดถึงสมุดที่เก็บไว้ ไม่ใช่รูป"
+        ]
+      }
+    ]
+  }
+}

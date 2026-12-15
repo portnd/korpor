@@ -16,6 +16,8 @@ export const bankItemSchema = z.strictObject({
   answer: z.number().int().min(0).max(3),
   steps: z.array(text(600)).min(1).max(6),
   trap: text(400).optional(),
+  /** Why each choice is right or wrong, in the order of `choices`. Required in unit pools. */
+  why: z.array(text(300)).length(4).optional(),
   source: text(300).optional(),
   factIds: z.array(z.string()).optional(),
 });
@@ -23,6 +25,10 @@ export const stimulusSchema = z.strictObject({ id: z.string().regex(/^[a-z0-9-]+
 export const bankFileSchema = z.strictObject({ stimuli: z.array(stimulusSchema).default([]), items: z.array(bankItemSchema) });
 export type BankItem = z.infer<typeof bankItemSchema>;
 export type BankFile = z.infer<typeof bankFileSchema>;
+
+/** A rule at work on something concrete: what the learner sees, how to think about it, what it comes to. */
+const shownExample = z.strictObject({ show: text(500), notes: z.array(text(250)).min(1).max(5), answer: text(200) });
+export type ShownExample = z.infer<typeof shownExample>;
 
 export const lessonSchema = z.strictObject({
   skill,
@@ -35,8 +41,51 @@ export const lessonSchema = z.strictObject({
     paragraphs: z.array(text(900)).optional(),
     list: z.array(text(500)).optional(),
     table: z.strictObject({ head: z.array(z.string()), rows: z.array(z.array(z.string())) }).optional(),
+    examples: z.array(shownExample).min(2).max(4),
   })).min(2).max(8),
   example: z.strictObject({ question: text(900), steps: z.array(text(500)).min(1).max(7), answer: text(300) }),
   examTips: z.array(text(300)).min(2).max(6),
 });
 export type Lesson = z.infer<typeof lessonSchema>;
+
+const table = z.strictObject({ head: z.array(text(60)).min(2).max(4), rows: z.array(z.array(text(250))).min(1).max(12) });
+/** Something to do inside a unit. Keys travel with the page: these teach and are never counted as evidence. */
+export const taskSchema = z.discriminatedUnion('type', [
+  z.strictObject({ type: z.literal('choose'), prompt: text(900), options: z.array(z.strictObject({ text: text(300), why: text(400) })).min(2).max(4), answer: z.number().int().min(0).max(3) }),
+  z.strictObject({ type: z.literal('number'), prompt: text(600), unit: text(30), answer: z.number(), why: text(400), mistakes: z.array(z.strictObject({ value: z.number(), why: text(400) })).max(4) }),
+  z.strictObject({ type: z.literal('sort'), prompt: text(600), groups: z.array(text(60)).min(2).max(4), items: z.array(z.strictObject({ text: text(200), group: z.number().int().min(0).max(3), why: text(300) })).min(3).max(8) }),
+  /** Items are written in the right order and shown shuffled. */
+  z.strictObject({ type: z.literal('order'), prompt: text(600), items: z.array(text(200)).min(3).max(7), why: text(500) }),
+]);
+export type Task = z.infer<typeof taskSchema>;
+
+const stepSchema = z.discriminatedUnion('kind', [
+  z.strictObject({ kind: z.literal('try'), passage: z.string().optional(), task: taskSchema }),
+  z.strictObject({ kind: z.literal('rule'), heading: text(120), paragraphs: z.array(text(600)).max(3).optional(), table: table.optional(), examples: z.array(shownExample).min(2).max(4), list: z.array(text(300)).max(6).optional() }),
+  z.strictObject({ kind: z.literal('example'), heading: text(120), passage: z.string().optional(), question: text(900), steps: z.array(text(500)).min(2).max(6), answer: text(300) }),
+  z.strictObject({ kind: z.literal('finish'), heading: text(120), passage: z.string().optional(), question: text(900), given: z.array(text(500)).min(1).max(5), task: taskSchema }),
+  z.strictObject({ kind: z.literal('do'), passage: z.string().optional(), task: taskSchema }),
+]);
+export type UnitStep = z.infer<typeof stepSchema>;
+
+/** One exam method, taught until the learner can do it alone. Rules in docs/CONTENT_SPEC.md. */
+export const unitSchema = z.strictObject({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  skill,
+  order: z.number().int().min(1),
+  title: text(80),
+  minutes: z.number().int().min(4).max(15),
+  goal: text(200),
+  /** Question patterns this unit teaches: a wrong answer on one of them points here. */
+  patterns: z.array(z.string()).min(1),
+  stimuli: z.array(stimulusSchema).default([]),
+  steps: z.array(stepSchema).min(6).max(16),
+  /** A different worked example, shown after a failed gate instead of the same page again. */
+  again: z.strictObject({ heading: text(120), passage: z.string().optional(), question: text(900), steps: z.array(text(500)).min(2).max(6), answer: text(300) }),
+  /** Law units name their sections, and every claim rests on facts in docs/research/law-facts.json. */
+  source: text(300).optional(),
+  factIds: z.array(z.string().regex(/^[a-z0-9-]+$/)).optional(),
+  /** Where gate questions come from: a pool no mock or practice ever shows, or a generator with a solver. */
+  gate: z.union([z.strictObject({ levels: z.array(level).min(1), /** One generator that always tests what the level adds. */ template: z.string().optional() }), z.strictObject({ stimuli: z.array(stimulusSchema).default([]), items: z.array(bankItemSchema).min(15) })]),
+});
+export type Unit = z.infer<typeof unitSchema>;

@@ -1,6 +1,14 @@
+import { readFileSync } from 'node:fs';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
+import { SIGNS, signsFont } from '../scripts/signs-font.ts';
+import { lessonSchema, unitSchema } from '@/content/schema';
+import { library } from '@/content/library';
+import { currentForecast } from '@/server/study';
+import { Examples } from '@/ui/Examples';
+import { countText, place, rangeText, TICKS } from '@/ui/forecast-chart';
+import { ForecastKey, ForecastRows, MissBars } from '@/ui/ForecastChart';
 import { LessonTable } from '@/ui/LessonTable';
 import { nextMatch } from '@/ui/next-match';
 
@@ -15,9 +23,74 @@ describe('nextMatch', () => {
 describe('LessonTable', () => {
   const html = (head: string[], rows: string[][]): string => renderToStaticMarkup(createElement(LessonTable, { head, rows }));
   it('keeps a short table as a table on a phone', () => { expect(html(['ก', 'ข'], [['1', '2']])).not.toContain('cards'); });
+  it('does not count Thai marks that take no width', () => { expect(html(['ข้อที่ 1', 'ข้อที่ 2', 'ตอบ'], [['ไม่แน่ชัด', 'ไม่แน่ชัด', 'ไม่แน่ชัดทั้งคู่']])).not.toContain('cards'); });
   it('turns a table of sentences into cards that carry the column names', () => {
     const out = html(['ส่วน', 'มีหน่วยใดบ้าง'], [['ส่วนกลาง', 'สำนักนายกรัฐมนตรี กระทรวง ทบวง กรม']]);
     expect(out).toContain('cards');
     expect(out).toContain('data-head="มีหน่วยใดบ้าง"');
+  });
+});
+
+describe('examples in units', () => {
+  const { unit } = library().units[0] ?? { unit: null };
+  it('refuses a rule that only tells', () => {
+    if (unit === null) throw new Error('no units');
+    expect(unitSchema.safeParse(unit).success).toBe(true);
+    const bare = { ...unit, steps: unit.steps.map((s) => (s.kind === 'rule' ? { ...s, examples: [] } : s)) };
+    expect(unitSchema.safeParse(bare).success).toBe(false);
+  });
+  it('refuses a lesson section that only tells', () => {
+    const lesson = library().lessons.get('symbolic');
+    if (lesson === undefined) throw new Error('no lesson');
+    expect(lessonSchema.safeParse(lesson).success).toBe(true);
+    expect(lessonSchema.safeParse({ ...lesson, sections: lesson.sections.map((s) => ({ ...s, examples: [] })) }).success).toBe(false);
+  });
+  it('folds the examples past the first ones and keeps their numbers', () => {
+    const list = ['a', 'b', 'c'].map((show) => ({ show, notes: ['n'], answer: 'x' }));
+    const out = renderToStaticMarkup(createElement(Examples, { list, first: 2 }));
+    expect(out.indexOf('ตัวอย่างที่ 2')).toBeLessThan(out.indexOf('<details>'));
+    expect(out.indexOf('ตัวอย่างที่ 3')).toBeGreaterThan(out.indexOf('<details>'));
+    expect(renderToStaticMarkup(createElement(Examples, { list }))).not.toContain('<details>');
+  });
+  it('shows the case, the thinking and the result', () => {
+    const out = renderToStaticMarkup(createElement(Examples, { list: [{ show: 'A > B', notes: ['ดู B'], answer: 'จริง' }] }));
+    for (const part of ['ตัวอย่างที่ 1', 'A &gt; B', 'ดู B', 'จริง']) expect(out).toContain(part);
+  });
+});
+
+describe('forecast chart', () => {
+  it('places counts on one scale and never outside it', () => { expect([0, 3, 12, 20, -1].map((n) => place(n))).toEqual(['0%', '25%', '100%', '100%', '0%']); });
+  it('says counts the way people do', () => {
+    expect([0.3, 0.6, 4.9].map(countText)).toEqual(['ไม่ถึง 1 ข้อ', 'ราว 1 ข้อ', 'ราว 5 ข้อ']);
+    expect([rangeText(4, 6), rangeText(2, 2)]).toEqual(['4 ถึง 6 ข้อ', '2 ข้อ']);
+  });
+  it('has room for every range in the real forecast', () => {
+    for (const topics of Object.values(currentForecast())) for (const t of topics) expect(Math.max(t.high, t.mean)).toBeLessThanOrEqual(TICKS[TICKS.length - 1] ?? 0);
+  });
+  it('writes every topic and range as text, largest first', () => {
+    const topics = currentForecast().english, html = renderToStaticMarkup(createElement(ForecastRows, { topics, name: (t: string) => `<${t}>` }));
+    const order = [...topics].sort((a, b) => b.mean - a.mean).map((t) => html.indexOf(`&lt;${t.topic}&gt;`));
+    expect(order.every((at, i) => at > (order[i - 1] ?? -1))).toBe(true);
+    for (const t of topics) expect(html).toContain(rangeText(t.low, t.high));
+  });
+  it('explains both marks with a real topic', () => {
+    const topic = currentForecast().english[0];
+    if (topic === undefined) throw new Error('no topic');
+    const html = renderToStaticMarkup(createElement(ForecastKey, { topic, name: 'บทสนทนา' }));
+    for (const part of ['แถบเขียว', 'เส้นเหลือง', countText(topic.mean), rangeText(topic.low, topic.high)]) expect(html).toContain(part);
+  });
+  it('marks only the product’s own bar green', () => {
+    const html = renderToStaticMarkup(createElement(MissBars, { rows: [{ name: 'a', note: 'n', miss: 0.5, own: true }, { name: 'b', note: 'n', miss: 2.5 }] }));
+    expect(html.match(/bg-print/g)).toHaveLength(1);
+    expect(html).toContain('พลาด 2.5 ข้อ');
+  });
+});
+
+describe('signs font', () => {
+  it('matches the script that draws it and holds every struck sign the questions print', () => {
+    for (const w of [400, 700] as const) expect(readFileSync(new URL(`../src/app/fonts/signs-${String(w)}.ttf`, import.meta.url)).equals(signsFont(w))).toBe(true);
+    const printed = new Set((JSON.stringify(library().units) + readFileSync(new URL('../src/engine/generators/symbolic.ts', import.meta.url), 'utf8')).match(/[\u226e-\u2275]/g));
+    expect(printed.size).toBeGreaterThanOrEqual(2);
+    for (const sign of printed) expect(Object.keys(SIGNS).map(Number)).toContain(sign.codePointAt(0));
   });
 });

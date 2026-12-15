@@ -1,0 +1,1107 @@
+{
+  "id": "vocab-confusable",
+  "skill": "en-vocabulary",
+  "order": 407,
+  "title": "คำคู่ที่คนสับสน เช่น borrow กับ lend, affect กับ effect",
+  "minutes": 14,
+  "goal": "แยกคำคู่ที่สับสนบ่อย 10 คู่ได้ โดยดูว่าใครเป็นคนทำ และช่องว่างต้องการคำแบบไหน",
+  "patterns": [
+    "en-vocabulary.confusable"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "Could you ______ me 100 baht? I will pay you back tomorrow.",
+        "options": [
+          {
+            "text": "borrow",
+            "why": "ภาษาไทยพูดว่า ขอยืมเงินหน่อย จึงอยากตอบ borrow แต่ borrow คือยืมมาใช้ คนที่ยืมคือฉัน ไม่ใช่ you"
+          },
+          {
+            "text": "lend",
+            "why": "you เป็นคนให้เงินฉัน lend แปลว่าให้ยืม Could you lend me 100 baht? คือให้ฉันยืมร้อยหนึ่งได้ไหม"
+          },
+          {
+            "text": "lose",
+            "why": "lose แปลว่าทำหาย ประโยคหลังบอกว่าจะคืนเงินพรุ่งนี้ เงินไม่ได้หาย"
+          },
+          {
+            "text": "remind",
+            "why": "remind แปลว่าเตือนความจำ ต้องบอกว่าเตือนเรื่องอะไร ไม่ได้ตามด้วยจำนวนเงิน"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "คำคู่ที่คนสับสน ดูอย่างไรว่าใช้ตัวไหน",
+      "paragraphs": [
+        "คำบางคู่สะกดคล้ายกัน เช่น quiet กับ quite บางคู่แปลไทยออกมาเกือบเหมือนกัน เช่น borrow กับ lend",
+        "เจอแล้วให้ทำสองขั้น ขั้นแรกเขียนคำแปลไทยของแต่ละคำไว้ข้าง ๆ ขั้นที่สองใส่ทีละคำลงในประโยค แล้วแปลทั้งประโยคดู",
+        "ถ้ายังไม่แน่ใจ มีวิธีแยกอีก 3 วิธี จะดูทีละวิธีในหน้าถัดไป"
+      ],
+      "examples": [
+        {
+          "show": "The library is very ______. (quiet / quite)\nห้องสมุด _____ มาก",
+          "notes": [
+            "เขียนคำแปลก่อน quiet = เงียบ, quite = ค่อนข้าง",
+            "ใส่ quiet: The library is very quiet. ห้องสมุดเงียบมาก รู้เรื่อง",
+            "ใส่ quite: ห้องสมุดค่อนข้างมาก แปลแล้วไม่รู้ว่าค่อนข้างอะไร"
+          ],
+          "answer": "quiet"
+        },
+        {
+          "show": "The library is ______ big. (quiet / quite)\nห้องสมุด _____ ใหญ่",
+          "notes": [
+            "ห้องสมุดเหมือนเดิม แต่คราวนี้หลังช่องว่างมีคำว่า big (ใหญ่)",
+            "ใส่ quite: The library is quite big. ห้องสมุดค่อนข้างใหญ่ รู้เรื่อง",
+            "ใส่ quiet: ห้องสมุดเงียบใหญ่ ไม่มีใครพูดแบบนี้",
+            "เห็น library แล้วนึกถึงความเงียบทันที คือจุดที่คนพลาด"
+          ],
+          "answer": "quite"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "วิธีแยกที่ 1 ถามว่าใครทำอะไรกับใคร",
+      "paragraphs": [
+        "สามคู่นี้แปลไทยแล้วคล้ายกันมาก ให้ดูว่าคนไหนเป็นคนทำ และมีใครหรืออะไรตามหลัง",
+        "rise ขึ้นเอง ไม่มีของตามหลัง ส่วน raise มีคนทำให้ขึ้น ต้องมีของตามหลังเสมอ"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "borrow",
+            "ยืมมาใช้",
+            "Can I borrow your pen? ขอยืมปากกาหน่อยได้ไหม"
+          ],
+          [
+            "lend (อดีต lent)",
+            "ให้คนอื่นยืม",
+            "Can you lend me your pen? ให้ฉันยืมปากกาหน่อยได้ไหม"
+          ],
+          [
+            "remember",
+            "จำได้ นึกออก",
+            "I remember your face. ฉันจำหน้าคุณได้"
+          ],
+          [
+            "remind",
+            "เตือนให้คนอื่นไม่ลืม",
+            "Remind me to lock the door. เตือนฉันล็อกประตูด้วย"
+          ],
+          [
+            "rise (อดีต rose, risen)",
+            "ขึ้นเอง สูงขึ้น",
+            "The sun rises at six. ดวงอาทิตย์ขึ้นตอนหกโมง"
+          ],
+          [
+            "raise (อดีต raised)",
+            "ยกขึ้น ทำให้สูงขึ้น",
+            "Raise your hand. ยกมือขึ้น"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "1) I ______ a pen from Lek. 2) Lek ______ me a pen. (borrowed / lent)\nเล็กให้ฉันใช้ปากกาของเขา",
+          "notes": [
+            "เรื่องเดียวกัน แต่คนทำคนละคน (lent คือรูปอดีตของ lend)",
+            "ข้อ 1 คนทำคือฉัน ฉันได้ปากกามา และมี from Lek (จากเล็ก) ใช้ borrowed",
+            "ข้อ 2 คนทำคือเล็ก เล็กให้ปากกาฉัน ใช้ lent"
+          ],
+          "answer": "ข้อ 1 borrowed (ยืมมา) ข้อ 2 lent (ให้ยืม)"
+        },
+        {
+          "show": "1) The price will ______. (ราคาจะขึ้น)\n2) The shop will ______ the price. (ร้านจะขึ้นราคา)\n(rise / raise)",
+          "notes": [
+            "ภาษาไทยใช้ ขึ้น คำเดียวกันทั้งสองข้อ",
+            "ข้อ 1 จบประโยคเลย ไม่มีของตามหลัง ราคาขึ้นเอง ใช้ rise",
+            "ข้อ 2 มี the price ตามหลัง ร้านเป็นคนทำให้ราคาขึ้น ใช้ raise"
+          ],
+          "answer": "ข้อ 1 rise ข้อ 2 raise"
+        },
+        {
+          "show": "1) I ______ his name. (ฉันจำชื่อเขาได้)\n2) Please ______ me to call him. (ช่วยเตือนฉันให้โทรหาเขา)\n(remember / remind)",
+          "notes": [
+            "ข้อ 1 ฉันจำได้เอง ไม่มีใครช่วย ใช้ remember",
+            "ข้อ 2 มีคนอื่นมาช่วยให้จำได้ และมี me ตามหลัง ใช้ remind"
+          ],
+          "answer": "ข้อ 1 remember ข้อ 2 remind"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "ช่องว่างในแต่ละประโยคต้องใช้คำไหน",
+        "groups": [
+          "borrow",
+          "lend",
+          "rise",
+          "raise"
+        ],
+        "items": [
+          {
+            "text": "Can I ______ your umbrella? Mine is at home.",
+            "group": 0,
+            "why": "I คือคนที่จะเอาร่มมาใช้ จึงเป็น borrow (ยืมมา)"
+          },
+          {
+            "text": "My bank will not ______ me the money.",
+            "group": 1,
+            "why": "ธนาคารเป็นฝ่ายให้เงิน และมี me เป็นคนรับ จึงเป็น lend (ให้ยืม)"
+          },
+          {
+            "text": "The river may ______ after heavy rain.",
+            "group": 2,
+            "why": "ฝนตกหนักแล้วน้ำในแม่น้ำสูงขึ้นเอง หลังช่องว่างไม่มีของที่ถูกยก จึงเป็น rise"
+          },
+          {
+            "text": "The owner wants to ______ the rent.",
+            "group": 3,
+            "why": "rent คือค่าเช่า เจ้าของเป็นคนทำให้ค่าเช่าสูงขึ้น และมี the rent ตามหลัง จึงเป็น raise"
+          },
+          {
+            "text": "You can ______ two books from the library.",
+            "group": 0,
+            "why": "from the library แปลว่าจากห้องสมุด เราเอาหนังสือมาใช้ จึงเป็น borrow"
+          },
+          {
+            "text": "Please ______ the box a little. I want to clean under it.",
+            "group": 3,
+            "why": "มี the box ตามหลัง ให้คนยกกล่องขึ้น จึงเป็น raise"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "วิธีแยกที่ 2 ถามว่าช่องว่างต้องการชื่อเรียก หรือการกระทำ",
+      "paragraphs": [
+        "คำนามคือชื่อเรียกสิ่งของหรือเรื่อง เช่น คำแนะนำ ผล ส่วนคำกริยาคือการกระทำ เช่น แนะนำ ทำหาย",
+        "ถ้าหน้าช่องว่างมี a, an, the, my, some หรือ good มักต้องการคำนาม ถ้าหน้าช่องว่างมี will, can, to หรือเป็นคนทำ มักต้องการคำกริยา"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "advice",
+            "คำแนะนำ (คำนาม)",
+            "Thank you for your advice. ขอบคุณสำหรับคำแนะนำ"
+          ],
+          [
+            "advise (อดีต advised)",
+            "แนะนำ (คำกริยา)",
+            "I advise you to rest. ฉันแนะนำให้คุณพัก"
+          ],
+          [
+            "affect",
+            "ส่งผลต่อ กระทบ (คำกริยา)",
+            "The rain affected our trip. ฝนส่งผลต่อทริปของเรา"
+          ],
+          [
+            "effect",
+            "ผล (คำนาม)",
+            "The rain had an effect on our trip. ฝนมีผลต่อทริปของเรา"
+          ],
+          [
+            "lose (อดีต lost)",
+            "ทำหาย เสียไป (คำกริยา)",
+            "I often lose my pen. ฉันทำปากกาหายบ่อย"
+          ],
+          [
+            "loose",
+            "หลวม (บอกลักษณะ)",
+            "These trousers are loose. กางเกงตัวนี้หลวม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "1) She gave me good ______. (เธอให้ _____ ดี ๆ กับฉัน)\n2) She will ______ me. (เธอจะ _____ ฉัน)\n(advice / advise)",
+          "notes": [
+            "ข้อ 1 หลัง good ต้องเป็นชื่อเรียกสิ่งที่เธอให้ คือคำแนะนำ ใช้ advice",
+            "ข้อ 2 หลัง will ต้องเป็นการกระทำ คือแนะนำ ใช้ advise",
+            "ช่วยจำ: advice ลงท้ายแบบเดียวกับ ice (น้ำแข็ง) ซึ่งเป็นชื่อเรียกเหมือนกัน"
+          ],
+          "answer": "ข้อ 1 advice ข้อ 2 advise"
+        },
+        {
+          "show": "1) The noise will ______ my sleep. (เสียงจะ _____ การนอนของฉัน)\n2) The noise has an ______ on my sleep. (เสียงมี _____ ต่อการนอนของฉัน)\n(affect / effect)",
+          "notes": [
+            "ข้อ 1 หลัง will ต้องเป็นการกระทำ คือส่งผล ใช้ affect",
+            "ข้อ 2 หลัง an ต้องเป็นชื่อเรียก คือผล ใช้ effect",
+            "ช่วยจำ: a มาก่อน e ในตัวอักษร ต้องมีการกระทำ (affect) ก่อน แล้วจึงเกิดผล (effect)"
+          ],
+          "answer": "ข้อ 1 affect ข้อ 2 effect"
+        },
+        {
+          "show": "1) Do not ______ this ticket. (อย่าทำตั๋วใบนี้หาย)\n2) This shoe is ______. (รองเท้าข้างนี้หลวม)\n(lose / loose)",
+          "notes": [
+            "คู่นี้ต่างไปนิดหนึ่ง ตัวหนึ่งเป็นการกระทำ อีกตัวบอกลักษณะ",
+            "ข้อ 1 ตั๋วหายเพราะคนทำหาย เป็นการกระทำ ใช้ lose",
+            "ข้อ 2 บอกว่ารองเท้าเป็นอย่างไร ใช้ loose",
+            "ช่วยจำ: loose มี o สองตัว มีที่ว่างเยอะกว่า เหมือนของที่หลวม"
+          ],
+          "answer": "ข้อ 1 lose ข้อ 2 loose"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "คำไหนลงช่องนี้ได้\n\nGreen tea has a strange ______ on me: I cannot sleep.\nชาเขียวมี _____ แปลก ๆ กับฉัน ฉันนอนไม่หลับ",
+        "options": [
+          {
+            "text": "affect",
+            "why": "ความหมายใกล้เคียงแล้ว แต่ affect เป็นการกระทำ หน้าช่องว่างมี a strange (แปลก ๆ อย่างหนึ่ง) จึงต้องเป็นชื่อเรียก"
+          },
+          {
+            "text": "effect",
+            "why": "หลัง a strange ต้องเป็นคำนาม effect แปลว่าผล และ on me แปลว่าต่อฉัน เข้ากันพอดี"
+          },
+          {
+            "text": "advise",
+            "why": "advise แปลว่าแนะนำ เป็นการกระทำ ชาเขียวแนะนำใครไม่ได้"
+          },
+          {
+            "text": "advice",
+            "why": "เป็นคำนามเหมือนกัน แต่แปลว่าคำแนะนำ ชาเขียวไม่ได้ให้คำแนะนำ"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "วิธีแยกที่ 3 หาตัวอักษรที่ต่างกัน แล้วผูกกับความหมาย",
+      "paragraphs": [
+        "แปดคำนี้หน้าตาใกล้กันมาก อ่านผ่าน ๆ แล้วสลับกันง่าย ขีดเส้นใต้ตัวอักษรที่ต่างกัน แล้วจำคู่กับคำแปล"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "accept",
+            "ยอมรับ รับไว้",
+            "We accept cash only. เรารับเงินสดเท่านั้น"
+          ],
+          [
+            "except",
+            "ยกเว้น",
+            "We work every day except Sunday. เราทำงานทุกวันยกเว้นวันอาทิตย์"
+          ],
+          [
+            "quiet",
+            "เงียบ",
+            "Please be quiet. กรุณาเงียบ"
+          ],
+          [
+            "quite",
+            "ค่อนข้าง",
+            "The room is quite small. ห้องค่อนข้างเล็ก"
+          ],
+          [
+            "personal",
+            "ส่วนตัว",
+            "That is a personal question. นั่นเป็นคำถามส่วนตัว"
+          ],
+          [
+            "personnel",
+            "พนักงาน บุคลากร (ทั้งหมด)",
+            "All personnel must wear a badge. พนักงานทุกคนต้องติดบัตร"
+          ],
+          [
+            "economic",
+            "ทางเศรษฐกิจ",
+            "Economic growth was slow. เศรษฐกิจโตช้า"
+          ],
+          [
+            "economical",
+            "ประหยัด คุ้มเงิน",
+            "A small fridge is more economical. ตู้เย็นเล็กประหยัดกว่า"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "1) Everyone came ______ Pim. (ทุกคนมา ยกเว้นพิม)\n2) I ______ your plan. (ฉันตกลงรับแผนของคุณ)\n(accept / except)",
+          "notes": [
+            "ex ใน except เหมือนใน exit (ทางออก) คืออยู่ข้างนอก ไม่นับรวม",
+            "ข้อ 1 พิมไม่ได้มา ไม่นับรวม ใช้ except",
+            "ข้อ 2 ฉันรับแผน เป็นการกระทำ ใช้ accept"
+          ],
+          "answer": "ข้อ 1 except ข้อ 2 accept"
+        },
+        {
+          "show": "1) This is my ______ phone. (นี่โทรศัพท์ส่วนตัวของฉัน)\n2) Ask the ______ office about your holidays. (ถามฝ่ายบุคคลเรื่องวันหยุดของคุณ)\n(personal / personnel)",
+          "notes": [
+            "personnel มี n สองตัว นึกว่าคนหลายคน คือพนักงานทั้งหมด",
+            "ข้อ 1 โทรศัพท์ของฉันคนเดียว ใช้ personal",
+            "ข้อ 2 ฝ่ายที่ดูแลพนักงานทุกคน ใช้ personnel"
+          ],
+          "answer": "ข้อ 1 personal ข้อ 2 personnel"
+        },
+        {
+          "show": "1) My old car is ______. (รถเก่าของฉันประหยัด)\n2) The country has ______ problems. (ประเทศมีปัญหาทางเศรษฐกิจ)\n(economic / economical)",
+          "notes": [
+            "ข้อ 1 พูดถึงรถที่กินน้ำมันน้อย ช่วยประหยัดเงิน ใช้ economical",
+            "economical ใช้กับการใช้ของไม่ให้เปลืองได้ด้วย เช่น She is economical with electricity. (เธอใช้ไฟอย่างประหยัด)",
+            "ข้อ 2 พูดถึงเงินและงานของทั้งประเทศ ใช้ economic",
+            "ช่วยจำ: economical ยาวกว่า ใช้แล้วเงินก็อยู่กับเรานานกว่า"
+          ],
+          "answer": "ข้อ 1 economical ข้อ 2 economic"
+        }
+      ],
+      "list": [
+        "10 คู่ในบทนี้เป็นชุดแรกเท่านั้น ข้อสอบจริงอาจใช้คู่อื่น แต่แยกด้วยคำถามเดียวกันได้"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "อ่านคำแปลไทยในวงเล็บ แล้วเลือกคำที่ตรง",
+        "groups": [
+          "accept",
+          "except",
+          "personal",
+          "personnel"
+        ],
+        "items": [
+          {
+            "text": "The shop does not ______ cards. (ไม่รับบัตร)",
+            "group": 0,
+            "why": "รับหรือไม่รับเป็นการกระทำ จึงเป็น accept"
+          },
+          {
+            "text": "I like all fruit ______ durian. (ทุกอย่างยกเว้นทุเรียน)",
+            "group": 1,
+            "why": "ทุเรียนไม่นับรวม ex แปลว่าอยู่ข้างนอก จึงเป็น except"
+          },
+          {
+            "text": "Do not leave ______ things in the meeting room. (ของส่วนตัว)",
+            "group": 2,
+            "why": "ของของแต่ละคน มี n ตัวเดียว จึงเป็น personal"
+          },
+          {
+            "text": "Only hospital ______ may use this lift. (พนักงานโรงพยาบาล)",
+            "group": 3,
+            "why": "หมายถึงคนทำงานหลายคน มี n สองตัว จึงเป็น personnel"
+          },
+          {
+            "text": "She was happy to ______ the prize. (รับรางวัล)",
+            "group": 0,
+            "why": "รับรางวัลไว้ เป็นการกระทำ จึงเป็น accept"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "Bus fares have not changed, but train fares have ______ by two baht.\n1) raised   2) risen   3) lent   4) loose",
+      "steps": [
+        "fare คือค่าโดยสาร ครึ่งแรกบอกว่าค่ารถเมล์ไม่เปลี่ยน but (แต่) บอกว่าค่ารถไฟเปลี่ยน by two baht คือเปลี่ยนไปสองบาท",
+        "เขียนคำแปลข้างตัวเลือก raised = ทำให้ขึ้น, risen = ขึ้นเอง, lent = ให้ยืม, loose = หลวม",
+        "ตัด lent กับ loose ได้ก่อน เพราะไม่เกี่ยวกับราคาเปลี่ยน",
+        "เหลือ raised กับ risen ถามว่าหลังช่องว่างมีของที่ถูกทำให้ขึ้นไหม หลังช่องว่างคือ by two baht เป็นจำนวนที่ขึ้น ไม่ใช่ของ",
+        "ไม่มีของตามหลัง จึงใช้ risen (หลัง have ใช้ risen ไม่ใช้ rose)"
+      ],
+      "answer": "ข้อ 2 risen ค่ารถไฟขึ้นสองบาท"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "My doctor gave me some simple ______ about food.\n(หมอให้ _____ ง่าย ๆ เรื่องอาหารกับฉัน)",
+      "given": [
+        "ตัวเลือกที่สับสนคือ advice กับ advise",
+        "เขียนคำแปล advice = คำแนะนำ (ชื่อเรียก), advise = แนะนำ (การกระทำ)",
+        "หน้าช่องว่างมี some simple แปลว่าง่าย ๆ บางอย่าง หลังจากนี้ต้องเป็นชื่อเรียก"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เติมคำไหน",
+        "options": [
+          {
+            "text": "advise",
+            "why": "ความหมายใช่แล้ว แต่ตัวนี้เป็นการกระทำ ใช้แบบ The doctor will advise me. ได้"
+          },
+          {
+            "text": "advice",
+            "why": "gave me some simple advice คือให้คำแนะนำง่าย ๆ ตัว c เป็นชื่อเรียก"
+          },
+          {
+            "text": "advised",
+            "why": "advised คือแนะนำไปแล้ว ยังเป็นการกระทำ และประโยคนี้มี gave เป็นการกระทำอยู่แล้ว"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "ให้ขั้นแรกไว้ คุณทำต่อจนจบ",
+      "question": "The screw on this chair is ______, so it is not safe to sit on.",
+      "given": [
+        "เขียนคำแปลไว้ก่อน lose = ทำหาย, loose = หลวม, quite = ค่อนข้าง, except = ยกเว้น (screw คือสกรู)"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ใส่ทีละคำ แล้วเลือกคำที่อ่านรู้เรื่อง",
+        "options": [
+          {
+            "text": "lose",
+            "why": "lose คือทำหาย เป็นการกระทำ สกรูยังอยู่บนเก้าอี้ ไม่ได้หายไป"
+          },
+          {
+            "text": "quite",
+            "why": "quite คือค่อนข้าง ต้องมีคำตามหลังว่าค่อนข้างอะไร แต่หลังช่องว่างไม่มี"
+          },
+          {
+            "text": "loose",
+            "why": "สกรูหลวม เก้าอี้จึงนั่งไม่ปลอดภัย ครึ่งหลังยืนยัน"
+          },
+          {
+            "text": "except",
+            "why": "except คือยกเว้น ต้องบอกว่ายกเว้นอะไรจากทั้งหมด ประโยคนี้ไม่ได้พูดถึงของหลายอย่าง"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Please ______ me to bring the keys tomorrow. I always forget.",
+        "options": [
+          {
+            "text": "remember",
+            "why": "แปลไทยว่าจำเหมือนกัน แต่ remember คือคนนั้นจำเอง ประโยคนี้ขอให้อีกคนช่วยเตือนฉัน"
+          },
+          {
+            "text": "borrow",
+            "why": "borrow คือยืมมา ประโยคพูดเรื่องลืมเอากุญแจ ไม่ได้ขอยืม"
+          },
+          {
+            "text": "raise",
+            "why": "raise คือยกขึ้น ไม่มีใครต้องยกฉันขึ้น"
+          },
+          {
+            "text": "remind",
+            "why": "ฉันลืมบ่อย (always forget) จึงขอให้คุณเตือน และมี me ตามหลัง ตรงกับ remind"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The whole town is in ______ trouble: the factory has closed, and many people have no work.",
+        "options": [
+          {
+            "text": "economical",
+            "why": "economical คือประหยัด แต่เมืองนี้กำลังเดือดร้อนเพราะคนตกงาน ไม่ใช่เรื่องประหยัด"
+          },
+          {
+            "text": "economic",
+            "why": "โรงงานปิด คนไม่มีงาน เป็นปัญหาเศรษฐกิจของทั้งเมือง ตรงกับ economic"
+          },
+          {
+            "text": "loose",
+            "why": "loose คือหลวม ใช้กับเสื้อผ้าหรือของที่ไม่แน่น"
+          },
+          {
+            "text": "quite",
+            "why": "quite trouble ไม่ได้ quite ต้องตามด้วยคำบอกลักษณะ เช่น quite big"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "A long drive may ______ how well you work, but the ______ is usually gone after a good sleep.",
+        "options": [
+          {
+            "text": "effect / affect",
+            "why": "สลับกัน หลัง may ต้องเป็นการกระทำ (affect) และหลัง the ต้องเป็นชื่อเรียก (effect)"
+          },
+          {
+            "text": "affect / affect",
+            "why": "ช่องแรกถูกแล้ว แต่ช่องหลังมี the นำหน้า ต้องเป็นผล ซึ่งเป็นชื่อเรียก"
+          },
+          {
+            "text": "affect / effect",
+            "why": "ขับรถไกลอาจกระทบการทำงาน (affect) แต่ผลนั้น (the effect) มักหายไปหลังนอนพอ"
+          },
+          {
+            "text": "accept / effect",
+            "why": "ช่องหลังถูก แต่ accept คือยอมรับ การขับรถยอมรับอะไรไม่ได้"
+          }
+        ],
+        "answer": 2
+      }
+    }
+  ],
+  "again": {
+    "heading": "ดูอีกตัวอย่าง คราวนี้ใส่ทีละคำให้ดูทุกตัว",
+    "question": "The last train has gone, so the station is very ______ now.\n1) quite   2) quiet   3) except   4) personal",
+    "steps": [
+      "เขียนคำแปลก่อน quite = ค่อนข้าง, quiet = เงียบ, except = ยกเว้น, personal = ส่วนตัว",
+      "ใส่ quite: ตอนนี้สถานีค่อนข้างมาก แล้วค่อนข้างอะไร ประโยคค้าง",
+      "ใส่ quiet: ตอนนี้สถานีเงียบมาก รู้เรื่อง และรถไฟเที่ยวสุดท้ายออกไปแล้วก็เข้ากัน",
+      "ใส่ except: ตอนนี้สถานียกเว้นมาก ไม่รู้เรื่อง",
+      "ใส่ personal: สถานีส่วนตัวมาก ทั้งที่สถานีเป็นที่ของทุกคน"
+    ],
+    "answer": "ข้อ 2 quiet"
+  },
+  "gate": {
+    "items": [
+      {
+        "id": "vcf-001",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "My phone is not working. Can I ______ yours to call my mother?",
+        "choices": [
+          "lend",
+          "borrow",
+          "remind",
+          "raise"
+        ],
+        "answer": 1,
+        "steps": [
+          "เขียนคำแปล borrow = ยืมมา, lend = ให้ยืม",
+          "คนทำคือ I และโทรศัพท์ของฉันเสีย ฉันจึงเป็นฝ่ายยืมมา"
+        ],
+        "trap": "ภาษาไทยใช้ ยืม ทั้งสองคำ จึงเลือก lend โดยไม่ดูว่าใครเป็นคนให้",
+        "why": [
+          "lend คือให้คนอื่นยืม แต่ประโยคนี้ I เป็นฝ่ายขอใช้",
+          "โทรศัพท์ฉันเสีย จึงขอยืมของคุณมาใช้ I เป็นคนยืม ใช้ borrow",
+          "remind คือเตือนไม่ให้ลืม yours ในประโยคนี้คือโทรศัพท์ของคุณ เตือนโทรศัพท์ไม่ได้",
+          "raise คือยกขึ้น ยกโทรศัพท์อย่างเดียวยังโทรหาแม่ไม่ได้"
+        ]
+      },
+      {
+        "id": "vcf-002",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Please be ______. The baby is sleeping.",
+        "choices": [
+          "quite",
+          "loose",
+          "personal",
+          "quiet"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคหลังบอกเหตุผล เด็กกำลังหลับ",
+          "ช่องนี้จึงแปลว่าเงียบ",
+          "quiet = เงียบ ส่วน quite = ค่อนข้าง"
+        ],
+        "trap": "quiet กับ quite ใช้ตัวอักษรชุดเดียวกัน แค่สลับที่ e กับ t",
+        "why": [
+          "quite คือค่อนข้าง ต้องมีคำตามหลัง แต่ช่องว่างนี้จบประโยคแล้ว",
+          "loose คือหลวม ไม่มีใครขอให้คนอื่นหลวม",
+          "personal คือส่วนตัว ไม่เกี่ยวกับเด็กที่นอนอยู่",
+          "เด็กกำลังหลับ จึงขอให้เงียบ quiet คือเงียบ"
+        ]
+      },
+      {
+        "id": "vcf-003",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "I often ______ my keys, so I keep another set at my office.",
+        "choices": [
+          "lose",
+          "loose",
+          "rise",
+          "quite"
+        ],
+        "answer": 0,
+        "steps": [
+          "another set คืออีกชุดหนึ่ง มีสำรองเพราะชุดแรกหายบ่อย",
+          "ช่องนี้จึงแปลว่าทำหาย และเป็นการกระทำของ I",
+          "lose มี o ตัวเดียว คือทำหาย ส่วน loose มีสองตัว คือหลวม"
+        ],
+        "trap": "จำสลับว่า o สองตัวคือทำหาย",
+        "why": [
+          "ทำกุญแจหายบ่อย จึงต้องมีสำรองไว้อีกชุด lose คือทำหาย",
+          "loose คือหลวม บอกลักษณะของ ไม่ใช่การกระทำที่ฉันทำกับกุญแจ",
+          "rise คือขึ้นเอง ไม่มีของตามหลัง แต่ประโยคนี้มี my keys",
+          "หลัง often (บ่อย ๆ) ต้องเป็นการกระทำ quite ที่แปลว่าค่อนข้างไม่ใช่การกระทำ"
+        ]
+      },
+      {
+        "id": "vcf-004",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Thank you for your ______. I followed it, and my garden looks much better now.",
+        "choices": [
+          "effect",
+          "advise",
+          "advice",
+          "personnel"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลัง your (ของคุณ) ต้องเป็นชื่อเรียก",
+          "I followed it แปลว่าฉันทำตามนั้น สิ่งนั้นคือคำแนะนำ",
+          "คำแนะนำที่เป็นชื่อเรียกลงท้าย ce คือ advice"
+        ],
+        "trap": "จำว่าแปลว่าแนะนำแล้วเลือกเลย ไม่ได้ดู your ที่อยู่หน้าช่องว่าง",
+        "why": [
+          "effect คือผล คนให้เป็นคำแนะนำ ไม่ได้ให้ผล แล้วผลก็ทำตามไม่ได้",
+          "ความหมายถูก แต่หลัง your ต้องเป็นชื่อเรียก advise เป็นการกระทำ",
+          "I followed it คือฉันทำตาม สิ่งที่ทำตามได้คือคำแนะนำ และหลัง your ต้องเป็นชื่อเรียก",
+          "personnel คือพนักงานทั้งหมด ขอบคุณที่ส่งพนักงานมาไม่เข้ากับ followed it"
+        ]
+      },
+      {
+        "id": "vcf-005",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "This ticket machine does not ______ old coins. Please use new ones.",
+        "choices": [
+          "accept",
+          "except",
+          "remind",
+          "advise"
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคหลังให้ใช้เหรียญใหม่ แปลว่าเหรียญเก่าใช้ไม่ได้",
+          "หลัง does not ต้องเป็นการกระทำ ช่องนี้แปลว่ารับ",
+          "accept = รับ ส่วน except = ยกเว้น"
+        ],
+        "trap": "เหรียญเก่าฟังดูเหมือนถูกยกเว้น จึงเผลอเลือก except",
+        "why": [
+          "เครื่องไม่รับเหรียญเก่า จึงบอกให้ใช้เหรียญใหม่ accept คือรับ",
+          "except คือยกเว้น ความหมายดูใกล้ แต่หลัง does not ต้องเป็นการกระทำ",
+          "remind คือเตือนความจำ เครื่องไม่ต้องเตือนเหรียญ",
+          "advise คือแนะนำ ใช้กับคน ไม่ใช้กับเหรียญ"
+        ]
+      },
+      {
+        "id": "vcf-006",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "The price of eggs may ______ again next month.",
+        "choices": [
+          "raise",
+          "remember",
+          "borrow",
+          "rise"
+        ],
+        "answer": 3,
+        "steps": [
+          "คนทำในประโยคนี้คือ the price (ราคา)",
+          "ดูหลังช่องว่าง มีแค่ again next month ไม่มีของที่ถูกทำให้ขึ้น",
+          "ขึ้นเองใช้ rise"
+        ],
+        "trap": "ภาษาไทยใช้ ขึ้น ทั้ง rise และ raise จึงไม่ทันดูว่ามีของตามหลังไหม",
+        "why": [
+          "raise ต้องมีของตามหลัง เช่น raise the price แต่หลังช่องว่างมีแค่ again (อีกครั้ง)",
+          "ราคาไข่จำอะไรไม่ได้ remember คือจำได้",
+          "borrow คือยืมมา ราคายืมของใครไม่ได้",
+          "ราคาขึ้นเอง และไม่มีของตามหลัง ตรงกับ rise"
+        ]
+      },
+      {
+        "id": "vcf-007",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "I know that woman's face, but I cannot ______ her name.",
+        "choices": [
+          "remind",
+          "lend",
+          "remember",
+          "affect"
+        ],
+        "answer": 2,
+        "steps": [
+          "I know that woman's face แปลว่าฉันจำหน้าผู้หญิงคนนั้นได้ but (แต่) บอกว่าชื่อกลับจำไม่ได้",
+          "ช่องนี้แปลว่าจำได้ นึกออก และคนทำคือ I ไม่มีใครมาช่วยเตือน",
+          "จำเองใช้ remember ส่วนเตือนคนอื่นใช้ remind"
+        ],
+        "trap": "remember กับ remind ขึ้นต้นเหมือนกันและเกี่ยวกับความจำทั้งคู่",
+        "why": [
+          "remind คือเตือนให้คนอื่นไม่ลืม ต้องมีคนที่ถูกเตือนตามหลัง แต่หลังช่องว่างเป็น her name (ชื่อของเธอ)",
+          "lend คือให้คนอื่นยืม ชื่อคนเอาไปให้ใครยืมไม่ได้",
+          "จำหน้าได้ แต่นึกชื่อไม่ออก คนที่จำคือฉันเอง จึงใช้ remember",
+          "affect คือส่งผลต่อ ประโยคนี้พูดเรื่องนึกชื่อไม่ออก ไม่ได้ทำให้ชื่อเปลี่ยนไป"
+        ]
+      },
+      {
+        "id": "vcf-008",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "The written test was ______ difficult, so only a few people finished it.",
+        "choices": [
+          "quiet",
+          "quite",
+          "except",
+          "loose"
+        ],
+        "answer": 1,
+        "steps": [
+          "หลังช่องว่างคือ difficult แปลว่ายาก",
+          "ช่องนี้บอกว่ายากแค่ไหน คือค่อนข้าง",
+          "quite = ค่อนข้าง"
+        ],
+        "trap": "นึกถึงห้องสอบที่ต้องเงียบ แล้วเลือก quiet",
+        "why": [
+          "ห้องสอบเงียบได้ แต่ประโยคนี้พูดว่าข้อสอบยากแค่ไหน quiet difficult ไม่มีความหมาย",
+          "หลังช่องว่างคือ difficult (ยาก) quite difficult คือค่อนข้างยาก",
+          "except คือยกเว้น ต้องตามด้วยสิ่งที่ไม่นับรวม",
+          "loose คือหลวม ใช้กับข้อสอบไม่ได้"
+        ]
+      },
+      {
+        "id": "vcf-009",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Be careful with that step. One of the stones is ______ and moves when you stand on it.",
+        "choices": [
+          "lose",
+          "quite",
+          "loose",
+          "except"
+        ],
+        "answer": 2,
+        "steps": [
+          "moves when you stand on it แปลว่าขยับเวลาเหยียบ",
+          "ของที่ขยับได้คือไม่แน่น ช่องนี้บอกลักษณะของหิน",
+          "loose (o สองตัว) = หลวม"
+        ],
+        "trap": "lose กับ loose ต่างกันแค่ o ตัวเดียว",
+        "why": [
+          "lose คือทำหาย แต่ก้อนหินยังอยู่ที่บันได แค่ขยับได้",
+          "quite ต้องมีคำบอกลักษณะตามหลัง แต่หลังช่องว่างเป็น and",
+          "หินขยับเวลาเหยียบ แปลว่าไม่แน่น loose คือหลวม ไม่แน่น",
+          "except คือยกเว้น ใช้บอกว่าหินเป็นอย่างไรไม่ได้"
+        ]
+      },
+      {
+        "id": "vcf-010",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "During a fire drill, all ______ must leave the building and wait in the car park.",
+        "choices": [
+          "personnel",
+          "personal",
+          "economic",
+          "advice"
+        ],
+        "answer": 0,
+        "steps": [
+          "คนที่ต้องออกจากตึกและไปรอที่ลานจอดรถ ต้องเป็นคน",
+          "ช่องนี้แปลว่าพนักงาน",
+          "personnel มี n สองตัว = พนักงานทั้งหมด"
+        ],
+        "trap": "อ่านเร็ว ๆ แล้วเห็น personal กับ personnel เป็นคำเดียวกัน",
+        "why": [
+          "all คือทุกคน ที่ต้องออกจากตึกคือพนักงานทั้งหมด personnel ตรง",
+          "personal คือส่วนตัว เป็นคำบอกลักษณะ ต้องมีชื่อเรียกตามหลัง เช่น personal things",
+          "economic คือทางเศรษฐกิจ ไม่ใช่คน จึงเดินออกจากตึกไม่ได้",
+          "advice คือคำแนะนำ เป็นชื่อเรียกจริง แต่ไม่ใช่คน"
+        ]
+      },
+      {
+        "id": "vcf-011",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Too much screen time before bed can have a bad ______ on children.",
+        "choices": [
+          "affect",
+          "advice",
+          "accept",
+          "effect"
+        ],
+        "answer": 3,
+        "steps": [
+          "หน้าช่องว่างคือ a bad (ที่ไม่ดีอย่างหนึ่ง) ต้องเป็นชื่อเรียก",
+          "ช่องนี้แปลว่าผล",
+          "ผล = effect ส่วน affect = ส่งผล"
+        ],
+        "trap": "affect กับ effect ออกเสียงคล้ายกัน จึงเลือกจากเสียง ไม่ได้ดูคำหน้าช่องว่าง",
+        "why": [
+          "affect ความหมายใกล้ แต่เป็นการกระทำ หลัง a bad ต้องเป็นชื่อเรียก",
+          "advice คือคำแนะนำ การดูจอไม่ได้ให้คำแนะนำใคร และ advice ใช้กับ a ไม่ได้",
+          "accept คือรับ เป็นการกระทำ อยู่หลัง a bad ไม่ได้",
+          "a bad effect on children คือผลเสียต่อเด็ก"
+        ]
+      },
+      {
+        "id": "vcf-012",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "How will the new bus route ______ people who live near the market?",
+        "choices": [
+          "effect",
+          "affect",
+          "except",
+          "rise"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคถามมี will อยู่ข้างหน้า หลังคนทำ (the new bus route) ต้องเป็นการกระทำ",
+          "มี people ตามหลัง คือคนที่ได้รับผล",
+          "affect = ส่งผลต่อ"
+        ],
+        "trap": "will อยู่ไกลจากช่องว่าง จึงไม่ทันเห็นว่าต้องเป็นการกระทำ",
+        "why": [
+          "effect คือผล เป็นชื่อเรียก แต่ช่องนี้ต้องเป็นการกระทำของ bus route (เส้นทางรถเมล์)",
+          "เส้นทางรถใหม่จะส่งผลต่อคนแถวตลาดอย่างไร affect คือส่งผลต่อ",
+          "except คือยกเว้น ถ้าใส่แล้ว ประโยคนี้จะไม่มีการกระทำเลย",
+          "rise คือขึ้นเอง ไม่มีของหรือคนตามหลัง แต่ประโยคนี้มี people"
+        ]
+      },
+      {
+        "id": "vcf-013",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "The clinic is open every day ______ Wednesday, when the staff have their day off.",
+        "choices": [
+          "except",
+          "accept",
+          "quite",
+          "effect"
+        ],
+        "answer": 0,
+        "steps": [
+          "day off คือวันหยุด พนักงานหยุดวันพุธ",
+          "คลินิกเปิดทุกวัน แต่วันพุธไม่นับ",
+          "ไม่นับรวม = except"
+        ],
+        "trap": "ออกเสียงในใจแล้ว accept กับ except ฟังเหมือนกัน",
+        "why": [
+          "วันพุธพนักงานหยุด วันพุธจึงไม่นับรวม except คือยกเว้น",
+          "accept คือรับ เป็นการกระทำ แต่ประโยคนี้บอกว่าวันไหนไม่นับ",
+          "quite คือค่อนข้าง ใช้หน้าวันในสัปดาห์แบบนี้ไม่ได้",
+          "effect คือผล วางหน้า Wednesday แล้วไม่มีความหมาย"
+        ]
+      },
+      {
+        "id": "vcf-014",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Please do not open that letter. It is from my sister, and it is ______.",
+        "choices": [
+          "personnel",
+          "economic",
+          "personal",
+          "quite"
+        ],
+        "answer": 2,
+        "steps": [
+          "เหตุที่ไม่ให้เปิดคือเป็นจดหมายจากน้องสาว",
+          "ช่องนี้แปลว่าส่วนตัว",
+          "personal (n ตัวเดียว) = ส่วนตัว ส่วน personnel = พนักงาน"
+        ],
+        "trap": "เห็นตัวเลือกยาวกว่าแล้วนึกว่าเป็นคำทางการที่ถูก",
+        "why": [
+          "personnel คือพนักงาน จดหมายจากน้องสาวไม่ใช่พนักงาน",
+          "economic คือทางเศรษฐกิจ ใช้กับเรื่องเงินของประเทศหรือธุรกิจ",
+          "จดหมายจากน้องสาวเป็นเรื่องส่วนตัว จึงขอไม่ให้เปิด",
+          "quite ต้องมีคำตามหลังว่าค่อนข้างอะไร แต่ประโยคจบแล้ว"
+        ]
+      },
+      {
+        "id": "vcf-015",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Please be more ______ with water. Turn off the tap while you brush your teeth.",
+        "choices": [
+          "economic",
+          "except",
+          "personal",
+          "economical"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคหลังบอกให้ปิดก๊อกตอนแปรงฟัน (brush your teeth) น้ำจะได้ไม่ไหลทิ้ง",
+          "ช่องนี้จึงแปลว่าประหยัด",
+          "economical = ประหยัด ส่วน economic = ทางเศรษฐกิจ"
+        ],
+        "trap": "economic กับ economical ต่างกันแค่ al ท้ายคำ จึงเลือกคำที่คุ้นตากว่า",
+        "why": [
+          "economic คือทางเศรษฐกิจ ใช้กับเรื่องเงินและงานของประเทศ เมือง หรือธุรกิจ ไม่ใช้กับคนที่ใช้น้ำ",
+          "except คือยกเว้น ต้องตามด้วยสิ่งที่ไม่นับรวม อยู่หลัง be more ไม่ได้",
+          "personal คือส่วนตัว การปิดก๊อกไม่เกี่ยวกับเรื่องส่วนตัว",
+          "ให้ปิดก๊อก (tap) ตอนแปรงฟัน คือไม่ให้เปลืองน้ำ economical with water คือใช้น้ำอย่างประหยัด"
+        ]
+      },
+      {
+        "id": "vcf-016",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "The report describes the ______ problems of the region, such as low pay and too few jobs.",
+        "choices": [
+          "economical",
+          "economic",
+          "loose",
+          "quiet"
+        ],
+        "answer": 1,
+        "steps": [
+          "such as แปลว่าเช่น ตัวอย่างคือค่าแรงต่ำกับงานน้อย",
+          "ทั้งสองอย่างเป็นเรื่องเศรษฐกิจของภูมิภาค (region)",
+          "economic = ทางเศรษฐกิจ"
+        ],
+        "trap": "จำได้ว่าเกี่ยวกับเงิน แต่ไม่ได้แยกว่าเงินของบ้านเมืองหรือความประหยัด",
+        "why": [
+          "economical คือประหยัด ปัญหาประหยัดไม่มีความหมาย",
+          "ค่าแรงต่ำและงานน้อยเป็นเรื่องเศรษฐกิจของทั้งภูมิภาค ใช้ economic",
+          "loose คือหลวม ใช้กับของ ไม่ใช้กับปัญหาค่าแรง",
+          "ปัญหาที่เงียบอาจฟังเหมือนคำไทย แต่ตัวอย่างหลัง such as เป็นเรื่องเงินกับงาน"
+        ]
+      },
+      {
+        "id": "vcf-017",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Two years ago my aunt ______ me to save a little every month. Her ______ has helped me a lot.",
+        "choices": [
+          "advised / advise",
+          "advice / advised",
+          "advised / advice",
+          "reminded / advise"
+        ],
+        "answer": 2,
+        "steps": [
+          "ช่องแรกหลัง my aunt เป็นสิ่งที่ป้าทำเมื่อสองปีก่อน ต้องเป็นการกระทำในอดีต คือ advised",
+          "ช่องหลังมี Her นำหน้า ต้องเป็นชื่อเรียก คือ advice",
+          "ตรวจทั้งสองช่องก่อนตอบ ตัวเลือกที่ถูกช่องเดียวมีถึงสองข้อ"
+        ],
+        "trap": "ตรวจแค่ช่องแรกแล้วเลือกเลย",
+        "why": [
+          "ช่องแรกถูก แต่หลัง Her ต้องเป็นชื่อเรียก คือ advice",
+          "สลับกัน ช่องแรกเป็นสิ่งที่ป้าทำ ช่องหลังเป็นสิ่งที่ป้าให้",
+          "ป้าแนะนำ (advised) แล้วคำแนะนำของป้า (Her advice) ก็ช่วยได้มาก",
+          "ช่องแรกพอเข้าได้ แต่ช่องหลังเป็น advise ซึ่งเป็นการกระทำ อยู่หลัง Her ไม่ได้"
+        ]
+      },
+      {
+        "id": "vcf-018",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "The shop has ______ its prices because the cost of flour has ______.",
+        "choices": [
+          "raised / risen",
+          "risen / raised",
+          "raised / raised",
+          "risen / risen"
+        ],
+        "answer": 0,
+        "steps": [
+          "ดูหลังช่องแรก มี its prices คือราคาที่ร้านทำให้ขึ้น ใช้ raised",
+          "ดูหลังช่องที่สอง จบประโยคเลย ต้นทุนแป้ง (flour) ขึ้นเอง ใช้ risen",
+          "หลัง has ใช้ raised และ risen"
+        ],
+        "trap": "ไทยพูดว่าขึ้นทั้งสองช่อง จึงใช้คำเดียวกัน",
+        "why": [
+          "ร้านเป็นคนขึ้นราคา มี its prices ตามหลัง ส่วนต้นทุนแป้งขึ้นเอง ไม่มีอะไรตามหลัง",
+          "สลับกัน ช่องแรกมี its prices ตามหลัง ส่วนช่องหลังไม่มี",
+          "ช่องแรกถูก แต่ช่องหลังไม่มีของตามหลัง ต้นทุนขึ้นเอง ใช้ raised ไม่ได้",
+          "ช่องหลังถูก แต่ช่องแรกมี its prices เป็นของที่ร้านทำให้ขึ้น"
+        ]
+      },
+      {
+        "id": "vcf-019",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "I do not ______ what time the bus leaves. Could you ______ me the day before the trip?",
+        "choices": [
+          "remind / remember",
+          "remember / remember",
+          "remind / remind",
+          "remember / remind"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องแรก ฉันจำเวลาไม่ได้เอง ใช้ remember",
+          "ช่องหลังมี me ตามหลัง ขอให้คนอื่นเตือนฉัน ใช้ remind",
+          "ถามว่าจำเอง หรือมีคนช่วยให้จำ"
+        ],
+        "trap": "ทั้งสองช่องเป็นเรื่องจำ จึงคิดว่าใช้คำไหนก็ได้",
+        "why": [
+          "สลับกัน ฉันจำเองใช้ remember ส่วนคนอื่นช่วยเตือนใช้ remind",
+          "ช่องแรกถูก แต่ช่องหลังจะแปลว่า คุณช่วยจำฉันได้ไหม ไม่ใช่การเตือน",
+          "ช่องหลังถูก แต่ช่องแรกไม่มีคนที่ถูกเตือน มีแต่สิ่งที่ฉันจำไม่ได้",
+          "ฉันจำเวลารถออกไม่ได้ จึงขอให้คุณช่วยเตือนก่อนวันเดินทาง"
+        ]
+      },
+      {
+        "id": "vcf-020",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "The new office hours ______ everyone, but the biggest ______ was on staff with young children.",
+        "choices": [
+          "effected / affect",
+          "affected / effect",
+          "accepted / effect",
+          "affected / affect"
+        ],
+        "answer": 1,
+        "steps": [
+          "ช่องแรกเป็นสิ่งที่เวลาทำงานใหม่ทำกับทุกคน คือกระทบ ใช้ affected",
+          "ช่องหลังมี the biggest (ที่ใหญ่ที่สุด) นำหน้า ต้องเป็นชื่อเรียก คือ effect",
+          "แปลทั้งประโยคอีกรอบ กระทบทุกคน แต่ผลหนักสุดอยู่ที่คนมีลูกเล็ก"
+        ],
+        "trap": "ตรวจแค่ช่องเดียว แล้วมีสองข้อที่ช่องนั้นถูก",
+        "why": [
+          "สลับกัน ช่องแรกเป็นการกระทำ ช่องหลังมี the biggest ต้องเป็นชื่อเรียก",
+          "เวลาทำงานใหม่กระทบทุกคน (affected) แต่ผลที่มากที่สุด (effect) ตกกับคนที่มีลูกเล็ก",
+          "ช่องหลังถูก แต่เวลาทำงานยอมรับใครไม่ได้ คนต่างหากที่ยอมรับเวลา",
+          "ช่องแรกถูก แต่หลัง the biggest ต้องเป็นผล ซึ่งเป็นชื่อเรียก"
+        ]
+      }
+    ]
+  }
+}

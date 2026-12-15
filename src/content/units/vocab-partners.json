@@ -1,0 +1,1117 @@
+{
+  "id": "vocab-partners",
+  "order": 405,
+  "title": "คำที่ใช้คู่กันประจำ: make หรือ do, take หรือ reach",
+  "minutes": 14,
+  "goal": "หาคำนามที่เป็นคู่ของช่องว่างเจอ แล้วเลือกคำที่คนใช้ภาษาอังกฤษใช้คู่กันจริงได้",
+  "patterns": [
+    "en-vocabulary.collocation"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "You look tired. Why don't you ______ a short break?",
+        "options": [
+          {
+            "text": "do",
+            "why": "do แปลว่าทำ แต่คนที่ใช้ภาษาอังกฤษไม่พูดว่า do a break"
+          },
+          {
+            "text": "meet",
+            "why": "meet แปลว่าพบ ใช้กับการพักไม่ได้"
+          },
+          {
+            "text": "take",
+            "why": "take a break คือหยุดพักสักครู่ สองคำนี้ใช้คู่กันเป็นประจำ"
+          },
+          {
+            "text": "reach",
+            "why": "reach แปลว่าไปถึง การพักไม่ใช่ที่หมายที่ต้องไปให้ถึง"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "หาคำนามที่เป็นคู่ก่อน อย่าแปลจากไทยทีละคำ",
+      "paragraphs": [
+        "คำบางคำใช้ด้วยกันจนเป็นคู่ประจำ เหมือนภาษาไทยพูดว่า ฝนตก แต่ไม่พูดว่า ฝนหล่น ทั้งที่คนฟังก็เข้าใจ ภาษาอังกฤษเรียกคำคู่แบบนี้ว่า collocation",
+        "คู่ส่วนใหญ่ที่เราจะเรียนคือ คำกริยา (สิ่งที่ทำ) กับคำนาม (ชื่อเรียกคน ของ หรือเรื่อง) เช่น take กับ medicine"
+      ],
+      "list": [
+        "ขั้นที่ 1 ขีดเส้นใต้คำนามที่เกี่ยวกับช่องว่าง",
+        "ขั้นที่ 2 ถามตัวเองว่า คำนามนี้ใช้คู่กับคำไหน",
+        "ขั้นที่ 3 ใส่แล้วอ่านทั้งคู่ติดกันหนึ่งรอบ เช่น take medicine"
+      ],
+      "examples": [
+        {
+          "show": "I ______ this medicine before bed. (eat / take)\nฉันกินยานี้ก่อนนอน",
+          "notes": [
+            "คำนามข้างช่องว่างคือ medicine (ยา)",
+            "ไทยพูดว่ากินยา จึงอยากเลือก eat แต่คู่ของ medicine ในภาษาอังกฤษคือ take"
+          ],
+          "answer": "take medicine (กินยา)"
+        },
+        {
+          "show": "Children should ______ more vegetables. (eat / take)\nเด็กควรกินผักให้มากขึ้น",
+          "notes": [
+            "ไทยใช้คำว่ากินเหมือนกัน แต่คำนามเปลี่ยนเป็น vegetables (ผัก)",
+            "ผักเป็นอาหาร ใช้ eat ได้ตามปกติ คำนามเปลี่ยน คู่ของมันก็เปลี่ยน"
+          ],
+          "answer": "eat vegetables (กินผัก)"
+        },
+        {
+          "show": "I have to ______ a very important phone call. (do / make)\nฉันต้องโทรศัพท์เรื่องสำคัญมาก",
+          "notes": [
+            "หลังช่องว่างมี very important (สำคัญมาก) คั่นอยู่ ให้อ่านข้ามไปจนเจอคำนาม",
+            "คำนามคือ phone call (การโทรศัพท์) คู่ของมันคือ make"
+          ],
+          "answer": "make a phone call (โทรศัพท์)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "make กับ do: ไทยแปลว่าทำทั้งคู่ แต่ใช้คนละที่",
+      "paragraphs": [
+        "ตัวช่วยจำ: make มักใช้เมื่อทำแล้วมีสิ่งใหม่เกิดขึ้น ส่วน do มักใช้กับงานหรือกิจกรรมที่ลงมือทำ",
+        "ตัวช่วยนี้ใช้ไม่ได้ทุกคำ ถ้าจำคู่ในตารางได้ ให้เชื่อตารางก่อน"
+      ],
+      "table": {
+        "head": [
+          "คำคู่",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "make a phone call",
+            "โทรศัพท์",
+            "Can I make a phone call? (ขอโทรศัพท์หน่อยได้ไหม)"
+          ],
+          [
+            "make an appointment",
+            "นัดหมาย",
+            "I made an appointment with the doctor. (ฉันนัดหมอไว้)"
+          ],
+          [
+            "make progress",
+            "ก้าวหน้า คืบหน้า",
+            "She is making progress in maths. (เธอเรียนเลขก้าวหน้าขึ้น)"
+          ],
+          [
+            "make a noise",
+            "ส่งเสียงดัง",
+            "Do not make a noise. (อย่าส่งเสียงดัง)"
+          ],
+          [
+            "make a promise",
+            "ให้สัญญา",
+            "I made a promise to my mother. (ฉันสัญญากับแม่)"
+          ],
+          [
+            "do the housework",
+            "ทำงานบ้าน",
+            "Who does the housework? (ใครทำงานบ้าน)"
+          ],
+          [
+            "do the shopping",
+            "ซื้อของเข้าบ้าน",
+            "My father does the shopping. (พ่อเป็นคนซื้อของเข้าบ้าน)"
+          ],
+          [
+            "do business",
+            "ทำธุรกิจ ค้าขาย",
+            "They do business with Japan. (เขาค้าขายกับญี่ปุ่น)"
+          ],
+          [
+            "do your best",
+            "ทำให้ดีที่สุด",
+            "Just do your best. (ทำให้ดีที่สุดก็พอ)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The birds ______ a lot of noise in the morning. (do / make)\nตอนเช้านกส่งเสียงดังมาก",
+          "notes": [
+            "คำนามคือ noise (เสียงดัง)",
+            "ก่อนนกร้องไม่มีเสียง พอร้องแล้วเกิดเสียงขึ้นมา จึงเป็น make"
+          ],
+          "answer": "make a noise (ส่งเสียงดัง)"
+        },
+        {
+          "show": "We ______ the housework on Sunday. (do / make)\nเราทำงานบ้านวันอาทิตย์",
+          "notes": [
+            "คำนามคือ housework (งานบ้าน)",
+            "งานบ้านเป็นงานที่มีรออยู่แล้ว เราแค่ลงมือทำ จึงเป็น do"
+          ],
+          "answer": "do the housework (ทำงานบ้าน)"
+        },
+        {
+          "show": "He ______ a promise to his son. (did / made)\nเขาสัญญากับลูกชาย",
+          "notes": [
+            "คำนามคือ promise (คำสัญญา) พอพูดออกไปจึงเกิดคำสัญญาขึ้น คู่ของมันคือ make",
+            "เรื่องผ่านไปแล้ว make จึงเปลี่ยนเป็น made ส่วนรูปอดีตของ do คือ did"
+          ],
+          "answer": "made a promise (ให้สัญญา)"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำเหล่านี้คู่กับ make หรือ do",
+        "groups": [
+          "make",
+          "do"
+        ],
+        "items": [
+          {
+            "text": "a phone call",
+            "group": 0,
+            "why": "make a phone call แปลว่าโทรศัพท์"
+          },
+          {
+            "text": "the shopping",
+            "group": 1,
+            "why": "do the shopping แปลว่าซื้อของเข้าบ้าน เป็นกิจกรรมที่ลงมือทำ"
+          },
+          {
+            "text": "progress",
+            "group": 0,
+            "why": "make progress แปลว่าก้าวหน้า คือมีความก้าวหน้าเกิดขึ้น"
+          },
+          {
+            "text": "your best",
+            "group": 1,
+            "why": "do your best แปลว่าทำให้ดีที่สุด ต้องจำเป็นคู่"
+          },
+          {
+            "text": "an appointment",
+            "group": 0,
+            "why": "make an appointment แปลว่านัดหมาย พอนัดแล้วจึงมีนัดเกิดขึ้น"
+          },
+          {
+            "text": "the housework",
+            "group": 1,
+            "why": "do the housework แปลว่าทำงานบ้าน เป็นงานที่มีรออยู่แล้ว"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "take, meet, reach, keep: แปลตรงตัวไม่ได้ ต้องจำทั้งคู่",
+      "paragraphs": [
+        "คำกริยาสี่คำนี้มีความหมายที่เราคุ้นอยู่แล้ว แต่พอไปคู่กับคำนามบางคำ ความหมายจะเปลี่ยน"
+      ],
+      "table": {
+        "head": [
+          "คำคู่",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "take medicine",
+            "กินยา",
+            "Take this medicine after lunch. (กินยานี้หลังอาหารกลางวัน)"
+          ],
+          [
+            "take a break",
+            "หยุดพัก",
+            "We took a break at ten. (เราพักตอนสิบโมง)"
+          ],
+          [
+            "take a photo",
+            "ถ่ายรูป",
+            "May I take a photo? (ขอถ่ายรูปได้ไหม)"
+          ],
+          [
+            "take part in",
+            "เข้าร่วม",
+            "I took part in the race. (ฉันลงแข่งวิ่งด้วย)"
+          ],
+          [
+            "meet a deadline",
+            "เสร็จทันกำหนด",
+            "We met the deadline. (เราทำเสร็จทันกำหนด)"
+          ],
+          [
+            "meet the needs of",
+            "ตอบสนองความต้องการของ",
+            "The bus meets the needs of students. (รถเมล์สายนี้ตรงกับที่นักเรียนต้องการ)"
+          ],
+          [
+            "reach an agreement",
+            "ตกลงกันได้",
+            "They reached an agreement. (พวกเขาตกลงกันได้)"
+          ],
+          [
+            "keep a promise",
+            "ทำตามสัญญา",
+            "He always keeps his promises. (เขาทำตามสัญญาเสมอ)"
+          ]
+        ]
+      },
+      "list": [
+        "รูปอดีต: take เป็น took, meet เป็น met, reach เป็น reached, keep เป็น kept",
+        "คำนามบางคำมีคู่ได้มากกว่าหนึ่งคำ เช่น take a break กับ have a break ความหมายเหมือนกัน ส่วน reach an agreement คือคุยจนตกลงกันได้ แต่ keep an agreement คือทำตามข้อตกลง",
+        "บทนี้มีคำคู่ 20 คู่ เป็นชุดแรก ยังมีคู่อื่นอีกมากที่ข้อสอบใช้ได้"
+      ],
+      "examples": [
+        {
+          "show": "The gym ______ the needs of older people. (meets / reaches)\nโรงยิมนี้มีสิ่งที่ผู้สูงอายุต้องการ",
+          "notes": [
+            "คำนามคือ needs (ความต้องการ)",
+            "meet ที่เคยเรียนแปลว่าพบ แต่พอคู่กับ needs แปลว่าตอบสนองได้ คือให้สิ่งที่เขาต้องการได้"
+          ],
+          "answer": "meets the needs (ตอบสนองความต้องการ)"
+        },
+        {
+          "show": "After two hours, the families ______ an agreement. (met / reached)\nคุยกันสองชั่วโมง ทั้งสองครอบครัวก็ตกลงกันได้",
+          "notes": [
+            "คำนามคือ agreement (ข้อตกลง)",
+            "reach แปลว่าไปถึง คุยกันจนไปถึงข้อตกลง จึงเป็น reach an agreement",
+            "ถ้าใช้ met จะกลายเป็นพบข้อตกลง ซึ่งไม่ใช่คู่กัน"
+          ],
+          "answer": "reached an agreement (ตกลงกันได้)"
+        },
+        {
+          "show": "He ______ a promise to his son, and he ______ it. (made / kept)\nเขาสัญญากับลูก แล้วก็ทำตามสัญญา",
+          "notes": [
+            "promise มีสองคู่ ความหมายไม่เหมือนกัน",
+            "make a promise คือให้สัญญา เกิดก่อน ส่วน keep a promise คือทำตามที่สัญญา เกิดทีหลัง"
+          ],
+          "answer": "ช่องแรก made ช่องที่สอง kept"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำเหล่านี้คู่กับคำกริยาตัวไหน",
+        "groups": [
+          "take",
+          "meet",
+          "reach",
+          "keep"
+        ],
+        "items": [
+          {
+            "text": "a photo with your phone",
+            "group": 0,
+            "why": "take a photo แปลว่าถ่ายรูป"
+          },
+          {
+            "text": "a deadline",
+            "group": 1,
+            "why": "meet a deadline แปลว่าทำเสร็จทันกำหนด"
+          },
+          {
+            "text": "an agreement after long talks",
+            "group": 2,
+            "why": "reach an agreement แปลว่าตกลงกันได้ คือคุยจนไปถึงข้อตกลง"
+          },
+          {
+            "text": "part in a race",
+            "group": 0,
+            "why": "take part in แปลว่าเข้าร่วม"
+          },
+          {
+            "text": "a promise",
+            "group": 3,
+            "why": "keep a promise แปลว่าทำตามสัญญา ส่วนตอนให้สัญญาใช้ make"
+          },
+          {
+            "text": "the needs of children",
+            "group": 1,
+            "why": "meet the needs of แปลว่าตอบสนองความต้องการของ"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "heavy, strong, high: ตัวไหนคู่กับคำนามไหน",
+      "paragraphs": [
+        "คำที่บอกว่าของนั้นเป็นอย่างไร เช่น หนัก เข้ม สูง ก็มีคู่ประจำเหมือนกัน สามคู่นี้ถ้าแปลจากไทยตรง ๆ มักจะผิด"
+      ],
+      "table": {
+        "head": [
+          "คำคู่",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "heavy traffic",
+            "รถติด รถเยอะมาก",
+            "We were late because of heavy traffic. (เรามาสายเพราะรถติด)"
+          ],
+          [
+            "strong coffee",
+            "กาแฟเข้ม",
+            "This is very strong coffee. (กาแฟนี้เข้มมาก)"
+          ],
+          [
+            "a high price",
+            "ราคาสูง ราคาแพง",
+            "He paid a high price for the car. (เขาซื้อรถคันนั้นมาแพง)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The price of this phone is too ______. (high / expensive)\nราคาของโทรศัพท์เครื่องนี้แพงเกินไป",
+          "notes": [
+            "ประโยคพูดถึง price (ราคา) ไม่ได้พูดถึงตัวโทรศัพท์",
+            "ไทยพูดว่าราคาแพง แต่ในภาษาอังกฤษ price คู่กับ high ที่แปลว่าสูง",
+            "บางคนพูดว่า the price is expensive ให้ได้ยินบ้าง แต่พจนานุกรม Longman บอกให้ใช้ high กับ price"
+          ],
+          "answer": "high (สูง)"
+        },
+        {
+          "show": "This phone is too ______. (high / expensive)\nโทรศัพท์เครื่องนี้แพงเกินไป",
+          "notes": [
+            "คราวนี้ประโยคพูดถึงตัวโทรศัพท์",
+            "ของที่แพงใช้ expensive ถ้าใช้ high จะหมายถึงอยู่สูง"
+          ],
+          "answer": "expensive (แพง)"
+        },
+        {
+          "show": "I drink ______ coffee in the morning. (heavy / strong)\nตอนเช้าฉันดื่มกาแฟเข้ม ๆ",
+          "notes": [
+            "คำนามคือ coffee (กาแฟ)",
+            "กาแฟเข้มใช้ strong ที่ปกติแปลว่าแข็งแรง"
+          ],
+          "answer": "strong coffee (กาแฟเข้ม)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำนามอยู่ไกล หรืออยู่ข้างหน้า ต้องย้อนกลับไปหา",
+      "paragraphs": [
+        "ข้อที่ยากขึ้นจะไม่วางคู่ไว้ติดกัน คำนามอาจอยู่หน้าช่องว่าง หรือเหลือแค่คำว่า it หรือ them",
+        "ให้ย้อนไปหาคำนามตัวจริง แล้วจับมาเรียงเป็นคู่ตามปกติ"
+      ],
+      "examples": [
+        {
+          "show": "The photo that she ______ is on the wall. (took / did)\nรูปที่เธอถ่ายติดอยู่บนผนัง",
+          "notes": [
+            "หลังช่องว่างคือ is ไม่มีคำนามให้จับคู่",
+            "ย้อนไปข้างหน้า เจอ The photo (รูป) คู่ของ photo คือ take รูปอดีตคือ took"
+          ],
+          "answer": "took (ถ่าย)"
+        },
+        {
+          "show": "The medicine tastes bad, but you must ______ it. (take / make)\nยารสชาติแย่ แต่คุณต้องกินมัน",
+          "notes": [
+            "หลังช่องว่างคือ it (มัน) ให้ถามว่า มัน คืออะไร",
+            "it คือ medicine (ยา) ลองวางกลับไปได้ take the medicine"
+          ],
+          "answer": "take (กิน)"
+        },
+        {
+          "show": "He promised to help with the housework, but he never ______ it. (did / kept)\nเขาสัญญาว่าจะช่วยงานบ้าน แต่ไม่เคยทำเลย",
+          "notes": [
+            "เห็น promised (สัญญา) แล้วชวนให้เลือก kept",
+            "แต่ it ต้องแทนคำนาม คำนามในประโยคคือ housework (งานบ้าน) ส่วน promised เป็นคำกริยา",
+            "คู่ของ housework คือ do รูปอดีตคือ did"
+          ],
+          "answer": "did (ทำ)"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำเต็มข้อ",
+      "question": "Since her operation, my aunt has ______ slow but steady progress.\n\n(1) done   (2) taken   (3) made   (4) reached",
+      "steps": [
+        "อ่านให้จบ: ตั้งแต่ผ่าตัด ป้าของฉัน ... ดีขึ้นช้า ๆ แต่สม่ำเสมอ",
+        "หาคำนาม ข้าม slow but steady (ช้าแต่สม่ำเสมอ) ไปเจอ progress (ความก้าวหน้า)",
+        "คู่ของ progress คือ make ไทยแปลว่าทำได้ จึงมีข้อ (1) done ไว้หลอก แต่ do ไม่คู่กับ progress",
+        "reach แปลว่าไปถึง ดูเข้าท่า แต่ reach คู่กับ agreement ส่วน take ก็ไม่คู่กับ progress",
+        "หน้าช่องว่างมี has จึงใช้ made อ่านทั้งคู่ได้ made progress"
+      ],
+      "answer": "ข้อ (3) made"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "The manager is very busy, but she always ______ her promises to the staff.",
+      "given": [
+        "อ่านให้จบ: ผู้จัดการยุ่งมาก แต่เธอ ... สัญญาที่ให้พนักงานเสมอ",
+        "คำนามคือ promises (คำสัญญา) ข้าม her ไปก็เจอ",
+        "promise คู่ได้กับ make (ให้สัญญา) และ keep (ทำตามสัญญา) ประโยคนี้ชมว่าถึงจะยุ่งก็ยังทำตามสัญญา"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เติมคำไหน",
+        "options": [
+          {
+            "text": "keeps",
+            "why": "keep a promise คือทำตามที่สัญญาไว้ ตรงกับที่ประโยคชม"
+          },
+          {
+            "text": "does",
+            "why": "do แปลว่าทำ ไทยพูดว่าทำตามสัญญา จึงชวนให้เลือก แต่ promise ไม่คู่กับ do"
+          },
+          {
+            "text": "takes",
+            "why": "take ไม่คู่กับ promise"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้ให้แค่ขั้นแรก",
+      "question": "We need two more people, or we will not ______ the deadline.",
+      "given": [
+        "คำนามคือ deadline แปลว่ากำหนดส่งงาน"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เติมคำไหน",
+        "options": [
+          {
+            "text": "finish",
+            "why": "finish แปลว่าทำให้เสร็จ เราทำงานให้เสร็จได้ แต่ทำกำหนดส่งให้เสร็จไม่ได้"
+          },
+          {
+            "text": "do",
+            "why": "do ใช้กับงานได้ แต่ไม่คู่กับ deadline"
+          },
+          {
+            "text": "take",
+            "why": "take ไม่คู่กับ deadline"
+          },
+          {
+            "text": "meet",
+            "why": "meet the deadline แปลว่าทำเสร็จทันกำหนด"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "My break is at eleven, but yesterday I could not ______ it because the shop was full of customers.",
+        "options": [
+          {
+            "text": "reach",
+            "why": "reach แปลว่าไปถึง ใช้คู่กับ agreement ไม่ใช่ break"
+          },
+          {
+            "text": "take",
+            "why": "it คือ my break (เวลาพัก) ลองวางกลับไปได้ take my break"
+          },
+          {
+            "text": "meet",
+            "why": "meet แปลว่าพบ ในประโยคมี customers (ลูกค้า) แต่ it แทน break ไม่ใช่ลูกค้า"
+          },
+          {
+            "text": "do",
+            "why": "do a break ไม่ใช่คู่กัน ถึงไทยจะแปลว่าทำได้"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The price of vegetables is not ______ this week, so we bought plenty for the restaurant.",
+        "options": [
+          {
+            "text": "expensive",
+            "why": "ผักแพงใช้ expensive ได้ แต่ประโยคนี้พูดถึง price (ราคา) ในภาษาพูดอาจได้ยิน แต่คู่ที่ถูกต้องคือ high"
+          },
+          {
+            "text": "tall",
+            "why": "tall แปลว่าสูง แต่ใช้กับคน ต้นไม้ หรือตึก ไม่ใช้กับราคา"
+          },
+          {
+            "text": "high",
+            "why": "price คู่กับ high รวมกับ not แล้วได้ ราคาไม่สูง เราจึงซื้อมาเยอะ"
+          },
+          {
+            "text": "heavy",
+            "why": "ผักหลายกิโลหนักก็จริง แต่ประโยคพูดถึงราคา ราคาไม่คู่กับ heavy"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "He did not win the race, but everyone could see that he had ______ his best.",
+        "options": [
+          {
+            "text": "made",
+            "why": "made คือ make ไทยแปลว่าทำเหมือนกัน แต่ best ไม่คู่กับ make"
+          },
+          {
+            "text": "taken",
+            "why": "take part in the race คือลงแข่ง แต่คำหลังช่องว่างในประโยคนี้คือ his best"
+          },
+          {
+            "text": "reached",
+            "why": "reached แปลว่าไปถึง เขาไปถึงเส้นชัยได้ แต่ his best ไม่คู่กับ reach"
+          },
+          {
+            "text": "done",
+            "why": "do his best คือทำให้ดีที่สุด หลัง had ใช้รูป done"
+          }
+        ],
+        "answer": 3
+      }
+    }
+  ],
+  "again": {
+    "heading": "จับคู่กลับให้เป็นประโยคสั้น ๆ ก่อน",
+    "question": "The appointment that I ______ for Monday has been moved to Friday.\n\n(1) did   (2) met   (3) reached   (4) made",
+    "steps": [
+      "อ่านให้จบ: นัดที่ฉัน ... ไว้วันจันทร์ ถูกเลื่อนไปวันศุกร์",
+      "หลังช่องว่างคือ for Monday ไม่ใช่คำนามที่เป็นคู่ จึงย้อนไปข้างหน้า เจอ appointment (การนัดหมาย)",
+      "เขียนใหม่เป็นประโยคสั้น ๆ I ______ an appointment. (ฉัน ... นัด) แบบนี้คู่จะอยู่ติดกัน",
+      "พอนัดแล้วจึงมีนัดเกิดขึ้นมา คู่ของมันคือ make รูปอดีตคือ made",
+      "ข้อ (2) met แปลว่าพบ ชวนให้เลือกเพราะนัดแล้วก็ต้องพบกัน แต่เราพบคน ไม่ได้พบนัด"
+    ],
+    "answer": "ข้อ (4) made"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "vpt-001",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "Please wait a moment. I have to ______ a quick phone call.",
+        "choices": [
+          "make",
+          "keep",
+          "meet",
+          "reach"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำนามคือ phone call ข้ามคำว่า quick ไป",
+          "คู่ของมันคือ make"
+        ],
+        "trap": "แปลคำกริยาทีละคำ โดยไม่นึกถึงคู่ของ phone call",
+        "why": [
+          "make a phone call คือโทรศัพท์ เป็นคู่ประจำ",
+          "keep แปลว่าเก็บ คู่กับ promise ไม่ใช่ phone call",
+          "meet แปลว่าพบคน ไม่ใช้กับการโทรศัพท์",
+          "reach แปลว่าไปถึง ใช้กับข้อตกลงได้ แต่ไม่คู่กับ phone call"
+        ]
+      },
+      {
+        "id": "vpt-002",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "On Saturday mornings, the whole family helps to ______ the housework.",
+        "choices": [
+          "make",
+          "take",
+          "do",
+          "meet"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำนามคือ housework (งานบ้าน)",
+          "คู่ของมันคือ do"
+        ],
+        "trap": "สลับ make กับ do เพราะไทยแปลว่าทำเหมือนกัน",
+        "why": [
+          "make ใช้เมื่อมีสิ่งใหม่เกิดขึ้น งานบ้านมีรออยู่แล้ว จึงใช้ do",
+          "take ไม่คู่กับ housework",
+          "do the housework คือทำงานบ้าน",
+          "meet แปลว่าพบ ครอบครัวอยู่พร้อมหน้ากันก็จริง แต่คำนามหลังช่องว่างคืองานบ้าน"
+        ]
+      },
+      {
+        "id": "vpt-003",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "You should ______ this medicine three times a day after meals.",
+        "choices": [
+          "eat",
+          "make",
+          "meet",
+          "take"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำนามคือ medicine (ยา)",
+          "three times a day (วันละสามครั้ง) บอกว่าเป็นเรื่องกินยา",
+          "คู่ของมันคือ take"
+        ],
+        "trap": "แปลจากคำว่ากินยา จึงเลือก eat",
+        "why": [
+          "ไทยพูดว่ากินยา แต่อังกฤษไม่ใช้ eat กับยา",
+          "make medicine คือผลิตยา คนไข้ไม่ได้ผลิตยาเอง",
+          "meet แปลว่าพบ ใช้กับยาไม่ได้",
+          "take medicine คือกินยา"
+        ]
+      },
+      {
+        "id": "vpt-004",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "The exam will be difficult, but I will ______ my best.",
+        "choices": [
+          "make",
+          "do",
+          "take",
+          "meet"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำหลังช่องว่างคือ my best",
+          "คู่ของมันคือ do"
+        ],
+        "trap": "ดูคำว่า exam แทนที่จะดูคำหลังช่องว่าง",
+        "why": [
+          "make ไม่คู่กับ my best ถึงไทยจะแปลว่าทำเหมือนกัน",
+          "do my best คือทำให้ดีที่สุด",
+          "take an exam คือเข้าสอบ แต่คำที่อยู่หลังช่องว่างคือ my best",
+          "meet แปลว่าพบ หรือทำทันกำหนด ไม่คู่กับ my best"
+        ]
+      },
+      {
+        "id": "vpt-005",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "The baby is asleep, so please stop ______ so much noise.",
+        "choices": [
+          "doing",
+          "taking",
+          "keeping",
+          "making"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำนามคือ noise (เสียงดัง)",
+          "ทำแล้วเกิดเสียงขึ้นมา คู่ของมันคือ make"
+        ],
+        "trap": "แปลจากคำว่าทำเสียงดัง จึงเลือก doing",
+        "why": [
+          "do ไม่คู่กับ noise ถึงไทยจะแปลว่าทำเสียงดัง",
+          "take ไม่คู่กับ noise",
+          "keep quiet คืออยู่เงียบ ๆ ใช้กับความเงียบได้ แต่ไม่คู่กับ noise",
+          "make a noise คือส่งเสียงดัง หลัง stop จึงเป็น making"
+        ]
+      },
+      {
+        "id": "vpt-006",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "We left early, but we still arrived late because of the ______ traffic in the city centre.",
+        "choices": [
+          "heavy",
+          "strong",
+          "hard",
+          "big"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำนามคือ traffic (การจราจร)",
+          "คู่ของมันคือ heavy ที่ปกติแปลว่าหนัก"
+        ],
+        "trap": "แปลคำว่ามากเป็น big โดยไม่นึกถึงคู่",
+        "why": [
+          "heavy traffic คือรถเยอะ รถติด",
+          "strong ใช้กับกาแฟเข้มได้ แต่ไม่คู่กับ traffic",
+          "hard แปลว่าแข็งหรือยาก รถติดแล้วเดินทางยากก็จริง แต่ hard ไม่คู่กับ traffic",
+          "big แปลว่าใหญ่ รถติดมากก็ไม่ใช้ big"
+        ]
+      },
+      {
+        "id": "vpt-007",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "You said that you would help me move house. Please ______ your promise.",
+        "choices": [
+          "hold",
+          "keep",
+          "take",
+          "do"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำนามคือ promise (คำสัญญา)",
+          "ประโยคแรกบอกว่าสัญญาไปแล้ว ตอนนี้ขอให้ทำตาม",
+          "ทำตามสัญญาคือ keep a promise"
+        ],
+        "trap": "แปลจากคำว่าทำตามสัญญา จึงเลือก do",
+        "why": [
+          "hold แปลว่าถือ คล้ายกับ keep ที่แปลว่าเก็บ แต่ promise คู่กับ keep",
+          "keep your promise คือทำตามที่สัญญาไว้",
+          "take ไม่คู่กับ promise",
+          "ไทยพูดว่าทำตามสัญญา จึงชวนให้เลือก do แต่ promise ไม่คู่กับ do"
+        ]
+      },
+      {
+        "id": "vpt-008",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "I could not sleep last night because I had two cups of ______ coffee after dinner.",
+        "choices": [
+          "heavy",
+          "high",
+          "strong",
+          "big"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำนามคือ coffee (กาแฟ)",
+          "กาแฟที่ทำให้นอนไม่หลับคือกาแฟเข้ม",
+          "เข้มในภาษาอังกฤษใช้ strong"
+        ],
+        "trap": "รู้ว่าคือกาแฟเข้ม แต่หาคู่ไม่ถูก",
+        "why": [
+          "heavy แปลว่าหนัก คู่กับ traffic ไม่ใช่ coffee",
+          "high คู่กับ price ไม่ใช่ coffee",
+          "strong coffee คือกาแฟเข้ม กินแล้วนอนไม่หลับ",
+          "big แปลว่าใหญ่ ใช้กับแก้วได้ แต่ไม่ได้บอกว่ากาแฟเข้ม"
+        ]
+      },
+      {
+        "id": "vpt-009",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "The children have ______ good progress in reading this term.",
+        "choices": [
+          "done",
+          "made",
+          "taken",
+          "reached"
+        ],
+        "answer": 1,
+        "steps": [
+          "ข้าม good ไปเจอคำนาม progress (ความก้าวหน้า)",
+          "คู่ของมันคือ make",
+          "หลัง have ใช้ made"
+        ],
+        "trap": "เลือก reached เพราะความก้าวหน้าฟังเหมือนการไปถึง",
+        "why": [
+          "done คือ do ไทยแปลว่าทำเหมือนกัน แต่ progress ไม่คู่กับ do",
+          "make progress คือก้าวหน้า หลัง have ใช้ made",
+          "take ไม่คู่กับ progress",
+          "reached แปลว่าไปถึง คู่กับ agreement ไม่ใช่ progress"
+        ]
+      },
+      {
+        "id": "vpt-010",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "After six hours of talks, the workers and the company finally ______ an agreement.",
+        "choices": [
+          "arrived",
+          "met",
+          "did",
+          "reached"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำนามคือ agreement (ข้อตกลง)",
+          "คู่ของมันคือ reach (ไปถึง)",
+          "arrived ใช้ไม่ได้ เพราะไม่มี at อยู่หลังช่องว่าง"
+        ],
+        "trap": "เลือก arrived เพราะแปลว่าถึงเหมือนกัน",
+        "why": [
+          "arrive แปลว่ามาถึง ความหมายใกล้กับ reach แต่ต้องมี at ด้วย คือ arrived at an agreement ในข้อนี้ไม่มี at",
+          "met แปลว่าพบ สองฝ่ายพบกันจริง แต่คำนามหลังช่องว่างคือข้อตกลง",
+          "did คือ do ไม่คู่กับ agreement",
+          "reach an agreement คือตกลงกันได้ คุยหกชั่วโมงจนไปถึงข้อตกลง"
+        ]
+      },
+      {
+        "id": "vpt-011",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "More than two hundred students ______ part in the clean-up day at the beach.",
+        "choices": [
+          "did",
+          "made",
+          "took",
+          "met"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลังช่องว่างคือ part in",
+          "คู่ของมันคือ take รวมกันแปลว่าเข้าร่วม",
+          "เรื่องผ่านไปแล้ว จึงใช้ took"
+        ],
+        "trap": "มองข้ามคำว่า part แล้วเลือกตามคำว่ากิจกรรม",
+        "why": [
+          "ไทยพูดว่าทำกิจกรรม จึงชวนให้เลือก did แต่คำหลังช่องว่างคือ part in",
+          "made คือ make ไม่คู่กับ part in",
+          "take part in คือเข้าร่วม รูปอดีตคือ took",
+          "met แปลว่าพบกัน นักเรียนไปพบกันที่ชายหาดก็จริง แต่ไม่คู่กับ part in"
+        ]
+      },
+      {
+        "id": "vpt-012",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "The new bus route was planned to ______ the needs of older people in the village.",
+        "choices": [
+          "meet",
+          "reach",
+          "do",
+          "keep"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำนามคือ needs (ความต้องการ)",
+          "คู่ของมันคือ meet",
+          "meet ในคู่นี้ไม่ได้แปลว่าพบ"
+        ],
+        "trap": "ตัด meet ทิ้งเพราะจำได้แค่ว่าแปลว่าพบ",
+        "why": [
+          "meet the needs of คือตอบสนองความต้องการของ",
+          "reach แปลว่าไปถึง รถเมล์ไปถึงหมู่บ้านได้ แต่ needs ไม่คู่กับ reach",
+          "do ไม่คู่กับ needs",
+          "keep คู่กับ promise ไม่ใช่ needs"
+        ]
+      },
+      {
+        "id": "vpt-013",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "My tooth hurts. I would like to ______ an appointment with the dentist for Tuesday morning.",
+        "choices": [
+          "do",
+          "meet",
+          "make",
+          "reach"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำนามคือ appointment (การนัดหมาย)",
+          "พอนัดแล้วจึงมีนัดเกิดขึ้น คู่ของมันคือ make"
+        ],
+        "trap": "เห็น dentist แล้วคิดถึงการไปพบ จึงเลือก meet",
+        "why": [
+          "do แปลว่าทำ แต่ appointment ไม่คู่กับ do",
+          "meet แปลว่าพบ เราไปพบหมอฟัน แต่คำนามหลังช่องว่างคือการนัด",
+          "make an appointment คือนัดหมาย",
+          "reach แปลว่าไปถึง ไม่คู่กับ appointment"
+        ]
+      },
+      {
+        "id": "vpt-014",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "Our family has ______ business with this rice farm for twenty years.",
+        "choices": [
+          "made",
+          "done",
+          "taken",
+          "reached"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำนามคือ business (ธุรกิจ การค้า)",
+          "คู่ของมันคือ do",
+          "หลัง has ใช้ done"
+        ],
+        "trap": "คิดว่าธุรกิจเป็นสิ่งที่สร้างขึ้น จึงเลือก made",
+        "why": [
+          "made คือ make ไทยแปลว่าทำเหมือนกัน แต่ business ในความหมายค้าขายคู่กับ do",
+          "do business คือทำธุรกิจ ค้าขาย หลัง has ใช้ done",
+          "take ไม่คู่กับ business ในความหมายค้าขาย",
+          "reached แปลว่าไปถึง คู่กับ agreement ไม่ใช่ business"
+        ]
+      },
+      {
+        "id": "vpt-015",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "Because of the dry weather, the price of fruit is very ______ this month.",
+        "choices": [
+          "tall",
+          "heavy",
+          "big",
+          "high"
+        ],
+        "answer": 3,
+        "steps": [
+          "หาคำนามที่ช่องว่างบอกลักษณะ คือ the price (ราคา) ไม่ใช่ fruit (ผลไม้)",
+          "ฝนแล้ง ผลไม้น้อย ราคาจึงแพงขึ้น",
+          "ราคาแพงในภาษาอังกฤษคือ price คู่กับ high"
+        ],
+        "trap": "รู้ว่าราคาสูง แต่แปลคำว่าสูงเป็น tall",
+        "why": [
+          "tall แปลว่าสูง แต่ใช้กับคน ต้นไม้ หรือตึก ไม่ใช้กับราคา",
+          "heavy คู่กับ traffic ไม่ใช่ price",
+          "big แปลว่าใหญ่ ไม่ใช้บอกว่าราคาสูง",
+          "price (ราคา) คู่กับ high คือราคาสูง"
+        ]
+      },
+      {
+        "id": "vpt-016",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "These are the photos that my uncle ______ when he was a student.",
+        "choices": [
+          "took",
+          "did",
+          "met",
+          "reached"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลังช่องว่างไม่มีคำนามที่เป็นคู่ จึงย้อนไปข้างหน้า",
+          "เจอ photos (รูปถ่าย) คู่ของมันคือ take",
+          "เรื่องผ่านไปแล้ว จึงใช้ took"
+        ],
+        "trap": "หาคู่จากคำหลังช่องว่างอย่างเดียว",
+        "why": [
+          "take a photo คือถ่ายรูป ย้อนไปเจอ photos แล้วจับคู่กับ took",
+          "did คือ do ไม่คู่กับ photo",
+          "met แปลว่าพบ ใช้กับคน ไม่คู่กับรูปถ่าย",
+          "reached แปลว่าไปถึง ไม่คู่กับ photo"
+        ]
+      },
+      {
+        "id": "vpt-017",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "Do not worry about the shopping. I ______ it on my way home last night.",
+        "choices": [
+          "made",
+          "did",
+          "met",
+          "reached"
+        ],
+        "answer": 1,
+        "steps": [
+          "หลังช่องว่างคือ it ถามก่อนว่า it แทนอะไร",
+          "it แทน the shopping (การซื้อของ)",
+          "คู่ของมันคือ do เรื่องผ่านไปแล้วจึงใช้ did"
+        ],
+        "trap": "ไม่ได้หาว่า it แทนอะไร",
+        "why": [
+          "made คือ make ไม่คู่กับ the shopping",
+          "it คือ the shopping วางกลับไปได้ did the shopping แปลว่าซื้อของเข้าบ้านแล้ว",
+          "met แปลว่าพบ ใช้กับคน ไม่ใช้กับการซื้อของ",
+          "reached แปลว่าไปถึง ใช้กับทางกลับบ้านได้ แต่ it แทน the shopping"
+        ]
+      },
+      {
+        "id": "vpt-018",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "The agreement that the two villages ______ last week allows both of them to use the well.",
+        "choices": [
+          "met",
+          "took",
+          "did",
+          "reached"
+        ],
+        "answer": 3,
+        "steps": [
+          "หลังช่องว่างคือ last week จึงย้อนไปหาคำนามข้างหน้า",
+          "ตัวที่ใกล้คือ villages แต่หมู่บ้านเป็นผู้ทำ สิ่งที่ทำคือ agreement ที่อยู่ต้นประโยค",
+          "reach an agreement = ตกลงกันได้"
+        ],
+        "trap": "จับคู่กับ villages ที่อยู่ใกล้ช่องว่าง จึงเลือก met",
+        "why": [
+          "met แปลว่าพบ สองหมู่บ้านมาพบกันได้ แต่คำที่ต้องจับคู่คือ agreement",
+          "took คือ take ไม่คู่กับ agreement",
+          "did คือ do ไม่คู่กับ agreement",
+          "ย้อนไปเจอ agreement จับคู่ได้ reached an agreement คือตกลงกันได้"
+        ]
+      },
+      {
+        "id": "vpt-019",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "The deadline is only two days away, and I do not think that we can ______ it.",
+        "choices": [
+          "catch",
+          "do",
+          "meet",
+          "take"
+        ],
+        "answer": 2,
+        "steps": [
+          "ถามก่อนว่า it แทนอะไร คำตอบคือ the deadline (กำหนดส่ง)",
+          "คู่ของมันคือ meet",
+          "meet ในคู่นี้แปลว่าทำได้ทัน"
+        ],
+        "trap": "แปลคำว่าทันเป็น catch",
+        "why": [
+          "ไทยพูดว่าทัน เหมือนขึ้นรถทัน (catch the bus) แต่ deadline ไม่คู่กับ catch",
+          "do ใช้กับงาน แต่ it ในประโยคนี้แทนกำหนดส่ง ไม่ใช่งาน",
+          "it คือ the deadline วางกลับไปได้ meet the deadline แปลว่าทำเสร็จทันกำหนด",
+          "take ไม่คู่กับ deadline"
+        ]
+      },
+      {
+        "id": "vpt-020",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "My brother made several promises to our mother, but he did not ______ any of them.",
+        "choices": [
+          "keep",
+          "make",
+          "take",
+          "reach"
+        ],
+        "answer": 0,
+        "steps": [
+          "ถามก่อนว่า them แทนอะไร คำตอบคือ promises (คำสัญญา)",
+          "promise คู่ได้กับ make และ keep",
+          "หลัง but คือไม่ได้ทำตาม จึงเป็น keep"
+        ],
+        "trap": "เห็น made promises ในประโยค จึงเลือก make ซ้ำ",
+        "why": [
+          "them คือ promises เขาสัญญาไว้หลายเรื่อง แต่ไม่ได้ทำตามสักเรื่อง",
+          "make a promise คือให้สัญญา ต้นประโยคบอกว่าให้สัญญาไปแล้ว ถ้าเติม make จะขัดกันเอง",
+          "take ไม่คู่กับ promise",
+          "reach คู่กับ agreement ไม่ใช่ promise"
+        ]
+      }
+    ]
+  },
+  "skill": "en-vocabulary"
+}

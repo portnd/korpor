@@ -1,0 +1,103 @@
+'use client';
+import type { ReactNode } from 'react';
+import type { Task } from '@/content/schema';
+import type { SkillId } from '@/engine/taxonomy';
+import { Marked, Question } from './Question';
+import { isRight, mixed, typedNumber, type TaskAnswer } from './unit-task';
+
+interface Props { task: Task; skill: SkillId; answer: TaskAnswer; checked: boolean; onAnswer: (a: TaskAnswer) => void; name: string; seed: number }
+
+const Reason = ({ label, text, wrong = false }: { label: string; text: string; wrong?: boolean }): ReactNode =>
+  <p className="read !text-base"><strong className={wrong ? 'text-wrong' : 'text-print'}>{label} </strong>{text}</p>;
+
+function Explain({ task, answer }: Pick<Props, 'task' | 'answer'>): ReactNode {
+  const right = isRight(task, answer);
+  if (task.type === 'choose') {
+    const picked = task.options[answer.picks[0] ?? -1], key = task.options[task.answer];
+    return <>{!right && picked !== undefined && <Reason wrong label="ข้อที่คุณเลือก" text={picked.why} />}{key !== undefined && <Reason label={right ? 'เพราะ' : 'คำตอบ'} text={key.why} />}</>;
+  }
+  if (task.type === 'number') {
+    const known = task.mistakes.find((m) => m.value === typedNumber(answer.typed));
+    return <>{known !== undefined && <Reason wrong label="ที่คุณตอบ" text={known.why} />}<Reason label={right ? 'เพราะ' : `คำตอบคือ ${String(task.answer)}`} text={task.why} /></>;
+  }
+  return task.type === 'order' ? <Reason label={right ? 'เพราะ' : 'ลำดับที่ถูก'} text={task.why} /> : null;
+}
+
+/** One thing to do inside a unit. The reasons appear once it is checked. */
+export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed }: Props): ReactNode {
+  const pick = (picks: readonly number[]): void => { onAnswer({ ...answer, picks }); };
+  const body = ((): ReactNode => {
+    if (task.type === 'choose') {
+      const choice = answer.picks[0] ?? null;
+      return <Question item={{ position: seed, skill, stem: task.prompt, choices: task.options.map((o) => o.text), choice, guessed: false, flagged: false, seconds: 0, feedback: null }} choice={choice} name={name}
+        feedback={checked ? { correct: isRight(task, answer), answer: task.answer, steps: [], trap: null, source: null, why: null, learn: null } : null} onChoose={checked ? undefined : (i) => { pick([i]); }} />;
+    }
+    if (task.type === 'number') return (
+      <label className="block"><span className="read mb-3 block font-[600]">{task.prompt}</span>
+        <span className="flex items-center gap-3"><input className="field !w-40 tabular-nums" inputMode="decimal" autoComplete="off" value={answer.typed} readOnly={checked} onChange={(e) => { onAnswer({ ...answer, typed: e.target.value }); }} />{task.unit}</span>
+      </label>
+    );
+    if (task.type === 'sort') return (
+      <div>
+        <p className="read mb-3 font-[600]">{task.prompt}</p>
+        <ul className="space-y-3">
+          {task.items.map((item, i) => {
+            const own = answer.picks[i] ?? -1, right = own === item.group;
+            return (
+              <li key={item.text} className={`rounded-lg border bg-sheet p-3 ${!checked ? 'border-rule' : right ? 'border-print' : 'border-wrong'}`}>
+                <fieldset disabled={checked}>
+                  <legend className="read float-left mb-2 w-full !leading-relaxed">{item.text}</legend>
+                  <div className="clear-both flex flex-wrap gap-2">
+                    {task.groups.map((g, k) => (
+                      <label key={g} className={`flex min-h-11 grow items-center justify-center rounded-lg border px-3 text-center has-focus-visible:outline-3 has-focus-visible:outline-pencil ${own === k ? 'border-lead bg-lead text-sheet' : checked && k === item.group ? 'border-print bg-tint text-print' : 'border-rule'} ${checked ? 'cursor-default' : 'hover:border-print'}`}>
+                        <input type="radio" className="sr-only" name={`${name}-${String(i)}`} checked={own === k} onChange={() => { pick(answer.picks.map((p, n) => (n === i ? k : p))); }} />{g}
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
+                {checked && <p className="mt-2 text-soft"><strong className={right ? 'text-print' : 'text-wrong'}>{right ? 'ถูก ' : `ที่ถูกคือ “${task.groups[item.group] ?? ''}” `}</strong>{item.why}</p>}
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    );
+    return (
+      <div>
+        <p className="read font-[600]">{task.prompt}</p>
+        <p className="mb-3 text-sm text-soft">แตะทีละข้อตามลำดับ แตะซ้ำเพื่อเอาออก</p>
+        <ul className="space-y-2.5">
+          {(checked ? task.items.map((_, i) => i) : mixed(task.items.length, seed + 1)).map((i) => {
+            const place = answer.picks.indexOf(i), right = place === i;
+            return (
+              <li key={i}>
+                <button type="button" disabled={checked} aria-pressed={place >= 0} onClick={() => { pick(place >= 0 ? answer.picks.filter((p) => p !== i) : [...answer.picks, i]); }}
+                  className={`flex min-h-13 w-full items-center gap-3 rounded-lg border bg-sheet px-3 py-2 text-left ${!checked ? 'border-rule hover:border-print active:bg-tint' : right ? 'border-print' : 'border-wrong'}`}>
+                  <span className={`bubble ${place >= 0 && !checked ? 'bubble-on' : ''}`}>{checked ? i + 1 : place >= 0 ? place + 1 : ''}</span>
+                  <span className="read grow !leading-relaxed">{task.items[i]}</span>
+                  {checked && !right && <span className="shrink-0 text-sm text-wrong">คุณวางไว้ที่ {place + 1}</span>}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    );
+  })();
+  return (
+    <div className="space-y-4">
+      {body}
+      {checked && (
+        <div role="status" className="space-y-2.5 rounded-lg border border-rule bg-paper p-4">
+          <p className={`text-lg font-semibold ${isRight(task, answer) ? 'text-print' : 'text-wrong'}`}>{isRight(task, answer) ? 'ถูกต้อง' : 'ยังไม่ถูก ดูเหตุผลก่อนไปต่อ'}</p>
+          <Explain task={task} answer={answer} />
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** Solution steps, shown one by one so each is thought about before the next appears. */
+export function Steps({ list, shown }: { list: readonly string[]; shown: number }): ReactNode {
+  return <ol className="list-decimal space-y-2.5 pl-5 marker:font-semibold marker:text-print" aria-live="polite">{list.slice(0, shown).map((s, i) => <li key={i} className="read fade-in !text-base"><Marked text={s} /></li>)}</ol>;
+}

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { LinkPending } from './LinkPending';
 
 const TABS = [['/home', 'วันนี้'], ['/learn', 'บทเรียน'], ['/forecast', 'แนวข้อสอบ'], ['/setup', 'ตั้งค่า']] as const;
 
@@ -26,7 +27,7 @@ export function Shell({ active, children }: { active: (typeof TABS)[number][0]; 
                 <li key={href}>
                   <Link href={href} aria-current={active === href ? 'page' : undefined} className={`flex min-h-15 flex-col items-center justify-center gap-0.5 text-[0.8rem] active:bg-tint sm:min-h-11 sm:rounded-lg sm:px-4 sm:text-base ${active === href ? 'font-semibold text-print sm:bg-tint' : 'text-soft hover:text-ink'}`}>
                     <svg viewBox="0 0 24 24" className={`h-7 w-12 rounded-full py-0.5 sm:hidden ${active === href ? 'bg-tint' : ''}`} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={ICONS[href]} /></svg>
-                    {label}
+                    {label}<LinkPending />
                   </Link>
                 </li>
               ))}

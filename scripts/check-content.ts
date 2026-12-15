@@ -1,8 +1,10 @@
 /** Validates every authored question and lesson, and reports the mix. Exits non-zero on any error. */
 import { readdirSync, readFileSync } from 'node:fs';
-import { bankFileSchema, lessonSchema } from '../src/content/schema.ts';
+import { bankFileSchema, lessonSchema, unitSchema, type BankFile, type Task } from '../src/content/schema.ts';
+import { COMPLETE_TOPICS } from '../src/content/complete.ts';
 import { SKILL_IDS, SKILLS } from '../src/engine/taxonomy.ts';
 import { templatesFor } from '../src/engine/generate.ts';
+import { proveSymbolic } from './prove-symbolic.ts';
 
 const root = new URL('../src/content/', import.meta.url);
 const errors: string[] = [];
@@ -12,11 +14,10 @@ const ids = new Set<string>(), lessons = new Set<string>();
 const stems = new Map<string, string>();
 const bySkill = new Map<string, { n: number; keys: number[]; levels: number[]; keyLongest: number }>();
 
-for (const name of readdirSync(new URL('bank/', root)).filter((n) => n.endsWith('.json'))) {
-  const parsed = bankFileSchema.safeParse(JSON.parse(readFileSync(new URL(`bank/${name}`, root), 'utf8')));
-  if (!parsed.success) { errors.push(...parsed.error.issues.slice(0, 20).map((i) => `${name} ${i.path.join('.')}: ${i.message}`)); continue; }
-  const stimuli = new Set(parsed.data.stimuli.map((s) => s.id));
-  for (const item of parsed.data.items) {
+/** `group` is the topic or the unit whose key balance is judged together. */
+function checkQuestions(name: string, file: BankFile, group: (skill: string) => string): void {
+  const stimuli = new Set(file.stimuli.map((s) => s.id));
+  for (const item of file.items) {
     const where = `${name} ${item.id}`;
     if (ids.has(item.id)) errors.push(`${where}: duplicate id`);
     ids.add(item.id);
@@ -31,18 +32,71 @@ for (const name of readdirSync(new URL('bank/', root)).filter((n) => n.endsWith(
     const key = `${item.stimulusId ?? ''}|${item.stem}|${[...item.choices].sort().join('|')}`;
     if (stems.has(key)) errors.push(`${where}: same question as ${stems.get(key) ?? ''}`);
     stems.set(key, item.id);
-    const s = bySkill.get(item.skill) ?? { n: 0, keys: [0, 0, 0, 0], levels: [0, 0, 0, 0, 0], keyLongest: 0 };
+    const s = bySkill.get(group(item.skill)) ?? { n: 0, keys: [0, 0, 0, 0], levels: [0, 0, 0, 0, 0], keyLongest: 0 };
     s.n++; s.keys[item.answer]!++; s.levels[item.level - 1]!++;
     const lengths = item.choices.map((c) => c.length), own = lengths[item.answer]!;
     if (lengths.every((l, i) => i === item.answer || l < own)) s.keyLongest++;
-    bySkill.set(item.skill, s);
+    bySkill.set(group(item.skill), s);
   }
+}
+for (const name of readdirSync(new URL('bank/', root)).filter((n) => n.endsWith('.json'))) {
+  const parsed = bankFileSchema.safeParse(JSON.parse(readFileSync(new URL(`bank/${name}`, root), 'utf8')));
+  if (parsed.success) checkQuestions(name, parsed.data, (skill) => skill);
+  else errors.push(...parsed.error.issues.slice(0, 20).map((i) => `${name} ${i.path.join('.')}: ${i.message}`));
+}
+
+/** What the schema cannot see: an answer that points at nothing, or two entries a learner cannot tell apart. */
+function taskProblems(t: Task): string[] {
+  const texts = t.type === 'choose' ? t.options.map((o) => o.text) : t.type === 'sort' ? t.items.map((i) => i.text) : t.type === 'order' ? t.items : t.mistakes.map((m) => String(m.value));
+  const out = new Set(texts).size === texts.length ? [] : ['repeated entries'];
+  if (t.type === 'choose' && t.answer >= t.options.length) out.push('answer points at no option');
+  if (t.type === 'sort' && t.items.some((i) => i.group >= t.groups.length)) out.push('item points at no group');
+  if (t.type === 'sort' && new Set(t.items.map((i) => i.group)).size !== t.groups.length) out.push('a group stays empty');
+  if (t.type === 'number' && t.mistakes.some((m) => m.value === t.answer)) out.push('the answer is listed as a mistake');
+  return out;
+}
+const taught = new Map<string, Set<string>>();
+const unitIds = new Set<string>(), orders = new Set<number>();
+for (const name of readdirSync(new URL('units/', root)).filter((n) => n.endsWith('.json'))) {
+  const parsed = unitSchema.safeParse(JSON.parse(readFileSync(new URL(`units/${name}`, root), 'utf8')));
+  if (!parsed.success) { errors.push(...parsed.error.issues.slice(0, 20).map((i) => `units/${name} ${i.path.join('.')}: ${i.message}`)); continue; }
+  const u = parsed.data, where = `units/${name}`, kinds = u.steps.map((s) => s.kind);
+  unitIds.add(u.id);
+  if (`${u.id}.json` !== name) errors.push(`${where}: file name must match id`);
+  if (orders.has(u.order)) errors.push(`${where}: order ${u.order} is taken`);
+  orders.add(u.order);
+  if (kinds[0] !== 'try') errors.push(`${where}: must open with a question to try`);
+  for (const [kind, least] of [['rule', 1], ['example', 1], ['finish', 2], ['do', 3]] as const) if (kinds.filter((k) => k === kind).length < least) errors.push(`${where}: needs ${least} or more "${kind}" steps`);
+  const passages = new Set(u.stimuli.map((s) => s.id));
+  for (const [i, s] of [...u.steps, u.again].entries()) {
+    if ('passage' in s && s.passage !== undefined && !passages.has(s.passage)) errors.push(`${where} step ${i + 1}: missing passage ${s.passage}`);
+    if ('task' in s) errors.push(...taskProblems(s.task).map((p) => `${where} step ${i + 1}: ${p}`));
+  }
+  for (const p of u.patterns) if (!p.startsWith(`${u.skill}.`)) errors.push(`${where}: pattern ${p} is not in ${u.skill}`);
+  for (const p of u.patterns) taught.set(u.skill, (taught.get(u.skill) ?? new Set()).add('levels' in u.gate ? `${p} level ${u.gate.levels.join()}` : p));
+  if (u.skill === 'symbolic') errors.push(...proveSymbolic(u).errors.map((e) => `${where} ${e}`));
+  if (SKILLS[u.skill].subject === 'civics' && (u.source === undefined || (u.factIds ?? []).length === 0)) errors.push(`${where}: law unit without a source and verified facts`);
+  for (const f of u.factIds ?? []) if (!verifiedFacts.has(f)) errors.push(`${where}: fact ${f} is not in the verified list`);
+  if ('items' in u.gate) {
+    checkQuestions(where, u.gate, () => u.id);
+    if (u.gate.items.length < 20) errors.push(`${where}: the test needs 20 questions, it has ${u.gate.items.length}`);
+    for (const q of u.gate.items) {
+      if (q.why === undefined) errors.push(`${where} ${q.id}: every choice needs its reason`);
+      if (q.skill !== u.skill) errors.push(`${where} ${q.id}: belongs to another topic`);
+    }
+  } else if (!templatesFor(u.skill).some((t) => 'levels' in u.gate && (u.gate.template === undefined || u.gate.template === t.id) && u.gate.levels.every((l) => t.levels.includes(l)))) errors.push(`${where}: no generator for ${u.skill} on those levels`);
 }
 for (const name of readdirSync(new URL('lessons/', root)).filter((n) => n.endsWith('.json'))) {
   const parsed = lessonSchema.safeParse(JSON.parse(readFileSync(new URL(`lessons/${name}`, root), 'utf8')));
   if (!parsed.success) errors.push(...parsed.error.issues.slice(0, 10).map((i) => `lessons/${name} ${i.path.join('.')}: ${i.message}`));
   else if (`${parsed.data.skill}.json` !== name) errors.push(`lessons/${name}: file name must match skill`);
   else lessons.add(parsed.data.skill);
+}
+/** Every method the questions test must have a unit that teaches it. */
+for (const skill of COMPLETE_TOPICS) {
+  const tested = new Set([...readdirSync(new URL('bank/', root))].flatMap((n) => bankFileSchema.parse(JSON.parse(readFileSync(new URL(`bank/${n}`, root), 'utf8'))).items).filter((i) => i.skill === skill).map((i) => i.pattern));
+  for (const p of tested) if (!(taught.get(skill)?.has(p) ?? false)) errors.push(`${skill}: no unit teaches ${p}`);
+  for (const l of new Set(templatesFor(skill).flatMap((t) => t.levels))) if (![...(taught.get(skill) ?? [])].some((x) => x.includes(` level ${String(l)}`))) errors.push(`${skill}: no unit teaches level ${String(l)}`);
 }
 for (const skill of SKILL_IDS) {
   if (!lessons.has(skill)) errors.push(`${skill}: no lesson`);
@@ -54,4 +108,4 @@ for (const [skill, s] of bySkill) {
   if (s.n >= 20 && s.keyLongest > s.n * 0.45) errors.push(`${skill}: the key is the longest choice in ${s.keyLongest} of ${s.n}`);
 }
 if (errors.length > 0) { console.error(`\n${errors.length} problem(s)\n${errors.join('\n')}`); process.exit(1); }
-console.log(`\nOK: ${ids.size} authored questions`);
+console.log(`\nOK: ${ids.size} authored questions, ${unitIds.size} units`);

@@ -5,7 +5,7 @@ import type { ReactNode } from 'react';
 import { SKILLS, SUBJECT_IDS, SUBJECTS } from '@/engine/taxonomy';
 import { requireUser } from '@/server/current-user';
 import { db } from '@/server/db';
-import { getHome, getSession, StudyError, type SessionView } from '@/server/study';
+import { getHome, getSession, StudyError, unitProgress, type SessionView } from '@/server/study';
 import { minutesText } from '@/ui/format';
 import { MockRunner } from '@/ui/MockRunner';
 import { PracticeRunner } from '@/ui/PracticeRunner';
@@ -14,6 +14,7 @@ import { ReviewList } from '@/ui/ReviewList';
 import { Shell } from '@/ui/Shell';
 import { StartButton } from '@/ui/StartButton';
 import { Strip } from '@/ui/Strip';
+import { UnitResult } from '@/ui/UnitResult';
 
 export const metadata: Metadata = { title: 'ชุดข้อสอบ' };
 
@@ -69,6 +70,7 @@ export default async function Page({ params }: { params: Promise<{ id: string }>
   const { id } = await params, user = await requireUser();
   let view: SessionView;
   try { view = await getSession(db(), user.id, id, new Date()); } catch (e) { if (e instanceof StudyError) notFound(); throw e; }
+  if (view.finished && view.unit !== null) return <UnitResult view={view} unitId={view.unit} progress={await unitProgress(db(), user.id)} now={new Date()} />;
   if (view.finished) return <Result view={view} userId={user.id} />;
   return view.kind === 'mock' ? <MockRunner session={view} /> : <PracticeRunner session={view} />;
 }

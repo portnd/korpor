@@ -14,6 +14,8 @@
   --lead: light-dark(#333d44, #d6dde0);
   --pencil: light-dark(#f4b92f, #f0b938);
   --pencil-ink: #231a02;
+  /* Pencil yellow for thin marks: darker on white paper, where the bright one fades. */
+  --range: light-dark(#c08400, #f0b938);
   /* Space kept free above and below material that stays beside a question. */
   --beside-top: 5.5rem;
   --beside-bottom: 1rem;
@@ -36,10 +38,11 @@
   --color-lead: var(--lead);
   --color-pencil: var(--pencil);
   --color-pencil-ink: var(--pencil-ink);
+  --color-range: var(--range);
   --color-wrong: var(--wrong);
   --color-wrong-tint: var(--wrong-tint);
-  --font-sans: var(--font-ui), 'Noto Sans Thai', sans-serif;
-  --font-read: var(--font-looped), 'Noto Sans Thai Looped', 'Thonburi', sans-serif;
+  --font-sans: var(--font-signs), var(--font-ui), 'Noto Sans Thai', sans-serif;
+  --font-read: var(--font-signs), var(--font-looped), 'Noto Sans Thai Looped', 'Thonburi', sans-serif;
 }
 @layer base {
   * { min-width: 0; border-color: var(--rule); }
@@ -98,6 +101,9 @@
     .cards td + td::before { content: attr(data-head); display: block; font-size: .875rem; color: var(--soft); }
   }
   .bubble { display: inline-grid; place-items: center; flex: none; width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 1.5px solid var(--print); color: var(--print); font-weight: 600; font-size: .95rem; line-height: 1; }
+  /* The next page is on its way. Quick pages never show it. */
+  .loading-bar { position: fixed; inset: 0 0 auto; z-index: 50; height: 3px; background: var(--print); transform-origin: left; animation: load 8s cubic-bezier(.1, .7, .3, 1) .12s both; }
+  @keyframes load { from { transform: scaleX(0); } to { transform: scaleX(.92); } }
   .bubble-on { background: var(--lead); border-color: var(--lead); color: var(--sheet); }
 }
 @media (prefers-reduced-motion: no-preference) {

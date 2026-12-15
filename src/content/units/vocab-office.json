@@ -1,0 +1,1129 @@
+{
+  "id": "vocab-office",
+  "skill": "en-vocabulary",
+  "order": 408,
+  "title": "คำศัพท์ในที่ทำงาน: ประชุม เอกสาร คน และตำแหน่ง",
+  "minutes": 14,
+  "goal": "รู้คำที่ใช้บ่อยในที่ทำงาน 20 คำ และเลือกคำเติมช่องว่างได้จากเหตุการณ์ในประโยค",
+  "patterns": [
+    "en-vocabulary.office"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "Please ______ a photo to the form before you send it.",
+        "options": [
+          {
+            "text": "attend",
+            "why": "สะกดขึ้นต้นเหมือน attach แต่ attend แปลว่าไปเข้าร่วม เช่น เข้าร่วมประชุม"
+          },
+          {
+            "text": "approve",
+            "why": "approve แปลว่าอนุมัติ คนกรอกแบบฟอร์มไม่ได้เป็นคนอนุมัติรูปของตัวเอง"
+          },
+          {
+            "text": "attach",
+            "why": "attach แปลว่าแนบ ใช้คู่กับ to: attach a photo to the form คือแนบรูปไปกับแบบฟอร์ม"
+          },
+          {
+            "text": "resign",
+            "why": "resign แปลว่าลาออก มีคำว่า sign อยู่ข้างใน แต่ไม่เกี่ยวกับการเซ็นชื่อ"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "จำคำเป็นเหตุการณ์ ไม่ต้องท่องเป็นแถว",
+      "paragraphs": [
+        "คำในที่ทำงานจำง่ายขึ้นถ้านึกภาพว่าใช้ตอนไหน ทำ 3 อย่างนี้กับทุกคำ",
+        "หนึ่ง นึกภาพว่าใครทำอะไรอยู่ สอง จำคู่กับคำที่มันมาด้วยบ่อย เช่น attend the meeting สาม เอามือบังคำแปล พูดความหมายเองก่อน แล้วค่อยเปิดดู"
+      ],
+      "examples": [
+        {
+          "show": "I will attend the meeting.\n(ฉันจะไปเข้าร่วมประชุม)",
+          "notes": [
+            "ภาพ: เดินเข้าห้องประชุมแล้วนั่งฟัง",
+            "คู่ที่มาด้วยบ่อย: attend a meeting, attend a class (เข้าเรียน)",
+            "บัง แล้วถามตัวเองว่า attend แปลว่าอะไร ถ้านึกออกเองได้ จะจำได้นานกว่าอ่านซ้ำ"
+          ],
+          "answer": "attend = ไปเข้าร่วม"
+        },
+        {
+          "show": "1) The meeting lasted ten minutes. (ประชุมนาน 10 _____)\n2) Please send me the minutes of the meeting. (ช่วยส่ง _____ ให้ฉันด้วย)",
+          "notes": [
+            "ข้อ 1 มีตัวเลข ten อยู่ข้างหน้า minutes คือนาที คำที่รู้จักกันอยู่แล้ว",
+            "ข้อ 2 ส่งให้กันได้ และมี of the meeting ตามหลัง จึงเป็นเอกสาร คือบันทึกการประชุม",
+            "คำเดียวกัน แต่คำที่อยู่รอบ ๆ บอกว่าเป็นคนละเรื่อง"
+          ],
+          "answer": "ข้อ 1 นาที ข้อ 2 บันทึกการประชุม"
+        },
+        {
+          "show": "1) เลื่อนประชุมไปวันศุกร์\n2) เลื่อนตำแหน่งเป็นหัวหน้า\n(postpone / promotion)",
+          "notes": [
+            "ภาษาไทยใช้ เลื่อน ทั้งคู่ แต่เป็นคนละเหตุการณ์",
+            "ข้อ 1 เลื่อนวัน คือ postpone the meeting",
+            "ข้อ 2 เลื่อนตำแหน่งสูงขึ้น คือ get a promotion",
+            "ถ้าจำแค่ว่า เลื่อน จะเลือกผิดได้ ให้จำพร้อมภาพ"
+          ],
+          "answer": "ข้อ 1 postpone ข้อ 2 promotion"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เหตุการณ์ที่ 1 การประชุม: ก่อน ระหว่าง หลัง",
+      "paragraphs": [
+        "คำสองคำที่สลับกันบ่อยคือ agenda กับ minutes ให้ถามว่าเป็นตอนไหน ก่อนประชุมมี agenda หลังประชุมมี minutes"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "attend",
+            "ไปเข้าร่วม",
+            "Ten people attended the meeting. มีสิบคนเข้าร่วมประชุม"
+          ],
+          [
+            "agenda",
+            "รายการเรื่องที่จะคุย (ระเบียบวาระ)",
+            "Parking is first on the agenda. เรื่องที่จอดรถเป็นเรื่องแรก"
+          ],
+          [
+            "discuss",
+            "คุยกัน หารือ (talk about)",
+            "We discussed the new plan. เราคุยกันเรื่องแผนใหม่"
+          ],
+          [
+            "minutes",
+            "บันทึกว่าประชุมแล้วตกลงอะไร",
+            "Please read the minutes. ช่วยอ่านบันทึกการประชุม"
+          ],
+          [
+            "postpone",
+            "เลื่อนไปวันอื่น (delay, put off) ยังไม่ได้ยกเลิก (cancel)",
+            "We postponed the meeting until May. เราเลื่อนประชุมไปเดือนพฤษภาคม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The ______ shows what we will talk about tomorrow.\n_____ บอกว่าพรุ่งนี้เราจะคุยเรื่องอะไร (agenda / minutes)",
+          "notes": [
+            "will และ tomorrow (พรุ่งนี้) บอกว่ายังไม่ได้ประชุม",
+            "ก่อนประชุมมีรายการเรื่องที่จะคุย คือ agenda"
+          ],
+          "answer": "agenda"
+        },
+        {
+          "show": "The ______ show what we agreed yesterday.\n_____ บอกว่าเมื่อวานเราตกลงอะไรกัน (agenda / minutes)",
+          "notes": [
+            "agreed (ตกลงกันแล้ว) และ yesterday (เมื่อวาน) บอกว่าประชุมจบแล้ว",
+            "หลังประชุมมีบันทึกว่าตกลงอะไร คือ minutes"
+          ],
+          "answer": "minutes"
+        },
+        {
+          "show": "1) We discussed the plan.\n2) We talked about the plan.\n(เราคุยกันเรื่องแผน)",
+          "notes": [
+            "สองประโยคความหมายเดียวกัน",
+            "discuss มีความหมายว่าเกี่ยวกับอยู่ในตัวแล้ว ตามด้วยเรื่องได้เลย",
+            "talk ต้องมี about ก่อน ถ้าพูดว่า discuss about the plan จะผิด"
+          ],
+          "answer": "discuss + เรื่อง แต่ talk about + เรื่อง"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "แต่ละประโยคเกิดขึ้นตอนไหนของการประชุม",
+        "groups": [
+          "ก่อนประชุม",
+          "ระหว่างประชุม",
+          "หลังประชุม"
+        ],
+        "items": [
+          {
+            "text": "Dao sends everyone the agenda.",
+            "group": 0,
+            "why": "agenda คือรายการเรื่องที่จะคุย ต้องส่งให้อ่านก่อน"
+          },
+          {
+            "text": "Two people are discussing the cost of the plan.",
+            "group": 1,
+            "why": "are discussing คือกำลังคุยกันอยู่ จึงเป็นตอนที่ประชุม"
+          },
+          {
+            "text": "The minutes show that everyone agreed.",
+            "group": 2,
+            "why": "minutes คือบันทึกว่าตกลงอะไร มีได้เมื่อประชุมจบแล้ว"
+          },
+          {
+            "text": "The meeting has been postponed until next week.",
+            "group": 0,
+            "why": "postponed คือเลื่อนไปวันอื่น แปลว่ายังไม่ได้ประชุม"
+          },
+          {
+            "text": "Staff who were away read the minutes.",
+            "group": 2,
+            "why": "were away คือคนที่ไม่ได้มา เขาอ่านบันทึกทีหลังเพื่อให้รู้ว่าตกลงอะไร"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "เหตุการณ์ที่ 2 เอกสารหนึ่งฉบับ ตั้งแต่ร่างจนอนุมัติ",
+      "paragraphs": [
+        "นึกภาพคนหนึ่งเขียนคำขอซื้อของ ร่างก่อน แนบใบราคา เซ็นชื่อ ส่งให้ทันกำหนด แล้วรอหัวหน้าอนุมัติ ตารางเรียงตามลำดับนี้"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "draft",
+            "ฉบับร่าง ยังแก้ได้",
+            "This is only a draft. นี่เป็นแค่ฉบับร่าง"
+          ],
+          [
+            "attach",
+            "แนบ (attach ... to ...)",
+            "Attach a map to the letter. แนบแผนที่ไปกับจดหมาย"
+          ],
+          [
+            "sign",
+            "ลงชื่อ เซ็นชื่อ",
+            "Sign here, please. กรุณาเซ็นตรงนี้"
+          ],
+          [
+            "submit",
+            "ส่งเอกสารอย่างเป็นทางการ (hand in)",
+            "Submit the form at Counter 1. ส่งแบบฟอร์มที่เคาน์เตอร์ 1"
+          ],
+          [
+            "deadline",
+            "กำหนดส่ง วันสุดท้าย",
+            "The deadline is 5 p.m. หมดเวลาส่งห้าโมงเย็น"
+          ],
+          [
+            "approve",
+            "อนุมัติ (agree to)",
+            "The director approved the plan. ผู้อำนวยการอนุมัติแผนแล้ว"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "1) I submitted my request on Monday. (ฉัน _____ คำขอวันจันทร์)\n2) The director approved my request on Friday. (ผู้อำนวยการ _____ คำขอวันศุกร์)",
+          "notes": [
+            "ดูว่าใครทำ ข้อ 1 คนขอเป็นคนทำ จึงแปลว่าส่ง",
+            "ข้อ 2 คนมีอำนาจเป็นคนทำ และเกิดทีหลัง จึงแปลว่าอนุมัติ"
+          ],
+          "answer": "submit = ส่ง ส่วน approve = อนุมัติ"
+        },
+        {
+          "show": "1) Please sign the letter. (ช่วย _____ จดหมาย)\n2) Please attach the letter to your e-mail. (ช่วย _____ จดหมายไปกับอีเมล)",
+          "notes": [
+            "ข้อ 1 ทำกับจดหมายอย่างเดียว คือเซ็นชื่อ",
+            "ข้อ 2 มี to your e-mail ตามหลัง ของสองอย่างไปด้วยกัน คือแนบ",
+            "เห็น ... to ... แบบนี้ ให้นึกถึง attach ก่อน"
+          ],
+          "answer": "sign = ลงชื่อ ส่วน attach = แนบ"
+        },
+        {
+          "show": "The deadline is Monday, not Friday.\n(_____ คือวันจันทร์ ไม่ใช่วันศุกร์)",
+          "notes": [
+            "deadline เป็นวันหรือเวลา ไม่ใช่เอกสาร",
+            "คู่ที่มาด้วยบ่อยคือ the deadline is + วัน และ before the deadline (ก่อนหมดกำหนด)"
+          ],
+          "answer": "deadline = กำหนดส่ง วันสุดท้าย"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "order",
+        "prompt": "เรียงเหตุการณ์ของเอกสารฉบับนี้ ตั้งแต่ต้นจนจบ",
+        "items": [
+          "Ning writes the first draft of her request.",
+          "Her colleague reads the draft and finds two mistakes.",
+          "Ning corrects the mistakes and signs the final copy.",
+          "She submits it one day before the deadline.",
+          "The director approves her request."
+        ],
+        "why": "ต้องมีฉบับร่าง (draft) ก่อน เพื่อนร่วมงาน (colleague) จึงอ่านเจอที่ผิด แก้แล้วจึงเซ็นฉบับจริง (final copy) แล้วส่ง (submit) ก่อนหมดกำหนด ผู้อำนวยการอนุมัติ (approve) ได้หลังจากได้รับแล้วเท่านั้น"
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "เหตุการณ์ที่ 3 คน ตำแหน่ง และเงิน",
+      "paragraphs": [
+        "ลองนึกถึงคนหนึ่งตั้งแต่สมัครงานจนลาออก ถามทุกครั้งว่าคำนี้คือคน เงิน หรือตำแหน่ง แค่นี้ก็ตัดตัวเลือกได้ครึ่งหนึ่งแล้ว"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "vacancy",
+            "ตำแหน่งว่าง",
+            "We must fill this vacancy. เราต้องหาคนมาลงตำแหน่งว่างนี้"
+          ],
+          [
+            "applicant",
+            "ผู้สมัคร",
+            "Each applicant must bring a photo. ผู้สมัครทุกคนต้องนำรูปมา"
+          ],
+          [
+            "colleague",
+            "เพื่อนร่วมงาน",
+            "Lunch with my colleagues was fun. กินข้าวกับเพื่อนร่วมงานสนุกดี"
+          ],
+          [
+            "supervisor",
+            "หัวหน้างาน คนที่ดูแลงานเรา",
+            "My supervisor checks my work. หัวหน้าตรวจงานฉัน"
+          ],
+          [
+            "salary",
+            "เงินเดือน",
+            "His salary is paid monthly. เงินเดือนเขาจ่ายทุกเดือน"
+          ],
+          [
+            "budget",
+            "งบประมาณ เงินที่ตั้งไว้ใช้",
+            "Our travel budget is small. งบเดินทางเรามีน้อย"
+          ],
+          [
+            "promotion",
+            "การได้เลื่อนตำแหน่ง",
+            "She got a promotion. เธอได้เลื่อนตำแหน่ง"
+          ],
+          [
+            "delegate",
+            "มอบงานของตัวเองให้คนอื่นทำแทน",
+            "He delegates small jobs to us. เขามอบงานเล็ก ๆ ให้เราทำ"
+          ],
+          [
+            "resign",
+            "ลาออก (leave a job)",
+            "He resigned last week. เขาลาออกเมื่ออาทิตย์ก่อน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "1) We have one vacancy. (เรามี _____ หนึ่งที่)\n2) We have one applicant. (เรามี _____ หนึ่งคน)",
+          "notes": [
+            "vacancy คือที่ว่างรอคนมาทำ ยังไม่มีคน",
+            "applicant คือคนที่มาสมัคร มาจาก apply (สมัคร)",
+            "สองคำนี้มักอยู่ในเรื่องเดียวกัน แต่ตัวหนึ่งเป็นที่ว่าง อีกตัวเป็นคน"
+          ],
+          "answer": "vacancy = ตำแหน่งว่าง ส่วน applicant = ผู้สมัคร"
+        },
+        {
+          "show": "1) Her salary is 20,000 baht. (_____ ของเธอคือ 20,000 บาท)\n2) The budget for the new road is 2 million baht. (_____ สำหรับถนนใหม่คือ 2 ล้านบาท)",
+          "notes": [
+            "เป็นเงินทั้งคู่ ให้ดูว่าเป็นเงินของใคร ใช้ทำอะไร",
+            "ข้อ 1 เงินที่คนหนึ่งได้ทุกเดือน",
+            "ข้อ 2 เงินที่ตั้งไว้สำหรับทำงานหนึ่ง มี for the new road บอก"
+          ],
+          "answer": "salary = เงินเดือน ส่วน budget = งบประมาณ"
+        },
+        {
+          "show": "He signed the letter. Then he resigned.\n(เขา _____ จดหมาย แล้วเขาก็ _____)",
+          "notes": [
+            "sign คือเซ็นชื่อ",
+            "resign มี re ข้างหน้า ดูเหมือนแปลว่าเซ็นอีกครั้ง แต่ในที่ทำงาน resign แปลว่าลาออก"
+          ],
+          "answer": "signed = เซ็นชื่อ ส่วน resigned = ลาออก"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "ลองนึกเองโดยไม่เลื่อนกลับไปดูตาราง แต่ละคำเป็นเรื่องของอะไร",
+        "groups": [
+          "คน",
+          "เงิน",
+          "เอกสาร"
+        ],
+        "items": [
+          {
+            "text": "applicant",
+            "group": 0,
+            "why": "applicant คือผู้สมัคร เป็นคน"
+          },
+          {
+            "text": "budget",
+            "group": 1,
+            "why": "budget คืองบประมาณ เงินที่ตั้งไว้ใช้"
+          },
+          {
+            "text": "draft",
+            "group": 2,
+            "why": "draft คือฉบับร่าง เป็นเอกสารที่ยังแก้ได้"
+          },
+          {
+            "text": "supervisor",
+            "group": 0,
+            "why": "supervisor คือหัวหน้างาน"
+          },
+          {
+            "text": "minutes",
+            "group": 2,
+            "why": "minutes ในที่ทำงานคือบันทึกการประชุม ไม่ใช่นาที"
+          },
+          {
+            "text": "salary",
+            "group": 1,
+            "why": "salary คือเงินเดือน"
+          },
+          {
+            "text": "colleague",
+            "group": 0,
+            "why": "colleague คือเพื่อนร่วมงาน"
+          },
+          {
+            "text": "agenda",
+            "group": 2,
+            "why": "agenda คือรายการเรื่องที่จะคุย พิมพ์แจกก่อนประชุม"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "เจอโจทย์ ให้ถามว่า ใคร ตอนไหน แล้วดูคำข้าง ๆ",
+      "paragraphs": [
+        "ปิดตัวเลือกก่อน หาว่าในประโยคมีใคร เหตุการณ์อยู่ตอนไหน แล้วเดาเป็นไทยว่าช่องว่างคืออะไร",
+        "ถ้ายังเหลือสองตัว ให้ดูคำที่อยู่ติดช่องว่าง เช่น to หรือ about"
+      ],
+      "examples": [
+        {
+          "show": "Forty staff ______ the talk on fire safety.\n(attended / attached)",
+          "notes": [
+            "ใคร: พนักงานสี่สิบคน เรื่องอะไร: the talk คือการบรรยาย",
+            "คนไปฟังการบรรยาย เดาว่าเข้าร่วม คือ attended",
+            "attached คือแนบ ต้องมีของสองอย่างและ to เช่น attached a file to the e-mail"
+          ],
+          "answer": "attended"
+        },
+        {
+          "show": "Forty staff ______ a photo to the form.\n(attended / attached)",
+          "notes": [
+            "คนทำเหมือนเดิม แต่คราวนี้ตามด้วย a photo to the form",
+            "รูปไปกับแบบฟอร์ม คือแนบ"
+          ],
+          "answer": "attached"
+        }
+      ],
+      "list": [
+        "ตัวหลอกที่พบบ่อยคือคำจากเหตุการณ์เดียวกัน เช่น agenda กับ minutes หรือ vacancy กับ applicant",
+        "20 คำในบทนี้เป็นชุดแรกเท่านั้น คำในข้อสอบจริงมีมากกว่านี้"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "Ladda is leaving for a new job, so there will be a ______ in our section from 1 March.\n1) supervisor   2) salary   3) vacancy   4) promotion",
+      "steps": [
+        "ปิดตัวเลือก หาว่าใครทำอะไร ลัดดาจะออกไปทำงานใหม่ (is leaving)",
+        "so (ดังนั้น) บอกผลที่ตามมา คนออกไป ที่นั่งก็ว่าง เดาเป็นไทยว่า ตำแหน่งว่าง",
+        "เปิดดูตัวเลือก vacancy คือตำแหน่งว่าง ตรงกับที่เดา",
+        "supervisor คือหัวหน้า การที่ลัดดาออกไม่ได้ทำให้มีหัวหน้าเพิ่ม salary คือเงินเดือน ไม่ใช่สิ่งที่จะมีขึ้นมาเพราะคนออก",
+        "promotion คือการเลื่อนตำแหน่ง อาจเกิดทีหลังได้ แต่ประโยคไม่ได้พูดถึงใครได้เลื่อน"
+      ],
+      "answer": "ข้อ 3 vacancy"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "The meeting was on Monday. On Tuesday, Pong wrote the ______ and sent them to everyone in the section.",
+      "given": [
+        "ตอนไหน: ประชุมวันจันทร์ พงษ์เขียนวันอังคาร แปลว่าประชุมจบแล้ว",
+        "เขียนแล้วส่งให้ทุกคนในแผนก จึงเป็นเอกสาร",
+        "เดาเป็นไทยว่า บันทึกการประชุม"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "คำไหนคือบันทึกการประชุม",
+        "options": [
+          {
+            "text": "minutes",
+            "why": "minutes คือบันทึกที่เขียนหลังประชุม และ them แทนคำที่เติม s ได้พอดี"
+          },
+          {
+            "text": "agenda",
+            "why": "agenda เป็นเอกสารของการประชุมเหมือนกัน แต่ต้องส่งก่อนประชุม"
+          },
+          {
+            "text": "applicants",
+            "why": "applicants คือผู้สมัคร เป็นคน เขียนแล้วส่งให้ใครไม่ได้"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "ให้ขั้นแรกไว้ คุณทำต่อจนจบ",
+      "question": "We cannot start the work until the head of the office ______ our plan.",
+      "given": [
+        "ใคร: the head of the office คือหัวหน้าสำนักงาน เขาทำอะไรกับแผน เราจึงเริ่มงานได้"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เติมคำไหน",
+        "options": [
+          {
+            "text": "postpones",
+            "why": "postpone คือเลื่อน ถ้าหัวหน้าเลื่อนแผนออกไป เราก็ยิ่งเริ่มงานไม่ได้"
+          },
+          {
+            "text": "attends",
+            "why": "attend คือเข้าร่วม ใช้กับประชุมหรือการอบรม ไม่ใช้กับแผน"
+          },
+          {
+            "text": "resigns",
+            "why": "resign คือลาออก ไม่มีสิ่งที่ถูกลาออกตามหลังแบบ our plan"
+          },
+          {
+            "text": "approves",
+            "why": "cannot start until ... คือเริ่มไม่ได้จนกว่าหัวหน้าจะอนุมัติ ตรงกับ approve"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Our ______ for this year is 500,000 baht, and we have already spent half of it on new computers.",
+        "options": [
+          {
+            "text": "deadline",
+            "why": "deadline คือกำหนดส่ง เป็นวันหรือเวลา ไม่ใช่จำนวนเงิน"
+          },
+          {
+            "text": "budget",
+            "why": "เงินที่ตั้งไว้ใช้ทั้งปี และใช้ไปครึ่งหนึ่งแล้ว คือ budget"
+          },
+          {
+            "text": "vacancy",
+            "why": "vacancy คือตำแหน่งว่าง ใช้เงินจากตำแหน่งว่างซื้อคอมพิวเตอร์ไม่ได้"
+          },
+          {
+            "text": "agenda",
+            "why": "agenda คือรายการเรื่องที่จะคุย ไม่ใช่เงิน"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "My supervisor has too much to do, so she has decided to ______ some of her work to me.",
+        "options": [
+          {
+            "text": "discuss",
+            "why": "discuss คือคุยกัน ตามด้วยเรื่องที่คุย และใช้ with me ไม่ใช่ to me"
+          },
+          {
+            "text": "postpone",
+            "why": "งานเยอะก็อาจเลื่อนได้ แต่ท้ายประโยคมี to me บอกว่างานมาถึงมือฉัน"
+          },
+          {
+            "text": "delegate",
+            "why": "งานล้นมือจึงแบ่งให้ลูกน้องทำแทน delegate ... to me คือมอบให้ฉัน"
+          },
+          {
+            "text": "resign",
+            "why": "resign คือลาออก ใช้กับงานทั้งตำแหน่ง ไม่ใช้กับงานบางชิ้นแล้วส่งต่อให้คนอื่น"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The director read the first ______ of the notice and asked me to change two lines before she ______ it.",
+        "options": [
+          {
+            "text": "draft / signed",
+            "why": "ฉบับร่างยังแก้ได้ แก้เสร็จแล้วผู้อำนวยการจึงเซ็น เรียงถูกทั้งสองช่อง"
+          },
+          {
+            "text": "draft / resigned",
+            "why": "ช่องแรกถูก แต่ resigned คือลาออก ประกาศลาออกไม่ได้ ระวังคำที่มี sign อยู่ข้างใน"
+          },
+          {
+            "text": "deadline / signed",
+            "why": "ช่องหลังถูก แต่ deadline คือกำหนดส่ง เป็นวัน อ่านแล้วแก้ไม่ได้"
+          },
+          {
+            "text": "minutes / attended",
+            "why": "minutes คือบันทึกการประชุม ส่วน attended ใช้กับการเข้าร่วม ไม่ใช้กับประกาศ (notice)"
+          }
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "again": {
+    "heading": "ดูอีกตัวอย่าง คราวนี้ลองจับคู่กับภาพ",
+    "question": "The ______ for your travel form is 15 May. We cannot take any forms after that day.\n1) agenda   2) deadline   3) budget   4) draft",
+    "steps": [
+      "นึกภาพโต๊ะรับเอกสาร คนถือแบบฟอร์มมาวันที่ 16 แล้วเจ้าหน้าที่ไม่รับ",
+      "ประโยคหลังยืนยันภาพนี้ after that day (หลังวันนั้น) ไม่รับแล้ว ช่องนี้จึงเป็นวันสุดท้ายที่ส่งได้",
+      "agenda คือรายการเรื่องที่จะคุยในประชุม คนละห้องกับภาพนี้",
+      "budget คืองบประมาณ เป็นเงิน ส่วน draft คือฉบับร่าง เป็นกระดาษ แต่ช่องนี้เป็นวันที่ 15 May",
+      "deadline คือกำหนดส่ง ตรงกับภาพ"
+    ],
+    "answer": "ข้อ 2 deadline"
+  },
+  "gate": {
+    "items": [
+      {
+        "id": "vof-001",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.office",
+        "stem": "Please read the letter carefully. If everything is correct, ______ your name at the bottom.",
+        "choices": [
+          "discuss",
+          "attend",
+          "sign",
+          "resign"
+        ],
+        "answer": 2,
+        "steps": [
+          "ภาพคือคนอ่านจดหมายจบแล้วเขียนชื่อไว้ข้างล่าง",
+          "sign your name แปลว่าเซ็นชื่อ"
+        ],
+        "trap": "sign กับ resign หน้าตาคล้ายกัน แต่เป็นคนละเรื่อง",
+        "why": [
+          "discuss คือหารือ ไม่มีใครหารือชื่อตัวเองที่ท้ายจดหมาย",
+          "attend คือไปเข้าร่วม ใช้กับประชุมหรือชั้นเรียน",
+          "your name at the bottom คือชื่อของคุณตรงท้ายกระดาษ จึงเป็นเซ็นชื่อ",
+          "มี sign อยู่ข้างในก็จริง แต่ resign คือลาออก"
+        ]
+      },
+      {
+        "id": "vof-002",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.office",
+        "stem": "Nok and I work in the same room and help each other with reports. She is my favourite ______.",
+        "choices": [
+          "salary",
+          "colleague",
+          "vacancy",
+          "agenda"
+        ],
+        "answer": 1,
+        "steps": [
+          "She บอกว่าช่องนี้ต้องเป็นคน",
+          "นกทำงานห้องเดียวกับฉัน จึงเป็นเพื่อนร่วมงาน คือ colleague"
+        ],
+        "trap": "ไม่ได้ถามก่อนว่าช่องว่างเป็นคนหรือสิ่งของ",
+        "why": [
+          "salary คือเงินเดือน แต่ She เป็นคน",
+          "ทำงานห้องเดียวกันและช่วยงานกัน คือเพื่อนร่วมงาน",
+          "vacancy คือตำแหน่งที่ยังไม่มีคน แต่นกทำงานอยู่แล้ว",
+          "agenda คือรายการเรื่องที่จะคุยในประชุม ไม่ใช่คน"
+        ]
+      },
+      {
+        "id": "vof-003",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.office",
+        "stem": "On the last day of each month, his ______ goes straight into his bank account.",
+        "choices": [
+          "supervisor",
+          "vacancy",
+          "deadline",
+          "salary"
+        ],
+        "answer": 3,
+        "steps": [
+          "goes into his bank account แปลว่าเข้าบัญชีธนาคาร ช่องนี้จึงเป็นเงิน",
+          "เงินที่เข้าทุกสิ้นเดือนคือ salary"
+        ],
+        "trap": "เห็น last day แล้วนึกถึง deadline",
+        "why": [
+          "supervisor คือหัวหน้างาน เป็นคน เข้าบัญชีธนาคารไม่ได้",
+          "vacancy คือตำแหน่งว่าง ไม่ใช่เงิน",
+          "วันสิ้นเดือนฟังเหมือนกำหนดส่ง แต่สิ่งที่เข้าบัญชีคือเงิน ไม่ใช่กำหนด",
+          "เงินที่เข้าบัญชีทุกสิ้นเดือนคือเงินเดือน"
+        ]
+      },
+      {
+        "id": "vof-004",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "About thirty people will ______ the meeting on Thursday, so we need a bigger room.",
+        "choices": [
+          "attend",
+          "attach",
+          "submit",
+          "resign"
+        ],
+        "answer": 0,
+        "steps": [
+          "so we need a bigger room บอกว่าคนจะมาเยอะ",
+          "ช่องนี้แปลว่าเข้าร่วม คู่กับ the meeting",
+          "attend the meeting คือเข้าร่วมประชุม"
+        ],
+        "trap": "attend กับ attach ขึ้นต้นเหมือนกัน",
+        "why": [
+          "คนสามสิบคนจะมาประชุม จึงต้องใช้ห้องใหญ่ขึ้น attend คือเข้าร่วม",
+          "ขึ้นต้น att เหมือนกัน แต่ attach คือแนบ ใช้กับไฟล์หรือรูป",
+          "submit คือส่งเอกสาร การประชุมไม่ใช่เอกสารที่ส่งได้",
+          "resign คือลาออก ถ้าลาออกก็ไม่ต้องใช้ห้องใหญ่"
+        ]
+      },
+      {
+        "id": "vof-005",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "This is only the first ______ of my letter. Please mark any mistakes, and I will correct them.",
+        "choices": [
+          "deadline",
+          "promotion",
+          "draft",
+          "budget"
+        ],
+        "answer": 2,
+        "steps": [
+          "I will correct them แปลว่าฉันจะแก้ จดหมายนี้จึงยังไม่เสร็จ",
+          "ฉบับที่ยังแก้ได้คือฉบับร่าง",
+          "the first draft คือร่างแรก"
+        ],
+        "trap": "ไม่ได้อ่านประโยคหลังที่บอกว่ายังต้องแก้",
+        "why": [
+          "deadline คือวันสุดท้ายที่ส่งได้ ไม่มีที่ผิดให้แก้",
+          "promotion คือการเลื่อนตำแหน่ง จดหมายเลื่อนตำแหน่งไม่ได้",
+          "ขอให้ช่วยหาที่ผิดแล้วจะแก้ แปลว่ายังไม่ใช่ฉบับจริง draft คือฉบับร่าง",
+          "budget คืองบประมาณ จดหมายไม่มี first budget"
+        ]
+      },
+      {
+        "id": "vof-006",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "All staff must ______ their travel forms to the finance section by noon.",
+        "choices": [
+          "attend",
+          "submit",
+          "discuss",
+          "resign"
+        ],
+        "answer": 1,
+        "steps": [
+          "to the finance section แปลว่าไปที่แผนกการเงิน",
+          "by noon คือภายในเที่ยง จึงเป็นเรื่องส่งเอกสารให้ทัน",
+          "submit แปลว่าส่งอย่างเป็นทางการ"
+        ],
+        "trap": "ไม่ได้ดูคำว่า to ที่บอกว่าเอกสารไปถึงใคร",
+        "why": [
+          "attend คือเข้าร่วม แบบฟอร์มไม่ใช่งานที่ไปเข้าร่วม",
+          "แบบฟอร์มต้องไปถึงแผนกการเงินก่อนเที่ยง submit ... to ... คือส่ง",
+          "discuss คือหารือ ใช้กับเรื่อง และไม่ใช้กับ to the finance section",
+          "resign คือลาออก พนักงานทุกคนไม่ต้องลาออกพร้อมแบบฟอร์ม"
+        ]
+      },
+      {
+        "id": "vof-007",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "The ______ for the report is Friday. If you send it on Saturday, it will be too late.",
+        "choices": [
+          "agenda",
+          "draft",
+          "vacancy",
+          "deadline"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องนี้เท่ากับ Friday จึงต้องเป็นวันหรือเวลา",
+          "too late แปลว่าช้าเกินไป วันศุกร์คือวันสุดท้าย",
+          "deadline คือกำหนดส่ง"
+        ],
+        "trap": "เห็น report แล้วเลือก draft เพราะเป็นเอกสารเหมือนกัน",
+        "why": [
+          "agenda คือรายการเรื่องที่จะประชุม ไม่ใช่วัน",
+          "draft คือฉบับร่าง รายงานมีฉบับร่างได้ แต่ฉบับร่างไม่ใช่วันศุกร์",
+          "vacancy คือตำแหน่งว่าง ไม่เกี่ยวกับการส่งรายงาน",
+          "ส่งวันเสาร์ถือว่าช้าไป วันศุกร์จึงเป็นวันสุดท้าย คือ deadline"
+        ]
+      },
+      {
+        "id": "vof-008",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "I have ______ the price list to this e-mail. Please open the file and check the numbers.",
+        "choices": [
+          "attached",
+          "attended",
+          "discussed",
+          "resigned"
+        ],
+        "answer": 0,
+        "steps": [
+          "open the file แปลว่าเปิดไฟล์ แสดงว่ามีไฟล์มากับอีเมล",
+          "attach ... to ... แปลว่าแนบ ... ไปกับ ...",
+          "price list คือใบราคา เป็นไฟล์ที่แนบมา"
+        ],
+        "trap": "จำสลับระหว่าง attach กับ attend",
+        "why": [
+          "ไฟล์มากับอีเมล และมี to this e-mail ตามหลัง คือแนบ",
+          "attended คือเข้าร่วมไปแล้ว ใบราคาไม่ใช่งานประชุม",
+          "discussed คือหารือแล้ว ใช้ with คน ไม่ใช้ to this e-mail",
+          "resigned คือลาออก ลาออกใบราคาไม่ได้"
+        ]
+      },
+      {
+        "id": "vof-009",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "The meeting was POSTPONED because the director was ill. The word \"POSTPONED\" is closest in meaning to ______.",
+        "choices": [
+          "cancelled",
+          "finished",
+          "delayed",
+          "recorded"
+        ],
+        "answer": 2,
+        "steps": [
+          "postpone แปลว่าเลื่อนไปวันอื่น",
+          "วาง delayed แทน: The meeting was delayed because the director was ill. ประชุมถูกเลื่อนออกไปเพราะผู้อำนวยการป่วย",
+          "cancelled ต่างกันตรงที่ไม่จัดแล้ว"
+        ],
+        "trap": "เลื่อนกับยกเลิกทำให้วันนั้นไม่มีประชุมเหมือนกัน จึงเลือกสลับ",
+        "why": [
+          "cancelled คือยกเลิก ไม่มีวันใหม่ แต่ postpone ยังจะประชุมอยู่",
+          "finished คือจบแล้ว แต่ประชุมนี้ยังไม่ได้เริ่ม",
+          "postpone คือเลื่อนออกไป ความหมายใกล้กับ delay มากที่สุด",
+          "recorded คือบันทึกไว้ เกี่ยวกับประชุมก็จริง แต่ไม่ใช่ความหมายของ postpone"
+        ]
+      },
+      {
+        "id": "vof-010",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "Sak worked hard as an office clerk for five years. Last week he got a ______ and became head of the section.",
+        "choices": [
+          "vacancy",
+          "promotion",
+          "draft",
+          "deadline"
+        ],
+        "answer": 1,
+        "steps": [
+          "became head of the section แปลว่าได้เป็นหัวหน้าแผนก",
+          "จากเสมียนเป็นหัวหน้า คือตำแหน่งสูงขึ้น",
+          "get a promotion แปลว่าได้เลื่อนตำแหน่ง"
+        ],
+        "trap": "vacancy เกี่ยวกับตำแหน่งเหมือนกัน แต่แปลว่าที่ว่าง ไม่ใช่การเลื่อนขึ้น",
+        "why": [
+          "vacancy คือตำแหน่งว่าง คนไม่ได้รับตำแหน่งว่าง แต่ได้เข้าไปทำในตำแหน่งนั้น",
+          "จากเสมียน (clerk) เป็นหัวหน้าแผนก คือได้เลื่อนตำแหน่ง",
+          "draft คือฉบับร่าง ได้ฉบับร่างแล้วไม่ได้เป็นหัวหน้า",
+          "deadline คือกำหนดส่ง ไม่ทำให้ใครเป็นหัวหน้า"
+        ]
+      },
+      {
+        "id": "vof-011",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "Who is going to write the ______ today? We need a clear record of everything that people decide.",
+        "choices": [
+          "agenda",
+          "vacancies",
+          "applicants",
+          "minutes"
+        ],
+        "answer": 3,
+        "steps": [
+          "a clear record แปลว่าบันทึกที่ชัดเจน ช่องนี้จึงเป็นบันทึก",
+          "บันทึกสิ่งที่คนตัดสินใจในที่ประชุม คือ minutes",
+          "agenda บอกได้แค่ว่าจะคุยเรื่องอะไร"
+        ],
+        "trap": "คิดว่า minutes แปลว่านาทีได้อย่างเดียว จึงตัดทิ้ง",
+        "why": [
+          "agenda เขียนก่อนประชุม บอกเรื่องที่จะคุย ยังบอกไม่ได้ว่าคนตัดสินใจอะไร",
+          "vacancies คือตำแหน่งว่าง ไม่ใช่บันทึก",
+          "applicants คือผู้สมัคร เป็นคน เขียนขึ้นมาไม่ได้",
+          "a record of everything that people decide คือบันทึกว่าตัดสินใจอะไร ตรงกับ minutes"
+        ]
+      },
+      {
+        "id": "vof-012",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "The ______ was sent out three days before the meeting, so everyone knew which topics would come up.",
+        "choices": [
+          "agenda",
+          "salary",
+          "promotion",
+          "colleague"
+        ],
+        "answer": 0,
+        "steps": [
+          "ตอนไหน: before the meeting คือก่อนประชุม",
+          "which topics would come up แปลว่าจะมีเรื่องอะไรบ้าง",
+          "รายการเรื่องที่จะคุย คือ agenda"
+        ],
+        "trap": "ไม่ได้ถามว่าเป็นก่อนหรือหลังประชุม",
+        "why": [
+          "ส่งก่อนประชุม และบอกว่าจะคุยเรื่องอะไร (which topics) คือ agenda",
+          "salary คือเงินเดือน ไม่ได้บอกหัวข้อประชุม",
+          "promotion คือการเลื่อนตำแหน่ง ส่งให้ทุกคนก่อนประชุมไม่ได้",
+          "colleague คือเพื่อนร่วมงาน เป็นคน ส่งออกไปให้ทุกคนอ่านไม่ได้"
+        ]
+      },
+      {
+        "id": "vof-013",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "Nobody has applied yet, and our section still has two ______ to fill.",
+        "choices": [
+          "applicants",
+          "colleagues",
+          "vacancies",
+          "salaries"
+        ],
+        "answer": 2,
+        "steps": [
+          "Nobody has applied yet แปลว่ายังไม่มีใครสมัคร จึงตัด applicants",
+          "to fill แปลว่าที่ต้องเติมให้เต็ม สิ่งที่เติมได้คือที่ว่าง",
+          "vacancies คือตำแหน่งว่าง"
+        ],
+        "trap": "applicant กับ vacancy อยู่ในเรื่องสมัครงานเหมือนกัน ต้องถามว่าเป็นคนหรือที่ว่าง",
+        "why": [
+          "applied แปลว่าสมัคร จึงดึงให้เลือกผู้สมัคร แต่ประโยคบอกว่ายังไม่มีใครสมัครเลย",
+          "colleagues คือเพื่อนร่วมงาน fill คือเติมให้เต็ม ใช้กับคนไม่ได้",
+          "ตำแหน่งว่างสองที่ยังรอคนมาทำ fill a vacancy คือหาคนมาลงตำแหน่ง",
+          "salaries คือเงินเดือน แผนกไม่ได้มีเงินเดือนสองก้อนไว้เติม"
+        ]
+      },
+      {
+        "id": "vof-014",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "Five ______ came for an interview on Monday, but only one of them will get the job.",
+        "choices": [
+          "vacancies",
+          "applicants",
+          "promotions",
+          "budgets"
+        ],
+        "answer": 1,
+        "steps": [
+          "came for an interview แปลว่ามาสัมภาษณ์ ช่องนี้จึงเป็นคน",
+          "only one of them will get the job มีคนเดียวที่จะได้งาน",
+          "คนที่อยากได้งานคือ applicants"
+        ],
+        "trap": "สลับ vacancy (ที่ว่าง) กับ applicant (คน)",
+        "why": [
+          "vacancies คือตำแหน่งว่าง มาสัมภาษณ์เองไม่ได้",
+          "คนที่มาสัมภาษณ์เพื่อให้ได้งานคือผู้สมัคร",
+          "promotions คือการเลื่อนตำแหน่ง ไม่ใช่คน",
+          "budgets คืองบประมาณ เป็นเงิน เดินมาสัมภาษณ์ไม่ได้"
+        ]
+      },
+      {
+        "id": "vof-015",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "After ten years at the bank, Mana decided to RESIGN. The word \"RESIGN\" is closest in meaning to ______.",
+        "choices": [
+          "write his name",
+          "ask for more pay",
+          "change his office",
+          "leave his job"
+        ],
+        "answer": 3,
+        "steps": [
+          "resign แปลว่าลาออก",
+          "วาง leave his job แทน: Mana decided to leave his job. มานะตัดสินใจออกจากงาน ความหมายเท่าเดิม"
+        ],
+        "trap": "แยก re กับ sign แล้วแปลว่าเซ็นอีกครั้ง",
+        "why": [
+          "sign คือเซ็นชื่อ แต่ resign ไม่ได้แปลว่าเขียนชื่ออีกครั้ง",
+          "ทำมาสิบปีอาจอยากได้เงินเพิ่ม แต่ resign ไม่ได้แปลว่าขอเงิน",
+          "เปลี่ยนห้องทำงานยังอยู่ที่ธนาคารเดิม ส่วน resign คือออกจากงาน",
+          "resign คือลาออก ก็คือเลิกทำงานที่นั่น"
+        ]
+      },
+      {
+        "id": "vof-016",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "The director APPROVED my request for two days off, so I will visit my parents next week. The word \"APPROVED\" is closest in meaning to ______.",
+        "choices": [
+          "agreed to",
+          "asked about",
+          "wrote down",
+          "said no to"
+        ],
+        "answer": 0,
+        "steps": [
+          "approve แปลว่าอนุมัติ request for two days off คือคำขอหยุดสองวัน",
+          "so (ดังนั้น) บอกผล ฉันจะไปหาพ่อแม่ แปลว่าได้หยุดจริง",
+          "วาง agreed to แทน: The director agreed to my request. ผู้อำนวยการตกลงตามคำขอ ความหมายเท่าเดิม"
+        ],
+        "trap": "เห็น request แล้วนึกถึงขั้นตอนขอหรือถาม ทั้งที่ approve คือขั้นที่อนุญาตแล้ว",
+        "why": [
+          "approve คืออนุมัติ ก็คือตกลงตามที่ขอ จึงได้หยุดไปหาพ่อแม่",
+          "ผู้อำนวยการอาจถามเรื่องวันลาก่อนก็ได้ แต่ approve คือตัดสินแล้วว่าให้",
+          "wrote down คือจดไว้ จดแล้วยังไม่ได้แปลว่าให้หยุด",
+          "ถ้าตอบว่าไม่ ฉันก็จะไม่ได้หยุด แต่ท้ายประโยคบอกว่าจะไปหาพ่อแม่"
+        ]
+      },
+      {
+        "id": "vof-017",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.office",
+        "stem": "Mr Prasit used to plan the staff timetable himself. Last month he ______ the job to Nok, and she now does it every week.",
+        "choices": [
+          "submitted",
+          "postponed",
+          "approved",
+          "delegated"
+        ],
+        "answer": 3,
+        "steps": [
+          "used to ... himself แปลว่าเมื่อก่อนทำเอง",
+          "she now does it every week ตอนนี้นกทำทุกสัปดาห์ งานจึงย้ายมือ",
+          "มอบงานให้คนอื่นทำแทนคือ delegate"
+        ],
+        "trap": "submit กับ delegate ใช้ to เหมือนกัน แต่ submit คือส่งเอกสาร ส่วน delegate คือมอบงานให้ทำ",
+        "why": [
+          "submitted ใช้กับการส่งเอกสารให้คนพิจารณา แต่ตอนนี้นกเป็นคนลงมือทำงานนี้เอง",
+          "postponed คือเลื่อน ถ้าเลื่อน งานนี้ก็ยังไม่มีใครทำ",
+          "approved คืออนุมัติ ใช้กับคำขอหรือแผน ไม่ตามด้วย to Nok",
+          "เดิมทำเอง ตอนนี้นกทำแทน คือมอบงานให้ delegate ... to ..."
+        ]
+      },
+      {
+        "id": "vof-018",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.office",
+        "stem": "The ______ told us what the meeting would cover. The ______, which came a week after it, told us what had been agreed.",
+        "choices": [
+          "minutes / agenda",
+          "agenda / deadline",
+          "agenda / minutes",
+          "draft / vacancy"
+        ],
+        "answer": 2,
+        "steps": [
+          "ช่องแรก what the meeting would cover คือเรื่องที่จะคุย จึงเป็นก่อนประชุม",
+          "ช่องหลัง a week after it คือหนึ่งสัปดาห์หลังประชุม และ had been agreed คือตกลงไปแล้ว",
+          "ก่อนประชุม agenda หลังประชุม minutes"
+        ],
+        "trap": "จำคู่นี้ได้แต่สลับก่อนกับหลัง",
+        "why": [
+          "สลับเวลากัน ตัวแรกมาก่อนประชุม ต้องเป็นรายการเรื่องที่จะคุย",
+          "ช่องแรกถูก แต่ deadline เป็นวัน บอกไม่ได้ว่าตกลงอะไรกัน",
+          "ก่อนประชุมมี agenda บอกเรื่องที่จะคุย หลังประชุมมี minutes บอกเรื่องที่ตกลง",
+          "draft คือร่างของเอกสารอะไรก็ได้ ส่วน vacancy คือตำแหน่งว่าง บอกผลประชุมไม่ได้"
+        ]
+      },
+      {
+        "id": "vof-019",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.office",
+        "stem": "They met for two hours to ______ the cost of the new building.",
+        "choices": [
+          "talk",
+          "discuss",
+          "attend",
+          "apply"
+        ],
+        "answer": 1,
+        "steps": [
+          "มาเจอกันสองชั่วโมง ช่องนี้แปลว่าคุยหรือหารือ",
+          "เหลือ talk กับ discuss ให้ดูคำหลังช่องว่าง",
+          "หลังช่องว่างเป็น the cost ทันที ไม่มี about จึงใช้ discuss"
+        ],
+        "trap": "แปลว่าคุยเหมือนกัน จึงไม่ได้ดูว่าหลังช่องว่างไม่มี about",
+        "why": [
+          "ความหมายใช่ แต่ talk ต้องมี about ก่อนถึงเรื่อง คือ talk about the cost",
+          "discuss ตามด้วยเรื่องที่คุยได้เลย discuss the cost คือหารือเรื่องค่าใช้จ่าย",
+          "attend ใช้กับงานที่ไปร่วม เช่น ประชุม ค่าใช้จ่ายไม่ใช่งาน",
+          "apply คือสมัครหรือขอ และต้องตามด้วย for หรือ to"
+        ]
+      },
+      {
+        "id": "vof-020",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.office",
+        "stem": "After Suda ______, there was a ______ in the section, and the office began to look for a new person.",
+        "choices": [
+          "resigned / vacancy",
+          "resigned / salary",
+          "signed / colleague",
+          "attended / vacancy"
+        ],
+        "answer": 0,
+        "steps": [
+          "ท้ายประโยคบอกว่าต้องหาคนใหม่ แปลว่ามีคนออกไป",
+          "ช่องแรกจึงเป็นลาออก คือ resigned",
+          "คนออกแล้วเหลือตำแหน่งว่าง คือ vacancy"
+        ],
+        "trap": "resigned กับ signed ต่างกันแค่ re แต่ความหมายคนละเรื่อง",
+        "why": [
+          "สุดาลาออก จึงมีตำแหน่งว่าง สำนักงานเลยต้องหาคนใหม่",
+          "ช่องแรกถูก แต่ salary คือเงินเดือน การมีเงินเดือนไม่ใช่เหตุให้หาคนใหม่",
+          "signed คือเซ็นชื่อ ไม่ได้ทำให้ต้องหาคนแทน และถ้ามีเพื่อนร่วมงานครบ ก็ไม่ต้องหา",
+          "ช่องหลังถูก แต่ attended คือเข้าร่วม และต้องบอกว่าเข้าร่วมอะไร"
+        ]
+      }
+    ]
+  }
+}

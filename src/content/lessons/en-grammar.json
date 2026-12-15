@@ -1,14 +1,14 @@
 {
   "skill": "en-grammar",
   "title": "ไวยากรณ์: หาคำบอกใบ้ แล้วใช้กฎที่เจอบ่อย",
-  "minutes": 15,
+  "minutes": 20,
   "goal": "มองออกว่าข้อนั้นวัดเรื่องอะไรจากคำบอกใบ้ในประโยค แล้วใช้กฎหลักตอบได้ทั้งแบบเติมคำและแบบหาที่ผิด",
   "sections": [
     {
       "heading": "เริ่มจากโครงประโยค: ประธานหนึ่ง กริยาหลักหนึ่ง",
       "paragraphs": [
         "ภาษาไทยวางกริยาติดกันได้ เช่น ไปซื้อกิน แต่อังกฤษหนึ่งประโยคมีกริยาหลักชุดเดียว ถ้าจะมีเพิ่มต้องมีคำเชื่อม",
-        "ให้หาประธานตัวจริงก่อน แล้วตัดส่วนขยายที่ขึ้นต้นด้วย of, in, with, who, which ทิ้ง กริยาต้องตามประธานตัวจริง"
+        "ประธานคือคนหรือสิ่งที่ประโยคพูดถึง ถ้ามีหนึ่งเรียกว่าเอกพจน์ ใช้ is, has, was ถ้ามีมากกว่าหนึ่งเรียกว่าพหูพจน์ ใช้ are, have, were (ยกเว้น I ใช้ am, have, was และ you ใช้ are, have, were เสมอ) ก่อนเลือกกริยา ให้ตัดส่วนที่ขึ้นต้นด้วย of, in, with, who, which ออก คำนามที่เหลืออยู่หน้ากริยามักเป็นประธานตัวจริง แล้วเลือกกริยาตามคำนั้น"
       ],
       "list": [
         "The box of old files is heavy. ประธานคือ box ไม่ใช่ files",
@@ -17,12 +17,52 @@
         "Most of, Some of, All of ให้ดูคำหลัง of เช่น Some of the files are old. แต่ Some of the water is cold.",
         "Neither A nor B และ Either A or B กริยาตามตัวที่อยู่ใกล้กริยา",
         "The man standing there is my boss. มี is เป็นกริยาหลักแล้ว standing จึงเป็นส่วนขยาย"
+      ],
+      "examples": [
+        {
+          "show": "My sister _____ at a bank. (works / is work)\nน้องสาวฉันทำงานที่ธนาคาร",
+          "notes": [
+            "ประธานคือคนหรือสิ่งที่ประโยคพูดถึง ในที่นี้คือ My sister",
+            "กริยาคือคำที่บอกว่าทำอะไรหรือเป็นอย่างไร เช่น work (ทำงาน) และ is (เป็น อยู่ คือ)",
+            "is work มีกริยาสองตัววางติดกัน ใช้ไม่ได้ ต้องเลือกตัวเดียว",
+            "น้องสาวมีคนเดียว work จึงเติม s เป็น works"
+          ],
+          "answer": "My sister works at a bank."
+        },
+        {
+          "show": "The price of these shoes _____ high. (is / are)\nราคาของรองเท้าพวกนี้สูง",
+          "notes": [
+            "of these shoes (ของรองเท้าพวกนี้) มาบอกเพิ่มว่าราคาของอะไร ส่วนแบบนี้เรียกว่าส่วนขยาย ให้ตัดออกก่อน",
+            "ก่อนตัด: The price of these shoes _____ high.",
+            "หลังตัด: The price _____ high. ประธานคือ price (ราคา)",
+            "price มีหนึ่ง เรียกว่าเอกพจน์ ใช้ is ส่วน shoes ที่อยู่ติดช่องว่างเป็นตัวลวง"
+          ],
+          "answer": "The price of these shoes is high."
+        },
+        {
+          "show": "Most of these shoes _____ old. (is / are)\nรองเท้าพวกนี้ส่วนใหญ่เก่า",
+          "notes": [
+            "หน้าตาคล้ายตัวอย่างที่แล้ว แต่ขึ้นต้นด้วย Most of (ส่วนใหญ่ของ)",
+            "Most บอกแค่ปริมาณ ต้องดูคำหลัง of ว่าเป็นอะไร ที่นี่คือ shoes",
+            "shoes มีหลายข้าง มีมากกว่าหนึ่งเรียกว่าพหูพจน์ ใช้ are"
+          ],
+          "answer": "Most of these shoes are old."
+        },
+        {
+          "show": "The woman wearing a red hat _____ my teacher. (is / being)\nผู้หญิงที่ใส่หมวกแดงคือครูของฉัน",
+          "notes": [
+            "wearing a red hat (ที่ใส่หมวกแดง) บอกว่าผู้หญิงคนไหน เป็นส่วนขยาย",
+            "ตัดออกแล้วเหลือ The woman _____ my teacher. ยังไม่มีกริยาหลัก",
+            "กริยาเติม ing ตัวเดียวอย่าง being เป็นกริยาหลักไม่ได้"
+          ],
+          "answer": "The woman wearing a red hat is my teacher."
+        }
       ]
     },
     {
       "heading": "เวลา: มองหาคำบอกเวลาก่อน",
       "paragraphs": [
-        "กริยาไทยไม่เปลี่ยนรูป แต่อังกฤษเปลี่ยนตามเวลา คำบอกเวลาในประโยคมักบอกคำตอบ"
+        "กริยาไทยไม่เปลี่ยนรูป แต่อังกฤษเปลี่ยนตามเวลา เช่น go เป็น V1 (รูปปกติ) went เป็น V2 (รูปอดีต) gone เป็น V3 (ใช้หลัง have หรือ be) และ going เป็น V-ing คำบอกเวลาในประโยคมักบอกคำตอบ"
       ],
       "table": {
         "head": [
@@ -67,7 +107,45 @@
             "Call me when you arrive."
           ]
         ]
-      }
+      },
+      "examples": [
+        {
+          "show": "I _____ my uncle last night. (saw / have seen)\nเมื่อคืนฉันเจอลุง",
+          "notes": [
+            "กริยาอังกฤษมีสามรูปหลัก V1 รูปปกติ see, V2 รูปอดีต saw, V3 รูปที่สาม seen",
+            "คำบอกเวลาคือ last night (เมื่อคืน) เรื่องจบไปแล้ว ใช้ V2",
+            "have seen คือ have + V3 ใช้กับเรื่องที่โยงมาถึงตอนนี้ จึงไม่ใช้กับ last night"
+          ],
+          "answer": "I saw my uncle last night."
+        },
+        {
+          "show": "I _____ my uncle since last year. (did not see / have not seen)\nฉันไม่ได้เจอลุงเลยตั้งแต่ปีที่แล้ว",
+          "notes": [
+            "คราวนี้มี since (ตั้งแต่) นำหน้า last year",
+            "since บอกว่าเริ่มปีที่แล้ว แล้วยาวมาจนถึงตอนนี้",
+            "เรื่องที่ยาวมาถึงตอนนี้ใช้ have + V3 คือ have not seen"
+          ],
+          "answer": "I have not seen my uncle since last year."
+        },
+        {
+          "show": "Please be quiet. The baby _____ right now. (sleeps / is sleeping)\nเงียบหน่อยนะ ตอนนี้เด็กกำลังหลับ",
+          "notes": [
+            "คำบอกเวลาคือ right now (ตอนนี้)",
+            "เรื่องที่กำลังเกิดใช้ is + V-ing โดย V-ing คือกริยาเติม ing เช่น sleep เป็น sleeping",
+            "sleeps ใช้กับเรื่องที่เป็นประจำ เช่น The baby sleeps at noon every day."
+          ],
+          "answer": "The baby is sleeping right now."
+        },
+        {
+          "show": "I will cook dinner when Mom _____ home. (gets / will get)\nฉันจะทำมื้อเย็นเมื่อแม่กลับถึงบ้าน",
+          "notes": [
+            "แม่ยังไม่กลับ เป็นเรื่องอนาคต จึงอยากใส่ will",
+            "แต่ when ตรงนี้แปลว่าเมื่อ ส่วนที่ตามหลังใช้ V1 ไม่ใส่ will",
+            "Mom มีคนเดียว V1 จึงเติม s เป็น gets ส่วน will อยู่ในส่วน I will cook แล้ว"
+          ],
+          "answer": "I will cook dinner when Mom gets home."
+        }
+      ]
     },
     {
       "heading": "ทำเอง หรือถูกทำ",
@@ -79,6 +157,44 @@
         "The form must be signed. หลัง must ใช้ be + V3",
         "The road is being repaired. กำลังถูกซ่อม",
         "ส่วนขยายก็ใช้หลักเดียวกัน: the man standing there (ยืนเอง) กับ the letter signed by the director (ถูกเซ็น)"
+      ],
+      "examples": [
+        {
+          "show": "The thief _____ the bag last night. (stole / was stolen)\nเมื่อคืนโจรขโมยกระเป๋า",
+          "notes": [
+            "ประธานคือ The thief (โจร) ถามว่าโจรทำเองหรือถูกทำ",
+            "โจรเป็นคนลงมือขโมย จึงทำเอง ใช้กริยาธรรมดา",
+            "last night เป็นอดีต ใช้ V2 ของ steal คือ stole"
+          ],
+          "answer": "The thief stole the bag last night."
+        },
+        {
+          "show": "The bag _____ last night. (stole / was stolen)\nเมื่อคืนกระเป๋าถูกขโมย",
+          "notes": [
+            "ประธานเปลี่ยนเป็น The bag (กระเป๋า) กระเป๋าขโมยเองไม่ได้ มันถูกขโมย",
+            "ถูกทำใช้ be + V3 โดย be คือ is, am, are, was, were",
+            "อดีตและมีใบเดียวใช้ was ส่วน V3 ของ steal คือ stolen"
+          ],
+          "answer": "The bag was stolen last night."
+        },
+        {
+          "show": "The cat _____ on the chair is mine. (sleeping / slept)\nแมวที่นอนอยู่บนเก้าอี้เป็นของฉัน",
+          "notes": [
+            "กริยาหลักคือ is แล้ว ช่องว่างจึงเป็นส่วนขยายที่บอกว่าแมวตัวไหน",
+            "แมวนอนเอง ทำเองใช้ V-ing",
+            "ถ้าใส่ slept จะมีกริยาหลักสองตัว คือ slept กับ is"
+          ],
+          "answer": "The cat sleeping on the chair is mine."
+        },
+        {
+          "show": "The cake _____ by my aunt was very sweet. (making / made)\nเค้กที่ป้าทำหวานมาก",
+          "notes": [
+            "กริยาหลักคือ was แล้ว ช่องว่างเป็นส่วนขยายที่บอกว่าเค้กก้อนไหน",
+            "เค้กทำตัวเองไม่ได้ มันถูกทำ คำว่า by my aunt (โดยป้า) บอกคนทำ",
+            "ถูกทำใช้ V3 ของ make คือ made"
+          ],
+          "answer": "The cake made by my aunt was very sweet."
+        }
       ]
     },
     {
@@ -114,7 +230,45 @@
             "would have + V3: If I had known, I would have come."
           ]
         ]
-      }
+      },
+      "examples": [
+        {
+          "show": "If I finish early, I _____ you. (will call / would call)\nถ้าฉันเสร็จเร็ว ฉันจะโทรหาคุณ",
+          "notes": [
+            "เรื่องนี้เป็นไปได้จริง ฉันอาจเสร็จเร็วก็ได้",
+            "ส่วน If ใช้ finish เป็น V1",
+            "V1 เข้าคู่กับ will + V1 คือ will call"
+          ],
+          "answer": "If I finish early, I will call you."
+        },
+        {
+          "show": "If the shop _____ open tomorrow, I will buy some rice. (is / will be)\nถ้าพรุ่งนี้ร้านเปิด ฉันจะซื้อข้าวสาร",
+          "notes": [
+            "เห็น tomorrow แล้วอยากใส่ will ตรงนี้คือกับดัก",
+            "ช่องว่างอยู่ในส่วน If ซึ่งใช้ V1 แม้เป็นเรื่องอนาคต",
+            "will มีอยู่แล้วในส่วนหลัก I will buy"
+          ],
+          "answer": "If the shop is open tomorrow, I will buy some rice."
+        },
+        {
+          "show": "I have no car. If I _____ a car, I would drive to work. (have / had)\nฉันไม่มีรถ ถ้ามีรถ ฉันคงขับไปทำงาน",
+          "notes": [
+            "ความจริงคือไม่มีรถ ประโยค If จึงเป็นการสมมติ",
+            "ส่วนหลักใช้ would drive เป็น would + V1",
+            "would + V1 เข้าคู่กับ V2 ในส่วน If V2 ของ have คือ had แม้จะพูดถึงตอนนี้"
+          ],
+          "answer": "If I had a car, I would drive to work."
+        },
+        {
+          "show": "She woke up late yesterday. If she had set the alarm, she _____ up on time yesterday. (would wake / would have woken)\nเมื่อวานเธอตื่นสาย ถ้าตั้งปลุกไว้ เมื่อวานเธอคงตื่นทันเวลา",
+          "notes": [
+            "yesterday คือเมื่อวาน เรื่องจบแล้ว แก้ไม่ได้แล้ว",
+            "ส่วน If ใช้ had set เป็น had + V3 (set ทั้งสามรูปเขียนเหมือนกัน)",
+            "had + V3 เข้าคู่กับ would have + V3 และ V3 ของ wake คือ woken"
+          ],
+          "answer": "If she had set the alarm, she would have woken up on time yesterday."
+        }
+      ]
     },
     {
       "heading": "กริยาตามหลังกริยา และคำที่มาเป็นคู่",
@@ -124,11 +278,48 @@
       "list": [
         "ตามด้วย to + V1: want, decide, plan, hope, agree, manage",
         "ตามด้วย V-ing: enjoy, avoid, finish, mind, suggest",
-        "หลังบุพบทใช้ V-ing: good at writing, look forward to meeting",
+        "บุพบทคือคำเล็กที่อยู่หน้าคำนาม เช่น at, in, of, about หลังบุพบทใช้ V-ing: good at writing ส่วน to ใน look forward to ก็เป็นบุพบท จึงเป็น look forward to meeting",
         "remember to lock แปลว่าอย่าลืมล็อก ส่วน remember locking แปลว่าจำได้ว่าล็อกไปแล้ว",
         "must not แปลว่าห้าม ส่วน don't have to แปลว่าไม่จำเป็นต้อง",
         "คู่กับบุพบท: responsible for, interested in, depend on, different from",
         "เวลา: at นาฬิกา, on วัน, in เดือนกับปี ส่วน by แปลว่าภายใน และ until แปลว่าจนถึง"
+      ],
+      "examples": [
+        {
+          "show": "1) I want _____ English. (ฉันอยากเรียนภาษาอังกฤษ)\n2) I enjoy _____ English. (ฉันสนุกกับการเรียนภาษาอังกฤษ)\nแต่ละข้อใช้คำไหน (to learn / learning)",
+          "notes": [
+            "สองประโยคต่างกันแค่กริยาตัวหน้า want กับ enjoy",
+            "ข้อ 1 หลัง want ใช้ to + V1 ได้ want to learn",
+            "ข้อ 2 หลัง enjoy ใช้ V-ing ได้ enjoy learning"
+          ],
+          "answer": "ข้อ 1 to learn ข้อ 2 learning"
+        },
+        {
+          "show": "It is raining. Please remember _____ your umbrella when you go out. (to take / taking)\nฝนตกอยู่ อย่าลืมเอาร่มไปด้วยตอนออกไป",
+          "notes": [
+            "ตอนพูดยังไม่ได้ออกไป ร่มยังไม่ได้หยิบ",
+            "remember to take คืออย่าลืมหยิบ เป็นเรื่องที่ยังต้องทำ",
+            "remember taking คือจำได้ว่าหยิบไปแล้ว จึงไม่เข้ากับเรื่อง"
+          ],
+          "answer": "Please remember to take your umbrella."
+        },
+        {
+          "show": "The museum is free. You _____ buy a ticket. (must not / don't have to)\nพิพิธภัณฑ์เข้าฟรี คุณไม่ต้องซื้อตั๋ว",
+          "notes": [
+            "free ตรงนี้แปลว่าไม่เสียเงิน",
+            "must not แปลว่าห้าม จะกลายเป็นห้ามซื้อตั๋ว ซึ่งไม่ใช่ความหมายนี้",
+            "don't have to แปลว่าไม่จำเป็นต้อง เข้ากับการเข้าฟรี"
+          ],
+          "answer": "You don't have to buy a ticket."
+        },
+        {
+          "show": "1) I must pay the bill _____ Friday. After that, I must pay extra. (ต้องจ่ายบิลภายในวันศุกร์ หลังจากนั้นต้องจ่ายเพิ่ม)\n2) I will stay at my aunt's house _____ Friday. Then I will go home. (จะพักบ้านป้าจนถึงวันศุกร์ แล้วกลับบ้าน)\nแต่ละข้อใช้คำไหน (by / until)",
+          "notes": [
+            "ข้อ 1 จ่ายครั้งเดียว จะจ่ายวันไหนก็ได้ ขอแค่ไม่เกินวันศุกร์ ใช้ by (ภายใน)",
+            "ข้อ 2 การพักกินเวลาต่อเนื่องไปจนถึงวันศุกร์ ใช้ until (จนถึง)"
+          ],
+          "answer": "ข้อ 1 by Friday ข้อ 2 until Friday"
+        }
       ]
     },
     {
@@ -159,30 +350,142 @@
       "list": [
         "พูดถึงคน: who มักตามด้วยกริยา เช่น the man who called ส่วน whose ตามด้วยคำนาม เช่น the man whose car broke down",
         "พูดถึงสถานที่: where ตามด้วยประโยคที่ครบแล้ว เช่น the room where we met ส่วน which ตามด้วยส่วนที่ยังขาดประธานหรือกรรม เช่น the room which we used"
+      ],
+      "examples": [
+        {
+          "show": "We stayed home _____ the storm. (because / because of)\nเราอยู่บ้านเพราะพายุ",
+          "notes": [
+            "ดูคำหลังช่องว่าง มีแค่ the storm (พายุ) แล้วจบประโยค",
+            "the storm เป็นคำนาม คือคำเรียกคน สัตว์ สิ่งของหรือเรื่อง ไม่มีกริยาตามมา",
+            "ตามด้วยคำนามใช้ because of"
+          ],
+          "answer": "We stayed home because of the storm."
+        },
+        {
+          "show": "We stayed home _____ the storm was strong. (because / because of)\nเราอยู่บ้านเพราะพายุแรง",
+          "notes": [
+            "ดูคำหลังช่องว่าง คราวนี้มี the storm แล้วมี was ต่อ",
+            "the storm เป็นประธาน was เป็นกริยา ครบเป็นประโยค",
+            "ตามด้วยประโยคใช้ because อย่าหยุดดูแค่คำว่า storm"
+          ],
+          "answer": "We stayed home because the storm was strong."
+        },
+        {
+          "show": "_____ the high price, many people bought the phone. (Although / Despite)\nแม้ราคาสูง คนจำนวนมากก็ซื้อโทรศัพท์รุ่นนี้",
+          "notes": [
+            "สองคำนี้แปลว่าแม้ว่าเหมือนกัน ต้องตัดสินจากคำที่ตามมา",
+            "จากช่องว่างถึงเครื่องหมายจุลภาคมีแค่ the high price (ราคาสูง) ไม่มีกริยา เป็นคำนาม",
+            "ตามด้วยคำนามใช้ Despite ถ้าเป็น the price was high จึงใช้ Although"
+          ],
+          "answer": "Despite the high price, many people bought the phone."
+        },
+        {
+          "show": "1) This is the house _____ my father built. (นี่คือบ้านที่พ่อสร้าง)\n2) This is the house _____ my father was born. (นี่คือบ้านที่พ่อเกิด)\nแต่ละข้อใช้คำไหน (where / which)",
+          "notes": [
+            "ข้อ 1 ดูส่วนหลัง my father built แปลว่าพ่อสร้าง ยังขาดว่าสร้างอะไร สิ่งที่ถูกกระทำแบบนี้เรียกว่ากรรม ส่วนที่ยังขาดใช้ which",
+            "ข้อ 2 ดูส่วนหลัง my father was born แปลว่าพ่อเกิด ครบแล้ว ไม่ขาดอะไร ใช้ where (ที่ซึ่ง)",
+            "คำว่า house เป็นสถานที่ทั้งสองข้อ จึงดูแค่คำหน้าไม่ได้"
+          ],
+          "answer": "ข้อ 1 which ข้อ 2 where"
+        }
       ]
     },
     {
       "heading": "ชนิดของคำ คำนำหน้า และจำนวน",
       "list": [
-        "ขยายคำนามใช้ adjective: a careful driver ส่วนขยายกริยาใช้ adverb: drive carefully",
+        "adjective คือคำบอกลักษณะของคำนาม: a careful driver (คนขับที่ระวัง) ส่วน adverb คือคำบอกว่าทำอย่างไร: drive carefully (ขับอย่างระวัง)",
         "หลัง a, the, my หรือ adjective มักเป็นคำนาม: a final decision",
         "คำนามมักลงท้าย -tion, -ment, -ness, -ity ส่วน adverb มักลงท้าย -ly",
         "a หรือ an ดูที่เสียง: an hour, a university",
         "นับได้ใช้ many, few ส่วนนับไม่ได้ใช้ much, little เช่น many forms, much time",
         "เทียบสองสิ่งใช้ -er หรือ more คู่กับ than สามสิ่งขึ้นไปใช้ the -est หรือ the most",
         "หลังบุพบทใช้ me, him, her, us, them เช่น between you and me"
+      ],
+      "examples": [
+        {
+          "show": "1) She has a _____ voice. (เธอมีเสียงเบา)\n2) She speaks _____. (เธอพูดเสียงเบา)\nแต่ละข้อใช้คำไหน (quiet / quietly)",
+          "notes": [
+            "ข้อ 1 ช่องว่างบอกลักษณะของ voice (เสียง) ซึ่งเป็นคำนาม คำที่บอกลักษณะคำนามเรียกว่า adjective คือ quiet",
+            "ข้อ 2 ช่องว่างบอกว่า speaks (พูด) อย่างไร ซึ่งเป็นกริยา คำที่บอกว่าทำอย่างไรเรียกว่า adverb คือ quietly"
+          ],
+          "answer": "ข้อ 1 quiet ข้อ 2 quietly"
+        },
+        {
+          "show": "1) How _____ water do you drink every day? (ดื่มน้ำวันละเท่าไร)\n2) How _____ glasses of water do you drink every day? (ดื่มน้ำวันละกี่แก้ว)\nแต่ละข้อใช้คำไหน (many / much)",
+          "notes": [
+            "ดูคำที่ติดหลังช่องว่าง ข้อ 1 คือ water ข้อ 2 คือ glasses",
+            "น้ำนับเป็นหนึ่งน้ำ สองน้ำไม่ได้ เป็นคำนามนับไม่ได้ ใช้ much",
+            "แก้วนับได้ หนึ่งแก้ว สองแก้ว ใช้ many"
+          ],
+          "answer": "ข้อ 1 much ข้อ 2 many"
+        },
+        {
+          "show": "1) He is _____ honest man. (เขาเป็นคนซื่อสัตย์)\n2) She wears _____ uniform. (เธอใส่เครื่องแบบ)\nแต่ละข้อใช้คำไหน (a / an)",
+          "notes": [
+            "ฟังเสียงแรกของคำถัดไป อย่าดูตัวสะกด ถ้าขึ้นต้นด้วยเสียงสระ (เสียง อ) ใช้ an",
+            "honest อ่านว่า ออเนสต์ ตัว h ไม่ออกเสียง เสียงแรกเป็นสระ ใช้ an",
+            "uniform อ่านว่า ยูนิฟอร์ม เสียงแรกคือ ย แม้จะเขียนด้วย u ก็ใช้ a"
+          ],
+          "answer": "ข้อ 1 an honest man ข้อ 2 a uniform"
+        },
+        {
+          "show": "1) This bag is _____ than that one. (ใบนี้ถูกกว่าใบนั้น)\n2) This is the _____ bag in the shop. (นี่คือใบที่ถูกที่สุดในร้าน)\nแต่ละข้อใช้คำไหน (cheaper / cheapest)",
+          "notes": [
+            "ข้อ 1 เทียบสองใบ และมี than (กว่า) ใช้รูปที่เติม er",
+            "ข้อ 2 เทียบกับทุกใบในร้าน และมี the อยู่หน้าช่องว่าง ใช้รูปที่เติม est"
+          ],
+          "answer": "ข้อ 1 cheaper ข้อ 2 cheapest"
+        }
       ]
     },
     {
       "heading": "ใช่ไหม และการเล่าคำถามต่อ",
       "paragraphs": [
-        "ไทยใช้ ใช่ไหม ได้ทุกประโยค แต่อังกฤษต้องกลับขั้วและใช้กริยาช่วยตัวเดิม ส่วนคำถามที่เล่าต่อไม่เรียงแบบคำถามแล้ว"
+        "ไทยใช้ ใช่ไหม ได้ทุกประโยค แต่อังกฤษต้องทำให้ส่วนท้ายตรงข้ามกับส่วนหน้า ส่วนหน้าไม่มี not ส่วนท้ายต้องมี ส่วนหน้ามี not ส่วนท้ายต้องไม่มี แล้วใช้คำตัวเดิม เช่น is, can, will หรือ have ที่มี V3 ตามหลัง ถ้าไม่มีคำพวกนี้ให้ใช้ do, does หรือ did เช่น You have a car, don't you? ส่วนคำถามที่เล่าต่อไม่เรียงแบบคำถามแล้ว"
       ],
       "list": [
         "You are ready, aren't you? หน้าบอกเล่า หลังปฏิเสธ",
         "She never smokes, does she? มี never ถือว่าปฏิเสธ หลังจึงเป็นบอกเล่า",
         "ถามตรง: Where do you live? เล่าต่อ: He asked me where I lived.",
         "หลัง said หรือ asked ในอดีต ปกติให้ถอยเวลาหนึ่งขั้น: has sent เป็น had sent"
+      ],
+      "examples": [
+        {
+          "show": "1) Tom can cook, _____? (ทอมทำอาหารเป็นใช่ไหม)\n2) Tom can't cook, _____? (ทอมทำอาหารไม่เป็นใช่ไหม)\nแต่ละข้อใช้คำไหน (can he / can't he)",
+          "notes": [
+            "ดูว่าข้างหน้ามี not ไหม ข้อ 1 ไม่มี ข้อ 2 มี เพราะ can't คือ can + not",
+            "ส่วนท้ายต้องตรงข้ามกับข้างหน้า ข้างหน้าไม่มี not ข้างหลังต้องมี",
+            "ใช้ can ตัวเดิม แล้วเปลี่ยน Tom เป็น he"
+          ],
+          "answer": "ข้อ 1 can't he ข้อ 2 can he"
+        },
+        {
+          "show": "Your sister works here, _____? (isn't she / doesn't she)\nพี่สาวคุณทำงานที่นี่ใช่ไหม",
+          "notes": [
+            "ข้างหน้าไม่มี not ข้างหลังจึงต้องมี not ทั้งสองตัวเลือกผ่านข้อนี้",
+            "ดูกริยาข้างหน้า คือ works ไม่ใช่ is จึงใช้ isn't ไม่ได้",
+            "works ไม่มีกริยาช่วย ต้องยืม does มาใช้ แล้วเติม not เป็น doesn't"
+          ],
+          "answer": "Your sister works here, doesn't she?"
+        },
+        {
+          "show": "ถามตรง: Where is the key? (กุญแจอยู่ไหน)\nเล่าต่อ: She asked me where _____. (the key was / was the key)\nเธอถามฉันว่ากุญแจอยู่ที่ไหน",
+          "notes": [
+            "ตอนถามตรง กริยา is อยู่หน้า the key",
+            "ตอนเล่าต่อ ไม่ใช่คำถามแล้ว ให้กลับมาเรียง the key ก่อน แล้วตามด้วยกริยา",
+            "asked เป็นอดีต is จึงถอยเป็น was"
+          ],
+          "answer": "She asked me where the key was."
+        },
+        {
+          "show": "1) Where _____? (กุญแจอยู่ไหน)\n2) Do you know where _____? (คุณรู้ไหมว่ากุญแจอยู่ไหน)\nแต่ละข้อใช้คำไหน (is the key / the key is)",
+          "notes": [
+            "ข้อ 1 ถามที่อยู่ของกุญแจตรง ๆ ใช้ลำดับคำถาม is มาก่อน",
+            "ข้อ 2 ส่วนที่เป็นคำถามคือ Do you know แล้ว ส่วนหลัง where จึงเรียงแบบบอกเล่า the key มาก่อน",
+            "ข้อ 2 ลงท้ายด้วยเครื่องหมายคำถาม แต่ไม่ได้แปลว่าต้องสลับคำหลัง where"
+          ],
+          "answer": "ข้อ 1 is the key ข้อ 2 the key is"
+        }
       ]
     }
   ],

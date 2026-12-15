@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { IBM_Plex_Sans_Thai, IBM_Plex_Sans_Thai_Looped } from 'next/font/google';
+import localFont from 'next/font/local';
 import { connection } from 'next/server';
 import type { ReactNode } from 'react';
 import './globals.css';
@@ -7,6 +8,11 @@ import './globals.css';
 const ui = IBM_Plex_Sans_Thai({ subsets: ['thai', 'latin'], weight: ['400', '600', '700'], variable: '--font-ui', display: 'swap' });
 /** Thai letters with loops, as printed in real exam papers: easier to read in long passages. */
 const looped = IBM_Plex_Sans_Thai_Looped({ subsets: ['thai', 'latin'], weight: ['400', '600'], variable: '--font-looped', display: 'swap' });
+/** Only ≮ ≯ ≰ ≱, drawn in `scripts/signs-font.ts`: the Thai typeface lacks them and browsers then misplace the stroke. */
+const signs = localFont({
+  src: [{ path: './fonts/signs-400.ttf', weight: '400' }, { path: './fonts/signs-700.ttf', weight: '700' }],
+  variable: '--font-signs', display: 'swap', preload: false, adjustFontFallback: false, declarations: [{ prop: 'unicode-range', value: 'U+226E-2271' }],
+});
 
 export const metadata: Metadata = {
   title: { default: 'Korpor ฝึกสอบ ก.พ. ภาค ก', template: '%s | Korpor' },
@@ -20,5 +26,5 @@ export const viewport: Viewport = {
 export default async function RootLayout({ children }: { children: ReactNode }): Promise<ReactNode> {
   // Every page carries a fresh CSP nonce, so none may be prerendered.
   await connection();
-  return <html lang="th" className={`${ui.variable} ${looped.variable}`}><body>{children}</body></html>;
+  return <html lang="th" className={`${ui.variable} ${looped.variable} ${signs.variable}`}><body>{children}</body></html>;
 }

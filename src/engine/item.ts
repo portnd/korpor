@@ -50,6 +50,8 @@ export interface Item {
   steps: string[];
   /** The mistake this question is built to catch. */
   trap?: string | undefined;
+  /** One reason per choice, in the order of `choices`. */
+  why?: string[] | undefined;
   /** Legal or factual basis. */
   source?: string | undefined;
 }

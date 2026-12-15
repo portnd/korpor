@@ -1,0 +1,1256 @@
+{
+  "id": "en-purpose",
+  "skill": "en-reading",
+  "order": 305,
+  "title": "จดหมาย อีเมล ประกาศ: ใครเขียนถึงใคร เขียนมาทำไม",
+  "minutes": 15,
+  "goal": "บอกได้ว่าใครเขียนถึงใคร เขียนมาเพื่ออะไร และใครต้องทำอะไรต่อ",
+  "patterns": [
+    "en-reading.purpose"
+  ],
+  "stimuli": [
+    {
+      "id": "epu-lesson-snacks",
+      "title": "E-mail: Coffee on 14 March",
+      "text": "Dear Khun Somjai,\n\nThank you for the lovely lunch last week. Our team enjoyed it very much.\n\nWe will hold a meeting for 25 people on 14 March, and we need coffee and snacks at 10 a.m. Could you send us a price list by Friday?\n\nBest regards,\nArthit\nPlanning Section"
+    },
+    {
+      "id": "epu-lesson-cook",
+      "title": "Letter: The post of cook",
+      "text": "Dear Sir or Madam,\n\nI saw on your notice board that your school is looking for a cook. I have cooked for a children's home for six years. I can plan healthy meals, and I always keep the kitchen clean.\n\nI enclose my CV and two letters from people I have worked for. I can come for an interview on any afternoon.\n\nYours faithfully,\nPranee J."
+    },
+    {
+      "id": "epu-lesson-gate",
+      "title": "Notice: The back gate",
+      "text": "NOTICE TO ALL STAFF\n\nThe back gate will be locked at 6 p.m. every day from 1 August. If you leave after that time, please use the front gate.\n\nThe guard will still open the back gate for delivery trucks. Thank you for your help.\n\nBuilding Services"
+    },
+    {
+      "id": "epu-lesson-talk",
+      "title": "E-mail: Your talk in May",
+      "text": "Dear Dr Vichai,\n\nThank you for offering to give a talk to our new staff in May. Your last talk was very popular.\n\nUnfortunately, our training room is being repaired until the end of June, and we have no other room that is large enough. We would be glad to hear from you again in July.\n\nYours sincerely,\nKamon\nTraining Section"
+    },
+    {
+      "id": "epu-lesson-garden",
+      "title": "Advertisement: A tidy garden",
+      "text": "NO TIME FOR YOUR GARDEN?\n\nWe cut grass, trim trees and take the leaves away. You do not even have to be at home. Tell us what you need, and we will send you a price on the same day.\n\nWe work in all parts of the town, from Monday to Saturday.\n\nCall Green Hands, 9 a.m. to 5 p.m."
+    },
+    {
+      "id": "epu-lesson-keys",
+      "title": "Memo: New door cards",
+      "text": "To: Section heads\nFrom: Wirat, Building Services\nSubject: New door cards\n\nThe doors will open with cards instead of keys from 1 September. My team will bring the new cards to your section on 30 August. Please collect the old keys from your staff and return them to me by 5 September.\n\nStaff do not need to come to my office."
+    },
+    {
+      "id": "epu-lesson-printer",
+      "title": "Letter: A printer that stops",
+      "text": "Dear Sir or Madam,\n\nWe have bought office machines from your shop for ten years, and we have always been pleased with them.\n\nThe printer that we bought in January is different. It stops after every few pages. Your technician has been here twice, but it still does not work. We do not want him to come a third time. Please take this printer back and send us another one.\n\nYours faithfully,\nLamai T.\nOffice Manager"
+    },
+    {
+      "id": "epu-lesson-bags",
+      "title": "Memo: Bags for the book fair",
+      "text": "To: All staff\nFrom: Nuch, Public Relations\nSubject: Bags for the book fair\n\nWe are collecting cloth bags to give to visitors at the book fair next month. If you have clean bags that you do not use, please put them in the box beside the front desk.\n\nWe need about 200 bags. Paper and plastic bags are not suitable."
+    }
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "passage": "epu-lesson-snacks",
+      "task": {
+        "type": "choose",
+        "prompt": "What is the main purpose of this e-mail?\n(จุดประสงค์หลักของอีเมลนี้คืออะไร)",
+        "options": [
+          {
+            "text": "To thank Somjai for a lunch",
+            "why": "คำขอบคุณอยู่ประโยคแรกจริง แต่เป็นคำทักทายก่อนเข้าเรื่อง ลองดูว่าประโยคท้ายขออะไร"
+          },
+          {
+            "text": "To ask Somjai for a price list",
+            "why": "ประโยคท้าย \"Could you send us a price list by Friday?\" แปลว่าช่วยส่งรายการราคาให้ภายในวันศุกร์ได้ไหม นี่คือเรื่องที่เขียนมา"
+          },
+          {
+            "text": "To invite Somjai to a meeting",
+            "why": "มีประชุมจริง แต่ Arthit ไม่ได้ชวน Somjai มาประชุม เขาต้องการกาแฟกับของว่างสำหรับงานนั้น"
+          },
+          {
+            "text": "To pay for coffee and snacks",
+            "why": "ยังไม่ถึงขั้นจ่ายเงิน ตอนนี้แค่ขอดูราคาก่อน"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ดูหน้าตาก่อน แล้วรู้ว่าเป็นข้อความแบบไหน",
+      "paragraphs": [
+        "คุณแยกใบปลิวขายของกับจดหมายจากธนาคารได้ตั้งแต่ยังไม่อ่าน ข้อสอบก็ทำแบบเดียวกันได้ ข้อความแต่ละแบบมีหน้าตาประจำ และมักเขียนมาด้วยเหตุผลคล้าย ๆ กัน"
+      ],
+      "table": {
+        "head": [
+          "แบบ",
+          "หน้าตา",
+          "มักเขียนมาเพื่อ"
+        ],
+        "rows": [
+          [
+            "memo (บันทึกในที่ทำงาน)",
+            "มีบรรทัด To (ถึง) From (จาก) Subject (เรื่อง)",
+            "แจ้งคนในที่ทำงาน หรือขอให้ทำอะไร"
+          ],
+          [
+            "letter, e-mail (จดหมาย อีเมล)",
+            "ขึ้นต้นว่า Dear มีชื่อคนเขียนตอนท้าย",
+            "ขอ เชิญ ขอโทษ ร้องเรียน หรือตอบกลับ"
+          ],
+          [
+            "notice (ประกาศ)",
+            "มีหัวเรื่อง พูดกับคนทั้งกลุ่ม เช่น To all staff",
+            "แจ้งว่าอะไรจะเปลี่ยน เมื่อไร"
+          ],
+          [
+            "advertisement (โฆษณา)",
+            "มีคำถามชวนสนใจ บอกข้อดี ราคา หรือวิธีติดต่อ",
+            "ขายของ ขายบริการ หรือหาคน"
+          ],
+          [
+            "application letter (จดหมายสมัครงาน)",
+            "พูดถึงประกาศรับคน เล่าประสบการณ์ แนบ CV (ประวัติย่อ)",
+            "สมัครงาน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "To: All staff\nFrom: Building Services\nSubject: Lights in the meeting rooms\n(ถึง: เจ้าหน้าที่ทุกคน / จาก: ฝ่ายอาคาร / เรื่อง: ไฟในห้องประชุม)",
+          "notes": [
+            "มี To, From, Subject ครบสามบรรทัด จึงเป็น memo",
+            "เป็นเรื่องในที่ทำงานเดียวกัน คาดไว้ก่อนได้ว่ามาแจ้งหรือมาขอให้ทำอะไรเกี่ยวกับไฟ"
+          ],
+          "answer": "memo (บันทึกในที่ทำงาน)"
+        },
+        {
+          "show": "IS YOUR ROOF OLD? We can repair it in one day. Call us for a free visit.\n(หลังคาบ้านคุณเก่าหรือยัง เราซ่อมได้ในวันเดียว โทรนัดให้ไปดูฟรี)",
+          "notes": [
+            "เปิดด้วยคำถามชวนสนใจ",
+            "ตามด้วยบริการและวิธีติดต่อ ครบแบบโฆษณา"
+          ],
+          "answer": "advertisement (โฆษณา) เขียนมาขายบริการซ่อมหลังคา"
+        },
+        {
+          "show": "Dear Customer,\nIs your kitchen too small? We can build you a bigger one. Order in May and pay 10% less.\n(เรียนลูกค้า ครัวคุณเล็กไปไหม เราสร้างให้ใหญ่ขึ้นได้ สั่งในเดือนพฤษภาคม ลด 10%)",
+          "notes": [
+            "ขึ้นต้นว่า Dear หน้าตาจึงเหมือนจดหมาย",
+            "แต่ข้างในมีบริการ มีส่วนลด และชวนให้สั่ง",
+            "เมื่อหน้าตากับเนื้อหาไม่ตรงกัน ให้เชื่อเนื้อหา"
+          ],
+          "answer": "จดหมายฉบับนี้เขียนมาขายของ จุดประสงค์จึงเหมือนโฆษณา"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ใครเขียน ใครอ่าน ดูหัวกับท้าย",
+      "paragraphs": [
+        "โจทย์อาจถามว่า Who wrote this memo? (ใครเขียนบันทึกนี้) คำตอบมักอยู่ตรงหัวหรือท้ายเรื่อง ไม่ต้องเดาจากเนื้อหา"
+      ],
+      "list": [
+        "คนเขียน: ดูหลัง From หรือชื่อกับตำแหน่งที่ลงท้าย",
+        "คนอ่าน: ดูหลัง To หรือหลัง Dear",
+        "ในเนื้อเรื่อง I, we, our คือฝ่ายคนเขียน ส่วน you, your คือคนอ่าน",
+        "โฆษณาไม่บอกชื่อคนอ่าน ให้ดูคำถามเปิดเรื่อง แล้วนึกว่าคนแบบไหนจะตอบว่าใช่"
+      ],
+      "examples": [
+        {
+          "show": "Dear Mr Chai,\nThe manager of the bank will visit our school on Monday. Please get the hall ready for her.\nWanna, School Office\n(ผู้จัดการธนาคารจะมาโรงเรียนของเราวันจันทร์ ช่วยเตรียมหอประชุมไว้ให้ด้วย)",
+          "notes": [
+            "ชื่อหลัง Dear คือ Mr Chai เขาเป็นคนอ่าน",
+            "ชื่อที่ลงท้ายคือ Wanna, School Office (ฝ่ายธุรการของโรงเรียน) เธอเป็นคนเขียน",
+            "คำว่า manager เด่นมาก แต่ผู้จัดการธนาคารแค่ถูกพูดถึง ไม่ได้ลงชื่อ",
+            "our school (โรงเรียนของเรา) ยืนยันว่าคนเขียนอยู่โรงเรียน ไม่ได้อยู่ธนาคาร"
+          ],
+          "answer": "Wanna จากโรงเรียนเขียนถึง Mr Chai ไม่ใช่ผู้จัดการธนาคารเขียน"
+        },
+        {
+          "show": "I read your advertisement for a driver. I have driven a school bus for five years.\n(ฉันอ่านประกาศรับคนขับรถของคุณ ฉันขับรถโรงเรียนมาห้าปี)\nคำถาม: ใครเป็นคนอ่านจดหมายนี้",
+          "notes": [
+            "ไม่มี Dear ให้ดู จึงใช้คำว่า I กับ your แทน",
+            "I คือคนที่ขับรถเป็น เป็นฝ่ายสมัคร",
+            "your advertisement คือประกาศของคุณ คนอ่านจึงเป็นคนที่ลงประกาศ"
+          ],
+          "answer": "คนอ่านคือฝ่ายที่กำลังหาคนขับรถ"
+        },
+        {
+          "show": "IS YOUR ROOF OLD? We can repair it in one day.\n(หลังคาบ้านคุณเก่าหรือยัง เราซ่อมได้ในวันเดียว)\nคำถาม: โฆษณานี้เขียนให้ใครอ่าน",
+          "notes": [
+            "คำถามเปิดเรื่องคือ หลังคาเก่าหรือยัง",
+            "คนที่จะตอบว่าใช่คือเจ้าของบ้านที่หลังคาเก่า",
+            "ช่างซ่อมหลังคาคือ we ในเรื่อง เป็นฝ่ายคนเขียน"
+          ],
+          "answer": "เจ้าของบ้านที่หลังคาเริ่มเก่า"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "วลีที่บอกตรง ๆ ว่าเขียนมาทำไม",
+      "paragraphs": [
+        "ถ้าเจอวลีในช่องซ้าย ให้ขีดเส้นใต้ไว้ แล้วหาตัวเลือกที่ใช้คำในช่องขวา"
+      ],
+      "table": {
+        "head": [
+          "ในเรื่อง",
+          "แปลว่า",
+          "คำในตัวเลือก"
+        ],
+        "rows": [
+          [
+            "Could you ...? / I would like you to ...",
+            "ช่วย ... ได้ไหม / อยากให้คุณ ...",
+            "to ask (ขอ)"
+          ],
+          [
+            "We would like to inform you that ...",
+            "ขอแจ้งให้ทราบว่า ...",
+            "to inform, to tell, to announce (แจ้ง)"
+          ],
+          [
+            "Please remember that ...",
+            "อย่าลืมว่า ...",
+            "to remind (เตือนให้นึกได้)"
+          ],
+          [
+            "It would be lovely if you could join us.",
+            "จะดีมากถ้าคุณมาร่วมกับเราได้",
+            "to invite (เชิญ)"
+          ],
+          [
+            "We are sorry that ... / We apologise for ...",
+            "เราขอโทษที่ ...",
+            "to apologise (ขอโทษ)"
+          ],
+          [
+            "I am not happy with ...",
+            "ฉันไม่พอใจกับ ...",
+            "to complain (ร้องเรียน)"
+          ],
+          [
+            "Unfortunately, we cannot ...",
+            "น่าเสียดายที่เรา ... ไม่ได้",
+            "to refuse, to turn down (ปฏิเสธ)"
+          ],
+          [
+            "Would Monday suit you?",
+            "วันจันทร์สะดวกไหม",
+            "to suggest (เสนอ)"
+          ],
+          [
+            "I would like to apply for the post of ...",
+            "ฉันขอสมัครตำแหน่ง ...",
+            "to apply for a job (สมัครงาน)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Please remember that the office closes at noon on Friday.\n(อย่าลืมว่าวันศุกร์สำนักงานปิดเที่ยง)",
+          "notes": [
+            "เจอ Please remember that แปลว่าอย่าลืมว่า",
+            "ตรงกับคำว่า remind ในตาราง",
+            "เรื่องที่เตือนคือเวลาปิดวันศุกร์"
+          ],
+          "answer": "To remind people of the closing time (เตือนเรื่องเวลาปิด)"
+        },
+        {
+          "show": "I would like to apply for the post of cleaner. I enclose my CV.\n(ฉันขอสมัครตำแหน่งพนักงานทำความสะอาด และแนบประวัติย่อมาด้วย)",
+          "notes": [
+            "apply for แปลว่าสมัคร",
+            "the post of แปลว่าตำแหน่ง",
+            "enclose แปลว่าแนบมาด้วย พบบ่อยในจดหมายสมัครงาน"
+          ],
+          "answer": "To apply for a job (สมัครงาน)"
+        },
+        {
+          "show": "We would like to invite you to apply for the post of cleaner.\n(เราขอเชิญคุณมาสมัครตำแหน่งพนักงานทำความสะอาด)",
+          "notes": [
+            "มี apply for the post of เหมือนตัวอย่างก่อนหน้า",
+            "แต่กริยาหลักคือ invite you (เชิญคุณ) คนที่จะสมัครคือคนอ่าน",
+            "คนเขียนคือฝ่ายที่หาคน"
+          ],
+          "answer": "To invite someone to apply (ชวนให้มาสมัคร) ไม่ใช่เขียนมาสมัครเอง"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "ประโยคเหล่านี้เขียนมาเพื่ออะไร",
+        "groups": [
+          "ขอ",
+          "แจ้งให้รู้",
+          "ขอโทษ",
+          "ปฏิเสธ"
+        ],
+        "items": [
+          {
+            "text": "Could you send me the form again?",
+            "group": 0,
+            "why": "Could you แปลว่าช่วยได้ไหม ประโยคนี้ขอให้ส่งแบบฟอร์มมาใหม่"
+          },
+          {
+            "text": "We would like to inform you that the shop has moved.",
+            "group": 1,
+            "why": "inform you that แปลว่าแจ้งให้ทราบว่า เรื่องที่แจ้งคือร้านย้ายแล้ว"
+          },
+          {
+            "text": "We are sorry that your order was late.",
+            "group": 2,
+            "why": "sorry that แปลว่าขอโทษที่ เรื่องที่ขอโทษคือของส่งช้า"
+          },
+          {
+            "text": "Unfortunately, we cannot come to your party.",
+            "group": 3,
+            "why": "Unfortunately, we cannot แปลว่าน่าเสียดายที่เราทำไม่ได้ ประโยคนี้บอกว่าไปงานไม่ได้"
+          },
+          {
+            "text": "I would like you to check this bill.",
+            "group": 0,
+            "why": "I would like you to แปลว่าอยากให้คุณทำ ประโยคนี้ขอให้ตรวจใบเรียกเก็บเงิน"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ขอบคุณตอนต้น มักยังไม่ใช่เรื่องจริง",
+      "paragraphs": [
+        "เวลาโทรหาเพื่อน เรามักถามก่อนว่ากินข้าวหรือยัง แล้วค่อยเข้าเรื่อง จดหมายภาษาอังกฤษก็มักเปิดด้วยคำขอบคุณหรือคำชม",
+        "วิธีเช็ก: เอามือปิดประโยคขอบคุณไว้ แล้วอ่านที่เหลือ ถ้ายังมีเรื่องแจ้งหรือเรื่องขอ เรื่องนั้นคือจุดประสงค์ คำว่า but, however (แต่, อย่างไรก็ตาม) และ unfortunately (น่าเสียดายที่) ช่วยชี้ว่าเรื่องจริงกำลังมา"
+      ],
+      "examples": [
+        {
+          "show": "Thank you for your order. However, we have no blue cups left. Would you like white ones?\n(ขอบคุณที่สั่งซื้อ แต่แก้วสีน้ำเงินหมดแล้ว รับสีขาวแทนไหม)",
+          "notes": [
+            "ปิดประโยคขอบคุณไว้",
+            "ที่เหลือบอกว่าแก้วสีน้ำเงินหมด แล้วถามว่าเอาสีขาวไหม",
+            "ยังมีเรื่องค้างให้คนอ่านตอบ นี่คือเรื่องจริง"
+          ],
+          "answer": "เขียนมาถามว่าเปลี่ยนเป็นแก้วสีขาวได้ไหม"
+        },
+        {
+          "show": "Thank you for looking after our children on the trip. They are still talking about it. We are very grateful.\n(ขอบคุณที่ดูแลลูก ๆ ของเราตอนไปเที่ยว เด็ก ๆ ยังพูดถึงอยู่เลย เราซาบซึ้งใจมาก)",
+          "notes": [
+            "ปิดประโยคแรกไว้",
+            "ที่เหลือบอกว่าเด็กชอบ และเราซาบซึ้งใจ ไม่มีเรื่องแจ้ง ไม่มีเรื่องขอ",
+            "ทั้งฉบับพูดเรื่องขอบคุณอย่างเดียว"
+          ],
+          "answer": "ฉบับนี้เขียนมาขอบคุณจริง ๆ"
+        },
+        {
+          "show": "I have always liked your shop. Last week, though, I waited an hour. Please open another desk at lunchtime.\n(ฉันชอบร้านคุณมาตลอด แต่สัปดาห์ก่อนฉันรอหนึ่งชั่วโมง ช่วยเปิดช่องบริการเพิ่มตอนเที่ยงด้วย)",
+          "notes": [
+            "ประโยคแรกเป็นคำชม",
+            "ประโยคที่สองบอกปัญหา though แปลว่าแต่",
+            "ประโยคที่สามมี Please บอกสิ่งที่อยากได้"
+          ],
+          "answer": "เขียนมาขอให้เปิดช่องบริการเพิ่ม"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ตัวเลือกต้องถูกสองส่วน: ทำอะไร กับเรื่องอะไร",
+      "paragraphs": [
+        "ตัวเลือกแบบ To ask staff to clean a room มีสองส่วน ส่วนแรกคือกริยา ask (ขอ) ส่วนหลังคือเรื่องที่ขอ ตัวลวงมักถูกแค่ส่วนเดียว หรือถูกทั้งคู่แต่เป็นเรื่องเล็ก",
+        "กริยาอื่นที่พบบ่อยในตัวเลือก: explain (อธิบาย) warn (เตือนให้ระวัง) recommend (แนะนำ) offer (เสนอให้) accept (ตอบรับ) advertise (ลงโฆษณา)",
+        "ตัวอย่างทั้งสามข้อใช้ประกาศเดียวกัน: The kitchen will be closed on Friday for cleaning. You may leave your lunch boxes in Room 12 that day. (ห้องครัวจะปิดวันศุกร์เพื่อทำความสะอาด วันนั้นวางกล่องข้าวไว้ที่ห้อง 12 ได้)"
+      ],
+      "examples": [
+        {
+          "show": "ตัวเลือก: To tell staff that the kitchen will be closed\n(บอกเจ้าหน้าที่ว่าห้องครัวจะปิด)",
+          "notes": [
+            "กริยา tell (บอก) ตรง เพราะประกาศมาแจ้ง",
+            "เรื่องครัวปิดก็ตรงกับประโยคแรก",
+            "ประโยคที่สองมีเพราะครัวปิด จึงเป็นเรื่องตามมา"
+          ],
+          "answer": "ถูก ตรงทั้งสองส่วน"
+        },
+        {
+          "show": "ตัวเลือก: To ask staff to clean the kitchen\n(ขอให้เจ้าหน้าที่ทำความสะอาดครัว)",
+          "notes": [
+            "คำว่า kitchen กับ clean มีในเรื่องจริง จึงดูคุ้นตา",
+            "แต่ประกาศไม่ได้ขอให้ใครไปทำความสะอาด แค่บอกว่าครัวปิดเพราะเหตุนี้"
+          ],
+          "answer": "ผิดที่กริยา เรื่องนี้มาบอก ไม่ได้มาขอ"
+        },
+        {
+          "show": "ตัวเลือก: To tell staff where to leave their lunch boxes\n(บอกเจ้าหน้าที่ว่าวางกล่องข้าวไว้ที่ไหน)",
+          "notes": [
+            "ข้อนี้จริง มีในประโยคที่สอง",
+            "ถามต่อว่า ถ้าครัวไม่ปิด จะต้องบอกเรื่องกล่องข้าวไหม ตอบว่าไม่ต้อง",
+            "เรื่องกล่องข้าวจึงเป็นส่วนเสริมของเรื่องครัวปิด"
+          ],
+          "answer": "จริง แต่ไม่ใช่จุดประสงค์หลัก"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ใครต้องทำอะไรต่อ",
+      "paragraphs": [
+        "ในเรื่องเดียวอาจมีงานของหลายคน ให้วงคำว่า please, must (ต้อง), should (ควร), need to (จำเป็นต้อง) แล้วถามว่าคำนี้สั่งใคร"
+      ],
+      "list": [
+        "Please อยู่ต้นประโยค: คนที่ต้องทำคือคนอ่าน",
+        "must, should, need to: คนที่ต้องทำคือคนที่อยู่หน้าคำนั้น",
+        "do not have to, do not need to แปลว่าไม่ต้องทำ",
+        "I will, Mali will แปลว่าคนนั้นจะทำเอง คนอ่านไม่ต้องทำ"
+      ],
+      "examples": [
+        {
+          "show": "Mali will book the van. Please send me your names by Monday.\n(มะลิจะจองรถตู้ ช่วยส่งชื่อมาให้ฉันภายในวันจันทร์)",
+          "notes": [
+            "Mali will book แปลว่ามะลิจะจองเอง",
+            "Please send พูดกับคนอ่าน"
+          ],
+          "answer": "คนอ่านต้องส่งชื่อ ไม่ต้องจองรถ"
+        },
+        {
+          "show": "Staff on the second floor must take their bags home. Other staff do not need to do anything.\n(เจ้าหน้าที่ชั้นสองต้องเอากระเป๋ากลับบ้าน คนอื่นไม่ต้องทำอะไร)",
+          "notes": [
+            "หน้า must คือ Staff on the second floor",
+            "คนอื่นมี do not need to แปลว่าไม่ต้องทำ"
+          ],
+          "answer": "เฉพาะเจ้าหน้าที่ชั้นสอง"
+        },
+        {
+          "show": "To: Section heads\nPlease ask your staff to sign the form. Then send all the forms to me.\n(ถึงหัวหน้าฝ่าย ช่วยให้เจ้าหน้าที่ของคุณเซ็นแบบฟอร์ม แล้วส่งทั้งหมดมาให้ฉัน)\nคำถาม: ใครต้องส่งแบบฟอร์ม",
+          "notes": [
+            "คนเซ็นคือเจ้าหน้าที่ แต่โจทย์ถามคนส่ง",
+            "send สั่งคนอ่านเหมือน Please ask คนอ่านดูที่ To คือหัวหน้าฝ่าย"
+          ],
+          "answer": "หัวหน้าฝ่ายเป็นคนส่ง ส่วนเจ้าหน้าที่แค่เซ็น"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ทำทั้งข้อ: จดหมายฉบับนี้เขียนมาทำไม",
+      "passage": "epu-lesson-cook",
+      "question": "What is the purpose of this letter?\n(1) To advertise a job at a school\n(2) To apply for a job at a school\n(3) To thank two people for their letters\n(4) To invite someone to an interview",
+      "steps": [
+        "ดูหน้าตา: ขึ้นต้น Dear Sir or Madam ลงท้ายชื่อ Pranee J. เป็นจดหมาย คนเขียนคือ Pranee",
+        "ประโยคแรก \"your school is looking for a cook\" แปลว่าโรงเรียนของคุณกำลังหาคนทำอาหาร your คือคนอ่าน คนอ่านจึงเป็นโรงเรียน",
+        "ต่อจากนั้นเล่าประสบการณ์ \"I have cooked for a children's home for six years\" (ทำอาหารให้บ้านเด็กมาหกปี) แล้ว \"I enclose my CV\" (แนบประวัติย่อ) ครบแบบจดหมายสมัครงาน",
+        "ข้อ (1) สลับข้าง คนที่ประกาศหาคนคือโรงเรียน ไม่ใช่ Pranee ข้อ (4) ก็สลับข้าง เธอบอกว่าพร้อมไปสัมภาษณ์ ไม่ได้เชิญใคร",
+        "ข้อ (3) หยิบคำว่า two letters มาหลอก จดหมายสองฉบับนั้นคือหนังสือรับรองที่แนบมา ไม่ได้ขอบคุณใคร"
+      ],
+      "answer": "ข้อ (2) To apply for a job at a school (สมัครงานที่โรงเรียน)"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "passage": "epu-lesson-gate",
+      "question": "What is the main purpose of this notice?",
+      "given": [
+        "ดูหน้าตา: มีหัวว่า NOTICE TO ALL STAFF เป็นประกาศถึงเจ้าหน้าที่ทุกคน",
+        "หาสิ่งที่เปลี่ยน: \"The back gate will be locked at 6 p.m. every day from 1 August\" แปลว่าตั้งแต่ 1 สิงหาคม ประตูหลังจะล็อกตอน 6 โมงเย็นทุกวัน",
+        "ประโยคที่เหลือบอกว่าหลังเวลานั้นให้ใช้ประตูหน้า และรถส่งของยังเข้าได้"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกตัวเลือกที่ถูกทั้งกริยาและเรื่อง",
+        "options": [
+          {
+            "text": "To ask staff to leave work before 6 p.m.",
+            "why": "คำว่า 6 p.m. มีจริง แต่เป็นเวลาล็อกประตู ใครกลับหลังจากนั้นก็ยังออกประตูหน้าได้"
+          },
+          {
+            "text": "To thank the guard for his help",
+            "why": "Thank you for your help เป็นคำลงท้ายที่พูดกับเจ้าหน้าที่ ไม่ได้ขอบคุณยาม"
+          },
+          {
+            "text": "To tell staff about a new locking time",
+            "why": "มาบอกเรื่องเวลาล็อกประตูหลังแบบใหม่ ตรงทั้งกริยา tell และเรื่อง"
+          },
+          {
+            "text": "To tell drivers where to bring goods",
+            "why": "รถส่งของเป็นข้อยกเว้นเล็ก ๆ และประกาศนี้เขียนถึงเจ้าหน้าที่ ไม่ใช่คนขับรถส่งของ"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้ให้แค่ขั้นแรก",
+      "passage": "epu-lesson-talk",
+      "question": "Why did Kamon write this e-mail?",
+      "given": [
+        "ปิดย่อหน้าแรกไว้ก่อน เพราะเป็นคำขอบคุณกับคำชม แล้วอ่านตั้งแต่ Unfortunately"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "Kamon เขียนมาทำไม",
+        "options": [
+          {
+            "text": "To turn down an offer for now",
+            "why": "Dr Vichai เสนอจะมาบรรยายเดือนพฤษภาคม แต่ห้องซ่อมถึงสิ้นเดือนมิถุนายน จึงยังรับไม่ได้ turn down แปลว่าปฏิเสธ"
+          },
+          {
+            "text": "To invite Dr Vichai to speak in May",
+            "why": "เดือนพฤษภาคมคือช่วงที่ Dr Vichai เสนอมา แต่ตอนนั้นห้องยังซ่อมไม่เสร็จ"
+          },
+          {
+            "text": "To ask for a larger training room",
+            "why": "Kamon ไม่ได้ขอห้องจากใคร เขาบอกว่าไม่มีห้องอื่นที่ใหญ่พอ เพื่ออธิบายเหตุผล"
+          },
+          {
+            "text": "To thank Dr Vichai for his last talk",
+            "why": "เรื่องบรรยายครั้งก่อนเป็นคำชมสั้น ๆ พอปิดไว้ก็ยังมีเรื่องใหญ่เหลืออยู่"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "epu-lesson-garden",
+      "task": {
+        "type": "choose",
+        "prompt": "Who is this advertisement mainly written for?",
+        "options": [
+          {
+            "text": "People who want a job in a garden",
+            "why": "โฆษณาหาลูกค้า ไม่ได้หาคนทำงาน ถ้าหาคนจะมีคำว่า post หรือ job"
+          },
+          {
+            "text": "People who sell trees and plants",
+            "why": "ร้านนี้ตัดแต่งต้นไม้ ไม่ได้ซื้อขายต้นไม้"
+          },
+          {
+            "text": "People who like working in their gardens",
+            "why": "คนกลุ่มนี้ทำสวนเองอยู่แล้ว หัวโฆษณาถามหาคนที่ไม่มีเวลาทำ"
+          },
+          {
+            "text": "People who are too busy for garden work",
+            "why": "ตรงกับหัวโฆษณา \"No time for your garden?\" แปลว่าไม่มีเวลาดูแลสวนใช่ไหม"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "epu-lesson-keys",
+      "task": {
+        "type": "choose",
+        "prompt": "What do the section heads have to do?",
+        "options": [
+          {
+            "text": "Give out keys to their staff",
+            "why": "กุญแจกำลังเลิกใช้ หัวหน้าต้องเก็บคืนมา ไม่ใช่แจกออกไป"
+          },
+          {
+            "text": "Return the old keys to Wirat",
+            "why": "\"Please collect the old keys from your staff and return them to me\" พูดกับคนอ่าน คือหัวหน้าฝ่าย ส่วน me คือ Wirat"
+          },
+          {
+            "text": "Collect new cards from an office",
+            "why": "ทีมของ Wirat เอาบัตรใหม่มาให้ถึงฝ่าย \"My team will bring the new cards\""
+          },
+          {
+            "text": "Send their staff to Building Services",
+            "why": "ประโยคท้ายบอกว่าเจ้าหน้าที่ไม่ต้องไปที่ห้องของ Wirat"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "epu-lesson-printer",
+      "task": {
+        "type": "choose",
+        "prompt": "The main purpose of this letter is to ______.",
+        "options": [
+          {
+            "text": "praise the shop for its machines",
+            "why": "คำชมอยู่แค่ย่อหน้าแรก ย่อหน้าสองขึ้นว่า is different แล้วเล่าปัญหา"
+          },
+          {
+            "text": "ask for a technician to visit again",
+            "why": "ตัวลวงที่แรงที่สุด แต่จดหมายบอกว่า \"We do not want him to come a third time\" ไม่อยากให้ช่างมาอีก"
+          },
+          {
+            "text": "get a new printer in place of this one",
+            "why": "\"Please take this printer back and send us another one\" ขอให้เอาเครื่องนี้คืนแล้วส่งเครื่องอื่นมา"
+          },
+          {
+            "text": "return a printer and get the money back",
+            "why": "ครึ่งแรกถูก คือคืนเครื่อง แต่ครึ่งหลังผิด เขาขอเครื่องใหม่ ไม่ได้ขอเงินคืน"
+          }
+        ],
+        "answer": 2
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองถามตัวเองสามคำถาม: ใคร ถึงใคร อยากให้เกิดอะไร",
+    "passage": "epu-lesson-bags",
+    "question": "What is the purpose of this memo?\n(1) To tell staff about a book fair\n(2) To give bags to the staff\n(3) To ask staff for cloth bags\n(4) To sell bags to visitors",
+    "steps": [
+      "ใครเขียน: บรรทัด From คือ Nuch ฝ่ายประชาสัมพันธ์",
+      "ถึงใคร: บรรทัด To คือ All staff เจ้าหน้าที่ทุกคน",
+      "อยากให้เกิดอะไร: หา please เจอ \"please put them in the box beside the front desk\" แปลว่าช่วยเอามาใส่กล่องข้างโต๊ะต้อนรับ them คือถุงผ้าที่ไม่ใช้แล้ว",
+      "ต่อสามคำตอบเป็นประโยคเดียว: Nuch อยากให้เจ้าหน้าที่เอาถุงผ้ามาให้ นี่คือจุดประสงค์",
+      "ข้อ (1) เป็นแค่เหตุผลว่าจะเอาถุงไปทำอะไร ข้อ (2) สลับคนให้กับคนรับ ข้อ (4) ผิดเพราะถุงมีไว้แจกผู้มาเที่ยวงาน ไม่ได้ขาย"
+    ],
+    "answer": "ข้อ (3) To ask staff for cloth bags (ขอถุงผ้าจากเจ้าหน้าที่)"
+  },
+  "gate": {
+    "stimuli": [
+      {
+        "id": "epu-text-01",
+        "title": "Notice: The lift in Building 3",
+        "text": "The lift in Building 3 will be out of use on Tuesday from 8 a.m. until noon, while engineers do a safety check. Please use the stairs during this time. If you have heavy boxes to move, please wait until the afternoon. We are sorry for the trouble.\n\nBuilding Services"
+      },
+      {
+        "id": "epu-text-02",
+        "title": "E-mail: Sunday",
+        "text": "Hi Dao,\n\nMy sister and I are having a small lunch at our house on Sunday to celebrate my new job. It would be lovely if you could join us. We will eat at about noon. There will be plenty of food, so there is no need to bring anything. Let me know if you can come.\n\nFon"
+      },
+      {
+        "id": "epu-text-03",
+        "title": "Advertisement: Green Wheels",
+        "text": "GREEN WHEELS\n\nIs your bicycle making a strange noise? Bring it to us. We mend tyres, brakes and chains, and most jobs are finished on the same day. We do not sell bicycles, but we can give you advice before you buy one.\n\nOpen every day except Monday. Opposite the post office."
+      },
+      {
+        "id": "epu-text-04",
+        "title": "Memo: Copy paper",
+        "text": "To: All section heads\nFrom: Orawan T., Head of Supplies\nSubject: Copy paper\n\nFrom next month, we will buy our copy paper from Lotus Paper instead of City Paper. The sales manager of Lotus Paper will visit us on 5 March to show us some samples. Please send one person from your section to meet her, and let me know the name by Friday."
+      },
+      {
+        "id": "epu-text-05",
+        "title": "Letter: Your parcel",
+        "text": "Dear Mr Anan,\n\nWe were sorry to hear that your parcel was left in the rain on 12 June. The driver should have called you before he left it outside. This was our mistake.\n\nA new set of books will reach you by Saturday. You do not have to return the wet ones.\n\nYours sincerely,\nCustomer Care Section"
+      },
+      {
+        "id": "epu-text-06",
+        "title": "Notice: Painting the building",
+        "text": "TO ALL RESIDENTS\n\nThe outside walls of the building will be painted from 10 to 14 May. Residents on the ground floor should move their plants away from the walls before 10 May. People on the other floors only need to keep their windows closed during the work. The painters will cover the cars in the car park.\n\nThe Manager"
+      },
+      {
+        "id": "epu-text-07",
+        "title": "E-mail: Insurance forms",
+        "text": "Dear team,\n\nLast month I sent everyone a form for the new health insurance plan. Thank you to the 22 people who have already returned it. If you are one of the other eight, please remember that the last day is this Thursday. I cannot accept any forms after that.\n\nSumalee\nPersonnel Section"
+      },
+      {
+        "id": "epu-text-08",
+        "title": "Letter: The post of receptionist",
+        "text": "Dear Sir or Madam,\n\nI saw your advertisement for a receptionist in last Sunday's newspaper. I have worked at the front desk of a small hotel for three years. I speak Thai, English and some Chinese, and I am free to start in August. I enclose my CV, and I would be glad to come for an interview.\n\nYours faithfully,\nMalee K."
+      },
+      {
+        "id": "epu-text-09",
+        "title": "E-mail: The staff trip",
+        "text": "Dear Khun Wipa,\n\nThank you for sending us the programme for the staff trip. The hotel looks lovely, and everyone likes the idea of a boat ride. However, eleven of us do not eat meat, and the menu for Friday night shows only beef and pork. Could the hotel prepare some vegetable dishes as well?\n\nBest wishes,\nKrit"
+      },
+      {
+        "id": "epu-text-10",
+        "title": "Memo: New uniforms",
+        "text": "To: All supervisors\nFrom: Thida, Personnel Section\nSubject: New uniforms\n\nNew uniforms for drivers and cleaners will arrive on 1 November. Before we order them, we need to know everyone's size. Please measure the people in your team and send me one list by 15 September. Drivers and cleaners do not have to contact me themselves. The uniforms are free."
+      },
+      {
+        "id": "epu-text-11",
+        "title": "Poster: Two hours a week",
+        "text": "CAN YOU SPARE TWO HOURS A WEEK?\n\nThe children at our evening reading club love stories, but there are not enough adults to read with them. You do not need to be a teacher. You only need patience and a clear voice. We meet at the community hall every Wednesday at 5 p.m. Come and watch one evening before you decide.\n\nCall Ning for details."
+      },
+      {
+        "id": "epu-text-12",
+        "title": "Letter: The job fair",
+        "text": "Dear Ms Rattana,\n\nThank you for asking our office to take part in your job fair on 9 September. It is a useful event, and our staff enjoyed it last year. Unfortunately, we are moving to another building that week, and nobody will be free. We hope that you will think of us again next year.\n\nYours sincerely,\nPrasert M."
+      },
+      {
+        "id": "epu-text-13",
+        "title": "Notice: The Baker's Corner",
+        "text": "TO OUR CUSTOMERS\n\nWe have sold fresh bread on this corner for 15 years. From 1 April, you will find us at 20 Station Road, next to the bank. Our new ovens are bigger, so we will have more kinds of bread for you. The prices and the opening hours will stay the same. See you there!\n\nThe Baker's Corner"
+      },
+      {
+        "id": "epu-text-14",
+        "title": "Letter: Eye checks",
+        "text": "Dear parents,\n\nThe school nurse will check the children's eyes on Thursday morning. If your child already wears glasses, please put them in the school bag that day. We will write to you again only if your child needs to see an eye doctor, so there is no need to telephone the school.\n\nClass 4 teachers"
+      },
+      {
+        "id": "epu-text-15",
+        "title": "E-mail: Meeting rooms in December",
+        "text": "Dear Sir or Madam,\n\nI am planning a two-day meeting for 40 people in December. A friend told me that your hotel has meeting rooms beside the river. Could you please tell me how much one costs, and whether lunch is included? I am still comparing several hotels, so a reply this week would be very helpful.\n\nYours faithfully,\nJiraporn D."
+      },
+      {
+        "id": "epu-text-16",
+        "title": "Letter: Last weekend",
+        "text": "Dear Manager,\n\nI have stayed at your guest house four times, and I have always slept well. Last weekend was different. Loud music came from the bar next door until two in the morning. I am not asking for my money back. However, when I return in July, I would like to sleep on the garden side, away from the bar.\n\nYours sincerely,\nAnchalee"
+      },
+      {
+        "id": "epu-text-17",
+        "title": "Memo: Visitors on Monday",
+        "text": "To: Sales team\nFrom: Decha\nSubject: Visitors on Monday\n\nSix visitors from our northern office will be here on Monday. Kanya will meet them at the station, and the personnel section will order lunch. I will show them the building myself. I need only one thing from you. Your boxes are still in the meeting room, so please take them out by Friday evening."
+      },
+      {
+        "id": "epu-text-18",
+        "title": "Letter: Before the hot season",
+        "text": "Dear Neighbour,\n\nDid you know that a dirty air conditioner uses more electricity? Many people forget to have theirs cleaned before the hot season. Our team can wash yours in less than an hour, and we leave the room as tidy as we found it. Homes on this street pay only 400 baht until the end of March.\n\nCall Cool Home today."
+      },
+      {
+        "id": "epu-text-19",
+        "title": "Letter: Your application",
+        "text": "Dear Mr Boonmee,\n\nThank you for your application for the post of driver, which reached us on 2 May. We have read it with interest. However, you did not send a copy of your driving licence, and we cannot consider you for the post without it. Please make sure that it reaches us by 20 May.\n\nYours sincerely,\nPersonnel Section"
+      },
+      {
+        "id": "epu-text-20",
+        "title": "E-mail: Friday's meeting",
+        "text": "Dear Suda,\n\nI know that we agreed to talk about the budget on Friday. Since then, the finance office has told me that last month's figures will not be ready until Monday, and there is not much point in meeting without them. Would Tuesday at 10 a.m. suit you? We can still use the same room.\n\nNop"
+      }
+    ],
+    "items": [
+      {
+        "id": "epu-001",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-01",
+        "stem": "What is the purpose of this notice?",
+        "choices": [
+          "To ask people to help with a safety check",
+          "To tell people that a lift will be out of use",
+          "To apologise for an accident in a lift",
+          "To tell people how to move heavy boxes"
+        ],
+        "answer": 1,
+        "steps": [
+          "เป็นประกาศ ให้ดูว่าแจ้งเรื่องอะไรเปลี่ยน",
+          "ประโยคแรกบอกว่าลิฟต์อาคาร 3 ใช้ไม่ได้เช้าวันอังคาร",
+          "ประโยคอื่นบอกต่อว่าช่วงนั้นให้ทำอย่างไร จึงเป็นส่วนเสริม"
+        ],
+        "trap": "เห็นคำว่า sorry แล้วรีบตอบว่าเขียนมาขอโทษ",
+        "why": [
+          "คนตรวจคือวิศวกร \"engineers do a safety check\" ประกาศไม่ได้ขอให้ใครช่วย",
+          "ตรงกับประโยคแรก \"The lift in Building 3 will be out of use on Tuesday\" ทั้งกริยา (บอก) และเรื่อง (ลิฟต์ใช้ไม่ได้)",
+          "มีคำว่า sorry ก็จริง แต่ขอโทษที่ทำให้ไม่สะดวก ไม่มีอุบัติเหตุในเรื่อง",
+          "เรื่องกล่องเป็นคำแนะนำเล็ก ๆ ว่าให้รอช่วงบ่าย ไม่ใช่เรื่องหลัก"
+        ]
+      },
+      {
+        "id": "epu-002",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-02",
+        "stem": "Why did Fon write this e-mail?",
+        "choices": [
+          "To thank Dao for a lunch",
+          "To ask Dao to bring food",
+          "To offer Dao a new job",
+          "To invite Dao to a meal"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคแรกเล่าว่าจะมีมื้อเที่ยงที่บ้านวันอาทิตย์",
+          "ประโยคที่สอง \"It would be lovely if you could join us\" คือคำเชิญ",
+          "ปิดท้ายด้วย \"Let me know if you can come\" รอคำตอบว่าจะมาไหม"
+        ],
+        "trap": "เห็นคำว่า new job แล้วคิดว่าเป็นเรื่องเสนองาน",
+        "why": [
+          "มื้อเที่ยงยังไม่เกิด จะมีวันอาทิตย์นี้ จึงยังไม่มีอะไรให้ขอบคุณ",
+          "กลับกันเลย Fon บอกว่า \"there is no need to bring anything\" ไม่ต้องเอาอะไรมา",
+          "new job ในเรื่องคืองานใหม่ของ Fon เอง เป็นเหตุที่จัดเลี้ยง",
+          "\"It would be lovely if you could join us\" แปลว่าจะดีมากถ้ามาร่วมกับเราได้ เป็นคำเชิญ และเรื่องที่เชิญคือมื้อเที่ยง"
+        ]
+      },
+      {
+        "id": "epu-003",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-03",
+        "stem": "Who is this advertisement mainly written for?",
+        "choices": [
+          "People whose bicycles need repairs",
+          "People who want to sell bicycles",
+          "People who need a new bicycle",
+          "People who want to work in a shop"
+        ],
+        "answer": 0,
+        "steps": [
+          "โฆษณามักเปิดด้วยคำถามที่พูดกับลูกค้า ให้ดูว่าคนแบบไหนจะตอบว่าใช่",
+          "จักรยานมีเสียงแปลก ๆ ก็คือคนที่จักรยานเริ่มเสีย",
+          "\"We mend tyres, brakes and chains\" mend แปลว่าซ่อม"
+        ],
+        "trap": "เห็นคำว่า buy ในประโยคท้ายแล้วคิดว่าเป็นร้านขายจักรยาน",
+        "why": [
+          "คำถามเปิดเรื่อง \"Is your bicycle making a strange noise?\" พูดกับคนที่จักรยานมีปัญหา และร้านรับซ่อมยาง เบรก โซ่",
+          "ไม่มีตรงไหนบอกว่าร้านรับซื้อจักรยาน",
+          "ร้านให้คำแนะนำก่อนซื้อได้ แต่บอกชัดว่า \"We do not sell bicycles\" งานหลักคือซ่อม",
+          "โฆษณานี้หาลูกค้า ไม่ได้รับสมัครคนทำงาน"
+        ]
+      },
+      {
+        "id": "epu-004",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-04",
+        "stem": "This memo was written by ______.",
+        "choices": [
+          "the sales manager of Lotus Paper",
+          "the heads of all the sections",
+          "the office's head of supplies",
+          "a person chosen by each section"
+        ],
+        "answer": 2,
+        "steps": [
+          "memo มีหัวเรื่อง ให้ดูบรรทัด From ก่อน",
+          "From: Orawan T., Head of Supplies คือหัวหน้าฝ่ายพัสดุ",
+          "คนที่มีชื่อในเนื้อเรื่องไม่จำเป็นต้องเป็นคนเขียน"
+        ],
+        "trap": "หยิบตำแหน่งที่เด่นในเนื้อเรื่องมาตอบ โดยไม่ดูบรรทัด From",
+        "why": [
+          "คนนี้ถูกพูดถึงในเรื่องว่าจะมาเยี่ยม คนเขียนเรียกเธอว่า her จึงเป็นคนละคน",
+          "หัวหน้าทุกฝ่ายอยู่ในบรรทัด To จึงเป็นคนอ่าน",
+          "บรรทัด From บอกไว้ตรง ๆ \"Orawan T., Head of Supplies\"",
+          "คนที่แต่ละฝ่ายส่งมาจะไปพบผู้จัดการฝ่ายขาย ไม่ใช่คนเขียน"
+        ]
+      },
+      {
+        "id": "epu-005",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-05",
+        "stem": "The main purpose of this letter is to ______.",
+        "choices": [
+          "ask Mr Anan to return some wet books",
+          "say sorry and solve a problem",
+          "explain how to order a new set of books",
+          "warn people not to leave parcels outside"
+        ],
+        "answer": 1,
+        "steps": [
+          "ย่อหน้าแรกบอกว่าเสียใจและยอมรับผิด \"This was our mistake\"",
+          "ย่อหน้าสองบอกวิธีแก้ คือส่งหนังสือชุดใหม่",
+          "รวมกันเป็นขอโทษและแก้ปัญหา ตรงกับ say sorry and solve a problem"
+        ],
+        "trap": "อ่านเจอ return แล้วไม่ทันเห็น do not have to ที่อยู่ข้างหน้า",
+        "why": [
+          "จดหมายบอกว่าไม่ต้องส่งคืน \"You do not have to return the wet ones\"",
+          "ขอโทษด้วย \"We were sorry\" และ \"This was our mistake\" แล้วแก้ปัญหาโดยส่งหนังสือชุดใหม่ให้",
+          "หนังสือชุดใหม่ทางบริษัทส่งให้เอง Mr Anan ไม่ต้องสั่ง",
+          "เรื่องวางของไว้ข้างนอกเป็นความผิดของคนขับ จดหมายไม่ได้เตือนใคร"
+        ]
+      },
+      {
+        "id": "epu-006",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-06",
+        "stem": "Who has to move something before the work begins?",
+        "choices": [
+          "People who live on the ground floor",
+          "People who keep a car in the car park",
+          "People who live on the other floors",
+          "People who are going to paint the walls"
+        ],
+        "answer": 0,
+        "steps": [
+          "โจทย์ถามว่าใครต้องทำ ให้หาคำว่า should, must, need to แล้วดูว่าใครอยู่ข้างหน้า",
+          "หน้า should move คือ Residents on the ground floor",
+          "คนชั้นอื่นมี need to เหมือนกัน แต่สิ่งที่ต้องทำคือปิดหน้าต่าง"
+        ],
+        "trap": "เห็นหัวประกาศว่า TO ALL RESIDENTS แล้วคิดว่าทุกคนต้องทำเหมือนกัน",
+        "why": [
+          "\"Residents on the ground floor should move their plants\" คนชั้นล่างต้องย้ายต้นไม้ก่อน 10 พฤษภาคม",
+          "รถไม่ต้องย้าย ช่างทาสีจะคลุมรถให้ \"The painters will cover the cars\"",
+          "ชั้นอื่นแค่ปิดหน้าต่าง \"only need to keep their windows closed\"",
+          "ช่างทาสีมีหน้าที่ทาสีและคลุมรถ ประกาศไม่ได้ให้ย้ายของ"
+        ]
+      },
+      {
+        "id": "epu-007",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-07",
+        "stem": "What is the main purpose of this e-mail?",
+        "choices": [
+          "To thank 22 people for their hard work",
+          "To explain a new health insurance plan",
+          "To tell staff that the last day has changed",
+          "To remind some staff to return a form"
+        ],
+        "answer": 3,
+        "steps": [
+          "ปิดประโยคขอบคุณไว้ก่อน แล้วอ่านที่เหลือ",
+          "เหลือ \"please remember that the last day is this Thursday\" แปลว่าอย่าลืมว่าวันสุดท้ายคือพฤหัสนี้",
+          "please remember เป็นคำเตือนความจำ ตรงกับ remind"
+        ],
+        "trap": "ตอบตามคำว่า Thank you ซึ่งเป็นแค่ประโยคสุภาพ",
+        "why": [
+          "มีคำขอบคุณก็จริง แต่ขอบคุณที่ส่งแบบฟอร์มแล้ว และเรื่องหลักอยู่ที่คนที่ยังไม่ส่ง",
+          "อีเมลไม่ได้อธิบายว่าประกันเป็นอย่างไร แค่บอกว่าแบบฟอร์มเกี่ยวกับเรื่องนี้",
+          "วันสุดท้ายคือวันพฤหัสบดีนี้ ไม่มีคำไหนบอกว่าเลื่อนมาจากวันอื่น",
+          "\"please remember that the last day is this Thursday\" เตือนแปดคนที่ยังไม่ส่งแบบฟอร์ม"
+        ]
+      },
+      {
+        "id": "epu-008",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-08",
+        "stem": "Who is most likely to receive this letter?",
+        "choices": [
+          "A newspaper that sells advertisements",
+          "A guest who stayed at a small hotel",
+          "A business that needs a receptionist",
+          "A person who wants to start in August"
+        ],
+        "answer": 2,
+        "steps": [
+          "มีประสบการณ์ มี CV และขอสัมภาษณ์ เป็นจดหมายสมัครงาน",
+          "จดหมายสมัครงานส่งถึงที่ที่กำลังหาคน",
+          "คำว่า your ใน \"your advertisement\" ยืนยันว่าคนอ่านเป็นเจ้าของประกาศ"
+        ],
+        "trap": "สลับข้างระหว่างคนสมัครงานกับคนที่รับสมัคร",
+        "why": [
+          "หนังสือพิมพ์เป็นแค่ที่ที่ Malee เห็นประกาศ เธอไม่ได้ขอลงโฆษณา",
+          "โรงแรมเล็กคือที่ทำงานเก่าของ Malee ไม่ได้พูดถึงแขกคนไหน",
+          "Malee เขียนว่า \"your advertisement for a receptionist\" คำว่า your คือคนอ่าน ดังนั้นคนอ่านเป็นฝ่ายที่ลงประกาศรับคน",
+          "คนที่พร้อมเริ่มงานเดือนสิงหาคมคือ Malee ซึ่งเป็นคนเขียน"
+        ]
+      },
+      {
+        "id": "epu-009",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-09",
+        "stem": "Why did Krit write this e-mail?",
+        "choices": [
+          "To say that he enjoyed a trip",
+          "To ask for a change to a menu",
+          "To complain about a poor meal",
+          "To ask for a cheaper hotel"
+        ],
+        "answer": 1,
+        "steps": [
+          "สองประโยคแรกขอบคุณและชม ยังไม่ใช่เรื่องหลัก",
+          "However แปลว่าอย่างไรก็ตาม เรื่องจริงมักมาหลังคำนี้",
+          "หลัง However บอกปัญหา คือมี 11 คนไม่กินเนื้อ แล้วจบด้วย Could ที่เป็นคำขอ"
+        ],
+        "trap": "หยุดอ่านที่คำขอบคุณ หรือเห็นปัญหาแล้วคิดว่าเป็นการร้องเรียนทันที",
+        "why": [
+          "ทริปยังไม่เกิด เขาเพิ่งได้กำหนดการมา",
+          "\"Could the hotel prepare some vegetable dishes as well?\" ขอให้เพิ่มอาหารผัก ก็คือขอเปลี่ยนเมนู",
+          "ยังไม่มีใครได้กินมื้อนั้น เขาเห็นแค่รายการอาหารของคืนวันศุกร์",
+          "เขาชมว่าโรงแรมสวย และไม่ได้พูดเรื่องราคาเลย"
+        ]
+      },
+      {
+        "id": "epu-010",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-10",
+        "stem": "Who has to send the sizes to Thida?",
+        "choices": [
+          "The drivers and the cleaners",
+          "The makers of the uniforms",
+          "The staff of her own section",
+          "The supervisors of the teams"
+        ],
+        "answer": 3,
+        "steps": [
+          "หาประโยคที่มี please ก่อน เจอ \"Please measure ... and send me one list\"",
+          "please พูดกับคนอ่าน คนอ่านดูที่บรรทัด To คือ All supervisors (หัวหน้างาน)",
+          "คนขับรถกับแม่บ้านเป็นเจ้าของขนาด แต่ไม่ต้องส่งเอง"
+        ],
+        "trap": "คิดว่าชุดของใคร คนนั้นต้องส่งขนาดเอง",
+        "why": [
+          "เขียนไว้ชัดว่าไม่ต้อง \"Drivers and cleaners do not have to contact me themselves\"",
+          "memo ไม่ได้พูดถึงคนตัดชุดเลย ขนาดชุดต้องมาจากฝั่งคนใส่",
+          "ฝ่ายบุคคลเป็นคนรอรับรายการ ไม่ใช่คนส่ง",
+          "memo ส่งถึง All supervisors และ \"Please measure the people in your team and send me one list\" พูดกับคนกลุ่มนี้"
+        ]
+      },
+      {
+        "id": "epu-011",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-11",
+        "stem": "This poster was made to ______.",
+        "choices": [
+          "find adults who can read to children",
+          "ask children to join a reading club",
+          "offer teachers a job in the evening",
+          "tell parents how to read to a child"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำถามเปิดเรื่อง \"Can you spare two hours a week?\" ถามว่าคนอ่านสละเวลาได้ไหม",
+          "ประโยคถัดมาบอกปัญหาว่าผู้ใหญ่ไม่พอ",
+          "ปัญหากับคำถามมาต่อกันได้ว่า ต้องการหาผู้ใหญ่มาช่วยอ่าน"
+        ],
+        "trap": "เห็นคำว่า children กับ reading club แล้วคิดว่าชวนเด็กเข้าชมรม",
+        "why": [
+          "\"there are not enough adults to read with them\" บอกว่าขาดผู้ใหญ่มาอ่านกับเด็ก และชวนให้มาลองดู",
+          "เด็ก ๆ มีอยู่แล้วในชมรม ที่ขาดคือผู้ใหญ่",
+          "บอกไว้ว่าไม่ต้องเป็นครู \"You do not need to be a teacher\" และไม่ได้พูดถึงค่าจ้าง",
+          "โปสเตอร์ไม่ได้สอนวิธีอ่าน และไม่ได้พูดกับพ่อแม่โดยเฉพาะ"
+        ]
+      },
+      {
+        "id": "epu-012",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-12",
+        "stem": "What is the main purpose of this letter?",
+        "choices": [
+          "To accept an invitation",
+          "To announce a new address",
+          "To turn down an invitation",
+          "To give thanks for last year"
+        ],
+        "answer": 2,
+        "steps": [
+          "ปิดประโยคขอบคุณไว้ แล้วหาคำที่พลิกเรื่อง เจอ Unfortunately (น่าเสียดายที่)",
+          "หลังคำนี้คือเรื่องจริง สัปดาห์นั้นไม่มีใครว่าง",
+          "ได้รับเชิญแล้วบอกว่าไปไม่ได้ ก็คือปฏิเสธคำเชิญ"
+        ],
+        "trap": "อ่านแค่คำขอบคุณกับคำชมแล้วคิดว่าตอบรับ",
+        "why": [
+          "ประโยคต้น ๆ ฟังเหมือนจะไป แต่หลัง Unfortunately บอกว่าไม่มีใครว่าง",
+          "การย้ายตึกเป็นแค่เหตุผลที่ไปไม่ได้ และไม่ได้บอกที่อยู่ใหม่",
+          "\"Unfortunately ... nobody will be free\" เป็นการปฏิเสธคำเชิญไปงาน job fair (งานนัดพบแรงงาน) turn down แปลว่าปฏิเสธ",
+          "ขอบคุณที่ชวนปีนี้ ส่วนปีที่แล้วพูดถึงสั้น ๆ ว่าสนุก"
+        ]
+      },
+      {
+        "id": "epu-013",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-13",
+        "stem": "The purpose of this notice is to announce ______.",
+        "choices": [
+          "a change in bread prices",
+          "a move to a new address",
+          "the end of a small business",
+          "the arrival of new ovens"
+        ],
+        "answer": 1,
+        "steps": [
+          "หาสิ่งที่เปลี่ยน ประกาศนี้มีวันที่กำกับ คือ From 1 April",
+          "หลังวันที่บอกว่าจะเจอร้านที่ 20 Station Road แปลว่าร้านย้าย",
+          "เตาและชนิดของขนมปังเป็นผลที่ตามมา ราคากับเวลาไม่เปลี่ยน"
+        ],
+        "trap": "ประโยคแรกเล่าว่าขายมา 15 ปี ฟังเหมือนกำลังจะบอกลา",
+        "why": [
+          "ราคาเหมือนเดิม \"The prices and the opening hours will stay the same\"",
+          "\"From 1 April, you will find us at 20 Station Road\" ตั้งแต่ 1 เมษายนให้ไปหาที่อยู่ใหม่",
+          "ร้านย้าย ไม่ได้เลิก ประกาศยังบอกว่า See you there!",
+          "เตาใหม่ที่ใหญ่ขึ้นเป็นของดีที่ตามมากับร้านใหม่ ไม่ใช่เรื่องหลัก"
+        ]
+      },
+      {
+        "id": "epu-014",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-14",
+        "stem": "This letter is ______.",
+        "choices": [
+          "from teachers to parents",
+          "from a nurse to parents",
+          "from parents to teachers",
+          "from a doctor to a school"
+        ],
+        "answer": 0,
+        "steps": [
+          "คนอ่านดูหลัง Dear คือ parents (พ่อแม่)",
+          "คนเขียนดูท้ายจดหมาย คือ Class 4 teachers (ครูชั้นปีที่ 4)",
+          "พยาบาลกับหมอตาเป็นแค่คนที่ถูกพูดถึง"
+        ],
+        "trap": "เห็น The school nurse ขึ้นต้นเรื่องแล้วคิดว่าพยาบาลเป็นคนเขียน",
+        "why": [
+          "ลงชื่อท้ายจดหมายว่า Class 4 teachers และขึ้นต้นว่า Dear parents",
+          "พยาบาลเป็นคนตรวจตาเด็ก แต่ไม่ได้เป็นคนลงชื่อท้ายจดหมาย",
+          "สลับข้างกัน ชื่อหลัง Dear คือคนอ่าน ชื่อท้ายจดหมายคือคนเขียน",
+          "หมอตาถูกพูดถึงเผื่อเด็กบางคนต้องไปหา ไม่ได้เขียนจดหมายนี้"
+        ]
+      },
+      {
+        "id": "epu-015",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-15",
+        "stem": "What does the writer want to do by sending this e-mail?",
+        "choices": [
+          "Reserve a room for 40 people",
+          "Recommend a hotel to a friend",
+          "Get information about a room",
+          "Change the date of a meeting"
+        ],
+        "answer": 2,
+        "steps": [
+          "หาคำขอ เจอ \"Could you please tell me\" แปลว่าช่วยบอกหน่อยได้ไหม",
+          "สิ่งที่อยากรู้คือราคาห้องและรวมอาหารเที่ยงหรือไม่",
+          "คำว่า comparing (กำลังเปรียบเทียบ) บอกว่ายังไม่ได้เลือก จึงยังไม่ใช่การจอง"
+        ],
+        "trap": "ถามราคากับจองเป็นคนละอย่าง เห็นจำนวนคนกับเดือนแล้วรีบคิดว่าจอง",
+        "why": [
+          "ยังไม่จอง เธอบอกว่า \"I am still comparing several hotels\" กำลังเทียบหลายที่",
+          "กลับข้างกัน เพื่อนเป็นคนแนะนำโรงแรมนี้ให้เธอ",
+          "\"Could you please tell me how much one costs, and whether lunch is included?\" ขอรู้ราคาและอาหาร",
+          "ประชุมเดือนธันวาคมยังเป็นแผนเดิม ไม่ได้ขอเลื่อน"
+        ]
+      },
+      {
+        "id": "epu-016",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-16",
+        "stem": "What is the main purpose of this letter?",
+        "choices": [
+          "To ask for her money to be returned",
+          "To praise the place for its quiet rooms",
+          "To say that she will not stay there again",
+          "To ask for a different room next time"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคแรกชม แล้ว \"Last weekend was different\" พลิกเป็นปัญหาเสียงดัง",
+          "ปัญหายังไม่ใช่จุดจบ ให้หาต่อว่าอยากได้อะไร",
+          "I would like บอกสิ่งที่ขอ คือห้องฝั่งสวนตอนกลับมาเดือนกรกฎาคม"
+        ],
+        "trap": "พอเห็นเรื่องไม่พอใจก็คิดว่าต้องขอเงินคืนหรือไม่กลับไปอีก",
+        "why": [
+          "เธอเขียนเองว่า \"I am not asking for my money back\"",
+          "คำชมอยู่แค่ประโยคแรก ประโยคถัดมาบอกว่าครั้งล่าสุดไม่เป็นแบบนั้น",
+          "ยังจะกลับไปอีก \"when I return in July\"",
+          "\"when I return in July, I would like to sleep on the garden side\" ขอห้องฝั่งสวนในครั้งหน้า"
+        ]
+      },
+      {
+        "id": "epu-017",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-17",
+        "stem": "What does Decha ask the sales team to do?",
+        "choices": [
+          "Order lunch for a group of six people",
+          "Clear a room before the visitors come",
+          "Meet the visitors when they arrive",
+          "Show the visitors round the building"
+        ],
+        "answer": 1,
+        "steps": [
+          "ในเรื่องมีงานหลายอย่าง ให้แยกว่าใครทำอะไร",
+          "ประโยคที่มี will บอกงานของ Kanya ฝ่ายบุคคล และ Decha",
+          "ประโยคที่มี please พูดกับคนอ่าน คือทีมขาย ให้ยกกล่องออกจากห้องประชุม"
+        ],
+        "trap": "หยิบงานที่คนอื่นรับไปแล้วมาตอบ",
+        "why": [
+          "งานสั่งอาหารเป็นของฝ่ายบุคคล \"the personnel section will order lunch\"",
+          "\"Your boxes are still in the meeting room, so please take them out by Friday evening\" เอากล่องออกก่อนแขกมาวันจันทร์",
+          "Kanya เป็นคนไปรับที่สถานี",
+          "Decha จะพาชมเอง \"I will show them the building myself\""
+        ]
+      },
+      {
+        "id": "epu-018",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-18",
+        "stem": "The writer of this letter mainly wants to ______.",
+        "choices": [
+          "teach people to save power",
+          "warn people about hot weather",
+          "sell a cleaning service",
+          "ask people to clean their street"
+        ],
+        "answer": 2,
+        "steps": [
+          "ขึ้นต้นว่า Dear Neighbour เหมือนจดหมายจากเพื่อนบ้าน แต่อย่าเพิ่งเชื่อหน้าตา",
+          "มีบริการ มีราคา มีชื่อร้านให้โทร ครบแบบโฆษณา",
+          "คำถามเปิดเรื่องทำหน้าที่เรียกความสนใจ"
+        ],
+        "trap": "เชื่อประโยคเปิดเรื่องที่ฟังเหมือนให้ความรู้",
+        "why": [
+          "ประโยคเรื่องเปลืองไฟมีไว้ให้คนอยากล้างแอร์ ไม่ได้สอนวิธีประหยัดไฟต่อ",
+          "หน้าร้อนเป็นแค่ช่วงเวลาที่ควรล้างแอร์ให้เสร็จก่อน",
+          "บอกบริการล้างแอร์ ราคา 400 บาท และ \"Call Cool Home today\" เป็นโฆษณาที่เขียนในรูปจดหมาย",
+          "street ในเรื่องใช้บอกว่าบ้านบนถนนนี้ได้ราคาพิเศษ"
+        ]
+      },
+      {
+        "id": "epu-019",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-19",
+        "stem": "Why was this letter sent to Mr Boonmee?",
+        "choices": [
+          "A paper was missing from his application",
+          "He was chosen for the post of driver",
+          "He did not get the post that he wanted",
+          "His application reached the office too late"
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคขอบคุณกับ read it with interest เป็นคำสุภาพ",
+          "หลัง However บอกว่าขาดสำเนาใบขับขี่",
+          "จบด้วย please ขอให้ส่งให้ถึงภายใน 20 พฤษภาคม"
+        ],
+        "trap": "เห็น cannot consider you แล้วคิดว่าไม่ได้งาน โดยไม่อ่าน without it",
+        "why": [
+          "\"you did not send a copy of your driving licence\" ขาดสำเนาใบขับขี่ และขอให้ส่งตามมา",
+          "ยังไม่มีการเลือก ตอนนี้ยังพิจารณาเขาไม่ได้ด้วยซ้ำ \"we cannot consider you for the post without it\"",
+          "ยังไม่ได้ปฏิเสธ ถ้าส่งเอกสารทัน 20 พฤษภาคมก็ยังพิจารณาได้",
+          "ใบสมัครถึงแล้วเมื่อ 2 พฤษภาคม ไม่มีคำไหนบอกว่าช้า"
+        ]
+      },
+      {
+        "id": "epu-020",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-text-20",
+        "stem": "What is the main purpose of this e-mail?",
+        "choices": [
+          "To ask Suda for last month's figures",
+          "To say that a budget meeting is not needed",
+          "To tell Suda that a room is already full",
+          "To suggest another day for a meeting"
+        ],
+        "answer": 3,
+        "steps": [
+          "ย่อหน้าเล่าเหตุก่อน คือตัวเลขจะเสร็จวันจันทร์",
+          "ประโยคคำถาม \"Would Tuesday at 10 a.m. suit you?\" คือเรื่องที่ต้องการ",
+          "เดิมนัดวันศุกร์ ตอนนี้ขอเป็นวันอังคาร จึงเป็นการเสนอวันใหม่"
+        ],
+        "trap": "อ่าน not much point in meeting แล้วคิดว่าเลิกประชุมไปเลย",
+        "why": [
+          "ตัวเลขอยู่ที่ฝ่ายการเงิน Nop ไม่ได้ขอจาก Suda",
+          "\"not much point in meeting without them\" แปลว่าประชุมโดยไม่มีตัวเลขก็ไม่ได้อะไร เขายังอยากประชุมตอนมีตัวเลข",
+          "ห้องยังใช้ได้ \"We can still use the same room\"",
+          "\"Would Tuesday at 10 a.m. suit you?\" ถามว่าวันอังคารสะดวกไหม ก็คือเสนอวันใหม่"
+        ]
+      }
+    ]
+  }
+}

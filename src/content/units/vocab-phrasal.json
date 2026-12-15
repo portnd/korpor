@@ -1,0 +1,1143 @@
+{
+  "id": "vocab-phrasal",
+  "skill": "en-vocabulary",
+  "order": 406,
+  "title": "Phrasal verb: คำกริยาที่เติมคำสั้นแล้วความหมายเปลี่ยน เช่น look after",
+  "minutes": 15,
+  "goal": "รู้ความหมายของ phrasal verb ที่พบบ่อย 20 คำ และใช้เลือกคำเติมช่องว่างหรือคำที่ความหมายใกล้กันได้",
+  "patterns": [
+    "en-vocabulary.phrasal-verb"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "The team CALLED OFF the trip because of the flood.\nThe phrase \"CALLED OFF\" is closest in meaning to ______.",
+        "options": [
+          {
+            "text": "phoned about",
+            "why": "call คำเดียวแปลว่าโทรหรือเรียกก็จริง แต่พอมี off ต่อท้าย ความหมายเปลี่ยนไปเลย ไม่เกี่ยวกับโทรศัพท์แล้ว"
+          },
+          {
+            "text": "cancelled",
+            "why": "call off ทั้งก้อนแปลว่ายกเลิก ตรงกับ cancel ทีมยกเลิกทริปเพราะน้ำท่วม"
+          },
+          {
+            "text": "delayed",
+            "why": "delay คือเลื่อนไปวันอื่น แปลว่ายังจะไปอยู่ ถ้าจะพูดว่าเลื่อนต้องใช้ put off"
+          },
+          {
+            "text": "enjoyed",
+            "why": "enjoy แปลว่าสนุกกับ น้ำท่วมจนไปไม่ได้ จึงไม่ได้สนุกกับทริปนี้"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "คำกริยา + คำสั้น ๆ = ความหมายใหม่",
+      "paragraphs": [
+        "คำกริยาคือคำที่บอกว่าทำอะไร เช่น look (มอง) take (เอาไป) turn (หมุน หัน)",
+        "ภาษาอังกฤษชอบเอาคำสั้น ๆ อย่าง off, up, in, out, after มาต่อท้ายคำกริยา ทั้งก้อนมักได้ความหมายใหม่ ในหนังสือเรียนเรียกก้อนแบบนี้ว่า phrasal verb",
+        "เวลาจำ ให้จำทั้งก้อน อย่าแปลทีละคำ"
+      ],
+      "examples": [
+        {
+          "show": "1) She looks at her son. (เธอมองลูกชาย)\n2) She looks after her son. (เธอดูแลลูกชาย)",
+          "notes": [
+            "สองประโยคนี้ต่างกันแค่ at กับ after",
+            "look at ยังแปลว่ามองเหมือนเดิม",
+            "after คำเดียวแปลว่าหลังจาก แต่ look after ทั้งก้อนแปลว่าดูแล แปลทีละคำแล้วเดาไม่ถูก"
+          ],
+          "answer": "look after = ดูแล"
+        },
+        {
+          "show": "1) Please take your hat. (หยิบหมวกไปด้วยนะ)\n2) Please take off your hat. (ช่วยถอดหมวกด้วย)",
+          "notes": [
+            "take คำเดียวแปลว่าเอาไป หยิบไป",
+            "พอมี off ต่อท้าย กลายเป็นถอด คนฟังต้องทำคนละอย่างกันเลย"
+          ],
+          "answer": "take off = ถอด"
+        },
+        {
+          "show": "The cat is sleeping on the chair. (แมวนอนอยู่บนเก้าอี้)",
+          "notes": [
+            "มี on ตามหลัง sleeping ดูคล้ายสองตัวอย่างแรก",
+            "แต่ sleep ยังแปลว่านอน และ on ยังแปลว่าบน แปลทีละคำแล้วรู้เรื่อง",
+            "on ในประโยคนี้แค่บอกว่านอนตรงไหน ไม่ได้เปลี่ยนความหมายของ sleep"
+          ],
+          "answer": "แปลตรงตัวได้ ไม่ใช่ phrasal verb"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "look 4 แบบ คำต่อท้ายเปลี่ยน ความหมายเปลี่ยน",
+      "paragraphs": [
+        "เริ่มจาก look ก่อน เพราะเจอบ่อยและสับสนง่าย อ่านตาราง แล้วเอามือบังช่องกลาง ลองพูดความหมายเองก่อนเปิดดู",
+        "ในโจทย์ ให้ดูว่าหลังช่องว่างเป็นอะไร ของที่หาย คนที่ต้องดูแล หรือปัญหา"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า (คำที่ความหมายใกล้กัน)",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "look for",
+            "มองหา (search for)",
+            "I am looking for my keys. ฉันกำลังหากุญแจ"
+          ],
+          [
+            "look after",
+            "ดูแล (take care of)",
+            "She looks after her mother. เธอดูแลแม่"
+          ],
+          [
+            "look into",
+            "ตรวจดูว่าเกิดอะไรขึ้น (examine)",
+            "The police are looking into the accident. ตำรวจกำลังตรวจสอบอุบัติเหตุ"
+          ],
+          [
+            "look forward to",
+            "ตั้งตารอ (be excited about)",
+            "I look forward to the holiday. ฉันตั้งตารอวันหยุด"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "My son has a fever, so I must look ______ him today.\nลูกชายฉันเป็นไข้ วันนี้ฉันเลยต้อง _____ เขา (for / after)",
+          "notes": [
+            "หลังช่องว่างคือ him หมายถึงลูกชาย ลูกไม่ได้หาย แต่กำลังป่วย",
+            "ลองใส่ for: I must look for him today. แปลว่าวันนี้ต้องตามหาเขา ไม่เข้ากับเรื่องเป็นไข้",
+            "ลองใส่ after: I must look after him today. แปลว่าวันนี้ต้องดูแลเขา เข้ากัน"
+          ],
+          "answer": "after (look after = ดูแล)"
+        },
+        {
+          "show": "My son is not in his room, so I must look ______ him.\nลูกชายไม่อยู่ในห้อง ฉันเลยต้อง _____ เขา (for / after)",
+          "notes": [
+            "คำว่า him เหมือนตัวอย่างที่แล้ว แต่ต้นประโยคเปลี่ยนเป็น not in his room (ไม่อยู่ในห้อง)",
+            "คนไม่อยู่ ก็ต้องตามหา"
+          ],
+          "answer": "for (look for = มองหา)"
+        },
+        {
+          "show": "The lights went out twice. A worker is looking ______ the problem.\nไฟดับสองครั้ง ช่างกำลัง _____ ปัญหานี้ (into / forward to)",
+          "notes": [
+            "หลังช่องว่างคือ the problem (ปัญหา)",
+            "look into the problem แปลว่าตรวจดูว่าปัญหาเกิดจากอะไร เข้ากัน",
+            "look forward to the problem แปลว่าตั้งตารอปัญหา ไม่มีใครรอปัญหาอย่างตื่นเต้น"
+          ],
+          "answer": "into (look into = ตรวจหาสาเหตุ)"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "แต่ละประโยคขาดคำหลัง look ต้องเป็นแบบไหน",
+        "groups": [
+          "look for",
+          "look after",
+          "look into"
+        ],
+        "items": [
+          {
+            "text": "My phone is not in my bag. I am looking ______ it.",
+            "group": 0,
+            "why": "โทรศัพท์ไม่อยู่ในกระเป๋า แปลว่ากำลังหา จึงเป็น looking for"
+          },
+          {
+            "text": "One nurse looks ______ twenty patients on this floor.",
+            "group": 1,
+            "why": "nurse คือพยาบาล patients คือคนไข้ พยาบาลดูแลคนไข้ จึงเป็น looks after"
+          },
+          {
+            "text": "Some money is missing from the bank. A team is looking ______ the case.",
+            "group": 2,
+            "why": "เงินธนาคารหายไป ทีมงานกำลังตรวจสอบเรื่องนี้ the case คือคดีหรือเรื่องที่เกิดขึ้น จึงเป็น looking into"
+          },
+          {
+            "text": "We are looking ______ a cheap room near the station.",
+            "group": 0,
+            "why": "อยากได้ห้องถูก ๆ ใกล้สถานี ตอนนี้ยังไม่มี จึงกำลังมองหา ใช้ looking for"
+          },
+          {
+            "text": "Who looks ______ your dog when you travel?",
+            "group": 1,
+            "why": "เวลาเจ้าของไปเที่ยว ต้องมีคนช่วยดูแลหมา จึงเป็น looks after ถ้าตอบ for จะแปลว่าใครตามหาหมา"
+          },
+          {
+            "text": "The shop is looking ______ why so many orders were late.",
+            "group": 2,
+            "why": "why so many orders were late คือทำไมของถึงส่งช้าหลายรายการ ร้านกำลังหาสาเหตุ จึงเป็น looking into"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "9 คำที่เจอบ่อยในเรื่องงาน",
+      "paragraphs": [
+        "แบ่งจำเป็นคู่จะง่ายกว่า กรอก (fill in) แล้วส่ง (hand in) เลื่อน (put off) หรือยกเลิก (call off)",
+        "ในวงเล็บคือคำที่ความหมายใกล้กัน จำไปพร้อมกันเลย เพราะจะได้ใช้ตอนโจทย์ถามว่าคำไหนความหมายใกล้ที่สุด"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า (คำที่ความหมายใกล้กัน)",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "fill in",
+            "กรอก (complete)",
+            "Please fill in this form. กรุณากรอกแบบฟอร์มนี้"
+          ],
+          [
+            "hand in",
+            "ส่งงาน ส่งเอกสาร (submit)",
+            "Hand in your report by Friday. ส่งรายงานภายในวันศุกร์"
+          ],
+          [
+            "carry out",
+            "ลงมือทำตามที่วางไว้ (do, conduct)",
+            "They carried out the repairs at night. พวกเขาลงมือซ่อมตอนกลางคืน"
+          ],
+          [
+            "set up",
+            "ตั้งขึ้นมาใหม่ (start)",
+            "She set up a small shop. เธอเปิดร้านเล็ก ๆ ขึ้นมา"
+          ],
+          [
+            "put off",
+            "เลื่อนไปวันอื่น (delay, postpone)",
+            "We put off the trip until May. เราเลื่อนทริปไปเดือนพฤษภาคม"
+          ],
+          [
+            "call off",
+            "ยกเลิก (cancel)",
+            "They called off the race. พวกเขายกเลิกการแข่ง"
+          ],
+          [
+            "take over",
+            "รับช่วงต่อจากคนเดิม (take control of)",
+            "Nok will take over my work in June. นกจะรับงานต่อจากฉันเดือนมิถุนายน"
+          ],
+          [
+            "find out",
+            "รู้เรื่องที่ไม่เคยรู้ (discover)",
+            "I found out the price today. ฉันเพิ่งรู้ราคาวันนี้"
+          ],
+          [
+            "deal with",
+            "จัดการเรื่องหรือปัญหา (handle)",
+            "I will deal with this problem. ฉันจะจัดการปัญหานี้เอง"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The meeting was put off until Tuesday.\n(ประชุมถูก _____ เป็นวันอังคาร)",
+          "notes": [
+            "until Tuesday แปลว่าจนถึงวันอังคาร ยังมีวันประชุมใหม่",
+            "ยังจะประชุมอยู่ แค่เปลี่ยนวัน"
+          ],
+          "answer": "put off = เลื่อน"
+        },
+        {
+          "show": "The meeting was called off. We will not meet at all.\n(ประชุมถูก _____ เราจะไม่ประชุมกันเลย)",
+          "notes": [
+            "ประโยคแรกหน้าตาเกือบเหมือนตัวอย่างบน ลงท้าย off ทั้งคู่",
+            "not meet at all แปลว่าไม่ประชุมเลย ไม่มีวันใหม่",
+            "คำที่แยกสองตัวนี้ออกจากกันคือ มีวันใหม่หรือไม่มี"
+          ],
+          "answer": "called off = ยกเลิก"
+        },
+        {
+          "show": "Fill in the form at home, and hand in the form at the office.\n(_____ แบบฟอร์มที่บ้าน แล้ว _____ แบบฟอร์มที่สำนักงาน)",
+          "notes": [
+            "fill แปลว่าเติม fill in คือเติมข้อความลงในช่องว่าง ก็คือกรอก",
+            "hand แปลว่ามือ hand in คือยื่นให้ด้วยมือ ก็คือส่ง"
+          ],
+          "answer": "fill in = กรอก ส่วน hand in = ส่ง"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Dao wrote her report last night. This morning she gave it to her teacher.\nเดาเขียนรายงานเมื่อคืน เช้านี้เธอเอาไปให้ครู\n\nDao ______ her report this morning.",
+        "options": [
+          {
+            "text": "filled in",
+            "why": "fill in ใช้กับการเติมข้อความในแบบฟอร์ม เช้านี้เดาไม่ได้เขียนอะไรเพิ่ม เธอเอารายงานไปให้ครู"
+          },
+          {
+            "text": "put off",
+            "why": "put off คือเลื่อนไปทำวันหลัง แต่เดาทำเสร็จและส่งแล้ว"
+          },
+          {
+            "text": "handed in",
+            "why": "gave it to her teacher คือเอาไปให้ครู ตรงกับ hand in ที่แปลว่าส่ง"
+          },
+          {
+            "text": "called off",
+            "why": "call off คือยกเลิก ใช้กับนัดหรืองาน เช่น ประชุม การแข่ง ไม่ใช้กับรายงานที่เขียนเสร็จแล้ว"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "7 คำในชีวิตประจำวัน บางคำมี 2 ความหมาย",
+      "paragraphs": [
+        "turn down กับ take off ในตารางมีสองความหมาย จะเลือกความหมายไหน ให้ดูคำที่ตามหลังหรือคนทำ"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า (คำที่ความหมายใกล้กัน)",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "turn off",
+            "ปิดไฟ ปิดน้ำ ปิดเครื่อง (switch off)",
+            "Turn off the TV. ปิดทีวีด้วย"
+          ],
+          [
+            "turn down",
+            "1) ปฏิเสธ (refuse)\n2) ลดเสียง (lower)",
+            "She turned down my offer. เธอปฏิเสธข้อเสนอของฉัน"
+          ],
+          [
+            "take off",
+            "1) ถอด (remove)\n2) เครื่องบินขึ้น (leave the ground)",
+            "Take off your shoes. ถอดรองเท้าด้วย"
+          ],
+          [
+            "pick up",
+            "ไปรับคนหรือของ (collect)",
+            "I pick up my son at four. ฉันไปรับลูกตอนสี่โมง"
+          ],
+          [
+            "give up",
+            "เลิกทำ (stop)",
+            "He gave up sugar. เขาเลิกกินน้ำตาล"
+          ],
+          [
+            "run out of",
+            "ใช้จนหมด (have no more)",
+            "We ran out of rice. ข้าวสารเราหมดแล้ว"
+          ],
+          [
+            "put up with",
+            "ทน (tolerate)",
+            "I cannot put up with this smell. ฉันทนกลิ่นนี้ไม่ไหว"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "1) He turned down the job. (เขา _____ งานนั้น)\n2) He turned down the radio. (เขา _____ วิทยุ)",
+          "notes": [
+            "ข้อ 1 ตามด้วย the job (งาน) เป็นข้อเสนอที่ตอบรับหรือไม่รับก็ได้ จึงแปลว่าปฏิเสธ",
+            "ข้อ 2 ตามด้วย the radio (วิทยุ) เป็นของที่มีเสียง จึงแปลว่าลดเสียง"
+          ],
+          "answer": "ข้อ 1 ปฏิเสธ (refused) ข้อ 2 ลดเสียง (lowered)"
+        },
+        {
+          "show": "1) Mali took off her coat. (มะลิ _____ เสื้อโค้ต)\n2) The plane took off at noon. (เครื่องบิน _____ ตอนเที่ยง)",
+          "notes": [
+            "took คือรูปอดีตของ take ใช้เล่าเรื่องที่เกิดไปแล้ว",
+            "ข้อ 1 ตามด้วยเสื้อโค้ต เป็นของที่สวมอยู่ จึงแปลว่าถอด",
+            "ข้อ 2 คนทำคือเครื่องบิน และไม่มีของตามหลัง จึงแปลว่าบินขึ้น"
+          ],
+          "answer": "ข้อ 1 ถอด (removed) ข้อ 2 บินขึ้น (left the ground)"
+        },
+        {
+          "show": "She turned off the radio. (เธอ _____ วิทยุ)",
+          "notes": [
+            "คล้าย turned down the radio มาก ต่างแค่ off",
+            "off ทำให้เครื่องดับ ไม่มีเสียงเลย ส่วน down แค่ทำให้เสียงเบาลง"
+          ],
+          "answer": "turned off = ปิด"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "take off และ turn down ในแต่ละประโยคหมายถึงอะไร",
+        "groups": [
+          "ถอด",
+          "บินขึ้น",
+          "ปฏิเสธ",
+          "ลดเสียง"
+        ],
+        "items": [
+          {
+            "text": "Please take off your wet socks.",
+            "group": 0,
+            "why": "ตามด้วย wet socks (ถุงเท้าเปียก) เป็นของที่สวมอยู่ จึงแปลว่าถอด"
+          },
+          {
+            "text": "Our flight took off two hours late.",
+            "group": 1,
+            "why": "คนทำคือ flight (เที่ยวบิน) และไม่มีของให้ถอดตามหลัง จึงแปลว่าบินขึ้น ช้าไปสองชั่วโมง"
+          },
+          {
+            "text": "They turned down our plan because it cost too much.",
+            "group": 2,
+            "why": "plan (แผน) เป็นสิ่งที่รับหรือไม่รับก็ได้ และเหตุผลคือแพงเกินไป จึงแปลว่าปฏิเสธ"
+          },
+          {
+            "text": "Can you turn down the music? I am on the phone.",
+            "group": 3,
+            "why": "music (เพลง) มีเสียง และคนพูดกำลังคุยโทรศัพท์ จึงขอให้ลดเสียง"
+          },
+          {
+            "text": "He was asked to join the team, but he turned it down.",
+            "group": 2,
+            "why": "it คือคำชวนเข้าทีม มี but (แต่) บอกว่าเขาไม่รับ คำว่า down ย้ายไปอยู่หลัง it ได้ ความหมายเท่าเดิม"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "โจทย์มี 2 แบบ ทำคนละวิธี",
+      "paragraphs": [
+        "แบบที่ 1 ให้เติมช่องว่าง ปิดตัวเลือกไว้ก่อน เดาเป็นภาษาไทยว่าช่องนี้ควรแปลว่าอะไร แล้วค่อยเปิดหาคำที่ตรงกัน",
+        "แบบที่ 2 ให้หาคำที่ closest in meaning แปลว่าความหมายใกล้ที่สุด แปลทั้งก้อนก่อน แล้วเอาตัวเลือกไปวางแทนทีละตัว"
+      ],
+      "examples": [
+        {
+          "show": "แบบที่ 1\nThe shop has ______ eggs. We must buy them somewhere else.\n(called off / run out of)",
+          "notes": [
+            "ปิดตัวเลือก อ่านประโยคหลัง ต้องไปซื้อไข่ที่อื่น",
+            "เดาเป็นไทยว่าช่องนี้คือ หมด",
+            "เปิดดูตัวเลือก run out of แปลว่าหมด ตรงกับที่เดา ส่วน called off แปลว่ายกเลิก"
+          ],
+          "answer": "run out of"
+        },
+        {
+          "show": "แบบที่ 2\nMy uncle GAVE UP coffee last year.\n(stopped drinking / gave away)",
+          "notes": [
+            "gave คือรูปอดีตของ give ก้อนนี้คือ give up แปลว่าเลิก",
+            "วาง stopped drinking แทน: My uncle stopped drinking coffee last year. ลุงเลิกดื่มกาแฟเมื่อปีก่อน ความหมายเท่าเดิม",
+            "วาง gave away แทน: ลุงแจกกาแฟให้คนอื่น มีคำว่า gave เหมือนกันแต่คนละเรื่อง"
+          ],
+          "answer": "stopped drinking"
+        }
+      ],
+      "list": [
+        "ตัวหลอกที่เจอบ่อยคือคำที่แปลตรงตัว เช่น เห็น call แล้วเลือก phone",
+        "อีกตัวหลอกคือคำที่หน้าตาเหมือนกัน เช่น ตัวเลือกลงท้าย off ทั้งสี่ตัว ให้ดูเนื้อเรื่อง อย่าดูหน้าตา",
+        "รูปอดีตที่ต้องจำได้: take เป็น took, give เป็น gave, run เป็น ran, find เป็น found ส่วน put กับ set เขียนเหมือนเดิม ถ้ามี have, has หรือ been นำหน้า จะใช้ taken, given, run, found",
+        "20 คำในบทนี้เป็นชุดแรกเท่านั้น ข้อสอบจริงอาจใช้คำอื่น แต่ใช้วิธีเดียวกันได้"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำโจทย์แบบความหมายใกล้ที่สุด",
+      "question": "We had to DEAL WITH three angry customers before lunch. The phrase \"DEAL WITH\" is closest in meaning to ______.\n1) handle   2) meet with   3) look like   4) wait for",
+      "steps": [
+        "เจอก้อน deal with แปลทั้งก้อนว่าจัดการ รับมือ",
+        "อ่านทั้งประโยค ก่อนพักเที่ยงเราต้องรับมือลูกค้าที่โมโหสามคน (angry แปลว่าโกรธ)",
+        "วาง handle แทน: We had to handle three angry customers. แปลว่าต้องรับมือลูกค้าสามคน เท่าเดิม",
+        "meet with มีคำว่า with เหมือนกัน แต่แปลว่าพบกัน พบแล้วอาจไม่ได้แก้ปัญหาให้",
+        "look like แปลว่าหน้าตาเหมือน ส่วน wait for แปลว่ารอ ไม่ตรงทั้งคู่"
+      ],
+      "answer": "ข้อ 1 handle"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "The manager is ill, so we have ______ the interview until Thursday.",
+      "given": [
+        "ปิดตัวเลือกไว้ อ่านทั้งประโยค ผู้จัดการป่วย เราเลย _____ การสัมภาษณ์",
+        "until Thursday แปลว่าจนถึงวันพฤหัส แปลว่ามีวันใหม่แล้ว",
+        "เดาเป็นไทยว่าช่องนี้คือ เลื่อน"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "คำไหนแปลว่าเลื่อน",
+        "options": [
+          {
+            "text": "called off",
+            "why": "call off คือยกเลิก ถ้ายกเลิกแล้วจะไม่มีวันพฤหัสเป็นวันใหม่"
+          },
+          {
+            "text": "taken off",
+            "why": "take off คือถอด หรือเครื่องบินขึ้น ไม่ใช้กับการสัมภาษณ์"
+          },
+          {
+            "text": "put off",
+            "why": "put off คือเลื่อน เข้ากับ until Thursday ที่บอกวันใหม่"
+          },
+          {
+            "text": "turned off",
+            "why": "turn off คือปิดไฟหรือปิดเครื่อง การสัมภาษณ์ไม่มีสวิตช์ให้ปิด"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "ให้ขั้นแรกไว้ คุณทำต่อจนจบ",
+      "question": "Who will TAKE OVER the kitchen when the cook leaves? The phrase \"TAKE OVER\" is closest in meaning to ______.",
+      "given": [
+        "แปลก้อน take over ก่อน แปลว่ารับช่วงต่อจากคนเดิม"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เอาตัวเลือกไปวางแทน TAKE OVER ทีละตัว ตัวไหนความหมายเท่าเดิม",
+        "options": [
+          {
+            "text": "clean",
+            "why": "ทำความสะอาดครัวเป็นงานหนึ่งในครัวก็จริง แต่ take over คือรับมาดูแลทั้งหมดต่อจากพ่อครัว"
+          },
+          {
+            "text": "take control of",
+            "why": "พ่อครัวออก แล้วคนใหม่เข้ามาคุมครัวแทน ตรงกับรับช่วงต่อ"
+          },
+          {
+            "text": "take away",
+            "why": "มีคำว่า take เหมือนกัน แต่ take away แปลว่าเอาออกไป ไม่มีใครยกครัวออกไป"
+          },
+          {
+            "text": "close",
+            "why": "พ่อครัวออกแล้วอาจนึกว่าต้องปิดครัว แต่โจทย์ถามว่าใครจะรับทำต่อ"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The city will ______ the repairs at night, when there are few cars on the road.",
+        "options": [
+          {
+            "text": "carry out",
+            "why": "carry out the repairs คือลงมือซ่อม ทำตอนกลางคืนเพราะรถน้อย เข้ากันทั้งประโยค"
+          },
+          {
+            "text": "run out of",
+            "why": "run out of คือของหมด ใช้กับของที่ใช้แล้วหมดได้ เช่น ข้าว กระดาษ งานซ่อมไม่ใช่ของแบบนั้น"
+          },
+          {
+            "text": "put up with",
+            "why": "put up with คือทน คนที่ขับรถผ่านอาจต้องทนงานซ่อม แต่เมืองเป็นฝ่ายลงมือซ่อม"
+          },
+          {
+            "text": "take off",
+            "why": "take off คือถอดหรือบินขึ้น ไม่เข้ากับงานซ่อม"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Ploy moved to a new flat because she could not PUT UP WITH her noisy neighbours. The phrase \"PUT UP WITH\" is closest in meaning to ______.",
+        "options": [
+          {
+            "text": "talk to",
+            "why": "พลอยอาจไม่อยากคุยกับเพื่อนบ้านก็ได้ แต่ put up with ไม่ได้แปลว่าคุย"
+          },
+          {
+            "text": "remember",
+            "why": "remember แปลว่าจำได้ ไม่เกี่ยวกับเรื่องเสียงดัง"
+          },
+          {
+            "text": "live near",
+            "why": "เดาจากคำว่า neighbours (เพื่อนบ้าน) ก็น่าเลือก แต่ put up with แปลว่าทน"
+          },
+          {
+            "text": "tolerate",
+            "why": "tolerate แปลว่าทน พลอยทนเพื่อนบ้านเสียงดังไม่ไหว จึงย้ายออก"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The company offered Wit a job in Phuket, but he ______ because he did not want to leave his family.",
+        "options": [
+          {
+            "text": "put it off",
+            "why": "put off คือเลื่อนไปก่อน แปลว่ายังอาจรับงานทีหลัง แต่เหตุผลคือไม่อยากห่างครอบครัว เขาจึงไม่รับ"
+          },
+          {
+            "text": "turned it down",
+            "why": "it คืองานที่ภูเก็ต but (แต่) บอกว่าเขาไม่รับ turn down คือปฏิเสธ เข้ากัน"
+          },
+          {
+            "text": "took it over",
+            "why": "take over คือรับช่วงทำต่อ ถ้ารับงาน ก็ต้องห่างครอบครัว ขัดกับท้ายประโยค"
+          },
+          {
+            "text": "turned it off",
+            "why": "turn off คือปิดเครื่อง ต่างจาก turn down แค่คำท้าย งานไม่ใช่ของที่ปิดสวิตช์ได้"
+          }
+        ],
+        "answer": 1
+      }
+    }
+  ],
+  "again": {
+    "heading": "ดูอีกตัวอย่าง คราวนี้เริ่มจากเรื่อง ไม่เริ่มจากคำ",
+    "question": "It was already dark when the bus ______ petrol. We had to walk the last two kilometres.\n1) looked for   2) turned off   3) ran out of   4) handed in",
+    "steps": [
+      "ยังไม่ต้องดูตัวเลือก นึกภาพก่อน มืดแล้ว รถเมล์ _____ น้ำมัน (petrol) แล้วทุกคนต้องเดินอีกสองกิโล",
+      "รถไปต่อไม่ได้ ช่องนี้จึงน่าจะแปลว่า น้ำมันหมด",
+      "looked for คือมองหา ถ้ารถยังวิ่งหาปั๊มได้ ก็ยังไม่ต้องเดิน",
+      "turned off คือปิดเครื่อง ใช้กับเครื่องหรือไฟ ไม่ใช้กับน้ำมัน ส่วน handed in คือส่งงาน ไม่เกี่ยวกัน",
+      "ran คือรูปอดีตของ run ก้อนนี้คือ run out of แปลว่าหมด ตรงกับภาพที่นึกไว้"
+    ],
+    "answer": "ข้อ 3 ran out of"
+  },
+  "gate": {
+    "items": [
+      {
+        "id": "vph-001",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "The water is still running in the bathroom. Please ______ the tap.",
+        "choices": [
+          "look after",
+          "turn off",
+          "hand in",
+          "give up"
+        ],
+        "answer": 1,
+        "steps": [
+          "น้ำยังไหลอยู่ในห้องน้ำ (still running คือยังไหลอยู่)",
+          "เดาเป็นไทยว่าช่องนี้คือ ปิด",
+          "turn off แปลว่าปิด ใช้กับไฟ น้ำ และเครื่องได้"
+        ],
+        "trap": "give up แปลว่าเลิก คนที่นึกถึงคำว่าหยุดจึงอาจเลือกผิด แต่คำนี้ใช้กับการเลิกทำสิ่งหนึ่ง",
+        "why": [
+          "look after คือดูแล ก๊อกน้ำที่เปิดค้างต้องปิด ไม่ใช่เฝ้าดูแล",
+          "tap คือก๊อกน้ำ turn off the tap คือปิดก๊อก น้ำจะได้หยุดไหล",
+          "hand in ใช้กับการส่งงานหรือเอกสาร",
+          "give up คือเลิกทำ เช่น เลิกบุหรี่ ใช้ปิดน้ำไม่ได้"
+        ]
+      },
+      {
+        "id": "vph-002",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "I am LOOKING FOR my glasses. Have you seen them anywhere? The phrase \"LOOKING FOR\" is closest in meaning to ______.",
+        "choices": [
+          "waiting for",
+          "taking care of",
+          "paying for",
+          "searching for"
+        ],
+        "answer": 3,
+        "steps": [
+          "look for ทั้งก้อนแปลว่ามองหา",
+          "ประโยคหลังยืนยัน Have you seen them? (เห็นบ้างไหม)",
+          "วาง searching for แทน: I am searching for my glasses. ความหมายเท่าเดิม"
+        ],
+        "trap": "สลับ look for (มองหา) กับ look after (ดูแล)",
+        "why": [
+          "มี for ท้ายเหมือนกัน แต่ wait for แปลว่ารอ",
+          "ตัวนี้คือความหมายของ look after ดูคำท้ายดี ๆ โจทย์ใช้ for",
+          "pay for แปลว่าจ่ายเงินซื้อ ประโยคหลังถามว่าเห็นแว่นไหม ไม่ได้พูดเรื่องเงิน",
+          "search for แปลว่าค้นหา ประโยคหลังถามว่าเห็นแว่นบ้างไหม แปลว่ากำลังหาอยู่"
+        ]
+      },
+      {
+        "id": "vph-003",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Grandmother is 90 and cannot live alone, so my sister stays at home to ______ her.",
+        "choices": [
+          "look for",
+          "look into",
+          "look after",
+          "look forward to"
+        ],
+        "answer": 2,
+        "steps": [
+          "ตัวเลือกขึ้นต้น look ทุกตัว จึงต้องตัดสินจากเรื่อง",
+          "cannot live alone แปลว่าอยู่คนเดียวไม่ได้ ต้องมีคนดูแล",
+          "look after แปลว่าดูแล"
+        ],
+        "trap": "เห็น look แล้วนึกว่ามองหา โดยไม่ได้ดูคำที่ต่อท้าย",
+        "why": [
+          "ยายอยู่ที่บ้าน ไม่ได้หายไปไหน จึงไม่ต้องตามหา",
+          "look into ใช้กับเรื่องหรือปัญหาที่ต้องหาสาเหตุ ไม่ใช้กับยาย",
+          "ยายอายุ 90 อยู่คนเดียวไม่ได้ พี่สาวจึงอยู่บ้านดูแล",
+          "look forward to คือตั้งตารอ แต่พี่สาวอยู่กับยายอยู่แล้ว ไม่ได้รอเจอ"
+        ]
+      },
+      {
+        "id": "vph-004",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "The café RAN OUT OF cakes before noon, so we only had coffee. The phrase \"RAN OUT OF\" is closest in meaning to ______.",
+        "choices": [
+          "had no more",
+          "gave away",
+          "went to buy",
+          "forgot about"
+        ],
+        "answer": 0,
+        "steps": [
+          "ran คือรูปอดีตของ run ก้อนนี้คือ run out of แปลว่าหมด",
+          "ท้ายประโยคบอกว่าได้แต่กาแฟ แปลว่าไม่มีเค้กแล้ว",
+          "had no more แปลว่าไม่มีเหลือ ตรงกัน"
+        ],
+        "trap": "แปล ran ว่าวิ่ง แล้วนึกว่ามีคนออกไปซื้อเค้ก",
+        "why": [
+          "ran มาจาก run ก้อน run out of คือหมด ก็คือไม่มีเหลือแล้ว",
+          "แจกฟรีก็ทำให้เค้กหมดได้ แต่ run out of ไม่ได้บอกว่าแจก บอกแค่ว่าไม่เหลือ",
+          "ran แปลว่าวิ่งก็จริง แต่ในก้อนนี้ไม่มีใครวิ่งออกไปซื้อเค้ก",
+          "ถ้าแค่ลืม เค้กก็ยังมีอยู่ และเราก็จะได้กิน"
+        ]
+      },
+      {
+        "id": "vph-005",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Please ______ your homework before you leave the room. The teacher will mark it tonight.",
+        "choices": [
+          "call off",
+          "look after",
+          "turn down",
+          "hand in"
+        ],
+        "answer": 3,
+        "steps": [
+          "mark ในประโยคนี้แปลว่าตรวจให้คะแนน ครูจะตรวจคืนนี้",
+          "ก่อนตรวจ ครูต้องได้การบ้านก่อน ช่องนี้จึงแปลว่าส่ง",
+          "hand in แปลว่าส่งงาน"
+        ],
+        "trap": "อ่านแค่ประโยคแรกแล้วเลือก โดยไม่ดูว่าครูจะเอาการบ้านไปตรวจ",
+        "why": [
+          "call off คือยกเลิก ใช้กับนัดหรือกิจกรรม และถ้ายกเลิกการบ้าน ครูก็ไม่มีอะไรให้ตรวจ",
+          "การบ้านไม่ต้องมีคนดูแลเหมือนคนป่วยหรือเด็ก",
+          "turn down คือปฏิเสธหรือลดเสียง ไม่ใช้กับการบ้านที่ครูรอตรวจ",
+          "ครูจะตรวจคืนนี้ นักเรียนจึงต้องส่งก่อนออกจากห้อง hand in คือส่ง"
+        ]
+      },
+      {
+        "id": "vph-006",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "My father wants to ______ smoking. He says this packet is his last one.",
+        "choices": [
+          "turn off",
+          "give up",
+          "set up",
+          "run out of"
+        ],
+        "answer": 1,
+        "steps": [
+          "this packet is his last one แปลว่าซองนี้เป็นซองสุดท้าย",
+          "พ่ออยากเลิกสูบ ช่องนี้จึงแปลว่าเลิก",
+          "give up smoking แปลว่าเลิกบุหรี่"
+        ],
+        "trap": "run out of กับ give up ทำให้ไม่มีบุหรี่เหมือนกัน แต่อันแรกของหมดเอง อันหลังตั้งใจเลิก",
+        "why": [
+          "บุหรี่ดับได้ แต่ turn off ใช้กับไฟฟ้า น้ำ และเครื่อง และประโยคนี้พูดถึงการเลิกนิสัย",
+          "last one คือซองสุดท้าย พ่อตั้งใจจะเลิก give up แปลว่าเลิก",
+          "set up คือตั้งขึ้นใหม่ ตรงข้ามกับคนที่กำลังจะเลิก",
+          "บุหรี่หมดซองได้ก็จริง แต่ไม่มีใครอยากให้ของหมด และตัวหลังเป็น smoking (การสูบ) ไม่ใช่ตัวบุหรี่"
+        ]
+      },
+      {
+        "id": "vph-007",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Could you ______ my parcel from the post office on your way home? It is ready at Counter 4.",
+        "choices": [
+          "pick up",
+          "set up",
+          "give up",
+          "find out"
+        ],
+        "answer": 0,
+        "steps": [
+          "It is ready at Counter 4 แปลว่าของพร้อมแล้วที่เคาน์เตอร์ 4",
+          "on your way home คือระหว่างทางกลับบ้าน จึงเป็นการขอให้แวะรับ",
+          "pick up แปลว่าไปรับคนหรือของ"
+        ],
+        "trap": "ตัวเลือกหลายตัวลงท้าย up เหมือนกัน ต้องแปลทั้งก้อน",
+        "why": [
+          "parcel คือพัสดุ มันรออยู่ที่เคาน์เตอร์แล้ว จึงขอให้แวะไปรับ",
+          "set up คือจัดตั้งขึ้นใหม่ พัสดุไม่ต้องตั้งขึ้นมา",
+          "มี up เหมือน pick up แต่ give up คือเลิกหรือยอมแพ้",
+          "find out คือรู้ข้อมูล แต่พัสดุเป็นสิ่งของ และรู้แล้วว่าอยู่ตรงไหน"
+        ]
+      },
+      {
+        "id": "vph-008",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "A group of teachers SET UP a small library for the village children. The phrase \"SET UP\" is closest in meaning to ______.",
+        "choices": [
+          "closed",
+          "visited",
+          "started",
+          "cleaned"
+        ],
+        "answer": 2,
+        "steps": [
+          "set up แปลว่าตั้งขึ้นมาใหม่",
+          "วาง started แทน: teachers started a small library ครูเริ่มทำห้องสมุดเล็ก ๆ ความหมายเท่าเดิม",
+          "ตัวเลือกอื่นใส่แล้วอ่านได้ แต่ความหมายเปลี่ยน"
+        ],
+        "trap": "เลือกคำที่ใส่แล้วอ่านรู้เรื่อง ทั้งที่โจทย์ให้หาคำที่ความหมายเท่าเดิม",
+        "why": [
+          "ถ้าปิดห้องสมุด เด็ก ๆ ก็ไม่ได้ใช้ ส่วน set up คือเปิดขึ้นมาใหม่ ตรงข้ามกันเลย",
+          "ไปเยี่ยมก็เป็นเรื่องที่ครูทำได้ แต่ set up คือทำให้มีขึ้นมา",
+          "ครูกลุ่มนี้ทำให้หมู่บ้านมีห้องสมุด started ในประโยคนี้แปลว่าเริ่มก่อตั้ง",
+          "cleaned คือทำความสะอาด ห้องสมุดต้องมีอยู่ก่อนถึงจะทำได้"
+        ]
+      },
+      {
+        "id": "vph-009",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "The bicycle race will not take place at all. The organisers have ______ the whole event because the road is not safe.",
+        "choices": [
+          "put off",
+          "taken off",
+          "turned off",
+          "called off"
+        ],
+        "answer": 3,
+        "steps": [
+          "ตัวเลือกลงท้าย off ทุกตัว ต้องดูเนื้อเรื่อง",
+          "take place แปลว่าจัดขึ้น พอมี not ... at all คือจะไม่จัดเลย",
+          "ไม่มีวันใหม่คือยกเลิก ตรงกับ called off"
+        ],
+        "trap": "เลือก put off เพราะเห็นว่างานไม่เกิดขึ้น แต่คำว่าเลื่อนใช้เมื่อยังจะจัดทีหลัง",
+        "why": [
+          "put off คือเลื่อนแล้วยังจัดทีหลัง แต่ประโยคแรกมี not ... at all (ไม่เลย) แปลว่าจะไม่มีวันใหม่",
+          "ลงท้าย off เหมือนกัน แต่ take off คือถอดหรือบินขึ้น",
+          "turn off ใช้กับไฟ น้ำ หรือเครื่อง งานแข่งจักรยานปิดด้วยสวิตช์ไม่ได้",
+          "will not take place at all แปลว่าจะไม่จัดเลย เพราะถนนไม่ปลอดภัย ผู้จัดจึงยกเลิก"
+        ]
+      },
+      {
+        "id": "vph-010",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Several people said that their water bills were wrong. The manager promised to ______ the matter and call them back on Monday.",
+        "choices": [
+          "look for",
+          "look into",
+          "put up with",
+          "hand in"
+        ],
+        "answer": 1,
+        "steps": [
+          "bills were wrong แปลว่าบิลผิด มีปัญหาที่ยังไม่รู้สาเหตุ",
+          "ผู้จัดการจะโทรกลับวันจันทร์ ก่อนโทรต้องตรวจเรื่องให้รู้ก่อน",
+          "look into แปลว่าตรวจดูว่าเกิดอะไรขึ้น"
+        ],
+        "trap": "look for กับ look into ต่างกันที่สิ่งที่ตามหลัง ของที่หายใช้ for เรื่องที่ต้องตรวจใช้ into",
+        "why": [
+          "look for คือหาของที่ยังไม่เจอ แต่เรื่องนี้ลูกค้าเล่าให้ฟังแล้ว ไม่ต้องหา",
+          "the matter คือเรื่องนี้ ผู้จัดการจะตรวจดูว่าบิลผิดเพราะอะไร แล้วโทรกลับไปบอก",
+          "put up with คือทน ถ้าแค่ทนเฉย ๆ ก็ไม่มีอะไรต้องโทรกลับไปบอก",
+          "hand in คือส่งเอกสาร ใช้กับ the matter ที่แปลว่าเรื่องไม่ได้"
+        ]
+      },
+      {
+        "id": "vph-011",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Students will CARRY OUT a survey of traffic near the school next month. The phrase \"CARRY OUT\" is closest in meaning to ______.",
+        "choices": [
+          "take away",
+          "call off",
+          "conduct",
+          "pay for"
+        ],
+        "answer": 2,
+        "steps": [
+          "survey คือการสำรวจ นักเรียนจะทำเดือนหน้า",
+          "carry out แปลว่าลงมือทำตามที่วางไว้",
+          "conduct a survey ก็แปลว่าทำการสำรวจ ความหมายเท่ากัน"
+        ],
+        "trap": "แปล carry กับ out ทีละคำ ได้เป็น ถือออกไป",
+        "why": [
+          "carry แปลว่าถือ out แปลว่าออก แปลทีละคำแล้วได้แบบนี้พอดี แต่ทั้งก้อนไม่ได้แปลว่าเอาออกไป",
+          "call off คือยกเลิก ตรงข้ามกับลงมือทำ",
+          "carry out a survey คือลงมือสำรวจ conduct แปลว่าดำเนินการ ใช้กับ survey ได้เหมือนกัน",
+          "การสำรวจอาจต้องใช้เงิน แต่ carry out ไม่ได้บอกว่าใครจ่าย"
+        ]
+      },
+      {
+        "id": "vph-012",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Mr Boon wants to rest after forty years, so his daughter will ______ the family shop in July.",
+        "choices": [
+          "take over",
+          "take off",
+          "hand in",
+          "run out of"
+        ],
+        "answer": 0,
+        "steps": [
+          "wants to rest แปลว่าอยากพัก คุณบุญจะหยุดทำร้าน",
+          "so (ดังนั้น) บอกว่าลูกสาวทำสิ่งที่ตามมา คือมาทำแทนพ่อ",
+          "take over แปลว่ารับช่วงต่อจากคนเดิม"
+        ],
+        "trap": "take over กับ take off ต่างกันแค่คำท้าย แต่คนละเรื่อง",
+        "why": [
+          "พ่อจะพัก ลูกสาวจึงมาทำร้านต่อ take over คือรับช่วงต่อ",
+          "take off คือถอดหรือบินขึ้น มี take เหมือนกันแต่ใช้กับร้านไม่ได้",
+          "hand in คือส่งงานให้คนตรวจ ร้านไม่ใช่งานที่ต้องส่ง",
+          "ร้านไม่ใช่ของที่ใช้แล้วหมดแบบกระดาษหรือน้ำมัน"
+        ]
+      },
+      {
+        "id": "vph-013",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "I thought that the office was open on Saturday. I only ______ that it was closed when I got there.",
+        "choices": [
+          "turned down",
+          "handed in",
+          "took over",
+          "found out"
+        ],
+        "answer": 3,
+        "steps": [
+          "I thought แปลว่าฉันนึกว่า แสดงว่าเดิมเข้าใจผิด",
+          "พอไปถึงก็เพิ่งรู้ความจริง ช่องนี้แปลว่ารู้",
+          "found มาจาก find ก้อน find out แปลว่ารู้เรื่องที่ไม่เคยรู้"
+        ],
+        "trap": "ไม่เห็นว่า found คือรูปอดีตของ find จึงตัดข้อถูกทิ้ง",
+        "why": [
+          "turn down คือปฏิเสธ ใช้กับข้อเสนอ ไม่ใช้กับการรู้ว่าปิด",
+          "hand in คือส่งเอกสาร ตามด้วย that it was closed (ว่ามันปิด) ไม่ได้",
+          "take over คือรับช่วงต่อ คนพูดแค่ไปถึงแล้วเห็นว่าปิด",
+          "ตอนแรกนึกว่าเปิด พอไปถึงจึงรู้ว่าปิด find out คือเพิ่งรู้เรื่องที่ไม่รู้มาก่อน"
+        ]
+      },
+      {
+        "id": "vph-014",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "The building work next door is very loud, but it will finish on Friday. We just have to ______ the noise until then.",
+        "choices": [
+          "give up",
+          "put up with",
+          "look forward to",
+          "find out"
+        ],
+        "answer": 1,
+        "steps": [
+          "very loud แปลว่าเสียงดังมาก แต่งานจะเสร็จวันศุกร์ (finish on Friday)",
+          "until then แปลว่าจนถึงตอนนั้น ระหว่างนี้ต้องอยู่กับเสียงไปก่อน ช่องนี้จึงแปลว่าทน",
+          "put up with สามคำนี้เป็นก้อนเดียว แปลว่าทน"
+        ],
+        "trap": "put up with กับ give up มี up เหมือนกัน แต่อันหนึ่งคือทนต่อ อีกอันคือเลิก",
+        "why": [
+          "give up คือเลิกทำ แต่เสียงดังมาจากข้างบ้าน ไม่ใช่สิ่งที่เราทำอยู่ เราจึงเลิกเองไม่ได้",
+          "เสียงดังไปถึงวันศุกร์ ระหว่างนี้ทำได้แค่ทน put up with คือทน",
+          "look forward to คือตั้งตารอ เราอาจรอวันศุกร์ แต่ไม่มีใครตั้งตารอเสียงดัง",
+          "find out คือเพิ่งรู้เรื่องที่ไม่เคยรู้ แต่เรารู้อยู่แล้วว่าเสียงมาจากไหน"
+        ]
+      },
+      {
+        "id": "vph-015",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "The front desk has to ______ about forty complaints every day, so two people work there.",
+        "choices": [
+          "look forward to",
+          "run out of",
+          "deal with",
+          "take off"
+        ],
+        "answer": 2,
+        "steps": [
+          "complaints แปลว่าคำร้องเรียน มาวันละประมาณสี่สิบเรื่อง",
+          "so two people work there บอกว่างานเยอะจนต้องมีสองคน ช่องนี้แปลว่าจัดการ",
+          "deal with แปลว่าจัดการเรื่องหรือปัญหา"
+        ],
+        "trap": "เห็น every day แล้วเลือกคำที่คุ้นตา โดยไม่ดูว่า complaints เป็นเรื่องที่ต้องจัดการ",
+        "why": [
+          "complaints คือคำร้องเรียน ไม่มีใครตั้งตารอเรื่องแบบนี้",
+          "run out of คือของหมด แต่คำร้องเรียนยังมาวันละสี่สิบเรื่อง",
+          "คำร้องเรียนเป็นเรื่องที่ต้องจัดการ deal with แปลว่าจัดการ จึงต้องใช้คนสองคน",
+          "take off คือถอดหรือบินขึ้น ใช้กับคำร้องเรียนไม่ได้"
+        ]
+      },
+      {
+        "id": "vph-016",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "The children are LOOKING FORWARD TO their first trip to the sea. The phrase \"LOOKING FORWARD TO\" is closest in meaning to ______.",
+        "choices": [
+          "excited about",
+          "worried about",
+          "looking back at",
+          "looking after"
+        ],
+        "answer": 0,
+        "steps": [
+          "look forward to แปลว่าตั้งตารอ อยากให้ถึงวันนั้นเร็ว ๆ",
+          "วาง excited about แทน: The children are excited about their first trip. เด็ก ๆ ตื่นเต้นกับทริปแรก",
+          "worried about แปลว่ากังวล เป็นความรู้สึกคนละทาง"
+        ],
+        "trap": "ไม่รู้ว่าคำนี้ใช้กับเรื่องที่อยากให้เกิด จึงเลือก worried about",
+        "why": [
+          "เด็ก ๆ จะได้ไปทะเลครั้งแรก จึงตื่นเต้นและรอวันนั้น ตรงกับตั้งตารอ",
+          "ไปครั้งแรกก็อาจกลัวได้ แต่ look forward to ใช้กับเรื่องที่อยากให้มาถึง",
+          "forward แปลว่าไปข้างหน้า ส่วน look back at คือมองย้อนกลับไป ทิศตรงข้ามกัน",
+          "looking after คือดูแล ขึ้นต้น look เหมือนกันแต่คนละความหมาย"
+        ]
+      },
+      {
+        "id": "vph-017",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Please sit down and stay in your seats. We will TAKE OFF in five minutes. The phrase \"TAKE OFF\" is closest in meaning to ______.",
+        "choices": [
+          "remove something",
+          "have a rest",
+          "leave the ground",
+          "reach the airport"
+        ],
+        "answer": 2,
+        "steps": [
+          "take off มีสองความหมาย คือถอด กับเครื่องบินขึ้น",
+          "หลัง TAKE OFF ไม่มีของให้ถอด มีแต่เวลา in five minutes (อีกห้านาที)",
+          "stay in your seats (อยู่กับที่นั่ง) เป็นคำพูดก่อนเครื่องขึ้น จึงตรงกับ leave the ground แปลว่าลอยจากพื้น"
+        ],
+        "trap": "จำได้ความหมายเดียวว่าถอด แล้วเลือก remove ทันที",
+        "why": [
+          "take off แปลว่าถอดได้ก็จริง แต่ต้องมีของตามหลัง เช่น your shoes ประโยคนี้ไม่มี",
+          "ให้นั่งลงอาจดูเหมือนให้พัก แต่ take off ไม่ได้แปลว่าพัก",
+          "ให้ทุกคนนั่งประจำที่ และไม่มีของให้ถอด จึงเป็นเครื่องบินกำลังจะขึ้น",
+          "ถึงสนามบินเป็นเรื่องตอนจบการเดินทาง ตรงข้ามกับการบินขึ้น"
+        ]
+      },
+      {
+        "id": "vph-018",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "New members should first ______ this form with their name and address. They should then ______ the form and one photo at Counter 2.",
+        "choices": [
+          "hand in / fill in",
+          "fill in / put off",
+          "call off / hand in",
+          "fill in / hand in"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องแรกมี with their name and address (ใส่ชื่อกับที่อยู่) จึงแปลว่ากรอก คือ fill in",
+          "ช่องหลังทำที่ Counter 2 พร้อมรูปถ่าย จึงแปลว่าส่ง คือ hand in",
+          "first ... then แปลว่าก่อน แล้วจึง กรอกก่อนแล้วจึงส่ง"
+        ],
+        "trap": "fill in กับ hand in ลงท้ายเหมือนกัน จึงสลับช่องง่าย",
+        "why": [
+          "สลับลำดับกัน ถ้าส่งไปก่อนแล้วจะเหลืออะไรให้กรอก",
+          "ช่องแรกถูก แต่ put off คือเลื่อน ไม่มีใครเลื่อนแบบฟอร์มที่เคาน์เตอร์",
+          "ช่องหลังถูก แต่ call off คือยกเลิก แบบฟอร์มที่ยกเลิกแล้วจะส่งไปทำไม",
+          "with their name and address คือใส่ชื่อกับที่อยู่ จึงเป็นกรอก แล้วนำไปส่งที่เคาน์เตอร์ 2"
+        ]
+      },
+      {
+        "id": "vph-019",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "The show has not been cancelled. It has only been ______ because of the storm, and it will take place next Saturday.",
+        "choices": [
+          "called off",
+          "put off",
+          "carried out",
+          "turned down"
+        ],
+        "answer": 1,
+        "steps": [
+          "has not been cancelled แปลว่าไม่ได้ถูกยกเลิก ตัด called off ได้เลย",
+          "it will take place next Saturday แปลว่าจะจัดเสาร์หน้า มีวันใหม่",
+          "ไม่ยกเลิกแต่เปลี่ยนวัน คือเลื่อน ตรงกับ put off"
+        ],
+        "trap": "เห็น cancelled กับ storm แล้วรีบเลือก called off โดยไม่เห็นคำว่า not",
+        "why": [
+          "called off คือยกเลิก ประโยคแรกเพิ่งบอกว่าไม่ได้ยกเลิก",
+          "มีวันใหม่คือเสาร์หน้า และไม่ได้ยกเลิก จึงเป็นเลื่อน",
+          "carried out คือลงมือทำไปแล้ว แต่งานจะจัดเสาร์หน้า",
+          "turned down คือถูกปฏิเสธ ถ้าไม่รับงานนี้แล้ว เสาร์หน้าก็จะไม่มีการแสดง"
+        ]
+      },
+      {
+        "id": "vph-020",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Could you TURN DOWN the television a little? I cannot hear what Dad is saying. The phrase \"TURN DOWN\" is closest in meaning to ______.",
+        "choices": [
+          "lower the sound of",
+          "say no to",
+          "move to the floor",
+          "raise the volume of"
+        ],
+        "answer": 0,
+        "steps": [
+          "turn down มีสองความหมาย คือปฏิเสธ กับลดเสียง",
+          "ตามด้วย the television ซึ่งมีเสียง และประโยคหลังบอกว่าไม่ได้ยินพ่อพูด",
+          "a little (นิดหน่อย) ก็เข้ากับการลดเสียง จึงเป็น lower the sound of"
+        ],
+        "trap": "จำ turn down ได้แค่ความหมายว่าปฏิเสธ",
+        "why": [
+          "ทีวีมีเสียง และคนพูดไม่ได้ยินพ่อ จึงขอให้ลดเสียงลง",
+          "turn down แปลว่าปฏิเสธได้ แต่ใช้กับข้อเสนอ เช่น งานหรือคำเชิญ ทีวีไม่ใช่ข้อเสนอ",
+          "down แปลว่าลงก็จริง แต่ไม่มีใครขอให้ยกทีวีลงพื้น",
+          "raise the volume คือเร่งเสียง ยิ่งทำให้ไม่ได้ยินพ่อ"
+        ]
+      }
+    ]
+  }
+}

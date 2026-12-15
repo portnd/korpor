@@ -1,0 +1,1115 @@
+{
+  "id": "vocab-forms",
+  "skill": "en-vocabulary",
+  "order": 404,
+  "title": "เลือกรูปคำให้ถูกที่: safe, safely หรือ safety",
+  "minutes": 14,
+  "goal": "ดูคำรอบช่องว่าง บอกได้ว่าต้องเติมคำชนิดไหน แล้วเลือกรูปคำที่ความหมายเข้ากับเรื่องได้",
+  "patterns": [
+    "en-vocabulary.word-family"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "Thank you for your ______. Now I know how to use the machine.",
+        "options": [
+          {
+            "text": "explain",
+            "why": "explain แปลว่าอธิบาย เป็นสิ่งที่ทำ วางหลัง your (ของคุณ) ไม่ได้"
+          },
+          {
+            "text": "explanation",
+            "why": "หลัง your ต้องเป็นชื่อเรียก explanation แปลว่าคำอธิบาย รวมกันคือขอบคุณสำหรับคำอธิบายของคุณ"
+          },
+          {
+            "text": "explained",
+            "why": "explained แปลว่าอธิบายไปแล้ว เป็นสิ่งที่ทำเหมือนกัน วางหลัง your แบบนี้ไม่ได้"
+          },
+          {
+            "text": "explains",
+            "why": "explains คือ explain ที่เติม -s ยังเป็นสิ่งที่ทำอยู่ วางหลัง your ไม่ได้"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "คำสี่ชนิด: ชื่อเรียก สิ่งที่ทำ ลักษณะ และทำอย่างไร",
+      "paragraphs": [
+        "ข้อสอบบางข้อให้ตัวเลือกที่มาจากคำเดียวกันทั้งหมด เช่น use, useful, usefully ต่างกันที่ชนิดของคำ จึงต้องรู้จักคำสี่ชนิดนี้ก่อน"
+      ],
+      "table": {
+        "head": [
+          "ชนิดของคำ",
+          "คืออะไร",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "คำนาม",
+            "ชื่อเรียกคน สัตว์ สิ่งของ หรือเรื่อง",
+            "safety (ความปลอดภัย)"
+          ],
+          [
+            "คำกริยา",
+            "สิ่งที่ทำ หรือสิ่งที่เกิดขึ้น",
+            "succeed (ทำสำเร็จ)"
+          ],
+          [
+            "คำคุณศัพท์",
+            "บอกว่าคำนามเป็นอย่างไร",
+            "safe (ปลอดภัย)"
+          ],
+          [
+            "คำกริยาวิเศษณ์",
+            "บอกว่าทำอย่างไร ส่วนใหญ่ลงท้ายด้วย -ly",
+            "safely (อย่างปลอดภัย)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "success เป็นคำชนิดไหน\nHer success surprised us. (ความสำเร็จของเธอทำให้เราแปลกใจ)",
+          "notes": [
+            "success คือความสำเร็จ เป็นชื่อเรียกเรื่องหนึ่ง",
+            "ข้างหน้ามี Her (ของเธอ) บอกว่าเป็นของใคร"
+          ],
+          "answer": "คำนาม"
+        },
+        {
+          "show": "successfully เป็นคำชนิดไหน\nShe successfully finished the course. (เธอเรียนจบได้สำเร็จ)",
+          "notes": [
+            "successfully บอกว่าเรียนจบแบบไหน จึงขยายการกระทำ finished",
+            "ลงท้ายด้วย -ly เหมือน safely"
+          ],
+          "answer": "กริยาวิเศษณ์"
+        },
+        {
+          "show": "friendly เป็นคำชนิดไหน\nOur new neighbour is friendly. (เพื่อนบ้านใหม่เป็นมิตร)",
+          "notes": [
+            "ลงท้ายด้วย -ly จึงชวนให้ตอบว่ากริยาวิเศษณ์",
+            "แต่คำนี้บอกว่าเพื่อนบ้านเป็นอย่างไร เพื่อนบ้านเป็นคำนาม จึงเป็นคุณศัพท์",
+            "คำแบบนี้มีไม่กี่คำ ส่วนใหญ่เห็น -ly แล้วเป็นกริยาวิเศษณ์"
+          ],
+          "answer": "คุณศัพท์ ถึงจะลงท้ายด้วย -ly"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ดูส่วนท้าย ก็พอบอกได้ว่าเป็นคำชนิดไหน",
+      "paragraphs": [
+        "ส่วนท้ายบางตัวเจอมาแล้วในบทก่อน คราวนี้ใช้มันบอกชนิดของคำ"
+      ],
+      "table": {
+        "head": [
+          "ส่วนท้าย",
+          "มักเป็น",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "-tion, -sion, -ment, -ness, -ty, -cy",
+            "คำนาม",
+            "explanation (คำอธิบาย), decision (การตัดสินใจ), payment (การจ่ายเงิน), kindness (ความใจดี), safety (ความปลอดภัย), emergency (เหตุฉุกเฉิน)"
+          ],
+          [
+            "-al, -age ในบางคำ",
+            "คำนาม",
+            "arrival (การมาถึง), shortage (ความขาดแคลน)"
+          ],
+          [
+            "-er, -or, -ant",
+            "คำนามที่เป็นคน",
+            "teacher (ครู), visitor (ผู้มาเยือน), applicant (ผู้สมัคร)"
+          ],
+          [
+            "-ful, -less, -ous, -ive",
+            "คำคุณศัพท์",
+            "useful (มีประโยชน์), useless (ไม่มีประโยชน์), dangerous (เป็นอันตราย), active (กระฉับกระเฉง)"
+          ],
+          [
+            "-en, -ify",
+            "คำกริยา แปลว่าทำให้...",
+            "wide (กว้าง) เป็น widen (ทำให้กว้างขึ้น), short (สั้น) เป็น shorten (ทำให้สั้นลง), simple (ง่าย) เป็น simplify (ทำให้ง่ายขึ้น)"
+          ],
+          [
+            "-ly",
+            "คำกริยาวิเศษณ์",
+            "safely (อย่างปลอดภัย)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "They will widen the road. (เขาจะ ... ถนน)",
+          "notes": [
+            "wide แปลว่ากว้าง เป็นคุณศัพท์",
+            "เติม -en แล้วเป็นคำกริยา แปลว่าทำให้กว้างขึ้น"
+          ],
+          "answer": "widen = ขยายให้กว้างขึ้น เป็นคำกริยา"
+        },
+        {
+          "show": "We are waiting for her arrival. (เรารอ ... ของเธอ)",
+          "notes": [
+            "arrive แปลว่ามาถึง เป็นคำกริยา",
+            "เติม -al แล้วเป็นชื่อเรียก คือการมาถึง และอยู่หลัง her (ของเธอ) ได้"
+          ],
+          "answer": "arrival = การมาถึง เป็นคำนาม"
+        },
+        {
+          "show": "She has a wooden box. (เธอมีกล่อง ...)",
+          "notes": [
+            "wooden ลงท้ายด้วย -en เหมือน widen จึงชวนให้ตอบว่าคำกริยา",
+            "แต่ wood คือไม้ wooden บอกว่ากล่องเป็นอย่างไร คือทำจากไม้",
+            "ส่วนท้ายช่วยเดาเท่านั้น ต้องดูที่อยู่ของคำในประโยคด้วย"
+          ],
+          "answer": "wooden = ทำจากไม้ เป็นคุณศัพท์"
+        }
+      ],
+      "list": [
+        "ส่วนท้ายบางตัวเป็นได้มากกว่าหนึ่งชนิด -al ส่วนใหญ่เป็นคุณศัพท์ เช่น legal (ถูกกฎหมาย) มีบางคำเท่านั้นที่เป็นคำนาม ส่วน -ant ใน important (สำคัญ) เป็นคุณศัพท์ ไม่ใช่คน"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ดูคำข้างช่องว่าง แล้วจะรู้ว่าต้องเติมคำชนิดไหน",
+      "table": {
+        "head": [
+          "ช่องว่างอยู่ตรงไหน",
+          "เติมคำชนิดไหน",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "หลัง a, an, the, my, her หรือจำนวน และไม่มีคำนามต่อท้าย",
+            "คำนาม",
+            "Thank you for your help. (ขอบคุณที่ช่วย) two visitors (ผู้มาเยือนสองคน)"
+          ],
+          [
+            "หลัง to, can, will, must, please",
+            "คำกริยา ใช้รูปเดิม ไม่เติม -s หรือ -ed",
+            "We must agree. (เราต้องตกลงกัน) Can you help? (ช่วยได้ไหม)"
+          ],
+          [
+            "หน้าคำนาม หรือหลัง is, are, was, were",
+            "คำคุณศัพท์",
+            "a useful map (แผนที่ที่มีประโยชน์)"
+          ],
+          [
+            "บอกว่าทำอย่างไร อยู่ท้ายประโยคหรือหน้าคำกริยาก็ได้",
+            "คำกริยาวิเศษณ์",
+            "He drives safely. (เขาขับรถอย่างปลอดภัย) It was clearly written. (มันเขียนไว้ชัดเจน)"
+          ]
+        ]
+      },
+      "list": [
+        "คำที่ลงท้ายด้วย -ed ใช้แบบคุณศัพท์ได้ด้วย เช่น an unemployed man (ผู้ชายที่ไม่มีงานทำ)",
+        "หลังคนที่ทำ เช่น He หรือ The boy ถ้ายังไม่มีสิ่งที่ทำ ให้เติมคำกริยา เช่น He agreed. (เขาตกลง) ใช้คำที่เติม -ing เดี่ยว ๆ ไม่ได้ He agreeing จึงผิด",
+        "หลังคำกริยา ถ้าช่องว่างตอบคำถามว่า อะไร ให้เติมคำนาม เช่น We need help. (เราต้องการความช่วยเหลือ)",
+        "หลัง has, have มักเป็นคำกริยาที่เติม -ed และมีคำที่ลงท้ายด้วย -ly คั่นได้ เช่น She has clearly explained it. (เธออธิบายไว้ชัดเจนแล้ว)",
+        "fast (เร็ว) และ hard (หนัก) บอกว่าทำอย่างไรได้โดยไม่เติม -ly เช่น She works hard. ส่วน Drive safe. เป็นภาษาพูด ภาษาเขียนใช้ Drive safely. (ขับรถอย่างปลอดภัย)"
+      ],
+      "examples": [
+        {
+          "show": "The ______ of the children comes first. (safe / safety / safely)\n... ของเด็ก ๆ มาก่อน",
+          "notes": [
+            "หน้าช่องว่างคือ The หลังช่องว่างคือ of (ของ)",
+            "ระหว่าง the กับ of ต้องเป็นชื่อเรียก คือคำนาม",
+            "คำนามในตัวเลือกคือ safety ลงท้ายด้วย -ty"
+          ],
+          "answer": "safety (ความปลอดภัย)"
+        },
+        {
+          "show": "The children are ______ now. (safe / safety / safely)\nตอนนี้เด็ก ๆ ... แล้ว",
+          "notes": [
+            "หน้าช่องว่างคือ are ประโยคบอกว่าเด็ก ๆ เป็นอย่างไร",
+            "ต้องใช้คุณศัพท์"
+          ],
+          "answer": "safe (ปลอดภัย)"
+        },
+        {
+          "show": "The children ______ crossed the river. (safe / safety / safely)\nเด็ก ๆ ข้ามแม่น้ำอย่าง ...",
+          "notes": [
+            "ประโยคบอกครบแล้วว่าใครทำอะไร คือเด็ก ๆ ข้ามแม่น้ำ",
+            "ช่องว่างอยู่หน้า crossed (ข้าม) บอกเพิ่มว่าข้ามอย่างไร",
+            "ต้องใช้กริยาวิเศษณ์ ลงท้ายด้วย -ly"
+          ],
+          "answer": "safely (อย่างปลอดภัย)"
+        },
+        {
+          "show": "It was a ______ answer. (correct / correctly)\nเป็นคำตอบที่ ...",
+          "notes": [
+            "หน้าช่องว่างมี a แต่อย่าเพิ่งรีบตอบคำนาม เพราะหลังช่องว่างมีคำนาม answer (คำตอบ) อยู่แล้ว",
+            "ช่องว่างจึงบอกว่าคำตอบเป็นอย่างไร ต้องใช้คุณศัพท์"
+          ],
+          "answer": "correct (ถูกต้อง)"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "แต่ละช่องว่างต้องเติมคำชนิดไหน",
+        "groups": [
+          "คำนาม",
+          "คำกริยา",
+          "คำคุณศัพท์",
+          "คำกริยาวิเศษณ์"
+        ],
+        "items": [
+          {
+            "text": "Please ______ the problem to me.",
+            "group": 1,
+            "why": "หลัง Please ต้องเป็นสิ่งที่ขอให้ทำ เช่น explain (อธิบาย)"
+          },
+          {
+            "text": "She speaks very ______.",
+            "group": 3,
+            "why": "ช่องว่างบอกว่าพูดอย่างไร เช่น clearly (อย่างชัดเจน)"
+          },
+          {
+            "text": "The river is ______.",
+            "group": 2,
+            "why": "หลัง is บอกว่าแม่น้ำเป็นอย่างไร เช่น dangerous (อันตราย)"
+          },
+          {
+            "text": "We need a short ______.",
+            "group": 0,
+            "why": "มี a อยู่หน้า และไม่มีคำนามตามหลัง เช่น explanation (คำอธิบาย)"
+          },
+          {
+            "text": "It is a very ______ road.",
+            "group": 2,
+            "why": "หลังช่องว่างมีคำนาม road (ถนน) อยู่แล้ว จึงเติมคำที่บอกว่าถนนเป็นอย่างไร เช่น dangerous (อันตราย)"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ชนิดถูกแล้ว ต้องดูความหมายด้วย: ครอบครัวคำ 6 ชุด",
+      "paragraphs": [
+        "ทำสองรอบเสมอ รอบแรกดูชนิดของคำ รอบสองดูความหมาย",
+        "นี่เป็นครอบครัวคำชุดแรกเท่านั้น ข้อสอบใช้คำอื่นได้อีก แต่วิธีคิดเหมือนกัน"
+      ],
+      "table": {
+        "head": [
+          "คำหลัก",
+          "คำในครอบครัว",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "care (ดูแล ความระวัง)",
+            "careful (ระวัง), careless (ไม่ระวัง), carefully (อย่างระวัง)",
+            "She is careful with knives. (เธอระวังเวลาใช้มีด)"
+          ],
+          [
+            "danger (อันตราย เป็นคำนาม)",
+            "dangerous (เป็นอันตราย), dangerously (อย่างอันตราย)",
+            "Fire is dangerous. (ไฟเป็นอันตราย)"
+          ],
+          [
+            "correct (ถูกต้อง)",
+            "correctly (อย่างถูกต้อง), incorrect (ไม่ถูก), correction (การแก้ให้ถูก)",
+            "You spelled my name correctly. (คุณสะกดชื่อฉันถูก)"
+          ],
+          [
+            "clear (ชัดเจน)",
+            "clearly (อย่างชัดเจน), unclear (ไม่ชัดเจน)",
+            "Please speak clearly. (กรุณาพูดให้ชัด)"
+          ],
+          [
+            "succeed (ทำสำเร็จ)",
+            "success (ความสำเร็จ), successful (ประสบความสำเร็จ), successfully (จนสำเร็จ)",
+            "I hope you succeed. (ฉันหวังว่าคุณจะทำสำเร็จ)"
+          ],
+          [
+            "improve (ทำให้ดีขึ้น)",
+            "improvement (การปรับปรุง สิ่งที่ดีขึ้น)",
+            "We can see a big improvement. (เราเห็นว่าดีขึ้นมาก)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Do not touch the wires. They are ______. (danger / dangerous)\nอย่าแตะสายไฟ มัน ...",
+          "notes": [
+            "หลัง are ต้องเป็นคุณศัพท์",
+            "danger คือชื่อเรียก (อันตราย) ส่วน dangerous บอกลักษณะ"
+          ],
+          "answer": "dangerous (เป็นอันตราย)"
+        },
+        {
+          "show": "The address was ______, so the letter came back to us. (correct / incorrect)\nที่อยู่ ... จดหมายเลยตีกลับมา",
+          "notes": [
+            "หลัง was ต้องเป็นคุณศัพท์ แต่ทั้งสองคำเป็นคุณศัพท์เหมือนกัน จึงดูความหมายต่อ",
+            "จดหมายตีกลับมา แปลว่าที่อยู่ผิด ต้องใช้คำที่มี in- (ไม่)",
+            "ถ้าเรื่องเปลี่ยนเป็น the letter arrived the next day (จดหมายถึงในวันรุ่งขึ้น) คำตอบจะเป็น correct"
+          ],
+          "answer": "incorrect (ไม่ถูกต้อง)"
+        },
+        {
+          "show": "She did not ______ the question, so she asked the teacher again. (understand / misunderstand)\nเธอไม่ ... คำถาม เลยถามครูอีกครั้ง",
+          "notes": [
+            "ทั้งสองคำเป็นคำกริยา จึงดูความหมายต่อ",
+            "หน้าช่องว่างมี not (ไม่) อยู่แล้ว ไม่ + เข้าใจ คือเหตุผลที่ต้องถามอีกครั้ง",
+            "mis- แปลว่าผิด ถ้าเติม misunderstand จะกลายเป็น ไม่ได้เข้าใจผิด แบบนี้ไม่ต้องถามอีก",
+            "เรื่องที่ผ่านไปแล้วใช้ understood (เข้าใจ) และ misunderstood (เข้าใจผิด)"
+          ],
+          "answer": "understand (เข้าใจ)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำนามเหมือนกัน แต่คำหนึ่งเป็นคน อีกคำเป็นสิ่งของหรือเรื่อง",
+      "paragraphs": [
+        "บางข้อเรารู้แล้วว่าต้องเติมคำนาม แต่ในตัวเลือกมีคำนามมากกว่าหนึ่งคำ ให้ถามต่อว่าประโยคพูดถึงคน หรือพูดถึงสิ่งของหรือเรื่อง"
+      ],
+      "table": {
+        "head": [
+          "คำกริยา",
+          "คน",
+          "สิ่งของหรือเรื่อง"
+        ],
+        "rows": [
+          [
+            "apply (สมัคร)",
+            "applicant (ผู้สมัคร)",
+            "application (ใบสมัคร การสมัคร)"
+          ],
+          [
+            "employ (จ้าง)",
+            "employer (นายจ้าง), employee (ลูกจ้าง)",
+            "employment (การจ้างงาน)"
+          ],
+          [
+            "visit (ไปเยือน)",
+            "visitor (ผู้มาเยือน)",
+            "visit (การมาเยือน)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Each ______ must wait outside the room. (applicant / application)\n... ต้องรอนอกห้อง",
+          "notes": [
+            "หลัง Each (แต่ละ) ต้องเป็นคำนาม แต่ทั้งสองคำเป็นคำนามเหมือนกัน",
+            "ถามว่าใครรอได้ คนรอได้ แต่ใบสมัครรอไม่ได้"
+          ],
+          "answer": "applicant (ผู้สมัคร)"
+        },
+        {
+          "show": "Please sign your ______ before you send it. (applicant / application)\nกรุณาเซ็นชื่อใน ... ก่อนส่ง",
+          "notes": [
+            "หลัง your ต้องเป็นคำนามเหมือนเดิม แต่เรื่องเปลี่ยนไป",
+            "สิ่งที่เซ็นชื่อแล้วส่งได้คือใบสมัคร ไม่ใช่คน"
+          ],
+          "answer": "application (ใบสมัคร)"
+        },
+        {
+          "show": "Her ______ lasted three days. (visitor / visit)\n... ของเธอกินเวลาสามวัน",
+          "notes": [
+            "lasted three days แปลว่ากินเวลาสามวัน คนกินเวลาไม่ได้ แต่การมาเยือนกินเวลาได้",
+            "visit ไม่มีส่วนท้ายเลย แต่เป็นได้ทั้งคำกริยา (ไปเยือน) และคำนาม (การมาเยือน)"
+          ],
+          "answer": "visit (การมาเยือน)"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำเต็มข้อ",
+      "question": "He lost his keys again because of a ______ mistake.\n\n(1) care   (2) carefully   (3) careless   (4) careful",
+      "steps": [
+        "อ่านให้จบ: เขาทำกุญแจหายอีกแล้ว เพราะความผิดพลาดที่ ...",
+        "รอบแรกดูชนิดของคำ หลังช่องว่างมีคำนาม mistake (ความผิดพลาด) จึงต้องเติมคุณศัพท์",
+        "ตัดข้อ (2) carefully เพราะลงท้ายด้วย -ly เป็นกริยาวิเศษณ์ และตัดข้อ (1) care เพราะไม่ใช่คุณศัพท์",
+        "รอบสองดูความหมาย careful คือระวัง ส่วน careless คือไม่ระวัง",
+        "ทำของหายอีกแล้ว เพราะไม่ระวัง จึงเหลือข้อ (3)"
+      ],
+      "answer": "ข้อ (3) careless"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "The two brothers finally came to an ______ about the land.",
+      "given": [
+        "อ่านให้จบ: ในที่สุดพี่น้องสองคนก็ได้ ... เรื่องที่ดิน",
+        "หน้าช่องว่างคือ an หลังช่องว่างคือ about ไม่มีคำนามต่อท้าย",
+        "ช่องว่างจึงต้องเป็นคำนาม ให้มองหาส่วนท้าย -tion, -ment, -ness หรือ -ty"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "คำไหนเป็นคำนาม",
+        "options": [
+          {
+            "text": "agree",
+            "why": "agree แปลว่าตกลง เป็นสิ่งที่ทำ จึงเป็นคำกริยา วางหลัง an ไม่ได้"
+          },
+          {
+            "text": "agreement",
+            "why": "agreement ลงท้ายด้วย -ment เป็นคำนาม แปลว่าข้อตกลง"
+          },
+          {
+            "text": "agreed",
+            "why": "agreed เป็นรูปอดีตของ agree วางหลัง an แล้วยังขาดคำนาม"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้ให้แค่ขั้นแรก",
+      "question": "The nurse spoke slowly and ______, so the old man understood every word.",
+      "given": [
+        "รอบแรกดูชนิดของคำ ช่องว่างบอกว่าพยาบาลพูดอย่างไร และอยู่คู่กับ slowly (อย่างช้า ๆ)"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เติมคำไหน",
+        "options": [
+          {
+            "text": "clear",
+            "why": "clear แปลว่าชัดเจน แต่เป็นคุณศัพท์ ใช้บอกลักษณะของคำนาม ช่องนี้ต้องบอกว่าพูดอย่างไร"
+          },
+          {
+            "text": "unclear",
+            "why": "unclear แปลว่าไม่ชัดเจน ผิดทั้งชนิดของคำและความหมาย เพราะชายชราเข้าใจทุกคำ"
+          },
+          {
+            "text": "clearness",
+            "why": "clearness ลงท้ายด้วย -ness เป็นคำนาม บอกว่าพูดอย่างไรไม่ได้"
+          },
+          {
+            "text": "clearly",
+            "why": "clearly ลงท้ายด้วย -ly บอกว่าพูดอย่างชัดเจน คู่กับ slowly ได้พอดี"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "You must ______ the new rules to every visitor before the tour begins.",
+        "options": [
+          {
+            "text": "explain",
+            "why": "หลัง must ต้องเป็นคำกริยารูปเดิม explain แปลว่าอธิบาย"
+          },
+          {
+            "text": "explanation",
+            "why": "explanation ลงท้ายด้วย -tion เป็นคำนาม วางหลัง must ไม่ได้"
+          },
+          {
+            "text": "explained",
+            "why": "explained เป็นคำกริยาก็จริง แต่หลัง must ใช้รูปเดิม ไม่เติม -ed"
+          },
+          {
+            "text": "explaining",
+            "why": "explaining เติม -ing แล้ว วางหลัง must ตรง ๆ ไม่ได้"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "She sang beautifully, and the concert was a great ______.",
+        "options": [
+          {
+            "text": "succeed",
+            "why": "succeed แปลว่าทำสำเร็จ เป็นคำกริยา วางหลัง a great ไม่ได้"
+          },
+          {
+            "text": "successful",
+            "why": "successful เป็นคุณศัพท์ ถ้าประโยคเป็น the concert was successful จะใช้ได้ แต่ข้อนี้มี a great อยู่ข้างหน้า"
+          },
+          {
+            "text": "successfully",
+            "why": "successfully ลงท้ายด้วย -ly ใช้บอกว่าทำอย่างไร"
+          },
+          {
+            "text": "success",
+            "why": "หลัง a great ยังไม่มีคำนาม จึงเติม success แปลว่าความสำเร็จ"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Two trucks cannot pass each other here, so the village wants to ______ the road.",
+        "options": [
+          {
+            "text": "wide",
+            "why": "wide แปลว่ากว้าง ความหมายเข้ากับเรื่อง แต่เป็นคุณศัพท์ หลัง wants to ต้องเป็นคำกริยา"
+          },
+          {
+            "text": "shorten",
+            "why": "shorten เป็นคำกริยาถูกชนิดแล้ว แต่แปลว่าทำให้สั้นลง ถนนสั้นลงรถก็ยังสวนกันไม่ได้"
+          },
+          {
+            "text": "widely",
+            "why": "widely ลงท้ายด้วย -ly ใช้บอกว่าทำอย่างไร วางหลัง wants to แทนสิ่งที่ทำไม่ได้"
+          },
+          {
+            "text": "widen",
+            "why": "หลัง wants to ต้องเป็นคำกริยา รถสวนกันไม่ได้เพราะถนนแคบ จึงต้องทำให้กว้างขึ้น"
+          }
+        ],
+        "answer": 3
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองเติมทีละคำ แล้วดูว่าขาดอะไร",
+    "question": "The shop gave a ______ answer, so we asked the same question again.\n\n(1) clearly   (2) unclear   (3) clear   (4) clearness",
+    "steps": [
+      "อ่านให้จบ: ร้านให้คำตอบที่ ... เราเลยถามคำถามเดิมอีกครั้ง",
+      "เอานิ้วชี้คำหลังช่องว่าง คือ answer (คำตอบ) เป็นคำนามอยู่แล้ว สิ่งที่ขาดคือคำบอกว่าคำตอบเป็นอย่างไร",
+      "ข้อ (1) มี -ly บอกว่าทำอย่างไร ข้อ (4) มี -ness เป็นชื่อเรียก สองข้อนี้ผิดชนิด ตัดทิ้ง",
+      "เหลือ clear (ชัดเจน) กับ unclear (ไม่ชัดเจน) เป็นคุณศัพท์ทั้งคู่ จึงดูความหมายต่อ",
+      "ต้องถามซ้ำ แปลว่าคำตอบแรกไม่ชัดเจน"
+    ],
+    "answer": "ข้อ (2) unclear"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "vpa-001",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "The storm was strong, but the pilot ______ landed the plane.",
+        "choices": [
+          "safety",
+          "unsafe",
+          "safe",
+          "safely"
+        ],
+        "answer": 3,
+        "steps": [
+          "ใครทำอะไรครบแล้ว คือนักบินนำเครื่องลงจอด",
+          "ช่องว่างอยู่หน้า landed (ลงจอด) บอกเพิ่มว่าลงอย่างไร ต้องใช้กริยาวิเศษณ์",
+          "safely = อย่างปลอดภัย"
+        ],
+        "trap": "ภาษาไทยพูดว่า ลงจอดปลอดภัย ได้ จึงเลือก safe โดยไม่เติม -ly",
+        "why": [
+          "safety แปลว่าความปลอดภัย เป็นคำนาม บอกว่าลงจอดอย่างไรไม่ได้",
+          "unsafe แปลว่าไม่ปลอดภัย เป็นคุณศัพท์ วางหน้า landed ไม่ได้",
+          "safe แปลว่าปลอดภัย เป็นคุณศัพท์ ใช้บอกลักษณะของคำนาม วางหน้า landed ไม่ได้",
+          "ช่องว่างบอกว่านักบินนำเครื่องลงจอดอย่างไร จึงใช้ safely ที่ลงท้ายด้วย -ly"
+        ]
+      },
+      {
+        "id": "vpa-002",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "Swimming in this river is ______ after heavy rain.",
+        "choices": [
+          "danger",
+          "dangerous",
+          "dangerously",
+          "dangers"
+        ],
+        "answer": 1,
+        "steps": [
+          "หน้าช่องว่างคือ is",
+          "ประโยคบอกว่าการว่ายน้ำเป็นอย่างไร ต้องใช้คุณศัพท์",
+          "dangerous = เป็นอันตราย"
+        ],
+        "trap": "ภาษาไทยใช้คำว่าอันตรายได้ทั้งสองแบบ จึงเลือก danger",
+        "why": [
+          "danger แปลว่าอันตราย แต่เป็นคำนาม ใช้บอกลักษณะหลัง is ตรงนี้ไม่ได้",
+          "หลัง is บอกว่าการว่ายน้ำเป็นอย่างไร ใช้คุณศัพท์ dangerous",
+          "dangerously ลงท้ายด้วย -ly ใช้บอกว่าทำอย่างไร เช่น drive dangerously",
+          "dangers แปลว่าอันตรายหลายอย่าง เป็นคำนาม ใช้บอกลักษณะของการว่ายน้ำไม่ได้"
+        ]
+      },
+      {
+        "id": "vpa-003",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "My grandfather is ______ with money. He checks every receipt twice.",
+        "choices": [
+          "careful",
+          "careless",
+          "carefully",
+          "care"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลัง is ต้องใช้คุณศัพท์ เหลือ careful กับ careless",
+          "ตรวจใบเสร็จสองรอบ แปลว่าระวัง",
+          "-ful แปลว่ามี -less แปลว่าไม่มี"
+        ],
+        "trap": "ดูแค่ชนิดของคำ แล้วไม่ได้เช็กความหมายของ -ful กับ -less",
+        "why": [
+          "ตรวจใบเสร็จทุกใบสองรอบ คือคนระวังเรื่องเงิน",
+          "careless แปลว่าไม่ระวัง คนไม่ระวังจะไม่ตรวจใบเสร็จสองรอบ",
+          "carefully ลงท้ายด้วย -ly ใช้บอกว่าทำอย่างไร แต่หลัง is ต้องบอกว่าปู่เป็นอย่างไร",
+          "care แปลว่าความระวัง เป็นคำนาม ใช้บอกว่าปู่เป็นคนอย่างไรไม่ได้"
+        ]
+      },
+      {
+        "id": "vfo-001",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "A ______ from Japan asked me the way to the station.",
+        "choices": [
+          "visitor",
+          "visit",
+          "visited",
+          "visiting"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลัง A ต้องเป็นคำนาม",
+          "asked (ถาม) บอกว่าต้องเป็นคน",
+          "-or ใน visitor คือคนที่ทำ"
+        ],
+        "trap": "รู้ว่าต้องเป็นคำนาม แต่ไม่ได้ดูว่าต้องเป็นคน",
+        "why": [
+          "หลัง A ต้องเป็นคำนาม และคนที่ถามทางได้ต้องเป็นคน visitor แปลว่าผู้มาเยือน",
+          "visit เป็นคำนามได้ แปลว่าการมาเยือน แต่การมาเยือนถามทางไม่ได้",
+          "visited คือ visit ที่เติม -ed แปลว่าไปเยือนมาแล้ว วางหลัง A แล้วยังไม่รู้ว่าใครถาม",
+          "visiting เติม -ing แล้ว ถ้าจะวางหลัง A ต้องมีคำนามตามมา เช่น a visiting teacher"
+        ]
+      },
+      {
+        "id": "vfo-002",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "These trousers are too long. Can you ______ them for me?",
+        "choices": [
+          "short",
+          "shorten",
+          "shortly",
+          "shortness"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคมี Can ช่องว่างคือสิ่งที่ขอให้ทำ ต้องเป็นคำกริยา",
+          "-en แปลว่าทำให้",
+          "shorten = ทำให้สั้นลง"
+        ],
+        "trap": "ภาษาไทยใช้คำว่าสั้นได้หลายแบบ จึงเลือก short",
+        "why": [
+          "short แปลว่าสั้น เป็นคุณศัพท์ บอกว่าสั้น แต่ไม่ได้บอกให้ทำอะไร",
+          "ประโยคมี Can you ช่องว่างจึงเป็นคำกริยา shorten แปลว่าทำให้สั้นลง",
+          "shortly แปลว่าอีกไม่นาน ลงท้ายด้วย -ly ไม่ใช่สิ่งที่ขอให้ทำ",
+          "shortness ลงท้ายด้วย -ness เป็นคำนาม วางหลัง Can you ไม่ได้"
+        ]
+      },
+      {
+        "id": "vpa-004",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "The two shops have signed an ______ to share one car park.",
+        "choices": [
+          "agree",
+          "agreed",
+          "agreement",
+          "agreeing"
+        ],
+        "answer": 2,
+        "steps": [
+          "หน้าช่องว่างคือ an หลังช่องว่างคือ to ไม่มีคำนามตามมา",
+          "ช่องว่างจึงเป็นคำนาม",
+          "-ment เป็นส่วนท้ายของคำนาม"
+        ],
+        "trap": "รู้ว่าเรื่องนี้คือการตกลง จึงเลือก agree ที่จำได้ก่อน",
+        "why": [
+          "agree เป็นคำกริยา แปลว่าตกลง วางหลัง an ไม่ได้",
+          "agreed เป็นรูปอดีต วางหลัง an แล้วยังขาดคำนามตามหลัง",
+          "หลัง an ต้องเป็นคำนาม agreement แปลว่าข้อตกลง",
+          "agreeing มาจากคำกริยาเติม -ing สิ่งที่เซ็นชื่อได้คือข้อตกลง ซึ่งใช้ agreement"
+        ]
+      },
+      {
+        "id": "vpa-005",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "Can you ______ how this machine works?",
+        "choices": [
+          "explanation",
+          "explained",
+          "explain",
+          "explains"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคคำถามมี Can ช่องว่างคือสิ่งที่ขอให้ทำ",
+          "ต้องใช้คำกริยารูปเดิม ไม่เติมอะไร",
+          "explain = อธิบาย"
+        ],
+        "trap": "เติม -s เพราะคิดว่าต้องเปลี่ยนรูปทุกครั้ง",
+        "why": [
+          "explanation ลงท้ายด้วย -tion เป็นคำนาม แปลว่าคำอธิบาย",
+          "explained เติม -ed แล้ว แต่ประโยคที่มี can ใช้รูปเดิม",
+          "หลัง can you ต้องเป็นคำกริยารูปเดิม explain แปลว่าอธิบาย",
+          "explains เติม -s แล้ว แต่ประโยคที่มี can ใช้รูปเดิม"
+        ]
+      },
+      {
+        "id": "vpa-007",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "We had no accidents this year, and the trip was a ______.",
+        "choices": [
+          "succeed",
+          "successful",
+          "successfully",
+          "success"
+        ],
+        "answer": 3,
+        "steps": [
+          "หน้าช่องว่างคือ a และประโยคจบตรงช่องว่าง",
+          "ต้องใช้คำนาม",
+          "success = ความสำเร็จ"
+        ],
+        "trap": "เห็น was แล้วเลือก successful ทันที โดยไม่เห็น a",
+        "why": [
+          "succeed เป็นคำกริยา แปลว่าทำสำเร็จ วางหลัง a ไม่ได้",
+          "successful ใช้ได้ถ้าไม่มี a ข้างหน้า คือ the trip was successful",
+          "successfully ลงท้ายด้วย -ly วางหลัง a แล้วจบประโยคไม่ได้",
+          "หลัง a ไม่มีคำอื่นต่อ จึงต้องเป็นคำนาม success แปลว่าความสำเร็จ"
+        ]
+      },
+      {
+        "id": "vfo-003",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "Forty ______ for the job came in the post, and it took two days to read them all.",
+        "choices": [
+          "applications",
+          "applicants",
+          "apply",
+          "applied"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลัง Forty (สี่สิบ) ต้องเป็นคำนาม เหลือ applications กับ applicants",
+          "came in the post แปลว่ามาทางไปรษณีย์ และท้ายประโยคบอกว่าใช้เวลาอ่านสองวัน",
+          "สิ่งที่ส่งมาและอ่านได้คือใบสมัคร"
+        ],
+        "trap": "หยุดอ่านที่คำว่า job แล้วเลือกผู้สมัคร โดยไม่ดูคำว่า post กับ read",
+        "why": [
+          "สิ่งที่มาทางไปรษณีย์และอ่านได้คือใบสมัคร จึงใช้ applications",
+          "applicants แปลว่าผู้สมัคร เป็นคน คนมาทางไปรษณีย์ไม่ได้ และเราไม่ได้อ่านคน",
+          "apply เป็นคำกริยา แปลว่าสมัคร หลัง Forty (สี่สิบ) ต้องเป็นคำนาม",
+          "applied เป็นรูปอดีตของ apply หลัง Forty ต้องเป็นคำนาม"
+        ]
+      },
+      {
+        "id": "vfo-004",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "The bill was ______, so the shop gave me fifty baht back.",
+        "choices": [
+          "correct",
+          "correctly",
+          "incorrect",
+          "correction"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลัง was ใช้คุณศัพท์ เหลือ correct กับ incorrect",
+          "ร้านคืนเงิน แปลว่าบิลผิด",
+          "in- แปลว่าไม่ จึงใช้ incorrect"
+        ],
+        "trap": "ได้ชนิดของคำแล้วหยุด ไม่ได้ดูว่าควรมี in- หรือไม่",
+        "why": [
+          "correct แปลว่าถูกต้อง ถ้าบิลถูก ร้านก็ไม่ต้องคืนเงิน",
+          "correctly ลงท้ายด้วย -ly ใช้บอกว่าทำอย่างไร ใช้บอกว่าบิลเป็นอย่างไรไม่ได้",
+          "ร้านคืนเงินให้ แปลว่าบิลคิดเงินผิด และหลัง was ใช้คุณศัพท์",
+          "correction แปลว่าการแก้ให้ถูก เข้ากับเรื่อง แต่เป็นคำนาม ใช้บอกลักษณะของบิลไม่ได้"
+        ]
+      },
+      {
+        "id": "vfo-005",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "The children stood at the gate and waited for the ______ of their grandparents.",
+        "choices": [
+          "arrive",
+          "arrival",
+          "arrived",
+          "arrives"
+        ],
+        "answer": 1,
+        "steps": [
+          "หน้าช่องว่างคือ the หลังช่องว่างคือ of",
+          "ระหว่าง the กับ of ต้องเป็นคำนาม",
+          "คำนี้ใช้ส่วนท้าย -al คือ arrival"
+        ],
+        "trap": "ไม่รู้ว่า -al เป็นส่วนท้ายของคำนามได้ จึงเลือกรูปอื่นที่คุ้นกว่า",
+        "why": [
+          "arrive เป็นคำกริยา แปลว่ามาถึง วางระหว่าง the กับ of ไม่ได้",
+          "อยู่ระหว่าง the กับ of จึงต้องเป็นคำนาม arrival แปลว่าการมาถึง",
+          "arrived เป็นรูปอดีตของ arrive ไม่ใช่ชื่อเรียก",
+          "arrives คือ arrive ที่เติม -s ยังเป็นคำกริยาอยู่"
+        ]
+      },
+      {
+        "id": "vfo-006",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "The new factory will bring ______ to more than two hundred people in the town.",
+        "choices": [
+          "employment",
+          "employer",
+          "employ",
+          "unemployed"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลัง bring ต้องเป็นสิ่งที่นำมาให้ คือคำนาม",
+          "คำนามมีสองคำ คำหนึ่งเป็นคน อีกคำเป็นเรื่อง",
+          "โรงงานใหม่นำการจ้างงานมาให้ จึงใช้ employment"
+        ],
+        "trap": "เห็นคำในครอบครัว employ แล้วไม่ได้แยกว่าเป็นคนหรือเป็นเรื่อง",
+        "why": [
+          "หลัง bring (นำมา) ต้องเป็นคำนาม โรงงานนำการจ้างงานมาให้คนในเมือง",
+          "employer แปลว่านายจ้าง เป็นคน ต้องมี an อยู่ข้างหน้า และคนในเมืองได้งาน ไม่ได้ได้ตัวนายจ้าง",
+          "employ เป็นคำกริยา แปลว่าจ้าง แต่ประโยคมีคำกริยา bring อยู่แล้ว",
+          "unemployed แปลว่าไม่มีงานทำ เป็นคุณศัพท์ และความหมายตรงข้ามกับเรื่อง"
+        ]
+      },
+      {
+        "id": "vpa-010",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "Leaving the front door open all night was a ______ thing to do.",
+        "choices": [
+          "careful",
+          "carefully",
+          "careless",
+          "carelessly"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลังช่องว่างมีคำนาม thing จึงใช้คุณศัพท์ ตัดคำที่มี -ly สองคำ",
+          "เหลือ careful กับ careless",
+          "เปิดประตูทิ้งไว้ทั้งคืนคือไม่ระวัง"
+        ],
+        "trap": "ความหมายถูกแล้ว แต่ไม่ได้เช็กว่าเป็นคำชนิดไหน",
+        "why": [
+          "careful เป็นคุณศัพท์เหมือนกัน แต่แปลว่าระวัง ขัดกับเรื่อง",
+          "carefully ลงท้ายด้วย -ly ใช้ขยายการกระทำ วางหน้าคำนาม thing ไม่ได้",
+          "เปิดประตูบ้านทิ้งไว้ทั้งคืนคือไม่ระวัง และหน้าคำนาม thing ใช้คุณศัพท์",
+          "carelessly ความหมายตรงกับเรื่อง แต่ลงท้ายด้วย -ly จึงวางหน้าคำนาม thing ไม่ได้"
+        ]
+      },
+      {
+        "id": "vpa-011",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "Only one boy ______ answered all ten questions.",
+        "choices": [
+          "correct",
+          "correctly",
+          "correction",
+          "incorrect"
+        ],
+        "answer": 1,
+        "steps": [
+          "ใครทำอะไรครบแล้ว คือเด็กคนหนึ่งตอบคำถามสิบข้อ",
+          "ช่องว่างอยู่หน้า answered (ตอบ) บอกว่าตอบอย่างไร ใช้กริยาวิเศษณ์",
+          "correctly = อย่างถูกต้อง"
+        ],
+        "trap": "ภาษาไทยพูดว่า ตอบถูก จึงเลือก correct โดยไม่เติม -ly",
+        "why": [
+          "correct เป็นคุณศัพท์ ใช้กับคำนาม เช่น a correct answer วางหน้า answered ไม่ได้",
+          "ช่องว่างบอกว่าตอบอย่างไร จึงใช้ correctly ที่ลงท้ายด้วย -ly",
+          "correction ลงท้ายด้วย -tion เป็นคำนาม แปลว่าการแก้ให้ถูก",
+          "incorrect แปลว่าไม่ถูก และเป็นคุณศัพท์ วางหน้า answered ไม่ได้"
+        ]
+      },
+      {
+        "id": "vpa-012",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "There has been a big ______ in the bus service this year, and most passengers are happy.",
+        "choices": [
+          "improve",
+          "improved",
+          "improves",
+          "improvement"
+        ],
+        "answer": 3,
+        "steps": [
+          "หน้าช่องว่างคือ a big หลังช่องว่างคือ in",
+          "big บอกลักษณะ ยังขาดคำนาม",
+          "-ment เป็นส่วนท้ายของคำนาม"
+        ],
+        "trap": "เห็น has been แล้วรีบเลือกคำที่ลงท้ายด้วย -ed",
+        "why": [
+          "improve เป็นคำกริยา แปลว่าทำให้ดีขึ้น วางหลัง a big ไม่ได้",
+          "improved วางหน้าคำนามได้ เช่น an improved service แต่ตรงนี้ไม่มีคำนามตามหลัง",
+          "improves เป็นคำกริยาที่เติม -s วางหลัง a big ไม่ได้",
+          "หลัง a big ยังไม่มีคำนาม จึงใช้ improvement แปลว่าสิ่งที่ดีขึ้น"
+        ]
+      },
+      {
+        "id": "vpa-016",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "Do not throw away old newspapers. They are ______ when you paint a room, because they keep the floor clean.",
+        "choices": [
+          "useless",
+          "usefully",
+          "user",
+          "useful"
+        ],
+        "answer": 3,
+        "steps": [
+          "หลัง are ใช้คุณศัพท์ เหลือ useful กับ useless",
+          "บอกว่าอย่าทิ้ง เพราะช่วยให้พื้นสะอาด",
+          "useful = มีประโยชน์"
+        ],
+        "trap": "เห็น throw away (ทิ้ง) แล้วคิดว่าเป็นของไม่มีประโยชน์",
+        "why": [
+          "useless แปลว่าไม่มีประโยชน์ ถ้าไม่มีประโยชน์ก็ทิ้งได้ ขัดกับประโยคแรก",
+          "usefully ลงท้ายด้วย -ly ใช้บอกว่าทำอย่างไร วางหลัง are ตรงนี้ไม่ได้",
+          "user แปลว่าคนใช้ หนังสือพิมพ์ไม่ใช่คน",
+          "หลัง are ใช้คุณศัพท์ และหนังสือพิมพ์ช่วยให้พื้นสะอาด จึงมีประโยชน์"
+        ]
+      },
+      {
+        "id": "vpa-017",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "The plan was ______ explained, so nobody needed to ask any questions.",
+        "choices": [
+          "clear",
+          "unclear",
+          "clearness",
+          "clearly"
+        ],
+        "answer": 3,
+        "steps": [
+          "เห็น was แล้วอย่าเพิ่งเลือกคุณศัพท์ ดูหลังช่องว่างด้วย",
+          "หลังช่องว่างคือ explained ช่องว่างบอกว่าอธิบายอย่างไร",
+          "clearly = อย่างชัดเจน"
+        ],
+        "trap": "ดูแค่คำหน้าช่องว่าง เห็น was แล้วเลือก clear",
+        "why": [
+          "clear ใช้ได้ถ้าประโยคจบตรงนั้น คือ The plan was clear แต่ตรงนี้ขยาย explained",
+          "unclear แปลว่าไม่ชัดเจน ถ้าไม่ชัดก็ต้องมีคนถาม",
+          "clearness ลงท้ายด้วย -ness เป็นคำนาม ขยาย explained ไม่ได้",
+          "ช่องว่างบอกว่าเขาอธิบายแผนอย่างไร จึงใช้ clearly และไม่มีใครต้องถามเพราะชัดเจน"
+        ]
+      },
+      {
+        "id": "vpa-018",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "After the factory closed, hundreds of ______ people had to look for new jobs.",
+        "choices": [
+          "unemployed",
+          "employed",
+          "employment",
+          "employer"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลังช่องว่างมีคำนาม people จึงใช้คุณศัพท์ เหลือ employed กับ unemployed",
+          "โรงงานปิดแล้ว คนต้องหางานใหม่",
+          "un- แปลว่าไม่ จึงเป็นไม่มีงานทำ"
+        ],
+        "trap": "รู้ว่าต้องเป็นคุณศัพท์ แต่ไม่เช็กว่าควรมี un- หรือไม่",
+        "why": [
+          "โรงงานปิด คนจึงไม่มีงานทำ และหน้าคำนาม people ใช้คุณศัพท์",
+          "employed แปลว่ามีงานทำ ขัดกับเรื่องโรงงานปิดและต้องหางานใหม่",
+          "employment ลงท้ายด้วย -ment เป็นคำนาม แปลว่าการจ้างงาน",
+          "employer แปลว่านายจ้าง เป็นคำนามเรียกคน ไม่ได้บอกว่า people เป็นอย่างไร"
+        ]
+      },
+      {
+        "id": "vpa-019",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "This old map is ______. It shows roads that are no longer there, and we got lost twice.",
+        "choices": [
+          "useful",
+          "reuse",
+          "useless",
+          "uselessly"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลัง is ใช้คุณศัพท์ เหลือ useless กับ useful",
+          "แผนที่มีถนนที่ไม่มีแล้ว และพาหลงสองรอบ",
+          "useless = ไม่มีประโยชน์ ใช้ไม่ได้"
+        ],
+        "trap": "คิดว่าแผนที่ต้องมีประโยชน์เสมอ จึงไม่อ่านประโยคที่สอง",
+        "why": [
+          "useful แปลว่ามีประโยชน์ แผนที่มีประโยชน์ไม่ควรพาหลงสองรอบ",
+          "reuse แปลว่าใช้ซ้ำ เป็นคำกริยาหรือคำนาม ไม่ได้บอกว่าแผนที่เป็นอย่างไร",
+          "แผนที่พาหลงสองรอบ จึงใช้ไม่ได้ -less แปลว่าไม่มี",
+          "uselessly ความหมายใกล้เคียง แต่ลงท้ายด้วย -ly ใช้หลัง is เพื่อบอกลักษณะแผนที่ไม่ได้"
+        ]
+      },
+      {
+        "id": "vpa-020",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "He ______ the instructions and put the pieces together in the wrong order.",
+        "choices": [
+          "understood",
+          "misunderstood",
+          "understanding",
+          "misunderstanding"
+        ],
+        "answer": 1,
+        "steps": [
+          "หลัง He ยังไม่มีสิ่งที่ทำ จึงต้องเติมคำกริยา ตัดคำที่มี -ing สองคำ",
+          "ต่อชิ้นส่วนผิดลำดับ แปลว่าเข้าใจผิด",
+          "misunderstood เป็นรูปอดีตของ misunderstand"
+        ],
+        "trap": "ความหมายถูกแล้ว แต่เลือกรูป -ing ที่ใช้เดี่ยว ๆ หลัง He ไม่ได้",
+        "why": [
+          "understood แปลว่าเข้าใจ ถ้าเข้าใจก็ควรต่อถูก",
+          "ต่อชิ้นส่วนผิดลำดับ แปลว่าเข้าใจคำแนะนำผิด mis- คือผิด",
+          "understanding แปลว่าความเข้าใจ ใช้เป็นคำกริยาเดี่ยว ๆ หลัง He ไม่ได้",
+          "misunderstanding ความหมายเข้ากับเรื่อง แต่เติม -ing แล้ว ใช้เดี่ยว ๆ หลัง He ไม่ได้"
+        ]
+      }
+    ]
+  }
+}
