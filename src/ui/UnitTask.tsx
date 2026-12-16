@@ -4,11 +4,12 @@ import type { Task } from '@/content/schema';
 import type { SkillId } from '@/engine/taxonomy';
 import { Marked, Question } from './Question';
 import { isRight, mixed, typedNumber, type TaskAnswer } from './unit-task';
+import { Verdict } from './Verdict';
 
 interface Props { task: Task; skill: SkillId; answer: TaskAnswer; checked: boolean; onAnswer: (a: TaskAnswer) => void; name: string; seed: number }
 
 const Reason = ({ label, text, wrong = false }: { label: string; text: string; wrong?: boolean }): ReactNode =>
-  <p className="read !text-base"><strong className={wrong ? 'text-wrong' : 'text-print'}>{label} </strong>{text}</p>;
+  <p className="read !text-base"><strong className={wrong ? 'text-wrong' : 'text-good'}>{label} </strong>{text}</p>;
 
 function Explain({ task, answer }: Pick<Props, 'task' | 'answer'>): ReactNode {
   const right = isRight(task, answer);
@@ -44,18 +45,18 @@ export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed }:
           {task.items.map((item, i) => {
             const own = answer.picks[i] ?? -1, right = own === item.group;
             return (
-              <li key={item.text} className={`rounded-lg border bg-sheet p-3 ${!checked ? 'border-rule' : right ? 'border-print' : 'border-wrong'}`}>
+              <li key={item.text} className={`rounded-2xl border-2 bg-sheet p-3.5 ${!checked ? 'border-rule' : right ? 'border-good' : 'border-wrong'}`}>
                 <fieldset disabled={checked}>
                   <legend className="read float-left mb-2 w-full !leading-relaxed">{item.text}</legend>
                   <div className="clear-both flex flex-wrap gap-2">
                     {task.groups.map((g, k) => (
-                      <label key={g} className={`flex min-h-11 grow items-center justify-center rounded-lg border px-3 text-center has-focus-visible:outline-3 has-focus-visible:outline-pencil ${own === k ? 'border-lead bg-lead text-sheet' : checked && k === item.group ? 'border-print bg-tint text-print' : 'border-rule'} ${checked ? 'cursor-default' : 'hover:border-print'}`}>
+                      <label key={g} className={`flex min-h-11 grow items-center justify-center rounded-xl border-2 px-3 text-center transition-colors has-focus-visible:outline-3 has-focus-visible:outline-print ${checked && k === item.group ? 'border-good bg-good-tint font-semibold text-good' : own === k ? (checked ? 'border-wrong bg-wrong-tint text-wrong' : 'border-pop bg-tint font-semibold text-print') : 'border-rule'} ${checked ? 'cursor-default' : 'hover:border-pop'}`}>
                         <input type="radio" className="sr-only" name={`${name}-${String(i)}`} checked={own === k} onChange={() => { pick(answer.picks.map((p, n) => (n === i ? k : p))); }} />{g}
                       </label>
                     ))}
                   </div>
                 </fieldset>
-                {checked && <p className="mt-2 text-soft"><strong className={right ? 'text-print' : 'text-wrong'}>{right ? 'ถูก ' : `ที่ถูกคือ “${task.groups[item.group] ?? ''}” `}</strong>{item.why}</p>}
+                {checked && <p className="mt-2 text-soft"><strong className={right ? 'text-good' : 'text-wrong'}>{right ? 'ถูก ' : `ที่ถูกคือ “${task.groups[item.group] ?? ''}” `}</strong>{item.why}</p>}
               </li>
             );
           })}
@@ -72,8 +73,8 @@ export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed }:
             return (
               <li key={i}>
                 <button type="button" disabled={checked} aria-pressed={place >= 0} onClick={() => { pick(place >= 0 ? answer.picks.filter((p) => p !== i) : [...answer.picks, i]); }}
-                  className={`flex min-h-13 w-full items-center gap-3 rounded-lg border bg-sheet px-3 py-2 text-left ${!checked ? 'border-rule hover:border-print active:bg-tint' : right ? 'border-print' : 'border-wrong'}`}>
-                  <span className={`bubble ${place >= 0 && !checked ? 'bubble-on' : ''}`}>{checked ? i + 1 : place >= 0 ? place + 1 : ''}</span>
+                  className={`flex min-h-13 w-full items-center gap-3 rounded-2xl border-2 bg-sheet px-3.5 py-2 text-left transition-colors ${!checked ? (place >= 0 ? 'border-pop bg-tint' : 'border-rule hover:border-pop active:bg-tint') : right ? 'border-good' : 'border-wrong'}`}>
+                  <span className={`bubble ${checked ? (right ? 'bubble-good' : 'bubble-wrong') : place >= 0 ? 'bubble-on' : ''}`}>{checked ? i + 1 : place >= 0 ? place + 1 : ''}</span>
                   <span className="read grow !leading-relaxed">{task.items[i]}</span>
                   {checked && !right && <span className="shrink-0 text-sm text-wrong">คุณวางไว้ที่ {place + 1}</span>}
                 </button>
@@ -88,8 +89,8 @@ export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed }:
     <div className="space-y-4">
       {body}
       {checked && (
-        <div role="status" className="space-y-2.5 rounded-lg border border-rule bg-paper p-4">
-          <p className={`text-lg font-semibold ${isRight(task, answer) ? 'text-print' : 'text-wrong'}`}>{isRight(task, answer) ? 'ถูกต้อง' : 'ยังไม่ถูก ดูเหตุผลก่อนไปต่อ'}</p>
+        <div role="status" className={`fade-in space-y-2.5 rounded-2xl p-4 sm:p-5 ${isRight(task, answer) ? 'bg-good-tint' : 'bg-wrong-tint'}`}>
+          <Verdict right={isRight(task, answer)}>{isRight(task, answer) ? 'ถูกต้อง' : 'ยังไม่ถูก ดูเหตุผลก่อนไปต่อ'}</Verdict>
           <Explain task={task} answer={answer} />
         </div>
       )}
@@ -99,5 +100,5 @@ export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed }:
 
 /** Solution steps, shown one by one so each is thought about before the next appears. */
 export function Steps({ list, shown }: { list: readonly string[]; shown: number }): ReactNode {
-  return <ol className="list-decimal space-y-2.5 pl-5 marker:font-semibold marker:text-print" aria-live="polite">{list.slice(0, shown).map((s, i) => <li key={i} className="read fade-in !text-base"><Marked text={s} /></li>)}</ol>;
+  return <ol className="list-decimal space-y-2.5 pl-5 marker:font-display marker:font-medium marker:text-print" aria-live="polite">{list.slice(0, shown).map((s, i) => <li key={i} className="read fade-in !text-base"><Marked text={s} /></li>)}</ol>;
 }

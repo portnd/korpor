@@ -6,9 +6,9 @@ function Cards({ list, from }: { list: readonly ShownExample[]; from: number }):
   return (
     <ol className="space-y-3">
       {list.map((x, i) => (
-        <li key={x.show} className="overflow-hidden rounded-lg border border-rule bg-sheet">
+        <li key={x.show} className="overflow-hidden rounded-2xl border border-rule bg-sheet">
           <div className="space-y-2.5 p-4">
-            <p className="text-sm font-semibold text-print">ตัวอย่างที่ {from + i}</p>
+            <p className="font-display text-sm font-medium text-print">ตัวอย่างที่ {from + i}</p>
             <p className="read whitespace-pre-line font-[600]"><Marked text={x.show} /></p>
             <ol className="list-decimal space-y-1 pl-5 marker:text-soft">{x.notes.map((n) => <li key={n} className="read !text-base">{n}</li>)}</ol>
           </div>

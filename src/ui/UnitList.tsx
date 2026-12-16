@@ -5,6 +5,7 @@ import { unitsOf, type LoadedUnit } from '@/content/library';
 import { SKILLS, skillsOf, type SkillId, type SubjectId } from '@/engine/taxonomy';
 import { NEW_UNIT, unitStatus, type UnitProgress, type UnitStatus } from '@/engine/units';
 import { LinkPending } from './LinkPending';
+import { SkillTile } from './SkillTile';
 
 type Progress = ReadonlyMap<string, UnitProgress>;
 const STATUS: Record<UnitStatus, string> = { new: '', learning: 'เรียนค้างไว้', passed: 'ผ่านบทนี้แล้ว', kept: 'แม่นแล้ว' };
@@ -20,13 +21,14 @@ export function topicProgress(skill: SkillId, progress: Progress): { passed: num
 /** The units of one topic in teaching order, with where the learner stands in each. */
 export function UnitList({ units, progress }: { units: readonly LoadedUnit[]; progress: Progress }): ReactNode {
   return (
-    <ol className="sheet divide-y divide-rule">
+    <ol className="sheet divide-y divide-rule overflow-hidden">
       {units.map((u, i) => {
-        const { unit } = u, status = STATUS[statusOf(u, progress)];
+        const { unit } = u, state = statusOf(u, progress), status = STATUS[state], finished = state === 'passed' || state === 'kept';
         return (
-          <li key={unit.id}><Link href={`/unit/${unit.id}`} className="flex min-h-14 items-center justify-between gap-4 px-4 py-3 hover:bg-tint active:bg-tint sm:px-6">
-            <span><span className="font-semibold"><span className="tabular-nums text-soft">{i + 1}.</span> {unit.title}</span><span className="block text-sm text-soft">{unit.goal}</span></span>
-            <span className={`shrink-0 text-sm ${status === '' ? 'text-soft' : 'font-semibold text-print'}`}>{status === '' ? `${String(unit.minutes)} นาที` : status}</span><LinkPending />
+          <li key={unit.id}><Link href={`/unit/${unit.id}`} className="flex min-h-14 items-center gap-3.5 px-3.5 py-3 hover:bg-tint active:bg-tint sm:px-5">
+            <span className={`bubble ${finished ? 'bubble-good' : state === 'learning' ? 'bubble-on' : ''}`}>{i + 1}</span>
+            <span className="grow"><span className="font-semibold">{unit.title}</span><span className="block text-sm text-soft">{unit.goal}</span></span>
+            <span className={`shrink-0 text-sm ${status === '' ? 'text-soft' : `font-semibold ${finished ? 'text-good' : 'text-print'}`}`}>{status === '' ? `${String(unit.minutes)} นาที` : status}</span><LinkPending />
           </Link></li>
         );
       })}
@@ -37,14 +39,16 @@ export function UnitList({ units, progress }: { units: readonly LoadedUnit[]; pr
 /** Topics of a subject that have units, each folded until it is wanted. The one in progress stays open. */
 export function UnitTopics({ subject, progress }: { subject: SubjectId; progress: Progress }): ReactNode {
   return (
-    <div className="space-y-3">
+    <div className="grid items-start gap-3 lg:grid-cols-2">
       {skillsOf(subject).filter((k) => unitsOf(k).length > 0).map((k) => {
         const { passed, total, text, complete } = topicProgress(k, progress), started = unitsOf(k).some((u) => statusOf(u, progress) !== 'new');
         return (
-          <details key={k} className="group" open={started && passed < total}>
-            <summary className="flex min-h-14 items-center justify-between gap-4 rounded-lg border border-rule bg-sheet px-4 py-3 hover:bg-tint sm:px-6">
-              <span><span className="font-semibold">{SKILLS[k].nameTh}</span>{!complete && <span className="block text-sm text-soft">ยังเขียนไม่ครบเรื่อง จะมีบทเพิ่ม</span>}</span>
+          <details key={k} className="group open:lg:col-span-2" open={started && passed < total}>
+            <summary className="sheet relative flex min-h-19 items-center gap-3.5 overflow-hidden px-3.5 py-3 transition-colors hover:border-pop group-open:border-pop sm:px-4">
+              <SkillTile skill={k} />
+              <span className="grow"><span className="font-semibold">{SKILLS[k].nameTh}</span>{!complete && <span className="block text-sm text-soft">ยังเขียนไม่ครบเรื่อง จะมีบทเพิ่ม</span>}</span>
               <span className={`flex shrink-0 items-center gap-2 text-sm tabular-nums ${passed > 0 ? 'font-semibold text-print' : 'text-soft'}`}>{text}<svg aria-hidden="true" viewBox="0 0 12 12" className="size-3 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" strokeWidth="2"><path d="M2 4l4 4 4-4" /></svg></span>
+              {passed > 0 && <i aria-hidden="true" className="absolute bottom-0 left-0 h-1 bg-pop" style={{ width: `${String((100 * passed) / total)}%` }} />}
             </summary>
             <div className="mt-2"><UnitList units={unitsOf(k)} progress={progress} /></div>
           </details>

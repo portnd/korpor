@@ -25,8 +25,8 @@ export function Stem({ text }: { text: string }): ReactNode {
 
 export function StimulusView({ s }: { s: Stimulus }): ReactNode {
   return (
-    <section className="rounded-lg border border-rule bg-paper p-3.5 sm:p-5" aria-label={s.title}>
-      <p className="mb-2 font-semibold text-print">{s.title}</p>
+    <section className="rounded-2xl border border-rule bg-sheet px-2.5 py-3.5 sm:p-6" aria-label={s.title}>
+      <p className="chip mb-3">{s.title}</p>
       {s.text !== undefined && <p className="read">{s.text}</p>}
       {s.table !== undefined && (needsDataTable(s.table) ? <DataTable table={s.table} /> : (
         <div className="overflow-x-auto">
@@ -58,9 +58,9 @@ export function Material({ s, peek }: { s: Stimulus; peek: boolean }): ReactNode
     return () => { watch.disconnect(); };
   }, [peek]);
   return (
-    <div ref={box} className="split:sticky split:top-(--beside-top) split:max-h-[calc(100dvh-var(--beside-top)-var(--beside-bottom))] split:overflow-y-auto split:overscroll-contain split:rounded-lg">
+    <div ref={box} className="split:sticky split:top-(--beside-top) split:max-h-[calc(100dvh-var(--beside-top)-var(--beside-bottom))] split:overflow-y-auto split:overscroll-contain split:rounded-2xl">
       <StimulusView s={s} />
-      {peek && gone && <button type="button" className="fixed inset-x-0 top-(--bar,0px) z-[9] flex min-h-11 items-center justify-center gap-2 border-b border-rule bg-tint font-semibold text-print split:hidden" onClick={() => { drawer.current?.showModal(); }}>{s.table !== undefined ? 'ดูตารางอีกครั้ง' : s.figures !== undefined ? 'ดูชุดรูปอีกครั้ง' : 'ดูข้อความอีกครั้ง'}</button>}
+      {peek && gone && <button type="button" className="fixed inset-x-0 top-(--bar,0px) z-[9] flex min-h-11 items-center justify-center gap-2 border-b border-rule bg-tint font-display font-medium text-print split:hidden" onClick={() => { drawer.current?.showModal(); }}>{s.table !== undefined ? 'ดูตารางอีกครั้ง' : s.figures !== undefined ? 'ดูชุดรูปอีกครั้ง' : 'ดูข้อความอีกครั้ง'}</button>}
       {peek && <Drawer ref={drawer} title="ข้อมูลของข้อนี้"><StimulusView s={s} /></Drawer>}
     </div>
   );
@@ -77,11 +77,11 @@ export function Question({ item, choice, feedback, onChoose, name, peek = false,
           {item.choices.map((text, i) => {
             const right = feedback?.answer === i, wrong = feedback !== null && choice === i && !right, figure = item.choiceFigures?.[i];
             return (
-              <label key={i} className={`flex min-h-13 items-center gap-3 rounded-lg border px-3 py-2 short:min-h-11 short:py-1 ${right ? 'border-print bg-tint' : wrong ? 'border-wrong bg-wrong-tint' : choice === i ? 'border-lead bg-sheet' : 'border-rule bg-sheet'} ${onChoose === undefined ? 'cursor-default' : 'hover:border-print active:bg-tint'} has-focus-visible:outline-3 has-focus-visible:outline-pencil`}>
+              <label key={i} className={`flex min-h-13 items-center gap-3 rounded-2xl border-2 px-3.5 py-2.5 transition-colors short:min-h-11 short:py-1 ${right ? 'border-good bg-good-tint' : wrong ? 'border-wrong bg-wrong-tint' : choice === i ? 'border-pop bg-tint' : 'border-rule bg-sheet'} ${onChoose === undefined ? 'cursor-default' : 'hover:border-pop active:bg-tint'} has-focus-visible:outline-3 has-focus-visible:outline-print`}>
                 <input type="radio" name={name} value={i} checked={choice === i} onChange={() => onChoose?.(i)} className="sr-only" />
-                <span className={`bubble ${choice === i ? 'bubble-on' : ''}`} aria-hidden="true">{LETTERS[i]}</span>
+                <span className={`bubble ${right ? 'bubble-good' : wrong ? 'bubble-wrong' : choice === i ? 'bubble-on' : ''}`} aria-hidden="true">{LETTERS[i]}</span>
                 <span className="read grow !leading-relaxed">{figure === undefined ? text : <><span className="sr-only">{text}</span><Figure figure={figure} /></>}</span>
-                {right && <strong className="shrink-0 text-sm text-print">คำตอบ</strong>}
+                {right && <strong className="shrink-0 text-sm text-good">คำตอบ</strong>}
                 {wrong && <strong className="shrink-0 text-sm text-wrong">ที่คุณเลือก</strong>}
               </label>
             );
@@ -97,7 +97,7 @@ export function Question({ item, choice, feedback, onChoose, name, peek = false,
 
 export function Solution({ f }: { f: Feedback }): ReactNode {
   return (
-    <section className="space-y-3 rounded-lg border border-rule bg-paper p-4 sm:p-5">
+    <section className="sheet space-y-3 p-4 sm:p-6">
       {f.why !== null && <p className="read !text-base"><strong className="text-wrong">ข้อที่คุณเลือก </strong>{f.why}</p>}
       <h3>วิธีคิด</h3>
       <ol className="list-decimal space-y-1.5 pl-5">{f.steps.map((s, i) => <li key={i} className="read !text-base">{s}</li>)}</ol>

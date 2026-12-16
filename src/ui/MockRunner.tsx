@@ -112,12 +112,12 @@ export function MockRunner({ session }: { session: SessionView }): ReactNode {
         </div>
       )}
       {SUBJECT_IDS.map((s) => (
-        <section key={s} aria-label={SUBJECTS[s].nameTh}>
-          <p className="mb-1.5 text-sm font-semibold">{SUBJECTS[s].shortTh}</p>
+        <section key={s} data-subject={s} aria-label={SUBJECTS[s].nameTh}>
+          <p className="mb-1.5 font-display text-sm font-medium text-print">{SUBJECTS[s].shortTh}</p>
           <div className="grid grid-cols-[repeat(auto-fill,minmax(2.75rem,1fr))] gap-1.5">
             {items.map((q, n) => SKILLS[q.skill].subject === s && (
               <button key={n} type="button" onClick={() => { go(n); }} aria-current={n === at} aria-label={`ข้อ ${String(n + 1)} ${marks[n]?.choice === null ? 'ยังไม่ตอบ' : 'ตอบแล้ว'}${marks[n]?.flagged === true ? ' ปักไว้' : ''}`}
-                className={`relative grid aspect-square place-items-center rounded-full border text-sm tabular-nums ${marks[n]?.choice === null ? 'border-print text-print' : 'border-lead bg-lead text-sheet'} ${n === at ? 'ring-3 ring-pencil' : ''}`}>
+                className={`relative grid aspect-square place-items-center rounded-full border-2 text-sm tabular-nums ${marks[n]?.choice === null ? 'border-pop text-print' : 'border-print bg-print text-print-ink'} ${n === at ? 'ring-4 ring-pencil' : ''}`}>
                 {n + 1}{marks[n]?.flagged === true && <span className="absolute right-0 top-0 size-3 rounded-full border-2 border-sheet bg-pencil" />}
               </button>
             ))}
@@ -127,7 +127,7 @@ export function MockRunner({ session }: { session: SessionView }): ReactNode {
     </div>
   );
   return (
-    <div className="pb-32 short:pb-20 [--bar:3.25rem] [--beside-bottom:6rem] [--beside-top:4.75rem] short:[--beside-bottom:4.5rem] short:[--beside-top:3.5rem]">
+    <div data-subject={SKILLS[item.skill].subject} className="pb-32 short:pb-20 [--bar:3.25rem] [--beside-bottom:6rem] [--beside-top:4.75rem] short:[--beside-bottom:4.5rem] short:[--beside-top:3.5rem]">
       <header className="sticky top-0 z-10 border-b border-rule bg-sheet">
         <div className="edge mx-auto flex min-h-13 max-w-7xl items-center justify-between gap-x-4 short:min-h-11">
           <h1 className="!text-base">{SUBJECTS[SKILLS[item.skill].subject].shortTh} <span className="whitespace-nowrap font-normal text-soft">ข้อ {at + 1}</span></h1>
@@ -161,7 +161,7 @@ export function MockRunner({ session }: { session: SessionView }): ReactNode {
         </div>
       </footer>
       <Drawer ref={sheet} title="กระดาษคำตอบ" foot={<button type="button" className="btn btn-main w-full" disabled={sending} onClick={ask}>ส่งข้อสอบ</button>}>{grid}</Drawer>
-      <dialog ref={dialog} aria-labelledby="hand-in" className="m-auto w-[min(26rem,calc(100vw-2rem))] rounded-xl border border-rule bg-sheet p-6 text-ink backdrop:bg-black/50">
+      <dialog ref={dialog} aria-labelledby="hand-in" className="m-auto w-[min(26rem,calc(100vw-2rem))] rounded-3xl border border-rule bg-sheet p-6 text-ink backdrop:bg-black/50">
         <h2 id="hand-in">ส่งข้อสอบเลยไหม</h2>
         <p className="mt-2 text-soft">{blank === 0 ? 'ตอบครบทุกข้อแล้ว' : `ยังไม่ตอบ ${String(blank)} ข้อ ข้อที่เว้นไว้ไม่ได้คะแนน`}{flagged > 0 && ` ปักไว้ ${String(flagged)} ข้อ`} ส่งแล้วแก้คำตอบไม่ได้</p>
         <div className="mt-5 grid grid-cols-2 gap-2">

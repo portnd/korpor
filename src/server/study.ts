@@ -8,7 +8,7 @@ import { COMPLETE_TOPICS } from '../content/complete.ts';
 import { roundById, ROUNDS, UNDECIDED } from '../content/rounds.ts';
 import { drawTaught, isTaught, itemTaught, taughtBy, taughtSupply, type Taught } from '../content/taught.ts';
 import { EXAM_MINUTES, QUESTIONS, toBlueprint, type Blueprint, type EducationLevel, type Forecast } from '../engine/blueprint.ts';
-import { planDay, planMore, type PlanInput, type PlanStep } from '../engine/daily.ts';
+import { isOldPlan, keepPlan, planDay, planMore, type PlanInput, type PlanStep } from '../engine/daily.ts';
 import { scoreExam, type ExamResult } from '../engine/exam.ts';
 import { forecast } from '../engine/forecast.ts';
 import { levelToDifficulty, type Figure, type Item, type Stimulus } from '../engine/item.ts';
@@ -272,6 +272,8 @@ export interface SessionView {
   items: PublicItem[]; result: ExamResult | null; education: EducationLevel; unit: string | null;
   /** The unit a finished practice was all about, so another round can be offered. */
   practised: string | null;
+  /** Topics of a finished practice that another round can ask about: the ones already taught. */
+  again: SkillId[];
 }
 /** The unit that teaches a question's method, or else the lesson on its topic. */
 function teaches(item: Item, units: readonly LoadedUnit[]): Feedback['learn'] {
@@ -304,7 +306,9 @@ export async function getSession(db: Db, userId: string, sessionId: string, now:
   const rows = await db.selectFrom('session_items').where('session_id', '=', sessionId).orderBy('position').selectAll().execute();
   const finished = s.finished_at !== null, units = unitsFor(s.kind);
   const about = finished && s.kind === 'practice' ? new Set(rows.map((r) => unitFor(r.item, unitsOf(r.skill))?.id ?? null)) : new Set<string | null>();
+  const taught = finished && s.kind === 'practice' ? await loadTaught(db, userId) : null;
   return {
+    again: taught === null ? [] : [...new Set(rows.map((r) => r.skill))].filter((k) => isTaught(k, taught)).slice(0, 4),
     id: s.id, kind: s.kind, title: s.title, finished, startedAt: s.started_at.toISOString(), result: s.result, education: s.education, unit: s.unit, practised: about.size === 1 ? [...about][0] ?? null : null,
     total: s.kind === 'diagnostic' && !finished ? DIAGNOSTIC_TOTAL : rows.length,
     secondsLeft: s.deadline_at === null || finished ? null : Math.max(0, Math.round((s.deadline_at.getTime() - now.getTime()) / 1000)),
@@ -402,7 +406,8 @@ export async function finishSession(db: Db, userId: string, sessionId: string, n
 
 // Home --------------------------------------------------------------------------------------------
 
-export interface PlanView { step: PlanStep; done: boolean }
+/** `waits`: a practice whose lesson has not been taken yet, so there is nothing to ask. */
+export interface PlanView { step: PlanStep; done: boolean; waits: boolean }
 export interface HomeView {
   profile: Profile; daysToExam: number | null; readiness: Readiness; ranked: SkillValue[]; learner: LearnerState;
   plan: PlanView[];
@@ -451,7 +456,14 @@ export async function getHome(db: Db, userId: string, now: Date): Promise<HomeVi
         : s.kind === 'practice' ? doneToday.some((d) => d.kind === 'practice' && fits(s, d) && d.title === s.skills.map((k) => SKILLS[k].nameTh).join(' + '))
           : doneToday.some((d) => d.kind === s.kind && (s.kind !== 'review' || fits(s, d)));
   const openMock = sessions.find((s) => s.kind === 'mock' && s.finished_at === null);
-  const plan = steps.map((step) => ({ step, done: isDone(step) }));
+  // What is due and what was taught can change after the morning's plan was saved, and so can the rules behind it.
+  const size = steps.length, done = steps.map(isDone), fresh = isOldPlan(steps, done) ? { steps: planDay(input(await seenRefs(db, userId))), since: now.toISOString() } : undefined, kept = keepPlan(steps, done, due, fresh);
+  if (fresh !== undefined || kept.length !== size) {
+    await db.updateTable('daily_plans').set({ steps: JSON.stringify(kept) }).where('user_id', '=', userId).where('plan_date', '=', today)
+      .where((e) => e(e.fn<number>('jsonb_array_length', ['steps']), '=', size)).execute();
+    steps = kept;
+  }
+  const plan = steps.map((step): PlanView => ({ step, done: isDone(step), waits: step.kind === 'practice' && step.skills.some((k) => !isTaught(k, taught)) }));
   // A mock takes three hours, so one that is still waiting does not stop a learner who wants another lesson.
   const finished = openMock === undefined && plan.every((x) => x.done || x.step.kind === 'mock');
   const resting = new Set(library().units.filter(({ unit }) => { const u = progress.get(unit.id); return u !== undefined && u.stage === 0 && u.tries > 0 && !unitToday(unit.id); }).map(({ unit }) => unit.skill));

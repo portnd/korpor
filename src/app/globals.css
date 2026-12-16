@@ -1,27 +1,50 @@
 @import 'tailwindcss';
 
-/* An exam answer sheet: cool paper, drop-out green print, graphite marks, pencil yellow for "here". */
+/* Morning sky: pale blue paper, navy ink, marigold for the one thing to press, and a colour of its own for each subject. */
 :root {
-  color-scheme: light dark;
-  --paper: light-dark(#eef3f0, #101715);
-  --sheet: light-dark(#ffffff, #18211e);
-  --ink: light-dark(#1b2624, #e9f0ed);
-  --soft: light-dark(#4d5c58, #a5b5b0);
-  --rule: light-dark(#c9d8d2, #31413c);
-  --print: light-dark(#0b6b53, #5fcfae);
-  --print-ink: light-dark(#ffffff, #0c1a16);
-  --tint: light-dark(#dcebe5, #1f312b);
-  --lead: light-dark(#333d44, #d6dde0);
-  --pencil: light-dark(#f4b92f, #f0b938);
-  --pencil-ink: #231a02;
-  /* Pencil yellow for thin marks: darker on white paper, where the bright one fades. */
-  --range: light-dark(#c08400, #f0b938);
+  color-scheme: light;
+  --paper: light-dark(#eff6ff, #0f172c);
+  --sheet: light-dark(#ffffff, #18223d);
+  --ink: light-dark(#17213d, #e9effd);
+  --soft: light-dark(#52607f, #a8b5d4);
+  --rule: light-dark(#d2dff1, #323f60);
+  /* Around boxes to type in, which must be seen to be found. */
+  --edge: light-dark(#7f92b5, #6e7fa8);
+  /* The subject in view. `print` is for words and lines, `pop` for shapes, `tint` for surfaces. */
+  --print: light-dark(#1c5bd0, #8fb9ff);
+  --pop: light-dark(#3a86ff, #5b9bff);
+  --print-ink: light-dark(#ffffff, #0f172c);
+  --tint: light-dark(#e1edff, #21315a);
+  --lead: var(--print);
+  --pencil: #ffc72c;
+  --pencil-edge: #dd9a00;
+  --pencil-ink: #2a1d00;
+  /* Gold for thin marks: deeper on white, where marigold fades. */
+  --range: light-dark(#c98500, #ffc72c);
+  --marker: light-dark(#ffe38a, #6a5312);
+  --good: light-dark(#0a7748, #62dba4);
+  --good-tint: light-dark(#dcf7e8, #14382c);
+  --wrong: light-dark(#c01f3c, #ff9dab);
+  --wrong-tint: light-dark(#ffe8ec, #43202d);
+  /* The scenery behind headings. */
+  --sky: light-dark(#cfe5ff, #1a2850);
+  --cloud: light-dark(#ffffff, #2b3c6d);
+  --hill-far: light-dark(#a8cfff, #24376a);
+  --hill-mid: light-dark(#86dfc0, #1f5c58);
+  --hill-near: light-dark(#43c59a, #17443f);
+  --stop: light-dark(#ffffff, #b9c8ee);
+  --pole: light-dark(#17213d, #e9effd);
+  --analytical: light-dark(#3a86ff, #5b9bff);
+  --english: light-dark(#ff7a3d, #ff9460);
+  --civics: light-dark(#8467f0, #a48cff);
   /* Space kept free above and below material that stays beside a question. */
   --beside-top: 5.5rem;
   --beside-bottom: 1rem;
-  --wrong: light-dark(#b3261e, #ff9a8f);
-  --wrong-tint: light-dark(#fbe7e4, #3a201d);
 }
+[data-theme='dark'] { color-scheme: dark; }
+[data-theme='auto'] { color-scheme: light dark; }
+[data-subject='english'] { --print: light-dark(#b8410b, #ffb08a); --pop: var(--english); --tint: light-dark(#ffeadf, #47291d); }
+[data-subject='civics'] { --print: light-dark(#5f3fd0, #c0afff); --pop: var(--civics); --tint: light-dark(#ece7ff, #30285c); }
 /* Room for two columns side by side: tablets and phones held sideways, and any desktop. */
 @custom-variant split (@media (min-width: 50rem) and (orientation: landscape));
 /* A phone held sideways: bars shrink so the question keeps the height. */
@@ -33,6 +56,11 @@
   --color-soft: var(--soft);
   --color-rule: var(--rule);
   --color-print: var(--print);
+  --color-pop: var(--pop);
+  --color-good: var(--good);
+  --color-good-tint: var(--good-tint);
+  --color-marker: var(--marker);
+  --color-sky: var(--sky);
   --color-print-ink: var(--print-ink);
   --color-tint: var(--tint);
   --color-lead: var(--lead);
@@ -41,6 +69,7 @@
   --color-range: var(--range);
   --color-wrong: var(--wrong);
   --color-wrong-tint: var(--wrong-tint);
+  --font-display: var(--font-signs), var(--font-digits), var(--font-mitr), var(--font-ui), 'Noto Sans Thai', sans-serif;
   --font-sans: var(--font-signs), var(--font-ui), 'Noto Sans Thai', sans-serif;
   --font-read: var(--font-signs), var(--font-looped), 'Noto Sans Thai Looped', 'Thonburi', sans-serif;
 }
@@ -51,32 +80,33 @@
   /* A tablet is read from further away than a phone. */
   @media (min-width: 48rem) and (min-height: 30.01rem) { html { font-size: 106.25%; } }
   body { background: var(--paper); color: var(--ink); font-family: var(--font-sans); font-size: 1rem; line-height: 1.65; overflow-x: clip; }
-  h1, h2, h3 { font-weight: 600; line-height: 1.3; text-wrap: balance; }
-  h1 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.3rem); }
-  h2 { font-size: 1.25rem; }
-  h3 { font-size: 1.05rem; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.4; text-wrap: balance; }
+  h1 { font-size: clamp(1.65rem, 1.2rem + 1.8vw, 2.5rem); }
+  h2 { font-size: 1.35rem; }
+  h3 { font-size: 1.08rem; }
   a, button, summary, label, input, select { touch-action: manipulation; }
   button, summary, label:has(input) { cursor: pointer; }
   button:disabled { cursor: default; }
-  :focus-visible { outline: 3px solid var(--pencil); outline-offset: 2px; border-radius: 4px; }
+  :focus-visible { outline: 3px solid var(--print); outline-offset: 2px; border-radius: 4px; }
   ::selection { background: var(--pencil); color: var(--pencil-ink); }
 }
 @layer components {
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.9rem; padding: .55rem 1.25rem; border-radius: .5rem; border: 1px solid transparent; font-weight: 600; text-align: center; flex: none; }
-  .btn-main { background: var(--print); color: var(--print-ink); }
-  .btn-plain { border-color: var(--rule); background: var(--sheet); color: var(--ink); }
+  /* Buttons have a lower edge and go down when pressed, like a key. */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3rem; padding: .55rem 1.35rem; border-radius: .9rem; border: 1px solid transparent; font-family: var(--font-display); font-weight: 500; text-align: center; flex: none; transition: transform .08s, box-shadow .08s, background-color .15s; }
+  .btn-main { background: var(--pencil); color: var(--pencil-ink); box-shadow: 0 3px 0 var(--pencil-edge); }
+  .btn-plain { border-color: var(--rule); background: var(--sheet); color: var(--ink); box-shadow: 0 3px 0 var(--rule); }
   /* Hover only where there is a pointer, or the colour sticks after a tap. */
   @media (hover: hover) {
-    .btn-main:hover:not(:disabled) { background: color-mix(in oklab, var(--print) 88%, var(--ink)); }
-    .btn-plain:hover:not(:disabled) { border-color: var(--print); }
+    .btn-main:hover:not(:disabled) { background: #ffd45c; }
+    .btn-plain:hover:not(:disabled) { border-color: var(--pop); color: var(--print); }
   }
-  .btn-main:active:not(:disabled) { background: color-mix(in oklab, var(--print) 80%, var(--ink)); }
-  .btn-plain:active:not(:disabled) { background: var(--tint); }
-  .btn:disabled { opacity: .5; }
-  .sheet { background: var(--sheet); border: 1px solid var(--rule); border-radius: .75rem; }
-  .field { display: block; width: 100%; min-height: 2.9rem; padding: .5rem .8rem; border: 1px solid var(--rule); border-radius: .5rem; background: var(--sheet); color: var(--ink); font-size: 1rem; }
+  .btn-main:active:not(:disabled), .btn-plain:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 0 0 transparent; }
+  .btn:disabled { background: var(--rule); color: var(--soft); box-shadow: none; }
+  .sheet { background: var(--sheet); border: 1px solid var(--rule); border-radius: 1.25rem; }
+  .field { display: block; width: 100%; min-height: 2.9rem; padding: .5rem .8rem; border: 1.5px solid var(--edge); border-radius: .8rem; background: var(--sheet); color: var(--ink); font-size: 1rem; }
+  .field:focus { border-color: var(--pop); }
   .link { color: var(--print); text-decoration: underline; text-underline-offset: 3px; }
-  .read { font-family: var(--font-read); font-size: 1.08rem; line-height: 1.85; white-space: pre-line; overflow-wrap: break-word; }
+  .read { font-family: var(--font-read); font-size: 1.1rem; line-height: 1.9; white-space: pre-line; overflow-wrap: break-word; }
   /* Page edges that stay clear of a notch or a rounded corner. */
   .edge { padding-inline: max(1rem, env(safe-area-inset-left)) max(1rem, env(safe-area-inset-right)); }
   @media (min-width: 40rem) { .edge { padding-inline: max(1.5rem, env(safe-area-inset-left)) max(1.5rem, env(safe-area-inset-right)); } }
@@ -100,14 +130,30 @@
     .cards td + td { margin-top: .3rem; }
     .cards td + td::before { content: attr(data-head); display: block; font-size: .875rem; color: var(--soft); }
   }
-  .bubble { display: inline-grid; place-items: center; flex: none; width: 2.1rem; height: 2.1rem; border-radius: 50%; border: 1.5px solid var(--print); color: var(--print); font-weight: 600; font-size: .95rem; line-height: 1; }
+  .bubble { display: inline-grid; place-items: center; flex: none; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 2px solid var(--pop); background: var(--sheet); color: var(--print); font-family: var(--font-display); font-weight: 500; font-size: .98rem; line-height: 1; transition: background-color .15s, color .15s; }
   /* The next page is on its way. Quick pages never show it. */
-  .loading-bar { position: fixed; inset: 0 0 auto; z-index: 50; height: 3px; background: var(--print); transform-origin: left; animation: load 8s cubic-bezier(.1, .7, .3, 1) .12s both; }
+  .loading-bar { position: fixed; inset: 0 0 auto; z-index: 50; height: 4px; background: var(--pencil); transform-origin: left; animation: load 8s cubic-bezier(.1, .7, .3, 1) .12s both; }
   @keyframes load { from { transform: scaleX(0); } to { transform: scaleX(.92); } }
-  .bubble-on { background: var(--lead); border-color: var(--lead); color: var(--sheet); }
+  .bubble-on { background: var(--print); border-color: var(--print); color: var(--print-ink); }
+  .bubble-good { background: var(--good); border-color: var(--good); color: var(--print-ink); }
+  .bubble-wrong { background: var(--wrong); border-color: var(--wrong); color: var(--print-ink); }
+  /* A highlighter pass under the words to remember. */
+  .marked { background: linear-gradient(var(--marker) 0 0) 0 88% / 100% .55em no-repeat; box-decoration-break: clone; -webkit-box-decoration-break: clone; padding-inline: .15em; margin-inline: -.15em; }
+  /* Confetti falls past and is gone: nothing may rest under words. */
+  .fall { opacity: 0; }
+  /* What kind of screen this is. */
+  .chip { display: inline-flex; align-items: center; gap: .4rem; width: fit-content; border-radius: 99rem; background: var(--tint); color: var(--print); padding: .2rem .85rem; font-family: var(--font-display); font-weight: 500; font-size: .9rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .fade-in { animation: fade .25s ease-out; }
+  /* A right answer lands with a small bounce. */
+  .land { animation: land .4s cubic-bezier(.2, 1.6, .4, 1); }
+  .drift { animation: drift 26s ease-in-out infinite alternate; }
+  .drift-slow { animation: drift 40s ease-in-out infinite alternate-reverse; }
+  .fall { animation: fall 2.4s cubic-bezier(.3, .3, .6, 1) both; }
+  @keyframes land { from { transform: scale(.6); } }
+  @keyframes drift { from { transform: translateX(-18px); } to { transform: translateX(26px); } }
+  @keyframes fall { from { transform: translateY(-140px); opacity: 0; } 20%, 70% { opacity: 1; } to { transform: translateY(150px); opacity: 0; } }
   .drawer[open] { animation: rise .22s ease-out; }
   .drawer[open]::backdrop { animation: dim .22s ease-out; }
   @media (min-width: 48rem), (orientation: landscape) and (min-width: 40rem) { .drawer[open] { animation-name: slide; } }

@@ -61,7 +61,7 @@ async function open(work: (userId: string) => Promise<string>): Promise<FormStat
 }
 export async function startAction(_: FormState, form: FormData): Promise<FormState> {
   const kind = form.get('kind'), count = Number(form.get('count') ?? 10);
-  return open((id) => {
+  const started = await open((id) => {
     if (kind === 'diagnostic') return study.startDiagnostic(db(), id, new Date());
     if (kind === 'review') return study.startReview(db(), id, count, new Date());
     if (kind === 'mock') return study.startMock(db(), id, new Date());
@@ -69,6 +69,9 @@ export async function startAction(_: FormState, form: FormData): Promise<FormSta
     if (kind === 'unit-practice') return study.startUnitPractice(db(), id, text(form, 'unit'), new Date());
     return study.startPractice(db(), id, { skills: form.getAll('skill'), count, pattern: text(form, 'pattern') || undefined, taughtOnly: text(form, 'taughtOnly') !== '' }, new Date());
   });
+  // These two start only from today's plan. When one is no longer possible the page is out of date, so show the plan as it is now.
+  if (kind === 'review' || kind === 'diagnostic') redirect('/home');
+  return started;
 }
 
 export async function answerAction(sessionId: string, input: unknown): Promise<Result<{ feedback: study.Feedback | null; finished: boolean; next: study.PublicItem | null }>> {

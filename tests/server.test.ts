@@ -7,6 +7,7 @@ import * as study from '../src/server/study.ts';
 import { abilityOf, newSubjectState } from '../src/engine/learner.ts';
 import { DIAGNOSTIC_TOTAL } from '../src/engine/select.ts';
 import { SKILLS, type SkillId } from '../src/engine/taxonomy.ts';
+import type { PlanStep } from '../src/engine/daily.ts';
 import { library, unitsOf } from '../src/content/library.ts';
 
 const ADMIN = process.env.TEST_DATABASE_ADMIN_URL ?? 'postgres://korpor:korpor_local_only@127.0.0.1:54331/korpor';
@@ -149,7 +150,9 @@ describe('practice', () => {
     expect(again.feedback?.correct).toBe(true);
     expect((await study.loadLearner(db, id)).english.answered['en-vocabulary']).toBe(1);
     for (let i = 1; i < 5; i++) await study.answerItem(db, id, s, answer(i, ((k[i] ?? 0) + 1) % 4), NOW);
-    expect((await study.getSession(db, id, s, NOW)).result?.subjects.english).toMatchObject({ correct: 1, total: 5 });
+    const result = await study.getSession(db, id, s, NOW);
+    expect(result.result?.subjects.english).toMatchObject({ correct: 1, total: 5 });
+    expect(result.again).toEqual([]);
     expect((await db.selectFrom('memory_cards').where('user_id', '=', id).selectAll().execute())).toHaveLength(5);
 
     const later = at(60 * 24 * 2);
@@ -161,11 +164,51 @@ describe('practice', () => {
     const home = await study.getHome(db, id, later);
     expect(home?.dueNow).toBeGreaterThanOrEqual(4);
     expect(home?.plan[0]?.step.kind).toBe('review');
+    expect((await study.getSession(db, id, s, later)).again).toEqual(['en-vocabulary']);
     const review = await study.startReview(db, id, 10, later);
     const rk = await keys(review);
     for (let i = 0; i < rk.length; i++) await study.answerItem(db, id, review, answer(i, rk[i] ?? 0), later);
     expect((await study.getHome(db, id, later))?.plan.find((p) => p.step.kind === 'review')?.done).toBe(true);
     await expect(study.startReview(db, await learner(), 5, NOW)).rejects.toThrow('ไม่มีข้อ');
+  });
+  it('drops a planned review once nothing is due, so the day can be finished', async () => {
+    const id = await learner(), unit = unitsOf('en-vocabulary')[0]?.unit.id ?? '';
+    const save = async (steps: PlanStep[]): Promise<void> => {
+      await db.deleteFrom('daily_plans').where('user_id', '=', id).execute();
+      await db.insertInto('daily_plans').values({ user_id: id, plan_date: '2027-01-10', steps: JSON.stringify(steps) }).execute();
+    };
+    const learn: PlanStep = { kind: 'unit', minutes: 12, unit, why: 'learn' };
+    await save([{ kind: 'review', minutes: 2, count: 3 }, learn]);
+    expect((await study.getHome(db, id, NOW))?.plan).toEqual([{ step: learn, done: false, waits: false }]);
+    expect((await db.selectFrom('daily_plans').where('user_id', '=', id).select('steps').executeTakeFirstOrThrow()).steps).toEqual([learn]);
+    await save([{ kind: 'review', minutes: 2, count: 3 }]);
+    const home = await study.getHome(db, id, NOW);
+    expect(home?.plan).toEqual([]);
+    expect(home?.more.length).toBeGreaterThan(0);
+    expect(await study.continuePlan(db, id, NOW)).toEqual(home?.more[0]);
+  });
+  it('makes the open part of a plan again when it was saved under the old rules', async () => {
+    const id = await learner(), unit = unitsOf('admin-org')[0]?.unit.id ?? '';
+    await db.insertInto('unit_progress').values({ user_id: id, unit, step: 0, tries: 1, stage: 1, due_at: at(60 * 24 * 3), updated_at: NOW }).execute();
+    const steps: PlanStep[] = [{ kind: 'review', minutes: 2, count: 3 }, { kind: 'unit', minutes: 12, unit, why: 'learn' }, { kind: 'practice', minutes: 31, count: 23, skills: ['good-gov', 'admin-org'], why: 'find-level' }];
+    await db.insertInto('daily_plans').values({ user_id: id, plan_date: '2027-01-10', steps: JSON.stringify(steps) }).execute();
+    const plan = (await study.getHome(db, id, NOW))?.plan ?? [];
+    expect(plan[0]).toEqual({ step: steps[1], done: true, waits: false });
+    expect(plan.length).toBeGreaterThan(1);
+    expect(plan.slice(1).every((p) => !p.done && p.step.kind !== 'review' && !(p.step.kind === 'practice' && p.step.why === 'find-level'))).toBe(true);
+    expect((await study.getHome(db, id, at(1)))?.plan).toEqual(plan);
+  });
+  it('offers a start only for steps that can be started', async () => {
+    const id = await learner(), home = await study.getHome(db, id, NOW), practice = home?.plan.find((p) => p.step.kind === 'practice');
+    expect(practice).toMatchObject({ done: false, waits: true });
+    const unit = home?.plan.flatMap((p) => (p.step.kind === 'unit' ? [p.step.unit] : [])) ?? [];
+    await db.insertInto('unit_progress').values(unit.map((u) => ({ user_id: id, unit: u, step: 0, tries: 0, stage: 1, due_at: at(60 * 24 * 3), updated_at: NOW }))).execute();
+    const after = (await study.getHome(db, id, NOW))?.plan.filter((p) => !p.done) ?? [];
+    expect(after.length).toBeGreaterThan(0);
+    for (const { step, waits } of after) {
+      expect(waits).toBe(false);
+      if (step.kind === 'practice') await study.startPractice(db, id, { skills: step.skills, count: step.count, taughtOnly: true }, NOW);
+    }
   });
   it('serves new questions next time and accepts early finish', async () => {
     const id = await learner();

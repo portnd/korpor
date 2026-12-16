@@ -10,7 +10,7 @@ function Plot({ mean, low, high, className = '' }: Range & { mean: number; class
   return (
     <div aria-hidden="true" className={`relative mx-1.5 h-10 ${className}`}>
       {TICKS.map((n) => <i key={n} className="absolute inset-y-0 w-px bg-rule" style={{ left: place(n) }} />)}
-      <i className="absolute left-0 top-1.5 h-3.5 rounded-r bg-print" style={{ width: place(mean) }} />
+      <i className="absolute left-0 top-1.5 h-3.5 rounded-r bg-pop" style={{ width: place(mean) }} />
       <div className="absolute inset-x-0 bottom-1.5 h-2.5">
         <i className="absolute top-1/2 h-[3px] -translate-y-1/2 bg-range" style={{ left: place(low), width: `calc(${place(high)} - ${place(low)})` }} />
         <Dot at={low} />
@@ -48,23 +48,23 @@ export function ForecastRows({ topics, name }: { topics: TopicForecast[]; name: 
 /** Explains both marks on one real row, before the reader meets the charts. */
 export function ForecastKey({ topic, name }: { topic: TopicForecast; name: string }): ReactNode {
   return (
-    <section className="rounded-xl border border-rule p-4 sm:p-5">
+    <section className="sheet p-5 sm:p-7">
       <h2>อ่านกราฟอย่างไร</h2>
       <p className="mt-1 text-soft">ตัวอย่างเรื่อง{name}</p>
       <Plot mean={topic.mean} low={topic.low} high={topic.high} className="mt-3" />
       <Scale />
       <dl className="mt-4 grid grid-cols-[2.75rem_1fr] gap-x-3 gap-y-2.5">
-        <dt><span className="sr-only">แถบเขียว</span><i aria-hidden="true" className="mt-1.5 block h-4 rounded-r bg-print" /></dt>
-        <dd><strong className="font-semibold">แถบเขียว</strong> คือจำนวนข้อที่คาดว่าจะออก เรื่องนี้{countText(topic.mean)}</dd>
-        <dt><span className="sr-only">เส้นเหลือง</span><i aria-hidden="true" className="relative mx-1.5 mt-3 block h-[3px] bg-range"><b className="absolute left-0 top-1/2 size-2.5 -translate-1/2 rounded-full bg-range" /><b className="absolute left-full top-1/2 size-2.5 -translate-1/2 rounded-full bg-range" /></i></dt>
-        <dd><strong className="font-semibold">เส้นเหลืองใต้แถบ</strong> คือช่วงที่เป็นไปได้ จุดซ้ายคือน้อยสุด จุดขวาคือมากสุด เรื่องนี้ {rangeText(topic.low, topic.high)}</dd>
+        <dt><span className="sr-only">แถบสีทึบ</span><i aria-hidden="true" className="mt-1.5 block h-4 rounded-r bg-pop" /></dt>
+        <dd><strong className="font-semibold">แถบสีทึบ</strong> คือจำนวนข้อที่คาดว่าจะออก เรื่องนี้{countText(topic.mean)}</dd>
+        <dt><span className="sr-only">เส้นสีทอง</span><i aria-hidden="true" className="relative mx-1.5 mt-3 block h-[3px] bg-range"><b className="absolute left-0 top-1/2 size-2.5 -translate-1/2 rounded-full bg-range" /><b className="absolute left-full top-1/2 size-2.5 -translate-1/2 rounded-full bg-range" /></i></dt>
+        <dd><strong className="font-semibold">เส้นสีทองใต้แถบ</strong> คือช่วงที่เป็นไปได้ จุดซ้ายคือน้อยสุด จุดขวาคือมากสุด เรื่องนี้ {rangeText(topic.low, topic.high)}</dd>
       </dl>
-      <p className="mt-3 text-sm text-soft">แบบจำลองให้โอกาสราว 80% ว่าจำนวนจริงจะอยู่ในเส้นเหลือง เส้นยิ่งยาว แปลว่ายิ่งไม่แน่ใจ</p>
+      <p className="mt-3 text-sm text-soft">แบบจำลองให้โอกาสราว 80% ว่าจำนวนจริงจะอยู่ในเส้นสีทอง เส้นยิ่งยาว แปลว่ายิ่งไม่แน่ใจ</p>
     </section>
   );
 }
 
-/** Average miss per topic for each way of guessing; the product's own bar is the green one. */
+/** Average miss per topic for each way of guessing; the product's own bar is the coloured one. */
 export function MissBars({ rows }: { rows: readonly { name: string; note: string; miss: number; own?: boolean }[] }): ReactNode {
   const most = Math.max(...rows.map((r) => r.miss), 0.1);
   return (
@@ -72,7 +72,7 @@ export function MissBars({ rows }: { rows: readonly { name: string; note: string
       {rows.map((r) => (
         <li key={r.name}>
           <div className="flex items-baseline justify-between gap-3"><strong className="font-semibold">{r.name}</strong><span className="shrink-0 tabular-nums">พลาด {r.miss.toFixed(1)} ข้อ</span></div>
-          <i aria-hidden="true" className={`my-1.5 block h-4 rounded-r ${r.own === true ? 'bg-print' : 'bg-soft'}`} style={{ width: `max(3px, ${place(r.miss, most)})` }} />
+          <i aria-hidden="true" className={`my-1.5 block h-4 rounded-r ${r.own === true ? 'bg-pop' : 'bg-soft'}`} style={{ width: `max(3px, ${place(r.miss, most)})` }} />
           <p className="text-sm text-soft">{r.note}</p>
         </li>
       ))}

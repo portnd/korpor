@@ -7,6 +7,7 @@ import { SKILLS } from '@/engine/taxonomy';
 import type { SessionView } from '@/server/study';
 import { Question, Solution } from './Question';
 import { Report } from './Report';
+import { Verdict } from './Verdict';
 import { useVisibleSeconds } from './useVisibleSeconds';
 
 /** Practice, review and the level check: one question at a time, checked as soon as it is answered. */
@@ -71,7 +72,7 @@ export function PracticeRunner({ session }: { session: SessionView }): ReactNode
   const leave = async (): Promise<void> => { setBusy(true); await finishAction(session.id); router.refresh(); };
   const width = item.stimulus === undefined ? 'max-w-3xl' : 'max-w-3xl split:max-w-6xl';
   return (
-    <div className="pb-32 short:pb-20 [--beside-bottom:6rem] [--beside-top:1rem] short:[--beside-bottom:4.5rem]">
+    <div data-subject={SKILLS[item.skill].subject} className="pb-32 short:pb-20 [--beside-bottom:6rem] [--beside-top:1rem] short:[--beside-bottom:4.5rem]">
       <div className={`edge mx-auto ${width}`}>
         <header className="space-y-1.5 pb-5 pt-2 short:pb-3 short:pt-1">
           <div className="flex items-center justify-between gap-3 text-sm text-soft">
@@ -79,14 +80,14 @@ export function PracticeRunner({ session }: { session: SessionView }): ReactNode
             <h1 ref={heading} tabIndex={-1} className="truncate !text-base !outline-none">{check ? 'วัดระดับ' : SKILLS[item.skill].nameTh}</h1>
             <span className="shrink-0 tabular-nums">ข้อ {at + 1} จาก {session.total}</span>
           </div>
-          <div className="h-1.5 rounded-full bg-rule" role="progressbar" aria-label="ทำไปแล้ว" aria-valuenow={at} aria-valuemin={0} aria-valuemax={session.total}><div className="h-full rounded-full bg-print" style={{ width: `${String((100 * at) / session.total)}%` }} /></div>
+          <div className="h-2.5 rounded-full bg-rule" role="progressbar" aria-label="ทำไปแล้ว" aria-valuenow={at} aria-valuemin={0} aria-valuemax={session.total}><div className="h-full rounded-full bg-pop transition-[width] duration-500" style={{ width: `${String((100 * at) / session.total)}%` }} /></div>
           {check && at === 0 && <p className="pt-1 text-soft">ข้อต่อไปจะยากขึ้นหรือง่ายลงตามคำตอบของคุณ ข้อไหนไม่รู้ให้ติ๊กว่าเดา แผนเรียนจะแม่นขึ้น</p>}
         </header>
         <div key={item.position} className="fade-in">
           <Question item={item} choice={feedback === null ? choice : item.choice} feedback={feedback} onChoose={feedback === null && !busy ? setChoice : undefined} name={`q${String(item.position)}`} peek>
             {feedback !== null && (
               <div ref={result} className="scroll-mt-14 space-y-4">
-                <p role="status" className={`text-lg font-semibold ${feedback.correct ? 'text-print' : 'text-wrong'}`}>{feedback.correct ? (item.guessed ? 'ถูก แต่ยังนับว่าเดา ดูวิธีคิดให้แน่ใจ' : 'ถูกต้อง') : 'ยังไม่ถูก ดูวิธีคิดด้านล่าง'}</p>
+                <div role="status"><Verdict right={feedback.correct}>{feedback.correct ? (item.guessed ? 'ถูก แต่ยังนับว่าเดา ดูวิธีคิดให้แน่ใจ' : 'ถูกต้อง') : 'ยังไม่ถูก ดูวิธีคิดด้านล่าง'}</Verdict></div>
                 <Solution f={feedback} />
                 <Report sessionId={session.id} position={item.position} />
               </div>
@@ -99,7 +100,7 @@ export function PracticeRunner({ session }: { session: SessionView }): ReactNode
         <div className={`edge mx-auto flex items-center justify-between gap-3 py-3 short:py-1.5 ${width}`}>
           {feedback === null
             ? <label className="flex min-h-11 shrink-0 items-center gap-2.5 pr-2"><input type="checkbox" checked={guessed} onChange={(e) => { setGuessed(e.target.checked); }} className="size-5 accent-print" />ข้อนี้เดา</label>
-            : <strong aria-hidden="true" className={feedback.correct ? 'text-print' : 'text-wrong'}>{feedback.correct ? 'ถูกต้อง' : 'ยังไม่ถูก'}</strong>}
+            : <strong aria-hidden="true" className={feedback.correct ? 'text-good' : 'text-wrong'}>{feedback.correct ? 'ถูกต้อง' : 'ยังไม่ถูก'}</strong>}
           <div className="flex grow justify-end gap-2">
             {!check && session.kind !== 'unit' && feedback === null && at > 0 && <button type="button" className="btn btn-plain !px-3.5" disabled={busy} onClick={() => void leave()}>พอแค่นี้</button>}
             {feedback === null

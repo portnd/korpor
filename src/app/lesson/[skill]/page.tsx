@@ -14,6 +14,7 @@ import { Examples } from '@/ui/Examples';
 import { LessonTable } from '@/ui/LessonTable';
 import { Marked } from '@/ui/Question';
 import { Shell } from '@/ui/Shell';
+import { SkillTile } from '@/ui/SkillTile';
 import { StartButton } from '@/ui/StartButton';
 import { topicProgress, UnitList } from '@/ui/UnitList';
 
@@ -34,19 +35,18 @@ export default async function Page({ params }: Props): Promise<ReactNode> {
   const byUnits = COMPLETE_TOPICS.includes(skill), ready = !byUnits || isTaught(skill, await loadTaught(db(), user.id));
   const practise = <form action={readLessonAction}><input type="hidden" name="skill" value={skill} /><input type="hidden" name="kind" value="practice" /><input type="hidden" name="count" value="10" /><button className="btn btn-main w-full sm:w-auto">{byUnits ? 'ฝึก 10 ข้อจากบทที่เรียนแล้ว' : 'ฝึก 10 ข้อ'}</button></form>;
   return (
-    <Shell active="/learn">
+    <Shell active="/learn" subject={SKILLS[skill].subject}>
       <article className="mx-auto max-w-3xl">
-        <p className="text-soft">{SUBJECTS[SKILLS[skill].subject].nameTh}</p>
-        <h1>{lesson?.title ?? SKILLS[skill].nameTh}</h1>
+        <div className="flex items-center gap-4 sm:gap-5"><SkillTile skill={skill} big /><div><p className="text-print">{SUBJECTS[SKILLS[skill].subject].nameTh}</p><h1 className="!leading-snug">{lesson?.title ?? SKILLS[skill].nameTh}</h1></div></div>
         {lesson === undefined ? <p className="my-5">บทเรียนเรื่องนี้ยังไม่พร้อม ฝึกทำข้อสอบได้ก่อน</p> : (
           <>
-            <p className="mt-2 text-lg">{lesson.goal}</p>
+            <p className="mt-4 text-lg">{lesson.goal}</p>
             <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">{read && ready && practise}<span className="text-sm text-soft">อ่านราว {lesson.minutes} นาที ในห้องสอบควรใช้ไม่เกิน {SKILLS[skill].paceSeconds} วินาทีต่อข้อ</span></div>
             {units.length > 0 && <section className="mt-8"><h2>เรียนทีละวิธี</h2><p className="mb-3 mt-1 text-soft">ลองทำ ดูวิธี แล้วทำเองจนผ่าน เหมาะกับคนที่เพิ่งเริ่ม{done.passed > 0 && <> ตอนนี้คุณ{done.text}</>}{!done.complete && <> เรื่องนี้ยังเขียนไม่ครบ จะมีบทเพิ่ม</>}</p><UnitList units={units} progress={progress} /><p className="mt-8 text-soft">ด้านล่างคือสรุปทั้งหัวข้อ ไว้อ่านทบทวน</p></section>}
             <nav aria-label="ในหัวข้อนี้" className="mt-8"><h2 className="mb-1 !text-lg">ในหัวข้อนี้</h2><ol className="sm:columns-2 sm:gap-x-8">{lesson.sections.map((x, i) => <li key={x.heading} className="break-inside-avoid"><a href={`#s${String(i + 1)}`} className="link flex min-h-11 items-center py-1.5">{x.heading}</a></li>)}</ol></nav>
             {lesson.sections.map((x, i) => (
-              <section key={x.heading} id={`s${String(i + 1)}`} className="mt-8">
-                <h2 className="mb-2">{x.heading}</h2>
+              <section key={x.heading} id={`s${String(i + 1)}`} className="mt-10 scroll-mt-20">
+                <h2 className="mb-3 !leading-relaxed"><span className="marked">{x.heading}</span></h2>
                 <div className="space-y-3">
                   {x.paragraphs?.map((p, i) => <p key={i} className="read"><Marked text={p} /></p>)}
                   {x.list !== undefined && <ul className="list-disc space-y-2 pl-5 marker:text-print">{x.list.map((l, i) => <li key={i} className="read"><Marked text={l} /></li>)}</ul>}

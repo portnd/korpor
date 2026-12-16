@@ -11,6 +11,7 @@ import { MockRunner } from '@/ui/MockRunner';
 import { PracticeRunner } from '@/ui/PracticeRunner';
 import { ReadinessPanel } from '@/ui/ReadinessPanel';
 import { ReviewList } from '@/ui/ReviewList';
+import { Hero } from '@/ui/Scene';
 import { Shell } from '@/ui/Shell';
 import { StartButton } from '@/ui/StartButton';
 import { Strip } from '@/ui/Strip';
@@ -27,14 +28,16 @@ async function Result({ view, userId }: { view: SessionView; userId: string }): 
   const weak = r.skills.filter((s) => s.lost > 0).slice(0, 3);
   return (
     <Shell active="/home">
-      <p className="text-soft">{view.title}</p>
+      <Hero done={view.total === 0 ? 0 : Math.round((7 * right) / view.total)} party={(mock && r.passed) || (!mock && home === null && right === view.total)}>
+      <p>{view.title}</p>
       <h1>{mock ? (r.passed ? 'ผ่านครบสามวิชาในชุดนี้' : <>ชุดนี้ยังไม่ผ่าน <span className="inline-block">{failed.length === SUBJECT_IDS.length ? 'ทั้งสามวิชา' : `ติดที่วิชา${failed.map((s) => SUBJECTS[s].shortTh).join('และวิชา')}`}</span></>) : view.kind === 'diagnostic' ? 'รู้จุดเริ่มต้นแล้ว' : `ถูก ${String(right)} จาก ${String(view.total)} ข้อ`}</h1>
+      </Hero>
       <div className="mt-6 space-y-8">
         {mock && (
           <section className="sheet space-y-5 p-5 sm:p-7" aria-label="คะแนนรายวิชา">
             {SUBJECT_IDS.map((s) => { const x = r.subjects[s]; return (
-              <div key={s}>
-                <div className="mb-1.5 flex flex-wrap justify-between gap-x-4"><h2 className="!text-lg">{SUBJECTS[s].nameTh}</h2><strong className={x.passed ? 'text-print' : 'text-wrong'}>{x.passed ? 'ผ่าน' : `ขาดอีก ${String(x.need - x.correct)} ข้อ`}</strong></div>
+              <div key={s} data-subject={s}>
+                <div className="mb-1.5 flex flex-wrap justify-between gap-x-4"><h2 className="!text-lg">{SUBJECTS[s].nameTh}</h2><strong className={x.passed ? 'text-good' : 'text-wrong'}>{x.passed ? 'ผ่าน' : `ขาดอีก ${String(x.need - x.correct)} ข้อ`}</strong></div>
                 <Strip total={x.total} filled={x.correct} need={x.need} label={`ถูก ${String(x.correct)} จาก ${String(x.total)} ต้องได้ ${String(x.need)}`} />
                 <p className="mt-1.5 text-sm tabular-nums">ได้ <strong>{x.correct}</strong> จาก {x.total} ({Math.round(x.percent)}%) เกณฑ์ {x.needPercent}% คือ {x.need} ข้อ</p>
               </div>
@@ -44,7 +47,7 @@ async function Result({ view, userId }: { view: SessionView; userId: string }): 
         )}
         {home !== null && <><ReadinessPanel r={home.readiness} /><div><Link href="/home" className="btn btn-main">ดูแผนวันนี้</Link><p className="mt-2 text-sm text-soft">25 ข้อยังบอกได้คร่าว ๆ ยิ่งฝึก ตัวเลขยิ่งแม่น</p></div></>}
         {!mock && home === null && (
-          <div className="flex flex-wrap gap-3"><Link href="/home" className="btn btn-main">กลับไปแผนวันนี้</Link>{view.practised !== null ? <StartButton kind="unit-practice" plain unit={view.practised}>ฝึกบทนี้อีกชุด</StartButton> : view.kind === 'practice' && <StartButton kind="practice" plain taughtOnly count={10} skills={[...new Set(view.items.map((i) => i.skill))]}>ฝึกเรื่องนี้อีก 10 ข้อ</StartButton>}</div>
+          <div className="flex flex-wrap gap-3"><Link href="/home" className="btn btn-main">กลับไปแผนวันนี้</Link>{view.practised !== null ? <StartButton kind="unit-practice" plain unit={view.practised}>ฝึกบทนี้อีกชุด</StartButton> : view.again.length > 0 && <StartButton kind="practice" plain taughtOnly count={10} skills={view.again}>ฝึกเรื่องนี้อีก 10 ข้อ</StartButton>}</div>
         )}
         {mock && weak.length > 0 && (
           <section className="sheet p-5 sm:p-7">

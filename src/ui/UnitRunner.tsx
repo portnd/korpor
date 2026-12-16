@@ -4,9 +4,11 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { reachUnitAction } from '@/app/actions';
 import type { Unit, UnitStep } from '@/content/schema';
 import { GATE_PASS, GATE_SIZE, ROUND_SIZE, type UnitStage } from '@/engine/units';
+import { SKILLS } from '@/engine/taxonomy';
 import { Examples } from './Examples';
 import { LessonTable } from './LessonTable';
 import { Marked, Material } from './Question';
+import { Scene } from './Scene';
 import { StartButton } from './StartButton';
 import { blankAnswer, isReady, isRight, type TaskAnswer } from './unit-task';
 import { Steps, UnitTask } from './UnitTask';
@@ -49,8 +51,8 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
   const knows = step?.kind === 'try' && checked && task !== null && isRight(task, current) && !guessed;
   const content = step === undefined ? null : (
     <div className="space-y-5">
-      <p className="text-sm font-semibold text-print">{at === 'again' ? 'ยังไม่ผ่าน ไม่เป็นไร ดูวิธีทำอีกแบบก่อน' : LABEL[step.kind]}</p>
-      {'heading' in step && <h2>{step.heading}</h2>}
+      <p className="chip">{at === 'again' ? 'ยังไม่ผ่าน ไม่เป็นไร ดูวิธีทำอีกแบบก่อน' : LABEL[step.kind]}</p>
+      {'heading' in step && <h2 className="!text-2xl !leading-relaxed"><span className="marked">{step.heading}</span></h2>}
       {step.kind === 'rule' && (
         <>
           {step.paragraphs?.map((p) => <p key={p} className="read">{p}</p>)}
@@ -61,7 +63,7 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
         </>
       )}
       {(step.kind === 'example' || step.kind === 'finish') && <p className="read font-[600]"><Marked text={step.question} /></p>}
-      {step.kind === 'example' && <><Steps list={step.steps} shown={shown} />{shown >= step.steps.length && <p className="read fade-in rounded-lg bg-tint p-4"><strong>คำตอบ </strong>{step.answer}</p>}</>}
+      {step.kind === 'example' && <><Steps list={step.steps} shown={shown} />{shown >= step.steps.length && <p className="read fade-in rounded-2xl bg-good-tint p-4"><strong className="text-good">คำตอบ </strong>{step.answer}</p>}</>}
       {step.kind === 'finish' && <Steps list={step.given} shown={step.given.length} />}
       {task !== null && <div className="scroll-mb-28"><UnitTask key={String(at)} task={task} skill={unit.skill} answer={current} checked={checked} onAnswer={setAnswer} name={`u${String(at)}`} seed={typeof at === 'number' ? at : last} /></div>}
       <div ref={result} className="scroll-mb-28" />
@@ -79,7 +81,7 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
   })();
 
   return (
-    <main className="pb-32 short:pb-20 [--beside-bottom:6rem] [--beside-top:1rem] short:[--beside-bottom:4.5rem]">
+    <main data-subject={SKILLS[unit.skill].subject} className="pb-32 short:pb-20 [--beside-bottom:6rem] [--beside-top:1rem] short:[--beside-bottom:4.5rem]">
       <div className={`edge mx-auto ${width}`}>
         <header className="space-y-1.5 pb-5 pt-2 short:pb-3 short:pt-1">
           <div className="flex items-center justify-between gap-3 text-sm text-soft">
@@ -88,11 +90,11 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
             <span className="shrink-0 tabular-nums">{typeof at === 'number' && at < last ? `${String(at + 1)} จาก ${String(last)}` : ''}</span>
           </div>
           {at === 0 && <p className="text-sm font-semibold text-print">{topic}</p>}
-          <div className="h-1.5 rounded-full bg-rule" role="progressbar" aria-label="เรียนไปแล้ว" aria-valuenow={typeof at === 'number' ? at : last} aria-valuemin={0} aria-valuemax={last}><div className="h-full rounded-full bg-print" style={{ width: `${String((100 * (typeof at === 'number' ? at : last)) / last)}%` }} /></div>
+          <div className="h-2.5 rounded-full bg-rule" role="progressbar" aria-label="เรียนไปแล้ว" aria-valuenow={typeof at === 'number' ? at : last} aria-valuemin={0} aria-valuemax={last}><div className="h-full rounded-full bg-pop transition-[width] duration-500" style={{ width: `${String((100 * (typeof at === 'number' ? at : last)) / last)}%` }} /></div>
         </header>
         {step === undefined
           ? (
-            <section className="sheet fade-in p-5 sm:p-7">
+            <section className="sheet fade-in overflow-hidden"><div className="overflow-hidden bg-sky pt-3"><Scene className="block h-36 w-full sm:h-52" done={stage > 0 ? 7 : 5} /></div><div className="p-5 sm:p-7">
               <h2 className="!text-2xl">{stage === 3 ? 'บทนี้แม่นแล้ว' : stage > 0 ? 'ผ่านบทนี้แล้ว' : 'ทดสอบท้ายบท'}</h2>
               <p className="mt-2">{stage > 0 ? waiting ?? 'ถึงเวลาเช็กว่ายังทำได้อยู่ไหม' : `ข้อใหม่ ${String(GATE_SIZE)} ข้อ ถูก ${String(GATE_PASS)} ข้อขึ้นไปคือผ่าน ข้อที่ติ๊กว่าเดาไม่นับว่าถูก`}</p>
               {stage === 0 && waiting !== null && <p className="mt-2 text-soft">{waiting}</p>}
@@ -102,7 +104,7 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
                 <button type="button" className="btn btn-plain" onClick={() => { move(0); }}>เรียนบทนี้ตั้งแต่ต้น</button>
               </div>
               <p className="mt-4 text-sm text-soft">{left === 0 ? 'คุณทำข้อฝึกของบทนี้ครบทุกข้อแล้ว รอบต่อไปจะเริ่มวนจากข้อที่ทำไว้นานที่สุด' : `ฝึกได้ทุกเมื่อ แม้ผ่านบทนี้แล้ว แต่ละรอบเป็นข้อที่ยังไม่เคยเจอ${left === null ? '' : ` ตอนนี้เหลืออีก ${String(left)} ข้อ`}`}</p>
-            </section>
+            </div></section>
           )
           : passage === undefined ? <div key={String(at)} className="fade-in">{content}</div>
             : <div key={String(at)} className="fade-in space-y-5 split:grid split:grid-cols-2 split:items-start split:gap-8 split:space-y-0"><Material s={passage} peek />{content}</div>}

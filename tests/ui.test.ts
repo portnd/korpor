@@ -77,11 +77,11 @@ describe('forecast chart', () => {
     const topic = currentForecast().english[0];
     if (topic === undefined) throw new Error('no topic');
     const html = renderToStaticMarkup(createElement(ForecastKey, { topic, name: 'บทสนทนา' }));
-    for (const part of ['แถบเขียว', 'เส้นเหลือง', countText(topic.mean), rangeText(topic.low, topic.high)]) expect(html).toContain(part);
+    for (const part of ['แถบสีทึบ', 'เส้นสีทอง', countText(topic.mean), rangeText(topic.low, topic.high)]) expect(html).toContain(part);
   });
-  it('marks only the product’s own bar green', () => {
+  it('colours only the product’s own bar', () => {
     const html = renderToStaticMarkup(createElement(MissBars, { rows: [{ name: 'a', note: 'n', miss: 0.5, own: true }, { name: 'b', note: 'n', miss: 2.5 }] }));
-    expect(html.match(/bg-print/g)).toHaveLength(1);
+    expect(html.match(/bg-pop/g)).toHaveLength(1);
     expect(html).toContain('พลาด 2.5 ข้อ');
   });
 });

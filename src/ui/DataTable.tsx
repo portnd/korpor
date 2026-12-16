@@ -15,12 +15,12 @@ export const needsDataTable = (t: Table): boolean => isWide(t) || t.sub !== unde
 export function DataTable({ table: t }: { table: Table }): ReactNode {
   const wide = isWide(t), subs = new Set(t.sub);
   const mainOf = (i: number): string => { let at = i; while (at > 0 && subs.has(at)) at -= 1; return t.rows[at]?.[0] ?? ''; };
-  const side = `sticky left-0 z-[1] ${subs.size > 0 ? 'min-w-28' : 'min-w-20'} max-w-32 bg-paper py-1.5 pr-2 text-left sm:max-w-none ${wide ? 'border-r border-rule' : ''}`;
+  const side = `sticky left-0 z-[1] ${subs.size > 0 ? 'min-w-28' : 'min-w-20'} max-w-32 bg-sheet py-1.5 pr-2 text-left sm:max-w-none ${wide ? 'border-r border-rule' : ''}`;
   return (
     <>
       <p aria-hidden="true" className="pb-2 text-sm text-soft">{t.caption} หน่วย: {t.unit}</p>
       {wide && <p aria-hidden="true" className="pb-2 text-sm text-soft sm:hidden">ถ้าเห็นไม่ครบทุกช่อง ให้เลื่อนตารางไปทางซ้าย</p>}
-      <div className="relative overflow-x-auto focus-visible:outline-3 focus-visible:outline-pencil" role="region" aria-label="ตาราง เลื่อนไปทางขวาได้" tabIndex={0}>
+      <div className="relative overflow-x-auto focus-visible:outline-3 focus-visible:outline-print" role="region" aria-label="ตาราง เลื่อนไปทางขวาได้" tabIndex={0}>
         <table className="w-full border-separate border-spacing-0 tabular-nums">
           <caption className="sr-only">{t.caption} หน่วย: {t.unit}</caption>
           <thead><tr>{t.head.map((h, i) => <th key={i} scope="col" className={`border-b-2 border-rule font-semibold ${i === 0 ? `${side} align-bottom` : `${letters(h) > 10 ? 'min-w-24' : 'min-w-16'} px-1.5 py-1.5 text-right align-bottom sm:px-2`}`}>{h}</th>)}</tr></thead>

@@ -111,6 +111,19 @@ export function planDay(p: PlanInput): PlanStep[] {
   return steps;
 }
 
+const isOldPractice = (s: PlanStep): boolean => s.kind === 'practice' && (s.why === 'raises-pass' || s.why === 'find-level');
+/** A plan saved before practice was limited to what was taught: its open steps can ask for things the learner has not learned. */
+export const isOldPlan = (steps: readonly PlanStep[], done: readonly boolean[]): boolean => steps.some((s, i) => done[i] !== true && isOldPractice(s));
+/**
+ * Today's saved plan, kept to what can still be done. A review with nothing due left goes, because it could never be finished and would hold up the rest.
+ * With `fresh`, a plan made under today's rules, everything still open is replaced by it and only finished steps stay.
+ */
+export function keepPlan(steps: readonly PlanStep[], done: readonly boolean[], due: number, fresh?: { steps: readonly PlanStep[]; since: string }): PlanStep[] {
+  if (fresh === undefined) return steps.filter((s, i) => done[i] === true || s.kind !== 'review' || due > 0);
+  const kept = steps.filter((_, i) => done[i] === true), has = (s: PlanStep): boolean => kept.some((k) => k.kind === s.kind && (s.kind === 'review' || (s.kind === 'unit' && k.kind === 'unit' && k.unit === s.unit)));
+  return [...kept, ...fresh.steps.filter((s) => !has(s)).map((s) => (s.kind === 'practice' ? { ...s, since: fresh.since } : s))];
+}
+
 /**
  * What comes next when a learner has finished today's plan and wants to go on: anything still due today, the next lesson, and a short practice of it.
  * Reviews due on later days stay there, because the gap is what makes them work. Topics in `resting` hold a unit missed twice today, so nothing is built on them yet.
