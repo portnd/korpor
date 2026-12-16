@@ -10,10 +10,17 @@ export async function loadUnitProgress(db: Db | Tx, userId: string): Promise<Map
   return new Map(rows.map((r) => [r.unit, toProgress(r)]));
 }
 
-/** Remembers the furthest screen, so a second look at the start loses nothing. */
+/** Remembers the screen the learner is on. Once started, a unit never reads as untouched again. */
 export async function saveUnitStep(db: Db, userId: string, unit: string, step: number, now: Date): Promise<void> {
   await db.insertInto('unit_progress').values({ user_id: userId, unit, step, tries: 0, stage: 0, due_at: null, updated_at: now })
-    .onConflict((c) => c.columns(['user_id', 'unit']).doUpdateSet((e) => ({ step: e.fn<number>('greatest', ['unit_progress.step', e.val(step)]), updated_at: now }))).execute();
+    .onConflict((c) => c.columns(['user_id', 'unit']).doUpdateSet((e) => ({ step: e.fn<number>('greatest', [e.val(step), e.fn<number>('least', ['unit_progress.step', e.val(1)])]), updated_at: now }))).execute();
+}
+
+/** The unit a learner was last in the middle of. */
+export async function lastStartedUnit(db: Db, userId: string): Promise<string | null> {
+  const row = await db.selectFrom('unit_progress').where('user_id', '=', userId).where('stage', '=', 0).where('due_at', 'is', null)
+    .where((e) => e.or([e('step', '>', 0), e('tries', '>', 0)])).orderBy('updated_at', 'desc').select('unit').executeTakeFirst();
+  return row?.unit ?? null;
 }
 
 export async function recordGate(tx: Tx, userId: string, unit: string, gate: GateResult, now: Date, endOfDay: Date, exam: Date | null): Promise<void> {

@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import { COMPLETE_TOPICS } from '@/content/complete';
 import { unitsOf, type LoadedUnit } from '@/content/library';
 import { SKILLS, skillsOf, type SkillId, type SubjectId } from '@/engine/taxonomy';
-import { NEW_UNIT, unitStatus, type UnitProgress, type UnitStatus } from '@/engine/units';
+import { NEW_UNIT, unitOpen, unitStatus, type UnitProgress, type UnitStatus } from '@/engine/units';
 import { LinkPending } from './LinkPending';
 import { SkillTile } from './SkillTile';
 
@@ -16,6 +16,20 @@ export function topicProgress(skill: SkillId, progress: Progress): { passed: num
   const units = unitsOf(skill);
   const passed = units.filter((u) => ['passed', 'kept'].includes(statusOf(u, progress))).length, total = units.length, complete = COMPLETE_TOPICS.includes(skill);
   return { passed, total, complete, text: passed === 0 ? `${String(total)} บท` : complete ? `ผ่าน ${String(passed)} จาก ${String(total)} บท` : `ผ่าน ${String(passed)} บท` };
+}
+
+/** The unit to take next in a topic: the first not passed that is not resting until another day. */
+export const unitToTake = (skill: SkillId, progress: Progress, endOfDay: Date): LoadedUnit['unit'] | null =>
+  unitsOf(skill).find((u) => { const p = progress.get(u.unit.id) ?? NEW_UNIT; return p.stage === 0 && unitOpen(p, endOfDay); })?.unit ?? null;
+
+/** One clear way into the lessons, above the long list. */
+export function TakeNext({ id, title, started, from }: { id: string; title: string; started: boolean; from?: string }): ReactNode {
+  return (
+    <Link href={`/unit/${id}${from === undefined ? '' : `?from=${from}`}`} className="sheet flex flex-wrap items-center justify-between gap-x-5 gap-y-3 p-4 hover:border-pop active:bg-tint sm:px-5">
+      <span className="min-w-0 flex-1 basis-56"><span className="block text-sm font-semibold text-print">{started ? 'เรียนค้างไว้' : 'บทต่อไปของคุณ'}</span><span className="font-semibold">{title}</span></span>
+      <span className="btn btn-main w-full sm:w-auto">{started ? 'เรียนต่อ' : 'เริ่มเรียน'}</span><LinkPending />
+    </Link>
+  );
 }
 
 /** The units of one topic in teaching order, with where the learner stands in each. */

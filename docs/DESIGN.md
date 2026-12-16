@@ -10,3 +10,14 @@ The founder's order, 16 December 2026: "ปรับรูปแบบ theme ใ
 - **Light by default**, for everyone. Settings offer light, dark, or the device's own. The choice is a cookie on that device.
 - **Drawings** are inline SVG in `src/ui/Scene.tsx`, so no outside file is loaded. They are decoration and hidden from screen readers. They keep off screens where the learner reads or answers.
 - **Movement** is small, and none of it runs for people who ask their device for less motion.
+
+## Moving around
+
+The founder's order, 16 December 2026: "ออกแบบ flow การใช้งานให้เป็นมิตรกับผู้ใช้ด้วย ไม่ใช่จะให้กดออกไปหน้าแรกสุดตลอด"
+
+- **Back is one step back.** It sits at the left end of the bottom bar on every lesson and question screen. From the first screen it leads out.
+- **Out leads to where the learner came from**: today's plan, the list of lessons, a topic or a unit. The address carries it as `?from=`, and only our own pages are accepted.
+- **Every set ends with one next step**, and the button says what it opens. Someone on today's plan gets the plan's next step. Someone exploring a topic gets the next unit of it. The rules are in `src/ui/ways.ts`.
+- **Nothing is lost by leaving.** A unit opens on the page it was left on. A half-done unit or test is offered again on the home page, the lesson list and its topic.
+- **A unit has a contents list** behind its page number, so any screen is two taps away.
+- A sent answer can be looked at again but not changed, because the key has been shown.

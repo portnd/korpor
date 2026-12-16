@@ -16,7 +16,7 @@ const DAY = 86_400_000;
 /** 0 not passed yet, 1 passed once, 2 still known after the first return, 3 kept. */
 export type UnitStage = 0 | 1 | 2 | 3;
 export interface UnitProgress {
-  /** Last lesson screen reached, so a learner can stop and come back. */
+  /** The lesson screen the learner was last on, so they can stop and come back to it. */
   step: number;
   /** Gates failed since the last pass. */
   tries: number;
@@ -32,6 +32,10 @@ export const unitStatus = (p: UnitProgress): UnitStatus =>
 /** Whether the unit has something for the learner today: a first pass, or a return that has come due. */
 export const unitOpen = (p: UnitProgress, endOfDay: Date): boolean =>
   p.stage === 0 ? p.dueAt === null || p.dueAt <= endOfDay : p.stage < 3 && p.dueAt !== null && p.dueAt <= endOfDay;
+
+/** Where a unit opens: on the page the learner left, like a book. A passed unit opens on its status, a failed test on another worked example. */
+export const opensAt = (p: UnitProgress, last: number): number | 'again' =>
+  p.stage > 0 ? last : p.step >= last || (p.tries > 0 && p.step === 0) ? (p.tries > 0 ? 'again' : last) : p.step;
 
 export interface GateResult { right: number; total: number }
 /** A guess that lands is not knowledge, so callers count it as wrong. */

@@ -2,27 +2,38 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { ReactNode } from 'react';
+import { unitPlace } from '@/content/library';
 import { SKILLS, SUBJECT_IDS, SUBJECTS } from '@/engine/taxonomy';
+import { NEW_UNIT, unitOpen } from '@/engine/units';
 import { requireUser } from '@/server/current-user';
 import { db } from '@/server/db';
-import { getHome, getSession, StudyError, unitProgress, type SessionView } from '@/server/study';
+import { endOfDay, getHome, getSession, StudyError, unitProgress, type SessionView } from '@/server/study';
 import { minutesText } from '@/ui/format';
+import { NextUp } from '@/ui/NextUp';
 import { MockRunner } from '@/ui/MockRunner';
 import { PracticeRunner } from '@/ui/PracticeRunner';
 import { ReadinessPanel } from '@/ui/ReadinessPanel';
 import { ReviewList } from '@/ui/ReviewList';
 import { Hero } from '@/ui/Scene';
 import { Shell } from '@/ui/Shell';
-import { StartButton } from '@/ui/StartButton';
 import { Strip } from '@/ui/Strip';
 import { UnitResult } from '@/ui/UnitResult';
+import { backLabel, safeFrom } from '@/ui/ways';
 
 export const metadata: Metadata = { title: 'ชุดข้อสอบ' };
 
-async function Result({ view, userId }: { view: SessionView; userId: string }): Promise<ReactNode> {
+async function Result({ view, userId, from }: { view: SessionView; userId: string; from: string | null }): Promise<ReactNode> {
   const r = view.result;
   if (r === null) return null;
-  const mock = view.kind === 'mock', home = view.kind === 'diagnostic' ? await getHome(db(), userId, new Date()) : null;
+  const mock = view.kind === 'mock', now = new Date(), today = await getHome(db(), userId, now), home = view.kind === 'diagnostic' ? today : null;
+  const drilled = view.practised, progress = drilled === null ? undefined : (await unitProgress(db(), userId)).get(drilled);
+  const inPlan = from === null || from === '/home';
+  const next = today === null || home !== null ? null : (
+    <NextUp home={today} from={from} skills={view.again} ended={{
+      planned: inPlan, again: !mock && view.again.length > 0,
+      unit: drilled === null ? null : { id: drilled, set: 'drill', passed: (progress?.stage ?? 0) > 0, rest: !unitOpen({ ...(progress ?? NEW_UNIT), stage: 0 }, endOfDay(now)) && (progress?.stage ?? 0) === 0, next: unitPlace(drilled)?.next?.id ?? null },
+    }} />
+  );
   const right = SUBJECT_IDS.reduce((n, s) => n + r.subjects[s].correct, 0);
   const failed = SUBJECT_IDS.filter((s) => r.subjects[s].total > 0 && !r.subjects[s].passed);
   const weak = r.skills.filter((s) => s.lost > 0).slice(0, 3);
@@ -32,7 +43,8 @@ async function Result({ view, userId }: { view: SessionView; userId: string }): 
       <p>{view.title}</p>
       <h1>{mock ? (r.passed ? 'ผ่านครบสามวิชาในชุดนี้' : <>ชุดนี้ยังไม่ผ่าน <span className="inline-block">{failed.length === SUBJECT_IDS.length ? 'ทั้งสามวิชา' : `ติดที่วิชา${failed.map((s) => SUBJECTS[s].shortTh).join('และวิชา')}`}</span></>) : view.kind === 'diagnostic' ? 'รู้จุดเริ่มต้นแล้ว' : `ถูก ${String(right)} จาก ${String(view.total)} ข้อ`}</h1>
       </Hero>
-      <div className="mt-6 space-y-8">
+      {!mock && next}
+      <div className="mt-8 space-y-8">
         {mock && (
           <section className="sheet space-y-5 p-5 sm:p-7" aria-label="คะแนนรายวิชา">
             {SUBJECT_IDS.map((s) => { const x = r.subjects[s]; return (
@@ -46,9 +58,6 @@ async function Result({ view, userId }: { view: SessionView; userId: string }): 
           </section>
         )}
         {home !== null && <><ReadinessPanel r={home.readiness} /><div><Link href="/home" className="btn btn-main">ดูแผนวันนี้</Link><p className="mt-2 text-sm text-soft">25 ข้อยังบอกได้คร่าว ๆ ยิ่งฝึก ตัวเลขยิ่งแม่น</p></div></>}
-        {!mock && home === null && (
-          <div className="flex flex-wrap gap-3"><Link href="/home" className="btn btn-main">กลับไปแผนวันนี้</Link>{view.practised !== null ? <StartButton kind="unit-practice" plain unit={view.practised}>ฝึกบทนี้อีกชุด</StartButton> : view.again.length > 0 && <StartButton kind="practice" plain taughtOnly count={10} skills={view.again}>ฝึกเรื่องนี้อีก 10 ข้อ</StartButton>}</div>
-        )}
         {mock && weak.length > 0 && (
           <section className="sheet p-5 sm:p-7">
             <h2>แก้ตรงไหนก่อน</h2>
@@ -56,6 +65,7 @@ async function Result({ view, userId }: { view: SessionView; userId: string }): 
             <ul className="divide-y divide-rule">{weak.map((s) => <li key={s.skill}><Link className="link flex min-h-12 items-center font-semibold" href={`/lesson/${s.skill}`}>เรียนเรื่อง{SKILLS[s.skill].nameTh}</Link></li>)}</ul>
           </section>
         )}
+        {mock && next}
         {view.kind !== 'review' && r.skills.length > 1 && (
           <section>
             <h2 className="mb-3">แยกตามหัวข้อ</h2>
@@ -69,11 +79,15 @@ async function Result({ view, userId }: { view: SessionView; userId: string }): 
   );
 }
 
-export default async function Page({ params }: { params: Promise<{ id: string }> }): Promise<ReactNode> {
-  const { id } = await params, user = await requireUser();
+export default async function Page({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ from?: string | string[] }> }): Promise<ReactNode> {
+  const { id } = await params, user = await requireUser(), from = safeFrom((await searchParams).from);
   let view: SessionView;
   try { view = await getSession(db(), user.id, id, new Date()); } catch (e) { if (e instanceof StudyError) notFound(); throw e; }
-  if (view.finished && view.unit !== null) return <UnitResult view={view} unitId={view.unit} progress={await unitProgress(db(), user.id)} now={new Date()} />;
-  if (view.finished) return <Result view={view} userId={user.id} />;
-  return view.kind === 'mock' ? <MockRunner session={view} /> : <PracticeRunner session={view} />;
+  if (view.finished && view.unit !== null) {
+    const now = new Date(), [progress, home] = await Promise.all([unitProgress(db(), user.id), getHome(db(), user.id, now)]);
+    return <UnitResult view={view} unitId={view.unit} progress={progress} now={now} home={home} from={from} />;
+  }
+  if (view.finished) return <Result view={view} userId={user.id} from={from} />;
+  const out = from ?? (view.unit === null ? '/home' : `/unit/${view.unit}`);
+  return view.kind === 'mock' ? <MockRunner session={view} /> : <PracticeRunner session={view} exit={{ href: out, label: backLabel(out) }} />;
 }

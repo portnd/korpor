@@ -22,7 +22,7 @@ import { isSkillId, SKILL_IDS, SKILLS, SUBJECT_IDS, type SkillId } from '../engi
 import { drawGenerated, drawRound, GATE_SIZE, NEW_UNIT, pickFresh, ROUND_SIZE, unitOpen, type UnitProgress } from '../engine/units.ts';
 import { shuffleChoices, variantOf } from '../content/variants.ts';
 import type { Database, Db, SessionKind, StoredCard } from './db.ts';
-import { loadUnitProgress, recordGate, saveUnitStep } from './unit-progress.ts';
+import { lastStartedUnit, loadUnitProgress, recordGate, saveUnitStep } from './unit-progress.ts';
 
 type Tx = Transaction<Database>;
 export const TARGET_YEAR = 2570;
@@ -220,6 +220,15 @@ export async function reachUnitStep(db: Db, userId: string, unitId: string, step
   await saveUnitStep(db, userId, unit.id, Math.min(step, unit.steps.length), now);
 }
 export const unitProgress = (db: Db, userId: string): Promise<Map<string, UnitProgress>> => loadUnitProgress(db, userId);
+
+/** The unit to go back to, if one is half done and still in the library. */
+export async function unitToResume(db: Db, userId: string): Promise<string | null> {
+  const id = await lastStartedUnit(db, userId);
+  return id !== null && unitById(id) !== null ? id : null;
+}
+/** Whether a unit's test is waiting half done. */
+export const gateWaiting = async (db: Db, userId: string, unitId: string): Promise<boolean> =>
+  (await db.selectFrom('study_sessions').where('user_id', '=', userId).where('unit', '=', unitId).where('finished_at', 'is', null).select('id').executeTakeFirst()) !== undefined;
 
 /** The end of today in Bangkok: everything due today can be cleared in one go. */
 export const endOfDay = (now: Date): Date => new Date(Date.parse(`${bangkokDate(now)}T23:59:59+07:00`));

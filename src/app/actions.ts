@@ -5,6 +5,7 @@ import { deleteAccount, signIn, signOut, signUp } from '@/server/auth';
 import { clientAddress, requireUser, setSessionCookie, takeSessionCookie } from '@/server/current-user';
 import { db } from '@/server/db';
 import * as study from '@/server/study';
+import { safeFrom, withFrom } from '@/ui/ways';
 
 export interface FormState { error: string | null; done?: boolean }
 const text = (form: FormData, key: string): string => { const v = form.get(key); return typeof v === 'string' ? v : ''; };
@@ -53,11 +54,11 @@ export async function saveProfileAction(_: FormState, form: FormData): Promise<F
   redirect('/home');
 }
 
-async function open(work: (userId: string) => Promise<string>): Promise<FormState> {
+async function open(work: (userId: string) => Promise<string>, from: string | null): Promise<FormState> {
   const user = await requireUser();
   const r = await attempt(() => work(user.id));
   if (!r.ok) return { error: r.error };
-  redirect(`/session/${r.value}`);
+  redirect(withFrom(`/session/${r.value}`, from));
 }
 export async function startAction(_: FormState, form: FormData): Promise<FormState> {
   const kind = form.get('kind'), count = Number(form.get('count') ?? 10);
@@ -68,7 +69,7 @@ export async function startAction(_: FormState, form: FormData): Promise<FormSta
     if (kind === 'unit') return study.startGate(db(), id, text(form, 'unit'), new Date());
     if (kind === 'unit-practice') return study.startUnitPractice(db(), id, text(form, 'unit'), new Date());
     return study.startPractice(db(), id, { skills: form.getAll('skill'), count, pattern: text(form, 'pattern') || undefined, taughtOnly: text(form, 'taughtOnly') !== '' }, new Date());
-  });
+  }, safeFrom(form.get('from')));
   // These two start only from today's plan. When one is no longer possible the page is out of date, so show the plan as it is now.
   if (kind === 'review' || kind === 'diagnostic') redirect('/home');
   return started;
@@ -96,6 +97,7 @@ export async function readLessonAction(form: FormData): Promise<void> {
   const user = await requireUser(), skill = text(form, 'skill');
   await study.markLessonRead(db(), user.id, skill, new Date());
   form.set('taughtOnly', '1');
+  form.set('from', `/lesson/${skill}`);
   const r = await startAction({ error: null }, form);
   if (r.error !== null) redirect('/learn');
 }
@@ -104,7 +106,7 @@ export async function continueAction(): Promise<FormState> {
   const user = await requireUser(), r = await attempt(() => study.continuePlan(db(), user.id, new Date()));
   if (!r.ok) return { error: r.error };
   revalidatePath('/home');
-  redirect(r.value.kind === 'unit' && r.value.why === 'learn' ? `/unit/${r.value.unit}` : r.value.kind === 'lesson' ? `/lesson/${r.value.skill}` : '/home');
+  redirect(r.value.kind === 'unit' && r.value.why === 'learn' ? `/unit/${r.value.unit}?from=/home` : r.value.kind === 'lesson' ? `/lesson/${r.value.skill}` : '/home');
 }
 /** Remembers how far a learner got in a unit. */
 export async function reachUnitAction(unitId: string, step: number): Promise<Result<null>> {

@@ -5,8 +5,11 @@ import { reachUnitAction } from '@/app/actions';
 import type { Unit, UnitStep } from '@/content/schema';
 import { GATE_PASS, GATE_SIZE, ROUND_SIZE, type UnitStage } from '@/engine/units';
 import { SKILLS } from '@/engine/taxonomy';
+import { BackButton } from './BackButton';
+import { Drawer } from './Drawer';
 import { Examples } from './Examples';
 import { LessonTable } from './LessonTable';
+import { LinkPending } from './LinkPending';
 import { Marked, Material } from './Question';
 import { Scene } from './Scene';
 import { StartButton } from './StartButton';
@@ -15,7 +18,13 @@ import { Steps, UnitTask } from './UnitTask';
 
 /** The unit without its gate: those questions and keys never reach the page. */
 export type OpenUnit = Pick<Unit, 'id' | 'skill' | 'title' | 'goal' | 'minutes' | 'steps' | 'again' | 'stimuli' | 'source'>;
-interface Props { unit: OpenUnit; /** Topic and place in it, such as "เงื่อนไขสัญลักษณ์ บทที่ 2 จาก 5". */ topic: string; at: number | 'again'; stage: UnitStage; waiting: string | null; /** Practice questions not met yet; null when they never run out. */ left: number | null }
+interface Props { unit: OpenUnit; /** Topic and place in it, such as "เงื่อนไขสัญลักษณ์ บทที่ 2 จาก 5". */ topic: string; at: number | 'again'; stage: UnitStage; waiting: string | null; /** Practice questions not met yet; null when they never run out. */ left: number | null;
+  /** Where "out" leads, by name. */
+  exit: { href: string; label: string };
+  /** The next unit of the topic, once this one is passed. */
+  next: { href: string; title: string } | null;
+  /** A test of this unit was left half done. */
+  testWaiting: boolean }
 
 const LABEL: Record<UnitStep['kind'], string> = { try: 'ข้อลอง ไม่คิดคะแนน', rule: 'หลักที่ต้องจำ', example: 'ดูวิธีทำ', finish: 'ทำต่อให้จบ', do: 'ทำเอง' };
 const NONE: TaskAnswer = { picks: [], typed: '' };
@@ -36,6 +45,9 @@ export function UnitOpening({ minutes, goal, onSkip }: { minutes: number; goal: 
   );
 }
 
+/** What a screen is called in the contents: its heading, or what the learner does there. */
+export const stepName = (s: UnitStep): string => ('heading' in s ? s.heading : LABEL[s.kind]);
+
 const MAIN = 'btn btn-main grow !px-3.5 sm:min-w-44 sm:grow-0';
 
 /** One right answer can be luck, so the main button always leads to the lesson. The test is the side door for those who know it. */
@@ -44,14 +56,14 @@ export function AfterTry({ knows, onLesson, onTest }: { knows: boolean; onLesson
 }
 
 /** One screen at a time: try, read one rule, follow a solution, finish one, do some alone, then the test. */
-export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Props): ReactNode {
+export function UnitRunner({ unit, topic, at: start, stage, waiting, left, exit, next: following, testWaiting }: Props): ReactNode {
   const last = unit.steps.length;
   const [at, setAt] = useState(start);
   const [answer, setAnswer] = useState<TaskAnswer | null>(null);
   const [checked, setChecked] = useState(false);
   const [guessed, setGuessed] = useState(false);
   const [shown, setShown] = useState(1);
-  const heading = useRef<HTMLHeadingElement>(null), result = useRef<HTMLDivElement>(null);
+  const contents = useRef<HTMLDialogElement>(null), heading = useRef<HTMLHeadingElement>(null), result = useRef<HTMLDivElement>(null);
   const step = at === 'again' ? { kind: 'example' as const, ...unit.again } : unit.steps[at];
   const task = step !== undefined && 'task' in step ? step.task : null;
   const current = task === null ? NONE : answer ?? blankAnswer(task);
@@ -94,7 +106,7 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
   );
 
   const next = (): void => { move(at === 'again' ? last : at + 1); };
-  const back = at === 'again' || at === 0 ? null : <button type="button" className="btn btn-plain !px-3.5" onClick={() => { move(at - 1); }}>ย้อนกลับ</button>;
+  const back = <BackButton onBack={at === 'again' || at === 0 ? null : () => { move(at - 1); }} to={exit.href} />;
   const action = ((): ReactNode => {
     if (task !== null && !checked) return <button type="button" className={MAIN} disabled={!isReady(task, current)} onClick={() => { setChecked(true); }}>ตรวจคำตอบ</button>;
     if (step?.kind === 'example' && shown < step.steps.length) return <button type="button" className={MAIN} onClick={() => { setShown(shown + 1); }}>ดูขั้นต่อไป</button>;
@@ -107,9 +119,9 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
       <div className={`edge mx-auto ${width}`}>
         <header className="space-y-1.5 pb-5 pt-2 short:pb-3 short:pt-1">
           <div className="flex items-center justify-between gap-3 text-sm text-soft">
-            <Link href={`/lesson/${unit.skill}`} className="-ml-2 inline-flex min-h-11 shrink-0 items-center px-2 font-semibold text-print" aria-label="ออกจากบทนี้ กลับมาเรียนต่อได้">ออก</Link>
+            <Link href={exit.href} className="-ml-2 inline-flex min-h-11 shrink-0 items-center px-2 font-semibold text-print" aria-label={`ออก ${exit.label} ระบบจำหน้าที่เรียนค้างไว้`}>ออก</Link>
             <h1 ref={heading} tabIndex={-1} className="truncate !text-base !outline-none">{unit.title}</h1>
-            <span className="shrink-0 tabular-nums">{typeof at === 'number' && at < last ? `${String(at + 1)} จาก ${String(last)}` : ''}</span>
+            <button type="button" className="-mr-2 inline-flex min-h-11 shrink-0 items-center gap-1.5 px-2 font-semibold tabular-nums text-print" aria-label="สารบัญบทนี้ เลือกไปหน้าไหนก็ได้" onClick={() => { contents.current?.showModal(); contents.current?.querySelector('[aria-current=true]')?.scrollIntoView({ block: 'center' }); }}>{typeof at === 'number' && at < last ? `${String(at + 1)} จาก ${String(last)}` : 'สารบัญ'}<svg aria-hidden="true" viewBox="0 0 12 12" className="size-3" fill="none" stroke="currentColor" strokeWidth="2"><path d="M2 4l4 4 4-4" /></svg></button>
           </div>
           {at === 0 && <p className="text-sm font-semibold text-print">{topic}</p>}
           <div className="h-2.5 rounded-full bg-rule" role="progressbar" aria-label="เรียนไปแล้ว" aria-valuenow={typeof at === 'number' ? at : last} aria-valuemin={0} aria-valuemax={last}><div className="h-full rounded-full bg-pop transition-[width] duration-500" style={{ width: `${String((100 * (typeof at === 'number' ? at : last)) / last)}%` }} /></div>
@@ -122,8 +134,9 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
               <p className="mt-2">{stage > 0 ? waiting ?? 'ถึงเวลาเช็กว่ายังทำได้อยู่ไหม' : `ข้อใหม่ ${String(GATE_SIZE)} ข้อ ถูก ${String(GATE_PASS)} ข้อขึ้นไปคือผ่าน ข้อที่ติ๊กว่าเดาไม่นับว่าถูก`}</p>
               {stage === 0 && waiting !== null && <p className="mt-2 text-soft">{waiting}</p>}
               <div className="mt-5 flex flex-wrap gap-3">
-                <StartButton kind="unit" unit={unit.id} plain={waiting !== null}>{stage > 0 ? `ทำข้อใหม่ ${String(GATE_SIZE)} ข้อ` : 'เริ่มทดสอบ'}</StartButton>
-                <StartButton kind="unit-practice" unit={unit.id} plain={waiting === null}>ฝึกบทนี้ {ROUND_SIZE} ข้อ</StartButton>
+                {following !== null && waiting !== null && <Link href={following.href} className="btn btn-main">เรียนบทถัดไป<LinkPending /></Link>}
+                <StartButton kind="unit" unit={unit.id} plain={waiting !== null}>{testWaiting ? 'ทำทดสอบที่ค้างไว้ต่อ' : stage > 0 ? `ทำข้อใหม่ ${String(GATE_SIZE)} ข้อ` : 'เริ่มทดสอบ'}</StartButton>
+                <StartButton kind="unit-practice" unit={unit.id} plain={waiting === null || following !== null}>ฝึกบทนี้ {ROUND_SIZE} ข้อ</StartButton>
                 <button type="button" className="btn btn-plain" onClick={() => { move(LESSON_STARTS); }}>เรียนบทนี้ตั้งแต่ต้น</button>
               </div>
               <p className="mt-4 text-sm text-soft">{left === 0 ? 'คุณทำข้อฝึกของบทนี้ครบทุกข้อแล้ว รอบต่อไปจะเริ่มวนจากข้อที่ทำไว้นานที่สุด' : `ฝึกได้ทุกเมื่อ แม้ผ่านบทนี้แล้ว แต่ละรอบเป็นข้อที่ยังไม่เคยเจอ${left === null ? '' : ` ตอนนี้เหลืออีก ${String(left)} ข้อ`}`}</p>
@@ -132,12 +145,17 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
           : passage === undefined ? <div key={String(at)} className="fade-in">{content}</div>
             : <div key={String(at)} className="fade-in space-y-5 split:grid split:grid-cols-2 split:items-start split:gap-8 split:space-y-0"><Material s={passage} peek />{content}</div>}
       </div>
-      {step !== undefined && (
-        <footer className="dock"><div className={`edge mx-auto flex items-center justify-between gap-2 py-3 short:py-1.5 ${width}`}>
-          {step.kind === 'try' && !checked ? <label className="flex min-h-11 shrink-0 items-center gap-2.5 pr-2"><input type="checkbox" checked={guessed} onChange={(e) => { setGuessed(e.target.checked); }} className="size-5 accent-print" />ข้อนี้เดา</label> : back}
-          <div className="flex grow justify-end gap-2">{action}</div>
-        </div></footer>
-      )}
+      <footer className="dock"><div className={`edge mx-auto flex flex-wrap items-center justify-between gap-x-3 gap-y-2 py-3 short:py-1.5 ${width}`}>
+        <div className="flex shrink-0 items-center gap-3">{back}{step?.kind === 'try' && !checked && <label className="flex min-h-11 shrink-0 items-center gap-2.5 pr-2"><input type="checkbox" checked={guessed} onChange={(e) => { setGuessed(e.target.checked); }} className="size-5 accent-print" />ข้อนี้เดา</label>}</div>
+        {step !== undefined && <div className="flex grow justify-end gap-2">{action}</div>}
+      </div></footer>
+      <Drawer ref={contents} title="สารบัญบทนี้">
+        <ol className="space-y-1">
+          {[...unit.steps.map(stepName), 'ทดสอบท้ายบท'].map((name, i) => (
+            <li key={i}><button type="button" aria-current={i === at} className={`flex min-h-12 w-full items-center gap-3 rounded-xl px-3 py-2 text-left hover:bg-tint ${i === at ? 'bg-tint font-semibold text-print' : ''}`} onClick={() => { contents.current?.close(); if (i !== at) move(i); }}><span className="w-6 shrink-0 text-right text-sm tabular-nums text-soft">{i < last ? i + 1 : ''}</span>{name}</button></li>
+          ))}
+        </ol>
+      </Drawer>
     </main>
   );
 }

@@ -11,7 +11,8 @@ import { countText, place, rangeText, TICKS } from '@/ui/forecast-chart';
 import { ForecastKey, ForecastRows, MissBars } from '@/ui/ForecastChart';
 import { LessonTable } from '@/ui/LessonTable';
 import { nextMatch } from '@/ui/next-match';
-import { AfterTry, LESSON_STARTS, UnitRunner } from '@/ui/UnitRunner';
+import { isAnswered, PracticeBar } from '@/ui/PracticeBar';
+import { AfterTry, LESSON_STARTS, stepName, UnitRunner } from '@/ui/UnitRunner';
 
 describe('nextMatch', () => {
   const blank = (x: number | null): boolean => x === null;
@@ -59,16 +60,53 @@ describe('examples in units', () => {
   });
 });
 
+describe('the bar under a question', () => {
+  const none = (): void => undefined;
+  const bar = (over: Partial<Parameters<typeof PracticeBar>[0]>): string => renderToStaticMarkup(createElement(PracticeBar, {
+    sent: null, guessed: false, onGuess: none, onBack: none, backTo: '/home', onStop: null, busy: false,
+    send: { label: 'ตรวจคำตอบ', ready: true, go: none }, next: { label: 'ข้อต่อไป', go: none }, ...over,
+  }));
+  it('offers the way back on every question, and out of the set from the first', () => {
+    expect(bar({})).toMatch(/<button[^>]*>ย้อนกลับ/);
+    expect(bar({ onBack: null })).toMatch(/<a [^>]*href="\/home"[^>]*>ย้อนกลับ/);
+  });
+  it('keeps the way back after the answer is checked', () => {
+    const sent = bar({ sent: { text: 'ยังไม่ถูก', right: false } });
+    expect(sent).toContain('ย้อนกลับ');
+    expect(sent).toContain('ข้อต่อไป');
+  });
+  it('offers no second try on a question already answered', () => {
+    const sent = bar({ sent: { text: 'ตอบไปแล้ว', right: null }, onStop: none });
+    for (const gone of ['ตรวจคำตอบ', 'ข้อนี้เดา', 'พอแค่นี้']) expect(sent).not.toContain(gone);
+  });
+  it('knows an answered question with or without feedback', () => {
+    expect(isAnswered({ choice: null, feedback: null })).toBe(false);
+    expect(isAnswered({ choice: 0, feedback: null })).toBe(true);
+    expect(isAnswered({ choice: 2, feedback: { correct: true, answer: 2, steps: [], trap: null, source: null, why: null, learn: null } })).toBe(true);
+  });
+});
+
 describe('opening a unit', () => {
   const units = library().units.map((u) => u.unit);
   const page = (at: number): string => {
     const unit = units[0];
     if (unit === undefined) throw new Error('no units');
-    return renderToStaticMarkup(createElement(UnitRunner, { unit, topic: 'หัวข้อ บทที่ 1 จาก 2', at, stage: 0, waiting: null, left: 30 }));
+    return renderToStaticMarkup(createElement(UnitRunner, { unit, topic: 'หัวข้อ บทที่ 1 จาก 2', at, stage: 0, waiting: null, left: 30, exit: { href: '/learn', label: 'กลับไปบทเรียนทั้งหมด' }, next: null, testWaiting: false }));
   };
   it('says that the lesson comes after the question, and offers to skip to it', () => {
     expect(page(0)).toContain('ลองทำก่อน 1 ข้อ แล้วเริ่มบทเรียน');
     expect(page(0)).toContain('ข้ามไปบทเรียนเลย');
+  });
+  it('has a way back on every screen, the opening question and the test page included', () => {
+    const unit = units[0];
+    expect(unit).toBeDefined();
+    expect(page(0)).toMatch(/<a [^>]*href="\/learn"[^>]*>ย้อนกลับ/);
+    for (let at = 1; at <= (unit?.steps.length ?? 0); at++) expect(page(at), String(at)).toMatch(/<button[^>]*>ย้อนกลับ/);
+  });
+  it('lists every screen by name in the contents', () => {
+    const steps = units[0]?.steps ?? [];
+    for (const s of steps) expect(page(0)).toContain(renderToStaticMarkup(createElement('i', null, stepName(s))).slice(3, -4));
+    expect(units.flatMap((u) => u.steps).filter((s) => stepName(s).trim() === '')).toEqual([]);
   });
   it('says so only on the first screen', () => { expect(page(LESSON_STARTS)).not.toContain('ข้ามไปบทเรียนเลย'); });
   it('keeps the lesson as the main way on, and offers the test only to those who knew the answer', () => {

@@ -7,11 +7,12 @@ import { masteryOf, type Mastery } from '@/engine/learner';
 import { SKILL_IDS, skillsOf, SKILLS, SUBJECT_IDS, SUBJECTS } from '@/engine/taxonomy';
 import { requireUser } from '@/server/current-user';
 import { db } from '@/server/db';
-import { currentForecast, getProfile, lessonsRead, loadLearner, unitProgress } from '@/server/study';
+import { currentForecast, getProfile, lessonsRead, loadLearner, unitProgress, unitToResume } from '@/server/study';
 import { LinkPending } from '@/ui/LinkPending';
+import { unitTitle } from '@/ui/plan';
 import { Hero } from '@/ui/Scene';
 import { Shell } from '@/ui/Shell';
-import { topicProgress, UnitTopics } from '@/ui/UnitList';
+import { TakeNext, topicProgress, UnitTopics } from '@/ui/UnitList';
 
 export const metadata: Metadata = { title: 'บทเรียน' };
 const MASTERY: Record<Mastery, [string, number]> = { new: ['ยังไม่เริ่ม', 0], building: ['กำลังฝึก', 1], close: ['ใกล้แม่น', 2], strong: ['แม่นแล้ว', 3] };
@@ -19,13 +20,14 @@ const MASTERY: Record<Mastery, [string, number]> = { new: ['ยังไม่�
 export default async function Page(): Promise<ReactNode> {
   const user = await requireUser(), [profile, learner, read, progress] = await Promise.all([getProfile(db(), user.id), loadLearner(db(), user.id), lessonsRead(db(), user.id), unitProgress(db(), user.id)]);
   if (profile === null) redirect('/setup');
-  const forecast = currentForecast(), passed = SKILL_IDS.reduce((n, k) => n + topicProgress(k, progress).passed, 0);
+  const left = await unitToResume(db(), user.id), forecast = currentForecast(), passed = SKILL_IDS.reduce((n, k) => n + topicProgress(k, progress).passed, 0);
   return (
     <Shell active="/learn">
       <Hero done={Math.round((7 * passed) / library().units.length)}>
         <h1>บทเรียน</h1>
         <p className="mt-2">{passed === 0 ? `มี ${String(library().units.length)} บท เลือกเรื่องที่อยากเรียนได้เลย` : <>คุณผ่านแล้ว <strong>{passed}</strong> จาก {library().units.length} บท</>}</p>
       </Hero>
+      {left !== null && <div className="mt-5"><TakeNext id={left} title={unitTitle(left)} started from="/learn" /></div>}
       <section className="mt-8" aria-labelledby="units">
         <h2 id="units" className="!text-2xl">เรียนทีละวิธี</h2>
         <p className="mb-6 mt-1 max-w-2xl text-soft">ลองทำ ดูวิธี แล้วทำเองจนผ่าน บทละราว 10 ถึง 15 นาที แตะชื่อเรื่องเพื่อดูบทข้างใน</p>

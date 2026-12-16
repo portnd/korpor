@@ -1,18 +1,17 @@
-import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { unitPlace } from '@/content/library';
 import { GATE_PASS, GATE_SIZE, gatePassed, NEW_UNIT, unitOpen, type UnitProgress } from '@/engine/units';
 import { SKILLS } from '@/engine/taxonomy';
-import { endOfDay, type SessionView } from '@/server/study';
+import { endOfDay, type HomeView, type SessionView } from '@/server/study';
 import { topicProgress } from './UnitList';
 import { thaiDate } from './format';
+import { NextUp } from './NextUp';
 import { ReviewList } from './ReviewList';
 import { Hero } from './Scene';
 import { Shell } from './Shell';
-import { StartButton } from './StartButton';
 
 /** What a finished unit test means, and the one thing to do next. */
-export function UnitResult({ view, unitId, progress: all, now }: { view: SessionView; unitId: string; progress: ReadonlyMap<string, UnitProgress>; now: Date }): ReactNode {
+export function UnitResult({ view, unitId, progress: all, now, home, from }: { view: SessionView; unitId: string; progress: ReadonlyMap<string, UnitProgress>; now: Date; home: HomeView | null; from: string | null }): ReactNode {
   const right = view.items.filter((i) => i.feedback?.correct === true && !i.guessed).length, guessed = view.items.filter((i) => i.feedback?.correct === true && i.guessed).length;
   const passed = gatePassed({ right, total: view.items.length }), place = unitPlace(unitId), known = place !== null, progress = all.get(unitId) ?? NEW_UNIT;
   const topic = place === null ? null : { name: SKILLS[place.skill].nameTh, ...topicProgress(place.skill, all) }, next = place?.next ?? null;
@@ -29,12 +28,11 @@ export function UnitResult({ view, unitId, progress: all, now }: { view: Session
       {passed && topic !== null && <p className="mt-1 max-w-2xl">{!topic.complete ? `บทของเรื่อง${topic.name}ยังมีไม่ครบ ผ่านบทนี้จึงยังไม่ใช่ทั้งเรื่อง` : topic.passed < topic.total ? `เรื่อง${topic.name} คุณ${topic.text} ยังมีเนื้อหาที่ต้องเรียนต่อ` : `เรื่อง${topic.name} คุณผ่านครบทั้ง ${String(topic.total)} บทแล้ว`}</p>}
       {guessed > 0 && <p className="mt-1">เดาแล้วถูก {guessed} ข้อ ยังไม่นับ</p>}
       </Hero>
-      <div className="mb-10 mt-5 flex flex-wrap gap-3">
-        {passed && next !== null && <Link href={`/unit/${next.id}`} className="btn btn-main">เรียนบทถัดไป</Link>}
-        {passed || rest || !known ? <Link href="/home" className={`btn ${passed && next !== null ? 'btn-plain' : 'btn-main'}`}>กลับไปแผนวันนี้</Link> : <Link href={`/unit/${unitId}`} className="btn btn-main">ดูวิธีทำอีกแบบ</Link>}
-        {known && <StartButton kind="unit-practice" plain unit={unitId}>ฝึกบทนี้เพิ่ม</StartButton>}
-        <Link href={`/lesson/${view.items[0]?.skill ?? 'series'}`} className="btn btn-plain">เรื่องอื่นในหัวข้อนี้</Link>
-      </div>
+      {home !== null && known && <NextUp home={home} from={from} ended={{
+        planned: from === '/home' || home.plan.some((p) => p.step.kind === 'unit' && p.step.unit === unitId), again: false,
+        unit: { id: unitId, set: 'test', passed, rest, next: next?.id ?? null },
+      }} />}
+      <div className="mt-10" />
       <ReviewList sessionId={view.id} items={view.items} />
     </Shell>
   );

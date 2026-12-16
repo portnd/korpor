@@ -412,11 +412,14 @@ describe('units', () => {
     const s = await study.startGate(db, id, 'symbolic-walk', NOW);
     expect((await refs(s)).every((r) => r.startsWith('gen:symbolic:1:'))).toBe(true);
   });
-  it('remembers the furthest screen and keeps it through a test', async () => {
+  it('remembers the screen the learner left and keeps it through a test', async () => {
     const id = await learner();
     await study.reachUnitStep(db, id, 'gov-plans', 6, NOW);
     await study.reachUnitStep(db, id, 'gov-plans', 2, NOW);
-    expect((await study.unitProgress(db, id)).get('gov-plans')?.step).toBe(6);
+    expect((await study.unitProgress(db, id)).get('gov-plans')?.step).toBe(2);
+    // Looking at the first screen again does not make a started unit read as new.
+    await study.reachUnitStep(db, id, 'gov-plans', 0, NOW);
+    expect((await study.unitProgress(db, id)).get('gov-plans')?.step).toBe(1);
     await study.reachUnitStep(db, id, 'gov-plans', 999, NOW);
     await run(id, 'gov-plans', 4, NOW);
     expect((await study.unitProgress(db, id)).get('gov-plans')).toMatchObject({ step: library().units.find((u) => u.unit.id === 'gov-plans')?.unit.steps.length, stage: 1 });
@@ -424,6 +427,19 @@ describe('units', () => {
     await expect(study.reachUnitStep(db, id, 'gov-plans', -1, NOW)).rejects.toThrow();
     await expect(study.startGate(db, id, 'nope', NOW)).rejects.toThrow('ไม่พบบทนี้');
     await expect(study.startGate(db, await learner(null, false), 'gov-plans', NOW)).rejects.toThrow('ตั้งเป้าหมาย');
+  });
+  it('knows the lesson and the test a learner left half done', async () => {
+    const id = await learner();
+    expect(await study.unitToResume(db, id)).toBeNull();
+    await study.reachUnitStep(db, id, 'gov-plans', 3, NOW);
+    await study.reachUnitStep(db, id, 'grammar-agreement', 2, at(1));
+    expect(await study.unitToResume(db, id)).toBe('grammar-agreement');
+    expect(await study.gateWaiting(db, id, 'gov-plans')).toBe(false);
+    const s = await study.startGate(db, id, 'gov-plans', at(2));
+    expect(await study.gateWaiting(db, id, 'gov-plans')).toBe(true);
+    expect(await study.startGate(db, id, 'gov-plans', at(3))).toBe(s);
+    await run(id, 'grammar-agreement', 5, at(4));
+    expect(await study.unitToResume(db, id)).toBe('gov-plans');
   });
   it('points a miss in practice to the unit, or to the lesson where there is none', async () => {
     const id = await learner();
