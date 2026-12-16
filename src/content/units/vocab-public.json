@@ -1153,7 +1153,273 @@
           "อยากได้เงินคืน ให้นำใบเสร็จที่ได้ตอนจ่ายเงินมาด้วย",
           "ช่องหลังถูก แต่ fare คือค่าโดยสาร ไม่เกี่ยวกับพัดลมพัง"
         ]
+      },
+      {
+        "id": "vocab-public-t01",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.office",
+        "stem": "How much is the boat ______ from this town to the island?",
+        "choices": [
+          "fine",
+          "receipt",
+          "shortage",
+          "fare"
+        ],
+        "answer": 3,
+        "steps": [
+          "How much ถามราคา และ from ... to ... บอกว่าเป็นการเดินทาง",
+          "ค่าเดินทางคือ fare ใช้กับรถ เรือ หรือรถไฟ"
+        ],
+        "trap": "fare กับ fine ขึ้นต้นเหมือนกัน จึงหยิบผิด",
+        "why": [
+          "fine คือค่าปรับ จ่ายเมื่อทำผิดกฎ นั่งเรือไม่ผิดกฎ",
+          "receipt คือใบเสร็จ เป็นกระดาษ ไม่ใช่ราคา",
+          "shortage คือการขาดแคลน ไม่ใช่เงินที่ต้องจ่าย",
+          "ค่าเรือเป็นค่าโดยสาร คือ fare"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-public-t02",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "\"You can renew your card at Counter 6.\" Who should go to Counter 6?",
+        "choices": [
+          "Nat, who wants to use his old card for two more years",
+          "Pam, who wants to get her money back for a bad fan",
+          "Oat, who wants to say that the staff were rude",
+          "Jan, who wants to see a doctor on Friday morning"
+        ],
+        "answer": 0,
+        "steps": [
+          "renew แปลว่าต่ออายุ ใช้กับบัตรหรือใบอนุญาต",
+          "คนที่อยากใช้บัตรต่อคือแนท"
+        ],
+        "trap": "renew กับ refund ขึ้นต้นเหมือนกัน จึงสลับ",
+        "why": [
+          "renew คือต่ออายุ บัตรเดิมใช้ต่อได้อีก",
+          "ได้เงินกลับมาคือ refund ไม่ใช่ renew",
+          "บอกเรื่องที่ไม่พอใจคือ complaint",
+          "ขอวันพบหมอคือ make an appointment"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "vocab-public-t03",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "Put these events in the order that makes sense.\n\n(1) Wit takes the prescription to the chemist.\n(2) Wit has two symptoms: a cough and a sore throat.\n(3) Wit sees the doctor at three o'clock.\n(4) Wit calls the clinic and makes an appointment.",
+        "choices": [
+          "(2), (4), (3), (1)",
+          "(4), (2), (3), (1)",
+          "(2), (4), (1), (3)",
+          "(2), (3), (4), (1)"
+        ],
+        "answer": 0,
+        "steps": [
+          "symptoms คืออาการ เป็นเหตุให้ไปหาหมอ",
+          "appointment คือการนัด ต้องทำก่อนพบหมอ",
+          "prescription คือใบสั่งยา หมอเขียนให้หลังตรวจ"
+        ],
+        "trap": "สลับ appointment กับ prescription",
+        "why": [
+          "มีอาการ นัดหมอ พบหมอ แล้วเอาใบสั่งยาไปร้านยา",
+          "โทรนัดเพราะมีอาการ อาการจึงต้องมาก่อน",
+          "ใบสั่งยาได้จากหมอ จึงต้องพบหมอก่อน",
+          "makes an appointment คือนัด ต้องนัดก่อนจึงพบหมอตอนสามโมง"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "vocab-public-t04",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "A sign at a building site says, \"Wear a hard hat to prevent your head.\" Which sentence corrects the mistake?",
+        "choices": [
+          "Wear a hard hat to prevent your hat.",
+          "Wear a hard hat to protect your head.",
+          "Wear a hard hat to protect accidents.",
+          "Wear a hard hat to recycle your head."
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูคำที่ตามหลัง your head เป็นสิ่งที่อยากให้ปลอดภัย",
+          "ใช้ protect ส่วน prevent ใช้กับเรื่องที่ไม่อยากให้เกิด เช่น accidents"
+        ],
+        "trap": "ไทยใช้ป้องกันทั้งคู่ จึงไม่เห็นว่าผิด",
+        "why": [
+          "ยังใช้ prevent กับของที่อยากเก็บไว้ จึงยังผิด",
+          "หัวคือสิ่งที่อยากให้ปลอดภัย ใช้ protect",
+          "ไม่มีใครอยากปกป้องอุบัติเหตุ accidents ต้องใช้ prevent",
+          "recycle คือนำกลับมาใช้ใหม่ ใช้กับขยะ ไม่ใช้กับหัว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "vocab-public-t05",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "Which of these is NOT a fee?",
+        "choices": [
+          "50 baht to go into a museum",
+          "300 baht a year to be in a sports club",
+          "15 baht for a bus ride to the market",
+          "100 baht for making a new library card"
+        ],
+        "answer": 2,
+        "steps": [
+          "fee คือค่าธรรมเนียม ค่าบริการ ค่าเข้า",
+          "ค่าเข้าพิพิธภัณฑ์ ค่าสมาชิก ค่าทำบัตร เป็น fee",
+          "ค่าเดินทางใช้ fare จึงไม่ใช่ fee"
+        ],
+        "trap": "คิดว่าเงินทุกอย่างที่จ่ายคือ fee",
+        "why": [
+          "ค่าเข้าพิพิธภัณฑ์คือ entrance fee",
+          "ค่าสมาชิกรายปีคือ yearly fee",
+          "ค่ารถเมล์คือ fare ไม่ใช่ fee โจทย์ถามหาข้อนี้",
+          "ค่าทำบัตรเป็นค่าบริการ คือ fee"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "vocab-public-t06",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Old paint and broken glass are dangerous kinds of ______, so please do not put them in the kitchen bin.",
+        "choices": [
+          "shortage",
+          "waste",
+          "permit",
+          "emergency"
+        ],
+        "answer": 1,
+        "steps": [
+          "ตัวอย่างคือ old paint (สีเก่า) และ broken glass (แก้วแตก)",
+          "bin แปลว่าถังขยะ ของที่จะทิ้งคือ waste"
+        ],
+        "trap": "เห็น dangerous แล้วนึกถึงเหตุฉุกเฉิน",
+        "why": [
+          "shortage คือมีไม่พอ สีเก่ากับแก้วแตกไม่ใช่การขาดแคลน",
+          "สีเก่ากับแก้วแตกเป็นของที่จะทิ้ง คือของเสีย ขยะ",
+          "permit คือใบอนุญาต เป็นกระดาษ ไม่ใช่ของที่ทิ้ง",
+          "emergency คือเหตุฉุกเฉิน เป็นเหตุการณ์ ไม่ใช่สิ่งของ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-public-t07",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "A clinic has this rule: \"You do not need an appointment in an emergency.\" Who can see the doctor at once because of this rule?",
+        "choices": [
+          "Ice, who wants her teeth cleaned next month",
+          "Bon, who needs a paper for his new school",
+          "Fah, who has had dry skin for two years",
+          "Som, who was hit by a car a minute ago"
+        ],
+        "answer": 3,
+        "steps": [
+          "กฎบอกว่าเหตุฉุกเฉิน (emergency) ไม่ต้องนัด (appointment)",
+          "เหตุฉุกเฉินคือเกิดกะทันหันและต้องช่วยทันที",
+          "ส้มเพิ่งถูกรถชน จึงเข้ากฎนี้"
+        ],
+        "trap": "คิดว่าใครไปคลินิกก็ได้พบหมอทันที",
+        "why": [
+          "ยังรอได้เป็นเดือน ไม่ใช่เหตุฉุกเฉิน ต้องนัด",
+          "ขอเอกสารไม่ใช่เหตุฉุกเฉิน ต้องนัด",
+          "เป็นมาสองปีแล้ว ไม่ได้เกิดกะทันหัน ต้องนัด",
+          "เพิ่งโดนรถชน ต้องช่วยทันที เป็นเหตุฉุกเฉิน จึงไม่ต้องนัด"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "vocab-public-t08",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "Read this, then look at the three statements.\n\n\"Air pollution is very bad today. There is a shortage of masks in the shops, but the district office is giving some out free of charge.\"\n\n(1) The air is dirty today.\n(2) It is easy to buy a mask in the shops.\n(3) You do not pay for a mask at the district office.\n\nWhich statements are true?",
+        "choices": [
+          "(1) and (3) only",
+          "(1) and (2) only",
+          "(2) and (3) only",
+          "(1), (2) and (3)"
+        ],
+        "answer": 0,
+        "steps": [
+          "air pollution คืออากาศสกปรก (1) จริง",
+          "shortage of masks คือหน้ากากขาดแคลน จึงไม่ได้หาซื้อง่าย (2) ไม่จริง",
+          "free of charge คือไม่เสียเงิน (3) จริง"
+        ],
+        "trap": "เห็น masks in the shops แล้วคิดว่ามีขาย ไม่ได้แปล shortage",
+        "why": [
+          "มลพิษทางอากาศคืออากาศสกปรก และ free of charge คือไม่เสียเงิน ส่วนในร้านขาดแคลน",
+          "(2) ไม่จริง shortage คือมีไม่พอ จึงหาซื้อยาก และ (3) ที่ตัดออกไปนั้นจริง",
+          "(2) ไม่จริง shortage คือมีไม่พอ จึงหาซื้อยาก และ (1) ที่ตัดออกไปนั้นจริง",
+          "(2) ไม่จริง ร้านมีหน้ากากไม่พอขาย"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "vocab-public-t09",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Because no seats were ______ on the last three buses, the bus company got a lot of angry ______.",
+        "choices": [
+          "available / permits",
+          "temporary / complaints",
+          "available / complaints",
+          "permanent / receipts"
+        ],
+        "answer": 2,
+        "steps": [
+          "Because บอกเหตุผล no seats were ... เดาว่า ไม่มีที่นั่งว่าง คือ available",
+          "ผลคือบริษัทได้รับบางอย่างที่ angry (โกรธ) จำนวนมาก คือ complaints (คำร้องเรียน)"
+        ],
+        "trap": "ไม่ได้ใช้ angry เป็นคำใบ้ในช่องหลัง",
+        "why": [
+          "ช่องแรกถูก แต่ใบอนุญาตโกรธไม่ได้ และไม่ใช่ผลของรถเต็ม",
+          "ช่องหลังถูก แต่ที่นั่งชั่วคราวไม่ใช่เหตุที่คนโกรธ ที่โกรธเพราะไม่มีที่นั่งว่าง",
+          "ไม่มีที่นั่งว่าง คนจึงโกรธและร้องเรียน",
+          "permanent คือถาวร ส่วน receipts คือใบเสร็จ ไม่เข้ากับคำว่า angry ทั้งคู่"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-public-t10",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.office",
+        "stem": "A concert has this rule: \"For a refund, bring your ticket and your receipt before 1 June.\"\n\nAnn brings her ticket and receipt on 20 May.\nBoy brings only his ticket on 25 May.\nDao brings her ticket and receipt on 3 June.\nKai brings his ticket and receipt on 31 May.\n\nHow many of them will get their money back?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": 1,
+        "steps": [
+          "กฎต้องมีทั้ง ticket และ receipt (ใบเสร็จ) และมาก่อน 1 June",
+          "แอน 20 May ครบ ไก่ 31 May ครบ",
+          "บอยมีแต่ตั๋ว ส่วนดาวมา 3 June จึงเลยเวลา ได้เงินคืนสองคน"
+        ],
+        "trap": "ตรวจแค่วันที่ หรือตรวจแค่เอกสาร ไม่ได้ตรวจทั้งสองอย่าง",
+        "why": [
+          "ไก่มาวันที่ 31 พฤษภาคม ซึ่งยังก่อน 1 มิถุนายน จึงได้ด้วย",
+          "แอนกับไก่มีครบทั้งตั๋วและใบเสร็จ และมาก่อน 1 มิถุนายน",
+          "บอยไม่มีใบเสร็จ (receipt) ส่วนดาวมาหลัง 1 มิถุนายน สองคนนี้ไม่ได้เงินคืนทั้งคู่",
+          "กฎมีสองเงื่อนไข ต้องมีใบเสร็จ และต้องมาก่อน 1 มิถุนายน บอยกับดาวขาดคนละข้อ"
+        ],
+        "form": "count"
       }
-    ]
+    ],
+    "stimuli": []
   }
 }

@@ -1,0 +1,1536 @@
+{
+  "id": "grammar-question",
+  "skill": "en-grammar",
+  "order": 1103,
+  "title": "ถามและปฏิเสธ: เมื่อไรใช้ is, do, did, will หรือ have",
+  "minutes": 15,
+  "goal": "เลือกตัวช่วยที่ถูกให้ประโยคคำถามและประโยคปฏิเสธได้ โดยดูกริยาหลังประธานและคำบอกเวลา",
+  "patterns": [
+    "en-grammar.question-form",
+    "en-grammar.question-tag"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "_____ your sister speak Japanese?",
+        "options": [
+          {
+            "text": "Is",
+            "why": "ไทยแปลว่า น้องสาวคุณพูดญี่ปุ่นได้ไหม ฟังแล้วอาจอยากใช้ Is แต่ is กับ speak เป็นกริยาสองตัว ใช้คู่กันแบบนี้ไม่ได้"
+          },
+          {
+            "text": "Does",
+            "why": "speak (พูด) เป็นกริยาธรรมดา จะถามต้องยืม do หรือ does มาไว้ข้างหน้า น้องสาวคนเดียวใช้ Does"
+          },
+          {
+            "text": "Do",
+            "why": "ยืม do ถูกแล้ว แต่ Do ใช้กับ I, you หรือประธานหลายคน ส่วน your sister มีคนเดียว"
+          },
+          {
+            "text": "Has",
+            "why": "Has ใช้คู่กับรูปอื่นของ speak คือ spoken ไม่ใช่ speak เฉย ๆ"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ประโยคที่มี is, can, will อยู่แล้ว: ย้ายคำนั้นไปหน้าประธาน",
+      "paragraphs": [
+        "ภาษาไทยเติมคำว่า ไหม ท้ายประโยคก็เป็นคำถาม แต่ภาษาอังกฤษต้องสลับที่ เอาคำอย่าง is หรือ will ขึ้นไปไว้หน้าประธาน",
+        "She is tired. (เธอเหนื่อย) ประธานคือ She ย้าย is ไปไว้ข้างหน้า ได้ Is she tired? (เธอเหนื่อยไหม)",
+        "คำที่ย้ายได้แบบนี้คือ be ทุกรูป (am, is, are, was, were) และกริยาช่วยอย่าง can กับ will ในบทนี้จะเรียกรวมกันว่าตัวช่วย"
+      ],
+      "table": {
+        "head": [
+          "ประโยคบอกเล่า",
+          "ประโยคคำถาม"
+        ],
+        "rows": [
+          [
+            "She is tired. เธอเหนื่อย",
+            "Is she tired? เธอเหนื่อยไหม"
+          ],
+          [
+            "They were late. พวกเขามาสาย",
+            "Were they late? พวกเขามาสายไหม"
+          ],
+          [
+            "He will come. เขาจะมา",
+            "Will he come? เขาจะมาไหม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The children are playing outside.\nเด็ก ๆ กำลังเล่นอยู่ข้างนอก\nทำเป็นคำถาม",
+          "notes": [
+            "ประธานคือ The children ตัวช่วยคือ are",
+            "ย้าย are ไปหน้าสุด ส่วน playing อยู่ที่เดิม"
+          ],
+          "answer": "Are the children playing outside? (เด็ก ๆ กำลังเล่นอยู่ข้างนอกไหม)"
+        },
+        {
+          "show": "Your father can drive a truck.\nพ่อคุณขับรถบรรทุกได้\nทำเป็นคำถาม",
+          "notes": [
+            "มีตัวช่วย can อยู่แล้ว",
+            "ย้าย can ไปหน้าประธาน กริยา drive ไม่เปลี่ยน"
+          ],
+          "answer": "Can your father drive a truck?"
+        },
+        {
+          "show": "Your father drives a truck.\nพ่อคุณขับรถบรรทุก\nทำเป็นคำถามด้วยวิธีเดียวกันได้ไหม",
+          "notes": [
+            "ประโยคนี้มีแค่ drives ซึ่งเป็นกริยาธรรมดา ไม่มีตัวช่วยให้ย้าย",
+            "จะเขียนว่า Drives your father a truck? ไม่ได้ กริยาธรรมดาย้ายไปหน้าประธานไม่ได้"
+          ],
+          "answer": "ไม่ได้ ต้องยืมตัวช่วย do, does หรือ did มาก่อน ซึ่งเป็นเรื่องของหน้าถัดไป"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ประโยคที่มีแต่กริยาธรรมดา: ยืม do, does, did",
+      "paragraphs": [
+        "They live here. (พวกเขาอยู่ที่นี่) ไม่มีตัวช่วยให้ย้าย จึงยืม do มาไว้หน้าประธาน ได้ Do they live here? (พวกเขาอยู่ที่นี่ไหม) คำว่า Do ตรงนี้ไม่ต้องแปลว่าทำ",
+        "ถ้าประธานคนเดียวหรือสิ่งเดียว do เปลี่ยนเป็น does (ยกเว้น I กับ you ยังใช้ do) และถ้าเรื่องผ่านไปแล้ว ใช้ did กับประธานทุกแบบ",
+        "พอยืมแล้ว กริยาตัวจริงต้องกลับเป็นรูปเฉย ๆ คือไม่เติม s และไม่เป็นรูปอดีต (เช่น came ต้องกลับเป็น come) เพราะ does กับ did บอกเรื่องนั้นแทนไปแล้ว"
+      ],
+      "table": {
+        "head": [
+          "ประโยคบอกเล่า",
+          "ประโยคคำถาม",
+          "กริยาตัวจริง"
+        ],
+        "rows": [
+          [
+            "They live here. พวกเขาอยู่ที่นี่",
+            "Do they live here?",
+            "live เหมือนเดิม"
+          ],
+          [
+            "He works here. เขาทำงานที่นี่",
+            "Does he work here?",
+            "works เป็น work"
+          ],
+          [
+            "She has a dog. เธอมีหมา",
+            "Does she have a dog?",
+            "has เป็น have"
+          ],
+          [
+            "She came by bus. เธอมารถเมล์",
+            "Did she come by bus?",
+            "came เป็น come"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Does your son _____ milk? (like / likes)\nลูกชายคุณชอบนมไหม",
+          "notes": [
+            "He likes milk. มี s ที่ likes",
+            "พอมี does ตัว s ไปอยู่ที่ does แล้ว กริยาจึงเหลือ like"
+          ],
+          "answer": "Does your son like milk?"
+        },
+        {
+          "show": "Did you _____ a doctor yesterday? (see / saw)\nเมื่อวานคุณไปหาหมอหรือเปล่า",
+          "notes": [
+            "saw เป็นรูปอดีตของ see",
+            "did บอกแล้วว่าเป็นอดีต หลังประธานจึงใช้ see เฉย ๆ"
+          ],
+          "answer": "Did you see a doctor yesterday?"
+        },
+        {
+          "show": "_____ your shoes new? (Do / Are)\nรองเท้าคุณใหม่ไหม",
+          "notes": [
+            "หลังประธาน your shoes เป็น new (ใหม่) ซึ่งเป็นคำคุณศัพท์ ไม่ใช่กริยา",
+            "ประโยคบอกเล่าคือ Your shoes are new. มี are ให้ย้ายอยู่แล้ว"
+          ],
+          "answer": "Are your shoes new? ไม่ต้องยืม do"
+        },
+        {
+          "show": "Does she _____ her homework at night? (do / does)\nเธอทำการบ้านตอนกลางคืนไหม",
+          "notes": [
+            "Does ตัวหน้าเป็นตัวช่วย ไม่ต้องแปล",
+            "ตัวหลังคือกริยาจริง แปลว่าทำ ต้องเป็นรูปเฉย ๆ"
+          ],
+          "answer": "Does she do her homework at night? มี do สองตัวได้ เพราะทำคนละหน้าที่"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "จะเลือกตัวช่วยตัวไหน ดูกริยาหลังประธาน แล้วดูคำบอกเวลา",
+      "paragraphs": [
+        "ขั้นแรก หาประธาน แล้วดูคำที่อยู่หลังประธานว่าเป็นรูปไหน ขั้นที่สอง ถ้ายังเหลือหลายตัว ให้ดูคำบอกเวลา",
+        "have กับ has เป็นตัวช่วยได้ด้วย ใช้ถามว่าทำแล้วหรือยัง กริยาที่ตามมาเป็นรูปพิเศษ เรียกว่า V3 เช่น eaten (จาก eat กิน) seen (จาก see เห็น) finished (จาก finish ทำเสร็จ) บทหลัง ๆ จะสอน V3 เต็ม ๆ ในบทนี้ให้จำว่า V3 คู่กับ have, has (V3 หลัง is ก็มี แต่แปลว่าถูกทำ บทหลังจะสอน)"
+      ],
+      "table": {
+        "head": [
+          "หลังประธานเป็น",
+          "ใช้ตัวช่วย",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "คำคุณศัพท์ สถานที่ คำนาม",
+            "am, is, are, was, were",
+            "Is he at home? เขาอยู่บ้านไหม"
+          ],
+          [
+            "V-ing",
+            "am, is, are, was, were",
+            "Is he sleeping? เขากำลังหลับไหม"
+          ],
+          [
+            "V3 เช่น eaten",
+            "have, has",
+            "Has he eaten? เขากินหรือยัง"
+          ],
+          [
+            "กริยาเฉย ๆ + เรื่องประจำ",
+            "do, does",
+            "Does he eat fish? เขากินปลาไหม"
+          ],
+          [
+            "กริยาเฉย ๆ + yesterday, last week",
+            "did",
+            "Did he call yesterday? เมื่อวานเขาโทรมาไหม"
+          ],
+          [
+            "กริยาเฉย ๆ + tomorrow, next week",
+            "will",
+            "Will he call tomorrow? พรุ่งนี้เขาจะโทรมาไหม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "_____ they waiting for us? (Do / Are)\nพวกเขากำลังรอเราอยู่ไหม",
+          "notes": [
+            "หลังประธาน they เป็น waiting ซึ่งเป็น V-ing",
+            "V-ing คู่กับ be"
+          ],
+          "answer": "Are they waiting for us?"
+        },
+        {
+          "show": "_____ it rain last night? (Did / Was)\nเมื่อคืนฝนตกไหม",
+          "notes": [
+            "หลังประธาน it เป็น rain กริยารูปเฉย ๆ จึงตัด Was",
+            "last night (เมื่อคืน) ผ่านไปแล้ว ใช้ Did"
+          ],
+          "answer": "Did it rain last night?"
+        },
+        {
+          "show": "_____ he help us tomorrow? (Did / Will)\nพรุ่งนี้เขาจะช่วยเราไหม",
+          "notes": [
+            "หลังประธาน he เป็น help รูปเฉย ๆ ใช้ได้ทั้ง Did และ Will",
+            "tomorrow (พรุ่งนี้) ยังมาไม่ถึง จึงใช้ Will"
+          ],
+          "answer": "Will he help us tomorrow?"
+        },
+        {
+          "show": "_____ you finished your lunch? (Did / Have)\nคุณกินข้าวเที่ยงเสร็จหรือยัง",
+          "notes": [
+            "หลังประธาน you เป็น finished ไม่ใช่ finish",
+            "ถ้าใช้ Did กริยาต้องเป็นรูปเฉย ๆ คือ Did you finish ตรงนี้เป็น finished จึงใช้ Have"
+          ],
+          "answer": "Have you finished your lunch?"
+        }
+      ],
+      "list": [
+        "V-ing คู่กับ be เสมอ แม้เป็นเรื่องที่ยังไม่ถึง เช่น Are you working tomorrow? (พรุ่งนี้คุณทำงานไหม)",
+        "ถ้าเป็นตารางเวลาที่กำหนดไว้แล้ว ใช้ do, does กับ tomorrow ก็ได้ เช่น Does the bus leave at six tomorrow? (พรุ่งนี้รถเมล์ออกหกโมงใช่ไหม) บทนี้ไม่ให้เลือกระหว่าง does กับ will ในข้อแบบนั้น"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "เติมคำไหนหน้าประโยคเหล่านี้",
+        "groups": [
+          "Is",
+          "Has",
+          "Did",
+          "Will"
+        ],
+        "items": [
+          {
+            "text": "_____ the baby sleeping now?",
+            "group": 0,
+            "why": "หลัง the baby เป็น sleeping ซึ่งเป็น V-ing คู่กับ Is แปลว่า ตอนนี้ทารกหลับอยู่ไหม"
+          },
+          {
+            "text": "_____ your son hungry?",
+            "group": 0,
+            "why": "หลัง your son เป็น hungry (หิว) คำคุณศัพท์ คู่กับ Is"
+          },
+          {
+            "text": "_____ she eaten breakfast yet?",
+            "group": 1,
+            "why": "eaten เป็น V3 ของ eat คู่กับ Has แปลว่า เธอกินข้าวเช้าหรือยัง"
+          },
+          {
+            "text": "_____ your brother seen this film?",
+            "group": 1,
+            "why": "seen เป็น V3 ของ see คู่กับ Has แปลว่า พี่ชายคุณดูหนังเรื่องนี้หรือยัง"
+          },
+          {
+            "text": "_____ the train arrive late yesterday?",
+            "group": 2,
+            "why": "arrive (มาถึง) เป็นรูปเฉย ๆ และ yesterday (เมื่อวาน) ผ่านไปแล้ว ใช้ Did"
+          },
+          {
+            "text": "_____ she pass the exam last year?",
+            "group": 2,
+            "why": "pass (สอบผ่าน) เป็นรูปเฉย ๆ และ last year (ปีที่แล้ว) ผ่านไปแล้ว ใช้ Did"
+          },
+          {
+            "text": "_____ the shop close early tomorrow?",
+            "group": 3,
+            "why": "close (ปิด) เป็นรูปเฉย ๆ และ tomorrow (พรุ่งนี้) ยังมาไม่ถึง ใช้ Will"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ประโยคปฏิเสธ: not อยู่หลังตัวช่วย ห้ามวาง not เดี่ยว ๆ",
+      "paragraphs": [
+        "not แปลว่าไม่ ไทยพูดว่า ฉันไม่กิน ได้เลย แต่อังกฤษ I not eat. ผิด ต้องมีตัวช่วยก่อน แล้วตามด้วย not เช่น I do not eat.",
+        "ตัวช่วยเลือกเหมือนตอนทำคำถาม ถ้ามี be, can, will หรือ have ที่ตามด้วย V3 อยู่แล้ว ก็เติม not ได้เลย ถ้ามีแต่กริยาธรรมดา ให้ยืม do, does, did",
+        "มักเขียนย่อ เช่น do not เป็น don't และ will not เป็น won't"
+      ],
+      "table": {
+        "head": [
+          "คำเต็ม",
+          "คำย่อ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "is not, are not",
+            "isn't, aren't",
+            "He isn't here. เขาไม่อยู่ที่นี่"
+          ],
+          [
+            "do not, does not",
+            "don't, doesn't",
+            "He doesn't smoke. เขาไม่สูบบุหรี่"
+          ],
+          [
+            "did not",
+            "didn't",
+            "He didn't call. เขาไม่ได้โทรมา"
+          ],
+          [
+            "will not",
+            "won't",
+            "He won't wait. เขาจะไม่รอ"
+          ],
+          [
+            "have not, has not",
+            "haven't, hasn't",
+            "He hasn't eaten. เขายังไม่ได้กิน"
+          ],
+          [
+            "cannot",
+            "can't",
+            "He can't swim. เขาว่ายน้ำไม่เป็น"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "I _____ snakes. (not like / don't like)\nฉันไม่ชอบงู",
+          "notes": [
+            "like (ชอบ) เป็นกริยาธรรมดา ต้องยืม do",
+            "do + not + like ได้ don't like"
+          ],
+          "answer": "I don't like snakes."
+        },
+        {
+          "show": "He didn't _____ the door. (lock / locked)\nเขาไม่ได้ล็อกประตู",
+          "notes": [
+            "didn't มาจาก did not บอกแล้วว่าเป็นอดีต",
+            "กริยาหลังจากนั้นเป็นรูปเฉย ๆ"
+          ],
+          "answer": "He didn't lock the door."
+        },
+        {
+          "show": "We _____ hungry. (don't / aren't)\nเราไม่หิว",
+          "notes": [
+            "hungry (หิว) เป็นคำคุณศัพท์ ไม่ใช่กริยา",
+            "ประโยคบอกเล่าคือ We are hungry. มี are แล้ว เติม not ต่อท้าย are"
+          ],
+          "answer": "We aren't hungry. ไม่ใช้ don't"
+        },
+        {
+          "show": "She never _____ meat. (eats / doesn't eat)\nเธอไม่เคยกินเนื้อสัตว์",
+          "notes": [
+            "never แปลว่าไม่เคย มีคำว่าไม่อยู่ในตัวแล้ว",
+            "ใส่ doesn't อีกจะปฏิเสธซ้ำสองครั้ง"
+          ],
+          "answer": "She never eats meat. มี never แล้วไม่ต้องมี not"
+        }
+      ],
+      "list": [
+        "have ที่แปลว่ามี เป็นกริยาธรรมดา ต้องยืม do เช่น I don't have a car. (ฉันไม่มีรถ)",
+        "am not ย่อเป็น I'm not เช่น I'm not hungry. (ฉันไม่หิว) ไม่มีคำว่า amn't"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำถามที่ขึ้นต้นด้วย Where, When, Why, What, How",
+      "paragraphs": [
+        "คำอย่าง Where, When, Why เรียกว่าคำขึ้นต้นคำถาม วางไว้หน้าสุด แล้วข้างหลังเรียงเหมือนคำถามธรรมดา คือ คำขึ้นต้นคำถาม + ตัวช่วย + ประธาน + กริยา มีกรณีเดียวที่ไม่ต้องสลับ หน้าถัดไปจะสอน",
+        "ไทยพูดว่า คุณอยู่ที่ไหน โดยไม่มีตัวช่วย คนไทยจึงมักเขียน Where you live? ซึ่งขาด do ต้องเป็น Where do you live?"
+      ],
+      "table": {
+        "head": [
+          "คำขึ้นต้นคำถาม",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "Where",
+            "ที่ไหน",
+            "Where do you live? คุณอยู่ที่ไหน"
+          ],
+          [
+            "When, What time",
+            "เมื่อไร กี่โมง",
+            "When did he leave? เขาออกไปเมื่อไร"
+          ],
+          [
+            "Why",
+            "ทำไม",
+            "Why is she crying? ทำไมเธอร้องไห้"
+          ],
+          [
+            "What",
+            "อะไร",
+            "What do you want? คุณอยากได้อะไร"
+          ],
+          [
+            "How",
+            "อย่างไร ด้วยวิธีไหน",
+            "How did you come? คุณมายังไง"
+          ],
+          [
+            "Who",
+            "ใคร",
+            "Who is that man? ผู้ชายคนนั้นคือใคร"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "What time _____? (the film starts / does the film start)\nหนังเริ่มกี่โมง",
+          "notes": [
+            "คำขึ้นต้นคำถามคือ What time (กี่โมง) ประธานคือ the film",
+            "start (เริ่ม) เป็นกริยาธรรมดา ต้องมี does หน้าประธาน และ start ไม่เติม s"
+          ],
+          "answer": "What time does the film start?"
+        },
+        {
+          "show": "Why _____? (you are angry / are you angry)\nทำไมคุณถึงโกรธ",
+          "notes": [
+            "angry (โกรธ) เป็นคำคุณศัพท์ ใช้ are",
+            "มี Why แล้วก็ยังต้องสลับ are ไปหน้า you"
+          ],
+          "answer": "Why are you angry?"
+        },
+        {
+          "show": "How many rooms _____? (do you have / you have)\nคุณมีห้องกี่ห้อง",
+          "notes": [
+            "How many แปลว่ากี่ ต้องอยู่ติดกับของที่นับ คือ rooms (ห้อง)",
+            "จากนั้นค่อยตามด้วย do + you + have"
+          ],
+          "answer": "How many rooms do you have?"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "Who called? ไม่ต้องมี did เพราะ Who เป็นคนทำเอง",
+      "paragraphs": [
+        "Somchai called you. (สมชายโทรหาคุณ) ถ้าไม่รู้ว่าคนโทรเป็นใคร เอา Who ไปแทนที่ Somchai ได้เลย เป็น Who called you? (ใครโทรหาคุณ) Who เป็นประธาน จึงไม่ต้องสลับและไม่ต้องยืม did",
+        "ถ้าไม่รู้ว่าคนที่ถูกโทรหาคือใคร ประธานยังเป็นคนอื่น ต้องใช้ did ตามปกติ เช่น Who did you call? (คุณโทรหาใคร) ประธานคือ you",
+        "ให้ถามตัวเองว่า ในประโยคมีประธานตัวอื่นอยู่แล้วหรือยัง ถ้ายังไม่มี Who คือประธาน ไม่ต้องใช้ did"
+      ],
+      "examples": [
+        {
+          "show": "Who _____ this window? (broke / did broke)\nใครทำหน้าต่างบานนี้แตก",
+          "notes": [
+            "ในประโยคมีแค่ Who กับ this window (หน้าต่าง) ไม่มีคนอื่น",
+            "Who คือคนทำ จึงใช้ broke (ทำแตก) ได้เลย"
+          ],
+          "answer": "Who broke this window?"
+        },
+        {
+          "show": "Who _____ at the party? (you met / did you meet)\nคุณเจอใครที่งานเลี้ยง",
+          "notes": [
+            "มี you เป็นคนเจออยู่แล้ว Who คือคนที่ถูกเจอ",
+            "ประธานคือ you ต้องมี did ข้างหน้า และใช้ meet เฉย ๆ"
+          ],
+          "answer": "Who did you meet at the party?"
+        },
+        {
+          "show": "What _____? (happened / did happened)\nเกิดอะไรขึ้น",
+          "notes": [
+            "What เป็นสิ่งที่เกิดขึ้นเอง จึงเป็นประธาน",
+            "happened (เกิดขึ้น) ใช้ได้เลย ไม่ต้องมี did"
+          ],
+          "answer": "What happened?"
+        },
+        {
+          "show": "How many people _____ last night? (came / did came)\nเมื่อคืนมีคนมากี่คน",
+          "notes": [
+            "คนที่มาคือ How many people ทั้งก้อนนี้เป็นประธาน",
+            "ไม่มีคนอื่นเป็นคนทำ จึงใช้ came (มา) ได้เลย"
+          ],
+          "answer": "How many people came last night? เทียบกับ How many people did you invite? (คุณเชิญกี่คน) ที่มี you เป็นประธาน"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ใช่ไหม ท้ายประโยค: ใช้ตัวช่วยตัวเดิม แล้วกลับข้าง",
+      "paragraphs": [
+        "She is a nurse, isn't she? แปลว่า เธอเป็นพยาบาลใช่ไหม ส่วน isn't she? ท้ายประโยคเรียกว่า question tag ใช้ตอนที่ค่อนข้างแน่ใจแล้ว แค่ถามให้มั่นใจ",
+        "วิธีทำมี 3 อย่าง (1) ใช้ตัวช่วยตัวเดียวกับประโยคหน้า (2) กลับข้าง ประโยคหน้าไม่มี not ท้ายต้องมี not ประโยคหน้ามี not ท้ายไม่มี not (3) ใช้ he, she, it, we, you, they แทนประธาน",
+        "ถ้าประโยคหน้ามีแต่กริยาธรรมดา ให้ยืม do, does, did เหมือนตอนทำคำถาม"
+      ],
+      "table": {
+        "head": [
+          "ประโยคหน้า",
+          "ท้ายประโยค"
+        ],
+        "rows": [
+          [
+            "It is cold, อากาศหนาว",
+            "isn't it?"
+          ],
+          [
+            "You can swim, คุณว่ายน้ำเป็น",
+            "can't you?"
+          ],
+          [
+            "We won't be late, เราจะไม่สาย",
+            "will we?"
+          ],
+          [
+            "Nid went home, นิดกลับบ้านไปแล้ว",
+            "didn't she?"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Your father works at night, _____? (doesn't he / isn't he)\nพ่อคุณทำงานกลางคืนใช่ไหม",
+          "notes": [
+            "works เป็นกริยาธรรมดา ไม่มี is จึงยืม does",
+            "ประโยคหน้าไม่มี not ท้ายจึงเป็น doesn't และ Your father แทนด้วย he"
+          ],
+          "answer": "doesn't he"
+        },
+        {
+          "show": "They didn't call you, _____? (did they / didn't they)\nพวกเขาไม่ได้โทรหาคุณใช่ไหม",
+          "notes": [
+            "ตัวช่วยคือ did และประโยคหน้ามี not อยู่แล้ว",
+            "ท้ายต้องกลับข้าง ตัด not ออก"
+          ],
+          "answer": "did they"
+        },
+        {
+          "show": "You have paid the bill, _____? (haven't you / didn't you)\nคุณจ่ายบิลแล้วใช่ไหม",
+          "notes": [
+            "ตัวช่วยคือ have อยู่หน้า paid ซึ่งเป็น V3 ของ pay (จ่าย)",
+            "ใช้ตัวเดิมแล้วกลับข้าง"
+          ],
+          "answer": "haven't you"
+        },
+        {
+          "show": "He never smiles, _____? (does he / doesn't he)\nเขาไม่เคยยิ้มเลยใช่ไหม",
+          "notes": [
+            "ไม่เห็น not ก็จริง แต่ never (ไม่เคย) มีความหมายว่าไม่อยู่แล้ว นับเป็นปฏิเสธ",
+            "ท้ายจึงไม่มี not และ smiles เป็นกริยาธรรมดา ใช้ does"
+          ],
+          "answer": "does he"
+        }
+      ],
+      "list": [
+        "ยกเว้น I am ท้ายประโยคใช้ aren't I? เช่น I am late, aren't I? (ฉันมาสายใช่ไหม) เพราะ am not ไม่มีคำย่อให้ใช้ตรงนี้"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำเต็ม ๆ หนึ่งข้อ",
+      "question": "_____ your neighbours painted their house yet?\n(1) Did\n(2) Are\n(3) Have\n(4) Do",
+      "steps": [
+        "หาประธานก่อน คือ your neighbours (เพื่อนบ้านของคุณ) มีหลายคน",
+        "ดูคำหลังประธาน เจอ painted ไม่ใช่ paint (ทาสี)",
+        "Did กับ Do ต้องตามด้วยกริยารูปเฉย ๆ คือ paint ตัดทิ้งทั้งคู่",
+        "Are ต้องตามด้วย V-ing คือ painting หรือคำคุณศัพท์ ตัดทิ้ง",
+        "เหลือ Have ซึ่งคู่กับ V3 painted และท้ายประโยคมี yet (หรือยัง) เข้ากันพอดี"
+      ],
+      "answer": "ข้อ 3 Have แปลว่า เพื่อนบ้านคุณทาสีบ้านหรือยัง"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "Where _____ your parents live when they were young?\n(do / did / are / have)",
+      "given": [
+        "ประธานคือ your parents (พ่อแม่คุณ) หลังประธานเป็น live กริยารูปเฉย ๆ",
+        "are ต้องคู่กับ living และ have ต้องคู่กับ V3 ตัดทิ้ง เหลือ do กับ did"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "did",
+            "why": "when they were young (ตอนพวกเขายังเด็ก) เป็นเรื่องผ่านไปแล้ว ใช้ did แปลว่า พ่อแม่คุณอยู่ที่ไหนตอนเด็ก ๆ"
+          },
+          {
+            "text": "do",
+            "why": "do ใช้กับเรื่องตอนนี้หรือเรื่องประจำ แต่ when they were young บอกว่าเป็นอดีต"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "You have never eaten durian, _____?",
+      "given": [
+        "ตัวช่วยในประโยคหน้าคือ have อยู่หน้า eaten ซึ่งเป็น V3 ของ eat (กิน)"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "haven't you",
+            "why": "ใช้ have ถูกแล้ว แต่ never (ไม่เคย) นับเป็นปฏิเสธ ท้ายจึงต้องไม่มี not"
+          },
+          {
+            "text": "do you",
+            "why": "ไม่มี not ถูกแล้ว แต่ประโยคหน้ามี have เป็นตัวช่วยอยู่แล้ว ไม่ต้องยืม do"
+          },
+          {
+            "text": "did you",
+            "why": "did ใช้คู่กับกริยารูปเฉย ๆ แต่ประโยคหน้าเป็น have eaten"
+          },
+          {
+            "text": "have you",
+            "why": "ใช้ตัวช่วยเดิมคือ have และ never เป็นปฏิเสธแล้ว ท้ายจึงไม่มี not แปลว่า คุณไม่เคยกินทุเรียนใช่ไหม"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Who _____ the gate last night? I could not get in.",
+        "options": [
+          {
+            "text": "did locked",
+            "why": "ใส่ did แล้วยังใช้รูปอดีต locked อีก เป็นอดีตซ้ำสองที่ และ Who เป็นคนทำเอง ไม่ต้องมี did"
+          },
+          {
+            "text": "locked",
+            "why": "Who คือคนล็อก ไม่มีประธานคนอื่น จึงใช้ locked (ล็อก) ได้เลย แปลว่า เมื่อคืนใครล็อกประตูรั้ว ฉันเข้าบ้านไม่ได้"
+          },
+          {
+            "text": "did he lock",
+            "why": "he กลายเป็นคนล็อก แล้ว Who จะไม่มีหน้าที่ในประโยค"
+          },
+          {
+            "text": "was lock",
+            "why": "was กับ lock วางติดกันไม่ได้"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "order",
+        "prompt": "เรียงเป็นคำถามที่แปลว่า เรือเที่ยวสุดท้ายออกกี่โมง",
+        "items": [
+          "What time",
+          "does",
+          "the last boat",
+          "leave"
+        ],
+        "why": "ขึ้นต้นด้วย What time (กี่โมง) ตามด้วยตัวช่วย does แล้วเป็นประธาน the last boat (เรือเที่ยวสุดท้าย) ปิดท้ายด้วยกริยารูปเฉย ๆ leave (ออก)"
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The manager _____ any emails yesterday because the internet was down.",
+        "options": [
+          {
+            "text": "not sent",
+            "why": "วาง not เดี่ยว ๆ ไม่ได้ ต้องมีตัวช่วย did อยู่ข้างหน้า"
+          },
+          {
+            "text": "didn't sent",
+            "why": "มี didn't ถูกแล้ว แต่หลัง didn't ต้องเป็นรูปเฉย ๆ คือ send ไม่ใช่ sent"
+          },
+          {
+            "text": "doesn't send",
+            "why": "รูปกริยาถูก แต่ doesn't ใช้กับเรื่องประจำ ประโยคนี้มี yesterday (เมื่อวาน)"
+          },
+          {
+            "text": "didn't send",
+            "why": "yesterday เป็นอดีต ใช้ didn't แล้วตามด้วย send (ส่ง) แปลว่า เมื่อวานผู้จัดการไม่ได้ส่งอีเมลเลย เพราะเน็ตล่ม"
+          }
+        ],
+        "answer": 3
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี เริ่มจากประโยคบอกเล่า แล้วค่อยแปลงเป็นคำถาม",
+    "question": "Why _____ the meeting yesterday?\n(1) did Somchai missed\n(2) Somchai missed\n(3) did Somchai miss\n(4) does Somchai miss",
+    "steps": [
+      "เขียนประโยคบอกเล่าก่อน Somchai missed the meeting yesterday. (เมื่อวานสมชายพลาดประชุม)",
+      "แยก missed ออกเป็นสองชิ้น คือ did กับ miss ได้ Somchai did miss the meeting.",
+      "ย้าย did ไปหน้าประธาน ได้ did Somchai miss the meeting",
+      "เอา Why (ทำไม) ไปไว้หน้าสุด ได้ Why did Somchai miss the meeting yesterday?",
+      "ข้อ 1 มีอดีตซ้ำสองที่ ข้อ 2 ไม่มีตัวช่วย ข้อ 4 ใช้ does ทั้งที่มี yesterday"
+    ],
+    "answer": "ข้อ 3 did Somchai miss แปลว่า ทำไมเมื่อวานสมชายถึงพลาดประชุม"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gqu-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.question-form",
+        "stem": "_____ your children like mangoes?",
+        "choices": [
+          "Do",
+          "Are",
+          "Does",
+          "Is"
+        ],
+        "answer": 0,
+        "steps": [
+          "ประธานคือ your children (ลูก ๆ ของคุณ) หลังประธานเป็น like เฉย ๆ",
+          "กริยาเฉย ๆ ใช้คู่กับ do หรือ does",
+          "children หลายคนใช้ Do แปลว่า ลูก ๆ ของคุณชอบมะม่วงไหม"
+        ],
+        "trap": "เห็น children ไม่มี s แล้วใช้ Does",
+        "why": [
+          "like (ชอบ) เป็นกริยารูปเฉย ๆ ต้องยืม do และ your children มีหลายคน ใช้ Do",
+          "Are ต้องตามด้วยคำคุณศัพท์ สถานที่ หรือ V-ing แต่หลังประธานเป็น like เฉย ๆ",
+          "Does ใช้กับประธานคนเดียว แต่ children แปลว่าเด็กหลายคน ถึงจะไม่มี s ก็นับเป็นหลายคน",
+          "is กับ like เป็นกริยาทั้งคู่ ใช้คู่กันไม่ได้ และ children มีหลายคนด้วย"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.question-form",
+        "stem": "_____ your mother at home now?",
+        "choices": [
+          "Does",
+          "Has",
+          "Is",
+          "Are"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลังประธาน your mother ไม่มีกริยา มีแต่สถานที่ at home",
+          "ประโยคบอกเล่าคือ Your mother is at home now.",
+          "ย้าย is ไปข้างหน้า แปลว่า ตอนนี้แม่คุณอยู่บ้านไหม"
+        ],
+        "trap": "คิดว่าคำถามทุกข้อต้องขึ้นต้นด้วย Do หรือ Does",
+        "why": [
+          "Does ต้องมีกริยารูปเฉย ๆ ตามหลังประธาน แต่ตรงนี้มีแค่ at home",
+          "Has ต้องตามด้วย V3 เช่น eaten แต่หลังประธานเป็นสถานที่",
+          "at home (ที่บ้าน) เป็นสถานที่ ใช้ be ประธานคนเดียวใช้ Is",
+          "เป็น be ถูกแล้ว แต่ Are ใช้กับหลายคน แม่มีคนเดียว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.question-form",
+        "stem": "My uncle _____ eat beef.",
+        "choices": [
+          "not",
+          "doesn't",
+          "isn't",
+          "don't"
+        ],
+        "answer": 1,
+        "steps": [
+          "eat เป็นกริยารูปเฉย ๆ จึงต้องใช้ do หรือ does",
+          "ลุงคนเดียวใช้ does + not ย่อเป็น doesn't",
+          "แปลว่า ลุงฉันไม่กินเนื้อวัว"
+        ],
+        "trap": "แปลคำว่า ไม่ เป็น not แล้ววางหน้ากริยาเลย",
+        "why": [
+          "ไทยพูดว่า ลุงไม่กิน ได้เลย แต่อังกฤษวาง not เดี่ยว ๆ ไม่ได้ ต้องมีตัวช่วย",
+          "eat (กิน) เป็นกริยาธรรมดา ต้องยืม does แล้วเติม not เป็น doesn't",
+          "isn't ต้องตามด้วยคำคุณศัพท์ สถานที่ หรือ V-ing ไม่ใช่ eat เฉย ๆ",
+          "ยืม do ถูกแล้ว แต่ My uncle มีคนเดียว ต้องเป็น doesn't"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.question-form",
+        "stem": "_____ he pay the water bill yesterday?",
+        "choices": [
+          "Does",
+          "Was",
+          "Has",
+          "Did"
+        ],
+        "answer": 3,
+        "steps": [
+          "หลังประธาน he เป็น pay รูปเฉย ๆ ตัด Was กับ Has",
+          "ท้ายประโยคมี yesterday ตัด Does",
+          "แปลว่า เมื่อวานเขาจ่ายค่าน้ำหรือเปล่า"
+        ],
+        "trap": "เลือก Was เพราะเห็นว่าเป็นอดีต โดยไม่ดู pay",
+        "why": [
+          "ใช้คู่กับ pay ได้ แต่ Does ใช้กับเรื่องประจำ ประโยคนี้มี yesterday",
+          "เป็นอดีตถูกแล้ว แต่ Was ใช้คู่กับ pay เฉย ๆ ไม่ได้",
+          "Has ต้องคู่กับ V3 คือ paid ตรงนี้เป็น pay",
+          "pay (จ่าย) เป็นรูปเฉย ๆ และ yesterday (เมื่อวาน) ผ่านไปแล้ว ใช้ Did"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.question-form",
+        "stem": "Where _____ on Sundays?",
+        "choices": [
+          "your children play",
+          "your children do play",
+          "do your children play",
+          "are your children play"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลัง Where เรียงเป็น ตัวช่วย + ประธาน + กริยา",
+          "play (เล่น) เป็นกริยาธรรมดา ต้องยืม do มาไว้หน้า your children",
+          "แปลว่า วันอาทิตย์ลูก ๆ คุณเล่นกันที่ไหน"
+        ],
+        "trap": "เติม Where แล้วเรียงที่เหลือแบบประโยคบอกเล่า",
+        "why": [
+          "เรียงแบบประโยคบอกเล่า ขาดตัวช่วย do หน้าประธาน",
+          "มี do แล้ว แต่อยู่ผิดที่ ต้องอยู่หน้าประธาน",
+          "เรียงเป็นตัวช่วย do ประธาน your children แล้วกริยา play ครบ",
+          "are กับ play เฉย ๆ ใช้คู่กันไม่ได้ ถ้าใช้ are ต้องเป็น playing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.question-form",
+        "stem": "_____ your friends coming to the party tonight?",
+        "choices": [
+          "Are",
+          "Do",
+          "Will",
+          "Have"
+        ],
+        "answer": 0,
+        "steps": [
+          "ดูคำหลังประธาน your friends เจอ coming",
+          "V-ing ใช้คู่กับ be เท่านั้น",
+          "แปลว่า คืนนี้เพื่อน ๆ คุณจะมางานเลี้ยงไหม"
+        ],
+        "trap": "ดูแค่ tonight แล้วเลือก Will",
+        "why": [
+          "coming เป็น V-ing คู่กับ be และ your friends มีหลายคน ใช้ Are",
+          "Do ต้องตามด้วย come เฉย ๆ ตรงนี้เป็น coming",
+          "tonight (คืนนี้) เป็นเรื่องที่ยังไม่ถึงก็จริง แต่หลัง Will ต้องเป็น come ไม่ใช่ coming",
+          "Have ต้องคู่กับ V3 ไม่ใช่ V-ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.question-form",
+        "stem": "The teacher asked me a question, but I _____ the answer.",
+        "choices": [
+          "didn't knew",
+          "not knew",
+          "wasn't know",
+          "didn't know"
+        ],
+        "answer": 3,
+        "steps": [
+          "asked (ถาม) บอกว่าเรื่องผ่านไปแล้ว",
+          "know เป็นกริยาธรรมดา ปฏิเสธในอดีตใช้ didn't + รูปเฉย ๆ",
+          "แปลว่า ครูถามฉันหนึ่งข้อ แต่ฉันไม่รู้คำตอบ"
+        ],
+        "trap": "ทำให้เป็นอดีตสองที่ ทั้ง didn't และ knew",
+        "why": [
+          "didn't บอกอดีตแล้ว กริยาหลังจากนั้นต้องเป็น know ไม่ใช่ knew",
+          "วาง not เดี่ยว ๆ ไม่ได้ ต้องมีตัวช่วย did",
+          "was กับ know ใช้คู่กันไม่ได้",
+          "เล่าเรื่องที่ผ่านมาแล้ว ใช้ didn't แล้วตามด้วย know (รู้) รูปเฉย ๆ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.question-tag",
+        "stem": "Your office is on the second floor, _____?",
+        "choices": [
+          "doesn't it",
+          "isn't it",
+          "isn't he",
+          "wasn't it"
+        ],
+        "answer": 1,
+        "steps": [
+          "ตัวช่วยในประโยคหน้าคือ is",
+          "ไม่มี not ท้ายต้องกลับข้างเป็น isn't",
+          "Your office แทนด้วย it แปลว่า สำนักงานคุณอยู่ชั้นสองใช่ไหม"
+        ],
+        "trap": "จำว่า doesn't it ใช้ได้กับทุกประโยค",
+        "why": [
+          "กลับข้างถูกแล้ว แต่ประโยคหน้าใช้ is ไม่ต้องยืม does",
+          "ประโยคหน้าใช้ is และไม่มี not ท้ายจึงเป็น isn't และ Your office แทนด้วย it",
+          "ตัวช่วยถูกแล้ว แต่ office (สำนักงาน) เป็นสถานที่ แทนด้วย he ไม่ได้",
+          "ประโยคหน้าเป็น is ในตอนนี้ ไม่ใช่ was"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "_____ Mr. Wichai sign the contract next week?",
+        "choices": [
+          "Will",
+          "Is",
+          "Did",
+          "Has"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลังประธาน Mr. Wichai เป็น sign รูปเฉย ๆ ตัด Is กับ Has",
+          "next week เป็นอนาคต ตัด Did",
+          "แปลว่า คุณวิชัยจะเซ็นสัญญาสัปดาห์หน้าไหม"
+        ],
+        "trap": "ดูแค่รูปกริยา แล้วลืมดูคำบอกเวลา",
+        "why": [
+          "sign (เซ็น) เป็นรูปเฉย ๆ และ next week (สัปดาห์หน้า) ยังมาไม่ถึง ใช้ Will",
+          "next week ชวนให้นึกถึง is signing ได้ แต่ตรงนี้เป็น sign เฉย ๆ ใช้คู่กับ Is ไม่ได้",
+          "คู่กับ sign ได้ แต่ Did ใช้กับเรื่องที่ผ่านไปแล้ว",
+          "Has ต้องคู่กับ V3 คือ signed"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "_____ the postman brought the letters yet?",
+        "choices": [
+          "Did",
+          "Is",
+          "Does",
+          "Has"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประธานคือ the postman (บุรุษไปรษณีย์) หลังประธานเป็น brought ไม่ใช่ bring",
+          "Did กับ Does ใช้กับรูปเฉย ๆ จึงตัดทิ้ง",
+          "V3 คู่กับ Has แปลว่า บุรุษไปรษณีย์เอาจดหมายมาหรือยัง"
+        ],
+        "trap": "เห็น brought เป็นเรื่องที่ผ่านมา แล้วเลือก Did",
+        "why": [
+          "Did ต้องตามด้วย bring รูปเฉย ๆ ตรงนี้เป็น brought",
+          "Is ต้องตามด้วย bringing หรือคำคุณศัพท์",
+          "Does ต้องตามด้วย bring รูปเฉย ๆ",
+          "brought เป็น V3 ของ bring (เอามา) คู่กับ Has และ yet แปลว่าหรือยัง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "Who _____ the front door open last night? A cat came in.",
+        "choices": [
+          "did left",
+          "left",
+          "did you leave",
+          "leaving"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคมี Who กับ the front door (ประตูหน้า) ไม่มีคนอื่นเป็นคนทำ",
+          "Who จึงเป็นประธาน ไม่ต้องยืม did",
+          "แปลว่า เมื่อคืนใครเปิดประตูหน้าทิ้งไว้ มีแมวเข้ามา"
+        ],
+        "trap": "คิดว่าคำถามที่เป็นอดีตต้องมี did ทุกครั้ง",
+        "why": [
+          "Who เป็นคนทำ ไม่ต้องมี did และหลัง did ก็ใช้รูปอดีต left ไม่ได้",
+          "Who คือคนที่เปิดประตูทิ้งไว้ เป็นประธานเอง ใช้ left (ปล่อยทิ้งไว้) ได้เลย",
+          "ถ้า you เป็นคนทำ ประโยคก็ไม่เหลือที่ให้ Who เพราะมี the front door เป็นกรรมแล้ว",
+          "leaving เป็น V-ing ไม่มี be นำหน้า เป็นกริยาหลักไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "A: Who _____ at the station yesterday?\nB: I met my old teacher.",
+        "choices": [
+          "you met",
+          "did you met",
+          "did you meet",
+          "you did meet"
+        ],
+        "answer": 2,
+        "steps": [
+          "B ตอบว่า I met my old teacher. (ฉันเจอครูเก่า) คนเจอคือ B",
+          "A จึงถามว่า คุณเจอใคร ประธานคือ you",
+          "เรียงเป็น did + you + meet แปลว่า เมื่อวานคุณเจอใครที่สถานี"
+        ],
+        "trap": "จำว่า Who ไม่ต้องมี did โดยไม่ดูว่ามี you เป็นคนทำอยู่แล้ว",
+        "why": [
+          "เรียงแบบประโยคบอกเล่า ขาดตัวช่วย did หน้าประธาน you",
+          "มี did แล้ว กริยาต้องเป็น meet เฉย ๆ",
+          "คนเจอคือ you ส่วน Who คือคนที่ถูกเจอ จึงต้องมี did หน้า you",
+          "did ต้องอยู่หน้าประธาน ไม่ใช่หลังประธาน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "What time _____ on Sundays?",
+        "choices": [
+          "the library closes",
+          "does the library close",
+          "does the library closes",
+          "is the library close"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประธานคือ the library (ห้องสมุด) กริยาคือ close",
+          "เรื่องประจำทุกวันอาทิตย์ ยืม does แล้วตัด s ที่กริยา",
+          "แปลว่า วันอาทิตย์ห้องสมุดปิดกี่โมง"
+        ],
+        "trap": "มี does แล้วยังเติม s ที่กริยาอีก",
+        "why": [
+          "เป็นลำดับของประโยคบอกเล่า คำถามต้องมี does หน้าประธาน",
+          "ตัวช่วย does อยู่หน้าประธาน และ close (ปิด) เป็นรูปเฉย ๆ",
+          "s ย้ายไปอยู่ที่ does แล้ว กริยาต้องเป็น close",
+          "is กับกริยา close ใช้คู่กันไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "This old machine _____ work any more, so we must buy a new one.",
+        "choices": [
+          "doesn't",
+          "isn't",
+          "don't",
+          "hasn't"
+        ],
+        "answer": 0,
+        "steps": [
+          "ประธานคือ This old machine (เครื่องเก่าเครื่องนี้) สิ่งเดียว",
+          "หลังช่องว่างเป็น work เฉย ๆ ใช้ doesn't",
+          "แปลว่า เครื่องเก่าเครื่องนี้ใช้ไม่ได้แล้ว เราต้องซื้อเครื่องใหม่"
+        ],
+        "trap": "แปลว่า ไม่ทำงาน แล้วใส่ isn't หน้า work",
+        "why": [
+          "work (ใช้งานได้) เป็นกริยารูปเฉย ๆ ประธานสิ่งเดียวใช้ doesn't",
+          "isn't ใช้กับ work เฉย ๆ ไม่ได้ ต้องเป็น isn't working",
+          "machine มีเครื่องเดียว ต้องเป็น doesn't",
+          "hasn't ต้องคู่กับ V3 คือ worked"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-tag",
+        "stem": "You don't eat pork, _____?",
+        "choices": [
+          "don't you",
+          "are you",
+          "do you",
+          "did you"
+        ],
+        "answer": 2,
+        "steps": [
+          "ตัวช่วยในประโยคหน้าคือ do และมี not",
+          "ท้ายใช้ do เหมือนเดิม แต่ตัด not ออก",
+          "แปลว่า คุณไม่กินหมูใช่ไหม"
+        ],
+        "trap": "จำว่าท้ายประโยคต้องมี n't เสมอ",
+        "why": [
+          "ใช้ do ถูกแล้ว แต่ประโยคหน้ามี not อยู่แล้ว ท้ายต้องกลับข้าง",
+          "ประโยคหน้าใช้ do เป็นตัวช่วย ไม่ใช่ are",
+          "ประโยคหน้าใช้ don't มี not แล้ว ท้ายจึงเป็น do ไม่มี not",
+          "ประโยคหน้าเป็น don't ในตอนนี้ ไม่ใช่ didn't"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "How many students _____ the exam last year?",
+        "choices": [
+          "did they pass",
+          "did passed",
+          "were pass",
+          "passed"
+        ],
+        "answer": 3,
+        "steps": [
+          "ถามว่าใครสอบผ่าน คำตอบคือนักเรียนกี่คน ทั้งก้อน How many students จึงเป็นประธาน",
+          "ไม่มีคนอื่นเป็นคนทำ จึงไม่ต้องยืม did",
+          "แปลว่า ปีที่แล้วมีนักเรียนสอบผ่านกี่คน"
+        ],
+        "trap": "เห็น How many กับ last year แล้วใส่ did ทันที",
+        "why": [
+          "How many students เป็นประธานแล้ว เติม they อีกจะซ้ำ",
+          "คนสอบผ่านเป็นประธานเอง ไม่ต้องมี did และหลัง did ใช้ passed ไม่ได้",
+          "were กับ pass วางติดกันไม่ได้",
+          "How many students (นักเรียนกี่คน) เป็นคนสอบผ่านเอง เป็นประธาน ใช้ passed ได้เลย"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.question-tag",
+        "stem": "The old clerk never made a mistake, _____?",
+        "choices": [
+          "didn't he",
+          "did he",
+          "does he",
+          "was he"
+        ],
+        "answer": 1,
+        "steps": [
+          "หาคำปฏิเสธในประโยคหน้า เจอ never ท้ายจึงไม่มี not",
+          "กริยาคือ made เป็นอดีต ไม่มีตัวช่วย ต้องยืม did",
+          "แปลว่า เสมียนเก่าคนนั้นไม่เคยทำผิดเลยใช่ไหม"
+        ],
+        "trap": "หาแต่คำว่า not แล้วมองข้าม never",
+        "why": [
+          "ใช้ did ถูกแล้ว แต่ never เป็นปฏิเสธอยู่แล้ว ท้ายต้องไม่มี not",
+          "never (ไม่เคย) นับเป็นปฏิเสธ ท้ายจึงไม่มี not และ made เป็นอดีต ใช้ did",
+          "ไม่มี not ถูกแล้ว แต่ made เป็นรูปอดีตของ make ต้องใช้ did",
+          "made เป็นกริยาธรรมดา ประโยคหน้าไม่มี was ให้ใช้ซ้ำ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.question-form",
+        "stem": "Why _____ you late this morning, and why _____ you call me?",
+        "choices": [
+          "did / didn't",
+          "were / weren't",
+          "did / weren't",
+          "were / didn't"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องแรก ดูหลัง you เจอ late เป็นคำคุณศัพท์ ใช้ were",
+          "ช่องหลัง ดูหลัง you เจอ call เป็นกริยารูปเฉย ๆ ใช้ didn't",
+          "แปลว่า ทำไมเมื่อเช้าคุณมาสาย แล้วทำไมไม่โทรหาฉัน"
+        ],
+        "trap": "ใช้ตัวช่วยเหมือนกันทั้งสองช่อง เพราะประธานเป็น you เหมือนกัน",
+        "why": [
+          "ช่องหลังถูก แต่ช่องแรกไม่มีกริยา มีแต่ late ซึ่งเป็นคำคุณศัพท์ ใช้ did ไม่ได้",
+          "ช่องแรกถูก แต่ weren't ใช้คู่กับ call เฉย ๆ ไม่ได้",
+          "สลับกันทั้งสองช่อง did คู่กับกริยา ส่วน were คู่กับคำคุณศัพท์",
+          "late (สาย) เป็นคำคุณศัพท์ ใช้ were ส่วน call (โทร) เป็นกริยา ใช้ didn't"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.question-form",
+        "stem": "_____ the man who lives above you play music at night?",
+        "choices": [
+          "Is",
+          "Do",
+          "Does",
+          "Has"
+        ],
+        "answer": 2,
+        "steps": [
+          "ขีดส่วนขยาย who lives above you (ที่อยู่ชั้นเหนือคุณ) ทิ้ง",
+          "เหลือ _____ the man play music at night? หลังประธานเป็น play รูปเฉย ๆ",
+          "ผู้ชายคนเดียวใช้ Does แปลว่า ผู้ชายที่อยู่ชั้นเหนือคุณเล่นดนตรีตอนกลางคืนไหม"
+        ],
+        "trap": "เอา lives มาเป็นกริยาหลักของคำถาม",
+        "why": [
+          "lives above you ชวนให้หลง แต่กริยาหลักคือ play เฉย ๆ ใช้คู่กับ Is ไม่ได้",
+          "play ไม่มี s ชวนให้คิดว่าประธานหลายคน แต่ the man มีคนเดียว s ไปอยู่ที่ Does",
+          "play เป็นรูปเฉย ๆ และประธานคือ the man คนเดียว ใช้ Does",
+          "Has ต้องคู่กับ V3 คือ played"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqu-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.question-tag",
+        "stem": "The lights in the hall weren't on last night, _____?",
+        "choices": [
+          "were they",
+          "weren't they",
+          "was it",
+          "did they"
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีด in the hall (ในห้องโถง) ทิ้ง ประธานคือ The lights (ไฟหลายดวง) แทนด้วย they",
+          "ตัวช่วยคือ were และประโยคหน้ามี not ท้ายจึงไม่มี",
+          "แปลว่า เมื่อคืนไฟในห้องโถงไม่ได้เปิดใช่ไหม"
+        ],
+        "trap": "ดู the hall ที่อยู่ใกล้กริยา แล้วแทนด้วย it",
+        "why": [
+          "ประโยคหน้ามี weren't ท้ายจึงเป็น were และ The lights หลายดวงแทนด้วย they",
+          "ตัวช่วยถูกแล้ว แต่ประโยคหน้ามี not แล้ว ท้ายต้องตัด not ออก",
+          "ไม่มี not ถูกแล้ว แต่ประธานคือ The lights หลายดวง ไม่ใช่ the hall",
+          "ประโยคหน้าใช้ were เป็นกริยา ไม่ต้องยืม did"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-question-t01",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "_____ the two men who repaired our roof come back tomorrow?",
+        "choices": [
+          "Did",
+          "Will",
+          "Are",
+          "Have"
+        ],
+        "answer": 1,
+        "steps": [
+          "ขีด who repaired our roof (ที่ซ่อมหลังคาให้เรา) ทิ้ง เหลือ the two men come back tomorrow",
+          "come เป็นรูปเฉย ๆ ตัด Are และ tomorrow เป็นอนาคต ตัด Did กับ Have",
+          "แปลว่า พรุ่งนี้ผู้ชายสองคนที่ซ่อมหลังคาให้เราจะกลับมาไหม"
+        ],
+        "trap": "เห็น repaired แล้วคิดว่าทั้งประโยคเป็นอดีต",
+        "why": [
+          "repaired อยู่ในส่วนขยายหลัง who เป็นเรื่องที่ผ่านไปแล้ว แต่การกลับมาคือพรุ่งนี้",
+          "หลังประธานเป็น come รูปเฉย ๆ และ tomorrow (พรุ่งนี้) ยังมาไม่ถึง ใช้ Will",
+          "Are ต้องคู่กับ coming ตรงนี้เป็น come เฉย ๆ",
+          "come ใช้เป็น V3 ได้ก็จริง แต่ Have ใช้กับเรื่องที่ทำมาแล้ว ใช้กับ tomorrow ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-question-t02",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.question-form",
+        "stem": "A customer says, \"Where you bought these shoes?\"\n\nWhat should the customer say?",
+        "choices": [
+          "Where did you buy these shoes?",
+          "Where you did buy these shoes?",
+          "Where did you bought these shoes?",
+          "Where bought you these shoes?"
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคบอกเล่าคือ You bought these shoes. (คุณซื้อรองเท้าคู่นี้)",
+          "แยก bought เป็น did กับ buy แล้วย้าย did ไปหน้า you",
+          "แปลว่า คุณซื้อรองเท้าคู่นี้ที่ไหน"
+        ],
+        "trap": "เติม did แล้วลืมเปลี่ยน bought กลับเป็น buy",
+        "why": [
+          "มี did หน้าประธาน you แล้ว bought กลับเป็น buy",
+          "มี did แล้ว แต่อยู่หลังประธาน ต้องย้ายมาไว้หน้า you",
+          "did บอกอดีตแล้ว กริยาต้องเป็น buy ไม่ใช่ bought",
+          "bought เป็นกริยาธรรมดา ย้ายไปหน้าประธานเองไม่ได้ ต้องยืม did"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-question-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "Somebody opened Thida's letter. She does not know the person, and she wants to find out.\n\nWhat should she ask?",
+        "choices": [
+          "Who did my letter open?",
+          "When did you open my letter?",
+          "Who opened my letter?",
+          "What did my letter open?"
+        ],
+        "answer": 2,
+        "steps": [
+          "ธิดาอยากรู้ตัวคนเปิด คนเปิดคือประธาน",
+          "เอา Who ไปแทนที่คนเปิด ไม่ต้องมี did",
+          "Who opened my letter? แปลว่า ใครเปิดจดหมายของฉัน"
+        ],
+        "trap": "ใส่ did แล้วทำให้จดหมายกลายเป็นคนทำ",
+        "why": [
+          "my letter กลายเป็นคนเปิด แปลว่าจดหมายของฉันเปิดใคร ไม่ได้ความ",
+          "ถูกหลัก แต่ถามว่าเปิดเมื่อไร และเหมือนรู้แล้วว่า you เป็นคนเปิด",
+          "Who แทนคนที่เปิด เป็นประธาน ตามด้วย opened (เปิด) ได้เลย",
+          "ถามว่าจดหมายเปิดอะไร ไม่ได้ถามหาคน"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-question-t04",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.question-form",
+        "stem": "Put these words in the right order to make a question.\n\nyour class / when / start / does",
+        "choices": [
+          "When your class does start?",
+          "Does when your class start?",
+          "When does start your class?",
+          "When does your class start?"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำขึ้นต้นคำถาม When (เมื่อไร) อยู่หน้าสุด",
+          "ตามด้วยตัวช่วย ประธาน และกริยา",
+          "แปลว่า คาบเรียนของคุณเริ่มเมื่อไร"
+        ],
+        "trap": "เรียงตามภาษาไทย หรือเอากริยาไปติดกับ does",
+        "why": [
+          "does ต้องอยู่หน้าประธาน your class",
+          "When ต้องอยู่หน้าสุด แล้วจึงเป็น does",
+          "ประธาน your class ต้องอยู่ติดหลัง does ก่อนถึงกริยา start",
+          "When อยู่หน้าสุด แล้วเป็นตัวช่วย does ประธาน your class แล้วกริยา start"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-question-t05",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.question-form",
+        "stem": "A: \"Who did Nid help?\"\nB: \"Who helped Nid?\"\n\nWho gave the help in each question?",
+        "choices": [
+          "A: Nid; B: another person",
+          "A: another person; B: Nid",
+          "A: Nid; B: Nid",
+          "A: another person; B: another person"
+        ],
+        "answer": 0,
+        "steps": [
+          "A แปลว่า นิดช่วยใคร ประธานคือ Nid",
+          "B แปลว่า ใครช่วยนิด ประธานคือ Who",
+          "มี did แล้วมีคนตามหลัง คนนั้นคือคนทำ"
+        ],
+        "trap": "เห็น Who อยู่หน้าสุดทั้งคู่ แล้วคิดว่าเป็นคนทำเหมือนกัน",
+        "why": [
+          "ใน A ประธานคือ Nid นิดเป็นคนช่วย ใน B Who เป็นประธาน คนอื่นเป็นคนช่วยนิด",
+          "สลับกัน มี did แปลว่าประธานคือคำที่อยู่หลัง did ซึ่งก็คือ Nid",
+          "A ถูก แต่ B Nid อยู่หลังกริยา helped จึงเป็นคนที่ถูกช่วย",
+          "B ถูก แต่ A มี did Nid help นิดเป็นคนช่วยเอง"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-question-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "(1) Do you speak Chinese?\n(2) Does he speaks Chinese?\n(3) Did she spoke Chinese?\n(4) Is he speak Chinese?\n\nHow many of these questions are correct?",
+        "choices": [
+          "Two",
+          "Three",
+          "Four",
+          "One"
+        ],
+        "answer": 3,
+        "steps": [
+          "(1) คุณพูดจีนได้ไหม เรียงถูกและใช้ speak เฉย ๆ",
+          "(2) ต้องเป็น Does he speak (3) ต้องเป็น Did she speak",
+          "(4) ต้องเป็น Does he speak หรือ Is he speaking จึงถูกแค่ข้อเดียว"
+        ],
+        "trap": "ดูแค่ว่ามีตัวช่วยอยู่หน้าสุด ไม่ได้ดูรูปของกริยา",
+        "why": [
+          "นับเกินไปหนึ่ง หลัง does หรือ did ต้องเป็น speak เฉย ๆ ทั้งคู่",
+          "(2) มี s ซ้ำที่ speaks และ (3) เป็นอดีตซ้ำที่ spoke จึงผิดทั้งคู่",
+          "(4) ก็ผิด Is ใช้คู่กับ speak เฉย ๆ ไม่ได้",
+          "ถูกข้อเดียว คือ (1) Do ตามด้วยประธาน you และ speak รูปเฉย ๆ"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-question-t07",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-tag",
+        "stem": "Which sentence has the right ending?",
+        "choices": [
+          "She can drive, doesn't she?",
+          "They left early, weren't they?",
+          "We won't be late, will we?",
+          "He is from Laos, hasn't he?"
+        ],
+        "answer": 2,
+        "steps": [
+          "หาตัวช่วยในประโยคหน้าทีละข้อ แล้วดูว่าท้ายใช้ตัวเดียวกันไหม",
+          "can ต้องคู่กับ can't, left ต้องคู่กับ didn't, is ต้องคู่กับ isn't",
+          "won't คู่กับ will แปลว่า เราจะไม่สายใช่ไหม"
+        ],
+        "trap": "ดูแค่ว่ากลับข้างแล้ว ไม่ได้ดูว่าเป็นตัวช่วยตัวเดิมหรือไม่",
+        "why": [
+          "ประโยคหน้ามี can ต้องใช้ can't she ไม่ต้องยืม does",
+          "left (ออกไป) เป็นกริยาธรรมดาในอดีต ต้องยืม did เป็น didn't they",
+          "won't คือ will not ท้ายกลับข้างเป็น will",
+          "ประโยคหน้าใช้ is ต้องเป็น isn't he"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-question-t08",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "\"Does he has a car?\" is wrong.\n\nWhy?",
+        "choices": [
+          "With \"he,\" we need \"do.\"",
+          "After \"does,\" we need \"have.\"",
+          "Before \"he,\" we need \"is.\"",
+          "After \"he,\" we need \"having.\""
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคบอกเล่าคือ He has a car. (เขามีรถ) has มาจาก have",
+          "ยืม does มาแล้ว has ต้องกลับเป็น have",
+          "ที่ถูกคือ Does he have a car? (เขามีรถไหม)"
+        ],
+        "trap": "จำว่า he คู่กับ has แล้วไม่เปลี่ยนกลับ",
+        "why": [
+          "he คนเดียวใช้ does ถูกแล้ว do ใช้กับ I, you และหลายคน",
+          "does บอกแล้วว่าประธานคนเดียว กริยาจริงต้องเป็นรูปเฉย ๆ คือ have",
+          "หลังประธานเป็นกริยา has ไม่ใช่คำคุณศัพท์หรือ V-ing จึงไม่ใช้ is",
+          "having เป็น V-ing ใช้คู่กับ be ไม่ใช่ does"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-question-t09",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.question-form",
+        "stem": "Which of these sentences are correct?\n\n(1) My father doesn't swim.\n(2) My father isn't swim.\n(3) My father not swim.\n(4) My father never swims.",
+        "choices": [
+          "(1) and (2)",
+          "(1) and (3)",
+          "(2) and (4)",
+          "(1) and (4)"
+        ],
+        "answer": 3,
+        "steps": [
+          "swim (ว่ายน้ำ) เป็นกริยาธรรมดา ปฏิเสธด้วย doesn't จึงตัด (2) กับ (3)",
+          "(4) never แปลว่าไม่เคย ใช้กับ swims ได้เลย",
+          "ถูก 2 ข้อ คือ (1) พ่อฉันไม่ว่ายน้ำ และ (4) พ่อฉันไม่เคยว่ายน้ำ"
+        ],
+        "trap": "คิดว่าประโยคที่มี never ต้องมี doesn't ด้วย",
+        "why": [
+          "(1) ถูก แต่ (2) is กับ swim ใช้คู่กันไม่ได้",
+          "(1) ถูก แต่ (3) วาง not เดี่ยว ๆ ไม่มีตัวช่วย",
+          "(4) ถูก แต่ (2) ต้องเป็น doesn't swim หรือ isn't swimming",
+          "(1) มี doesn't ตามด้วย swim (4) มี never ซึ่งไม่ต้องมีตัวช่วย"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-question-t10",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.question-form",
+        "stem": "The missing word is \"Are.\"\n\nWhich question is it?",
+        "choices": [
+          "_____ your shoes smell?",
+          "_____ your shoes cost a lot?",
+          "_____ your shoes wet?",
+          "_____ your shoes come from Italy?"
+        ],
+        "answer": 2,
+        "steps": [
+          "Are ต้องตามด้วยคำคุณศัพท์ สถานที่ คำนาม หรือ V-ing",
+          "ดูคำหลัง your shoes (รองเท้าคุณ) เจอ smell, cost, come เป็นกริยา",
+          "wet เป็นคำคุณศัพท์ แปลว่า รองเท้าคุณเปียกไหม"
+        ],
+        "trap": "ดูแค่ประธานว่ามีหลายข้าง โดยไม่ดูคำหลังประธาน",
+        "why": [
+          "smell ในที่นี้เป็นกริยา แปลว่ามีกลิ่น ต้องยืม Do",
+          "cost (มีราคา) เป็นกริยา ต้องยืม Do หรือ Did",
+          "wet (เปียก) เป็นคำคุณศัพท์ ไม่มีกริยา จึงใช้ Are",
+          "come (มา) เป็นกริยารูปเฉย ๆ ใช้ Do"
+        ],
+        "form": "reverse"
+      }
+    ]
+  }
+}

@@ -1,0 +1,962 @@
+{
+  "stimuli": [
+    {
+      "id": "ein-x01",
+      "title": "Letter: After twenty years",
+      "text": "Dear Ms Vilai,\n\nThank you for your letter of 3 May. We are very sorry that your office paper arrived a week late for the second time this year. I understand why you have decided to buy from another company. You have been our customer for nearly twenty years, and we will miss you. If you ever want to come back, delivery of your first order will be free.\n\nYours sincerely,\nSales Manager"
+    },
+    {
+      "id": "ein-x02",
+      "title": "Letter: The sign in your window",
+      "text": "Dear Sir or Madam,\n\nI saw the sign in your window this morning. I am a student. I have classes from Monday to Friday until four o'clock, but I am free all day at weekends. I helped in my aunt's shop for two years, until she sold it. I can make good coffee, and I already know how to use a machine like yours.\n\nYours faithfully,\nMinta"
+    },
+    {
+      "id": "ein-x03",
+      "title": "Notice: The railway museum",
+      "text": "The railway museum is open every day from 10 a.m. to 5 p.m. The ticket office closes at 4.15 p.m. You need about 90 minutes to see all the rooms, and the old train in the garden is the last thing you come to. Tickets can be used only on the day when you buy them."
+    },
+    {
+      "id": "ein-x04",
+      "title": "Article: Mr Pradit's cap",
+      "text": "Every morning at ten past six, Mr Pradit puts on his old railway cap and walks to the end of his garden. He looks at his watch and then down the empty track. No train has passed through the village since the new line opened. \"It would be on time today,\" he says, and goes inside to make his tea."
+    },
+    {
+      "id": "ein-x05",
+      "title": "E-mail: Thank you, everyone",
+      "text": "Dear friends,\n\nThank you for the party, the card and the beautiful watch. I will wear it every day, although I will not have to look at it so often now! My desk is empty, and Nong has taken my plants. After 35 years in the same room, I feel a little sad. Do come and see my garden. I will finally have time for it.\n\nWith love,\nSomjit"
+    },
+    {
+      "id": "ein-x06",
+      "title": "Article: The car park",
+      "text": "Some people say that our town needs a bigger car park. Last week I went to the old one at nine, at noon and at five, and it was never more than half full. The shops are only five minutes away on foot, but people here do not like to walk, and that is the real problem. We do not need more space for our cars. We need better shoes."
+    },
+    {
+      "id": "ein-x07",
+      "title": "Review: The Blue Boat",
+      "text": "The tables at the Blue Boat stand right beside the river, and the view is lovely. The waiters smile and bring you water at once. Then you wait. Our fried rice took 50 minutes, and it was cold when it came. Next time, I will bring my own sandwiches and just order a drink."
+    },
+    {
+      "id": "ein-x08",
+      "title": "Memo: The new copier",
+      "text": "To: All staff\nSubject: The new copier\n\nThe new copier is now in Room 8. We can start to use it as soon as the director has signed the papers. She is back from her trip on Thursday. Until then, please keep using the old one on the second floor. Be gentle with it, and never print more than ten pages at a time."
+    },
+    {
+      "id": "ein-x10",
+      "title": "News: A fire on Sunday",
+      "text": "A fire broke out in a shoe factory near the bus station on Sunday morning. A woman who was selling fruit across the street saw the smoke and called for help. The fire was out within an hour, but one of the two work rooms was badly damaged. About sixty people work there from Monday to Saturday. Nobody was hurt."
+    },
+    {
+      "id": "ein-x11",
+      "title": "E-mail: Room 12",
+      "text": "Dear Mrs Lee,\n\nWe hope that you had a good trip home. We have found a phone charger and a small blue sock under the bed in Room 12. If they are yours, we will post them to you. Please tell your son that we found his drawing of our cat too. It is now on the wall behind the front desk.\n\nBest regards,\nPen"
+    },
+    {
+      "id": "ein-x12",
+      "title": "Letter: About Mr Rit",
+      "text": "Dear Ms Kanya,\n\nYou asked me about Mr Rit, who worked for us from January to March. He was never late, and our customers loved his friendly voice on the telephone. As for his work with numbers, I would prefer not to say very much. I am sure that he will do well in the right kind of job.\n\nYours sincerely,\nBoonsri"
+    },
+    {
+      "id": "ein-x14",
+      "title": "Notice: We are moving",
+      "text": "EVERYTHING MUST GO\n\nWe are moving to a smaller shop on Station Road on 1 April. Until the end of March, all large tables and cupboards are half price. Chairs and lamps stay at the normal price, because they are coming with us. We are sorry, but we cannot deliver at these prices."
+    },
+    {
+      "id": "ein-x15",
+      "title": "Message: Your car",
+      "text": "Dear Mr Phum,\n\nWe have found out why your car makes that noise. It needs a new part, which will not arrive from the city until four on Friday afternoon. We need about two hours to put it in. As you know, we close at five on Fridays, and we do not open at weekends. Please do not drive the car before then.\n\nArthit"
+    }
+  ],
+  "items": [
+    {
+      "id": "en-inference-p01",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x01",
+      "stem": "What can be inferred about Ms Vilai's letter of 3 May?",
+      "choices": [
+        "It asked the company for a lower price on all her next orders.",
+        "It said that she would stop buying paper from this company.",
+        "It said that her paper had arrived a week too early.",
+        "It thanked the company for twenty years of good service."
+      ],
+      "answer": 1,
+      "steps": [
+        "จดหมายนี้เป็นคำตอบ จึงใช้เดาได้ว่าฉบับก่อนพูดอะไร",
+        "เบาะแสคือ \"I understand why you have decided to buy from another company\" กับ \"we will miss you\"",
+        "ก้าวเดียวถึง เธอเขียนมาบอกว่าจะเลิกซื้อ"
+      ],
+      "trap": "เห็น twenty years แล้วคิดว่าเป็นจดหมายชื่นชม",
+      "why": [
+        "ไม่มีคำไหนพูดถึงราคา มีแค่ข้อเสนอส่งฟรีถ้ากลับมา",
+        "ผู้จัดการเขียนว่าเข้าใจว่าทำไมจึงตัดสินใจซื้อจากบริษัทอื่น และ \"we will miss you\" จดหมายของเธอจึงบอกว่าจะเลิกซื้อ",
+        "ขัดกับเรื่อง กระดาษมาช้าหนึ่งสัปดาห์",
+        "เธอเป็นลูกค้ามาเกือบยี่สิบปีจริง แต่เขียนมาหลังจากของช้าสองครั้ง"
+      ],
+      "form": "choose",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p02",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x01",
+      "stem": "Which words in the letter are matched with the right hidden meaning?",
+      "choices": [
+        "\"for nearly twenty years\" : for more than twenty years",
+        "\"delivery of your first order will be free\" : the paper will be free",
+        "\"for the second time this year\" : the paper was late once before",
+        "\"if you ever want to come back\" : she has already come back"
+      ],
+      "answer": 2,
+      "steps": [
+        "ดูคำเล็กในแต่ละวลี second, if, delivery, nearly",
+        "second time ครั้งที่สอง ซ่อนเรื่องว่ามีครั้งแรกมาก่อน",
+        "อีกสามคู่แปลเกินหรือแปลกลับข้าง"
+      ],
+      "trap": "อ่านวลีผ่าน ๆ แล้วไม่สังเกตคำเล็กอย่าง nearly กับ if",
+      "why": [
+        "nearly แปลว่าเกือบ จึงยังไม่ถึงยี่สิบปี",
+        "ฟรีแค่ค่าส่ง ไม่ใช่ตัวกระดาษ",
+        "ครั้งที่สองของปี แปลว่าปีนี้เคยช้ามาแล้วหนึ่งครั้ง",
+        "if แปลว่าถ้า ตอนนี้ยังไม่ได้กลับมา"
+      ],
+      "form": "match",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p03",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x02",
+      "stem": "What kind of place is Minta probably writing to?",
+      "choices": [
+        "A coffee shop",
+        "A computer shop",
+        "A school",
+        "A cinema"
+      ],
+      "answer": 0,
+      "steps": [
+        "วงเบาะแส sign in your window ป้ายที่หน้าต่าง, make good coffee ชงกาแฟเก่ง, a machine like yours เครื่องแบบเดียวกับของคุณ",
+        "ป้ายหน้าร้านอย่างเดียวเป็นร้านอะไรก็ได้ ต้องรวมกับอีกสองคำ",
+        "ที่เดียวที่เข้ากับทุกคำคือร้านกาแฟ"
+      ],
+      "trap": "ใช้เบาะแสเดียว คือคำว่า student",
+      "why": [
+        "ชงกาแฟเป็น และใช้เครื่องแบบเดียวกับ \"a machine like yours\" ที่นั่นจึงมีเครื่องชงกาแฟ",
+        "machine แปลว่าเครื่อง แต่ประโยคเดียวกันพูดถึงการชงกาแฟ",
+        "เธอเป็นนักเรียนและมีเรียนจริง แต่เครื่องชงกาแฟกับป้ายที่หน้าต่างไม่เข้ากับโรงเรียน",
+        "ไม่มีคำไหนพูดถึงหนัง"
+      ],
+      "form": "choose",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p04",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x02",
+      "stem": "The owner reads the letter and needs help at four different times. At which time could Minta probably work?",
+      "choices": [
+        "On Sunday morning",
+        "On Monday morning",
+        "On Friday at two",
+        "On Wednesday at noon"
+      ],
+      "answer": 0,
+      "steps": [
+        "เขียนคู่กัน กฎของเธอ จันทร์ถึงศุกร์เรียนถึงสี่โมง เสาร์อาทิตย์ว่างทั้งวัน",
+        "เทียบเวลาทีละข้อ สามข้ออยู่ในเวลาเรียน",
+        "เหลือเช้าวันอาทิตย์"
+      ],
+      "trap": "จำว่าเธอเลิกเรียนแล้วว่าง แต่ไม่ได้ดูว่าเลิกกี่โมง",
+      "why": [
+        "\"I am free all day at weekends\" วันอาทิตย์ว่างทั้งวัน",
+        "มีเรียนจันทร์ถึงศุกร์จนถึงสี่โมงเย็น",
+        "วันศุกร์บ่ายสองยังไม่เลิกเรียน เลิกสี่โมง",
+        "วันพุธเที่ยงอยู่ในเวลาเรียน"
+      ],
+      "form": "case",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p05",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x03",
+      "stem": "A visitor buys a ticket at 4.10 p.m. and starts to look round all the rooms in order. What can be inferred?",
+      "choices": [
+        "The visitor can come back the next day with the same ticket.",
+        "The visitor will not have time to see the old train at the end.",
+        "The visitor will pay less than the people who come in the morning.",
+        "The visitor will see everything and leave before the museum closes."
+      ],
+      "answer": 1,
+      "steps": [
+        "ซื้อตั๋ว 4.10 ปิด 5.00 เหลือ 50 นาที",
+        "ดูครบทุกห้องต้องใช้ราว 90 นาที เวลาจึงไม่พอ",
+        "\"the old train in the garden is the last thing you come to\" รถไฟอยู่สุดท้าย จึงเป็นสิ่งที่ไม่ได้ดู"
+      ],
+      "trap": "เห็นว่าซื้อตั๋วทัน แล้วคิดว่าดูได้ครบ",
+      "why": [
+        "ตั๋วใช้ได้แค่วันที่ซื้อ \"only on the day when you buy them\"",
+        "ซื้อตั๋ว 4.10 พิพิธภัณฑ์ปิด 5.00 เหลือ 50 นาที แต่เดินครบต้องใช้ราว 90 นาที รถไฟเก่าอยู่ท้ายสุด จึงไปไม่ถึง",
+        "ประกาศไม่ได้พูดถึงราคาเลย",
+        "เหลือเวลาแค่ 50 นาที แต่ต้องใช้ราว 90 นาที จึงดูไม่ครบก่อนปิด"
+      ],
+      "form": "choose",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p06",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x04",
+      "stem": "Which of these can NOT be inferred about Mr Pradit?",
+      "choices": [
+        "He remembers the time of an old train.",
+        "He knows that no train is going to come.",
+        "He misses the old trains.",
+        "He has never travelled on the new line."
+      ],
+      "answer": 3,
+      "steps": [
+        "โจทย์มี NOT หาข้อที่ชี้เบาะแสไม่ได้",
+        "คิดถึงรถไฟ เบาะแสคือหมวกรถไฟใบเก่าและไปดูรางทุกเช้า จำเวลารถ เบาะแสคือ ten past six ทุกเช้า รู้ว่าไม่มีรถ เบาะแสคือ \"It would be on time today\" would ใช้พูดเรื่องสมมติ",
+        "เรื่องเคยนั่งรถไฟสายใหม่หรือไม่ ไม่มีเบาะแสสักคำ"
+      ],
+      "trap": "เห็นว่าเขาคิดถึงรถเก่า แล้วเดาต่อว่าเขาไม่ยอมนั่งสายใหม่",
+      "why": [
+        "ออกไปตอนหกโมงสิบทุกเช้า แล้วดูนาฬิกากับรางรถไฟ คือเวลาที่รถเคยผ่าน",
+        "เขาพูดว่า \"It would be on time\" would บอกว่าเป็นเรื่องสมมติ แล้วก็กลับเข้าบ้าน",
+        "ใส่หมวกรถไฟใบเก่าออกไปดูรางว่างทุกเช้า ทั้งที่ไม่มีรถผ่านแล้ว คนที่ไม่คิดถึงคงไม่ทำแบบนี้",
+        "เรื่องพูดถึงสายใหม่แค่ว่าเปิดแล้ว ไม่มีคำไหนบอกว่าเขาเคยนั่งหรือไม่เคยนั่ง คำว่า never (ไม่เคย) เราเติมเอง"
+      ],
+      "form": "not",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p07",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x04",
+      "stem": "\"No train has passed through the village since the new line opened.\" From this we know that ______.",
+      "choices": [
+        "the village has never had any trains",
+        "the new line will be closed soon",
+        "trains went through the village before that",
+        "the new line goes through the same village"
+      ],
+      "answer": 2,
+      "steps": [
+        "since the new line opened แปลว่าตั้งแต่เส้นใหม่เปิด",
+        "บอกว่าหลังจากนั้นไม่มีรถผ่าน เรื่องที่ซ่อนไว้คือก่อนหน้านั้นมี",
+        "รางเก่าที่ว่างอยู่ก็ยืนยัน"
+      ],
+      "trap": "อ่าน No train แล้วคิดว่าไม่เคยมีเลย",
+      "why": [
+        "ยังมีรางว่าง \"the empty track\" อยู่ปลายสวน แปลว่าเคยมีรถ",
+        "ไม่มีเบาะแสว่าเส้นใหม่จะปิด",
+        "since แปลว่าตั้งแต่ หลังเส้นใหม่เปิดไม่มีรถผ่าน ซ่อนเรื่องว่าก่อนหน้านั้นมี",
+        "ถ้าเส้นใหม่ผ่านหมู่บ้าน ก็ต้องมีรถไฟผ่านอยู่"
+      ],
+      "form": "gap",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p08",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x05",
+      "stem": "Why did Somjit's friends probably give her a party?",
+      "choices": [
+        "It was her 35th birthday.",
+        "Her garden has won a prize.",
+        "She has stopped working.",
+        "She is moving to a new room."
+      ],
+      "answer": 2,
+      "steps": [
+        "วงเบาะแส \"My desk is empty\" โต๊ะว่าง \"After 35 years in the same room\" อยู่ห้องเดิมมา 35 ปี",
+        "\"I will finally have time for it\" ในที่สุดก็จะมีเวลาให้สวน",
+        "ตัวเลือกที่เข้ากับทุกเบาะแสคือเลิกทำงานแล้ว"
+      ],
+      "trap": "ใช้เบาะแสเดียวอย่างเลข 35 หรือโต๊ะว่าง",
+      "why": [
+        "35 ปีคือเวลาที่อยู่ในห้องทำงานเดิม ไม่ใช่อายุ",
+        "เธอเพิ่งจะมีเวลาให้สวน ไม่มีเรื่องรางวัล",
+        "โต๊ะว่างแล้ว ยกต้นไม้ให้คนอื่น อยู่ห้องเดิมมา 35 ปี และจะมีเวลาทำสวน ทุกเบาะแสเข้ากับการเลิกทำงาน",
+        "โต๊ะว่างก็เข้าได้ แต่ถ้าแค่ย้ายห้อง ก็ยังไม่มีเวลาไปทำสวน"
+      ],
+      "form": "choose",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p09",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x05",
+      "stem": "Somjit writes, \"I will not have to look at it so often now!\" What is probably the reason?",
+      "choices": [
+        "She already has a clock in her garden.",
+        "She no longer has to be at work on time.",
+        "She does not like the watch very much.",
+        "She can no longer see the numbers well."
+      ],
+      "answer": 1,
+      "steps": [
+        "it แทนนาฬิกาที่เพื่อนให้ คำว่า now บอกว่าต่อไปนี้ไม่เหมือนเดิม",
+        "ถามว่าเมื่อก่อนทำไมต้องดูนาฬิกาบ่อย ก็เพราะต้องทำงานให้ตรงเวลา",
+        "โต๊ะว่างแล้วและจะมีเวลาทำสวน เวลางานจึงไม่สำคัญอีก"
+      ],
+      "trap": "แปลตรงตัวว่าไม่อยากดูนาฬิกา แล้วคิดว่าไม่ชอบของขวัญ",
+      "why": [
+        "สวนเป็นที่ที่เธอจะใช้เวลา ไม่ได้พูดถึงนาฬิกาในสวน",
+        "it คือนาฬิกา คนทำงานต้องคอยดูเวลา พอเลิกทำงานแล้วก็ไม่ต้องรีบ",
+        "เธอเรียกว่า the beautiful watch และจะใส่ทุกวัน",
+        "ไม่มีเบาะแสเรื่องสายตาเลย"
+      ],
+      "form": "reason",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p10",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x06",
+      "stem": "With which statement would the writer most likely agree?",
+      "choices": [
+        "The new car park must be beside the shops.",
+        "The town already has enough parking space.",
+        "The shops should move nearer to the cars.",
+        "The town should close the old car park."
+      ],
+      "answer": 1,
+      "steps": [
+        "ดูว่าเขาค้านอะไร ประโยคแรกเป็นความคิดของ Some people คนอื่น",
+        "หลักฐานของเขา \"it was never more than half full\" ไม่เคยเต็มเกินครึ่ง",
+        "พูดเป็นไทยว่า ที่จอดรถมีพอแล้ว ตรงกับ already has enough parking space"
+      ],
+      "trap": "เอาความคิดของ some people มาเป็นความคิดของผู้เขียน",
+      "why": [
+        "เขาไม่เห็นด้วยกับการสร้างเพิ่มตั้งแต่ต้น",
+        "ไปนับสามเวลา ที่จอดไม่เคยเกินครึ่ง แล้วเขียนว่า \"We do not need more space for our cars\"",
+        "เขาบอกว่าปัญหาคือคนไม่อยากเดิน ไม่ได้ขอให้ร้านย้าย",
+        "เขาไม่ได้บอกให้ปิด แค่บอกว่าที่เดิมพออยู่แล้ว"
+      ],
+      "form": "choose",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p11",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x06",
+      "stem": "A friend wants to drive from the old car park to a parking place beside the shops. What would the writer most likely say to her?",
+      "choices": [
+        "\"You are right. This car park is always full.\"",
+        "\"Come back at noon. It will be less busy then.\"",
+        "\"Leave the car here. It is only a short walk.\"",
+        "\"We should ask the town for more parking.\""
+      ],
+      "answer": 2,
+      "steps": [
+        "ผู้เขียนบ่นอะไร บ่นว่าคนไม่อยากเดินห้านาที \"that is the real problem\"",
+        "รองเท้าเป็นของที่ใช้เดิน better shoes จึงหมายถึงเดินให้มากขึ้น",
+        "ถ้าเพื่อนจะขับรถระยะแค่นี้ เขาคงชวนให้เดิน"
+      ],
+      "trap": "คิดว่าเขาเห็นด้วยเรื่องที่จอดรถไม่พอ เพราะทั้งเรื่องพูดถึงที่จอดรถ",
+      "why": [
+        "เขาไปนับมาเองสามเวลา ไม่เคยเกินครึ่ง",
+        "เขาไปดูตอนเที่ยงแล้ว ที่จอดก็ว่างเหมือนกันทั้งวัน ไม่ต้องรอเวลา",
+        "ร้านอยู่ห่างห้านาทีถ้าเดิน และ \"We need better shoes\" คือหยอกว่าให้เดินกันหน่อย",
+        "ตรงข้ามกัน \"We do not need more space for our cars\""
+      ],
+      "form": "case",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p12",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x07",
+      "stem": "How is the writer's opinion of the place different from his opinion of the food?",
+      "choices": [
+        "He likes both, but the food is better.",
+        "He likes the food but not the place.",
+        "He likes neither the place nor the food.",
+        "He likes the place but not the food."
+      ],
+      "answer": 3,
+      "steps": [
+        "ขีดเส้นใต้คำชม \"the view is lovely\" วิวสวย พนักงานยิ้มและเอาน้ำมาให้",
+        "ขีดเส้นใต้คำบ่น รอ 50 นาที \"it was cold when it came\" มาถึงก็เย็นแล้ว",
+        "รวมเป็น ชอบสถานที่ ไม่ชอบอาหาร"
+      ],
+      "trap": "สรุปจากครึ่งเดียว ทั้งที่มีคำชมและคำบ่น",
+      "why": [
+        "ข้าวผัดมาช้าและเย็น ไม่มีคำชมอาหารเลย",
+        "สลับกัน สิ่งที่ชมคือวิวริมน้ำ สิ่งที่บ่นคืออาหาร",
+        "เขาเขียนว่า \"the view is lovely\" วิวสวย จึงชอบสถานที่",
+        "ชมวิวกับพนักงาน บ่นว่าข้าวผัดรอ 50 นาทีและเย็นแล้ว"
+      ],
+      "form": "compare",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p13",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x07",
+      "stem": "Which sentence in the review suggests that the writer does not want to eat the food there again?",
+      "choices": [
+        "\"The tables at the Blue Boat stand right beside the river.\"",
+        "\"The waiters smile and bring you water at once.\"",
+        "\"Next time, I will bring my own sandwiches and just order a drink.\"",
+        "\"Our fried rice took 50 minutes, and it was cold when it came.\""
+      ],
+      "answer": 2,
+      "steps": [
+        "โจทย์ให้ข้อสรุปมา คือไม่อยากกินอาหารที่นั่นอีก ให้หาเบาะแส",
+        "again แปลว่าอีก จึงหาประโยคที่พูดถึงครั้งหน้า Next time",
+        "เอาแซนด์วิชมาเองและสั่งแค่น้ำ คือไม่สั่งอาหาร"
+      ],
+      "trap": "เลือกประโยคที่บ่น แต่ไม่ได้พูดถึงครั้งหน้า",
+      "why": [
+        "บอกที่ตั้งของโต๊ะ เป็นส่วนที่เขาชอบ",
+        "ชมพนักงาน ไม่ได้บอกเรื่องอาหารครั้งหน้า",
+        "จะเอาแซนด์วิชมาเอง สั่งแค่เครื่องดื่ม แปลว่าจะไม่สั่งอาหารของร้านแล้ว",
+        "บ่นเรื่องอาหารจริง แต่ยังไม่บอกว่าครั้งหน้าจะทำอย่างไร"
+      ],
+      "form": "reverse",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p14",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x08",
+      "stem": "The words \"as soon as the director has signed the papers\" tell us that the papers ______.",
+      "choices": [
+        "have been lost on a trip",
+        "do not need to be signed",
+        "have not been signed yet",
+        "were signed last Thursday"
+      ],
+      "answer": 2,
+      "steps": [
+        "\"We can start to use it as soon as ...\" เริ่มใช้ได้ทันทีที่ผู้อำนวยการเซ็น",
+        "as soon as ซ่อนเรื่องว่าตอนนี้ยังไม่เกิด",
+        "เธอจะกลับมาวันพฤหัส เอกสารจึงยังไม่ได้เซ็น"
+      ],
+      "trap": "เห็นคำว่า has signed แล้วคิดว่าเซ็นไปแล้ว",
+      "why": [
+        "ผู้อำนวยการไปเดินทาง แต่ไม่มีคำไหนบอกว่าเอกสารหาย",
+        "ถ้าไม่ต้องเซ็น ก็ใช้เครื่องใหม่ได้เลย ไม่ต้องรอ",
+        "as soon as แปลว่าทันทีที่ ตอนนี้ยังรอให้ผู้อำนวยการเซ็น",
+        "วันพฤหัสคือวันที่เธอจะกลับมา ยังไม่ถึง"
+      ],
+      "form": "gap",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p15",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x08",
+      "stem": "Why does the writer probably ask staff to be gentle with the old copier?",
+      "choices": [
+        "It belongs to the director.",
+        "It is going to be sold.",
+        "It uses too much paper.",
+        "It breaks down easily."
+      ],
+      "answer": 3,
+      "steps": [
+        "เบาะแสมีสองอย่าง \"Be gentle with it\" เบามือกับมันหน่อย และ \"never print more than ten pages at a time\"",
+        "ของแบบไหนที่ต้องเบามือและใช้ทีละน้อย ก็คือของที่พังง่าย",
+        "ข้อเรื่องกระดาษเข้ากับเบาะแสที่สองอย่างเดียว จึงตัดทิ้ง"
+      ],
+      "trap": "ใช้เบาะแสเดียวเรื่องสิบหน้า",
+      "why": [
+        "ผู้อำนวยการเป็นคนเซ็นเอกสารของเครื่องใหม่ ไม่ใช่เจ้าของเครื่องเก่า",
+        "ไม่มีคำไหนพูดถึงการขาย",
+        "จำกัดแค่สิบหน้าต่อครั้ง แต่รวมกับ Be gentle แล้วเป็นเรื่องถนอมเครื่อง ไม่ใช่ประหยัดกระดาษ",
+        "ให้ใช้เบา ๆ และห้ามพิมพ์เกินสิบหน้าต่อครั้ง เพราะกลัวว่าเครื่องจะเสีย"
+      ],
+      "form": "reason",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p16",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x10",
+      "stem": "What can be inferred from the news?",
+      "choices": [
+        "The fire could have hurt many people on another day.",
+        "The factory will never open again.",
+        "The fruit seller started the fire by accident.",
+        "The workers were having a party inside."
+      ],
+      "answer": 0,
+      "steps": [
+        "เขียนคู่กัน ไฟไหม้วันอาทิตย์ กับ คนทำงานราวหกสิบคน \"from Monday to Saturday\"",
+        "ถ้าเกิดวันอื่น จะมีคนอยู่ในโรงงานหลายสิบคน",
+        "could have hurt แปลว่าอาจทำให้เจ็บได้ ใช้คำไม่เกินหลักฐาน"
+      ],
+      "trap": "ผูกคนแจ้งเหตุเข้ากับสาเหตุของไฟเอง",
+      "why": [
+        "วันอื่นมีคนทำงานราวหกสิบคน วันอาทิตย์ไม่มีใครทำงาน จึงไม่มีใครเจ็บ",
+        "เสียหายหนึ่งในสองห้อง never เหมาเกินไป",
+        "เธออยู่อีกฝั่งถนน เห็นควันแล้วโทรแจ้ง ไม่มีเบาะแสว่าเป็นคนทำ",
+        "วันอาทิตย์ไม่ใช่วันทำงาน ไม่มีคำไหนบอกว่ามีคนอยู่ข้างใน"
+      ],
+      "form": "choose",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p17",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x11",
+      "stem": "Where does Pen probably work?",
+      "choices": [
+        "At a post office",
+        "At a hospital",
+        "At a hotel",
+        "At a school"
+      ],
+      "answer": 2,
+      "steps": [
+        "วงเบาะแส \"under the bed in Room 12\" ใต้เตียงห้อง 12 กับ the front desk โต๊ะต้อนรับ",
+        "\"a good trip home\" เดินทางกลับบ้าน แปลว่ามาพักแล้วกลับ",
+        "ที่เดียวที่เข้ากับทุกคำคือโรงแรม"
+      ],
+      "trap": "ใช้คำว่า post หรือ drawing คำเดียว",
+      "why": [
+        "Pen เสนอจะส่งของทางไปรษณีย์ แต่ไปรษณีย์ไม่มีห้องกับเตียง",
+        "โรงพยาบาลก็มีห้องและเตียง แต่คนไข้กลับบ้านคงไม่เขียนว่าเดินทางกลับดีไหม และไม่มีเบาะแสเรื่องหมอ",
+        "มีเลขห้อง มีเตียง มี front desk (โต๊ะต้อนรับ) และคนที่เข้าพักกลับบ้านไปแล้ว",
+        "มีเด็กและภาพวาด แต่ไม่มีเตียงให้ครอบครัวพัก"
+      ],
+      "form": "choose",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p18",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x11",
+      "stem": "What can be inferred from the sentence about the drawing?",
+      "choices": [
+        "The boy forgot it because he was sad.",
+        "The boy wants to be a painter.",
+        "The hotel staff liked it.",
+        "Mrs Lee asked them to keep it."
+      ],
+      "answer": 2,
+      "steps": [
+        "\"It is now on the wall behind the front desk\" ตอนนี้ติดอยู่บนผนังหลังโต๊ะต้อนรับ",
+        "ภาพที่คนไม่ชอบคงไม่มีใครเอาขึ้นผนัง",
+        "ก้าวเดียวถึง พนักงานชอบภาพนี้"
+      ],
+      "trap": "เติมเรื่องความฝันหรือความรู้สึกของเด็กเข้าไปเอง",
+      "why": [
+        "ไม่มีคำไหนบอกความรู้สึกของเด็ก",
+        "วาดรูปแมวหนึ่งรูป ยังไม่พอจะบอกว่าอยากเป็นจิตรกร",
+        "เอาภาพไปติดผนังหลังโต๊ะต้อนรับ ให้คนเห็น แปลว่าชอบ",
+        "Pen เพิ่งบอกให้รู้ว่าเจอภาพ Mrs Lee จึงยังไม่ได้ขออะไร"
+      ],
+      "form": "choose",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p19",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x12",
+      "stem": "What does Boonsri suggest about Mr Rit?",
+      "choices": [
+        "He was too shy to talk to customers.",
+        "He asked for more money than the others.",
+        "He often came to work after the others.",
+        "He was not very good with numbers."
+      ],
+      "answer": 3,
+      "steps": [
+        "ชมตรง ๆ สองเรื่อง มาตรงเวลา และเสียงทางโทรศัพท์",
+        "พอถึงเรื่องตัวเลข กลับขอไม่พูดมาก ถ้าดีก็คงชมเหมือนสองเรื่องแรก",
+        "จึงบอกเป็นนัยว่าไม่เก่งตัวเลข และหยุดแค่ก้าวนี้"
+      ],
+      "trap": "เห็นคำว่า numbers แล้วโยงไปถึงเรื่องเงิน ทั้งที่จดหมายพูดถึงงานที่ใช้ตัวเลข",
+      "why": [
+        "ลูกค้าชอบเสียงที่เป็นมิตรของเขา จึงไม่ใช่คนไม่กล้าคุย",
+        "ไกลเกินไป ไม่พูดเรื่องงานตัวเลขมาก ไม่ได้แปลว่าเขาขอเงินเพิ่ม จดหมายไม่ได้พูดถึงค่าจ้างเลย",
+        "\"He was never late\" ไม่เคยมาสายเลย",
+        "\"I would prefer not to say very much\" ขอไม่พูดมาก หลังจากที่ชมเรื่องอื่นไปแล้ว เป็นวิธีบอกอย่างสุภาพว่าไม่ดี"
+      ],
+      "form": "choose",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p20",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x12",
+      "stem": "For which job would Boonsri most likely recommend Mr Rit?",
+      "choices": [
+        "Answering calls at a taxi company",
+        "Keeping the accounts of a school",
+        "Checking bills at a supermarket",
+        "Counting stock in a warehouse"
+      ],
+      "answer": 0,
+      "steps": [
+        "ขีดเส้นใต้สิ่งที่ชม \"our customers loved his friendly voice on the telephone\"",
+        "สิ่งที่เลี่ยงไม่พูดคือ \"his work with numbers\" งานตัวเลข",
+        "หางานที่ใช้เสียงแต่ไม่ใช้ตัวเลข คืองานรับโทรศัพท์"
+      ],
+      "trap": "เลือกงานที่ฟังดูมั่นคง โดยไม่ดูว่าใช้ตัวเลข",
+      "why": [
+        "ลูกค้าชอบเสียงที่เป็นมิตรของเขาทางโทรศัพท์ จึงเหมาะกับงานรับสาย",
+        "ทำบัญชีเป็นงานตัวเลขโดยตรง",
+        "ต้องใช้ตัวเลขทั้งวัน ซึ่ง Boonsri ไม่อยากพูดถึง",
+        "นับของก็คืองานตัวเลขเหมือนกัน"
+      ],
+      "form": "case",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p21",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x14",
+      "stem": "Why are the large tables and cupboards probably half price?",
+      "choices": [
+        "They are older than the chairs and the lamps.",
+        "There is no room for them in the new shop.",
+        "People in the town do not like them.",
+        "They were damaged on the way to the new shop."
+      ],
+      "answer": 1,
+      "steps": [
+        "เบาะแสแรก \"a smaller shop\" ร้านใหม่เล็กกว่า",
+        "เบาะแสที่สอง เก้าอี้กับโคมไฟราคาเดิมเพราะจะย้ายไปด้วย ของใหญ่จึงไม่ได้ย้ายไป",
+        "ต่อกันได้ว่า ร้านใหม่ไม่มีที่พอสำหรับของชิ้นใหญ่"
+      ],
+      "trap": "เห็นลดครึ่งราคาแล้วคิดว่าของต้องมีปัญหา",
+      "why": [
+        "ไม่มีคำไหนบอกอายุของสินค้า",
+        "ย้ายไปร้านที่เล็กกว่า และของชิ้นเล็กเท่านั้นที่ย้ายไปด้วย ของใหญ่จึงต้องขายให้หมด",
+        "เหตุผลนี้เราเติมเอง เรื่องไม่ได้บอกว่าใครชอบหรือไม่ชอบ",
+        "ยังไม่ได้ย้าย จะย้ายวันที่ 1 เมษายน"
+      ],
+      "form": "reason",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p22",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x15",
+      "stem": "What is the earliest time when Mr Phum can probably collect his car?",
+      "choices": [
+        "Thursday",
+        "Sunday",
+        "Saturday",
+        "Monday"
+      ],
+      "answer": 3,
+      "steps": [
+        "ชิ้นส่วนมาสี่โมงเย็นวันศุกร์ ต้องใช้อีกราวสองชั่วโมง คือหกโมงเย็น",
+        "วันศุกร์ร้านปิดห้าโมง จึงทำไม่ทัน",
+        "เสาร์อาทิตย์ไม่เปิด วันถัดไปที่เปิดคือวันจันทร์"
+      ],
+      "trap": "นับแค่ว่าของมาวันศุกร์แล้วบวกไปหนึ่งวัน",
+      "why": [
+        "วันพฤหัสชิ้นส่วนยังไม่มา ต้องรอถึงเย็นวันศุกร์",
+        "วันอาทิตย์ก็เป็นวันหยุดของร้านเหมือนกัน",
+        "\"we do not open at weekends\" ร้านไม่เปิดเสาร์อาทิตย์ วันเสาร์จึงซ่อมต่อหรือรับรถไม่ได้",
+        "ของมาถึงสี่โมงเย็นวันศุกร์ ต้องใช้สองชั่วโมง แต่ร้านปิดห้าโมงและหยุดเสาร์อาทิตย์ จึงเสร็จวันจันทร์"
+      ],
+      "form": "case",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p23",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.inference",
+      "stimulusId": "ein-x15",
+      "stem": "Which words tell us best that Arthit repairs cars?",
+      "choices": [
+        "\"We need about two hours to put it in.\"",
+        "\"we do not open at weekends\"",
+        "\"As you know, we close at five on Fridays\"",
+        "\"Please do not drive the car before then.\""
+      ],
+      "answer": 0,
+      "steps": [
+        "วงเบาะแส your car makes that noise รถมีเสียง a new part ชิ้นส่วนใหม่",
+        "\"We need about two hours to put it in\" ใช้สองชั่วโมงใส่เข้าไป",
+        "คนที่เข้ากับทุกคำคือช่างซ่อมรถ"
+      ],
+      "trap": "ใช้คำว่า car คำเดียวแล้วเลือกคนขายรถ",
+      "why": [
+        "it คือชิ้นส่วนใหม่ของรถ คนที่ใส่ชิ้นส่วนให้รถคือช่างซ่อม",
+        "ร้านอื่น ๆ ก็หยุดเสาร์อาทิตย์ได้ ไม่ได้บอกว่าเป็นช่าง",
+        "บอกเวลาปิดร้าน แต่ไม่บอกว่าเป็นร้านอะไร",
+        "เพื่อนหรือคนในบ้านก็เตือนแบบนี้ได้"
+      ],
+      "form": "reverse",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p24",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.inference",
+      "stem": "Ning put the letter in an envelope, wrote the address on it and looked in her purse for some coins. What is she probably going to do next?",
+      "choices": [
+        "Buy a stamp",
+        "Write to a bank",
+        "Read the letter",
+        "Throw the letter away"
+      ],
+      "answer": 0,
+      "steps": [
+        "วงเบาะแส envelope ซอง address ที่อยู่ coins เหรียญ",
+        "สามอย่างนี้รวมกันคือกำลังจะส่งจดหมาย",
+        "เหรียญใช้ซื้อแสตมป์"
+      ],
+      "trap": "ใช้คำว่า coins คำเดียว",
+      "why": [
+        "ใส่ซอง เขียนที่อยู่ แล้วหาเหรียญ ขั้นต่อไปก่อนส่งจดหมายคือซื้อแสตมป์",
+        "มีแค่คำว่าเหรียญ ไม่มีเบาะแสเรื่องธนาคาร",
+        "จดหมายใส่ซองเรียบร้อยแล้ว",
+        "คนจะทิ้งคงไม่เขียนที่อยู่และหาเหรียญ"
+      ],
+      "form": "case",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p25",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.inference",
+      "stem": "A: \"Noi lives near the market.\"\nB: \"Noi used to live near the market.\"\nWhat can we infer from B but not from A?",
+      "choices": [
+        "Noi goes to the market every day.",
+        "Noi no longer lives near the market.",
+        "Noi has moved to another town.",
+        "Noi does not like the market."
+      ],
+      "answer": 1,
+      "steps": [
+        "A บอกเรื่องตอนนี้ ยังอยู่แถวตลาด",
+        "B มี used to แปลว่าเคย ตอนนี้ไม่แล้ว",
+        "หยุดแค่ตรงนี้ ย้ายไปไหนหรือเพราะอะไร ไม่มีเบาะแส"
+      ],
+      "trap": "เดินต่อไปอีกก้าวว่าย้ายไปเมืองอื่น",
+      "why": [
+        "ไม่ว่า A หรือ B ก็ไม่ได้บอกว่าไปบ่อยแค่ไหน",
+        "used to แปลว่าเคย ซ่อนเรื่องว่าตอนนี้ไม่ได้อยู่แล้ว",
+        "รู้แค่ว่าไม่ได้อยู่แถวตลาด อาจอยู่เมืองเดิมก็ได้",
+        "ไม่มีคำไหนบอกความรู้สึก การย้ายบ้านมีได้หลายเหตุผล"
+      ],
+      "form": "compare",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p26",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.inference",
+      "stem": "\"Pat arrived twenty minutes after the meeting began, with mud on his shoes.\"\nKai says, \"So Pat is always late.\" What is the mistake?",
+      "choices": [
+        "Twenty minutes is too short to be called late.",
+        "Pat was not really late, because he came to the meeting.",
+        "The mud shows that Pat was at home all morning.",
+        "One late arrival does not tell us about other days."
+      ],
+      "answer": 3,
+      "steps": [
+        "เรื่องบอกเหตุการณ์ครั้งเดียว",
+        "always แปลว่าเสมอ เป็นคำเหมาหมด ถามว่ามีหลักฐานพอไหม",
+        "ไม่พอ วันอื่นเขาอาจมาตรงเวลาทุกครั้ง"
+      ],
+      "trap": "เห็นว่า Pat สายจริง เลยคิดว่าข้อสรุปของ Kai ถูกด้วย",
+      "why": [
+        "มาหลังเริ่มแล้วก็คือสาย ปัญหาอยู่ที่คำว่า always",
+        "มาถึงหลังเริ่มไปยี่สิบนาที คือสายแน่นอน",
+        "โคลนบนรองเท้าบอกว่าเดินข้างนอกมา ไม่ใช่อยู่บ้าน",
+        "รู้แค่ว่าวันนี้สาย always แปลว่าเสมอ ต้องมีหลักฐานมากกว่าหนึ่งวัน"
+      ],
+      "form": "error",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p27",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.inference",
+      "stem": "\"The last bus has left, and there are no taxis at night in our village. Wit has no car.\"\nLin says, \"Nobody can drive Wit home tonight.\" Why can we NOT be sure of this?",
+      "choices": [
+        "Somebody else in the village may have a car.",
+        "The last bus may come back later that night.",
+        "Wit may have his own car after all.",
+        "There may be many taxis at night."
+      ],
+      "answer": 0,
+      "steps": [
+        "Nobody แปลว่าไม่มีใครเลย ให้หาว่ายังมีทางอื่นไหม",
+        "เรื่องตัดทางไปแล้วสามทาง รถเมล์ แท็กซี่ และรถของ Wit เอง",
+        "ยังไม่ได้ตัดรถของคนอื่น ข้อสรุปจึงเกินหลักฐาน"
+      ],
+      "trap": "เห็นว่าเรื่องตัดไปหลายทาง แล้วคิดว่าหมดทุกทางแล้ว",
+      "why": [
+        "รู้แค่ว่า Wit ไม่มีรถ คนอื่นอาจมีรถและไปส่งได้ Nobody จึงเหมาเกินไป",
+        "ถ้าเป็นเที่ยวสุดท้าย ก็ไม่มีเที่ยวต่อไปแล้ว และข้อสรุปพูดถึงการขับรถไปส่ง",
+        "เรื่องบอกไว้ชัดว่า \"Wit has no car\"",
+        "ขัดกับเรื่อง \"there are no taxis at night\""
+      ],
+      "form": "reason",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p28",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stem": "\"The lights were off. When Bua opened the door, twenty friends shouted her name. There was a cake on the table with nine candles on it.\"\nWhich of these can NOT be inferred?",
+      "choices": [
+        "It was probably Bua's birthday.",
+        "The friends brought the cake from a shop.",
+        "Bua did not know about the party.",
+        "The friends arrived before Bua did."
+      ],
+      "answer": 1,
+      "steps": [
+        "โจทย์มี NOT หาข้อที่ชี้เบาะแสไม่ได้",
+        "วันเกิด เบาะแสคือเค้กกับเทียน งานเซอร์ไพรส์ เบาะแสคือปิดไฟ เพื่อนมาก่อน เบาะแสคืออยู่ข้างในแล้ว",
+        "ที่มาของเค้ก หาทั้งเรื่องก็ไม่มี"
+      ],
+      "trap": "คิดว่าเค้กวันเกิดต้องซื้อจากร้านเสมอ",
+      "why": [
+        "เค้ก เทียน และเพื่อนตะโกนชื่อ เข้ากับวันเกิด",
+        "ไม่มีเบาะแสว่าเค้กมาจากไหน อาจทำเองก็ได้",
+        "ปิดไฟรอแล้วตะโกนตอนเปิดประตู เป็นงานที่ทำให้เธอประหลาดใจ",
+        "พอเธอเปิดประตู เพื่อนก็อยู่ข้างในแล้ว"
+      ],
+      "form": "not",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p29",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stem": "\"The lift is out of order again. The stairs are still wet, so please walk slowly.\"\nWhich of these can be inferred?\n(1) The lift has broken down before.\n(2) The stairs became wet some time ago.\n(3) The lift breaks down every week.",
+      "choices": [
+        "(1) and (2) only",
+        "(2) and (3) only",
+        "(1) and (3) only",
+        "(1), (2) and (3)"
+      ],
+      "answer": 0,
+      "steps": [
+        "again แปลว่าอีกครั้ง จึงเคยเกิดมาก่อน (1) ได้",
+        "still แปลว่ายัง คือเปียกอยู่ก่อนแล้วและตอนนี้ยังเปียก (2) ได้",
+        "every week แปลว่าทุกสัปดาห์ ไม่มีหลักฐาน (3) ไม่ได้"
+      ],
+      "trap": "เดินจาก again ไปถึงทุกสัปดาห์",
+      "why": [
+        "again ซ่อนว่าเคยเสียมาก่อน still ซ่อนว่าเปียกมาสักพักแล้วและยังไม่แห้ง",
+        "(1) ได้จาก again ส่วน (3) เหมาเกินหลักฐาน",
+        "(3) again บอกแค่ว่าเคยเสีย ไม่ได้บอกว่าทุกสัปดาห์",
+        "(3) ไม่มีคำไหนบอกความถี่"
+      ],
+      "form": "statements",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p30",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stem": "\"The boat costs 40 baht for an adult and 20 baht for a child. Mrs Wan was the only adult in her group, and she paid 120 baht for everyone.\"\nHow many children were in the group?",
+      "choices": [
+        "Six",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"Mrs Wan was the only adult\" มีผู้ใหญ่คนเดียว จ่าย 40 บาท",
+        "120 ลบ 40 เหลือ 80 บาท เป็นค่าเด็ก",
+        "80 หาร 20 ได้ 4 คน"
+      ],
+      "trap": "ลืมหักตั๋วของผู้ใหญ่ก่อนหาร",
+      "why": [
+        "120 หาร 20 ได้ 6 แต่ลืมหักค่าตั๋วของ Mrs Wan เอง",
+        "ได้จากการคิดว่าผู้ใหญ่สองคนจ่าย 80 แต่เรื่องบอกว่ามีผู้ใหญ่คนเดียว",
+        "อาจคิดว่า 120 หาร 40 ได้ 3 แต่ 40 คือราคาผู้ใหญ่",
+        "120 ลบค่าผู้ใหญ่ 40 เหลือ 80 หารคนละ 20 ได้สี่คน"
+      ],
+      "form": "count",
+      "unit": "en-inference"
+    },
+    {
+      "id": "en-inference-p31",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.inference",
+      "stem": "Which text lets us infer that the speaker has NOT eaten yet?",
+      "choices": [
+        "\"Lunch was lovely, and I could not finish the last piece of cake.\"",
+        "\"I will join you as soon as I finish my lunch. The rice is nearly ready.\"",
+        "\"I am washing the plates, and then I will call you.\"",
+        "\"Please take my plate away. I have to go back to work now.\""
+      ],
+      "answer": 1,
+      "steps": [
+        "หาข้อที่มีเบาะแสว่ายังไม่ได้กิน",
+        "as soon as I finish แปลว่าทันทีที่กินเสร็จ ตอนนี้ยังไม่เสร็จ และข้าวยังไม่สุกดี",
+        "อีกสามข้อมีเบาะแสว่ากินแล้ว เค้กชิ้นสุดท้าย เก็บจาน ล้างจาน"
+      ],
+      "trap": "เห็นคำว่า finish แล้วคิดว่ากินเสร็จแล้ว",
+      "why": [
+        "กินแล้วจนอิ่ม กินเค้กชิ้นสุดท้ายไม่หมด",
+        "ข้าวใกล้สุก จึงยังไม่ได้เริ่มกิน และ as soon as บอกว่ามื้อเที่ยงยังไม่เสร็จ",
+        "กำลังล้างจาน จึงน่าจะกินไปแล้ว",
+        "ให้เก็บจาน แปลว่ากินเสร็จแล้ว"
+      ],
+      "form": "reverse",
+      "unit": "en-inference"
+    }
+  ]
+}

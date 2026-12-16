@@ -1,0 +1,1069 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "grammar-compare-p01",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.comparison",
+      "stem": "Winter nights are _____ than summer nights, so we sleep more in winter.",
+      "choices": [
+        "more long",
+        "longer",
+        "long",
+        "longest"
+      ],
+      "answer": 1,
+      "steps": [
+        "ขีดเส้นใต้ than",
+        "long (ยาว) พยางค์เดียว เติม er",
+        "แปลว่า กลางคืนหน้าหนาวยาวกว่าหน้าร้อน หน้าหนาวเราจึงนอนมากกว่า"
+      ],
+      "trap": "จำว่า กว่า คือ more แล้วใส่กับทุกคำ",
+      "why": [
+        "long เป็นคำสั้น เติม er ไม่ใช้ more",
+        "มี than เทียบกลางคืนสองฤดู long เติม er",
+        "มี than ต้องใช้รูป กว่า ไม่ใช่คำธรรมดา",
+        "longest แปลว่า ยาวที่สุด ไม่คู่กับ than"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p02",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.comparison",
+      "stem": "This is the _____ shop in the whole town. No other shop opened before it.",
+      "choices": [
+        "oldest",
+        "older",
+        "more older",
+        "most old"
+      ],
+      "answer": 0,
+      "steps": [
+        "ประโยคหลังบอกว่า ไม่มีร้านไหนเปิดก่อน",
+        "in the whole town แปลว่า ในทั้งเมือง เป็นทั้งกลุ่ม",
+        "มี the แล้ว เติม oldest แปลว่า เก่าแก่ที่สุด"
+      ],
+      "trap": "เห็น before แล้วคิดว่าเทียบแค่สองร้าน",
+      "why": [
+        "in the whole town เทียบกับทุกร้านในเมือง ใช้ the oldest",
+        "older ใช้เทียบสองสิ่ง แต่นี่เทียบกับทั้งเมือง",
+        "more กับ er ซ้ำกัน และต้องการรูป ที่สุด",
+        "old เป็นคำสั้น เติม est ไม่ใช้ most"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p03",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.comparison",
+      "stem": "My handwriting is bad, but my brother's is even _____. He can't read it himself.",
+      "choices": [
+        "more bad",
+        "badder",
+        "worse",
+        "worst"
+      ],
+      "answer": 2,
+      "steps": [
+        "handwriting แปลว่า ลายมือ",
+        "but บอกว่าเทียบลายมือสองคน และ even แปลว่า ยิ่ง ใช้คู่กับรูป กว่า",
+        "แปลว่า ลายมือฉันแย่ แต่ของน้องแย่กว่า ขนาดเจ้าตัวยังอ่านไม่ออก"
+      ],
+      "trap": "เห็นว่าแย่มาก จึงเลือก worst",
+      "why": [
+        "bad ไม่ใช้ more แต่เปลี่ยนเป็น worse",
+        "bad ไม่เติม er แต่เปลี่ยนทั้งคำ",
+        "เทียบลายมือสองคน bad เปลี่ยนเป็น worse แปลว่า แย่กว่า",
+        "worst แปลว่า แย่ที่สุด ใช้กับทั้งกลุ่ม แต่นี่เทียบสองคน และ even คู่กับรูป กว่า"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p04",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.comparison",
+      "stem": "Could you walk _____? My legs are short, and I can't keep up with you.",
+      "choices": [
+        "very slower",
+        "more slowly",
+        "most slowly",
+        "more slower"
+      ],
+      "answer": 1,
+      "steps": [
+        "keep up with แปลว่า ตามทัน",
+        "เทียบกับความเร็วตอนนี้ ถึงไม่มี than ก็ใช้รูป กว่า",
+        "แปลว่า ช่วยเดินช้าลงหน่อยได้ไหม ขาฉันสั้น ตามคุณไม่ทัน"
+      ],
+      "trap": "ไม่เห็น than จึงคิดว่าไม่ได้เทียบอะไร",
+      "why": [
+        "very ใช้กับรูป กว่า ไม่ได้",
+        "บอกว่าเดินอย่างไร ใช้ slowly ใส่ more แปลว่า ช้ากว่านี้",
+        "most แปลว่า ที่สุด แต่ขอแค่ให้ช้ากว่าตอนนี้",
+        "more กับ er ซ้ำกัน"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p05",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "Be careful with this box. It is _____ heavier than it looks.",
+      "choices": [
+        "too",
+        "very",
+        "a lot",
+        "more"
+      ],
+      "answer": 2,
+      "steps": [
+        "หลังช่องว่างคือ heavier (หนักกว่า)",
+        "บอกว่ากว่ามาก ใช้ much, far หรือ a lot",
+        "แปลว่า ระวังกล่องนี้นะ มันหนักกว่าที่เห็นเยอะ"
+      ],
+      "trap": "a lot ดูเหมือนต้องคู่กับ of จึงตัดทิ้ง",
+      "why": [
+        "too ใช้กับคำธรรมดา เช่น too heavy",
+        "very ใช้กับ heavy ไม่ใช้กับ heavier",
+        "heavier เป็นรูป กว่า ใช้ a lot บอกว่ากว่ามาก",
+        "heavier แปลว่า หนักกว่า อยู่แล้ว ไม่ใส่ more ซ้ำ"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p06",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.comparison",
+      "stem": "My new flat is _____ expensive than my old one, so now I can save some money every month.",
+      "choices": [
+        "as",
+        "less",
+        "least",
+        "more"
+      ],
+      "answer": 1,
+      "steps": [
+        "flat แปลว่า ห้องเช่า ห้องชุด",
+        "มี than จึงเหลือ more กับ less",
+        "เก็บเงินได้ทุกเดือน แสดงว่าห้องใหม่ถูกกว่า ใช้ less"
+      ],
+      "trap": "เห็น expensive than แล้วใส่ more ทันที โดยไม่อ่านครึ่งหลัง",
+      "why": [
+        "as คู่กับ as ไม่คู่กับ than",
+        "เก็บเงินได้ แปลว่าห้องใหม่ถูกกว่า less expensive แปลว่า แพงน้อยกว่า",
+        "least แปลว่า น้อยที่สุด ไม่คู่กับ than",
+        "more expensive แปลว่า แพงกว่า ไม่เข้ากับการเก็บเงินได้"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p07",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "My sister earns twice as _____ as I do, so she paid for dinner.",
+      "choices": [
+        "most",
+        "more",
+        "better",
+        "much"
+      ],
+      "answer": 3,
+      "steps": [
+        "earns แปลว่า หาเงินได้",
+        "twice as ... as แปลว่า เป็นสองเท่าของ",
+        "แปลว่า พี่สาวฉันหาเงินได้เป็นสองเท่าของฉัน เลยเป็นคนเลี้ยงข้าวเย็น"
+      ],
+      "trap": "เงินมากกว่า จึงเลือก more",
+      "why": [
+        "most แปลว่า มากที่สุด ไม่อยู่ระหว่าง as กับ as",
+        "more คู่กับ than ไม่อยู่ระหว่าง as กับ as",
+        "better แปลว่า ดีกว่า คู่กับ than",
+        "ระหว่าง as กับ as ใช้คำธรรมดา พูดถึงเงินใช้ much"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p08",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "The match ended 2 to 2. They scored as _____ goals as we did.",
+      "choices": [
+        "many",
+        "much",
+        "most",
+        "more"
+      ],
+      "answer": 0,
+      "steps": [
+        "scored แปลว่า ทำประตูได้ ผล 2 ต่อ 2 คือเท่ากัน",
+        "เท่ากันใช้ as ... as ตรงกลางเป็นคำธรรมดา",
+        "goals มี s นับได้ ใช้ many"
+      ],
+      "trap": "จำ as much as เป็นชุดเดียว แล้วไม่ดูคำนาม",
+      "why": [
+        "goals นับได้ และอยู่ระหว่าง as กับ as ใช้ many แปลว่า ยิงได้เท่าเรา",
+        "much ใช้กับของที่ไม่นับเป็นชิ้น แต่ goals (ประตู) นับได้",
+        "most แปลว่า มากที่สุด ไม่อยู่ระหว่าง as กับ as",
+        "more คู่กับ than และผลเสมอ ไม่มีใครมากกว่า"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p09",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "We looked at ten rooms in the hotel. This one has _____ view. You can see the whole bay.",
+      "choices": [
+        "the best",
+        "the most good",
+        "the better",
+        "better"
+      ],
+      "answer": 0,
+      "steps": [
+        "ten rooms แปลว่า สิบห้อง เลือกห้องเดียวจากทั้งกลุ่ม",
+        "good, better, best ตัวท้ายแปลว่า ดีที่สุด",
+        "แปลว่า ห้องนี้วิวดีที่สุด เห็นอ่าวทั้งอ่าว"
+      ],
+      "trap": "ลืมว่า good เปลี่ยนทั้งคำ แล้วใส่ most",
+      "why": [
+        "เทียบกับสิบห้อง good เปลี่ยนเป็น the best",
+        "good ไม่ใช้ most แต่เปลี่ยนเป็น best",
+        "มีสิบห้อง ต้องใช้รูป ที่สุด",
+        "view นับได้ ถ้าใช้ better ต้องมี a และนี่เทียบทั้งสิบห้อง"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p10",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "The station is _____ from my house than the school is, so I take a bus to the station.",
+      "choices": [
+        "farthest",
+        "farther",
+        "far",
+        "more far"
+      ],
+      "answer": 1,
+      "steps": [
+        "than อยู่ไกลจากช่องว่างหน่อย ให้หาจนเจอ",
+        "เทียบสถานีกับโรงเรียน สองที่",
+        "แปลว่า สถานีอยู่ไกลจากบ้านฉันกว่าโรงเรียน ฉันเลยนั่งรถเมล์ไปสถานี"
+      ],
+      "trap": "than ไม่ได้อยู่ติดช่องว่าง จึงไม่เห็น",
+      "why": [
+        "farthest แปลว่า ไกลที่สุด ไม่คู่กับ than",
+        "far เปลี่ยนเป็น farther แปลว่า ไกลกว่า คู่กับ than",
+        "มี than ต้องใช้รูป กว่า",
+        "far ไม่ใช้ more แต่เปลี่ยนเป็น farther"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p11",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.comparison",
+      "stem": "There were three tests. The second was _____ than the first, but the last one was _____ of all.",
+      "choices": [
+        "harder / harder",
+        "the hardest / harder",
+        "harder / the hardest",
+        "hard / the hardest"
+      ],
+      "answer": 2,
+      "steps": [
+        "ช่องแรกเทียบครั้งที่สองกับครั้งแรก มี than",
+        "ช่องหลังมี of all แปลว่า ในทั้งหมด",
+        "แปลว่า ครั้งที่สองยากกว่าครั้งแรก แต่ครั้งสุดท้ายยากที่สุด"
+      ],
+      "trap": "ช่องแรกใช้ harder แล้วใช้รูปเดิมต่อ",
+      "why": [
+        "ช่องแรกถูก แต่ of all เทียบทั้งสามครั้ง ต้องเป็น the hardest",
+        "สลับช่องกัน than คู่กับ harder ส่วน of all คู่กับ the hardest",
+        "ช่องแรกมี than ใช้ harder ช่องหลังมี of all ใช้ the hardest",
+        "ช่องหลังถูก แต่ช่องแรกมี than ต้องเป็น harder"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p12",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.comparison",
+      "stem": "Wan types as _____ as Ben, but she makes _____ mistakes than he does.",
+      "choices": [
+        "quicker / many",
+        "quicker / more",
+        "quickly / most",
+        "quickly / more"
+      ],
+      "answer": 3,
+      "steps": [
+        "ช่องแรกอยู่ระหว่าง as กับ as และบอกว่า types อย่างไร",
+        "ช่องหลังมี than และ mistakes (ที่ผิด) จึงใช้ more",
+        "แปลว่า วรรณพิมพ์เร็วเท่าเบน แต่พิมพ์ผิดมากกว่า"
+      ],
+      "trap": "เห็น than ท้ายประโยค แล้วใช้รูป กว่า ทั้งสองช่อง",
+      "why": [
+        "ช่องแรกใช้คำธรรมดา และ many ไม่คู่กับ than",
+        "ช่องหลังถูก แต่ระหว่าง as กับ as ใช้คำธรรมดา",
+        "ช่องแรกถูก แต่ than คู่กับ more ไม่ใช่ most",
+        "ช่องแรกบอกว่าพิมพ์อย่างไร ใช้ quickly ช่องหลังมี than ใช้ more"
+      ],
+      "unit": "grammar-compare",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-compare-p13",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.comparison",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "My cat is fattest than yours.",
+        "My cat is fater than yours.",
+        "My cat is more fat than yours.",
+        "My cat is fatter than yours."
+      ],
+      "answer": 3,
+      "steps": [
+        "ทุกประโยคมี than ต้องใช้รูป กว่า",
+        "fat (อ้วน) พยางค์เดียว เติม er และเพิ่มพยัญชนะท้าย",
+        "แปลว่า แมวฉันอ้วนกว่าของคุณ"
+      ],
+      "trap": "มองข้ามว่า fater มี t ตัวเดียว",
+      "why": [
+        "fattest แปลว่า อ้วนที่สุด ไม่คู่กับ than",
+        "ต้องเพิ่ม t อีกตัว เป็น fatter",
+        "fat เป็นคำสั้น เติม er ไม่ใช้ more",
+        "fat เพิ่ม t แล้วเติม er คู่กับ than"
+      ],
+      "unit": "grammar-compare",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-compare-p14",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "\"The bus is cheaper than the train.\"\n\nWhich sentence means the same?",
+      "choices": [
+        "The train is less expensive than the bus.",
+        "The bus is as expensive as the train.",
+        "The train is more expensive than the bus.",
+        "The bus is not as cheap as the train."
+      ],
+      "answer": 2,
+      "steps": [
+        "ประโยคเดิม รถเมล์ถูกกว่า รถไฟแพงกว่า",
+        "สลับประธานเป็นรถไฟ ต้องเปลี่ยนถูกเป็นแพงด้วย",
+        "more expensive than แปลว่า แพงกว่า"
+      ],
+      "trap": "เห็น not หรือ less แล้วแปลไม่จบประโยค",
+      "why": [
+        "แปลว่า รถไฟถูกกว่ารถเมล์ กลับด้าน",
+        "แปลว่า แพงเท่ากัน แต่ประโยคเดิมบอกว่าไม่เท่า",
+        "รถไฟแพงกว่า ก็คือรถเมล์ถูกกว่า",
+        "แปลว่า รถเมล์ไม่ถูกเท่ารถไฟ คือรถไฟถูกกว่า กลับด้าน"
+      ],
+      "unit": "grammar-compare",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-compare-p15",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "\"Nobody in the village is older than Grandma Bua.\"\n\nWhat do we know about her?",
+      "choices": [
+        "She is not as old as her neighbours.",
+        "She is the youngest person in the village.",
+        "She is older than only one neighbour.",
+        "She is the oldest person in the village."
+      ],
+      "answer": 3,
+      "steps": [
+        "Nobody แปลว่า ไม่มีใคร",
+        "ไม่มีใครในหมู่บ้านอายุมากกว่ายายบัว",
+        "ก็คือยายบัวอายุมากที่สุด the oldest"
+      ],
+      "trap": "อ่าน Nobody ผ่าน ๆ แล้วแปลว่า มีคนแก่กว่า",
+      "why": [
+        "แปลว่า เธออายุไม่มากเท่าเพื่อนบ้าน กลับด้าน",
+        "youngest แปลว่า อายุน้อยที่สุด กลับด้าน",
+        "ไม่มีใครแก่กว่าเธอเลย จึงไม่ใช่แค่คนเดียว",
+        "ไม่มีใครแก่กว่า แปลว่าเธออายุมากที่สุด"
+      ],
+      "unit": "grammar-compare",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-compare-p16",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.comparison",
+      "stem": "\"This chair is _____ than that one.\"\n\nWhich words do NOT fit the blank?",
+      "choices": [
+        "much lighter",
+        "less expensive",
+        "most useful",
+        "more useful"
+      ],
+      "answer": 2,
+      "steps": [
+        "ข้างหลังมี than ต้องใช้รูป กว่า",
+        "รูป กว่า คือคำที่มี er, more หรือ less",
+        "most เป็นรูป ที่สุด จึงใช้ไม่ได้"
+      ],
+      "trap": "less แปลว่า น้อย จึงคิดว่าใช้กับ than ไม่ได้",
+      "why": [
+        "ใช้ได้ แปลว่า เบากว่ามาก",
+        "ใช้ได้ แปลว่า แพงน้อยกว่า คือถูกกว่า",
+        "most แปลว่า ที่สุด ไม่คู่กับ than จึงใช้ไม่ได้",
+        "ใช้ได้ คำยาวใส่ more แปลว่า มีประโยชน์กว่า"
+      ],
+      "unit": "grammar-compare",
+      "form": "not"
+    },
+    {
+      "id": "grammar-compare-p17",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "Which sentence is NOT correct?",
+      "choices": [
+        "This is the most easiest way.",
+        "This way is much easier.",
+        "This is the easiest way.",
+        "This way is as easy as that one."
+      ],
+      "answer": 0,
+      "steps": [
+        "easy เปลี่ยนเป็น easier และ easiest",
+        "ดูว่ามีคำไหนบอกซ้ำสองครั้ง",
+        "most กับ est แปลว่า ที่สุด ทั้งคู่ ใช้พร้อมกันไม่ได้"
+      ],
+      "trap": "most easiest ฟังดูหนักแน่น จึงไม่เห็นว่าซ้ำ",
+      "why": [
+        "easiest แปลว่า ง่ายที่สุด อยู่แล้ว ใส่ most ซ้ำไม่ได้",
+        "ถูกแล้ว much ใช้กับรูป กว่า ได้",
+        "ถูกแล้ว the + easiest",
+        "ถูกแล้ว ระหว่าง as กับ as ใช้คำธรรมดา"
+      ],
+      "unit": "grammar-compare",
+      "form": "not"
+    },
+    {
+      "id": "grammar-compare-p18",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "Tom is as tall as Nan. Nan is taller than Fai.\n\nWhich of these are true?\n\n(1) Tom is taller than Fai.\n(2) Fai is the shortest of the three.\n(3) Nan is taller than Tom.",
+      "choices": [
+        "(1) and (2)",
+        "(1) only",
+        "(2) and (3)",
+        "(1) and (3)"
+      ],
+      "answer": 0,
+      "steps": [
+        "as tall as แปลว่า สูงเท่ากัน ทอมเท่ากับแนน",
+        "แนนสูงกว่าฝ้าย ทอมก็สูงกว่าฝ้ายด้วย",
+        "ฝ้ายเตี้ยที่สุดในสามคน ส่วนแนนกับทอมเท่ากัน"
+      ],
+      "trap": "แปล as tall as ว่า สูงกว่า",
+      "why": [
+        "ทอมสูงเท่าแนน และแนนสูงกว่าฝ้าย ทอมจึงสูงกว่าฝ้าย และฝ้ายเตี้ยที่สุด",
+        "ข้อความ 2 ก็ถูก ฝ้ายเตี้ยกว่าทั้งสองคน",
+        "ข้อความ 3 ผิด as tall as แปลว่า สูงเท่ากัน",
+        "ข้อความ 3 ผิด ทอมกับแนนสูงเท่ากัน ไม่มีใครสูงกว่า"
+      ],
+      "unit": "grammar-compare",
+      "form": "statements"
+    },
+    {
+      "id": "grammar-compare-p19",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.comparison",
+      "stem": "\"Her bag is _____ mine.\"\n\nWhich words fit the blank?\n\n(1) the same as\n(2) as big as\n(3) the same like\n(4) bigger than",
+      "choices": [
+        "(3) and (4) only",
+        "(1), (2) and (4)",
+        "(2) and (4) only",
+        "(1), (2) and (3)"
+      ],
+      "answer": 1,
+      "steps": [
+        "จับคู่คำ the same คู่กับ as, as big คู่กับ as, bigger คู่กับ than",
+        "ข้อความ 3 เป็น the same like จับคู่ผิด",
+        "ที่เหลือใช้ได้ทั้งหมด"
+      ],
+      "trap": "แปล the same like ว่า เหมือนกับ แล้วคิดว่าถูก",
+      "why": [
+        "the same like ใช้ไม่ได้ ต้องเป็น the same as",
+        "the same as เหมือนกับ as big as ใหญ่เท่ากับ bigger than ใหญ่กว่า ถูกทั้งสามแบบ",
+        "the same as ก็ใช้ได้ แปลว่า เหมือนกับ",
+        "the same คู่กับ as ไม่ใช่ like และ bigger than ก็ใช้ได้"
+      ],
+      "unit": "grammar-compare",
+      "form": "statements"
+    },
+    {
+      "id": "grammar-compare-p20",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.comparison",
+      "stem": "Noodles: 40 baht\nFried rice: 50 baht\nSoup: 60 baht\nCurry: 60 baht\n\nHow many of these dishes are more expensive than the fried rice?",
+      "choices": [
+        "One",
+        "None",
+        "Three",
+        "Two"
+      ],
+      "answer": 3,
+      "steps": [
+        "fried rice แปลว่า ข้าวผัด 50 บาท",
+        "more expensive than แปลว่า แพงกว่า คือเกิน 50 บาท",
+        "ซุป 60 และแกง 60 รวมสองจาน"
+      ],
+      "trap": "ซุปกับแกงราคาเท่ากัน จึงนับเป็นหนึ่ง",
+      "why": [
+        "ซุปกับแกงราคา 60 บาททั้งคู่ นับสองจาน",
+        "60 มากกว่า 50 จึงมีจานที่แพงกว่า",
+        "ก๋วยเตี๋ยว 40 บาท ถูกกว่าข้าวผัด ไม่นับ",
+        "ซุปกับแกง จานละ 60 บาท แพงกว่าข้าวผัด 50 บาท"
+      ],
+      "unit": "grammar-compare",
+      "form": "count"
+    },
+    {
+      "id": "grammar-compare-p21",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "(1) Today is better than yesterday.\n(2) Today is the goodest day of my life.\n(3) Today is as better as yesterday.\n(4) Today is the best day of my life.\n\nHow many of these sentences are correct?",
+      "choices": [
+        "Three",
+        "Two",
+        "Four",
+        "One"
+      ],
+      "answer": 1,
+      "steps": [
+        "good, better, best เปลี่ยนทั้งคำ ไม่มี goodest",
+        "better คู่กับ than ประโยค 1 ถูก แต่ as better as ผิด",
+        "the best day of my life แปลว่า วันที่ดีที่สุดในชีวิต ถูก"
+      ],
+      "trap": "อ่านแล้วแปลได้ จึงนับว่าถูก",
+      "why": [
+        "goodest ไม่มีอยู่จริง และระหว่าง as กับ as ต้องเป็น good",
+        "ประโยค 1 กับ 4 ถูก",
+        "ประโยค 2 ต้องเป็น best ประโยค 3 ต้องเป็น as good as",
+        "ถูกสองประโยค better than กับ the best ใช้ถูกทั้งคู่"
+      ],
+      "unit": "grammar-compare",
+      "form": "count"
+    },
+    {
+      "id": "grammar-compare-p22",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "Which two halves go together?",
+      "choices": [
+        "She is the best singer / than her sister.",
+        "She sings as well / than her sister.",
+        "She sings better / as her sister.",
+        "She is the best singer / in the school."
+      ],
+      "answer": 3,
+      "steps": [
+        "the best คู่กับคำที่บอกกลุ่ม",
+        "better คู่กับ than ส่วน as well คู่กับ as",
+        "มีคู่เดียวที่ครบคือ the best singer in the school"
+      ],
+      "trap": "ดูแต่ความหมายว่าร้องเพลงเก่ง โดยไม่จับคู่คำ",
+      "why": [
+        "than คู่กับ better ไม่ใช่ the best",
+        "as well คู่กับ as ไม่ใช่ than",
+        "better คู่กับ than ไม่ใช่ as",
+        "the best ใช้กับทั้งกลุ่ม in the school แปลว่า ในโรงเรียน"
+      ],
+      "unit": "grammar-compare",
+      "form": "match"
+    },
+    {
+      "id": "grammar-compare-p23",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.comparison",
+      "stem": "Which three words belong together?",
+      "choices": [
+        "far / farer / farthest",
+        "many / more / morest",
+        "bad / worse / worst",
+        "good / better / goodest"
+      ],
+      "answer": 2,
+      "steps": [
+        "อ่านเรียงคำธรรมดา กว่า ที่สุด",
+        "good, better, best และ far, farther, farthest และ many, more, most",
+        "ชุดที่ถูกครบคือ bad, worse, worst"
+      ],
+      "trap": "จำได้สองรูปแรกแล้วไม่ตรวจรูปที่สาม",
+      "why": [
+        "ตัวกลางต้องเป็น farther",
+        "ตัวท้ายต้องเป็น most",
+        "แย่ แย่กว่า แย่ที่สุด ถูกทั้งสามรูป",
+        "ตัวท้ายต้องเป็น best"
+      ],
+      "unit": "grammar-compare",
+      "form": "match"
+    },
+    {
+      "id": "grammar-compare-p24",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.comparison",
+      "stem": "\"This river is the longer in the country. No other river is longer.\"\n\nHow can we correct the first sentence?",
+      "choices": [
+        "Change \"longer\" to \"more long.\"",
+        "Change \"in\" to \"than.\"",
+        "Change \"longer\" to \"most long.\"",
+        "Change \"longer\" to \"longest.\""
+      ],
+      "answer": 3,
+      "steps": [
+        "in the country แปลว่า ในประเทศ เป็นทั้งกลุ่ม",
+        "ประโยคหลังบอกว่า ไม่มีแม่น้ำสายไหนยาวกว่า คือยาวที่สุด",
+        "จึงต้องเป็น the longest"
+      ],
+      "trap": "ประโยคหลังใช้ longer จึงคิดว่าประโยคแรกถูกด้วย",
+      "why": [
+        "long เป็นคำสั้น ไม่ใช้ more และต้องการรูป ที่สุด",
+        "the longer than ใช้ไม่ได้ และแม่น้ำไม่ได้เทียบกับประเทศ",
+        "long เป็นคำสั้น เติม est ไม่ใช้ most",
+        "in the country เทียบกับทุกสาย มี the แล้ว ใช้ longest"
+      ],
+      "unit": "grammar-compare",
+      "form": "error"
+    },
+    {
+      "id": "grammar-compare-p25",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "\"My brother is as taller as my father.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"taller\" to \"tall.\"",
+        "Change \"taller\" to \"tallest.\"",
+        "Change the second \"as\" to \"than.\"",
+        "Change the first \"as\" to \"more.\""
+      ],
+      "answer": 0,
+      "steps": [
+        "มี as สองตัว แปลว่า เท่ากับ",
+        "ตรงกลางต้องเป็นคำธรรมดา tall",
+        "แปลว่า น้องชายฉันสูงเท่าพ่อ"
+      ],
+      "trap": "เปลี่ยนแค่ as เป็น than โดยลืมว่ามี as อีกตัว",
+      "why": [
+        "ระหว่าง as กับ as ใช้คำธรรมดา",
+        "tallest ใช้กับทั้งกลุ่ม ไม่อยู่ระหว่าง as กับ as",
+        "ได้ as taller than ยังมี as เกินอยู่",
+        "ได้ more taller as ซ้ำกับ er และ as ก็ผิดคู่"
+      ],
+      "unit": "grammar-compare",
+      "form": "error"
+    },
+    {
+      "id": "grammar-compare-p26",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "Which sentence has a mistake?",
+      "choices": [
+        "The sea is very calm today.",
+        "The sea is much calmer today.",
+        "The sea is calmer than yesterday.",
+        "The sea is very calmer today."
+      ],
+      "answer": 3,
+      "steps": [
+        "calm แปลว่า สงบ คลื่นลมเบา",
+        "very คู่กับ calm ส่วน much คู่กับ calmer",
+        "ประโยคที่จับคู่ผิดคือ very calmer"
+      ],
+      "trap": "แปลว่า สงบกว่ามาก ได้ความ จึงไม่เห็นว่าผิด",
+      "why": [
+        "ถูกแล้ว very ใช้กับคำธรรมดา",
+        "ถูกแล้ว much ใช้กับรูป กว่า",
+        "ถูกแล้ว calmer คู่กับ than",
+        "very ใช้กับ calm ไม่ใช้กับ calmer ต้องเป็น much calmer"
+      ],
+      "unit": "grammar-compare",
+      "form": "error"
+    },
+    {
+      "id": "grammar-compare-p27",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.comparison",
+      "stem": "A shop's sign says: \"We have the lowest prices in town. Our bread is fresher than you think, our staff are always helpful, and our cakes are the more delicious in the city.\"\n\nWhich words must the shop change?",
+      "choices": [
+        "fresher than you think",
+        "the more delicious",
+        "always helpful",
+        "the lowest prices"
+      ],
+      "answer": 1,
+      "steps": [
+        "ดูทีละจุดว่าเทียบกับอะไร",
+        "in the city เป็นทั้งกลุ่ม ต้องใช้รูป ที่สุด",
+        "delicious (อร่อย) เป็นคำยาว ใช้ the most delicious"
+      ],
+      "trap": "เห็น the แล้วคิดว่าเป็นรูป ที่สุด แล้ว",
+      "why": [
+        "fresher คู่กับ than ถูกแล้ว",
+        "in the city เทียบกับทั้งเมือง ต้องเป็น the most delicious",
+        "ไม่ได้เทียบกับใคร ใช้คำธรรมดาถูกแล้ว",
+        "in town เทียบกับทั้งเมือง the lowest ถูกแล้ว"
+      ],
+      "unit": "grammar-compare",
+      "form": "error"
+    },
+    {
+      "id": "grammar-compare-p28",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "\"This lesson is much easier than the last one.\"\n\nWhy can't we say \"very easier\"?",
+      "choices": [
+        "\"Easier\" must always follow \"more.\"",
+        "\"Very\" is used only about people.",
+        "\"Very\" goes with \"easy,\" not \"easier.\"",
+        "\"Very\" never goes before an adjective."
+      ],
+      "answer": 2,
+      "steps": [
+        "easier แปลว่า ง่ายกว่า เป็นรูป กว่า",
+        "very ใช้กับคำธรรมดา เช่น very easy",
+        "แปลว่า บทนี้ง่ายกว่าบทที่แล้วมาก"
+      ],
+      "trap": "รู้ว่าผิด แต่บอกไม่ได้ว่า very ใช้กับคำแบบไหน",
+      "why": [
+        "easier มี er แล้ว ไม่ใส่ more",
+        "very ใช้กับของก็ได้ เช่น very easy lesson",
+        "very ใช้กับคำธรรมดา ส่วนรูป กว่า ใช้ much",
+        "very อยู่หน้าคำคุณศัพท์ได้ เช่น very hot"
+      ],
+      "unit": "grammar-compare",
+      "form": "reason"
+    },
+    {
+      "id": "grammar-compare-p29",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.comparison",
+      "stem": "\"Gold is more expensive than silver.\"\n\nWhy do we use \"more\" here?",
+      "choices": [
+        "\"Expensive\" ends in the letter \"e.\"",
+        "Gold is something we can't count.",
+        "\"Expensive\" is a long word.",
+        "We are comparing a whole group."
+      ],
+      "answer": 2,
+      "steps": [
+        "silver แปลว่า เงิน (โลหะ)",
+        "มี than เทียบสองอย่าง ใช้รูป กว่า",
+        "expensive ออกเสียงสามครั้ง เป็นคำยาว จึงใช้ more"
+      ],
+      "trap": "สับสนกับ more ที่แปลว่า เพิ่ม แล้วคิดเรื่องการนับ",
+      "why": [
+        "large ก็ลงท้ายด้วย e แต่เติม r เป็น larger ได้",
+        "more ตรงนี้ไม่เกี่ยวกับการนับ แต่อยู่หน้า expensive",
+        "คำยาวไม่เติม er ต้องใส่ more ข้างหน้า",
+        "เทียบแค่สองอย่าง ทองกับเงิน ถ้าทั้งกลุ่มจะใช้ most"
+      ],
+      "unit": "grammar-compare",
+      "form": "reason"
+    },
+    {
+      "id": "grammar-compare-p30",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "A: \"Dan runs as fast as Joe.\"\nB: \"Dan doesn't run as fast as Joe.\"\n\nWho is faster in each sentence?",
+      "choices": [
+        "A: nobody; B: Joe",
+        "A: Joe; B: nobody",
+        "A: Dan; B: Joe",
+        "A: nobody; B: Dan"
+      ],
+      "answer": 0,
+      "steps": [
+        "as fast as แปลว่า เร็วเท่า",
+        "ใส่ doesn't แปลว่า ไม่เร็วเท่า",
+        "คนที่อยู่หลัง as ตัวที่สองคือคนที่เร็วกว่า ใน B คือโจ"
+      ],
+      "trap": "คิดว่า not as ... as แปลว่า แค่ไม่เท่ากัน แต่ไม่รู้ใครมากกว่า",
+      "why": [
+        "A แปลว่า วิ่งเร็วเท่ากัน B แปลว่า แดนวิ่งไม่เร็วเท่าโจ โจจึงเร็วกว่า",
+        "as fast as แปลว่า เท่ากัน ส่วน B ไม่เท่ากันแล้ว",
+        "B ถูก แต่ as fast as แปลว่า เท่ากัน ไม่ใช่แดนเร็วกว่า",
+        "A ถูก แต่ doesn't บอกว่าแดนสู้โจไม่ได้"
+      ],
+      "unit": "grammar-compare",
+      "form": "compare"
+    },
+    {
+      "id": "grammar-compare-p31",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "A: \"She is the best player in our team.\"\nB: \"She is a better player than Kim.\"\n\nWho is she compared with?",
+      "choices": [
+        "A: the whole team; B: one player",
+        "A: the whole team; B: the whole team",
+        "A: one player; B: the whole team",
+        "A: one player; B: one player"
+      ],
+      "answer": 0,
+      "steps": [
+        "the best แปลว่า ดีที่สุด ดูกลุ่มที่ in our team",
+        "better than Kim แปลว่า เก่งกว่าคิม",
+        "B ไม่ได้บอกว่าเธอเก่งกว่าคนอื่นในทีมด้วยไหม"
+      ],
+      "trap": "เก่งเหมือนกัน จึงคิดว่าบอกเท่ากัน",
+      "why": [
+        "the best ... in our team เทียบทั้งทีม ส่วน better than Kim เทียบกับคิมคนเดียว",
+        "A ถูก แต่ B พูดถึงคิมคนเดียว",
+        "สลับกัน the best เทียบทั้งกลุ่ม better than เทียบสองฝั่ง",
+        "B ถูก แต่ in our team แปลว่า ในทีมเรา คือทุกคน"
+      ],
+      "unit": "grammar-compare",
+      "form": "compare"
+    },
+    {
+      "id": "grammar-compare-p32",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.comparison",
+      "stem": "Put these words in the right order.\n\nbiggest / the / this / in the country / lake / is",
+      "choices": [
+        "The biggest is in the country this lake.",
+        "This is the biggest lake in the country.",
+        "This is biggest the lake in the country.",
+        "This lake the biggest is in the country."
+      ],
+      "answer": 1,
+      "steps": [
+        "ขึ้นต้นด้วย This is",
+        "the ติดกับ biggest แล้วตามด้วยคำนาม lake (ทะเลสาบ)",
+        "แปลว่า นี่คือทะเลสาบที่ใหญ่ที่สุดในประเทศ"
+      ],
+      "trap": "ไทยวางคำว่า ที่สุด ไว้ท้าย จึงวาง biggest ผิดที่",
+      "why": [
+        "this lake ไปค้างอยู่ท้ายประโยคไม่ได้",
+        "the + biggest + คำนาม lake แล้วบอกกลุ่ม in the country",
+        "the ต้องอยู่หน้า biggest",
+        "กริยา is ต้องต่อจากประธาน This lake"
+      ],
+      "unit": "grammar-compare",
+      "form": "order"
+    },
+    {
+      "id": "grammar-compare-p33",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "Put these words in the right order.\n\nas / as / mine / old / this house / twice / is",
+      "choices": [
+        "This house is twice as old as mine.",
+        "This house twice is as old as mine.",
+        "This house is as twice old as mine.",
+        "This house is as old as twice mine."
+      ],
+      "answer": 0,
+      "steps": [
+        "ประธาน This house ตามด้วย is",
+        "บอกจำนวนเท่าก่อน twice แล้วตามด้วย as old as",
+        "ปิดท้ายด้วย mine (ของฉัน)"
+      ],
+      "trap": "ไทยพูดว่า เก่าเป็นสองเท่า จึงวาง twice ไว้ข้างหลัง",
+      "why": [
+        "twice อยู่หน้า as old as แปลว่า อายุเป็นสองเท่าของบ้านฉัน",
+        "กริยา is ต้องต่อจากประธาน",
+        "twice ต้องอยู่หน้า as ตัวแรก ไม่แทรกข้างใน",
+        "twice ต้องอยู่หน้า as old ไม่ใช่หน้า mine"
+      ],
+      "unit": "grammar-compare",
+      "form": "order"
+    },
+    {
+      "id": "grammar-compare-p34",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.comparison",
+      "stem": "A traveller wants to arrive as early as possible. Bus A takes three hours. Bus B takes five hours.\n\nWhat do you tell him?",
+      "choices": [
+        "Bus B is faster than Bus A.",
+        "Bus A is faster than Bus B.",
+        "Bus A is as fast as Bus B.",
+        "Bus A is not as fast as Bus B."
+      ],
+      "answer": 1,
+      "steps": [
+        "takes three hours แปลว่า ใช้เวลาสามชั่วโมง",
+        "ใช้เวลาน้อยกว่า แปลว่าเร็วกว่า",
+        "เทียบสองคัน ใช้ faster than"
+      ],
+      "trap": "เห็นเลข 5 มากกว่า 3 แล้วคิดว่า B เร็วกว่า",
+      "why": [
+        "B ใช้ห้าชั่วโมง นานกว่า จึงช้ากว่า",
+        "A ใช้สามชั่วโมง ถึงก่อน จึงเร็วกว่า",
+        "สามกับห้าชั่วโมงไม่เท่ากัน",
+        "แปลว่า A ช้ากว่า B กลับด้าน"
+      ],
+      "unit": "grammar-compare",
+      "form": "case"
+    },
+    {
+      "id": "grammar-compare-p35",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "Kai's marks are: English 80, maths 60, science 90.\n\nWhat can his teacher say?",
+      "choices": [
+        "Science is his best subject.",
+        "He is better at maths than at English.",
+        "He is as good at English as at science.",
+        "English is his worst subject."
+      ],
+      "answer": 0,
+      "steps": [
+        "marks แปลว่า คะแนน subject แปลว่า วิชา",
+        "เรียงคะแนน 60, 80, 90",
+        "สูงสุดใช้ best ต่ำสุดใช้ worst และมี his แล้วไม่ต้องมี the"
+      ],
+      "trap": "จำ best กับ worst ได้ แต่ไม่เทียบตัวเลข",
+      "why": [
+        "วิทยาศาสตร์ 90 สูงสุดในสามวิชา ใช้ best",
+        "เลข 60 น้อยกว่าอังกฤษ 80 จึงกลับด้าน",
+        "80 กับ 90 ไม่เท่ากัน",
+        "ต่ำสุดคือเลข 60 ไม่ใช่อังกฤษ 80"
+      ],
+      "unit": "grammar-compare",
+      "form": "case"
+    },
+    {
+      "id": "grammar-compare-p36",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.comparison",
+      "stem": "The missing word is \"most.\"\n\nWhich sentence is it?",
+      "choices": [
+        "This is a _____ more useful book than mine.",
+        "This book is _____ useful than that one.",
+        "This book is _____ as useful as that one.",
+        "This is the _____ useful book in the library."
+      ],
+      "answer": 3,
+      "steps": [
+        "most ใช้กับทั้งกลุ่มและมี the",
+        "than คู่กับ more ส่วน as คู่กับ as",
+        "เหลือประโยคที่มี the กับ in the library"
+      ],
+      "trap": "most กับ much หน้าตาใกล้กัน จึงสลับกัน",
+      "why": [
+        "มี more กับ than ช่องว่างบอกว่ากว่ามาก ใช้ much",
+        "มี than ใช้ more",
+        "หน้า as ... as ใส่จำนวนเท่า เช่น twice",
+        "in the library เทียบทุกเล่ม useful ใส่ most"
+      ],
+      "unit": "grammar-compare",
+      "form": "reverse"
+    },
+    {
+      "id": "grammar-compare-p37",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.comparison",
+      "stem": "The missing word is \"than.\"\n\nWhich sentence is it?",
+      "choices": [
+        "My soup is as hot _____ yours.",
+        "My soup is the hottest _____ all.",
+        "My soup is hotter _____ yours.",
+        "My soup is the same _____ yours."
+      ],
+      "answer": 2,
+      "steps": [
+        "than แปลว่า กว่า มองหาคำที่มี er หรือ more",
+        "hotter มี er ส่วน as hot กับ the same คู่กับ as",
+        "แปลว่า ซุปฉันร้อนกว่าของคุณ"
+      ],
+      "trap": "ทุกประโยคเป็นการเทียบ จึงคิดว่าใช้ than ได้หมด",
+      "why": [
+        "as hot คู่กับ as",
+        "the hottest of all แปลว่า ร้อนที่สุดในทั้งหมด ใช้ of",
+        "hotter มี er คู่กับ than",
+        "the same คู่กับ as"
+      ],
+      "unit": "grammar-compare",
+      "form": "reverse"
+    },
+    {
+      "id": "grammar-compare-p38",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "The longest we wait, the coldest the soup gets.",
+        "The longer we wait, the colder the soup gets.",
+        "Longer we wait, colder the soup gets.",
+        "The long we wait, the cold the soup gets."
+      ],
+      "answer": 1,
+      "steps": [
+        "ประโยคนี้อยากบอกว่า ยิ่งรอนาน ซุปยิ่งเย็น",
+        "ยิ่ง ... ยิ่ง ... ใช้ the + รูป กว่า ทั้งสองครึ่ง เหมือน The sooner, the better.",
+        "long เป็น the longer ส่วน cold เป็น the colder"
+      ],
+      "trap": "เห็น the แล้วคิดว่าต้องเติม est ทุกครั้ง",
+      "why": [
+        "longest กับ coldest แปลว่า ที่สุด แต่ประโยคนี้แปลว่า ยิ่ง ... ยิ่ง ... ต้องใช้รูป กว่า",
+        "the longer คู่กับ the colder แปลว่า ยิ่งรอนาน ซุปยิ่งเย็น",
+        "longer กับ colder ถูกรูปแล้ว แต่ขาด the ทั้งสองที่",
+        "long กับ cold เป็นคำธรรมดา ถ้าจะพูดว่า ยิ่ง ต้องเติม er"
+      ],
+      "unit": "grammar-compare",
+      "form": "choose"
+    }
+  ]
+}

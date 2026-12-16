@@ -1,0 +1,1545 @@
+{
+  "id": "conv-polite",
+  "skill": "en-conversation",
+  "order": 1002,
+  "title": "ทักทาย ขอบคุณ ขอโทษ ยินดี เสียใจ: เขาพูดมา ต้องตอบว่าอะไร",
+  "minutes": 15,
+  "goal": "เลือกคำตอบที่เข้ากับคำทักทาย คำขอบคุณ คำขอโทษ ข่าวดี และข่าวร้ายได้ และใช้บรรทัดหลังช่องว่างช่วยตัดตัวเลือก",
+  "patterns": [
+    "en-conversation.greeting",
+    "en-conversation.small-talk",
+    "en-conversation.apology"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "A: I'm so sorry. I've broken your cup.\nB: ______",
+        "options": [
+          {
+            "text": "You're welcome. It was a nice cup.",
+            "why": "You're welcome แปลว่ายินดีค่ะ ใช้ตอบคำขอบคุณ ไทยเราพูดว่า ไม่เป็นไร ได้ทั้งตอนเขาขอบคุณและขอโทษ จึงสลับกันง่าย"
+          },
+          {
+            "text": "Good luck with the new one.",
+            "why": "Good luck แปลว่าขอให้โชคดี ใช้ก่อนสอบหรือก่อนแข่ง ไม่ได้ตอบคำขอโทษ"
+          },
+          {
+            "text": "I'm fine, thanks. And you?",
+            "why": "I'm fine, thanks แปลว่าสบายดี ขอบคุณ ใช้ตอบเมื่อเขาถามว่าสบายดีไหม"
+          },
+          {
+            "text": "Don't worry. It was an old one.",
+            "why": "A ขอโทษที่ทำถ้วยแตก Don't worry แปลว่าไม่เป็นไร ไม่ต้องคิดมาก แล้วบอกต่อว่ามันเก่าแล้ว เข้ากัน"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "มีบรรทัดหลังช่องว่าง ให้อ่านก่อนเลือก",
+      "paragraphs": [
+        "บทสนทนาที่ยาวกว่า 2 บรรทัด มักมีบรรทัดต่อจากช่องว่าง บรรทัดนั้นบอกใบ้ว่าช่องว่างพูดอะไรไป",
+        "ทำแบบนี้ อ่านบรรทัดก่อนช่องว่าง ข้ามไปอ่านบรรทัดหลัง แล้วถามว่า ต้องพูดอะไร อีกคนถึงตอบแบบนี้"
+      ],
+      "examples": [
+        {
+          "show": "A: My son took his driving test today. (วันนี้ลูกชายฉันไปสอบขับรถ)\nB: ______\nA: Thank you. He was so happy. (ขอบคุณค่ะ เขาดีใจมาก)\n(Congratulations to him! / I'm sorry to hear that.)",
+          "notes": [
+            "อ่านแค่บรรทัดแรก ยังไม่รู้ว่าสอบผ่านหรือตก",
+            "บรรทัดหลังบอกว่า He was so happy. แปลว่าเขาดีใจมาก แสดงว่าสอบผ่าน",
+            "Congratulations to him! แปลว่ายินดีกับเขาด้วย ใช้กับข่าวดี"
+          ],
+          "answer": "Congratulations to him!"
+        },
+        {
+          "show": "A: My son took his driving test today. (วันนี้ลูกชายฉันไปสอบขับรถ)\nB: ______\nA: Thanks. He'll try again next month. (ขอบคุณค่ะ เดือนหน้าเขาจะลองใหม่)\n(Congratulations to him! / I'm sorry to hear that.)",
+          "notes": [
+            "บรรทัดแรกเหมือนเดิมทุกคำ แต่บรรทัดหลังเปลี่ยน",
+            "He'll try again แปลว่าเขาจะลองใหม่ แสดงว่าครั้งนี้ไม่ผ่าน",
+            "I'm sorry to hear that. แปลว่าเสียใจด้วยนะ ใช้กับข่าวร้าย"
+          ],
+          "answer": "I'm sorry to hear that."
+        },
+        {
+          "show": "A: How's the soup? (ซุปเป็นยังไงบ้าง)\nB: ______\nA: Oh, sorry. I'll add some water. (อุ๊ย ขอโทษที เดี๋ยวเติมน้ำให้)\n(It's delicious. / It's too salty.)",
+          "notes": [
+            "สองข้อนี้ตอบบรรทัดแรกได้ทั้งคู่ อร่อยก็ได้ เค็มไปก็ได้",
+            "บรรทัดหลัง A ขอโทษแล้วจะเติมน้ำ แสดงว่าซุปมีปัญหา",
+            "It's too salty. แปลว่าเค็มไป เติมน้ำแล้วหายเค็ม เข้ากัน"
+          ],
+          "answer": "It's too salty."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ทักทาย ต้องรู้ก่อนว่าเคยเจอกันหรือยัง",
+      "paragraphs": [
+        "ขีดเส้นใต้คำที่บอกว่าเคยเจอกันหรือยัง เช่น for the first time (เป็นครั้งแรก) old friends (เพื่อนเก่า) since school (ตั้งแต่สมัยเรียน)"
+      ],
+      "table": {
+        "head": [
+          "ตอนไหน",
+          "พูดว่า",
+          "ตอบว่า"
+        ],
+        "rows": [
+          [
+            "เจอครั้งแรก",
+            "Nice to meet you.\nยินดีที่ได้รู้จัก",
+            "Nice to meet you, too.\nยินดีเช่นกัน"
+          ],
+          [
+            "ไม่ได้เจอกันนาน",
+            "Long time no see.\nIt's been a long time.\nไม่เจอกันนานเลย",
+            "Yes! How have you been?\nช่วงที่ผ่านมาเป็นยังไงบ้าง"
+          ],
+          [
+            "เจอคนรู้จัก",
+            "How are you?\nHow are things?\nเป็นยังไงบ้าง",
+            "Fine, thanks. And you? สบายดี แล้วคุณล่ะ\nNot bad. ก็เรื่อย ๆ"
+          ],
+          [
+            "เขาเพิ่งหายป่วย",
+            "How are you feeling?\nรู้สึกเป็นยังไงบ้าง",
+            "Much better, thanks.\nดีขึ้นมากแล้ว ขอบคุณ"
+          ],
+          [
+            "จะแยกกัน",
+            "See you on Friday.\nเจอกันวันศุกร์",
+            "See you. / Have a good evening.\nเจอกัน / ขอให้เป็นค่ำที่ดี"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ที่ห้องประชุม สองคนนี้ไม่เคยเจอกันมาก่อน\nA: Hi, I'm June. I started work today. (สวัสดีค่ะ ฉันจูน เพิ่งเริ่มงานวันนี้)\nB: ______\n(Nice to meet you, June. / Long time no see, June.)",
+          "notes": [
+            "A บอกชื่อตัวเองและบอกว่าเพิ่งเริ่มงาน สองคนนี้เจอกันครั้งแรก",
+            "Nice to meet you. แปลว่ายินดีที่ได้รู้จัก ใช้ครั้งแรกครั้งเดียว",
+            "Long time no see. แปลว่าไม่ได้เจอกันตั้งนาน ต้องเคยรู้จักกันมาก่อน"
+          ],
+          "answer": "Nice to meet you, June."
+        },
+        {
+          "show": "ที่สถานีรถไฟ\nA: June! We haven't met since 2020! (จูน เราไม่ได้เจอกันตั้งแต่ปี 2020 เลยนะ)\nB: ______\n(Nice to meet you. / It's good to see you again!)",
+          "notes": [
+            "since 2020 แปลว่าตั้งแต่ปี 2020 สองคนนี้รู้จักกันอยู่แล้ว",
+            "meet กับ see แปลว่าเจอได้ทั้งคู่ แต่ Nice to meet you ใช้กับคนที่เพิ่งรู้จัก",
+            "เจอคนรู้จักอีกครั้ง ให้พูดว่า It's good to see you again. หรือ Nice to see you again. (ดีใจที่ได้เจอกันอีก)"
+          ],
+          "answer": "It's good to see you again!"
+        },
+        {
+          "show": "ตอนสามทุ่ม แม่เดินเข้าร้านขายยา\nพนักงานพูดว่า ______\n(Good evening. / Good night.)",
+          "notes": [
+            "สองคำนี้ใช้ตอนกลางคืนทั้งคู่",
+            "Good evening. ใช้ตอนเจอกัน คือสวัสดีตอนค่ำ",
+            "Good night. ใช้ตอนลากัน หรือก่อนเข้านอน คือราตรีสวัสดิ์ แม่เพิ่งเดินเข้าร้าน จึงยังไม่ใช้"
+          ],
+          "answer": "Good evening."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เขาต้อนรับเรา ให้ขอบคุณ",
+      "paragraphs": [
+        "เวลาไปหาใครหรือไปสัมภาษณ์งาน เจ้าบ้านจะเชิญให้เข้ามา ให้นั่ง แล้วชวนคุยเรื่องการเดินทาง คำเชิญที่ขึ้นต้นด้วย Please ไม่ใช่คำถาม จึงไม่ต้องตอบ Yes"
+      ],
+      "table": {
+        "head": [
+          "เจ้าบ้านพูด",
+          "แปลว่า",
+          "แขกตอบ"
+        ],
+        "rows": [
+          [
+            "Please come in.",
+            "เชิญเข้ามาเลย",
+            "Thank you."
+          ],
+          [
+            "Please have a seat.\nPlease take a seat.",
+            "เชิญนั่ง",
+            "Thank you."
+          ],
+          [
+            "Welcome to our office.",
+            "ยินดีต้อนรับสู่สำนักงานของเรา",
+            "Thank you. It's nice to be here. ดีใจที่ได้มา"
+          ],
+          [
+            "Did you have a good trip?",
+            "เดินทางดีไหม",
+            "Yes, very good, thanks. ดีมาก ขอบคุณ"
+          ],
+          [
+            "Welcome back!",
+            "ดีใจที่กลับมา",
+            "Thanks. It's good to be back. ดีใจที่ได้กลับมา"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ที่สำนักงาน\nOfficer: Please have a seat. (เชิญนั่งค่ะ)\nVisitor: ______\n(Thank you. / Yes, please.)",
+          "notes": [
+            "have a seat แปลว่านั่ง เจ้าหน้าที่เชิญให้นั่ง แขกก็ขอบคุณแล้วนั่ง",
+            "Yes, please. แปลว่าเอาค่ะ ใช้ตอนเขาถามว่าจะรับอะไรไหม เช่น Would you like some tea? (รับชาไหมคะ)"
+          ],
+          "answer": "Thank you."
+        },
+        {
+          "show": "ที่บ้านเพื่อน\nHost: Welcome! How was your trip? (ยินดีต้อนรับ เดินทางเป็นยังไงบ้าง)\nGuest: ______\nHost: I'm glad to hear that. (ดีใจที่ได้ยินแบบนั้น)\n(It was easy, thanks. / It took three hours.)",
+          "notes": [
+            "host คือเจ้าบ้าน guest คือแขก",
+            "How was ถามว่าเป็นอย่างไรบ้าง ไม่ได้ถามว่ากี่ชั่วโมง",
+            "บรรทัดหลัง I'm glad to hear that. ใช้กับเรื่องดี It was easy, thanks. แปลว่าเดินทางสบายดี ขอบคุณ จึงเข้ากัน"
+          ],
+          "answer": "It was easy, thanks."
+        },
+        {
+          "show": "ที่บ้านเพื่อน\nHost: Welcome! How was your trip? (ยินดีต้อนรับ เดินทางเป็นยังไงบ้าง)\nGuest: ______\nHost: Oh, I'm sorry to hear that. Sit down and rest. (โธ่ เห็นใจเลย นั่งพักก่อนนะ)\n(It was easy, thanks. / Terrible. The train was full.)",
+          "notes": [
+            "คำถามเหมือนเดิม แต่คราวนี้เจ้าบ้านตอบด้วย I'm sorry to hear that. ซึ่งใช้กับเรื่องไม่ดี",
+            "Terrible. The train was full. แปลว่าแย่มาก รถไฟแน่น จึงเข้ากัน"
+          ],
+          "answer": "Terrible. The train was full."
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "ประโยคนี้พูดกับใคร",
+        "groups": [
+          "คนที่เพิ่งเจอครั้งแรก",
+          "คนที่รู้จักกันอยู่แล้ว"
+        ],
+        "items": [
+          {
+            "text": "I don't think we've met. I'm Fah.",
+            "group": 0,
+            "why": "we've met แปลว่าเราเคยเจอกัน ทั้งประโยคคือ เราคงยังไม่เคยเจอกันนะ ฉันชื่อฟ้า จึงเป็นครั้งแรก"
+          },
+          {
+            "text": "How have you been?",
+            "group": 1,
+            "why": "แปลว่าช่วงที่ผ่านมาเป็นยังไงบ้าง ถามแบบนี้ได้กับคนที่เคยรู้จักกันเท่านั้น"
+          },
+          {
+            "text": "Welcome back! We missed you.",
+            "group": 1,
+            "why": "Welcome back แปลว่าดีใจที่กลับมา We missed you แปลว่าพวกเราคิดถึง คนนี้จึงเคยอยู่ด้วยกันมาก่อน"
+          },
+          {
+            "text": "Pleased to meet you, Mr. Lee.",
+            "group": 0,
+            "why": "Pleased to meet you แปลว่ายินดีที่ได้รู้จัก เหมือน Nice to meet you ใช้ครั้งแรก"
+          },
+          {
+            "text": "It's been a long time!",
+            "group": 1,
+            "why": "แปลว่านานมากแล้วนะ คือไม่ได้เจอกันนาน ต้องเคยเจอกันมาก่อน"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ไม่เป็นไร มี 2 แบบ ดูว่าเขาขอบคุณหรือขอโทษ",
+      "paragraphs": [
+        "ขีดเส้นใต้คำว่า thank หรือ sorry ในบรรทัดก่อนช่องว่าง คำตอบแยกกันตรงนี้เลย"
+      ],
+      "table": {
+        "head": [
+          "เขาพูด",
+          "เราตอบ",
+          "อย่าตอบ"
+        ],
+        "rows": [
+          [
+            "Thank you.\nขอบคุณ",
+            "You're welcome. / My pleasure.\nยินดี",
+            "Never mind."
+          ],
+          [
+            "I'm sorry.\nขอโทษ",
+            "That's all right. / It's OK. / Don't worry. / Never mind.\nไม่เป็นไร",
+            "You're welcome.\nMy pleasure."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: Thank you for waiting for me. (ขอบคุณที่รอฉันนะ)\nB: ______\n(You're welcome. / I'm sorry to hear that.)",
+          "notes": [
+            "ขีดเส้นใต้ Thank you เขาขอบคุณ",
+            "You're welcome. แปลว่าไม่เป็นไร ยินดี ใช้ตอบคำขอบคุณ"
+          ],
+          "answer": "You're welcome."
+        },
+        {
+          "show": "A: I'm sorry I kept you waiting. (ขอโทษที่ให้รอนะ)\nB: ______\n(You're welcome. / That's all right.)",
+          "notes": [
+            "เรื่องเดียวกันคือให้รอ แต่คราวนี้เขาพูด sorry",
+            "That's all right. แปลว่าไม่เป็นไร ไม่ได้โกรธ ใช้ตอบคำขอโทษ",
+            "ถ้าตอบ You're welcome. จะเหมือนบอกว่า ยินดีที่คุณให้ฉันรอ"
+          ],
+          "answer": "That's all right."
+        },
+        {
+          "show": "A: Thank you for the lift. (ขอบคุณที่ขับรถมาส่ง)\nB: ______\n(My pleasure. / Never mind.)",
+          "notes": [
+            "My pleasure. แปลว่าด้วยความยินดี ใช้ตอบคำขอบคุณ",
+            "Never mind. แปลว่าช่างเถอะ ใช้ตอนมีเรื่องไม่ดีเล็ก ๆ เช่น เขาทำของหาย ไม่ใช้ตอบคำขอบคุณ"
+          ],
+          "answer": "My pleasure."
+        }
+      ],
+      "list": [
+        "No problem. (ไม่มีปัญหา) ใช้ได้ทั้งสองแบบ",
+        "That's all right. บางคนใช้ตอบคำขอบคุณด้วย แต่คำตอบที่ใช้กับคำขอบคุณเสมอคือ You're welcome. ส่วนคำขอโทษ ห้ามตอบว่า You're welcome."
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "I'm sorry มี 2 ความหมาย ขอโทษ กับ เสียใจด้วย",
+      "paragraphs": [
+        "ดูว่าเรื่องไม่ดีนั้นใครเป็นคนทำ ถ้าเราทำ I'm sorry คือขอโทษ ถ้าเรื่องเกิดกับเขาเอง I'm sorry to hear that คือเสียใจด้วย",
+        "เราทำผิด ให้ขอโทษแล้วบอกว่าจะแก้ยังไง ที่ร้านหรือที่ทำงานอาจได้ยิน I do apologize. (ขออภัยจริง ๆ) เป็นคำสุภาพของ I'm sorry"
+      ],
+      "examples": [
+        {
+          "show": "A: I lost my wallet on the bus. (ฉันทำกระเป๋าเงินหายบนรถเมล์)\nB: ______\n(I'm sorry. I'll buy you a new one. / I'm sorry to hear that.)",
+          "notes": [
+            "ใครทำกระเป๋าหาย A ทำหายเอง B ไม่ได้ทำผิด",
+            "B จึงไม่ต้องขอโทษหรือซื้อให้ใหม่ แค่แสดงความเห็นใจ"
+          ],
+          "answer": "I'm sorry to hear that. (เสียใจด้วยนะ)"
+        },
+        {
+          "show": "ที่ร้านอาหาร\nCustomer: There's a hair in my soup. (มีเส้นผมในซุปของฉัน)\nWaiter: ______\n(I do apologize. I'll get you a new bowl. / I'm sorry to hear that.)",
+          "notes": [
+            "customer คือลูกค้า waiter คือพนักงานเสิร์ฟ เรื่องนี้ร้านเป็นคนผิด",
+            "ร้านต้องขอโทษแล้วแก้ไข I'll get you a new bowl. แปลว่าจะเอาชามใหม่มาให้",
+            "ถ้าพูดแค่ I'm sorry to hear that. จะเหมือนร้านไม่เกี่ยว"
+          ],
+          "answer": "I do apologize. I'll get you a new bowl."
+        },
+        {
+          "show": "บนรถไฟฟ้าที่คนแน่น คุณอยากเดินผ่านไปที่ประตู พูดว่า\n(Excuse me. / I'm sorry to hear that.)",
+          "notes": [
+            "ยังไม่ได้ทำอะไรผิด แค่จะขอทาง",
+            "Excuse me. แปลว่าขอทางหน่อย หรือขอโทษนะคะ ใช้ก่อนรบกวนคนอื่น หรือเรียกให้เขาหันมา"
+          ],
+          "answer": "Excuse me."
+        },
+        {
+          "show": "A: You didn't come to the meeting. (คุณไม่ได้มาประชุมนะ)\nB: ______\nA: Oh, yes. Now I remember seeing you at the back. (จริงด้วย นึกออกแล้วว่าเห็นคุณอยู่ข้างหลัง)\n(I'm sorry. I forgot. / But I was there the whole time.)",
+          "notes": [
+            "โดนต่อว่า คนมักเลือกคำขอโทษทันที",
+            "บรรทัดหลัง A นึกออกว่าเห็น B แสดงว่า B ไปประชุมจริง",
+            "But I was there the whole time. แปลว่าแต่ฉันอยู่ที่นั่นตลอดนะ จึงเข้ากัน"
+          ],
+          "answer": "But I was there the whole time."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ข่าวดีพูดแบบหนึ่ง ข่าวร้ายพูดอีกแบบ",
+      "paragraphs": [
+        "อ่านสิ่งที่เขาเล่า แล้วถามว่าเขาดีใจหรือเสียใจ ตอบให้ตรงกับความรู้สึกของเขา"
+      ],
+      "table": {
+        "head": [
+          "เขาเล่าว่า",
+          "เราพูดว่า",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "สอบผ่าน ได้งาน แต่งงาน",
+            "Congratulations!",
+            "ยินดีด้วย"
+          ],
+          [
+            "ทำอะไรได้ดี",
+            "Well done!",
+            "เก่งมาก"
+          ],
+          [
+            "ข่าวดีทั่วไป",
+            "I'm glad to hear that. / That's great!",
+            "ดีใจด้วย"
+          ],
+          [
+            "ของหาย ป่วย มีคนเสีย",
+            "I'm sorry to hear that.",
+            "เสียใจด้วย"
+          ],
+          [
+            "พลาด อดไป",
+            "What a pity!",
+            "น่าเสียดาย"
+          ],
+          [
+            "แพ้ สอบไม่ผ่าน",
+            "Better luck next time.",
+            "คราวหน้าขอให้โชคดีกว่านี้"
+          ],
+          [
+            "กำลังป่วย",
+            "Get well soon.",
+            "หายไว ๆ นะ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: I won first prize in the cooking contest! (ฉันชนะที่หนึ่งประกวดทำอาหาร)\nB: ______\n(Well done! / What a pity!)",
+          "notes": [
+            "won แปลว่าชนะแล้ว เป็นข่าวดี",
+            "Well done! แปลว่าเก่งมาก ส่วน What a pity! แปลว่าน่าเสียดาย ใช้กับเรื่องที่ไม่สมหวัง"
+          ],
+          "answer": "Well done!"
+        },
+        {
+          "show": "A: The picnic was cancelled because of the rain. (ฝนตก เลยยกเลิกปิกนิก)\nB: ______\n(I'm glad to hear that. / What a pity!)",
+          "notes": [
+            "cancelled แปลว่ายกเลิก อดไปปิกนิก เป็นเรื่องน่าเสียดาย",
+            "I'm glad to hear that. แปลว่าดีใจที่ได้ยินแบบนั้น ฟังแล้วเหมือนดีใจที่เขาอดไป"
+          ],
+          "answer": "What a pity!"
+        },
+        {
+          "show": "A: My toothache is gone. (หายปวดฟันแล้ว)\nB: ______\n(Congratulations! / I'm glad to hear that.)",
+          "notes": [
+            "เป็นข่าวดีเหมือนกัน แต่หายปวดฟันไม่ใช่ความสำเร็จ",
+            "Congratulations! ใช้กับเรื่องใหญ่ที่น่ายินดี เช่น สอบผ่าน ได้งาน แต่งงาน มีลูก",
+            "เรื่องดีทั่วไปพูดว่า I'm glad to hear that."
+          ],
+          "answer": "I'm glad to hear that."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ก่อนเรื่องเกิดให้อวยพร หลังเรื่องเกิดให้แสดงความยินดี",
+      "paragraphs": [
+        "หาคำบอกเวลาในบรรทัดก่อนช่องว่าง เรื่องยังไม่เกิดใช้ Good luck! (ขอให้โชคดี) หรือ Have a good ... (ขอให้มี...ที่ดี) เรื่องเกิดแล้วและเป็นข่าวดีใช้ Congratulations! (ยินดีด้วย)"
+      ],
+      "table": {
+        "head": [
+          "เวลา",
+          "พูดว่า",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "ก่อนสอบ ก่อนแข่ง ก่อนสัมภาษณ์",
+            "Good luck!",
+            "ขอให้โชคดี"
+          ],
+          [
+            "ก่อนเดินทาง",
+            "Have a good trip!",
+            "เดินทางปลอดภัย เที่ยวให้สนุก"
+          ],
+          [
+            "ก่อนวันหยุด",
+            "Have a nice weekend!",
+            "สุขสันต์วันหยุด"
+          ],
+          [
+            "วันเกิด",
+            "Happy birthday!",
+            "สุขสันต์วันเกิด"
+          ],
+          [
+            "หลังมีข่าวดี",
+            "Congratulations!",
+            "ยินดีด้วย"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: I'm running in a race this Sunday. (วันอาทิตย์นี้ฉันจะลงแข่งวิ่ง)\nB: ______\n(Good luck! / Congratulations!)",
+          "notes": [
+            "this Sunday แปลว่าวันอาทิตย์นี้ ยังไม่ได้แข่ง",
+            "ยังไม่รู้ผล จึงอวยพรว่า Good luck!"
+          ],
+          "answer": "Good luck!"
+        },
+        {
+          "show": "A: I finished second in the race! (ฉันวิ่งเข้าที่สอง)\nB: ______\n(Good luck! / Congratulations!)",
+          "notes": [
+            "finished แปลว่าเข้าเส้นชัยแล้ว รู้ผลแล้ว",
+            "เรื่องดีเกิดแล้ว จึงพูดว่า Congratulations!"
+          ],
+          "answer": "Congratulations!"
+        },
+        {
+          "show": "เย็นวันศุกร์ เพื่อนร่วมงานกำลังจะกลับบ้านทั้งคู่\nA: Have a nice weekend! (ขอให้สนุกกับวันหยุดนะ)\nB: ______\n(Thanks. You too. / Yes, it was.)",
+          "notes": [
+            "ขอให้ คือยังไม่ถึงวันหยุด",
+            "You too. แปลว่าคุณก็เหมือนกัน ใช้อวยพรกลับ",
+            "Yes, it was. แปลว่าใช่ มันดี เป็นอดีต จึงไม่เข้ากัน"
+          ],
+          "answer": "Thanks. You too."
+        },
+        {
+          "show": "A: Happy birthday! (สุขสันต์วันเกิด)\nB: ______\n(Thank you! / You too!)",
+          "notes": [
+            "วันนี้วันเกิดของ B คนเดียว A ไม่ได้เกิดวันนี้",
+            "ถ้าตอบ You too! จะกลายเป็นอวยพรวันเกิด A ด้วย ให้ขอบคุณเฉย ๆ"
+          ],
+          "answer": "Thank you!"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คุยเล่น: ดูว่าอีกคนพูดต่อเรื่องไหน",
+      "paragraphs": [
+        "คนมักชวนคุยเรื่องอากาศ ครอบครัว งาน หรือวันหยุด ตัวเลือกหลายข้อตอบได้หมด บรรทัดหลังจะบอกว่าข้อไหนใช่",
+        "ขีดเส้นใต้คำสำคัญในบรรทัดหลัง แล้วหาข้อที่พูดถึงเรื่องนั้นก่อน",
+        "บางบรรทัดสั้นมาก แต่บอกใบ้ได้ชัด ตารางนี้คือคำสั้น ๆ ที่เจอบ่อยในบทสนทนา"
+      ],
+      "examples": [
+        {
+          "show": "A: It's cold this morning, isn't it? (เช้านี้หนาวนะ ว่าไหม)\nB: ______\n(Yes, it is. I need a coat. / Yes, I have a cold.)",
+          "notes": [
+            "isn't it? ท้ายประโยคแปลว่า ว่าไหม ใช่ไหม เขาชวนให้เห็นด้วย",
+            "Yes, it is. แปลว่าใช่ หนาวจริง ส่วน I have a cold แปลว่าฉันเป็นหวัด มีคำว่า cold เหมือนกันแต่คนละเรื่อง"
+          ],
+          "answer": "Yes, it is. I need a coat."
+        },
+        {
+          "show": "A: What do you do in the evenings? (ตอนเย็นคุณทำอะไร)\nB: ______\nA: What do you grow? (ปลูกอะไรบ้าง)\n(I work in my garden. / I watch films.)",
+          "notes": [
+            "สองข้อตอบบรรทัดแรกได้ทั้งคู่ I work in my garden. คือทำสวน I watch films. คือดูหนัง",
+            "บรรทัดหลังมี grow แปลว่าปลูก ต้องมีคนพูดเรื่องสวนมาก่อน"
+          ],
+          "answer": "I work in my garden. (ฉันทำสวน)"
+        },
+        {
+          "show": "A: I hear you have a new boss. (ได้ยินว่าคุณมีหัวหน้าคนใหม่)\nB: ______\nA: Give him time. He'll learn. (ให้เวลาเขาหน่อย เดี๋ยวเขาก็เรียนรู้)\n(Yes, he's wonderful. / Yes, but he doesn't know our work.)",
+          "notes": [
+            "I hear แปลว่าได้ยินมาว่า ส่วน he's wonderful แปลว่าเขาดีเยี่ยม เป็นคำชม",
+            "บรรทัดหลังปลอบใจว่าให้เวลาเขาหน่อย แสดงว่า B บ่นเรื่องหัวหน้า",
+            "but he doesn't know our work แปลว่าแต่เขาไม่รู้งานของเรา เป็นคำบ่น จึงเข้ากัน"
+          ],
+          "answer": "Yes, but he doesn't know our work."
+        }
+      ],
+      "table": {
+        "head": [
+          "บรรทัดหลังพูดว่า",
+          "แปลว่า",
+          "ช่องว่างต้องเป็น"
+        ],
+        "rows": [
+          [
+            "I hope so.",
+            "หวังว่าอย่างนั้น",
+            "เรื่องที่ยังไม่เกิด และอยากให้เกิด"
+          ],
+          [
+            "That's great. / Wonderful.",
+            "ดีจัง",
+            "เรื่องดี"
+          ],
+          [
+            "Oh no! / Oh dear.",
+            "ตายจริง / โธ่",
+            "เรื่องไม่ดี"
+          ],
+          [
+            "Don't be sad.",
+            "อย่าเศร้าเลย",
+            "เรื่องที่ทำให้เศร้า"
+          ],
+          [
+            "No hurry.",
+            "ไม่ต้องรีบ",
+            "คำที่บอกว่ากำลังจะทำอะไรให้"
+          ]
+        ]
+      },
+      "list": [
+        "Not really. ต้นประโยคแปลว่า ก็ไม่เชิง หรือไม่ค่อย เป็นการบอกว่าไม่แบบเบา ๆ เช่น Are you hungry? Not really. (หิวไหม ไม่ค่อยหิว)"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ทำให้ดูทั้งข้อ",
+      "question": "A: I had my job interview this morning.\nB: ______\nA: Really well, thanks. They'll call me on Friday.\n\n1) Good luck! I'm sure they'll like you.\n2) Congratulations on your new job!\n3) I'm sorry to hear that.\n4) How did it go?",
+      "steps": [
+        "บรรทัดแรกแปลว่า เมื่อเช้าฉันไปสัมภาษณ์งานมา this morning (เมื่อเช้า) บอกว่าสัมภาษณ์ไปแล้ว ตัดข้อ 1 เพราะ Good luck (ขอให้โชคดี) ใช้ก่อนสัมภาษณ์",
+        "อ่านบรรทัดหลัง They'll call me on Friday. แปลว่าเขาจะโทรมาวันศุกร์ ยังไม่รู้ผล ตัดข้อ 2 เพราะยังไม่ได้งาน",
+        "ต้นบรรทัดหลังคือ Really well, thanks. แปลว่าไปได้ดีมาก ขอบคุณ ไม่ใช่ข่าวร้าย ตัดข้อ 3",
+        "ถามว่าต้องพูดอะไร อีกคนถึงตอบว่า ดีมาก ก็ต้องถามว่าเป็นยังไงบ้าง How did it go? ใช้ถามเรื่องที่เพิ่งทำเสร็จว่าเป็นยังไงบ้าง"
+      ],
+      "answer": "ข้อ 4 How did it go? (เป็นยังไงบ้าง)"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "Visitor: Thank you for showing me the way.\nGuard: ______",
+      "given": [
+        "Visitor คือผู้มาติดต่อ Guard คือเจ้าหน้าที่รักษาความปลอดภัย",
+        "ขีดเส้นใต้ Thank you ผู้มาติดต่อขอบคุณที่ช่วยบอกทาง",
+        "ต้องหาคำที่แปลว่า ยินดี ซึ่งใช้ตอบคำขอบคุณ"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ข้อไหนใช้ตอบคำขอบคุณ",
+        "options": [
+          {
+            "text": "Never mind.",
+            "why": "Never mind แปลว่าช่างเถอะ ใช้กับเรื่องไม่ดีเล็ก ๆ เขาขอบคุณอยู่ ตอบแบบนี้จะแปลก"
+          },
+          {
+            "text": "You're welcome.",
+            "why": "You're welcome แปลว่าไม่เป็นไร ยินดี ใช้ตอบคำขอบคุณพอดี"
+          },
+          {
+            "text": "I do apologize.",
+            "why": "I do apologize แปลว่าขออภัย ยามช่วยเขา ไม่ได้ทำผิด"
+          },
+          {
+            "text": "Nice to see you again.",
+            "why": "แปลว่าดีใจที่ได้เจออีก ใช้ตอนทักทายคนรู้จัก ไม่ใช่ตอนเขาขอบคุณ"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "ให้ขั้นแรกไว้ คุณทำต่อจนจบ",
+      "question": "A: How was the wedding?\nB: ______\nA: Oh no! Did everyone get wet?",
+      "given": [
+        "อ่านบรรทัดหลังก่อน Oh no! Did everyone get wet? แปลว่าตายจริง ทุกคนเปียกไหม"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "B พูดอะไร A ถึงถามเรื่องเปียก",
+        "options": [
+          {
+            "text": "It was lovely. The food was great.",
+            "why": "ตอบคำถามแรกได้ดี แต่ถ้างานน่ารัก อาหารอร่อย A คงไม่พูด Oh no! (ตายจริง)"
+          },
+          {
+            "text": "It was on the beach in Krabi.",
+            "why": "แปลว่าจัดที่ชายหาดกระบี่ บอกที่ ส่วน How was ถามว่าเป็นยังไงบ้าง"
+          },
+          {
+            "text": "It rained, and there was no roof.",
+            "why": "แปลว่าฝนตก แล้วไม่มีหลังคา เป็นเรื่องไม่ดีและทำให้เปียก จึงเข้ากับบรรทัดหลัง"
+          },
+          {
+            "text": "It was too long, and I was tired.",
+            "why": "เป็นเรื่องไม่ดีก็จริง แปลว่างานนานเกินไป ฉันเหนื่อย แต่ไม่ได้ทำให้ใครเปียก"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "A: I'm flying to Japan tonight.\nB: ______",
+        "options": [
+          {
+            "text": "Have a good trip!",
+            "why": "tonight แปลว่าคืนนี้ ยังไม่ได้ไป จึงอวยพรก่อนเดินทาง แปลว่าเที่ยวให้สนุก"
+          },
+          {
+            "text": "Welcome back!",
+            "why": "Welcome back แปลว่าดีใจที่กลับมา ใช้หลังเขากลับจากญี่ปุ่นแล้ว"
+          },
+          {
+            "text": "How was the flight?",
+            "why": "How was ถามเรื่องที่ผ่านไปแล้ว แปลว่าเที่ยวบินเป็นยังไงบ้าง แต่คืนนี้ยังไม่ได้ขึ้นเครื่อง"
+          },
+          {
+            "text": "What a pity!",
+            "why": "What a pity แปลว่าน่าเสียดาย การได้ไปญี่ปุ่นเป็นเรื่องดี"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "At a shop.\nCustomer: This milk is a week old!\nShop assistant: ______\nCustomer: Thank you. I'd just like my money back, please.",
+        "options": [
+          {
+            "text": "I'm sorry to hear that. Get well soon.",
+            "why": "I'm sorry to hear that ใช้เห็นใจเรื่องที่เราไม่ได้ทำ ส่วน Get well soon แปลว่าหายไว ๆ ลูกค้าไม่ได้บอกว่าป่วย"
+          },
+          {
+            "text": "You're welcome. Please come again.",
+            "why": "You're welcome ใช้ตอบคำขอบคุณ แต่ลูกค้ากำลังบ่นว่านมเก่าแล้วหนึ่งสัปดาห์"
+          },
+          {
+            "text": "That's all right. It's only milk.",
+            "why": "That's all right แปลว่าไม่เป็นไร คนพูดคำนี้คือคนที่ให้อภัย แต่ข้อนี้ร้านเป็นฝ่ายผิด"
+          },
+          {
+            "text": "I do apologize. I'll change it for you.",
+            "why": "ร้านขายนมเก่า จึงต้องขออภัยแล้วเสนอเปลี่ยนให้ ลูกค้าขอบคุณ แต่ขอเงินคืนแทน เข้ากันทุกบรรทัด"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Two friends are talking.\nA: How was your exam?\nB: ______\nA: Don't worry. You can take it again in March.",
+        "options": [
+          {
+            "text": "It was easier than I thought.",
+            "why": "แปลว่าง่ายกว่าที่คิด เป็นเรื่องดี A คงไม่ต้องปลอบว่า Don't worry (ไม่ต้องกังวล)"
+          },
+          {
+            "text": "It starts in half an hour.",
+            "why": "แปลว่าอีกครึ่งชั่วโมงจะเริ่ม แต่ How was ถามเรื่องที่ผ่านไปแล้ว"
+          },
+          {
+            "text": "Not good. I'm sure I failed.",
+            "why": "แปลว่าไม่ดีเลย ฉันตกแน่ A จึงปลอบว่าไม่ต้องกังวล เดือนมีนาคมสอบใหม่ได้"
+          },
+          {
+            "text": "Thank you. I passed!",
+            "why": "แปลว่าขอบคุณ ฉันสอบผ่าน ถ้าผ่านแล้วก็ไม่ต้องสอบใหม่ในเดือนมีนาคม"
+          }
+        ],
+        "answer": 2
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกแบบ ดูแค่ว่าใครรู้สึกอย่างไร",
+    "question": "A: Our cat came home last night!\nB: ______\nA: Me too. We looked for her for three days.\n\n1) I'm sorry to hear that.\n2) You're welcome.\n3) Good luck!\n4) I'm so glad to hear that.",
+    "steps": [
+      "วาดหน้าให้แต่ละคน A บอกว่า Our cat came home last night! แปลว่าเมื่อคืนแมวเรากลับบ้านแล้ว A หน้ายิ้ม",
+      "B ควรยิ้มตาม หาคำที่แปลว่าดีใจด้วย",
+      "ข้อ 1 แปลว่าเสียใจด้วย หน้าเศร้า ตัดทิ้ง ข้อ 2 ใช้ตอบคำขอบคุณ A ไม่ได้ขอบคุณ ตัดทิ้ง ข้อ 3 แปลว่าขอให้โชคดี ใช้ก่อนเรื่องเกิด แต่แมวกลับมาแล้ว ตัดทิ้ง",
+      "ข้อ 4 แปลว่าดีใจมากที่ได้ยินแบบนั้น แล้ว A ตอบ Me too. (ฉันก็เหมือนกัน) คือดีใจเหมือนกัน เข้ากันพอดี"
+    ],
+    "answer": "ข้อ 4 I'm so glad to hear that."
+  },
+  "gate": {
+    "items": [
+      {
+        "id": "cpl-001",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.greeting",
+        "stem": "A: ______\nB: Nice to meet you, too. I'm Dao from the front desk.",
+        "choices": [
+          "Hello, I'm the new driver. Nice to meet you.",
+          "Long time no see, Dao. How have you been?",
+          "Good night, Dao. See you tomorrow.",
+          "Welcome back, Dao. Are you feeling better?"
+        ],
+        "answer": 0,
+        "steps": [
+          "บรรทัดของ B มี too แปลว่าเช่นกัน ต้องมีคนพูดประโยคเดียวกันมาก่อน",
+          "B บอกชื่อและที่ทำงาน แสดงว่าเพิ่งเจอกันครั้งแรก"
+        ],
+        "trap": "ไม่ได้สังเกตคำว่า too ซึ่งบอกว่า A พูดอะไรไปแล้ว",
+        "why": [
+          "B ตอบว่ายินดีที่ได้รู้จักเช่นกัน คำว่า too (เช่นกัน) บอกว่า A ต้องพูด Nice to meet you ก่อน",
+          "Long time no see แปลว่าไม่เจอกันนานเลย ใช้กับคนที่รู้จักกันแล้ว แต่ Dao เพิ่งแนะนำชื่อตัวเอง",
+          "Good night ใช้ตอนลากัน แต่สองคนนี้เพิ่งเริ่มแนะนำตัว",
+          "Welcome back แปลว่าดีใจที่กลับมา ต้องรู้จักกันมาก่อน"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "cpl-002",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.greeting",
+        "stem": "At a clinic.\nNurse: Good morning. Please take a seat.\nPatient: ______",
+        "choices": [
+          "Yes, please.",
+          "You're welcome.",
+          "Thank you.",
+          "Welcome back."
+        ],
+        "answer": 2,
+        "steps": [
+          "Please take a seat แปลว่าเชิญนั่ง ไม่ได้แปลว่าเอาเก้าอี้ไป",
+          "มีคนเชิญให้เรานั่ง ให้ตอบว่า Thank you"
+        ],
+        "trap": "เห็น Please แล้วตอบ Yes, please ทั้งที่เขาไม่ได้ถาม",
+        "why": [
+          "Yes, please แปลว่าเอาค่ะ ใช้ตอนเขาถามว่าจะรับอะไรไหม แต่ Please take a seat เป็นคำเชิญ ไม่ใช่คำถาม",
+          "You're welcome ใช้ตอบคำขอบคุณ พยาบาลยังไม่ได้ขอบคุณใคร",
+          "take a seat แปลว่านั่ง พยาบาลเชิญให้นั่ง คนไข้จึงขอบคุณ",
+          "Welcome back แปลว่าดีใจที่กลับมา คนในคลินิกเป็นฝ่ายพูดกับคนไข้ ไม่ใช่คนไข้พูด"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-003",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.greeting",
+        "stem": "At a train station.\nA: Is that you, Somsak? I haven't seen you since school!\nB: ______\nA: Very well, thanks. I live in Rayong now.",
+        "choices": [
+          "Nice to meet you. Where do you live?",
+          "Yes, it's me. What do you do now?",
+          "Good night! See you again soon.",
+          "It's been years! How have you been?"
+        ],
+        "answer": 3,
+        "steps": [
+          "since school แปลว่าตั้งแต่สมัยเรียน เป็นเพื่อนเก่า",
+          "บรรทัดหลังขึ้นต้นด้วย Very well, thanks (สบายดีมาก ขอบคุณ) B ต้องถามทุกข์สุข",
+          "ข้อที่ถามอาชีพก็ดูเข้ากับเพื่อนเก่า แต่คำตอบไม่ใช่อาชีพ"
+        ],
+        "trap": "เลือกคำถามที่ถามเพื่อนเก่าได้ โดยไม่ได้ดูว่า A ตอบเรื่องอะไร",
+        "why": [
+          "Nice to meet you ใช้กับคนที่เพิ่งรู้จัก แต่สองคนนี้เรียนมาด้วยกัน",
+          "What do you do now? ถามว่าตอนนี้ทำงานอะไร A ต้องตอบอาชีพ แต่ A ตอบว่า Very well, thanks (สบายดี ขอบคุณ)",
+          "Good night ใช้ตอนลากัน แต่เพิ่งเจอกัน และ A ยังเล่าเรื่องต่อ",
+          "A บอกว่าไม่เจอกันตั้งแต่สมัยเรียน B จึงถามว่า How have you been? (ช่วงที่ผ่านมาเป็นยังไงบ้าง) แล้ว A ตอบว่าสบายดีมาก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-004",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.greeting",
+        "stem": "Two officers meet in the lift.\nA: Good morning, Arun. How are things?\nB: ______ And with you?\nA: Very well, thank you.",
+        "choices": [
+          "These are my things.",
+          "Not bad, thanks.",
+          "I'm going to the fifth floor.",
+          "Nice to meet you."
+        ],
+        "answer": 1,
+        "steps": [
+          "How are things? เหมือน How are you?",
+          "And with you? แปลว่าแล้วคุณล่ะ B ต้องเพิ่งบอกว่าตัวเองเป็นยังไง"
+        ],
+        "trap": "แปล things ว่าสิ่งของ แล้วตอบเรื่องของ",
+        "why": [
+          "things ปกติแปลว่าสิ่งของ แต่ How are things? เป็นคำทักทาย ไม่ได้ถามเรื่องของ",
+          "How are things? แปลว่าเป็นยังไงบ้าง ตอบว่า Not bad, thanks (ก็เรื่อย ๆ ขอบคุณ) แล้วถามกลับ",
+          "แปลว่าฉันจะไปชั้นห้า อยู่ในลิฟต์ก็จริง แต่เขาถามว่าเป็นยังไงบ้าง",
+          "Nice to meet you ใช้ครั้งแรกที่รู้จักกัน แต่ A เรียกชื่อ Arun ได้แล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-005",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.greeting",
+        "stem": "It is Friday evening. Two people work in the same office.\nA: I'm going home now. Bye!\nB: ______\nA: Thanks. See you on Monday.",
+        "choices": [
+          "Welcome back!",
+          "How was your weekend?",
+          "Good evening! Please come in.",
+          "Have a nice weekend!"
+        ],
+        "answer": 3,
+        "steps": [
+          "วันศุกร์เย็นและ A พูดว่า Bye (ลาก่อน)",
+          "บรรทัดหลัง Thanks แสดงว่า B พูดสิ่งดี ๆ ให้ See you on Monday แปลว่าเจอกันวันจันทร์",
+          "จึงเป็นคำอวยพรก่อนวันหยุด"
+        ],
+        "trap": "weekend อยู่ในสองข้อ ต้องดูว่าวันหยุดมาถึงหรือยัง",
+        "why": [
+          "Welcome back แปลว่าดีใจที่กลับมา แต่ A กำลังจะกลับบ้าน",
+          "How was your weekend? แปลว่าวันหยุดเป็นยังไงบ้าง ต้องถามวันจันทร์ ตอนนี้ยังไม่ถึงวันหยุด",
+          "Good evening ใช้ตอนเจอกัน ส่วน Please come in แปลว่าเชิญเข้ามา แต่ A กำลังออกไป",
+          "วันศุกร์เย็นกำลังจะแยกกัน B จึงอวยพรว่าขอให้สนุกกับวันหยุด A ขอบคุณแล้วบอกว่าเจอกันวันจันทร์"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-006",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.greeting",
+        "stem": "Host: Welcome! How was the drive?\nGuest: ______\nHost: Oh dear. That road is always bad on Fridays.",
+        "choices": [
+          "Very slow. There were cars everywhere.",
+          "Very easy. We got here early.",
+          "It's the white car near the gate.",
+          "My husband did. I can't drive."
+        ],
+        "answer": 0,
+        "steps": [
+          "How was the drive? แปลว่าขับรถมาเป็นยังไงบ้าง ตอบว่าดีหรือไม่ดีก็ได้",
+          "บรรทัดหลัง That road is always bad แปลว่าถนนเส้นนั้นแย่เสมอ คำตอบจึงเป็นเรื่องไม่ดี"
+        ],
+        "trap": "เลือกคำตอบที่สุภาพและดูดีก่อน โดยไม่ได้อ่านบรรทัดของเจ้าบ้าน",
+        "why": [
+          "แปลว่าช้ามาก รถเต็มไปหมด เป็นเรื่องไม่ดี Host จึงพูดว่า Oh dear (โธ่) แล้วบอกว่าถนนนั้นแย่ทุกวันศุกร์",
+          "Very easy แปลว่าสบายมาก มาถึงก่อนเวลา ถ้าเป็นแบบนี้เจ้าบ้านคงไม่พูดว่า Oh dear",
+          "แปลว่ารถสีขาวใกล้ประตูรั้ว ตอบว่าเป็นรถคันไหน แต่ How was ถามว่าขับมาเป็นยังไงบ้าง",
+          "แปลว่าสามีฉันขับ ฉันขับไม่เป็น ใช้ตอบว่าใครขับ (Who drove?)"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-007",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.small-talk",
+        "stem": "A: Thank you so much for looking after my cat.\nB: ______",
+        "choices": [
+          "Don't worry. You'll find her soon.",
+          "You're welcome. She was very good.",
+          "I'm sorry to hear that. Is she ill?",
+          "Never mind. I don't like cats."
+        ],
+        "answer": 1,
+        "steps": [
+          "ขีดเส้นใต้ Thank you เขาขอบคุณ",
+          "คำตอบรับคำขอบคุณคือ You're welcome"
+        ],
+        "trap": "ไทยพูดว่าไม่เป็นไร จึงเผลอเลือก Never mind",
+        "why": [
+          "แปลว่าไม่ต้องกังวล เดี๋ยวก็หาเจอ ใช้ตอนแมวหาย แต่ A แค่ขอบคุณที่ช่วยดูแล",
+          "A ขอบคุณที่ช่วยดูแลแมว You're welcome แปลว่าไม่เป็นไร ยินดี ใช้ตอบคำขอบคุณ",
+          "I'm sorry to hear that ใช้กับข่าวร้าย A ไม่ได้บอกว่าแมวป่วย",
+          "Never mind แปลว่าช่างเถอะ ไม่ใช้ตอบคำขอบคุณ และประโยคหลังก็ฟังเสียน้ำใจ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-008",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.apology",
+        "stem": "On a bus.\nA: Oh, sorry! Was that your foot?\nB: ______",
+        "choices": [
+          "You're welcome. It's my foot.",
+          "My pleasure. Please sit down.",
+          "It's OK. It doesn't hurt.",
+          "Excuse me. Where is it?"
+        ],
+        "answer": 2,
+        "steps": [
+          "ขีดเส้นใต้ sorry เขาขอโทษ",
+          "คำตอบคำขอโทษคือ It's OK, That's all right หรือ Don't worry"
+        ],
+        "trap": "จำว่าไม่เป็นไรคือ You're welcome ทุกครั้ง",
+        "why": [
+          "You're welcome ใช้ตอบคำขอบคุณ แต่ A ขอโทษ ตอบแบบนี้จะเหมือนเชิญให้เหยียบ",
+          "My pleasure แปลว่าด้วยความยินดี ใช้ตอบคำขอบคุณเหมือนกัน",
+          "A ขอโทษที่เหยียบเท้า It's OK แปลว่าไม่เป็นไร แล้วบอกว่าไม่เจ็บ",
+          "Excuse me ใช้ขอทางหรือเรียกคน ส่วน Where is it? ถามว่าอยู่ไหน ไม่ได้ตอบคำขอโทษ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-009",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.apology",
+        "stem": "At a café.\nCustomer: Excuse me, I asked for hot coffee, but this is iced.\nWaiter: ______\nCustomer: No hurry. Thank you.",
+        "choices": [
+          "I'm sorry to hear that. I hope you feel better.",
+          "I'm so sorry. I'll bring you a hot one.",
+          "I'm sorry. We never sell hot coffee here.",
+          "That's all right. You can drink it later."
+        ],
+        "answer": 1,
+        "steps": [
+          "iced แปลว่าใส่น้ำแข็ง ลูกค้าสั่งร้อนแต่ได้เย็น ร้านผิด",
+          "No hurry แปลว่าไม่ต้องรีบ ร้านต้องเพิ่งบอกว่าจะทำอะไรให้",
+          "จึงต้องเป็นคำขอโทษที่ตามด้วยการแก้ไข"
+        ],
+        "trap": "สามข้อขึ้นต้นด้วย I'm sorry ต้องอ่านต่อว่าหลังคำขอโทษพูดอะไร",
+        "why": [
+          "ประโยคนี้ใช้เห็นใจคนป่วยหรือคนเจอเรื่องร้าย แต่เรื่องนี้ร้านเป็นคนทำผิดเอง",
+          "ร้านทำผิด จึงขอโทษแล้วบอกว่าจะเอาแก้วร้อนมาให้ ลูกค้าตอบว่า No hurry (ไม่ต้องรีบ) เข้ากัน",
+          "ขอโทษก็จริง แต่บอกว่าไม่มีกาแฟร้อนขาย ลูกค้าจะตอบว่า No hurry (ไม่ต้องรีบ) ทำไม",
+          "That's all right เป็นคำของฝ่ายที่ให้อภัย ข้อนี้ลูกค้าไม่ได้ขอโทษ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-010",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.apology",
+        "stem": "A: You said you would call me last night.\nB: ______\nA: It's all right. You work too hard.",
+        "choices": [
+          "I'm really sorry. I fell asleep at eight.",
+          "I did call you, but you didn't answer.",
+          "I'm sorry to hear that. Who called you?",
+          "Never mind. You can call me tonight."
+        ],
+        "answer": 0,
+        "steps": [
+          "บรรทัดแรกเป็นการต่อว่า คุณบอกว่าจะโทรมาเมื่อคืน",
+          "บรรทัดหลัง It's all right ใช้ตอบคำขอโทษ B จึงต้องขอโทษ",
+          "You work too hard แปลว่าคุณทำงานหนักเกินไป เข้ากับการหลับไปตั้งแต่สองทุ่ม"
+        ],
+        "trap": "ข้อที่ว่าโทรแล้วแต่ไม่รับ ก็ตอบคำต่อว่าได้ ถ้าไม่อ่านบรรทัดหลัง",
+        "why": [
+          "แปลว่าขอโทษจริง ๆ ฉันหลับไปตอนสองทุ่ม A ให้อภัยแล้วบอกว่าคุณทำงานหนักเกินไป เข้ากันพอดี",
+          "แปลว่าฉันโทรแล้ว แต่คุณไม่รับ ถ้าเป็นแบบนี้ A ต้องขอโทษ ไม่ใช่พูดว่า It's all right (ไม่เป็นไร)",
+          "I'm sorry to hear that ใช้เห็นใจเรื่องที่เราไม่ได้ทำ แต่ B เป็นคนลืมโทรเอง",
+          "Never mind แปลว่าช่างเถอะ เป็นคำของคนที่ให้อภัย ข้อนี้ B เป็นคนผิดสัญญา"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-011",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.apology",
+        "stem": "A: ______\nB: Never mind. I have another pen.",
+        "choices": [
+          "Thank you for the nice pen.",
+          "What a beautiful pen you have!",
+          "I'm sorry. I've lost your pen.",
+          "How much was your new pen?"
+        ],
+        "answer": 2,
+        "steps": [
+          "Never mind ใช้กับเรื่องไม่ดีเล็ก ๆ ที่ให้อภัยได้",
+          "I have another pen แปลว่าฉันมีอีกด้าม แสดงว่าด้ามเดิมหายหรือเสีย"
+        ],
+        "trap": "แปล Never mind ว่าไม่เป็นไร แล้วจับคู่กับคำขอบคุณ",
+        "why": [
+          "คำขอบคุณต้องตอบด้วย You're welcome และไม่ต้องบอกว่ามีอีกด้าม",
+          "แปลว่าปากกาคุณสวยจัง เป็นคำชม ควรตอบว่า Thank you",
+          "Never mind แปลว่าช่างเถอะ ไม่เป็นไร A ทำปากกาหายแล้วขอโทษ B บอกว่ามีอีกด้าม",
+          "How much ถามราคา คำตอบต้องเป็นเงิน"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "cpl-012",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.apology",
+        "stem": "A: I can't come to work today. My mother is in hospital.\nB: ______\nA: Thank you. I'll tell her you asked.",
+        "choices": [
+          "I'm sorry. I'll be on time tomorrow.",
+          "What a pity! We have cake today.",
+          "That's all right. You're welcome here.",
+          "I'm sorry to hear that. How is she?"
+        ],
+        "answer": 3,
+        "steps": [
+          "in hospital แปลว่าอยู่โรงพยาบาล เป็นข่าวร้ายที่ B ไม่ได้ทำ",
+          "บรรทัดหลัง I'll tell her you asked แปลว่าจะบอกแม่ว่าคุณถามถึง B ต้องถามถึงแม่"
+        ],
+        "trap": "แยก I'm sorry ที่แปลว่าขอโทษ กับ I'm sorry to hear that ที่แปลว่าเสียใจด้วย ไม่ออก",
+        "why": [
+          "I'm sorry ตรงนี้เป็นคำขอโทษของคนมาสาย แปลว่าพรุ่งนี้จะมาตรงเวลา แต่ B ไม่ได้มาสาย",
+          "แปลว่าน่าเสียดาย วันนี้มีเค้ก ใช้กับเรื่องเล็ก ไม่เหมาะกับแม่เข้าโรงพยาบาล และไม่ได้ถามถึงแม่",
+          "That's all right ใช้ตอบคำขอโทษ ส่วน You're welcome here แปลว่าที่นี่ต้อนรับคุณ คนละเรื่องกับแม่ป่วย",
+          "แม่ของ A ป่วย เป็นข่าวร้าย จึงแสดงความเห็นใจแล้วถามอาการ A บอกว่าจะบอกแม่ว่าคุณถามถึง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-013",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.small-talk",
+        "stem": "A: I have an English test tomorrow morning.\nB: ______\nA: Thanks. I'm a little nervous.",
+        "choices": [
+          "Good luck! I'm sure you'll do well.",
+          "Congratulations! You must be happy.",
+          "What a pity! Better luck next time.",
+          "Well done! That's a great mark."
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีดเส้นใต้ tomorrow (พรุ่งนี้) เรื่องยังไม่เกิด",
+          "ก่อนสอบใช้ Good luck",
+          "nervous แปลว่าตื่นเต้นกังวล ตรงกับคนที่กำลังจะสอบ"
+        ],
+        "trap": "Good luck กับ Better luck next time มีคำว่า luck เหมือนกัน แต่ใช้ก่อนกับหลังสอบ",
+        "why": [
+          "tomorrow แปลว่าพรุ่งนี้ ยังไม่ได้สอบ จึงอวยพรว่าขอให้โชคดี เธอทำได้แน่",
+          "Congratulations ใช้หลังมีข่าวดี แต่ยังไม่ได้สอบ",
+          "แปลว่าน่าเสียดาย คราวหน้าขอให้โชคดีกว่านี้ ใช้หลังสอบไม่ผ่าน",
+          "Well done แปลว่าเก่งมาก a great mark แปลว่าคะแนนดีมาก ต้องสอบเสร็จแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-014",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.small-talk",
+        "stem": "A: I got the job! I start on the first of June.\nB: ______\nA: Thank you. I still can't believe it.",
+        "choices": [
+          "Good luck! I hope they choose you.",
+          "Congratulations! I'm so happy for you.",
+          "I'm sorry to hear that. Don't give up.",
+          "That's all right. There are other jobs."
+        ],
+        "answer": 1,
+        "steps": [
+          "got the job คือได้งานแล้ว ส่วนวันเริ่มงานยังไม่ถึง",
+          "ข่าวที่เขาเล่าคือการได้งาน เกิดแล้ว จึงใช้ Congratulations",
+          "ถ้าดูแค่ June ที่ยังไม่ถึง จะเผลอเลือก Good luck"
+        ],
+        "trap": "เห็นว่าวันเริ่มงานยังไม่ถึง เลยอวยพรแทนการแสดงความยินดี",
+        "why": [
+          "I hope they choose you แปลว่าหวังว่าเขาจะเลือกคุณ แต่เขาเลือก A แล้ว",
+          "got the job แปลว่าได้งานแล้ว เป็นข่าวดีที่เกิดแล้ว จึงแสดงความยินดี",
+          "แปลว่าเสียใจด้วย อย่าเพิ่งถอดใจ ใช้กับคนที่ไม่ได้งาน",
+          "แปลว่าไม่เป็นไร ยังมีงานอื่น ใช้ปลอบคนที่ไม่ได้งาน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-015",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.small-talk",
+        "stem": "A: We lost the match by one point.\nB: ______\nA: Yes, we were so close!",
+        "choices": [
+          "Well done! You must be very pleased.",
+          "Good luck! When does the match start?",
+          "I'm glad to hear that. Who scored?",
+          "What a pity! You played so well."
+        ],
+        "answer": 3,
+        "steps": [
+          "lost the match แปลว่าแข่งแพ้ เป็นข่าวร้ายและเกิดแล้ว",
+          "บรรทัดหลัง Yes, we were so close แปลว่าใช่ เกือบชนะแล้ว จึงเข้ากับคำว่าน่าเสียดาย"
+        ],
+        "trap": "เห็นคำว่า match (การแข่ง) แล้วนึกถึง Good luck ทันที",
+        "why": [
+          "pleased แปลว่าพอใจ ดีใจ แต่คนที่เพิ่งแพ้คงไม่ดีใจ",
+          "lost เป็นอดีต แข่งจบแล้ว จึงอวยพรและถามเวลาเริ่มไม่ได้",
+          "I'm glad to hear that แปลว่าดีใจที่ได้ยิน ฟังเหมือนดีใจที่เขาแพ้",
+          "lost แปลว่าแพ้ แพ้แค่แต้มเดียวน่าเสียดาย A จึงตอบว่าใช่ อีกนิดเดียวเอง (so close)"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-016",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.small-talk",
+        "stem": "B is leaving for Krabi tomorrow.\nA: Have a great time in Krabi!\nB: ______",
+        "choices": [
+          "Thanks. The beach was beautiful.",
+          "You're welcome. I love Krabi.",
+          "Thanks. I'll send you some photos.",
+          "Yes, I had a great time, thanks."
+        ],
+        "answer": 2,
+        "steps": [
+          "Have a great time แปลว่าขอให้เที่ยวสนุก เป็นคำอวยพร ให้ตอบ Thanks",
+          "B ไปพรุ่งนี้ ตัดข้อที่เป็นอดีต was และ had"
+        ],
+        "trap": "Have a great time กับ I had a great time คล้ายกันมาก แต่อันหนึ่งอวยพร อีกอันเล่าเรื่องที่จบแล้ว",
+        "why": [
+          "was บอกว่าไปมาแล้ว แต่โจทย์บอกว่าจะไปพรุ่งนี้",
+          "You're welcome ใช้ตอบคำขอบคุณ แต่ A อวยพร",
+          "A อวยพรก่อนไปเที่ยว B ขอบคุณแล้วบอกว่าจะส่งรูปมาให้ เป็นเรื่องที่ยังไม่เกิด เข้ากัน",
+          "had แปลว่าสนุกไปแล้ว ใช้ตอบคำถามว่า Did you have a great time? (เที่ยวสนุกไหม)"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-017",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.small-talk",
+        "stem": "At a bus stop.\nA: It's very hot today, isn't it?\nB: ______\nA: I hope so. My garden is so dry.",
+        "choices": [
+          "Yes, and it will be hotter tomorrow.",
+          "Yes, but it may rain tonight.",
+          "Yes, I like to sit in the garden.",
+          "No, I think it was hot yesterday."
+        ],
+        "answer": 1,
+        "steps": [
+          "I hope so แปลว่าหวังว่าอย่างนั้น B ต้องพูดถึงเรื่องที่ยังไม่เกิดและ A อยากให้เกิด",
+          "My garden is so dry แปลว่าสวนฉันแห้งมาก A อยากได้ฝน"
+        ],
+        "trap": "เลือกข้อที่มีคำว่า garden ซ้ำกับบรรทัดหลัง",
+        "why": [
+          "เห็นด้วยว่าร้อนก็จริง แต่พรุ่งนี้ร้อนกว่าเดิม คนที่สวนแห้งคงไม่พูดว่า I hope so (หวังว่าอย่างนั้น)",
+          "แปลว่าใช่ แต่คืนนี้ฝนอาจตก A ตอบว่าหวังว่าอย่างนั้น เพราะสวนแห้งมาก เข้ากันทั้งเรื่อง",
+          "มีคำว่า garden (สวน) ตรงกัน แต่ A จะหวังให้อะไรเกิดขึ้น ประโยคนี้ไม่ได้พูดถึงเรื่องข้างหน้า",
+          "yesterday แปลว่าเมื่อวาน เป็นเรื่องจบแล้ว จะตอบว่า I hope so ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-018",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.small-talk",
+        "stem": "A: I hear your daughter is getting married next month.\nB: ______\nA: Don't be sad. She'll still visit you every week.",
+        "choices": [
+          "Yes, we can't wait for the big day!",
+          "Yes, the wedding was beautiful.",
+          "Yes, and our house will be very quiet.",
+          "Yes, and her future husband is so kind."
+        ],
+        "answer": 2,
+        "steps": [
+          "งานแต่งเป็นข่าวดี แต่บรรทัดหลัง A บอกว่า Don't be sad (อย่าเศร้า)",
+          "B จึงต้องพูดเรื่องที่ทำให้เศร้า และลูกต้องย้ายออก เพราะ A บอกว่าเธอจะมาเยี่ยม",
+          "บ้านเงียบ เข้ากับทั้งสองอย่าง"
+        ],
+        "trap": "เห็นงานแต่งแล้วเลือกข้อที่ดีใจทันที",
+        "why": [
+          "can't wait แปลว่ารอแทบไม่ไหว คือตื่นเต้นดีใจ A คงไม่ต้องพูดว่า Don't be sad (อย่าเศร้า)",
+          "was บอกว่างานแต่งจบแล้ว แต่ A บอกว่า next month (เดือนหน้า)",
+          "แปลว่าใช่ แล้วบ้านเราคงเงียบมาก B ใจหายที่ลูกจะย้ายออก A จึงปลอบว่าอย่าเศร้า",
+          "แปลว่าใช่ แล้วว่าที่ลูกเขยก็ใจดีมาก เป็นเรื่องน่าดีใจ ไม่มีอะไรให้ A ต้องปลอบว่าอย่าเศร้า"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cpl-019",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.greeting",
+        "stem": "A: ______\nB: Much better, thanks. I went back to work on Monday.",
+        "choices": [
+          "Why were you off work last week?",
+          "When did you go back to work?",
+          "What do you do at work?",
+          "How are you feeling now?"
+        ],
+        "answer": 3,
+        "steps": [
+          "ดูคำแรกของคำตอบ Much better, thanks (ดีขึ้นมากแล้ว ขอบคุณ)",
+          "เป็นคำตอบของคนที่ถูกถามว่ารู้สึกเป็นยังไงบ้าง"
+        ],
+        "trap": "เห็น Monday (วันจันทร์) ท้ายประโยค แล้วเลือกคำถามที่ขึ้นต้นด้วย When",
+        "why": [
+          "Why ถามว่าทำไมสัปดาห์ก่อนไม่ไปทำงาน ต้องตอบเหตุผล เช่น I was ill. (ฉันป่วย)",
+          "When ถามว่ากลับไปทำงานเมื่อไร ตอบว่าวันจันทร์ได้ แต่จะไม่ขึ้นต้นด้วย Much better",
+          "What do you do ถามว่าทำหน้าที่อะไร คำตอบต้องเป็นงาน ไม่ใช่อาการ",
+          "Much better แปลว่าดีขึ้นมาก แล้วกลับไปทำงานวันจันทร์ B เพิ่งหายป่วย A จึงถามว่ารู้สึกเป็นยังไงบ้าง"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "cpl-020",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.greeting",
+        "stem": "Two neighbours meet outside their houses at nine at night.\nA: ______\nB: Hello, Wan. Yes, just to the shop. I need some milk.",
+        "choices": [
+          "Good evening. Are you going out?",
+          "Good night. Are you going out?",
+          "Good evening. Where are you going?",
+          "Good night. See you tomorrow."
+        ],
+        "answer": 0,
+        "steps": [
+          "สองคน meet แปลว่าเจอกัน ต้องใช้คำทัก ไม่ใช่คำลา ตัด Good night",
+          "B ตอบ Yes แสดงว่าถามว่าใช่ไหม ตัดข้อที่ถามว่าไปไหน"
+        ],
+        "trap": "เห็นว่าเป็นตอนกลางคืน (at night) จึงเลือก Good night",
+        "why": [
+          "สองคนเพิ่งเจอกันตอนกลางคืน จึงทักว่า Good evening แล้วถามว่าจะออกไปข้างนอกเหรอ B ตอบว่าใช่ แค่ไปร้านค้า",
+          "ท้ายประโยคเหมือนกัน แต่ Good night ใช้ตอนลากันหรือก่อนนอน ใช้ทักตอนเจอกันไม่ได้",
+          "คำทักถูก แต่ Where ถามว่าไปไหน จะตอบว่า Yes ไม่ได้",
+          "เป็นคำลา และไม่มีคำถามให้ B ตอบว่า Yes"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "conv-polite-t01",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.small-talk",
+        "stem": "Which reply fits the first line?",
+        "choices": [
+          "I passed my exam! / Good luck!",
+          "I'm sorry I'm late. / You're welcome.",
+          "Nice to meet you. / Get well soon.",
+          "Happy birthday! / Thank you so much."
+        ],
+        "answer": 3,
+        "steps": [
+          "โจทย์ให้หาคู่ที่คำตอบเข้ากับบรรทัดแรก",
+          "ทำทีละคู่ ถามว่าเขาขอบคุณ ขอโทษ เล่าข่าวดี หรืออวยพร",
+          "คำอวยพรวันเกิดตอบด้วยคำขอบคุณ"
+        ],
+        "trap": "Good luck ฟังเป็นคำดี ๆ จึงดูเหมือนเข้ากับข่าวสอบผ่าน",
+        "why": [
+          "passed แปลว่าสอบผ่านแล้ว ต้องพูดว่า Congratulations (ยินดีด้วย) ส่วน Good luck ใช้ก่อนสอบ",
+          "เขาขอโทษที่มาสาย ต้องตอบ That's all right (ไม่เป็นไร) ส่วน You're welcome ใช้ตอบคำขอบคุณ",
+          "Get well soon แปลว่าหายไว ๆ ใช้กับคนป่วย คนที่เพิ่งรู้จักกันต้องตอบว่า Nice to meet you, too",
+          "Happy birthday แปลว่าสุขสันต์วันเกิด เจ้าของวันเกิดก็ขอบคุณ เข้ากัน"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "conv-polite-t02",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.small-talk",
+        "stem": "Wit's friend says, \"I won a trip to Phuket!\" Wit says, \"Good luck!\" What is wrong with Wit's reply?",
+        "choices": [
+          "The friend has bad news.",
+          "Wit should say sorry first.",
+          "The friend has already won.",
+          "Wit should ask about the price."
+        ],
+        "answer": 2,
+        "steps": [
+          "โจทย์ถามว่าคำตอบของวิทย์ผิดตรงไหน",
+          "ดูเวลา won เป็นอดีต เรื่องเกิดแล้ว (already แปลว่าแล้ว)",
+          "หลังข่าวดีใช้ Congratulations ก่อนเรื่องเกิดใช้ Good luck"
+        ],
+        "trap": "คิดว่า Good luck แปลว่าโชคดีจัง จึงดูเข้ากับคนที่ได้รางวัล",
+        "why": [
+          "ได้ไปเที่ยวภูเก็ตฟรีเป็นข่าวดี ไม่ใช่ข่าวร้าย",
+          "วิทย์ไม่ได้ทำอะไรผิด จึงไม่ต้องขอโทษ",
+          "won แปลว่าชนะแล้ว ข่าวดีเกิดแล้ว ต้องพูดว่า Congratulations (ยินดีด้วย) ส่วน Good luck ใช้ก่อนรู้ผล",
+          "เป็นรางวัลที่ชนะมา ไม่ได้ซื้อ เรื่องราคาไม่เกี่ยวกับคำตอบที่ผิด"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "conv-polite-t03",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.greeting",
+        "stem": "You meet your new manager for the first time. What do you say?",
+        "choices": [
+          "Nice to meet you. I'm Ploy.",
+          "Nice to see you again. I'm Ploy.",
+          "Long time no see. How are you?",
+          "Hello. How have you been?"
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีดเส้นใต้ for the first time (ครั้งแรก)",
+          "ครั้งแรกใช้ Nice to meet you"
+        ],
+        "trap": "Nice to see you again ต่างจากข้อถูกแค่สองคำ แต่ again บอกว่าเคยเจอกันแล้ว",
+        "why": [
+          "for the first time แปลว่าเป็นครั้งแรก จึงพูดว่ายินดีที่ได้รู้จัก แล้วบอกชื่อ",
+          "again แปลว่าอีกครั้ง ใช้กับคนที่เคยเจอกันแล้ว",
+          "Long time no see แปลว่าไม่เจอกันนานเลย ต้องเคยรู้จักกันมาก่อน",
+          "How have you been? ถามถึงช่วงที่ไม่ได้เจอกัน จึงใช้กับคนรู้จัก"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "conv-polite-t04",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.apology",
+        "stem": "How are these two sentences different?\n(1) I'm sorry I lost your book.\n(2) I'm sorry you lost your book.",
+        "choices": [
+          "In (1) the book is the speaker's, in (2) it is not.",
+          "In (1) the speaker did something wrong, in (2) not.",
+          "In (1) the book is lost, in (2) it has been found.",
+          "In (1) the speaker is angry, in (2) the speaker is sad."
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูว่าใครเป็นคนทำหาย (1) I lost คือฉัน (2) you lost คือคุณ",
+          "ฉันทำหาย I'm sorry คือขอโทษ",
+          "คุณทำหายเอง I'm sorry คือเสียใจด้วย"
+        ],
+        "trap": "แปล I'm sorry ว่าขอโทษทุกครั้ง โดยไม่ดูว่าใครเป็นคนทำ",
+        "why": [
+          "ทั้งสองประโยคใช้ your book แปลว่าหนังสือของคุณ หนังสือจึงไม่ใช่ของคนพูดทั้งคู่",
+          "(1) ฉันทำหนังสือคุณหาย จึงขอโทษ (2) คุณทำหนังสือหายเอง ฉันแค่เสียใจด้วย",
+          "lost แปลว่าทำหาย อยู่ในทั้งสองประโยค ไม่มีคำไหนบอกว่าหาเจอแล้ว",
+          "(1) เป็นคำขอโทษ ไม่ได้โกรธ คนที่อาจโกรธคือเจ้าของหนังสือ"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "conv-polite-t05",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.small-talk",
+        "stem": "How many of these are good replies to \"Thank you for your help\"?\n(1) You're welcome.\n(2) My pleasure.\n(3) I'm sorry to hear that.\n(4) No problem.",
+        "choices": [
+          "One",
+          "Two",
+          "Four",
+          "Three"
+        ],
+        "answer": 3,
+        "steps": [
+          "โจทย์ถามว่ามีกี่ข้อที่ใช้ตอบคำขอบคุณได้",
+          "ดูทีละข้อ (1) ได้ (2) ได้ (3) ไม่ได้ (4) ได้"
+        ],
+        "trap": "คิดว่า My pleasure แปลว่าเรื่องสนุก จึงไม่นับ",
+        "why": [
+          "นอกจาก You're welcome ยังใช้ My pleasure และ No problem ตอบคำขอบคุณได้ด้วย",
+          "น่าจะลืม No problem แปลว่าไม่มีปัญหา ใช้ตอบได้ทั้งคำขอบคุณและคำขอโทษ",
+          "(3) I'm sorry to hear that แปลว่าเสียใจด้วย ใช้ตอบข่าวร้าย ไม่ใช่คำขอบคุณ",
+          "(1) ยินดี (2) ด้วยความยินดี (4) ไม่มีปัญหา ตอบคำขอบคุณได้ทั้งสามข้อ ส่วน (3) ใช้กับข่าวร้าย"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "conv-polite-t06",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.small-talk",
+        "stem": "Which of these can you say when a friend has bad news?\n(1) What a pity!\n(2) Well done!\n(3) I'm sorry to hear that.",
+        "choices": [
+          "(3) only",
+          "(1) and (3) only",
+          "(1) and (2) only",
+          "(2) and (3) only"
+        ],
+        "answer": 1,
+        "steps": [
+          "bad news แปลว่าข่าวร้าย",
+          "(1) น่าเสียดาย ใช้ได้ (2) เก่งมาก ใช้ไม่ได้ (3) เสียใจด้วย ใช้ได้"
+        ],
+        "trap": "เดาความหมายของ pity ไม่ออก จึงตัดทิ้ง",
+        "why": [
+          "What a pity ก็ใช้ได้ เช่น เพื่อนอดไปเที่ยว เราพูดว่าน่าเสียดาย",
+          "What a pity แปลว่าน่าเสียดาย I'm sorry to hear that แปลว่าเสียใจด้วย ใช้กับข่าวร้ายทั้งคู่",
+          "Well done แปลว่าเก่งมาก ถ้าพูดกับคนที่มีข่าวร้าย จะฟังเหมือนประชด",
+          "(3) ถูก แต่ (2) Well done ใช้ชมคนที่ทำอะไรได้ดี"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "conv-polite-t07",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.apology",
+        "stem": "Put these lines in the right order.\n(1) That's OK. The film hasn't started.\n(2) There you are! I was worried.\n(3) Great. Let's find our seats.\n(4) Sorry I'm late. I missed the bus.",
+        "choices": [
+          "(2) (4) (1) (3)",
+          "(4) (2) (3) (1)",
+          "(2) (1) (4) (3)",
+          "(1) (4) (2) (3)"
+        ],
+        "answer": 0,
+        "steps": [
+          "จับคู่ Sorry (4) กับ That's OK (1) ต้องอยู่ติดกัน",
+          "There you are! แปลว่ามาแล้วเหรอ ใช้ตอนเพิ่งเห็นเพื่อน จึงขึ้นก่อน",
+          "Great. Let's find our seats (เยี่ยม ไปหาที่นั่งกัน) ตอบข่าวว่าหนังยังไม่เริ่ม จึงอยู่ท้าย"
+        ],
+        "trap": "ให้คนมาสายพูดก่อนเสมอ แล้วลืมดูว่า That's OK ต้องตามหลังคำขอโทษ",
+        "why": [
+          "เห็นเพื่อนมาถึง เพื่อนขอโทษที่สาย อีกคนตอบว่าไม่เป็นไร หนังยังไม่เริ่ม แล้วชวนกันไปหาที่นั่ง",
+          "(1) That's OK (ไม่เป็นไร) ต้องตอบคำขอโทษใน (4) แต่ลำดับนี้ไปอยู่ท้ายสุด",
+          "ตอบว่า That's OK ก่อนที่เพื่อนจะขอโทษไม่ได้",
+          "ขึ้นต้นด้วย That's OK ทั้งที่ยังไม่มีใครขอโทษ"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "conv-polite-t08",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.small-talk",
+        "stem": "A friend says, \"I failed my driving test again.\" Which reply is NOT kind?",
+        "choices": [
+          "Better luck next time.",
+          "I'm sorry to hear that.",
+          "Well done! You must be happy.",
+          "What a pity! Don't give up."
+        ],
+        "answer": 2,
+        "steps": [
+          "โจทย์มี NOT ให้หาข้อที่ไม่ใช่คำพูดที่มีน้ำใจ (kind)",
+          "เพื่อนสอบตกอีกแล้ว เป็นข่าวร้าย",
+          "Well done ใช้กับคนที่ทำได้ดีเท่านั้น"
+        ],
+        "trap": "ลืมคำว่า NOT แล้วเลือกคำปลอบใจ",
+        "why": [
+          "แปลว่าคราวหน้าขอให้โชคดีกว่านี้ เป็นคำให้กำลังใจคนที่พลาด",
+          "แปลว่าเสียใจด้วยนะ เป็นคำเห็นใจ",
+          "failed แปลว่าสอบตก แต่ข้อนี้แปลว่าเก่งมาก คงดีใจสินะ ฟังเหมือนเยาะเย้ย จึงเป็นข้อที่ต้องการ",
+          "แปลว่าน่าเสียดาย อย่าเพิ่งถอดใจ เป็นคำปลอบที่ดี"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "conv-polite-t09",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.greeting",
+        "stem": "Officer: Please have a seat.\nVisitor: Yes, please.\nWhy is the visitor's reply wrong?",
+        "choices": [
+          "The officer is not offering a drink or food.",
+          "The visitor should ask for a price first.",
+          "The visitor should say sorry for being late.",
+          "The officer wants the visitor to leave."
+        ],
+        "answer": 0,
+        "steps": [
+          "Yes, please แปลว่าเอาค่ะ ใช้ตอบรับเมื่อมีคนเสนอของให้ เช่น Would you like some water? (รับน้ำไหมคะ)",
+          "Please have a seat แปลว่าเชิญนั่ง เป็นการเชิญ ไม่ได้เสนอของอะไรให้",
+          "มีคนเชิญ ให้ขอบคุณ"
+        ],
+        "trap": "Yes, please ฟังสุภาพ จึงคิดว่าใช้ได้ทุกที่",
+        "why": [
+          "Please have a seat แปลว่าเชิญนั่ง เป็นคำเชิญ ไม่ใช่การเสนอของให้รับ จึงต้องตอบว่า Thank you",
+          "have a seat แปลว่านั่ง ไม่ใช่การซื้อเก้าอี้ จึงไม่มีเรื่องราคา",
+          "ไม่มีบรรทัดไหนบอกว่ามาสาย",
+          "ตรงกันข้าม เจ้าหน้าที่เชิญให้นั่ง ไม่ได้ให้กลับ"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "conv-polite-t10",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.small-talk",
+        "stem": "Someone replies, \"I'm glad to hear that.\" What did the other person say?",
+        "choices": [
+          "My father is still in hospital.",
+          "My father can't find the hospital.",
+          "My father is worse than last week.",
+          "My father is out of hospital now."
+        ],
+        "answer": 3,
+        "steps": [
+          "I'm glad to hear that แปลว่าดีใจที่ได้ยินแบบนั้น ใช้กับข่าวดี",
+          "ทุกข้อเกี่ยวกับพ่อ หาข้อที่เป็นข่าวดีข้อเดียว"
+        ],
+        "trap": "จำได้แค่ ... to hear that แล้วสลับ glad (ดีใจ) กับ sorry (เสียใจ)",
+        "why": [
+          "still แปลว่ายัง พ่อยังอยู่โรงพยาบาล เป็นข่าวร้าย ต้องตอบว่า I'm sorry to hear that (เสียใจด้วย)",
+          "แปลว่าพ่อหาโรงพยาบาลไม่เจอ เป็นปัญหา ไม่ใช่เรื่องน่าดีใจ",
+          "worse แปลว่าแย่ลง ตอบว่าดีใจไม่ได้",
+          "out of hospital แปลว่าออกจากโรงพยาบาลแล้ว เป็นข่าวดี จึงตอบว่าดีใจที่ได้ยิน"
+        ],
+        "form": "reverse"
+      }
+    ],
+    "stimuli": []
+  }
+}

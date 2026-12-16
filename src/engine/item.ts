@@ -12,7 +12,12 @@ export interface Table {
   caption: string;
   unit: string;
   head: string[];
+  /** A cell the question leaves out is printed as "?". */
   rows: string[][];
+  /** Places of the rows that are part of the main row above them, which already holds them. */
+  sub?: number[] | undefined;
+  /** Place of the row that adds up the main rows. */
+  total?: number | undefined;
 }
 
 /** A drawable shape group, for picture-reasoning questions. `turn` is in degrees, clockwise. */
@@ -31,6 +36,8 @@ export interface Stimulus {
   table?: Table | undefined;
   /** Figures in reading order; the question mark takes the place after the last one. */
   figures?: Figure[] | undefined;
+  /** Three figures read as "first becomes second, third becomes ?" instead of a row. */
+  pair?: boolean | undefined;
 }
 
 export interface Item {
@@ -54,6 +61,10 @@ export interface Item {
   why?: string[] | undefined;
   /** Legal or factual basis. */
   source?: string | undefined;
+  /** The unit that teaches it, when the method alone does not say. */
+  unit?: string | undefined;
+  /** In a review, the question whose memory this one tests in another form. */
+  card?: string | undefined;
 }
 
 export interface Draft {
@@ -63,6 +74,8 @@ export interface Draft {
   wrong: string[];
   steps: string[];
   trap?: string | undefined;
+  /** Why each wrong choice is wrong, in the order of `wrong`. */
+  why?: string[] | undefined;
   stimulus?: Stimulus | undefined;
   /** Figure for each option text, when options are pictures. */
   figures?: Record<string, Figure> | undefined;
@@ -74,7 +87,13 @@ export interface Template {
   levels: readonly Level[];
   /** Returns one draft, or several that share a stimulus; null when this draw is unsuitable. */
   draw(rng: Rng, level: Level): Draft | Draft[] | null;
-  /** Question types whose four options are always printed the same way, in this order. */
+  /** Every method it can draw, so that a request for one method skips templates that never make it. */
+  patterns?: readonly string[];
+  /** Its lesson is not in the app yet, so practice, plans and mocks leave it out: nobody is asked what was not taught. */
+  waiting?: boolean;
+  /** Replaced by a better template. Never drawn again, kept so that questions already answered still open. */
+  retired?: boolean;
+  /** Question types whose options are always worded the same way. The four a question offers are printed in this order. */
   fixedOrder?: readonly string[];
 }
 

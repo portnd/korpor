@@ -102,9 +102,14 @@
             "They will have finished by the end of next month."
           ],
           [
-            "when, as soon as, until (เรื่องอนาคต)",
-            "V1 ห้ามใส่ will",
+            "when (เมื่อ), as soon as (ทันทีที่), until (จนกว่า) พูดถึงอนาคต",
+            "V1 ไม่ใส่ will",
             "Call me when you arrive."
+          ],
+          [
+            "when ที่แปลว่า เมื่อไร พูดถึงอนาคต",
+            "ใส่ will ได้",
+            "I don't know when the bus will come."
           ]
         ]
       },
@@ -140,7 +145,7 @@
           "show": "I will cook dinner when Mom _____ home. (gets / will get)\nฉันจะทำมื้อเย็นเมื่อแม่กลับถึงบ้าน",
           "notes": [
             "แม่ยังไม่กลับ เป็นเรื่องอนาคต จึงอยากใส่ will",
-            "แต่ when ตรงนี้แปลว่าเมื่อ ส่วนที่ตามหลังใช้ V1 ไม่ใส่ will",
+            "when ตรงนี้แปลว่า เมื่อ ส่วนที่ตามหลังใช้ V1 ไม่ใส่ will แต่ถ้า when แปลว่า เมื่อไร จะใส่ will ได้ เช่น I don't know when Mom will get home. (ฉันไม่รู้ว่าแม่จะกลับเมื่อไร)",
             "Mom มีคนเดียว V1 จึงเติม s เป็น gets ส่วน will อยู่ในส่วน I will cook แล้ว"
           ],
           "answer": "I will cook dinner when Mom gets home."

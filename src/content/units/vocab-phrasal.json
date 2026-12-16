@@ -1137,7 +1137,273 @@
           "down แปลว่าลงก็จริง แต่ไม่มีใครขอให้ยกทีวีลงพื้น",
           "raise the volume คือเร่งเสียง ยิ่งทำให้ไม่ได้ยินพ่อ"
         ]
+      },
+      {
+        "id": "vocab-phrasal-t01",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "The baby is asleep upstairs, so please ______ the radio a little. You do not have to stop the music.",
+        "choices": [
+          "turn off",
+          "turn down",
+          "look after",
+          "call off"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคหลังบอกว่าไม่ต้องหยุดเพลง จึงไม่ใช่การปิด",
+          "a little แปลว่านิดหน่อย คือลดเสียงลง ตรงกับ turn down"
+        ],
+        "trap": "เห็นว่าเด็กหลับแล้วรีบเลือก turn off โดยไม่อ่านประโยคหลัง",
+        "why": [
+          "turn off คือปิดเลย แต่ประโยคหลังบอกว่าไม่ต้องหยุดเพลง",
+          "a little และไม่ต้องหยุดเพลง บอกว่าให้ลดเสียง คือ turn down",
+          "look after คือดูแล เด็กต้องมีคนดูแล แต่ช่องนี้ตามด้วยวิทยุ",
+          "call off คือยกเลิกงานหรือกิจกรรม ไม่ใช้กับวิทยุ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-phrasal-t02",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "All visitors must HAND IN their badges at the gate when they leave. The phrase \"HAND IN\" is closest in meaning to ______.",
+        "choices": [
+          "give back",
+          "put on",
+          "write on",
+          "look for"
+        ],
+        "answer": 0,
+        "steps": [
+          "hand in ทั้งก้อนแปลว่าส่งให้ (submit)",
+          "when they leave คือตอนจะกลับ จึงยื่นบัตรให้เจ้าหน้าที่ที่ประตู"
+        ],
+        "trap": "สลับ hand in กับ fill in",
+        "why": [
+          "hand in คือยื่นส่งให้ ก่อนออกต้องส่งบัตรคืน",
+          "put on แปลว่าติดหรือสวม แต่ตอนออกไปแล้วไม่ต้องติดบัตร",
+          "เขียนลงไปใกล้กับ fill in (กรอก) ไม่ใช่ hand in",
+          "look for แปลว่ามองหา บัตรอยู่กับตัวผู้มาติดต่อแล้ว"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "vocab-phrasal-t03",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "\"So last year Joe set up a football club.\" Which sentence can come just before this one?",
+        "choices": [
+          "The village club wanted Joe as its next head.",
+          "The village had no football club at all.",
+          "The village club won all its matches that year.",
+          "The village was tired of all the football noise."
+        ],
+        "answer": 1,
+        "steps": [
+          "set up แปลว่าตั้งขึ้นมาใหม่",
+          "So (ดังนั้น) บอกว่าประโยคก่อนหน้าต้องเป็นเหตุผล",
+          "ไม่มีชมรมเลย ดังนั้นโจจึงตั้งชมรมขึ้น เข้ากันพอดี"
+        ],
+        "trap": "สลับ set up กับ take over",
+        "why": [
+          "ชมรมมีอยู่แล้วและอยากให้โจดูแลต่อ แบบนี้คือ take over",
+          "ไม่มีชมรมเลย โจจึงตั้งขึ้นมาใหม่ ตรงกับ set up",
+          "ชมรมมีอยู่แล้วและกำลังไปได้ดี ไม่ใช่เหตุผลให้ตั้งชมรมขึ้นมาใหม่",
+          "ถ้าคนรำคาญเสียงฟุตบอล ก็ไม่ใช่เหตุผลให้ตั้งชมรมฟุตบอล"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "vocab-phrasal-t04",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Look at the two uses of \"take off\".\n\n(1) Please take off your cap in the temple.\n(2) We will take off at ten, so please sit down.\n\nWhat do they mean?",
+        "choices": [
+          "(1) leave the ground, (2) remove",
+          "(1) remove, (2) remove",
+          "(1) remove, (2) leave the ground",
+          "(1) put on, (2) arrive"
+        ],
+        "answer": 2,
+        "steps": [
+          "(1) ตามด้วย your cap (หมวก) จึงแปลว่าถอด",
+          "(2) ไม่มีของตามหลัง มีเวลาและให้นั่งลง จึงเป็นคำพูดบนเครื่องบิน แปลว่าบินขึ้น"
+        ],
+        "trap": "ใช้ความหมายเดียวกับทั้งสองประโยค",
+        "why": [
+          "สลับกัน หมวกเป็นของที่ถอด ส่วน We คือคนบนเครื่องบิน",
+          "ข้อความที่สองไม่มีของให้ถอด และบอกเวลา ten กับให้นั่งลง จึงเป็นการบินขึ้น",
+          "ข้อความแรกถอดหมวก ข้อความที่สองเครื่องบินบินขึ้น",
+          "ตรงข้ามทั้งคู่ take off คือถอด ไม่ใช่สวม และคือบินขึ้น ไม่ใช่มาถึง"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "vocab-phrasal-t05",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "A café wrote this sign: \"Sorry! We have put up with milk, so today we can only sell black coffee.\" The phrase \"put up with\" is wrong. What should it be?",
+        "choices": [
+          "looked after",
+          "run out of",
+          "picked up",
+          "carried out"
+        ],
+        "answer": 1,
+        "steps": [
+          "วันนี้ขายได้แต่กาแฟดำ แปลว่าไม่มีนม",
+          "ของหมดคือ run out of ส่วน put up with แปลว่าทน"
+        ],
+        "trap": "เห็นว่าเป็นก้อนสามคำที่มี up หรือ out เหมือนกัน จึงสลับความหมาย",
+        "why": [
+          "looked after แปลว่าดูแล ถ้ายังมีนมให้ดูแล ก็ยังขายกาแฟนมได้",
+          "นมหมดจึงขายได้แต่กาแฟดำ run out of แปลว่าใช้จนหมด",
+          "picked up แปลว่าไปรับมา ถ้ารับนมมาแล้ว ก็ขายกาแฟนมได้",
+          "carried out แปลว่าลงมือทำตามแผน ไม่ใช้กับนม"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "vocab-phrasal-t06",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Read this, then look at the three statements.\n\n\"Som turned down a job in Rayong. She gave up fried food last year. She puts up with a two-hour bus ride every day.\"\n\n(1) Som now works in Rayong.\n(2) Som does not eat fried food now.\n(3) Som enjoys the bus ride.\n\nWhich of the statements are true?",
+        "choices": [
+          "(2) only",
+          "(1) only",
+          "(2) and (3) only",
+          "(1) and (3) only"
+        ],
+        "answer": 0,
+        "steps": [
+          "turned down a job แปลว่าปฏิเสธงาน (1) จึงไม่จริง",
+          "gave up fried food แปลว่าเลิกกินของทอด (2) จึงจริง",
+          "puts up with แปลว่าทน แปลว่าไม่ได้สนุก (3) จึงไม่จริง"
+        ],
+        "trap": "เห็น job in Rayong กับนั่งรถทุกวัน แล้วคิดว่าส้มไปทำงานที่ระยอง",
+        "why": [
+          "gave up คือเลิกกินของทอด จริงข้อความเดียว",
+          "turned down a job คือปฏิเสธงาน ส้มจึงไม่ได้รับงานที่ระยอง",
+          "(2) จริง แต่ puts up with คือทน ไม่ได้แปลว่าชอบ",
+          "turned down คือปฏิเสธ puts up with คือทน ทั้งสองข้อความจึงไม่จริง"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "vocab-phrasal-t07",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "There was no water in the building. Which order makes sense?\n\n(1) They carried out the repairs that night.\n(2) They found out that the pump was broken.\n(3) They looked into the problem.",
+        "choices": [
+          "(2), (3), (1)",
+          "(1), (3), (2)",
+          "(3), (2), (1)",
+          "(3), (1), (2)"
+        ],
+        "answer": 2,
+        "steps": [
+          "look into คือตรวจหาสาเหตุ เป็นขั้นแรก",
+          "find out คือได้รู้คำตอบว่าปั๊มเสีย",
+          "carry out the repairs คือลงมือซ่อม เป็นขั้นสุดท้าย"
+        ],
+        "trap": "คิดว่า look into กับ find out เหมือนกัน จึงสลับได้",
+        "why": [
+          "ถ้ารู้แล้วว่าปั๊มเสีย (found out) ก็ไม่ต้องตรวจหาสาเหตุอีก",
+          "ซ่อมก่อนรู้ว่าอะไรเสียไม่ได้ carried out the repairs ต้องอยู่ท้าย",
+          "ตรวจหาสาเหตุก่อน จึงรู้ว่าปั๊มเสีย แล้วลงมือซ่อม",
+          "ตรวจแล้วต้องรู้ก่อนว่าอะไรเสีย จึงจะลงมือซ่อมได้"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "vocab-phrasal-t08",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "I am sorry, but I cannot ______ Nid's work this week. I am still ______ twenty complaints about my own.",
+        "choices": [
+          "take over / looking forward to",
+          "take off / dealing with",
+          "run out of / giving up",
+          "take over / dealing with"
+        ],
+        "answer": 3,
+        "steps": [
+          "ผู้พูดขอโทษที่ทำบางอย่างกับงานของนิดไม่ได้ เดาว่า รับช่วงต่อ คือ take over",
+          "ประโยคหลังบอกเหตุผล ยังยุ่งกับเรื่องร้องเรียนของตัวเอง เดาว่า จัดการ คือ dealing with"
+        ],
+        "trap": "ดูแค่ช่องเดียวแล้วเลือก take over ตัวแรกที่เจอ",
+        "why": [
+          "ช่องแรกถูก แต่ไม่มีใครตั้งตารอเรื่องร้องเรียนยี่สิบเรื่อง",
+          "ช่องหลังถูก แต่ take off คือถอดหรือบินขึ้น ไม่ใช้กับงานของคนอื่น",
+          "run out of คือใช้จนหมด give up คือเลิก ทั้งคู่ไม่เข้ากับการขอโทษว่ารับงานไม่ไหว",
+          "รับงานของนิดต่อไม่ได้ เพราะยังจัดการเรื่องร้องเรียนของตัวเองไม่เสร็จ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-phrasal-t09",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Who does NOT put up with a problem?",
+        "choices": [
+          "Kai hates the smell in his room, but he stays and says nothing.",
+          "Jan has worked at a broken desk for a year.",
+          "Bee cannot sleep well, but she keeps the old bed.",
+          "Pat moved out on the first day because of the noise."
+        ],
+        "answer": 3,
+        "steps": [
+          "put up with แปลว่าทน คืออยู่กับปัญหาต่อไป",
+          "สามคนยังอยู่กับกลิ่น โต๊ะพัง และเตียงเก่า",
+          "แพทย้ายออกตั้งแต่วันแรก จึงไม่ได้ทน"
+        ],
+        "trap": "ลืมคำว่า NOT แล้วเลือกคนที่ทน",
+        "why": [
+          "ไม่ชอบกลิ่นแต่อยู่ต่อโดยไม่พูดอะไร คือทน",
+          "ใช้โต๊ะพังมาหนึ่งปี คือทน",
+          "นอนไม่ค่อยหลับแต่ยังใช้เตียงเก่าต่อ คือทน",
+          "แพทย้ายออกทันที คือไม่ทน โจทย์ถามหาคนที่ไม่ได้ put up with"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "vocab-phrasal-t10",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.phrasal-verb",
+        "stem": "Look at these five things:\n\na lamp / a tap / a shoe / a computer / a promise\n\nHow many of them can you turn off?",
+        "choices": [
+          "Three",
+          "Two",
+          "Four",
+          "Five"
+        ],
+        "answer": 0,
+        "steps": [
+          "turn off แปลว่าปิดไฟ ปิดน้ำ ปิดเครื่อง",
+          "lamp (โคมไฟ) tap (ก๊อกน้ำ) computer (คอมพิวเตอร์) ปิดได้",
+          "shoe (รองเท้า) ต้อง take off ส่วน promise (คำสัญญา) ปิดไม่ได้ จึงมีสามอย่าง"
+        ],
+        "trap": "สลับ turn off กับ take off เพราะมี off เหมือนกัน",
+        "why": [
+          "ปิดได้คือโคมไฟ ก๊อกน้ำ และคอมพิวเตอร์",
+          "น่าจะลืม tap (ก๊อกน้ำ) turn off ใช้กับการปิดน้ำได้ด้วย",
+          "shoe ใช้ take off (ถอด) ไม่ใช่ turn off จึงไม่นับ",
+          "shoe ใช้ take off และ promise ใช้ปิดไม่ได้ จึงไม่ครบห้า"
+        ],
+        "form": "count"
       }
-    ]
+    ],
+    "stimuli": []
   }
 }

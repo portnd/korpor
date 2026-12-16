@@ -1,0 +1,1508 @@
+{
+  "id": "grammar-adverb",
+  "skill": "en-grammar",
+  "order": 1110,
+  "title": "quiet หรือ quietly, so หรือ such: เลือกคำขยายให้ถูกที่",
+  "minutes": 15,
+  "goal": "เลือกได้ว่าช่องว่างต้องเป็นคำคุณศัพท์หรือคำกริยาวิเศษณ์ ใช้ What a, How, too, enough, so, such ได้ และวาง always, never ถูกที่",
+  "patterns": [
+    "en-grammar.word-form"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "Your room is always _____ clean. How do you do it?",
+        "options": [
+          {
+            "text": "perfect",
+            "why": "perfect แปลว่า สมบูรณ์แบบ ใช้กับคำนามได้ เช่น a perfect room แต่ตรงนี้ต้องบอกว่าสะอาดแค่ไหน"
+          },
+          {
+            "text": "perfectly",
+            "why": "ช่องว่างอยู่หน้า clean (สะอาด) และบอกว่าสะอาดแค่ไหน ใช้คำที่เติม ly แปลว่า สะอาดหมดจด"
+          },
+          {
+            "text": "perfection",
+            "why": "perfection แปลว่า ความสมบูรณ์แบบ เป็นชื่อเรียก วางหน้า clean ไม่ได้"
+          },
+          {
+            "text": "perfecting",
+            "why": "perfecting คือกำลังทำให้สมบูรณ์แบบ วางหน้า clean แล้วไม่ได้ความ"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "คำครอบครัวเดียวกันมีสี่แบบ ดูคำข้างช่องว่างก่อนเลือก",
+      "paragraphs": [
+        "คำนามคือชื่อเรียก คำกริยาคือสิ่งที่ทำ คำคุณศัพท์บอกว่าคนหรือของเป็นอย่างไร ส่วนคำกริยาวิเศษณ์บอกว่าทำอย่างไร ส่วนใหญ่ลงท้ายด้วย ly ในบทนี้จะเรียกว่าคำ ly",
+        "ตัวเลือกอย่าง strong, strongly, strength, strengthen มาจากครอบครัวเดียวกัน ให้ดูคำข้างช่องว่าง แล้วเลือกแบบที่เข้ากับที่ตรงนั้น"
+      ],
+      "table": {
+        "head": [
+          "ช่องว่างอยู่ตรงไหน",
+          "ใช้แบบไหน",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "หลัง a, the, my และไม่มีคำนามต่อ",
+            "คำนาม",
+            "the strength of the wall ความแข็งแรงของกำแพง"
+          ],
+          [
+            "หลัง will, can, must, to",
+            "คำกริยา V1",
+            "We will strengthen it. เราจะเสริมให้แข็งแรง"
+          ],
+          [
+            "หน้าคำนาม หรือหลัง is, are",
+            "คำคุณศัพท์",
+            "a strong wall กำแพงที่แข็งแรง"
+          ],
+          [
+            "บอกว่าทำอย่างไร",
+            "คำ ly",
+            "She strongly agrees. เธอเห็นด้วยอย่างยิ่ง"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The judges have not made a _____ yet. (decide / decision)\nกรรมการยังไม่ได้ตัดสินใจ",
+          "notes": [
+            "หน้าช่องว่างมี a หลังช่องว่างไม่มีคำนามต่อ",
+            "ต้องเป็นคำนาม decision แปลว่า การตัดสินใจ ส่วน decide แปลว่า ตัดสินใจ เป็นคำกริยา"
+          ],
+          "answer": "The judges have not made a decision yet."
+        },
+        {
+          "show": "The judges made a _____ choice. (wise / wisely)\nกรรมการเลือกได้ฉลาด",
+          "notes": [
+            "หน้าช่องว่างมี a เหมือนกัน แต่คราวนี้หลังช่องว่างมีคำนาม choice (การเลือก) แล้ว",
+            "ช่องว่างบอกว่าการเลือกเป็นอย่างไร ใช้คำคุณศัพท์ wise (ฉลาด)"
+          ],
+          "answer": "The judges made a wise choice."
+        },
+        {
+          "show": "The judges chose _____. (wise / wisely)\nกรรมการเลือกอย่างฉลาด",
+          "notes": [
+            "ช่องว่างไม่ได้บอกว่ากรรมการเป็นคนอย่างไร แต่บอกว่า chose (เลือก) อย่างไร",
+            "ใช้คำ ly"
+          ],
+          "answer": "The judges chose wisely."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำ ly วางหน้าคำคุณศัพท์ หรือหน้า V3 ก็ได้",
+      "paragraphs": [
+        "extremely cold แปลว่า หนาวสุด ๆ คำ extremely บอกว่าหนาวแค่ไหน ไม่ได้บอกว่าใครทำอะไร",
+        "badly damaged แปลว่า เสียหายหนัก damaged เป็น V3 (โดนทำให้เสียหาย) คำ badly บอกว่าเสียหายแค่ไหน",
+        "ถ้าหลังช่องว่างเป็นคำคุณศัพท์หรือ V3 ให้ถามว่า ช่องว่างตอบว่า แค่ไหน หรือ อย่างไร ใช่ไหม ถ้าใช่ ใช้คำ ly"
+      ],
+      "examples": [
+        {
+          "show": "The test was _____ easy. (surprising / surprisingly)\nข้อสอบง่ายจนน่าแปลกใจ",
+          "notes": [
+            "หลังช่องว่างคือ easy (ง่าย) เป็นคำคุณศัพท์",
+            "ช่องว่างบอกว่าง่ายแค่ไหน ใช้คำ ly"
+          ],
+          "answer": "The test was surprisingly easy."
+        },
+        {
+          "show": "The bus was _____ damaged in the accident. (bad / badly)\nรถเมล์เสียหายหนักในอุบัติเหตุ",
+          "notes": [
+            "was damaged คือโดนทำให้เสียหาย damaged เป็น V3",
+            "ช่องว่างบอกว่าเสียหายแค่ไหน ใช้ badly"
+          ],
+          "answer": "The bus was badly damaged in the accident."
+        },
+        {
+          "show": "They live in a _____ old house. (beautiful / beautifully)\nพวกเขาอยู่บ้านเก่าที่สวย",
+          "notes": [
+            "หลังช่องว่างคือ old (เก่า) ก็จริง แต่ไม่ได้ถามว่าเก่าแค่ไหน",
+            "บ้านทั้งสวยและเก่า ทั้งสองคำบอกเรื่อง house เหมือนกัน"
+          ],
+          "answer": "They live in a beautiful old house. คำคุณศัพท์สองคำเรียงกันหน้าคำนามได้"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "อุทาน: What a + คำนาม และ How + คำคุณศัพท์",
+      "paragraphs": [
+        "ใช้พูดตอนตื่นเต้นหรือแปลกใจ ไทยพูดว่า สวนสวยจัง ภาษาอังกฤษพูดได้สองแบบ คือ What a beautiful garden! และ How beautiful!",
+        "ให้ดูว่าในช่องหรือหลังช่องมีคำนามไหม มีคำนามใช้ What ไม่มีใช้ How"
+      ],
+      "table": {
+        "head": [
+          "แบบ",
+          "ใช้กับ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "What a, What an",
+            "ของหนึ่งสิ่ง",
+            "What a long bridge! สะพานยาวจัง"
+          ],
+          [
+            "What ไม่มี a",
+            "ของหลายสิ่ง",
+            "What long legs! ขายาวจัง"
+          ],
+          [
+            "What ไม่มี a",
+            "ของที่ไม่นับเป็นชิ้น เช่น weather",
+            "What lovely weather! อากาศดีจัง"
+          ],
+          [
+            "How",
+            "ไม่มีคำนามตามมา",
+            "How strange! แปลกจัง"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "_____ cute puppy! (What a / How)\nลูกหมาน่ารักจัง",
+          "notes": [
+            "หลังช่องว่างมี puppy (ลูกหมา) เป็นคำนาม มีตัวเดียว",
+            "มีคำนามใช้ What และมีตัวเดียวใส่ a"
+          ],
+          "answer": "What a cute puppy!"
+        },
+        {
+          "show": "_____ cute! (What a / How)\nน่ารักจัง",
+          "notes": [
+            "หลังช่องว่างมีแค่ cute (น่ารัก) ไม่มีคำนาม",
+            "ไม่มีคำนามใช้ How"
+          ],
+          "answer": "How cute!"
+        },
+        {
+          "show": "_____ cute puppies! (What a / What)\nลูกหมาน่ารักจัง (หลายตัว)",
+          "notes": [
+            "มีคำนาม puppies จึงใช้ What",
+            "puppies มีหลายตัว ใส่ a ไม่ได้"
+          ],
+          "answer": "What cute puppies!"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "look, feel, sound, taste, smell ตามด้วยคำคุณศัพท์",
+      "paragraphs": [
+        "You look tired. แปลว่า คุณดูเหนื่อย คำ tired บอกว่าคุณเป็นอย่างไร ไม่ได้บอกว่าคุณมองอย่างไร จึงไม่เติม ly",
+        "ลองเปลี่ยนกริยาเป็น is หรือ are ถ้ายังได้ความ เช่น You are tired. ให้ใช้คำคุณศัพท์",
+        "กริยากลุ่มนี้คือ look (ดู) feel (รู้สึก) sound (ฟังดู) taste (มีรส) smell (มีกลิ่น) seem (ดูเหมือน)"
+      ],
+      "examples": [
+        {
+          "show": "Your idea sounds _____. (interesting / interestingly)\nความคิดคุณฟังดูน่าสนใจ",
+          "notes": [
+            "ลองเปลี่ยน: Your idea is interesting. ได้ความ",
+            "ใช้คำคุณศัพท์"
+          ],
+          "answer": "Your idea sounds interesting."
+        },
+        {
+          "show": "The cook tasted the soup _____. (careful / carefully)\nพ่อครัวชิมซุปอย่างระวัง",
+          "notes": [
+            "มี tasted เหมือนกัน แต่คราวนี้แปลว่า ชิม พ่อครัวเป็นคนทำ และสิ่งที่ชิมคือ the soup",
+            "ลองเปลี่ยน: The cook was the soup ไม่ได้ความ",
+            "ช่องว่างบอกว่าชิมอย่างไร ใช้คำ ly"
+          ],
+          "answer": "The cook tasted the soup carefully."
+        },
+        {
+          "show": "The soup tasted _____. (strange / strangely)\nซุปมีรสแปลก ๆ",
+          "notes": [
+            "ลองเปลี่ยน: The soup was strange. ได้ความ",
+            "ซุปไม่ได้ไปชิมอะไร แค่มีรสแบบนั้น ใช้คำคุณศัพท์"
+          ],
+          "answer": "The soup tasted strange."
+        }
+      ],
+      "list": [
+        "well แปลว่า สบายดี ไม่ป่วย ได้ด้วย จึงพูดว่า I don't feel well. (ฉันไม่ค่อยสบาย) ได้ บทนี้ไม่ให้เลือกระหว่าง good กับ well หลัง feel และ look"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำที่หายไปมาจาก sad (เศร้า) แต่ละช่องต้องใช้ sad หรือ sadly",
+        "groups": [
+          "sad",
+          "sadly"
+        ],
+        "items": [
+          {
+            "text": "The old dog looks _____ today.",
+            "group": 0,
+            "why": "ลองเปลี่ยนเป็น The old dog is sad. ได้ความ ใช้คำคุณศัพท์"
+          },
+          {
+            "text": "\"I can't come,\" she said _____.",
+            "group": 1,
+            "why": "ช่องว่างบอกว่าเธอพูดอย่างไร ใช้คำ ly"
+          },
+          {
+            "text": "It was a _____ story about a lost child.",
+            "group": 0,
+            "why": "หลังช่องว่างมีคำนาม story (เรื่อง) ใช้คำคุณศัพท์"
+          },
+          {
+            "text": "He shook his head _____ and walked away.",
+            "group": 1,
+            "why": "ช่องว่างบอกว่าเขาส่ายหัวอย่างไร ใช้คำ ly"
+          },
+          {
+            "text": "How _____! Their shop has closed.",
+            "group": 0,
+            "why": "How ตามด้วยคำคุณศัพท์ แปลว่า น่าเศร้าจัง"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "คำที่หลอกตา: hard กับ hardly, late กับ lately, good กับ well",
+      "paragraphs": [
+        "คำส่วนใหญ่เติม ly แล้วความหมายยังเหมือนเดิม แต่ hard กับ late เติมแล้วกลายเป็นคนละเรื่อง",
+        "ส่วน good เวลาบอกว่าทำอย่างไรต้องเปลี่ยนเป็น well ไม่มีคำว่า goodly ที่ใช้แบบนี้"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "hard",
+            "หนัก แข็ง ขยัน",
+            "It rained hard. ฝนตกหนัก"
+          ],
+          [
+            "hardly",
+            "แทบจะไม่",
+            "It hardly rains here. ที่นี่ฝนแทบไม่ตก"
+          ],
+          [
+            "late",
+            "สาย ช้า",
+            "He came late. เขามาสาย"
+          ],
+          [
+            "lately",
+            "ช่วงนี้",
+            "I have been busy lately. ช่วงนี้ฉันยุ่ง"
+          ],
+          [
+            "good",
+            "ดี (บอกเรื่องคนหรือของ)",
+            "a good dancer นักเต้นที่เก่ง"
+          ],
+          [
+            "well",
+            "ดี เก่ง (บอกว่าทำอย่างไร)",
+            "He dances well. เขาเต้นเก่ง"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "It was so noisy that I could _____ hear her. (hard / hardly)\nเสียงดังจนฉันแทบไม่ได้ยินเธอ",
+          "notes": [
+            "ความหมายคือ แทบจะไม่ได้ยิน ใช้ hardly",
+            "hardly วางหน้ากริยา hear"
+          ],
+          "answer": "I could hardly hear her."
+        },
+        {
+          "show": "He hit the ball very _____. (hard / hardly)\nเขาตีลูกแรงมาก",
+          "notes": [
+            "ความหมายคือ ตีแรง ไม่ใช่แทบไม่ได้ตี",
+            "hard ใช้บอกว่าทำอย่างไรได้เลย ไม่เติม ly"
+          ],
+          "answer": "He hit the ball very hard."
+        },
+        {
+          "show": "My neighbour is very _____. (friendly / friend)\nเพื่อนบ้านฉันเป็นมิตรมาก",
+          "notes": [
+            "friendly ลงท้ายด้วย ly แต่เป็นคำคุณศัพท์ มาจาก friend (เพื่อน)",
+            "อยู่หลัง is ได้ ส่วนถ้าจะบอกว่าทำอย่างเป็นมิตร ใช้ in a friendly way"
+          ],
+          "answer": "My neighbour is very friendly."
+        }
+      ],
+      "list": [
+        "fast (เร็ว) ใช้ได้ทั้งสองแบบ a fast car (รถเร็ว) และ She runs fast. (เธอวิ่งเร็ว) ไม่มีคำว่า fastly",
+        "friendly กับ lovely (น่ารัก สวย) เป็นคำคุณศัพท์ทั้งคู่ ถึงจะลงท้ายด้วย ly"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "too (เกินไป) กับ enough (พอ): วางคนละข้างของคำคุณศัพท์",
+      "paragraphs": [
+        "too แปลว่า เกินไป วางหน้าคำคุณศัพท์ ส่วน enough แปลว่า พอ วางหลังคำคุณศัพท์",
+        "ทั้งสองคำตามด้วย to + V1 ได้ The tea is too hot to drink. แปลว่า ชาร้อนเกินกว่าจะดื่ม คือยังดื่มไม่ได้ ส่วน The tea is cool enough to drink. แปลว่า ชาเย็นพอจะดื่มได้"
+      ],
+      "table": {
+        "head": [
+          "แบบ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "too + คุณศัพท์",
+            "... เกินไป",
+            "too short เตี้ยเกินไป"
+          ],
+          [
+            "คุณศัพท์ + enough",
+            "... พอ",
+            "tall enough สูงพอ"
+          ],
+          [
+            "enough + คำนาม",
+            "มี ... พอ",
+            "enough chairs เก้าอี้พอ"
+          ],
+          [
+            "very + คุณศัพท์",
+            "... มาก",
+            "very hot ร้อนมาก (อาจยังดื่มได้)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The river is not _____ to swim in. (deep enough / enough deep)\nแม่น้ำลึกไม่พอจะว่าย",
+          "notes": [
+            "deep (ลึก) เป็นคำคุณศัพท์",
+            "enough อยู่หลังคำคุณศัพท์"
+          ],
+          "answer": "The river is not deep enough to swim in."
+        },
+        {
+          "show": "We don't have _____. (enough plates / plates enough)\nเราไม่มีจานพอ",
+          "notes": [
+            "plates (จาน) เป็นคำนาม",
+            "enough อยู่หน้าคำนาม กลับข้างกับคำคุณศัพท์"
+          ],
+          "answer": "We don't have enough plates."
+        },
+        {
+          "show": "She is _____ to reach the bell. (too short / very short)\nเธอตัวเตี้ยเกินกว่าจะเอื้อมถึงกระดิ่ง",
+          "notes": [
+            "ความหมายคือเอื้อมไม่ถึง มีปัญหา ไม่ใช่แค่เตี้ยมาก",
+            "too ... to + V1 แปลว่า ... เกินกว่าจะ"
+          ],
+          "answer": "She is too short to reach the bell."
+        }
+      ],
+      "list": [
+        "too much กับ too many ใช้หน้าคำนาม เช่น too much noise (เสียงดังเกินไป) หน้าคำคุณศัพท์ใช้ too คำเดียว",
+        "อยากบอกว่าใครทำไม่ไหว ใส่ for + คน ไว้หน้า to เช่น The river is too wide for me to swim across. (แม่น้ำกว้างเกินกว่าฉันจะว่ายข้าม)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "so ... that กับ such a ... that: ... มากจน",
+      "paragraphs": [
+        "ทั้งสองแปลว่า มากจน ต่างกันที่คำข้างหลัง so ตามด้วยคำคุณศัพท์เฉย ๆ ส่วน such ตามด้วยคำคุณศัพท์ที่มีคำนามพ่วง",
+        "ขีดเส้นใต้คำที่อยู่ก่อน that ถ้าคำสุดท้ายเป็นคำนาม ใช้ such ถ้าไม่มีคำนาม ใช้ so"
+      ],
+      "table": {
+        "head": [
+          "แบบ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "so + คุณศัพท์ + that",
+            "The box was so big that it blocked the door. กล่องใหญ่มากจนบังประตู"
+          ],
+          [
+            "such a + คุณศัพท์ + ของหนึ่งสิ่ง + that",
+            "It was such a big box that it blocked the door. เป็นกล่องที่ใหญ่มากจนบังประตู"
+          ],
+          [
+            "such + คุณศัพท์ + ของหลายสิ่ง + that",
+            "They were such big boxes that they blocked the door. เป็นกล่องที่ใหญ่มากจนบังประตู"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The film was _____ boring that I fell asleep. (so / such a)\nหนังน่าเบื่อมากจนฉันหลับ",
+          "notes": [
+            "ก่อน that มีแค่ boring (น่าเบื่อ) เป็นคำคุณศัพท์",
+            "ไม่มีคำนาม ใช้ so"
+          ],
+          "answer": "The film was so boring that I fell asleep."
+        },
+        {
+          "show": "It was _____ boring film that I fell asleep. (so / such a)\nเป็นหนังที่น่าเบื่อมากจนฉันหลับ",
+          "notes": [
+            "คำสุดท้ายก่อน that คือ film (หนัง) เป็นคำนาม เรื่องเดียว",
+            "มีคำนาม ใช้ such a"
+          ],
+          "answer": "It was such a boring film that I fell asleep."
+        },
+        {
+          "show": "The film was _____ boring. (very / such a)\nหนังน่าเบื่อมาก",
+          "notes": [
+            "คราวนี้ไม่มี that และไม่มีคำนามหลัง boring",
+            "บอกว่าน่าเบื่อมากเฉย ๆ ใช้ very"
+          ],
+          "answer": "The film was very boring. very ไม่ใช้คู่กับ that"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "always, usually, never อยู่ตรงไหนของประโยค",
+      "paragraphs": [
+        "always (เสมอ) usually (ปกติ) often (บ่อย ๆ) never (ไม่เคย ไม่เลย) บอกว่าบ่อยแค่ไหน จะวางตรงไหนให้ดูที่กริยา",
+        "never มีคำว่าไม่อยู่ในตัวแล้ว จึงไม่ใช้กับ not"
+      ],
+      "table": {
+        "head": [
+          "กริยา",
+          "วางตรงไหน",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "กริยาธรรมดา",
+            "หน้ากริยา",
+            "She always walks home. เธอเดินกลับบ้านเสมอ"
+          ],
+          [
+            "is, am, are, was, were",
+            "หลังคำนั้น",
+            "She is always kind. เธอใจดีเสมอ"
+          ],
+          [
+            "มีตัวช่วย เช่น have, can, will",
+            "หลังตัวช่วยตัวแรก",
+            "I have never seen snow. ฉันไม่เคยเห็นหิมะ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Our cat _____ the sofa. (never leaves / leaves never)\nแมวเราไม่เคยลุกจากโซฟา",
+          "notes": [
+            "กริยาคือ leaves เป็นกริยาธรรมดา",
+            "วาง never ไว้ข้างหน้า"
+          ],
+          "answer": "Our cat never leaves the sofa."
+        },
+        {
+          "show": "Our cat _____. (is never hungry / never hungry)\nแมวเราไม่เคยหิว",
+          "notes": [
+            "hungry เป็นคำคุณศัพท์ จึงต้องมี is",
+            "never ไม่ใช่กริยา ใช้แทน is ไม่ได้ วางไว้หลัง is"
+          ],
+          "answer": "Our cat is never hungry."
+        },
+        {
+          "show": "You can _____ me. (always call / call always)\nคุณโทรหาฉันได้เสมอ",
+          "notes": [
+            "can เป็นตัวช่วย call เป็นกริยาจริง",
+            "always อยู่ระหว่างสองคำนี้"
+          ],
+          "answer": "You can always call me."
+        }
+      ],
+      "list": [
+        "usually, often, sometimes ขึ้นต้นประโยคได้ด้วย เช่น Sometimes we eat out. (บางทีเราก็กินข้าวนอกบ้าน) บทนี้ไม่ให้เลือกระหว่างสองที่นี้"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "The two letters were _____ different, so nobody believed that one person wrote them.\n(1) total\n(2) totally\n(3) totals\n(4) totalled",
+      "steps": [
+        "ดูคำหลังช่องว่าง คือ different (ต่างกัน) เป็นคำคุณศัพท์ และก่อนช่องว่างมี were",
+        "ถามว่าช่องว่างบอกอะไร คำตอบคือ บอกว่าต่างกันแค่ไหน จึงใช้คำ ly",
+        "ข้อ 1 total (ทั้งหมด) เป็นคำคุณศัพท์ ใช้กับคำนาม เช่น the total price (ราคาทั้งหมด)",
+        "ข้อ 3 totals เป็นคำนามหรือกริยา ข้อ 4 totalled เป็นกริยาที่ผ่านไปแล้ว วางหน้า different ไม่ได้"
+      ],
+      "answer": "ข้อ 2 totally แปลว่า จดหมายสองฉบับต่างกันสิ้นเชิง เลยไม่มีใครเชื่อว่าคนเดียวเขียน"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "They told _____ that we laughed all night.\n(so funny stories / such funny stories / such a funny stories / very funny stories)",
+      "given": [
+        "มี that แปลว่า มากจน ตัด very ทิ้ง",
+        "คำสุดท้ายก่อน that คือ stories (เรื่องเล่า) เป็นคำนาม จึงใช้ such"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "such funny stories",
+            "why": "stories มีหลายเรื่อง ไม่ใส่ a แปลว่า พวกเขาเล่าเรื่องตลกมากจนเราหัวเราะกันทั้งคืน"
+          },
+          {
+            "text": "such a funny stories",
+            "why": "a ใช้กับหนึ่งเรื่อง แต่ stories มีหลายเรื่อง"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "The manager seemed _____ when she read the report.",
+      "given": [
+        "seemed แปลว่า ดูเหมือน อยู่กลุ่มเดียวกับ look และ sound"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "pleasure",
+            "why": "pleasure แปลว่า ความพอใจ เป็นคำนาม ลองเปลี่ยนเป็น The manager was pleasure. ไม่ได้ความ"
+          },
+          {
+            "text": "pleasantly",
+            "why": "คำ ly บอกว่าทำอย่างไร แต่ seemed ไม่ใช่สิ่งที่เธอลงมือทำ"
+          },
+          {
+            "text": "pleased",
+            "why": "ลองเปลี่ยนเป็น The manager was pleased. ได้ความ แปลว่า ผู้จัดการดูพอใจตอนอ่านรายงาน"
+          },
+          {
+            "text": "please",
+            "why": "please เป็นกริยา แปลว่า ทำให้พอใจ วางต่อจาก seemed ไม่ได้"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The old map was _____ drawn, and every street was in the right place.",
+        "options": [
+          {
+            "text": "skilful",
+            "why": "skilful (มีฝีมือ) เป็นคำคุณศัพท์ แต่ช่องว่างอยู่หน้า drawn ที่เป็น V3"
+          },
+          {
+            "text": "skilfully",
+            "why": "drawn เป็น V3 ช่องว่างบอกว่าวาดอย่างไร แปลว่า แผนที่เก่าวาดไว้อย่างมีฝีมือ"
+          },
+          {
+            "text": "skill",
+            "why": "skill (ฝีมือ) เป็นคำนาม วางหน้า drawn ไม่ได้"
+          },
+          {
+            "text": "skilled",
+            "why": "skilled (มีทักษะ) ใช้กับคน เช่น a skilled worker ไม่ได้บอกว่าวาดอย่างไร"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "This rope is not _____ to hold the boat. We need a thicker one.",
+        "options": [
+          {
+            "text": "strong enough",
+            "why": "คำคุณศัพท์อยู่หน้า enough แปลว่า เชือกนี้แข็งแรงไม่พอจะยึดเรือ"
+          },
+          {
+            "text": "enough strong",
+            "why": "enough อยู่หน้าคำนาม แต่ strong เป็นคำคุณศัพท์ ต้องวาง enough ไว้ข้างหลัง"
+          },
+          {
+            "text": "too strong",
+            "why": "not too strong แปลว่า ไม่แข็งแรงเกินไป แต่เรื่องคือเชือกไม่แข็งแรงพอ"
+          },
+          {
+            "text": "strongly enough",
+            "why": "หลัง is ใช้คำคุณศัพท์ strong ไม่ใช่คำ ly"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "My grandfather _____ coffee after lunch. It keeps him awake at night.",
+        "options": [
+          {
+            "text": "is never drink",
+            "why": "drink เป็นกริยาธรรมดา ไม่ต้องมี is นำหน้า"
+          },
+          {
+            "text": "drinks never",
+            "why": "แปลตรงจากไทยว่า ดื่มไม่เคย แต่ never ต้องอยู่หน้ากริยาธรรมดา"
+          },
+          {
+            "text": "never drinking",
+            "why": "ประโยคยังไม่มีกริยาหลัก V-ing คำเดียวเป็นกริยาหลักไม่ได้"
+          },
+          {
+            "text": "never drinks",
+            "why": "never อยู่หน้ากริยาธรรมดา แปลว่า คุณตาไม่เคยดื่มกาแฟหลังมื้อกลางวัน"
+          }
+        ],
+        "answer": 3
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี ลากลูกศรหาคำที่มันบอก",
+    "question": "The teacher answered the difficult question very _____.\n(1) patient\n(2) patience\n(3) patiently\n(4) patients",
+    "steps": [
+      "ลากลูกศรจากช่องว่างไปหาคำที่มันบอก ลองไปที่ question ก่อน คำถามอดทน ไม่ได้ความ",
+      "ลองลากไปที่ answered (ตอบ) ตอบอย่างอดทน ได้ความ",
+      "คำที่ลูกศรชี้เป็นกริยา จึงต้องใช้คำ ly",
+      "patient แปลว่า อดทน ต้องชี้ไปที่คน เช่น The teacher is patient. ส่วน patience (ความอดทน) กับ patients (คนไข้) เป็นคำนาม"
+    ],
+    "answer": "ข้อ 3 patiently แปลว่า ครูตอบคำถามยาก ๆ อย่างใจเย็นมาก"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gad-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.word-form",
+        "stem": "My grandmother cooks very _____. Everyone asks for a second plate.",
+        "choices": [
+          "best",
+          "good",
+          "goodness",
+          "well"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องว่างบอกว่า cooks (ทำอาหาร) เป็นอย่างไร",
+          "good ใช้กับคนหรือของ ถ้าบอกว่าทำอย่างไรต้องเปลี่ยนเป็น well",
+          "แปลว่า ยายทำอาหารเก่งมาก ใคร ๆ ก็ขอเติมจานที่สอง"
+        ],
+        "trap": "ไทยใช้คำว่า เก่ง หรือ ดี คำเดียว จึงเลือก good",
+        "why": [
+          "best แปลว่า ดีที่สุด ใช้หลัง very แบบนี้ไม่ได้",
+          "good ใช้กับคนหรือของ เช่น a good cook แต่ตรงนี้บอกว่า cooks อย่างไร",
+          "goodness เป็นคำนาม แปลว่า ความดี วางหลัง very ไม่ได้",
+          "บอกว่าทำอาหารเป็นอย่างไร ใช้ well แปลว่า ยายทำอาหารเก่งมาก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.word-form",
+        "stem": "_____ beautiful beach! I want to stay here all day.",
+        "choices": [
+          "What a",
+          "What",
+          "How",
+          "How a"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลัง beautiful มีคำนาม beach (ชายหาด) จึงใช้ What",
+          "หาดเดียว นับได้ ต้องใส่ a",
+          "แปลว่า หาดสวยจัง ฉันอยากอยู่ที่นี่ทั้งวัน"
+        ],
+        "trap": "แปล How ว่า จัง แล้วไม่ได้ดูว่ามีคำนามตามมา",
+        "why": [
+          "มีคำนาม beach หาดเดียว ใช้ What a แปลว่า หาดสวยจัง",
+          "beach นับได้และมีหาดเดียว ต้องมี a",
+          "How ใช้เมื่อไม่มีคำนามตามมา เช่น How beautiful! แต่ตรงนี้มี beach",
+          "How ไม่ใช้กับ a แบบนี้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.word-form",
+        "stem": "The old man was _____ hungry that he ate four bowls of rice.",
+        "choices": [
+          "very",
+          "such",
+          "too",
+          "so"
+        ],
+        "answer": 3,
+        "steps": [
+          "มี that และแปลว่า หิวมากจนกินข้าวสี่ชาม",
+          "ก่อน that มีแค่ hungry ไม่มีคำนาม",
+          "ใช้ so + คำคุณศัพท์ + that"
+        ],
+        "trap": "แปลว่า หิวมาก แล้วเลือก very โดยไม่เห็น that",
+        "why": [
+          "very hungry แปลว่า หิวมาก แต่ใช้คู่กับ that ไม่ได้",
+          "such ต้องมีคำนามตามมา แต่ก่อน that มีแค่ hungry",
+          "too คู่กับ to + V1 เช่น too hungry to wait ไม่คู่กับ that",
+          "so + hungry + that แปลว่า หิวมากจน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.word-form",
+        "stem": "The streets are _____ empty after midnight. You will not see anyone.",
+        "choices": [
+          "complete",
+          "completed",
+          "completion",
+          "completely"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำหลังช่องว่างคือ empty (ว่าง ไม่มีคน) เป็นคำคุณศัพท์",
+          "ช่องว่างบอกว่าว่างแค่ไหน ใช้คำ ly",
+          "แปลว่า หลังเที่ยงคืนถนนว่างสนิท คุณจะไม่เห็นใครเลย"
+        ],
+        "trap": "เห็น are แล้วเลือกคำคุณศัพท์ทันที โดยไม่ดูว่ามี empty อยู่แล้ว",
+        "why": [
+          "complete (ครบ) เป็นคำคุณศัพท์ ใช้กับคำนาม เช่น a complete list",
+          "completed แปลว่า ทำเสร็จแล้ว วางหน้า empty ไม่ได้",
+          "completion (การทำเสร็จ) เป็นคำนาม วางหน้า empty ไม่ได้",
+          "empty เป็นคำคุณศัพท์ ช่องว่างบอกว่าว่างแค่ไหน ใช้คำ ly"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.word-form",
+        "stem": "These mangoes smell _____. Let's buy some.",
+        "choices": [
+          "sweetness",
+          "sweetly",
+          "sweet",
+          "sweeten"
+        ],
+        "answer": 2,
+        "steps": [
+          "smell ตรงนี้แปลว่า มีกลิ่น",
+          "ลองเปลี่ยนเป็น These mangoes are sweet. ได้ความ",
+          "จึงใช้คำคุณศัพท์ sweet"
+        ],
+        "trap": "จำว่าหลังกริยาต้องเติม ly เสมอ",
+        "why": [
+          "sweetness (ความหวาน) เป็นคำนาม ลองพูดว่า mangoes are sweetness ไม่ได้ความ",
+          "คำ ly บอกว่าทำอย่างไร แต่มะม่วงไม่ได้ลงมือดมอะไร",
+          "smell ตามด้วยคำคุณศัพท์ แปลว่า มะม่วงพวกนี้กลิ่นหวาน",
+          "sweeten (ทำให้หวาน) เป็นกริยา วางต่อจาก smell ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.word-form",
+        "stem": "The baby was asleep, so the nurse closed the door _____.",
+        "choices": [
+          "quieted",
+          "quietness",
+          "quietly",
+          "quiet"
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาคือ closed (ปิด) ตามด้วย the door (ประตู)",
+          "ช่องว่างตอบว่า ปิดอย่างไร",
+          "ใช้คำ ly แปลว่า เด็กหลับอยู่ พยาบาลเลยปิดประตูเบา ๆ"
+        ],
+        "trap": "ไทยพูดว่า ปิดเงียบ ๆ ไม่มีอะไรบอกว่าต้องเติม ly",
+        "why": [
+          "quieted เป็นกริยา แต่ครึ่งนี้มีกริยา closed แล้ว",
+          "quietness (ความเงียบ) เป็นคำนาม วางท้ายแบบนี้ไม่ได้",
+          "บอกว่าปิดประตูอย่างไร ใช้คำ ly แปลว่า ปิดประตูเบา ๆ",
+          "quiet (เงียบ) ใช้กับคนหรือของ เช่น a quiet room แต่ตรงนี้บอกว่าปิดอย่างไร"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.word-form",
+        "stem": "My son is not _____ to drive a car. He is only twelve.",
+        "choices": [
+          "too young",
+          "enough old",
+          "so old",
+          "old enough"
+        ],
+        "answer": 3,
+        "steps": [
+          "อายุสิบสองปี คือยังโตไม่พอ",
+          "enough (พอ) วางหลังคำคุณศัพท์ old",
+          "แปลว่า ลูกชายฉันยังโตไม่พอจะขับรถ เขาเพิ่งสิบสอง"
+        ],
+        "trap": "ไทยก็พูดว่า โตพอ แต่พอเห็น enough มักเผลอวางไว้ข้างหน้า",
+        "why": [
+          "not too young แปลว่า ไม่เด็กเกินไป คือขับได้แล้ว แต่สิบสองขวบยังขับไม่ได้",
+          "enough อยู่หน้าคำนาม แต่ old เป็นคำคุณศัพท์ ต้องสลับที่",
+          "so คู่กับ that ไม่คู่กับ to drive",
+          "คำคุณศัพท์อยู่หน้า enough แปลว่า อายุไม่ถึงจะขับรถ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.word-form",
+        "stem": "My parents _____ meat. They have lived on rice and vegetables since 1990.",
+        "choices": [
+          "never eat",
+          "eat never",
+          "are never eat",
+          "don't never eat"
+        ],
+        "answer": 0,
+        "steps": [
+          "กริยาคือ eat เป็นกริยาธรรมดา",
+          "never วางหน้ากริยาธรรมดา และไม่ใช้กับ not",
+          "แปลว่า พ่อแม่ฉันไม่กินเนื้อเลย กินแต่ข้าวกับผักมาตั้งแต่ปี 1990"
+        ],
+        "trap": "แปลจากไทยว่า ไม่เคยกิน แล้วใส่ don't ด้วย",
+        "why": [
+          "eat เป็นกริยาธรรมดา never อยู่ข้างหน้า แปลว่า ไม่กินเนื้อเลย",
+          "never ต้องอยู่หน้ากริยาธรรมดา ไม่ใช่ข้างหลัง",
+          "eat เป็นกริยาธรรมดา ไม่ต้องมี are",
+          "never มีคำว่าไม่อยู่แล้ว ไม่ใช้กับ don't"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "The wooden boat was _____ painted in blue and gold.",
+        "choices": [
+          "beautify",
+          "beautifully",
+          "beautiful",
+          "beauty"
+        ],
+        "answer": 1,
+        "steps": [
+          "was painted แปลว่า โดนทาสี painted เป็น V3",
+          "ช่องว่างแทรกอยู่ตรงกลาง บอกว่าทาสีไว้อย่างไร",
+          "หน้า V3 ใช้คำ ly"
+        ],
+        "trap": "เห็น was แล้วคิดว่าต้องตามด้วยคำคุณศัพท์ ทั้งที่ยังมี painted ต่อท้าย",
+        "why": [
+          "beautify (ทำให้สวย) เป็นกริยา วางต่อจาก was ไม่ได้",
+          "painted เป็น V3 ช่องว่างบอกว่าทาสีไว้อย่างไร แปลว่า ทาสีไว้สวย",
+          "beautiful ใช้กับคำนาม เช่น a beautiful boat แต่คำข้างหลังคือ painted",
+          "beauty (ความงาม) เป็นคำนาม วางหน้า painted ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "The fog was so thick that we could _____ see the road in front of us.",
+        "choices": [
+          "hardest",
+          "hardly",
+          "harder",
+          "hard"
+        ],
+        "answer": 1,
+        "steps": [
+          "fog แปลว่า หมอก thick แปลว่า หนา",
+          "หมอกหนามากจนแทบมองไม่เห็น คำว่า แทบจะไม่ คือ hardly",
+          "hardly อยู่หลัง could และอยู่หน้า see"
+        ],
+        "trap": "คิดว่า hardly แปลว่า อย่างหนัก เหมือน hard",
+        "why": [
+          "hardest แปลว่า หนักที่สุด ไม่เกี่ยวกับการมองไม่เห็น",
+          "แปลว่า แทบจะมองไม่เห็นถนน หมอกหนามาก",
+          "harder แปลว่า หนักกว่าเดิม ไม่เกี่ยวกับการมองไม่เห็น",
+          "hard แปลว่า หนัก แรง วางหน้า see แบบนี้ไม่ได้ และความหมายไม่ตรง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "The shop owner sounded _____ on the phone, so I said sorry at once.",
+        "choices": [
+          "angry",
+          "angers",
+          "angrily",
+          "anger"
+        ],
+        "answer": 0,
+        "steps": [
+          "sounded อยู่กลุ่มเดียวกับ look, feel, taste, smell",
+          "ลองเปลี่ยนเป็น was แล้วยังได้ความ ใช้คำคุณศัพท์",
+          "แปลว่า เจ้าของร้านฟังดูโกรธทางโทรศัพท์ ฉันเลยขอโทษทันที"
+        ],
+        "trap": "แปลว่า พูดอย่างโกรธ ๆ แล้วเลือก angrily",
+        "why": [
+          "sounded แปลว่า ฟังดู ลองเปลี่ยนเป็น The owner was angry. ได้ความ",
+          "angers เป็นกริยา แต่ประโยคมี sounded แล้ว",
+          "คำ ly ใช้กับ spoke ได้ แต่ sounded ตามด้วยคำคุณศัพท์",
+          "anger (ความโกรธ) เป็นคำนาม ลองพูดว่า the owner was anger ไม่ได้ความ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "It was _____ that nobody wanted to go home.",
+        "choices": [
+          "very good party",
+          "such a good party",
+          "such good party",
+          "so a good party"
+        ],
+        "answer": 1,
+        "steps": [
+          "มี that แปลว่า มากจน",
+          "ก่อน that มีคำนาม party จึงใช้ such",
+          "งานเดียวต้องมี a แปลว่า เป็นงานเลี้ยงที่สนุกมากจนไม่มีใครอยากกลับบ้าน"
+        ],
+        "trap": "จำ so ... that ได้ แล้วใช้ so แม้มีคำนาม",
+        "why": [
+          "very ไม่คู่กับ that และยังขาด a",
+          "คำสุดท้ายก่อน that คือ party เป็นคำนาม งานเดียว ใช้ such a",
+          "party นับได้ มีงานเดียว ต้องมี a",
+          "so ตามด้วยคำคุณศัพท์เฉย ๆ ไม่ตามด้วย a"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "Is your aunt well? I have not seen her _____.",
+        "choices": [
+          "lateness",
+          "late",
+          "lately",
+          "latest"
+        ],
+        "answer": 2,
+        "steps": [
+          "have not seen her แปลว่า ยังไม่ได้เจอเธอ",
+          "คำที่แปลว่า ช่วงนี้ คือ lately ใช้กับ have + V3 ได้",
+          "late กับ lately ความหมายคนละเรื่อง"
+        ],
+        "trap": "คิดว่า lately แปลว่า อย่างสาย ๆ",
+        "why": [
+          "lateness (ความสาย) เป็นคำนาม ต่อจาก her ไม่ได้",
+          "late แปลว่า สาย ไม่ได้ถามว่าเธอมาสายหรือเปล่า",
+          "lately แปลว่า ช่วงนี้ แปลว่า ช่วงนี้ฉันไม่เห็นเธอเลย",
+          "latest แปลว่า ล่าสุด ใช้กับคำนาม เช่น the latest news"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "These steel bars will _____ the old wall.",
+        "choices": [
+          "strong",
+          "strongly",
+          "strengthen",
+          "strength"
+        ],
+        "answer": 2,
+        "steps": [
+          "หน้าช่องว่างคือ will ต้องตามด้วย V1",
+          "ในครอบครัวนี้ คำกริยาคือ strengthen",
+          "แปลว่า เหล็กเส้นพวกนี้จะทำให้กำแพงเก่าแข็งแรงขึ้น"
+        ],
+        "trap": "strength กับ strengthen หน้าตาใกล้กัน อ่านเร็วแล้วเลือกคำนาม",
+        "why": [
+          "strong (แข็งแรง) เป็นคำคุณศัพท์ ใช้หลัง will ไม่ได้ถ้าไม่มี be",
+          "strongly (อย่างแรง) บอกว่าทำอย่างไร แต่ประโยคยังไม่มีกริยา",
+          "หลัง will ต้องเป็นกริยา V1 strengthen แปลว่า ทำให้แข็งแรง",
+          "strength (ความแข็งแรง) เป็นคำนาม ใช้หลัง will ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "The piano was _____ for one person to lift, so three men carried it.",
+        "choices": [
+          "so heavy",
+          "too heavy",
+          "too much heavy",
+          "heavy enough"
+        ],
+        "answer": 1,
+        "steps": [
+          "ต้องใช้ผู้ชายสามคน แปลว่าคนเดียวยกไม่ไหว",
+          "too + คำคุณศัพท์ + to + V1 แปลว่า ... เกินกว่าจะ",
+          "แปลว่า เปียโนหนักเกินกว่าคนเดียวจะยก ผู้ชายสามคนเลยช่วยกัน"
+        ],
+        "trap": "too much แปลว่า มากเกินไป จึงใส่กับทุกคำ",
+        "why": [
+          "so คู่กับ that ไม่คู่กับ to lift",
+          "too heavy to lift แปลว่า หนักเกินกว่าจะยก",
+          "too much ใช้หน้าคำนาม หน้าคำคุณศัพท์ใช้ too คำเดียว",
+          "แปลว่า หนักพอให้คนเดียวยก ไม่เข้ากับที่ต้องช่วยกันสามคน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "\"The roof was badly damaged in the storm.\"\n\nWhy do we say \"badly,\" not \"bad\"?",
+        "choices": [
+          "It comes after \"was,\" so it needs \"ly.\"",
+          "It is the main verb of the sentence.",
+          "It tells us what kind of roof it was.",
+          "It tells us how much the roof was damaged."
+        ],
+        "answer": 3,
+        "steps": [
+          "ลากลูกศรจาก badly ไปหาคำที่มันบอก",
+          "badly บอกว่า damaged แค่ไหน ไม่ได้บอกเรื่อง roof",
+          "แปลว่า หลังคาเสียหายหนักในพายุ"
+        ],
+        "trap": "ดูแค่คำหน้า ไม่ได้ดูคำหลัง",
+        "why": [
+          "หลัง was ใช้คำคุณศัพท์ได้ เช่น The roof was bad. คำที่ทำให้ต้องเติม ly คือ damaged",
+          "กริยาของประโยคนี้คือ was damaged",
+          "ถ้าบอกว่าหลังคาเป็นแบบไหน ต้องเป็น a bad roof",
+          "badly บอกว่า damaged (เสียหาย) แค่ไหน หน้า V3 ใช้คำ ly"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "gad-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.word-form",
+        "stem": "Which sentence has a mistake?",
+        "choices": [
+          "He tasted the soup slowly.",
+          "This soup tastes wonderfully.",
+          "She looked sadly at the broken cup.",
+          "The test was surprisingly easy."
+        ],
+        "answer": 1,
+        "steps": [
+          "tastes ตรงนี้แปลว่า มีรส ลองเปลี่ยนเป็น This soup is wonderful. ได้ความ",
+          "จึงต้องเป็น tastes wonderful",
+          "ส่วน looked at แปลว่า มองไปที่ เป็นสิ่งที่ลงมือทำ sadly จึงถูก"
+        ],
+        "trap": "เห็น looked แล้วคิดว่าต้องตามด้วยคำคุณศัพท์ทุกครั้ง",
+        "why": [
+          "ถูกแล้ว เขาเป็นคนชิม slowly บอกว่าชิมอย่างไร",
+          "taste ตามด้วยคำคุณศัพท์ ต้องเป็น tastes wonderful",
+          "ถูกแล้ว ตรงนี้ looked แปลว่า มอง เธอเป็นคนทำ ใช้คำ ly ได้",
+          "ถูกแล้ว surprisingly บอกว่าง่ายแค่ไหน"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gad-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.word-form",
+        "stem": "A: \"Nat works hard.\"\nB: \"Nat hardly works.\"\n\nWhich sentence says that Nat does very little work?",
+        "choices": [
+          "Only B",
+          "Neither A nor B",
+          "Both A and B",
+          "Only A"
+        ],
+        "answer": 0,
+        "steps": [
+          "hard หลังกริยา แปลว่า หนัก ขยัน",
+          "hardly หน้ากริยา แปลว่า แทบจะไม่",
+          "A แปลว่า แนททำงานหนัก B แปลว่า แนทแทบไม่ทำงาน"
+        ],
+        "trap": "คิดว่าเติม ly แล้วความหมายเหมือนเดิม",
+        "why": [
+          "hardly works แปลว่า แทบไม่ทำงาน",
+          "hardly ใน B แปลว่า แทบจะไม่ จึงตรงกับที่ถาม",
+          "hard กับ hardly ดูเหมือนคำเดียวกัน แต่ A แปลว่าทำงานหนัก",
+          "works hard แปลว่า ทำงานหนัก ตรงข้ามกับที่ถาม"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "gad-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.word-form",
+        "stem": "He spoke _____ on the phone because his little girl looked _____.",
+        "choices": [
+          "quietly / sleepily",
+          "quiet / sleepily",
+          "quietly / sleepy",
+          "quiet / sleepy"
+        ],
+        "answer": 2,
+        "steps": [
+          "ช่องแรก spoke เป็นสิ่งที่เขาทำ บอกว่าทำอย่างไรใช้คำ ly",
+          "ช่องที่สอง ลองเปลี่ยนเป็น his little girl was sleepy ได้ความ ใช้คำคุณศัพท์",
+          "แปลว่า เขาพูดโทรศัพท์เบา ๆ เพราะลูกสาวตัวน้อยดูง่วง"
+        ],
+        "trap": "ใช้รูปเดียวกันทั้งสองช่อง เพราะอยู่หลังกริยาเหมือนกัน",
+        "why": [
+          "ช่องแรกถูก แต่ looked ตรงนี้แปลว่า ดู ใช้ sleepy",
+          "สลับกันทั้งสองช่อง",
+          "quietly บอกว่าพูดอย่างไร ส่วน looked ตามด้วยคำคุณศัพท์ sleepy (ง่วง)",
+          "ช่องหลังถูก แต่ spoke ต้องบอกว่าพูดอย่างไร ใช้ quietly"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gad-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.word-form",
+        "stem": "\"The water is _____ to swim in.\"\n\nWhich words fit the blank?\n\n(1) warm enough\n(2) enough warm\n(3) too cold\n(4) so cold",
+        "choices": [
+          "(1) and (3)",
+          "(2) and (3)",
+          "(1) only",
+          "(1) and (4)"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลังช่องว่างมี to swim คำที่คู่กับ to + V1 คือ enough กับ too",
+          "enough อยู่หลังคำคุณศัพท์ ได้ warm enough",
+          "too อยู่หน้าคำคุณศัพท์ ได้ too cold"
+        ],
+        "trap": "คิดว่าประโยคเดียวมีคำตอบได้แค่ความหมายเดียว",
+        "why": [
+          "warm enough แปลว่า อุ่นพอจะว่าย too cold แปลว่า เย็นเกินกว่าจะว่าย ถูกรูปทั้งคู่",
+          "too cold ใช้ได้ แต่ enough ต้องอยู่หลัง warm",
+          "warm enough ใช้ได้ แต่ too cold to swim in ก็ใช้ได้ แปลว่า เย็นเกินกว่าจะว่าย",
+          "warm enough ใช้ได้ แต่ so คู่กับ that ไม่คู่กับ to swim"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-adverb-t01",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "What _____! Did you grow them in your own garden?",
+        "choices": [
+          "lovely roses",
+          "a lovely roses",
+          "lovely rose",
+          "a lovely rose"
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคหลังมี them แปลว่า พวกมัน จึงมีหลายดอก",
+          "ของหลายสิ่งใช้ What + คำคุณศัพท์ + คำนามเติม s ไม่มี a",
+          "แปลว่า กุหลาบสวยจัง ปลูกเองในสวนหรือ"
+        ],
+        "trap": "จำว่า What a ต้องมาคู่กันเสมอ",
+        "why": [
+          "them บอกว่ามีหลายดอก ใช้ What ไม่ใส่ a แปลว่า กุหลาบสวยจัง",
+          "a ใช้กับหนึ่งดอก แต่ roses มีหลายดอก",
+          "ถ้าดอกเดียวต้องมี a และประโยคหลังใช้ them",
+          "รูปถูกสำหรับดอกเดียว แต่ประโยคหลังใช้ them คือหลายดอก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-adverb-t02",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "Put these words in the right order.\n\nis / for / never / she / late / work",
+        "choices": [
+          "She is late for never work.",
+          "She never late is for work.",
+          "Never she is for work late.",
+          "She is never late for work."
+        ],
+        "answer": 3,
+        "steps": [
+          "ประธานคือ She กริยาคือ is",
+          "never วางหลัง is",
+          "late for work แปลว่า ไปทำงานสาย อยู่ติดกัน"
+        ],
+        "trap": "เอา never ไปวางหน้า late โดยลืม is",
+        "why": [
+          "never บอกว่าบ่อยแค่ไหน ต้องอยู่หลัง is ไม่ใช่หน้า work",
+          "late ต้องอยู่หลัง is ไม่ใช่ข้างหน้า",
+          "never อยู่หลัง is และ for work อยู่หลัง late",
+          "is อยู่หน้า never และ late ต่อด้วย for work แปลว่า เธอไม่เคยไปทำงานสาย"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-adverb-t03",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.word-form",
+        "stem": "Which words go together?",
+        "choices": [
+          "How / a strong wind!",
+          "How / strong winds!",
+          "What / a strong!",
+          "What / a strong wind!"
+        ],
+        "answer": 3,
+        "steps": [
+          "หาคำนามก่อน wind แปลว่า ลม",
+          "มีคำนามใช้ What ไม่มีคำนามใช้ How",
+          "a strong wind มีคำนาม จึงคู่กับ What ส่วน How ต้องเป็น How strong!"
+        ],
+        "trap": "เห็นคำว่า strong แล้วจับคู่กับ How ทันที",
+        "why": [
+          "มีคำนาม wind ต้องใช้ What ไม่ใช่ How",
+          "winds เป็นคำนาม ต้องใช้ What",
+          "What a ต้องมีคำนามปิดท้าย",
+          "มีคำนาม wind ใช้ What แปลว่า ลมแรงจัง"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-adverb-t04",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "\"The men walked slowly because their boots were extreme heavy.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Change \"extreme\" to \"extremely.\"",
+          "Change \"slowly\" to \"slowness.\"",
+          "Change \"heavy\" to \"heavily.\"",
+          "Change \"extreme\" to \"extremes.\""
+        ],
+        "answer": 0,
+        "steps": [
+          "slowly บอกว่า walked อย่างไร ถูกแล้ว",
+          "extreme อยู่หน้า heavy และบอกว่าหนักแค่ไหน ต้องเป็นคำ ly",
+          "แปลว่า พวกผู้ชายเดินช้า เพราะรองเท้าบูตหนักมาก"
+        ],
+        "trap": "เห็น were แล้วคิดว่า extreme ถูก เพราะเป็นคำคุณศัพท์",
+        "why": [
+          "heavy เป็นคำคุณศัพท์ บอกว่าหนักแค่ไหนใช้คำ ly",
+          "slowly บอกว่าเดินอย่างไร ถูกแล้ว",
+          "รองเท้าบูตหนัก ใช้ heavy ถูกแล้ว",
+          "extremes เป็นคำนาม วางหน้า heavy ไม่ได้"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-adverb-t05",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.word-form",
+        "stem": "\"Lin is a friendly girl. She speaks softly, but she plays football very hard, and she runs fast.\"\n\nHow many different words tell us how Lin does something?",
+        "choices": [
+          "Two",
+          "Three",
+          "Four",
+          "One"
+        ],
+        "answer": 1,
+        "steps": [
+          "วงกริยา speaks, plays, runs แล้วถามว่า ทำอย่างไร",
+          "ได้ softly, hard, fast",
+          "friendly อยู่หน้า girl เป็นคำคุณศัพท์ ส่วน very บอกว่า hard แค่ไหน ไม่ได้บอกว่าทำอย่างไร"
+        ],
+        "trap": "นับเฉพาะคำที่ลงท้ายด้วย ly",
+        "why": [
+          "นับขาดไป softly, hard และ fast บอกว่าทำอย่างไรทั้งหมด",
+          "softly (พูดเบา) hard (เล่นเต็มที่) fast (วิ่งเร็ว) รวมสามคำ",
+          "friendly บอกว่าหลินเป็นคนอย่างไร ไม่ได้บอกว่าทำอย่างไร",
+          "ไม่ได้มีแค่ softly คำว่า hard กับ fast บอกว่าทำอย่างไรได้โดยไม่มี ly"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-adverb-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "A: \"This tea is very hot.\"\nB: \"This tea is too hot to drink.\"\n\nWho is saying that nobody can drink the tea yet?",
+        "choices": [
+          "Both A and B",
+          "Only B",
+          "Only A",
+          "Neither A nor B"
+        ],
+        "answer": 1,
+        "steps": [
+          "very แปลว่า มาก เฉย ๆ",
+          "too ... to + V1 แปลว่า ... เกินกว่าจะ คือทำไม่ได้",
+          "B จึงเป็นคนเดียวที่บอกว่ายังดื่มไม่ได้"
+        ],
+        "trap": "แปล too ว่า มาก เหมือน very",
+        "why": [
+          "B ดื่มไม่ได้ แต่ A บอกแค่ว่าร้อนมาก",
+          "too hot to drink แปลว่า ร้อนเกินกว่าจะดื่ม",
+          "very hot แปลว่า ร้อนมาก แต่ไม่ได้บอกว่าดื่มไม่ได้",
+          "too ... to ใน B บอกชัดว่ายังดื่มไม่ได้"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-adverb-t07",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "The missing word is \"good,\" not \"well.\"\n\nWhich sentence is it?",
+        "choices": [
+          "She plays the violin very _____.",
+          "Our team played _____ last night.",
+          "Your plan sounds _____ to me.",
+          "He does not speak Chinese _____."
+        ],
+        "answer": 2,
+        "steps": [
+          "good ใช้กับคนหรือของ well บอกว่าทำอย่างไร",
+          "plays, played, speak เป็นสิ่งที่ลงมือทำ ใช้ well",
+          "sounds แปลว่า ฟังดู เปลี่ยนเป็น is ได้ ใช้ good"
+        ],
+        "trap": "ทุกช่องอยู่หลังกริยา จึงคิดว่าใช้คำเดียวกันหมด",
+        "why": [
+          "บอกว่าเล่นไวโอลินอย่างไร ต้องเป็น well",
+          "บอกว่าทีมเล่นอย่างไร ต้องเป็น well",
+          "sounds ตามด้วยคำคุณศัพท์ Your plan is good. ได้ความ",
+          "บอกว่าพูดจีนอย่างไร ต้องเป็น well"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-adverb-t08",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.word-form",
+        "stem": "You visit your friend's new house. She shows you the garden, and you love it.\n\nWhat do you say?",
+        "choices": [
+          "What a lovely garden!",
+          "How a lovely garden is!",
+          "How lovely garden!",
+          "What lovely garden!"
+        ],
+        "answer": 0,
+        "steps": [
+          "อยากพูดว่า สวนสวยจัง",
+          "garden เป็นคำนาม จึงใช้ What และสวนเดียวต้องมี a",
+          "ถ้าจะใช้ How ต้องไม่มีคำนาม เช่น How lovely!"
+        ],
+        "trap": "รู้ว่าใช้ What แต่ลืม a",
+        "why": [
+          "มีคำนาม garden สวนเดียว ใช้ What a",
+          "มีคำนาม garden ต้องใช้ What a ส่วน How ไม่ใช้กับ a แบบนี้",
+          "มีคำนาม garden ต้องใช้ What a",
+          "สวนเดียว นับได้ ต้องมี a"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-adverb-t09",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "\"He was so tired that he couldn't walk home.\"\n\nWhich of these mean the same?\n\n(1) He was too tired to walk home.\n(2) He was not tired enough to walk home.\n(3) He was very tired, so he couldn't walk home.",
+        "choices": [
+          "(1) and (2)",
+          "(1) and (3)",
+          "(2) and (3)",
+          "(3) only"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคเดิมแปลว่า เขาเหนื่อยมากจนเดินกลับบ้านไม่ไหว",
+          "too tired to walk แปลว่า เหนื่อยเกินกว่าจะเดิน คือเดินไม่ไหว",
+          "very tired, so he couldn't แปลว่า เหนื่อยมาก เลยเดินไม่ไหว ตรงเช่นกัน"
+        ],
+        "trap": "ข้อความ 1 ไม่มี not จึงคิดว่าแปลว่าเดินได้",
+        "why": [
+          "ข้อความ 2 แปลว่า เหนื่อยไม่พอจะเดินกลับบ้าน ฟังไม่ได้ความ",
+          "too tired to walk แปลว่า เหนื่อยเกินกว่าจะเดิน ตรงกับประโยคเดิม ข้อความ 3 ก็บอกว่าเหนื่อยมากจึงเดินไม่ไหว",
+          "ข้อความ 3 ตรง แต่ข้อความ 2 บอกว่าเหนื่อยไม่พอ",
+          "ข้อความ 1 ก็ตรง too ... to มีความหมายว่าทำไม่ได้อยู่แล้ว"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-adverb-t10",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.word-form",
+        "stem": "Which sentence is correct?",
+        "choices": [
+          "My uncle is always takes the stairs.",
+          "My uncle always taking the stairs.",
+          "My uncle always takes the stairs.",
+          "My uncle takes always the stairs."
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาคือ takes (ใช้ ขึ้น) เป็นกริยาธรรมดา",
+          "always วางหน้ากริยาธรรมดา",
+          "แปลว่า ลุงฉันขึ้นบันไดเสมอ ไม่ใช้ลิฟต์"
+        ],
+        "trap": "จำว่า always มากับ is แล้วใส่ is เพิ่ม",
+        "why": [
+          "มีกริยาธรรมดา takes แล้ว ไม่ต้องมี is",
+          "taking คำเดียวเป็นกริยาหลักไม่ได้",
+          "takes เป็นกริยาธรรมดา always อยู่ข้างหน้า",
+          "always คั่นระหว่างกริยากับ the stairs ไม่ได้"
+        ],
+        "form": "choose"
+      }
+    ]
+  }
+}

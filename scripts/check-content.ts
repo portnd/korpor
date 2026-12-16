@@ -4,13 +4,16 @@ import { bankFileSchema, lessonSchema, unitSchema, type BankFile, type Task } fr
 import { COMPLETE_TOPICS } from '../src/content/complete.ts';
 import { pointersIn } from '../src/content/references.ts';
 import { SKILL_IDS, SKILLS } from '../src/engine/taxonomy.ts';
-import { templatesFor } from '../src/engine/generate.ts';
+import { drawsOf, unitFor, unitsOf } from '../src/content/library.ts';
+import { generateSet, templatesFor } from '../src/engine/generate.ts';
+import type { Level } from '../src/engine/item.ts';
 import { proveSymbolic } from './prove-symbolic.ts';
 
 const root = new URL('../src/content/', import.meta.url);
 const errors: string[] = [];
 const factRows = JSON.parse(readFileSync(new URL('../docs/research/law-facts.json', import.meta.url), 'utf8')) as { id: string; verified: boolean }[];
 const verifiedFacts = new Set(factRows.filter((f) => f.verified).map((f) => f.id));
+const named: { where: string; unit: string; skill: string }[] = [];
 const ids = new Set<string>(), lessons = new Set<string>();
 const stems = new Map<string, string>();
 const bySkill = new Map<string, { n: number; keys: number[]; levels: number[]; keyLongest: number }>();
@@ -22,6 +25,7 @@ function checkQuestions(name: string, file: BankFile, group: (skill: string) => 
     const where = `${name} ${item.id}`;
     if (ids.has(item.id)) errors.push(`${where}: duplicate id`);
     ids.add(item.id);
+    if (item.unit !== undefined) named.push({ where, unit: item.unit, skill: item.skill });
     if (item.stimulusId !== undefined && !stimuli.has(item.stimulusId)) errors.push(`${where}: missing stimulus ${item.stimulusId}`);
     if (new Set(item.choices.map((c) => c.trim())).size !== 4) errors.push(`${where}: repeated choice`);
     if (!item.pattern.startsWith(`${item.skill}.`)) errors.push(`${where}: pattern must start with ${item.skill}.`);
@@ -57,12 +61,22 @@ function taskProblems(t: Task): string[] {
   return out;
 }
 const taught = new Map<string, Set<string>>();
-const unitIds = new Set<string>(), orders = new Set<number>();
+/** Methods a generator makes on one level, seen over enough draws to meet rare ones. */
+const seenPatterns = new Map<string, Set<string>>();
+function patternsOf(template: string, level: Level): Set<string> {
+  const key = `${template}:${String(level)}`, known = seenPatterns.get(key);
+  if (known !== undefined) return known;
+  const found = new Set(Array.from({ length: 80 }, (_, i) => generateSet(template, level, i + 1)).flat().map((x) => x.pattern));
+  seenPatterns.set(key, found);
+  return found;
+}
+const unitIds = new Set<string>(), unitTopics = new Map<string, string>(), orders = new Set<number>();
 for (const name of readdirSync(new URL('units/', root)).filter((n) => n.endsWith('.json'))) {
   const parsed = unitSchema.safeParse(JSON.parse(readFileSync(new URL(`units/${name}`, root), 'utf8')));
   if (!parsed.success) { errors.push(...parsed.error.issues.slice(0, 20).map((i) => `units/${name} ${i.path.join('.')}: ${i.message}`)); continue; }
   const u = parsed.data, where = `units/${name}`, kinds = u.steps.map((s) => s.kind);
   unitIds.add(u.id);
+  unitTopics.set(u.id, u.skill);
   if (`${u.id}.json` !== name) errors.push(`${where}: file name must match id`);
   if (orders.has(u.order)) errors.push(`${where}: order ${u.order} is taken`);
   orders.add(u.order);
@@ -73,8 +87,9 @@ for (const name of readdirSync(new URL('units/', root)).filter((n) => n.endsWith
     if ('passage' in s && s.passage !== undefined && !passages.has(s.passage)) errors.push(`${where} step ${i + 1}: missing passage ${s.passage}`);
     if ('task' in s) errors.push(...taskProblems(s.task).map((p) => `${where} step ${i + 1}: ${p}`));
   }
-  for (const p of u.patterns) if (!p.startsWith(`${u.skill}.`)) errors.push(`${where}: pattern ${p} is not in ${u.skill}`);
-  for (const p of u.patterns) taught.set(u.skill, (taught.get(u.skill) ?? new Set()).add('levels' in u.gate ? `${p} level ${u.gate.levels.join()}` : p));
+  // Generated methods carry their generator's name, and the draws are checked against it.
+  if (drawsOf(u).length === 0) for (const p of u.patterns) if (!p.startsWith(`${u.skill}.`)) errors.push(`${where}: pattern ${p} is not in ${u.skill}`);
+  for (const p of u.patterns) taught.set(u.skill, (taught.get(u.skill) ?? new Set()).add(p));
   if (u.skill === 'symbolic') errors.push(...proveSymbolic(u).errors.map((e) => `${where} ${e}`));
   if (SKILLS[u.skill].subject === 'civics' && (u.source === undefined || (u.factIds ?? []).length === 0)) errors.push(`${where}: law unit without a source and verified facts`);
   for (const f of u.factIds ?? []) if (!verifiedFacts.has(f)) errors.push(`${where}: fact ${f} is not in the verified list`);
@@ -85,8 +100,17 @@ for (const name of readdirSync(new URL('units/', root)).filter((n) => n.endsWith
       if (q.why === undefined) errors.push(`${where} ${q.id}: every choice needs its reason`);
       if (q.skill !== u.skill) errors.push(`${where} ${q.id}: belongs to another topic`);
     }
-  } else if (!templatesFor(u.skill).some((t) => 'levels' in u.gate && (u.gate.template === undefined || u.gate.template === t.id) && u.gate.levels.every((l) => t.levels.includes(l)))) errors.push(`${where}: no generator for ${u.skill} on those levels`);
+  }
+  for (const d of drawsOf(u)) {
+    const made = templatesFor(u.skill, true).filter((t) => d.template === undefined || t.id === d.template), name = d.template ?? u.skill;
+    for (const l of d.levels ?? []) if (!made.some((t) => t.levels.includes(l))) errors.push(`${where}: ${name} makes no level ${String(l)}`);
+    for (const p of d.patterns ?? []) {
+      if (!u.patterns.includes(p)) errors.push(`${where}: tests ${p} but does not list it`);
+      if (!made.some((t) => (d.levels ?? t.levels).some((l) => patternsOf(t.id, l).has(p)))) errors.push(`${where}: ${name} never makes ${p} on those levels`);
+    }
+  }
 }
+for (const q of named) if (unitTopics.get(q.unit) !== q.skill) errors.push(`${q.where}: no unit ${q.unit} in ${q.skill}`);
 for (const name of readdirSync(new URL('lessons/', root)).filter((n) => n.endsWith('.json'))) {
   const parsed = lessonSchema.safeParse(JSON.parse(readFileSync(new URL(`lessons/${name}`, root), 'utf8')));
   if (!parsed.success) errors.push(...parsed.error.issues.slice(0, 10).map((i) => `lessons/${name} ${i.path.join('.')}: ${i.message}`));
@@ -100,7 +124,10 @@ for (const folder of ['bank', 'lessons', 'units']) for (const name of readdirSyn
 for (const skill of COMPLETE_TOPICS) {
   const tested = new Set([...readdirSync(new URL('bank/', root))].flatMap((n) => bankFileSchema.parse(JSON.parse(readFileSync(new URL(`bank/${n}`, root), 'utf8'))).items).filter((i) => i.skill === skill).map((i) => i.pattern));
   for (const p of tested) if (!(taught.get(skill)?.has(p) ?? false)) errors.push(`${skill}: no unit teaches ${p}`);
-  for (const l of new Set(templatesFor(skill).flatMap((t) => t.levels))) if (![...(taught.get(skill) ?? [])].some((x) => x.includes(` level ${String(l)}`))) errors.push(`${skill}: no unit teaches level ${String(l)}`);
+  // Slow, so checks of written drafts (DRAFT=1) leave it out.
+  // Every method a generator makes, on every level it makes it, must lead to a unit that teaches it.
+  if (process.env['DRAFT'] !== '1') for (const t of templatesFor(skill)) for (const l of t.levels) for (const p of patternsOf(t.id, l))
+    if (unitFor({ ref: `gen:${t.id}:${String(l)}:1`, skill, pattern: p, level: l }, unitsOf(skill)) === undefined) errors.push(`${skill}: no unit teaches ${t.id} level ${String(l)} ${p}`);
 }
 for (const skill of SKILL_IDS) {
   if (!lessons.has(skill)) errors.push(`${skill}: no lesson`);

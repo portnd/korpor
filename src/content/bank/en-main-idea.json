@@ -1,0 +1,974 @@
+{
+  "stimuli": [
+    {
+      "id": "emi-x01",
+      "title": "Letter: Our new trucks",
+      "text": "Dear Customer,\n\nFrom 1 August our delivery trucks will run on electricity. They are very quiet, so we can come to your street before 7 a.m. without waking anyone. They cannot carry as much as the old trucks, however, so a large order may arrive in two parts. The price of delivery will stay the same.\n\nYours sincerely,\nDelivery Section"
+    },
+    {
+      "id": "emi-x02",
+      "title": "Article: A better photo",
+      "text": "Many people think that a good photo needs an expensive camera. However, light matters much more. Go out early in the morning or late in the afternoon, when the sun is low. Stand with the sun behind you, and wait for a moment. Even an old phone can then take a picture that you will want to keep."
+    },
+    {
+      "id": "emi-x03",
+      "title": "Article: Going to the city",
+      "text": "The boat to the city takes 50 minutes, but you can always find a seat, and there is a cool wind from the river. The bus takes only 30 minutes. In the morning, however, it is so full that many people stand all the way. Nobody can read or sleep on it."
+    },
+    {
+      "id": "emi-x04",
+      "title": "Article: The island school",
+      "text": "The only teacher at a small island school broke her leg last year and had to stay in hospital for six weeks. The school did not close. A fisherman taught the children to count with shells. The boat builder taught them to measure wood, and the cook read them stories. When the teacher came back, the children asked if their new helpers could still come on Fridays."
+    },
+    {
+      "id": "emi-x05",
+      "title": "Notice: Meeting Room 3",
+      "text": "Please book Meeting Room 3 on our website, not by phone. Leave the room at the end of your hour, even if your meeting is not over. Put the chairs back against the wall, and turn off the screen. If the last group has left the room dirty, please tell the front desk before you begin."
+    },
+    {
+      "id": "emi-x06",
+      "title": "Article: Keys, bag and glasses",
+      "text": "Put your keys in the same bowl every evening. Hang your bag on the same hook when you come home. Keep your glasses beside your bed, never in the kitchen. When everything has its own place, you do not lose time looking for it."
+    },
+    {
+      "id": "emi-x08",
+      "title": "Letter: The post of village guide",
+      "text": "Dear Ms Wanee,\n\nI would like to apply for the post of village guide. I was born here, and I know the names of the birds and the trees. For two years I have shown visitors around at weekends without pay. I speak English well, and I am learning Japanese. I have never had an office job, but I like walking and talking to people.\n\nYours sincerely,\nTawan"
+    },
+    {
+      "id": "emi-x09",
+      "title": "Article: The kitchen clock",
+      "text": "For years our kitchen clock was five minutes fast. My mother had set it that way, so that nobody would be late for school. At first it worked. After a few weeks, however, we all learned to take away five minutes in our heads, and we were late again. Last month she set the clock right."
+    },
+    {
+      "id": "emi-x10",
+      "title": "Memo: Air conditioners",
+      "text": "To: All staff\nSubject: Air conditioners\n\nLast month we paid more for electricity than ever before. One reason was easy to find: many air conditioners were running in empty rooms. From today, the guard will check all rooms at noon and at five, and turn off any air conditioner that nobody is using. When yours is on, please keep the windows closed."
+    },
+    {
+      "id": "emi-x11",
+      "title": "Article: Salt",
+      "text": "Before people had fridges, salt stopped their food from going bad. They rubbed it on fish and meat, and then dried them in the sun. Families stored it carefully and made long journeys to buy it. Today a bag of salt costs very little. It sits in the kitchen, and we hardly think about it."
+    },
+    {
+      "id": "emi-x12",
+      "title": "Article: The barber on Bridge Street",
+      "text": "The new barber on Bridge Street is young, but his hands are steady. A haircut costs only 80 baht. The shop is open until nine, so people can come after work. There is cold water for everyone who waits, and he plays old songs. On Saturdays, the queue goes out of the door."
+    },
+    {
+      "id": "emi-x13",
+      "title": "Instructions: What to do at once",
+      "text": "Turn the laptop off at once and pull out the plug. Dry the outside with a soft cloth. Then turn the laptop upside down and leave it for a day, so that the water can run out. Do not use hot air, because the heat can damage the keys. If it does not start after that, take it to a repair shop."
+    },
+    {
+      "id": "emi-x20",
+      "title": "Letter: Our order of 2 May",
+      "text": "Dear Mr Prasit,\n\nOn 2 May we ordered 300 notebooks for our training course. The course has now been moved online, so most of the people in it will not need paper. We know that you have already printed 50 notebooks, and we will pay for those. Please do not print the other 250. We are sorry for the trouble.\n\nYours sincerely,\nTraining Section"
+    },
+    {
+      "id": "emi-x21",
+      "title": "Article: Money for good marks",
+      "text": "Some parents give their children money for every good mark. They want to help, and at first it seems to work. However, a child who reads only for money may close the book when the money stops. Ask your child about the story instead. Laugh at the funny parts together. That will keep the book open much longer."
+    },
+    {
+      "id": "emi-x22",
+      "title": "News: The footbridge",
+      "text": "A footbridge over the railway opened next to the town's only school yesterday. For many years, children on the other side had to walk two kilometres to cross the tracks safely. Now the trip takes four minutes. \"Nobody has an excuse for being late any more,\" the head teacher said with a smile."
+    }
+  ],
+  "items": [
+    {
+      "id": "en-main-idea-p01",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x01",
+      "stem": "What is this letter mainly about?",
+      "choices": [
+        "How electricity is used in our lives",
+        "Why the old trucks were too expensive",
+        "How new trucks will change deliveries",
+        "Why large orders come in two parts"
+      ],
+      "answer": 2,
+      "steps": [
+        "ถามว่าทุกประโยคพูดถึงอะไร คือรถส่งของแบบใหม่",
+        "ถามต่อว่าบอกอะไรเกี่ยวกับรถ คือการส่งของจะเปลี่ยนไปอย่างไร ทั้งเวลา จำนวนของ และราคา",
+        "รวมเป็น รถใหม่ทำให้การส่งของเปลี่ยนไปอย่างไร"
+      ],
+      "trap": "เลือกเรื่องจริงที่อยู่แค่ประโยคเดียว เพราะจำคำในตัวเลือกได้",
+      "why": [
+        "จดหมายพูดถึงรถส่งของของบริษัทเดียว ไม่ได้พูดถึงไฟฟ้าในชีวิตทั่วไป กว้างไป",
+        "เรื่องไม่ได้บอกว่ารถเก่าแพง บอกแค่ว่าเสียงดังกว่าและบรรทุกได้มากกว่า",
+        "รถใหม่เงียบ มาเช้าได้ บรรทุกได้น้อยลง ราคาเท่าเดิม ทุกประโยคบอกว่าการส่งของจะเป็นอย่างไรเมื่อใช้รถใหม่",
+        "เรื่องจริงจากประโยคที่สาม แต่ไม่คลุมเรื่องความเงียบ การมาเช้า และราคา จึงแคบไป"
+      ],
+      "form": "choose",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p02",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x01",
+      "stem": "Ton says, \"This letter is mainly about the price of delivery.\" What is wrong with his answer?",
+      "choices": [
+        "The letter says that the price will be lower in August.",
+        "The price is too large a subject for such a short letter.",
+        "The price is only one point, and it is not going to change.",
+        "The letter does not say anything about the price."
+      ],
+      "answer": 2,
+      "steps": [
+        "ลองชี้ประโยคที่พูดเรื่องราคา มีแค่ประโยคสุดท้าย",
+        "สามประโยคก่อนหน้าพูดถึงรถไฟฟ้า ความเงียบ และจำนวนของที่บรรทุกได้",
+        "คำตอบของ Ton จึงแคบไป คลุมแค่จุดเดียว"
+      ],
+      "trap": "เห็นว่ามีคำว่า price ในเรื่องจริง เลยคิดว่าคำตอบของ Ton ใช้ได้",
+      "why": [
+        "เดือนสิงหาคมเปลี่ยนรถ ไม่ได้ลดราคา",
+        "เรื่องราคาส่งของไม่ได้กว้างไป ปัญหาคือมันแคบ คลุมแค่ประโยคเดียว",
+        "ราคามีในประโยคสุดท้ายประโยคเดียว และบอกแค่ว่าเท่าเดิม ประโยคอื่นพูดเรื่องรถใหม่",
+        "พูดไว้ในประโยคสุดท้าย \"The price of delivery will stay the same\" จึงไม่ใช่ว่าไม่ได้พูด"
+      ],
+      "form": "error",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p03",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x02",
+      "stem": "What is the main idea of this article?",
+      "choices": [
+        "The sun is low early in the morning.",
+        "Good light matters more than a good camera.",
+        "A good photo needs an expensive camera.",
+        "Old phones take better photos than cameras."
+      ],
+      "answer": 1,
+      "steps": [
+        "ประโยคแรกคือสิ่งที่คนทั่วไปคิด เจอ However ให้ตั้งใจอ่านประโยคนั้น",
+        "\"light matters much more\" แสงสำคัญกว่ามาก",
+        "ประโยคต่อมาสอนให้เลือกเวลาที่แสงดีและยืนให้ถูก ไปทางเดียวกัน"
+      ],
+      "trap": "เลือกประโยคแรกของเรื่อง เพราะคิดว่าใจความต้องอยู่ต้นเรื่อง",
+      "why": [
+        "เป็นเรื่องจริงจากประโยคเดียว ที่ใช้บอกว่าควรถ่ายตอนไหน จึงแคบไป",
+        "หลัง However บอกว่า \"light matters much more\" แสงสำคัญกว่ามาก แล้วประโยคต่อมาก็สอนเรื่องแสงทั้งนั้น",
+        "นี่คือสิ่งที่คนทั่วไปคิด อยู่หน้า However ผู้เขียนไม่เห็นด้วย",
+        "ในเรื่องบอกแค่ว่าโทรศัพท์เก่าก็ถ่ายรูปดี ๆ ได้ ไม่ได้บอกว่าดีกว่ากล้อง"
+      ],
+      "form": "choose",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p04",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x02",
+      "stem": "Why does the writer begin with \"Many people think that a good photo needs an expensive camera\"?",
+      "choices": [
+        "To give the main idea of the whole article",
+        "To show an opinion that the writer does not share",
+        "To explain why good cameras cost a lot",
+        "To tell the reader which camera to buy"
+      ],
+      "answer": 1,
+      "steps": [
+        "Many people think แปลว่าหลายคนคิดว่า เป็นความคิดของคนอื่น",
+        "ตามด้วย However แปลว่าแต่ แล้วบอกความคิดของผู้เขียนเอง",
+        "ประโยคแรกจึงมีไว้ให้เห็นความคิดที่เขาจะค้าน"
+      ],
+      "trap": "คิดว่าประโยคแรกเป็นใจความเสมอ",
+      "why": [
+        "ถ้าเป็นใจความ ประโยคอื่นต้องช่วยกันบอกว่ากล้องแพงดี แต่ทุกประโยคพูดเรื่องแสง",
+        "ประโยคถัดไปขึ้นต้นด้วย However แล้วบอกว่าแสงสำคัญกว่า แปลว่าผู้เขียนคิดต่างจากคนทั่วไป",
+        "ไม่มีประโยคไหนบอกเหตุผลที่กล้องแพง",
+        "เรื่องไม่ได้แนะนำกล้องยี่ห้อหรือราคาไหนเลย"
+      ],
+      "form": "reason",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p05",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x03",
+      "stem": "What is the main idea of this text?",
+      "choices": [
+        "The boat is slower but more comfortable than the bus.",
+        "The bus is the best way to get to the city.",
+        "The city should have more buses in the morning.",
+        "The boat always has free seats and a cool wind."
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูว่าทุกประโยคพูดถึงอะไร มีทั้งเรือและรถเมล์ จึงเป็นการเทียบสองอย่าง",
+        "เรือ ช้าแต่สบาย รถเมล์ เร็วแต่แน่น",
+        "ใจความต้องพูดถึงทั้งสองฝั่ง ข้อที่พูดถึงฝั่งเดียวยังไม่พอ"
+      ],
+      "trap": "สรุปจากครึ่งแรกของเรื่อง แล้วไม่ได้รวมครึ่งหลัง",
+      "why": [
+        "เรือ 50 นาทีแต่มีที่นั่งและลมเย็น รถเมล์ 30 นาทีแต่คนแน่น ข้อนี้รวมทั้งสองฝั่ง",
+        "รถเมล์เร็วกว่าจริง แต่หลัง however เล่าว่าแน่นจนต้องยืน ผู้เขียนไม่ได้ชมว่าดีที่สุด",
+        "รถแน่นตอนเช้าก็จริง แต่ผู้เขียนไม่ได้เสนอให้เพิ่มรถ",
+        "จริงจากประโยคแรก แต่ไม่พูดถึงรถเมล์เลย จึงแคบไป"
+      ],
+      "form": "choose",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p06",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x03",
+      "stem": "Which of these would NOT be a suitable title for this text?",
+      "choices": [
+        "A Slow Seat or a Quick Crowd",
+        "By Boat or by Bus?",
+        "Two Ways to the City",
+        "The Fastest Boat in the City"
+      ],
+      "answer": 3,
+      "steps": [
+        "โจทย์มี NOT จึงหาชื่อที่ใช้ไม่ได้",
+        "ชื่อที่ดีต้องคลุมทั้งเรือและรถเมล์ สามข้อทำได้",
+        "ชื่อเรือที่เร็วที่สุดมีแต่เรือ และขัดกับเรื่องที่บอกว่าเรือช้ากว่า"
+      ],
+      "trap": "ลืมคำว่า NOT แล้วเลือกชื่อที่ชอบที่สุด",
+      "why": [
+        "พูดถึงเรือที่ช้าแต่ได้นั่ง กับรถเมล์ที่เร็วแต่แน่น ใช้ได้",
+        "มีครบทั้งสองอย่างที่เรื่องเทียบกัน ใช้ได้",
+        "เรื่องเทียบสองวิธีคือเรือกับรถเมล์ ชื่อนี้ใช้ได้",
+        "เรือใช้เวลา 50 นาที ช้ากว่ารถเมล์ที่ใช้ 30 นาที และเรื่องพูดถึงรถเมล์ด้วย ชื่อนี้จึงทั้งผิดและไม่ครบ"
+      ],
+      "form": "not",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p07",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x04",
+      "stem": "What is the best title for this story?",
+      "choices": [
+        "Island Schools Around the World",
+        "Learning to Count with Shells",
+        "The Teacher Who Broke Her Leg",
+        "When the Whole Island Taught"
+      ],
+      "answer": 3,
+      "steps": [
+        "ทุกประโยคหลังจากครูเจ็บ เล่าว่าใครมาสอนอะไร",
+        "ประโยคสุดท้าย เด็ก ๆ อยากให้คนเหล่านั้นมาอีก",
+        "ใจความคือคนทั้งเกาะช่วยกันเป็นครู"
+      ],
+      "trap": "เลือกเรื่องในประโยคแรก เพราะเป็นเหตุการณ์ที่จำง่าย",
+      "why": [
+        "เรื่องเล่าถึงโรงเรียนเดียว คำว่า Around the World กว้างไป",
+        "อยู่แค่ประโยคเดียว เป็นสิ่งที่ชาวประมงสอน จึงแคบไป",
+        "ครูขาหักเป็นแค่จุดเริ่ม ประโยคที่เหลือเล่าถึงคนบนเกาะที่มาช่วยสอน",
+        "ชาวประมง คนต่อเรือ คนทำอาหาร ช่วยกันสอนตอนครูไม่อยู่ ชื่อนี้คลุมทั้งเรื่อง"
+      ],
+      "form": "choose",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p08",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x04",
+      "stem": "Four people suggest a title for this story. Which title is matched with the right comment?",
+      "choices": [
+        "\"Helpers at an Island School\" : too broad",
+        "\"Stories from a Cook\" : too narrow",
+        "\"Education in Every Country\" : too narrow",
+        "\"How to Build a Boat\" : just right"
+      ],
+      "answer": 1,
+      "steps": [
+        "narrow แปลว่าแคบ คือคลุมแค่จุดเดียว broad แปลว่ากว้าง คือใหญ่กว่าเรื่อง",
+        "ตรวจทีละคู่ นิทานของคนทำอาหารอยู่แค่ครึ่งประโยค แคบไป ตรงกับคำวิจารณ์",
+        "อีกสามคู่คำวิจารณ์ไม่ตรง เช่น Every Country ใหญ่เกินเรื่อง แต่เขียนว่า narrow"
+      ],
+      "trap": "จำสลับกันระหว่าง narrow กับ broad",
+      "why": [
+        "ชื่อนี้พูดถึงคนที่มาช่วยโรงเรียนบนเกาะ พอดีกับเรื่อง ไม่ได้กว้างไป",
+        "คนทำอาหารอ่านนิทานมีแค่ครึ่งประโยค ไม่คลุมชาวประมงกับคนต่อเรือ จึงแคบไปจริง",
+        "ทุกประเทศใหญ่กว่าเรื่องมาก ต้องบอกว่ากว้างไป",
+        "คนต่อเรือสอนวัดไม้ ไม่ได้สอนต่อเรือ ชื่อนี้เรื่องไม่ได้บอก"
+      ],
+      "form": "match",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p09",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x05",
+      "stem": "This notice mainly tells people ______.",
+      "choices": [
+        "where to put some chairs",
+        "how to lead a good meeting",
+        "who cleans a meeting room",
+        "how to use a meeting room"
+      ],
+      "answer": 3,
+      "steps": [
+        "ถามว่าทุกประโยคพูดถึงอะไร คือห้องประชุม 3",
+        "บอกอะไร คือสิ่งที่ต้องทำก่อนใช้ ตอนใช้ และตอนเลิกใช้",
+        "รวมเป็นวิธีใช้ห้องประชุม"
+      ],
+      "trap": "หยิบเรื่องเก้าอี้หรือความสะอาดซึ่งเป็นแค่จุดเดียว",
+      "why": [
+        "เป็นเรื่องเดียวในประโยคที่สาม แคบไป",
+        "ประกาศพูดถึงห้อง ไม่ได้สอนวิธีนำประชุม",
+        "ประกาศให้แจ้งถ้าห้องสกปรก แต่ไม่ได้บอกว่าใครทำความสะอาด",
+        "จองอย่างไร ออกเมื่อไร เก็บเก้าอี้ ปิดจอ แจ้งถ้าสกปรก ทุกประโยคบอกวิธีใช้ห้องนี้"
+      ],
+      "form": "gap",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p10",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x05",
+      "stem": "Which sentence could be added to this notice without changing what it is mainly about?",
+      "choices": [
+        "Our office opened its doors twenty years ago.",
+        "Long meetings make most people feel tired.",
+        "Please wipe the board before you leave.",
+        "The canteen will have a new menu on Monday."
+      ],
+      "answer": 2,
+      "steps": [
+        "ใจความของประกาศคือวิธีใช้ห้องประชุม 3",
+        "ประโยคที่เติมได้ต้องบอกสิ่งที่คนใช้ห้องต้องทำ",
+        "wipe the board แปลว่าเช็ดกระดาน เป็นงานก่อนออกจากห้อง เข้าพวกกัน"
+      ],
+      "trap": "เห็นคำว่า meetings ตรงกับหัวเรื่อง แล้วเลือกโดยไม่ดูใจความ",
+      "why": [
+        "ประวัติสำนักงานไม่ได้บอกวิธีใช้ห้อง",
+        "เป็นความเห็นเรื่องการประชุม ไม่ใช่วิธีใช้ห้อง",
+        "เป็นสิ่งที่ต้องทำก่อนออกจากห้อง เรื่องเดียวกับเก็บเก้าอี้และปิดจอ",
+        "โรงอาหารเป็นคนละเรื่องกับการใช้ห้องประชุม"
+      ],
+      "form": "reverse",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p11",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x06",
+      "stem": "The main idea of this text can be written like this: \"You save time if ______.\"",
+      "choices": [
+        "you keep your keys in a bowl",
+        "you own only a few things",
+        "each thing has its own place",
+        "you clean your house every day"
+      ],
+      "answer": 2,
+      "steps": [
+        "สามประโยคแรกเป็นตัวอย่าง กุญแจ กระเป๋า แว่นตา ล้วนวางที่เดิม",
+        "ประโยคสุดท้ายรวมทั้งหมดด้วยคำว่า everything (ทุกอย่าง)",
+        "ใจความจึงเป็นเรื่องของทุกอย่างมีที่ประจำ แล้วไม่เสียเวลาหา"
+      ],
+      "trap": "หยิบตัวอย่างแรกมาเป็นใจความ",
+      "why": [
+        "กุญแจในชามเป็นตัวอย่างแรกอย่างเดียว ไม่คลุมกระเป๋ากับแว่น",
+        "เรื่องไม่ได้ให้มีของน้อยลง ให้วางของไว้ที่เดิม",
+        "ประโยคสุดท้ายสรุปไว้ \"When everything has its own place, you do not lose time\" และสามประโยคแรกเป็นตัวอย่าง",
+        "ไม่มีประโยคไหนพูดถึงการทำความสะอาด"
+      ],
+      "form": "gap",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p12",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x06",
+      "stem": "How many sentences in this text only give examples?",
+      "choices": [
+        "Four",
+        "Two",
+        "One",
+        "Three"
+      ],
+      "answer": 3,
+      "steps": [
+        "เรื่องนี้มีสี่ประโยค",
+        "ประโยคที่หนึ่งถึงสามพูดถึงของทีละอย่าง กุญแจ กระเป๋า แว่น",
+        "ประโยคที่สี่พูดถึงทุกอย่างรวมกัน จึงเป็นใจความ เหลือตัวอย่างสามประโยค"
+      ],
+      "trap": "นับทุกประโยคเป็นตัวอย่าง แล้วลืมดูประโยคที่สรุป",
+      "why": [
+        "ประโยคสุดท้ายพูดถึง everything (ทุกอย่าง) จึงเป็นข้อสรุป ไม่ใช่ตัวอย่าง",
+        "ขาดไปหนึ่ง ลองนับแว่นตาที่วางข้างเตียงด้วย",
+        "ไม่ใช่แค่กุญแจ กระเป๋ากับแว่นก็เป็นตัวอย่างแบบเดียวกัน",
+        "กุญแจในชาม กระเป๋าบนตะขอ แว่นข้างเตียง เป็นตัวอย่างสามประโยค ประโยคที่สี่เป็นข้อสรุป"
+      ],
+      "form": "count",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p13",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x08",
+      "stem": "Nok says, \"This letter is mainly about the birds and trees of a village.\" What mistake has she made?",
+      "choices": [
+        "She has chosen something that is much too broad.",
+        "She has chosen something that is not in the letter.",
+        "She has read only the last sentence of the letter.",
+        "She has taken one detail and left out all the rest."
+      ],
+      "answer": 3,
+      "steps": [
+        "ชี้ประโยคที่มีนกกับต้นไม้ มีประโยคเดียว",
+        "ประโยคอื่นบอกงานที่อยากได้ สิ่งที่เคยทำ ภาษา และสิ่งที่ชอบ",
+        "ทั้งฉบับคือ ทำไม Tawan เหมาะจะเป็นมัคคุเทศก์ คำตอบของ Nok จึงแคบไป"
+      ],
+      "trap": "คิดว่าถ้าเรื่องมีพูดถึงจริง ก็เป็นใจความได้",
+      "why": [
+        "นกกับต้นไม้ในหมู่บ้านเดียวไม่ได้ใหญ่กว่าเรื่อง กลับแคบกว่าด้วยซ้ำ",
+        "มีจริงใน \"I know the names of the birds and the trees\" จึงไม่ใช่เรื่องที่ไม่ได้บอก",
+        "ประโยคท้ายพูดว่าชอบเดินและคุยกับคน ไม่มีเรื่องนก",
+        "นกกับต้นไม้อยู่แค่ประโยคเดียว เป็นสิ่งที่ Tawan รู้ ประโยคอื่นเล่าว่าเขาเคยพาเที่ยว พูดอังกฤษได้ และชอบคุยกับคน"
+      ],
+      "form": "error",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p14",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x09",
+      "stem": "What does this story mainly show?",
+      "choices": [
+        "A trick may stop working when people get used to it.",
+        "The writer's mother has now set the kitchen clock right.",
+        "Children are late for school because they get up late.",
+        "A clock in the kitchen should always be a little fast."
+      ],
+      "answer": 0,
+      "steps": [
+        "แม่ตั้งนาฬิกาเร็วห้านาทีเพื่อไม่ให้ใครสาย \"At first it worked\" ตอนแรกได้ผล",
+        "หลัง however ทุกคนชินและลบห้านาทีในใจ แล้วก็สายอีก",
+        "แม่จึงตั้งกลับ ทั้งเรื่องบอกว่าวิธีหลอกตัวเองแบบนี้ใช้ได้แค่ช่วงแรก"
+      ],
+      "trap": "เลือกประโยคสุดท้ายเพราะจริงและเพิ่งอ่านจบ",
+      "why": [
+        "ตอนแรกได้ผล พอทุกคนชินแล้วลบห้านาทีในใจ ก็สายเหมือนเดิม ข้อนี้รวมทั้งเรื่อง",
+        "จริงจากประโยคสุดท้าย แต่เป็นแค่ตอนจบ ยังไม่คลุมว่าทำไมต้องตั้งใหม่",
+        "เรื่องไม่ได้บอกว่าเด็กตื่นสาย บอกแค่ว่าลบเวลาในใจ",
+        "เรื่องเล่าว่าตั้งนาฬิกาเร็วแล้วสุดท้ายไม่ได้ผล จึงสวนทาง"
+      ],
+      "form": "choose",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p15",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x10",
+      "stem": "Look at these three answers to \"What is the memo mainly about?\"\n(1) Cooler rooms for the hot season\n(2) A way to cut the electricity bill\n(3) The daily work of a guard\nWhich of them covers the whole memo?",
+      "choices": [
+        "(2) and (3) only",
+        "(2) only",
+        "(3) only",
+        "(1) and (2) only"
+      ],
+      "answer": 1,
+      "steps": [
+        "ตรวจ (1) ไม่มีประโยคไหนอยากให้ห้องเย็นขึ้น เรื่องไม่ได้บอก",
+        "ตรวจ (2) ค่าไฟ สาเหตุ วิธีแก้ ครบทุกประโยค พอดี",
+        "ตรวจ (3) มีแค่ประโยคที่ให้ยามตรวจห้อง แคบไป"
+      ],
+      "trap": "เห็นคำในเรื่องก็นับว่าคลุมแล้ว",
+      "why": [
+        "(2) ถูก แต่ (3) คลุมแค่หน้าที่ของยามตอนเที่ยงและห้าโมง",
+        "ค่าไฟแพง หาสาเหตุ แล้วให้ปิดแอร์ในห้องว่าง ทุกประโยคพูดเรื่องลดค่าไฟ",
+        "ยามมีแค่ในประโยคเดียว เป็นคนที่มาปิดแอร์ แคบไป",
+        "(1) ไม่ใช่ memo อยากให้ปิดแอร์ที่ไม่มีคนใช้ ไม่ได้อยากให้ห้องเย็นขึ้น"
+      ],
+      "form": "statements",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p16",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x11",
+      "stem": "What is the main idea of this article?",
+      "choices": [
+        "Salt was once far more important to people than it is now.",
+        "Salt will cost much more in the future than it does now.",
+        "Every family should keep some salt in the kitchen.",
+        "People used to rub salt on fish and dry it in the sun."
+      ],
+      "answer": 0,
+      "steps": [
+        "สามประโยคแรกพูดถึงอดีต เกลือกันอาหารเสีย คนเดินทางไกลไปซื้อ",
+        "ตั้งแต่คำว่า Today พูดถึงตอนนี้ ราคาถูกและ \"we hardly think about it\" แทบไม่มีใครนึกถึง",
+        "ใจความจึงต้องมีทั้งเมื่อก่อนและตอนนี้"
+      ],
+      "trap": "สรุปจากครึ่งแรกที่ยาวกว่า แล้วลืมครึ่งหลัง",
+      "why": [
+        "ครึ่งแรกเล่าว่าเมื่อก่อนจำเป็นมาก ครึ่งหลังเริ่มด้วย Today บอกว่าตอนนี้แทบไม่มีใครนึกถึง",
+        "เรื่องไม่ได้พูดถึงอนาคตเลย",
+        "เรื่องบอกว่ามีเกลือในครัว แต่ไม่ได้แนะนำให้ใครทำอะไร",
+        "จริงจากประโยคที่สอง แต่เป็นแค่วิธีใช้อย่างหนึ่ง แคบไป"
+      ],
+      "form": "choose",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p17",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x11",
+      "stem": "Why is \"Salt is cheap\" not a good title for this article?",
+      "choices": [
+        "It tells the reader too much about cooking.",
+        "It leaves out the time when salt was hard to get.",
+        "It says something that the article calls false.",
+        "It uses a word that is not found in the article."
+      ],
+      "answer": 1,
+      "steps": [
+        "ชี้ประโยคที่บอกว่าถูก คือ \"Today a bag of salt costs very little\"",
+        "ประโยคก่อนหน้าทั้งสามเล่าถึงสมัยก่อน ที่เกลือสำคัญและหาซื้อยาก",
+        "ชื่อนี้จริงแต่แคบไป เพราะคลุมแค่ครึ่งหลัง"
+      ],
+      "trap": "คิดว่าตัวเลือกที่ผิดต้องเป็นเรื่องเท็จเสมอ",
+      "why": [
+        "ชื่อนี้ไม่ได้พูดถึงการทำอาหาร",
+        "ราคาถูกเป็นเรื่องของตอนนี้ สามประโยคแรกเล่าถึงสมัยที่คนต้องเดินทางไกลไปซื้อ",
+        "เรื่องบอกเองว่า \"a bag of salt costs very little\" จึงเป็นเรื่องจริง",
+        "ชื่อเรื่องไม่จำเป็นต้องใช้คำเดียวกับเรื่อง ปัญหาคือคลุมไม่ครบ"
+      ],
+      "form": "reason",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p18",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x12",
+      "stem": "What is this text mainly about?",
+      "choices": [
+        "A young man with steady hands",
+        "A barber's shop that people like",
+        "Why people are busy on Saturdays",
+        "The price of haircuts in town"
+      ],
+      "answer": 1,
+      "steps": [
+        "แต่ละประโยคบอกข้อดีของร้าน ช่างมือนิ่ง ราคาถูก เปิดดึก มีน้ำเย็น มีเพลง",
+        "ประโยคสุดท้ายบอกผล คือคนต่อแถวออกมานอกร้าน",
+        "รวมเป็นร้านตัดผมที่คนชอบ"
+      ],
+      "trap": "เห็น but ในประโยคแรก แล้วรีบเลือกว่านั่นคือใจความ",
+      "why": [
+        "มาจากประโยคแรกที่มี but แต่ประโยคอื่นพูดถึงร้าน ไม่ได้พูดถึงอายุหรือมือ",
+        "ราคาถูก เปิดถึงสามทุ่ม มีน้ำเย็น มีเพลง คนต่อแถวยาว ทุกประโยคบอกว่าร้านนี้ดีอย่างไร",
+        "วันเสาร์ถูกพูดถึงเพื่อบอกว่าร้านคนเยอะ ไม่ได้บอกว่าคนยุ่งเรื่องอะไร",
+        "ราคา 80 บาทเป็นของร้านเดียว เรื่องไม่ได้เทียบราคาทั้งเมือง"
+      ],
+      "form": "choose",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p19",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x12",
+      "stem": "The first sentence has the word \"but\". Why is this sentence not the main idea of the text?",
+      "choices": [
+        "The other sentences are about the shop, not about his age.",
+        "The word \"but\" is used only for details, not for ideas.",
+        "The main idea of a text is never in the first sentence.",
+        "The sentence says something that is not true of the barber."
+      ],
+      "answer": 0,
+      "steps": [
+        "but ในประโยคแรกเทียบแค่ young กับ steady hands อายุน้อยแต่มือนิ่ง",
+        "อ่านประโยคอื่น ราคา เวลาเปิด น้ำเย็น เพลง แถวยาว ไม่มีเรื่องอายุเลย",
+        "ประโยคแรกจึงเป็นแค่รายละเอียดหนึ่งของร้าน"
+      ],
+      "trap": "ใช้กฎว่าเจอ but แล้วคือใจความ โดยไม่ตรวจประโยคอื่น",
+      "why": [
+        "but ตรงนี้เชื่อมแค่สองอย่างในประโยคเดียว คืออายุน้อยกับมือนิ่ง ประโยคที่เหลือพูดถึงราคา เวลา และการบริการ",
+        "หลายเรื่องใจความอยู่หลัง But จึงใช้กฎนี้ตัดทิ้งไม่ได้",
+        "บางเรื่องใจความอยู่ประโยคแรกก็ได้ ต้องดูว่าประโยคอื่นไปทางเดียวกันไหม",
+        "ประโยคนี้จริง เขาอายุน้อยและมือนิ่ง แต่จริงยังไม่พอ ต้องคลุมทั้งเรื่อง"
+      ],
+      "form": "reason",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p20",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x13",
+      "stem": "Who needs these instructions most?",
+      "choices": [
+        "Nid, who has spilled tea on her laptop",
+        "Pon, whose laptop is too slow for his work",
+        "Koi, who is opening a laptop repair shop",
+        "Art, who wants to choose a new laptop"
+      ],
+      "answer": 0,
+      "steps": [
+        "มองหาสิ่งที่ทุกขั้นตอนพูดถึง ปิดเครื่อง เช็ดให้แห้ง ปล่อยน้ำออก",
+        "\"so that the water can run out\" เพื่อให้น้ำไหลออกมา บอกว่าเครื่องโดนน้ำ",
+        "ใจความคือวิธีทำเมื่อแล็ปท็อปเปียก คนที่ต้องใช้คือคนที่ทำชาหกใส่เครื่อง"
+      ],
+      "trap": "เห็นคำว่า repair shop แล้วคิดว่าเรื่องเกี่ยวกับร้านซ่อม",
+      "why": [
+        "ปิดเครื่อง เช็ดให้แห้ง คว่ำให้น้ำไหลออก ทุกขั้นใช้ตอนแล็ปท็อปเปียก",
+        "เครื่องช้าไม่เกี่ยวกับการเช็ดให้แห้งหรือปล่อยน้ำออก",
+        "ร้านซ่อมมาตอนท้าย ใช้เมื่อเครื่องเปิดไม่ติด ไม่ได้สอนวิธีเปิดร้าน",
+        "ไม่มีประโยคไหนพูดถึงการเลือกซื้อ"
+      ],
+      "form": "case",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p21",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x20",
+      "stem": "What is this letter mainly about?",
+      "choices": [
+        "A training course that is now online",
+        "A change to an order for notebooks",
+        "A payment that has not been made yet",
+        "A mistake in the printing of notebooks"
+      ],
+      "answer": 1,
+      "steps": [
+        "ประโยคแรก เคยสั่งสมุด 300 เล่ม",
+        "ประโยคต่อมา เหตุผลที่ไม่ต้องใช้ แล้วขอว่า \"Please do not print the other 250\" ไม่ต้องพิมพ์ที่เหลือ",
+        "ทุกประโยคพูดถึงคำสั่งซื้อที่เปลี่ยนไป"
+      ],
+      "trap": "เลือกเหตุผลของเรื่องแทนตัวเรื่อง",
+      "why": [
+        "คอร์สย้ายไปเรียนออนไลน์เป็นแค่เหตุผลที่ไม่ต้องใช้สมุดแล้ว",
+        "จากสั่ง 300 เหลือ 50 ที่พิมพ์แล้ว ทุกประโยคพาไปที่เรื่องไม่ให้พิมพ์ที่เหลือ",
+        "เขาบอกว่าจะจ่ายค่าสมุด 50 เล่ม ไม่ได้พูดถึงเงินที่ค้าง",
+        "ร้านพิมพ์ไม่ได้ทำผิด ฝ่ายฝึกอบรมเป็นคนเปลี่ยนใจเอง"
+      ],
+      "form": "choose",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p22",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x20",
+      "stem": "The person who receives this letter wants to write a short label on its file. Which label tells the most about the whole letter?",
+      "choices": [
+        "250 notebooks cancelled",
+        "Thank you from a customer",
+        "New training course",
+        "50 notebooks printed"
+      ],
+      "answer": 0,
+      "steps": [
+        "ป้ายแฟ้มที่ดีก็คือใจความที่เขียนสั้นที่สุด",
+        "จดหมายขอให้หยุดพิมพ์สมุดที่เหลือ 250 เล่ม จาก 300 เล่ม",
+        "cancelled แปลว่ายกเลิก ป้ายที่บอกว่ายกเลิก 250 เล่มจึงบอกเรื่องได้ครบที่สุด"
+      ],
+      "trap": "เลือกตัวเลขที่จริงแต่เป็นแค่รายละเอียด",
+      "why": [
+        "บอกเรื่องหลักครบ คืออะไรและเปลี่ยนอย่างไร สมุด 250 เล่มไม่ต้องพิมพ์แล้ว",
+        "จดหมายไม่ได้ขอบคุณ มีแต่คำขอโทษที่ทำให้ยุ่งยากในประโยคท้าย",
+        "คอร์สเป็นเหตุผลข้างหลัง และไม่ใช่คอร์สใหม่ แค่ย้ายไปเรียนออนไลน์",
+        "จริง พิมพ์ไปแล้ว 50 เล่ม แต่ไม่ได้บอกว่าเขียนมาขออะไร"
+      ],
+      "form": "case",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p23",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x21",
+      "stem": "What is the main idea of this article?",
+      "choices": [
+        "Schools should choose funnier books for children.",
+        "Children who read for money always get better marks.",
+        "Sharing a book with a child works better than paying for marks.",
+        "Parents who give money for good marks want to help."
+      ],
+      "answer": 2,
+      "steps": [
+        "ก่อน However คือสิ่งที่พ่อแม่บางคนทำ ให้เงินเมื่อได้คะแนนดี",
+        "หลัง However บอกปัญหา เงินหมดก็อาจปิดหนังสือ",
+        "สามประโยคท้ายบอกทางที่ดีกว่า คุยเรื่องในหนังสือกับลูก จะทำให้อ่านได้นานกว่า"
+      ],
+      "trap": "หยุดอ่านที่ครึ่งแรก แล้วคิดว่าผู้เขียนสนับสนุนการให้เงิน",
+      "why": [
+        "funny parts เป็นตอนที่ให้หัวเราะด้วยกัน ไม่ได้พูดถึงการเลือกหนังสือของโรงเรียน",
+        "เรื่องบอกแค่ว่าตอนแรกดูเหมือนได้ผล แล้วเด็กอาจเลิกอ่าน",
+        "หลัง However ค้านเรื่องให้เงิน แล้วแนะนำให้คุยและหัวเราะกับหนังสือด้วยกัน",
+        "ผู้เขียนยอมรับข้อนี้ในประโยคที่สอง แต่อยู่หน้า However ยังไม่ใช่สิ่งที่อยากบอก"
+      ],
+      "form": "choose",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p24",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x21",
+      "stem": "In this article, the word \"However\" tells the reader that the writer is going to ______.",
+      "choices": [
+        "give one more example",
+        "end the article",
+        "give a different view",
+        "say the same thing again"
+      ],
+      "answer": 2,
+      "steps": [
+        "However แปลว่าแต่ ใช้บอกสิ่งที่ต่างจากที่เพิ่งพูดไป",
+        "ข้างหน้า \"at first it seems to work\" ตอนแรกดูเหมือนได้ผล",
+        "ข้างหลัง \"may close the book when the money stops\" พอไม่มีเงินก็อาจเลิกอ่าน เป็นอีกมุมหนึ่ง"
+      ],
+      "trap": "อ่านผ่าน However ไปโดยไม่สังเกตว่าเรื่องเปลี่ยนทาง",
+      "why": [
+        "ถ้าจะยกตัวอย่างเพิ่ม มักใช้ such as ส่วน However พาไปอีกทาง",
+        "หลัง However ยังมีคำแนะนำอีกสามประโยค",
+        "However แปลว่าแต่ ข้างหน้าพูดว่าให้เงินแล้วดูได้ผล ข้างหลังบอกว่าอาจไม่ได้ผลในระยะยาว",
+        "ประโยคหลัง However ไม่ได้พูดซ้ำ แต่บอกข้อเสีย"
+      ],
+      "form": "gap",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p25",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stimulusId": "emi-x22",
+      "stem": "An editor has room for only one headline for this news. Which one tells readers the most?",
+      "choices": [
+        "New Footbridge Ends Pupils' Long Walk",
+        "Safer Walks to School in Every Town",
+        "New Railway to Open Near the School",
+        "Head Teacher Smiles at New Footbridge"
+      ],
+      "answer": 0,
+      "steps": [
+        "headline แปลว่าพาดหัวข่าว ก็คือชื่อเรื่องแบบหนึ่ง",
+        "ข่าวบอกว่าสะพานเปิดแล้ว เด็กเคยเดินสองกิโลเมตร ตอนนี้ใช้สี่นาที",
+        "พาดหัวต้องมีทั้งสะพานและผลที่มีต่อเด็ก"
+      ],
+      "trap": "เลือกพาดหัวจากคำที่เห็น เช่น railway แล้วไม่ตรวจว่าอะไรเปิด",
+      "why": [
+        "มีทั้งสะพานใหม่และผลของมัน จากเดินสองกิโลเมตรเหลือสี่นาที",
+        "ข่าวพูดถึงสะพานเดียวข้างโรงเรียนเดียว กว้างไป",
+        "สิ่งที่เปิดคือสะพานลอยข้ามทางรถไฟ ไม่ใช่ทางรถไฟ",
+        "ครูใหญ่ยิ้มอยู่แค่ประโยคท้าย ไม่ใช่ข่าวหลัก"
+      ],
+      "form": "case",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p26",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stem": "A: \"The village shop opens at six. It sells rice, soap and candles. There is a bench outside and a phone inside.\"\nB: \"The village shop opens at six. Mrs Boonma, the owner, keeps soup warm for old men who live alone. People with no money can pay later.\"\nHow are the main ideas different?",
+      "choices": [
+        "A is about the morning; B is about the evening.",
+        "A describes a shop owner; B describes the things in her shop.",
+        "A describes a shop; B describes a kind shop owner.",
+        "A and B have the same main idea, because they start in the same way."
+      ],
+      "answer": 2,
+      "steps": [
+        "ประโยคแรกของ A กับ B เหมือนกัน จึงต้องดูประโยคที่เหลือ",
+        "A ข้าว สบู่ เทียน ม้านั่ง โทรศัพท์ เล่าว่าร้านเป็นอย่างไร",
+        "B อุ่นซุปให้คนแก่ ให้จ่ายทีหลังได้ เล่าว่าเจ้าของใจดีอย่างไร"
+      ],
+      "trap": "สรุปจากประโยคแรกอย่างเดียว",
+      "why": [
+        "ทั้งสองเรื่องเปิดหกโมงเหมือนกัน ไม่ได้แบ่งเช้ากับเย็น",
+        "สลับกัน A ไม่ได้พูดถึงเจ้าของเลย",
+        "A บอกว่าร้านมีอะไร B บอกว่าเจ้าของร้านใจดี อุ่นซุปให้และให้จ่ายทีหลังได้",
+        "ประโยคแรกเหมือนกันจริง แต่ประโยคที่เหลือพาไปคนละทาง"
+      ],
+      "form": "compare",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p27",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stem": "A text has the title \"Why I Sold My Car\". Which sentence would you expect to find in it?",
+      "choices": [
+        "Always check the tyres before a long trip.",
+        "I was paying more for parking than for food.",
+        "The first car in our town was black.",
+        "My brother learned to drive at eighteen."
+      ],
+      "answer": 1,
+      "steps": [
+        "Why I Sold My Car แปลว่าทำไมฉันถึงขายรถ เรื่องต้องมีเหตุผล",
+        "ถามทุกข้อว่า ประโยคนี้ทำให้คนอยากขายรถไหม",
+        "ค่าที่จอดแพงกว่าค่าอาหาร ทำให้อยากขาย ส่วนข้ออื่นมีแค่คำว่ารถ"
+      ],
+      "trap": "เลือกประโยคที่มีคำว่า car โดยไม่ดูคำว่า Why",
+      "why": [
+        "เป็นคำแนะนำสำหรับคนที่ยังใช้รถ",
+        "ค่าที่จอดแพงกว่าค่าอาหาร เป็นเหตุผลที่ทำให้ขายรถ ตรงกับคำว่า Why",
+        "พูดถึงรถก็จริง แต่ไม่ใช่รถของผู้เขียน และไม่ใช่เหตุผล",
+        "เป็นเรื่องของพี่ชายหรือน้องชาย ไม่เกี่ยวกับการขายรถ"
+      ],
+      "form": "reverse",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p28",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.main-idea",
+      "stem": "Which set of sentences has the main idea \"The old bridge is not safe\"?",
+      "choices": [
+        "It was built in 1950. My grandfather helped. People still talk about it.",
+        "The river is wide. The bridge is long. You can see the hills from it.",
+        "It is old. The wood is new and strong. People cross it every day.",
+        "The wood is soft. Two steps are missing. It moves when the wind blows."
+      ],
+      "answer": 3,
+      "steps": [
+        "ให้ใจความมา คือสะพานเก่าไม่ปลอดภัย แล้วหาชุดที่ทุกประโยคช่วยบอกเรื่องนี้",
+        "ไม้นิ่ม ขั้นหาย ลมพัดแล้วโยก สามอย่างนี้ทำให้ข้ามแล้วเสี่ยง",
+        "ชุดที่มีคำว่า old ไม่พอ เพราะเก่ากับไม่ปลอดภัยไม่ใช่เรื่องเดียวกัน"
+      ],
+      "trap": "จับที่คำว่า old คำเดียว",
+      "why": [
+        "เป็นประวัติของสะพาน ไม่ได้บอกว่าอันตราย",
+        "เล่าว่าสะพานยาวและวิวสวย",
+        "มีคำว่า old แต่ไม้ใหม่และแข็งแรง สวนทางกับ not safe",
+        "ไม้ผุนิ่ม ขั้นหายไปสองขั้น ลมพัดแล้วโยก ทุกประโยคช่วยกันบอกว่าไม่ปลอดภัย"
+      ],
+      "form": "reverse",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p29",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stem": "Which question and answer go together best?",
+      "choices": [
+        "\"What is the main idea?\" : The price of tea and coffee",
+        "\"What is the best title?\" : People should go to bed early.",
+        "\"What is the text mainly about?\" : It closes at nine.",
+        "\"What is the best title?\" : A Shop That Never Closes"
+      ],
+      "answer": 3,
+      "steps": [
+        "best title ชื่อสั้น ๆ ใช้ตัวใหญ่ main idea ประโยคเต็ม mainly about กลุ่มคำ",
+        "ดูหน้าตาของคำตอบแต่ละคู่",
+        "A Shop That Never Closes สั้นและใช้ตัวใหญ่ จึงเป็นชื่อเรื่อง"
+      ],
+      "trap": "ดูแต่ความหมาย ไม่ได้ดูว่าโจทย์อยากได้คำตอบหน้าตาแบบไหน",
+      "why": [
+        "main idea ต้องตอบเป็นประโยคเต็ม แต่นี่เป็นแค่กลุ่มคำ",
+        "เป็นประโยคเต็มที่แนะนำคน เหมาะกับ main idea มากกว่าชื่อเรื่อง",
+        "mainly about ตอบเป็นกลุ่มคำว่าเรื่องอะไร ประโยคนี้เป็นรายละเอียดเดียว",
+        "ชื่อเรื่องสั้น ๆ และขึ้นต้นแต่ละคำด้วยตัวใหญ่"
+      ],
+      "form": "match",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p30",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stem": "\"Wash the cups with warm water. Dry them with a clean cloth. Put them upside down on the shelf.\"\nFah gives this text the title \"Keeping the World Clean\". What is the problem?",
+      "choices": [
+        "It has too many words for a good title.",
+        "It is too narrow, because it covers only one step.",
+        "It is much too broad for a text about cups.",
+        "It says the opposite of what the text says."
+      ],
+      "answer": 2,
+      "steps": [
+        "เรื่องมีสามขั้น ล้างถ้วย เช็ดให้แห้ง วางคว่ำบนชั้น",
+        "ชื่อ Keeping the World Clean แปลว่ารักษาโลกให้สะอาด",
+        "คำว่า World ใหญ่กว่าเรื่องล้างถ้วยมาก จึงกว้างไป"
+      ],
+      "trap": "เห็นว่าเรื่องความสะอาดตรงกัน แล้วคิดว่าชื่อใช้ได้",
+      "why": [
+        "มีแค่สี่คำ ความยาวไม่ใช่ปัญหา",
+        "ชื่อนี้ไม่ได้พูดถึงขั้นตอนไหน ปัญหาคือใหญ่เกินเรื่อง",
+        "เรื่องพูดแค่วิธีล้างและเก็บถ้วย แต่ชื่อพูดถึงทั้งโลก กว้างไป",
+        "ความสะอาดไปทางเดียวกับเรื่อง ไม่ได้ขัดกัน"
+      ],
+      "form": "error",
+      "unit": "en-main-idea"
+    },
+    {
+      "id": "en-main-idea-p31",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.main-idea",
+      "stem": "Put the sentences in the best order, so that the last one gives the main idea.\n(1) These small habits keep my desk clean.\n(2) I throw away old notes before lunch.\n(3) I also wash my cup before I go home.",
+      "choices": [
+        "(2), (3), (1)",
+        "(3), (2), (1)",
+        "(2), (1), (3)",
+        "(1), (2), (3)"
+      ],
+      "answer": 0,
+      "steps": [
+        "These small habits แปลว่านิสัยเล็ก ๆ เหล่านี้ ต้องมาหลังจากเล่านิสัยครบแล้ว",
+        "also แปลว่าด้วย ประโยค (3) จึงต้องตามหลัง (2)",
+        "เรียงได้ (2) (3) แล้วปิดด้วย (1) ที่สรุปทั้งหมด"
+      ],
+      "trap": "วางประโยคสรุปไว้ก่อน โดยไม่ดูว่า These แทนอะไร",
+      "why": [
+        "สองประโยคแรกเป็นนิสัยสองอย่าง แล้ว These small habits รวมไว้ท้ายเรื่อง",
+        "จบถูกแล้ว แต่ also (ด้วย) ใน (3) ต้องตามหลังนิสัยข้อแรก จะขึ้นต้นเรื่องไม่ได้",
+        "These แทนหลายอย่าง แต่ตรงนี้เพิ่งเล่านิสัยไปข้อเดียว และเรื่องจบด้วยตัวอย่าง",
+        "โจทย์ให้ประโยคสุดท้ายเป็นใจความ แต่แบบนี้จบด้วยการล้างถ้วยซึ่งเป็นตัวอย่าง"
+      ],
+      "form": "order",
+      "unit": "en-main-idea"
+    }
+  ]
+}

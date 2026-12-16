@@ -1,17 +1,19 @@
 import { describe, expect, it } from 'vitest';
 import { COMPLETE_TOPICS } from '../src/content/complete.ts';
 import { pointersIn, pointsElsewhere } from '../src/content/references.ts';
-import { contentStamp, library, unitFor, unitPlace, unitsOf } from '../src/content/library.ts';
+import { contentStamp, drawsOf, library, unitFor, unitPlace, unitsOf } from '../src/content/library.ts';
+import { drawTaught, isTaught, taughtBy, taughtSupply, type Taught } from '../src/content/taught.ts';
+import { shuffleChoices, variantOf } from '../src/content/variants.ts';
 import { methodsOf, METHODS } from '../src/content/methods.ts';
 import type { Task, Unit } from '../src/content/schema.ts';
 import { proveSymbolic } from '../scripts/prove-symbolic.ts';
 import { planDay, type OpenUnit } from '../src/engine/daily.ts';
-import { generateSet, TEMPLATES } from '../src/engine/generate.ts';
+import { generateSet, templatesFor, TEMPLATES } from '../src/engine/generate.ts';
 import type { Item } from '../src/engine/item.ts';
 import type { SkillValue } from '../src/engine/planner.ts';
 import { createRng } from '../src/engine/rng.ts';
-import { SKILL_IDS } from '../src/engine/taxonomy.ts';
-import { afterGate, drawGenerated, gatePassed, GATE_SIZE, NEW_UNIT, pickFromPool, unitOpen, unitStatus, type UnitProgress } from '../src/engine/units.ts';
+import { SKILL_IDS, type SkillId } from '../src/engine/taxonomy.ts';
+import { afterGate, drawGenerated, drawRound, gatePassed, GATE_SIZE, NEW_UNIT, pickFresh, pickFromPool, unitOpen, unitStatus, type UnitProgress } from '../src/engine/units.ts';
 import { topicProgress } from '../src/ui/UnitList.tsx';
 import { blankAnswer, isReady, isRight, mixed, typedNumber } from '../src/ui/unit-task.ts';
 
@@ -74,6 +76,23 @@ describe('choosing unit questions', () => {
     const texts = Array.from({ length: 10 }, (_, i) => item(i, i < 5 ? 't1' : 't2'));
     expect(new Set(pickFromPool(texts, 5, new Map(), createRng(1)).map((i) => i.stimulus?.id)).size).toBe(1);
   });
+  it('moves to the next source before it repeats, and repeats only when nothing new is left', () => {
+    const test = pool.slice(0, 7), practice = pool.slice(10, 13), met = (list: Item[]): Map<string, number> => new Map(list.map((i, n): [string, number] => [i.ref, n]));
+    const got = pickFresh([test, practice], 5, met(test.slice(0, 5)), createRng(2));
+    expect(new Set(got.map((i) => i.ref))).toEqual(new Set([...test.slice(5), ...practice].map((i) => i.ref)));
+    expect(pickFresh([test, practice], 5, met([...test, ...practice]), createRng(2))).toHaveLength(5);
+    expect(pickFresh([[], practice], 10, met(practice), createRng(2))).toHaveLength(3);
+  });
+  it('asks every method of a round, never the same question twice', () => {
+    const patterns = ['series.arithmetic', 'series.geometric', 'series.additive'], draws = [{ template: 'series-plain', levels: [1] as const, patterns: patterns.slice(0, 2) }, { template: 'series-pairs', levels: [3] as const, patterns: patterns.slice(2) }], seen = new Map<string, number>();
+    for (let round = 0; round < 5; round++) {
+      const got = drawRound({ skill: 'series', count: 5, draws, seen, rng: createRng(round) });
+      expect(got).toHaveLength(5);
+      expect(new Set(got.map((i) => i.pattern))).toEqual(new Set(patterns));
+      for (const i of got) { expect(seen.has(i.ref)).toBe(false); seen.set(i.ref, 0); }
+    }
+    expect(drawRound({ skill: 'series', count: 2, draws, seen, rng: createRng(9) })).toHaveLength(2);
+  });
   it('draws new generated questions on the asked levels', () => {
     const got = drawGenerated({ skill: 'symbolic', count: 5, levels: [1], seen: new Map(), rng: createRng(3) });
     expect(got).toHaveLength(5);
@@ -104,6 +123,18 @@ describe('units of a topic', () => {
     expect(unitFor(item('gen:symbolic:5:5:0', 5), both)).toBeUndefined();
     expect(unitFor({ ...item('bank:x', 1), pattern: 'series.geometric', skill: 'series' }, units)).toBeUndefined();
     for (const { unit, pool } of units) for (const i of pool ?? []) expect(unitFor(i, units)?.patterns, `${unit.id} ${i.ref}`).toContain(i.pattern);
+  });
+  it('matches a generated question to the unit that draws its method', () => {
+    const of = (id: string, patterns: string[]) => ({ unit: { ...unitsOf('symbolic')[0]?.unit as Unit, id, skill: 'series' as const, patterns, gate: { draws: [{ template: 'series-plain', levels: [1] as 1[], patterns }] } }, pool: null });
+    const units = [of('a', ['series.arithmetic']), of('b', ['series.geometric'])], item = { ref: 'gen:series-plain:1:5', skill: 'series' as const, pattern: 'series.geometric', level: 1 as const };
+    expect(unitFor(item, units)?.id).toBe('b');
+    expect(unitFor({ ...item, pattern: 'series.cubes' }, units)).toBeUndefined();
+    expect(drawsOf(unitsOf('good-gov')[0]?.unit as Unit)).toEqual([]);
+  });
+  it('believes a question that names its unit', () => {
+    const item = { ref: 'bank:x', skill: 'good-gov' as const, pattern: 'good-gov.service', level: 2 as const }, units = unitsOf('good-gov');
+    expect(unitFor({ ...item, unit: 'gov-open' }, units)?.id).toBe('gov-open');
+    expect(unitFor({ ...item, unit: 'gone' }, units)?.id).toBe('gov-service');
   });
   it('never reads one passed unit as a passed topic', () => {
     const passed: UnitProgress = { ...NEW_UNIT, stage: 1, dueAt: after(2) };
@@ -147,14 +178,22 @@ describe('practising one method', () => {
         const got = drawGenerated({ skill, pattern, count: 10, difficulty, seen: new Map(), rng: createRng(7) });
         // A few methods have under ten different small-number series; a short set beats a repeated question.
         expect(got.length, pattern).toBeGreaterThanOrEqual(5);
-        expect(new Set(got.map((i) => i.stem + (i.stimulus?.text ?? '') + JSON.stringify(i.stimulus?.table ?? ''))).size).toBe(got.length);
+        expect(new Set(got.map((i) => i.stem + (i.stimulus?.text ?? '') + JSON.stringify(i.stimulus?.table ?? i.stimulus?.figures ?? ''))).size).toBe(got.length);
         expect(new Set(got.map((i) => i.pattern)), pattern).toEqual(new Set([pattern]));
       }
+  });
+  it('finds a full set for a method that exists only on an easy level, however able the learner', () => {
+    for (const pattern of ['figure.count', 'figure.fill'])
+      for (const difficulty of [-2, 0, 2])
+        for (let seed = 1; seed <= 10; seed++) {
+          const got = drawGenerated({ skill: 'figure', pattern, count: 10, difficulty, seen: new Map(), rng: createRng(seed) });
+          expect(new Set(got.map((i) => JSON.stringify(i.stimulus?.figures))).size, `${pattern} ${difficulty} ${seed}`).toBe(10);
+        }
   });
   it('lists every method of the topics it covers', () => {
     const covered = SKILL_IDS.filter((s) => methodsOf(s).length > 0);
     for (const skill of covered) {
-      const made = new Set(TEMPLATES.filter((t) => t.skill === skill).flatMap((t) => t.levels.flatMap((l) => Array.from({ length: 60 }, (_, s) => generateSet(t.id, l, s + 1).map((i) => i.pattern)).flat())));
+      const made = new Set(templatesFor(skill).flatMap((t) => t.levels.flatMap((l) => Array.from({ length: 60 }, (_, s) => generateSet(t.id, l, s + 1).map((i) => i.pattern)).flat())));
       expect(new Set(methodsOf(skill).map((m) => m.id)), skill).toEqual(made);
     }
   });
@@ -163,9 +202,13 @@ describe('practising one method', () => {
 describe('units in the daily plan', () => {
   const value = (skill: SkillValue['skill']): SkillValue => ({ skill, score: 1, reason: 'raises-pass' });
   const unit = (id: string, skill: OpenUnit['skill'], why: OpenUnit['why']): OpenUnit => ({ id, skill, why, minutes: 9 });
-  const base = { minutes: 45, diagnosed: true, due: 0, ranked: [value('good-gov'), value('series')], lessonsRead: new Set<never>(), lessonMinutes: () => 6, daysToExam: 90, daysSinceMock: 1, answered: 30 };
+  const base = { minutes: 45, diagnosed: true, due: 0, ranked: [value('good-gov'), value('series')], lessonsRead: new Set<never>(), lessonMinutes: () => 6, daysToExam: 90, daysSinceMock: 1, answered: 30, taught: new Set<never>(), supply: () => Infinity };
   it('teaches a unit before the page on the same topic', () => {
-    expect(planDay({ ...base, units: [unit('a', 'good-gov', 'learn'), unit('b', 'good-gov', 'learn')] }).map((s) => (s.kind === 'unit' ? `${s.why}:${s.unit}` : s.kind))).toEqual(['learn:a', 'practice']);
+    const two = [unit('a', 'good-gov', 'learn'), unit('b', 'good-gov', 'learn'), unit('c', 'good-gov', 'learn')], show = (minutes: number) => planDay({ ...base, minutes, units: two }).map((s) => (s.kind === 'unit' ? `${s.why}:${s.unit}` : s.kind));
+    expect(show(20)).toEqual(['learn:a', 'practice']);
+    // A long day holds a second unit of the same topic, and no more than two.
+    expect(show(45)).toEqual(['learn:a', 'learn:b', 'practice']);
+    expect(show(120)).toEqual(['learn:a', 'learn:b', 'practice']);
     expect(planDay({ ...base, units: [] }).map((s) => s.kind)).toEqual(['lesson', 'practice']);
   });
   it('does not push a unit on a topic that is not today’s', () => {
@@ -176,6 +219,92 @@ describe('units in the daily plan', () => {
     expect(planDay({ ...base, units }).filter((s) => s.kind === 'unit')).toHaveLength(2);
     expect(planDay({ ...base, minutes: 20, units }).filter((s) => s.kind === 'unit')).toHaveLength(1);
     expect(planDay({ ...base, units })[0]).toMatchObject({ kind: 'unit', why: 'return' });
+  });
+});
+
+describe('questions whose lesson is not written yet', () => {
+  it('stay out of practice and mocks, and come only when a unit names them', () => {
+    const waiting = TEMPLATES.filter((t) => t.waiting === true);
+    expect(waiting.length).toBeGreaterThan(0);
+    for (const t of waiting) {
+      expect(templatesFor(t.skill)).not.toContain(t);
+      expect(templatesFor(t.skill, true)).toContain(t);
+      expect(drawGenerated({ skill: t.skill, count: 3, template: t.id, seen: new Map(), rng: createRng(1) })).toHaveLength(3);
+    }
+  });
+});
+
+describe('practice on what was taught', () => {
+  const none = new Map<string, number>(), rng = () => createRng(7);
+  const taught = (units: string[], pages: SkillId[] = []): Taught => ({ units: new Set(units), pages: new Set(pages) });
+  const draw = (skill: SkillId, t: Taught, count = 10) => drawTaught({ skill, count, difficulty: 0, taught: t, seen: none, rng: rng() });
+  it('asks written questions only from the units taken', () => {
+    const items = draw('good-gov', taught(['gov-basics', 'gov-plans']), 5000), all = unitsOf('good-gov');
+    expect(items.length).toBe(taughtSupply('good-gov', taught(['gov-basics', 'gov-plans']), none));
+    expect(new Set(items.map((i) => unitFor(i, all)?.id))).toEqual(new Set(['gov-basics', 'gov-plans']));
+    expect(draw('good-gov', taught([], ['good-gov']), 5000).length).toBeGreaterThan(items.length);
+  });
+  it('asks generated questions only on the levels taken', () => {
+    const items = draw('symbolic', taught(['symbolic-walk', 'symbolic-or-equal']));
+    expect(items).toHaveLength(10);
+    expect(new Set(items.map((i) => i.level))).toEqual(new Set([1, 2]));
+    expect(taughtSupply('symbolic', taught(['symbolic-walk']), none)).toBe(Infinity);
+    expect(draw('series', taught([], ['series']))).toHaveLength(10);
+  });
+  it('asks nothing on a topic that was not taught, and counts only questions not met yet', () => {
+    expect(draw('analogy', taught(['gov-basics']))).toEqual([]);
+    expect(taughtSupply('analogy', taught([]), none)).toBe(0);
+    expect(isTaught('analogy', taught([], ['analogy']))).toBe(true);
+    const t = taught(['gov-basics']), one = draw('good-gov', t, 1)[0];
+    expect(taughtSupply('good-gov', t, new Map([[one?.ref ?? '', 1]]))).toBe(taughtSupply('good-gov', t, none) - 1);
+  });
+  it('counts a unit as taught once its test was taken, passed or not', () => {
+    expect(taughtBy([], new Map([['a', { ...NEW_UNIT, stage: 1 }], ['b', { ...NEW_UNIT, tries: 1 }], ['c', { ...NEW_UNIT, step: 9 }]])).units).toEqual(new Set(['a', 'b']));
+  });
+  it('does not take a recap page for the units of a topic', () => {
+    expect(taughtBy(['good-gov', 'figure'], new Map()).pages).toEqual(new Set(['figure']));
+  });
+});
+
+describe('questions that cannot be answered from memory', () => {
+  const items = [...library().byRef.values()], all: Taught = { pages: new Set(SKILL_IDS), units: new Set(library().units.map((u) => u.unit.id)) };
+  it('moves the choices and takes the key and the reasons along', () => {
+    const places = new Set<number>(), withWhy = library().units.flatMap((u) => u.pool ?? []).slice(0, 200);
+    expect(withWhy.length).toBeGreaterThan(100);
+    for (const [n, item] of withWhy.entries()) {
+      const next = shuffleChoices(item, createRng(n));
+      places.add(next.answer);
+      expect(next.choices[next.answer]).toBe(item.choices[item.answer]);
+      expect([...next.choices].sort()).toEqual([...item.choices].sort());
+      next.choices.forEach((c, i) => { expect(next.why?.[i]).toBe(item.why?.[item.choices.indexOf(c)]); });
+    }
+    expect(places.size).toBe(4);
+  });
+  it('leaves generated questions and choices that name the others in place', () => {
+    const first = items[0] as Item, named = { ...first, choices: ['ก', 'ข', 'ค', 'ถูกทุกข้อ'] };
+    expect(shuffleChoices(named, createRng(1))).toBe(named);
+    const made = { ...first, ref: 'gen:x' };
+    expect(shuffleChoices(made, createRng(1))).toBe(made);
+  });
+  it('asks a law fact again through another question on the same fact, the one met longest ago', () => {
+    const { facts } = library();
+    let changed = 0;
+    for (const item of items.filter((i) => i.skill === 'good-gov')) {
+      const next = variantOf(item, all, new Map([[item.ref, 0]]), createRng(3));
+      if (next === item) continue;
+      changed++;
+      expect(next.pattern).toBe(item.pattern);
+      expect(facts.get(next.ref)?.some((f) => facts.get(item.ref)?.includes(f))).toBe(true);
+    }
+    expect(changed).toBeGreaterThan(0);
+    const grammar = items.filter((i) => i.skill === 'en-grammar'), item = grammar[0] as Item, mates = grammar.filter((i) => i.pattern === item.pattern && i !== item), last = mates.at(-1) as Item;
+    const seen = new Map<string, number>([[item.ref, 0], ...mates.map((m, i): [string, number] => [m.ref, i + 1])]);
+    expect(variantOf(item, all, seen, createRng(5)).ref).toBe(last.ref);
+  });
+  it('keeps the question when there is no other, when the others were never taught, and for single words', () => {
+    const grammar = items.find((i) => i.skill === 'en-grammar') as Item, word = items.find((i) => i.skill === 'en-vocabulary') as Item;
+    expect(variantOf(grammar, { pages: new Set(), units: new Set() }, new Map(), createRng(1))).toBe(grammar);
+    expect(variantOf(word, all, new Map(), createRng(1))).toBe(word);
   });
 });
 
@@ -205,11 +334,13 @@ describe('tasks inside a unit', () => {
 describe('unit content', () => {
   it('keeps every gate question out of practice and mocks', () => {
     const { units, byRef, catalog } = library();
-    const shown = new Set([...catalog.values()].flat(2).map((i) => i.stem + (i.stimulus?.text ?? '')));
+    // "Which sentence has a mistake?" may be asked often: the sentences make the question.
+    const what = (i: Item): string => [i.stem, i.stimulus?.text ?? '', ...[...i.choices].sort()].join('\n');
+    const shown = new Set([...catalog.values()].flat(2).map(what));
     for (const { unit, pool } of units) {
       if (pool === null) continue;
       expect(pool.length).toBeGreaterThanOrEqual(GATE_SIZE * 4);
-      for (const i of pool) { expect(byRef.has(i.ref)).toBe(false); expect(shown.has(i.stem + (i.stimulus?.text ?? ''))).toBe(false); expect(i.why).toHaveLength(4); expect(unit.patterns).toContain(i.pattern); }
+      for (const i of pool) { expect(byRef.has(i.ref)).toBe(false); expect(shown.has(what(i))).toBe(false); expect(i.why).toHaveLength(4); expect(unit.patterns).toContain(i.pattern); }
     }
   });
 });

@@ -1,5 +1,5 @@
 import { drawCounts, QUESTIONS, type Blueprint, type Forecast } from './blueprint.ts';
-import { generateSet, templatesFor } from './generate.ts';
+import { generateSet, metQuestions, questionKey, templatesFor } from './generate.ts';
 import { levelToDifficulty, type Item, type Level } from './item.ts';
 import { abilityOf, difficultyFor } from './learner.ts';
 import type { LearnerState } from './readiness.ts';
@@ -45,6 +45,7 @@ export function pickItems({ skill, count, difficulty, seen, rng, catalog, spread
   // Some templates draw one level only. Those more than about a level further off than the best would swamp the round, so they wait.
   const miss = (t: (typeof templates)[number]): number => Math.abs(levelToDifficulty(nearestLevel(t.levels, difficulty)) - difficulty);
   const best = Math.min(...templates.map(miss)), near = templates.filter((t) => miss(t) - best <= 1);
+  const met = metQuestions(skill, seen.keys());
   let order: typeof near = [];
   for (let turn = 0; out.length < count && turn < count * 6; turn++) {
     if (order.length === 0) order = rng.shuffle(near).sort((a, b) => miss(a) - miss(b));
@@ -53,7 +54,9 @@ export function pickItems({ skill, count, difficulty, seen, rng, catalog, spread
     const level = nearestLevel(template.levels, difficulty + (rng.next() - 0.5) * 2 * spread);
     for (const item of generateSet(template.id, level, rng.int(1, 2_000_000_000))) {
       if (out.length >= count) break;
-      if (!seen.has(item.ref) && !out.some((o) => o.stem === item.stem && o.stimulus?.text === item.stimulus?.text)) out.push(item);
+      const key = questionKey(item);
+      // The second half of the turns takes a question met before rather than come back short.
+      if (!seen.has(item.ref) && !out.some((o) => questionKey(o) === key) && (turn >= count * 3 || !met.has(key))) out.push(item);
     }
   }
   return out;

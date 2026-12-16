@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { Rating } from 'ts-fsrs';
 import { CLAIMS } from '../src/content/claims.ts';
 import { drawCounts, QUESTIONS, questionsNeeded, toBlueprint, type Blueprint, type EducationLevel } from '../src/engine/blueprint.ts';
-import { mockDue, planDay } from '../src/engine/daily.ts';
+import { mockDue, planDay, planMore, type PlanInput } from '../src/engine/daily.ts';
 import { scoreExam, type AnsweredQuestion } from '../src/engine/exam.ts';
 import { backtest, forecast, readings, redesignRisk, redesigns, topicsOf, type Claim } from '../src/engine/forecast.ts';
 import { abilityOf, chanceCorrect, CHANCE, difficultyFor, masteryOf, newSubjectState, observe, type SubjectState } from '../src/engine/learner.ts';
@@ -316,7 +316,7 @@ describe('exam result', () => {
 
 describe('daily plan', () => {
   const ranked = rankSkills(newLearner(), BLUEPRINT);
-  const base = { minutes: 45, diagnosed: true, due: 12, ranked, lessonsRead: new Set<SkillId>(), lessonMinutes: () => 6, units: [], daysToExam: 90, daysSinceMock: null, answered: 30 };
+  const base = { minutes: 45, diagnosed: true, due: 12, ranked, lessonsRead: new Set<SkillId>(), lessonMinutes: () => 6, units: [], daysToExam: 90, daysSinceMock: null, answered: 30, taught: new Set<SkillId>(), supply: () => Infinity };
   it('starts with the level check', () => { expect(planDay({ ...base, diagnosed: false })).toMatchObject([{ kind: 'diagnostic' }]); });
   it('reviews, teaches one thing, then practises, inside the time', () => {
     for (const minutes of [15, 30, 45, 60, 120]) {
@@ -326,7 +326,22 @@ describe('daily plan', () => {
     }
   });
   it('drops what is not needed', () => {
-    expect(planDay({ ...base, due: 0, lessonsRead: new Set(SKILL_IDS) }).map((s) => s.kind)).toEqual(['practice']);
+    expect(planDay({ ...base, due: 0, lessonsRead: new Set(SKILL_IDS), taught: new Set(SKILL_IDS) })).toMatchObject([{ kind: 'practice', why: 'mix' }]);
+  });
+  it('practises only what was taught, and mixes only topics taught before', () => {
+    const [first, second, third] = ranked.map((r) => r.skill);
+    if (first === undefined || second === undefined || third === undefined) throw new Error('not enough topics');
+    const lesson = { id: 'u', skill: first, minutes: 14, why: 'learn' as const };
+    const practices = (o: Partial<PlanInput>) => planDay({ ...base, due: 0, units: [lesson], ...o }).flatMap((s) => (s.kind === 'practice' ? [{ skills: s.skills, count: s.count, why: s.why }] : []));
+    // On a day with a new lesson, the practice is on that lesson alone.
+    expect(practices({})).toMatchObject([{ skills: [first], why: 'today' }]);
+    // Few questions on it leave time for topics learned earlier, never for one that was not.
+    const few = (k: SkillId): number => (k === first ? 3 : Infinity);
+    expect(practices({ supply: few })).toEqual([{ skills: [first], count: 3, why: 'today' }]);
+    expect(practices({ supply: few, taught: new Set([first, third]) })).toMatchObject([{ count: 3 }, { skills: [third], why: 'mix' }]);
+    // Too few questions to be worth a round: no practice at all.
+    expect(practices({ supply: () => 2, taught: new Set(SKILL_IDS) })).toEqual([]);
+    expect(practices({ units: [], lessonsRead: new Set(SKILL_IDS) })).toEqual([]);
   });
   it('prefers a unit to a summary page, and practises what it taught', () => {
     const [first, second, third, , , , , , far] = ranked.map((r) => r.skill);
@@ -336,9 +351,23 @@ describe('daily plan', () => {
     expect(learn([unit(second)])[0]).toMatchObject({ kind: 'unit', unit: `u-${second}` });
     const outside = learn([unit(third)]);
     expect(outside[0]).toMatchObject({ kind: 'unit', unit: `u-${third}` });
-    expect(outside[1]).toMatchObject({ kind: 'practice', skills: expect.arrayContaining([third]) as unknown });
+    expect(outside[1]).toMatchObject({ kind: 'practice', skills: [third] });
     // A topic worth little today does not push out the page that is needed.
     expect(learn([unit(far)])[0]).toMatchObject({ kind: 'lesson', skill: first });
+  });
+  it('goes on with the next lesson and a short practice of it', () => {
+    const [first, second, third] = ranked.map((r) => r.skill);
+    if (first === undefined || second === undefined || third === undefined) throw new Error('not enough topics');
+    const unit = (id: string, skill: SkillId, why: 'learn' | 'return' = 'learn') => ({ id, skill, minutes: 14, why });
+    const more = (o: Partial<PlanInput>, resting: SkillId[] = []) => planMore({ ...base, due: 0, ...o }, new Set(resting));
+    expect(more({ units: [unit('a', first), unit('b', first)] })).toMatchObject([{ kind: 'unit', unit: 'a' }, { kind: 'practice', skills: [first], count: 10 }]);
+    // Only work that is already due comes before it.
+    expect(more({ due: 3, units: [unit('a', first), unit('r', second, 'return')] }).map((s) => (s.kind === 'unit' ? s.unit : s.kind))).toEqual(['review', 'r', 'a', 'practice']);
+    // A topic whose unit was missed twice today waits until tomorrow.
+    expect(more({ units: [unit('b', first), unit('c', second)] }, [first])).toMatchObject([{ unit: 'c' }, { skills: [second] }]);
+    expect(more({})[0]).toMatchObject({ kind: 'lesson', skill: first });
+    expect(more({ lessonsRead: new Set(SKILL_IDS), taught: new Set(SKILL_IDS) })).toMatchObject([{ kind: 'practice', why: 'mix', count: 10 }]);
+    expect(more({ diagnosed: false })).toEqual([]);
   });
   it('offers mocks more often near the exam', () => {
     expect(mockDue({ daysToExam: 90, daysSinceMock: 12, answered: 200 })).toBe(false);

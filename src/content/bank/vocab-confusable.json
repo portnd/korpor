@@ -1,0 +1,1164 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "vocab-confusable-p01",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Please read this big book here in the library. You can ______ the small ones and take them home for a week.",
+      "choices": [
+        "lend",
+        "borrow",
+        "remind",
+        "raise"
+      ],
+      "answer": 1,
+      "steps": [
+        "คนทำในประโยคคือ you และเอาหนังสือกลับบ้านได้หนึ่งสัปดาห์",
+        "เอาของคนอื่นมาใช้ชั่วคราวคือ borrow (ยืมมา)"
+      ],
+      "trap": "ไทยใช้คำว่ายืมคำเดียว จึงสลับ borrow กับ lend",
+      "why": [
+        "lend แปลว่าให้คนอื่นยืม คนที่ให้ยืมคือห้องสมุด ไม่ใช่คุณ",
+        "borrow แปลว่ายืมมาใช้ คุณเอาหนังสือของห้องสมุดกลับบ้านได้",
+        "remind แปลว่าเตือน ใช้กับคน ไม่ใช้กับหนังสือ",
+        "raise แปลว่ายกขึ้น ยกหนังสือขึ้นไม่เกี่ยวกับการเอากลับบ้าน"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p02",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Ken lent Fai a bicycle for the weekend. Which sentence is true?",
+      "choices": [
+        "The bicycle is Ken's, and Fai used it.",
+        "The bicycle is Fai's, and Ken used it.",
+        "The bicycle is Ken's, and Fai bought it.",
+        "The bicycle is Fai's, and she gave it to Ken."
+      ],
+      "answer": 0,
+      "steps": [
+        "lent คือรูปอดีตของ lend แปลว่าให้คนอื่นยืม",
+        "คนทำคือเคน เคนจึงเป็นเจ้าของจักรยาน",
+        "ฝ้ายอยู่หลัง lent จึงเป็นคนที่ได้ไปใช้"
+      ],
+      "trap": "แปล lent ว่ายืม แล้วคิดว่าเคนเป็นคนยืมมา",
+      "why": [
+        "lent คือให้คนอื่นยืม เคนเป็นเจ้าของ ฝ้ายเป็นคนใช้",
+        "สลับกัน คนที่ lent คือเคน เคนจึงเป็นเจ้าของ",
+        "for the weekend บอกว่าใช้แค่เสาร์อาทิตย์ lent ไม่ได้แปลว่าขาย",
+        "lent ไม่ได้แปลว่ายกให้ และของเป็นของเคน ไม่ใช่ของฝ้าย"
+      ],
+      "unit": "vocab-confusable",
+      "form": "case"
+    },
+    {
+      "id": "vocab-confusable-p03",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "\"Fai borrowed 200 baht from Ken.\" Which sentence tells the same story?",
+      "choices": [
+        "Ken lent Fai 200 baht.",
+        "Fai lent Ken 200 baht.",
+        "Ken borrowed Fai 200 baht.",
+        "Fai reminded Ken of 200 baht."
+      ],
+      "answer": 0,
+      "steps": [
+        "borrowed ... from Ken เงินเป็นของเคน ฝ้ายได้มาใช้",
+        "เปลี่ยนมาขึ้นต้นด้วยเคน เคนเป็นคนให้ยืม คือ lend รูปอดีตคือ lent",
+        "จึงได้ Ken lent Fai 200 baht."
+      ],
+      "trap": "เปลี่ยนคำกริยาแล้วลืมเปลี่ยนคนทำ",
+      "why": [
+        "เงินไปจากเคนถึงฝ้ายเหมือนเดิม แค่เปลี่ยนมาเล่าจากฝั่งเคน",
+        "แบบนี้เงินเป็นของฝ้าย ตรงข้ามกับเรื่องเดิม",
+        "borrow ไม่ใช้กับการให้ใครยืม ต้องเป็น lent",
+        "reminded แปลว่าเตือนให้นึกถึง ไม่ได้บอกว่าใครเอาเงินใครไปใช้"
+      ],
+      "unit": "vocab-confusable",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-confusable-p04",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "\"Could you lend me your umbrella?\" Who is most likely to say this?",
+      "choices": [
+        "Someone who has two umbrellas to share",
+        "Someone who has no umbrella and sees the rain",
+        "Someone who wants to give an umbrella back",
+        "Someone who found an umbrella on the bus"
+      ],
+      "answer": 1,
+      "steps": [
+        "lend me your umbrella แปลว่าให้ฉันยืมร่มของคุณ",
+        "คนพูดคือ me เป็นฝ่ายที่จะได้ร่มไปใช้ จึงเป็นคนไม่มีร่ม"
+      ],
+      "trap": "คิดว่า lend คือยืมมา จึงมองว่าคนพูดมีร่ม",
+      "why": [
+        "คนที่มีร่มเกินจะพูดว่า I can lend you an umbrella.",
+        "lend me แปลว่าให้ฉันยืม คนพูดไม่มีร่มและอยากใช้",
+        "คืนของคือ give back ส่วน lend me คือขอใช้",
+        "คนเก็บของได้จะถามหาเจ้าของ ไม่ได้ขอยืม"
+      ],
+      "unit": "vocab-confusable",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-confusable-p05",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "A student said, \"Could you borrow me your pen?\" How should he say it?",
+      "choices": [
+        "Could I lend your pen?",
+        "Could you lend me your pen?",
+        "Could you borrow your pen to me?",
+        "Could I borrow you my pen?"
+      ],
+      "answer": 1,
+      "steps": [
+        "ในประโยคนี้คนทำคือ you ซึ่งเป็นเจ้าของปากกา",
+        "เจ้าของเป็นฝ่ายให้ยืม คือ lend",
+        "ถ้าอยากใช้ borrow ต้องเปลี่ยนคนทำเป็น I คือ Could I borrow your pen?"
+      ],
+      "trap": "แก้แค่ตำแหน่งคำ แต่ไม่ได้ถามว่าใครเป็นเจ้าของ",
+      "why": [
+        "เปลี่ยนเป็น I แล้วต้องใช้ borrow เพราะฉันเป็นคนยืมมา",
+        "คนทำคือ you เจ้าของปากกา จึงใช้ lend (ให้ยืม)",
+        "ยังใช้ borrow กับเจ้าของปากกาอยู่ เจ้าของต้อง lend",
+        "แบบนี้ปากกาเป็นของฉันเอง และ borrow ใช้กับการให้ยืมไม่ได้"
+      ],
+      "unit": "vocab-confusable",
+      "form": "error"
+    },
+    {
+      "id": "vocab-confusable-p06",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "The clinic sends a message one day before to ______ patients about their visit.",
+      "choices": [
+        "remember",
+        "borrow",
+        "remind",
+        "raise"
+      ],
+      "answer": 2,
+      "steps": [
+        "คนทำคือคลินิก และคนที่ตามหลังช่องว่างคือคนไข้",
+        "ช่วยให้คนอื่นไม่ลืม คือ remind (เตือน)"
+      ],
+      "trap": "ไทยแปลว่าจำเหมือนกัน จึงเลือก remember",
+      "why": [
+        "remember คือจำได้เอง แต่ข้อความนี้ช่วยให้คนอื่นจำได้",
+        "borrow แปลว่ายืมมาใช้ คลินิกไม่ได้ยืมคนไข้",
+        "คลินิกช่วยให้คนไข้ไม่ลืม และมี patients ตามหลัง คือ remind",
+        "raise แปลว่ายกขึ้น ทำให้สูงขึ้น ไม่เกี่ยวกับการส่งข้อความ"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p07",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "What is the difference between these two sentences?\n\n(1) I remembered to call Mum.\n(2) Dao reminded me to call Mum.",
+      "choices": [
+        "In (1) Dao helped me, and in (2) I did not need help.",
+        "In (1) I called Mum, and in (2) Dao called Mum.",
+        "In (1) I did not need help, and in (2) Dao helped me.",
+        "In (1) I forgot to call, and in (2) I called twice."
+      ],
+      "answer": 2,
+      "steps": [
+        "remembered แปลว่านึกออกเอง คนทำคือฉัน",
+        "reminded me แปลว่าเตือนฉัน คนทำคือดาว",
+        "ทั้งสองประโยคคนที่โทรคือฉัน ต่างกันที่มีคนช่วยหรือไม่"
+      ],
+      "trap": "คิดว่าคนทำในประโยคที่สองเป็นคนโทร",
+      "why": [
+        "สลับกัน คนที่ช่วยเตือนอยู่ในประโยคที่ใช้ reminded",
+        "ประโยค (2) ดาวแค่เตือน คนที่ต้องโทรยังเป็นฉัน",
+        "remember คือนึกออกเอง remind คือมีคนช่วยเตือน",
+        "remembered แปลว่านึกออก ไม่ได้ลืม และ (2) ไม่ได้บอกว่าโทรสองครั้ง"
+      ],
+      "unit": "vocab-confusable",
+      "form": "compare"
+    },
+    {
+      "id": "vocab-confusable-p08",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "At eight o'clock my phone rang and showed the words \"Take your medicine.\" I had forgotten it, so I took it then. Which sentence is true?",
+      "choices": [
+        "My phone reminded me to take my medicine.",
+        "My phone remembered me to take my medicine.",
+        "I reminded my phone to take my medicine.",
+        "I remembered my medicine without any help."
+      ],
+      "answer": 0,
+      "steps": [
+        "ใครเป็นคนเตือน คำตอบคือโทรศัพท์",
+        "ใครถูกเตือน คำตอบคือฉัน",
+        "เรียงเป็น My phone reminded me"
+      ],
+      "trap": "สุดท้ายก็ได้กินยา จึงคิดว่า remembered",
+      "why": [
+        "โทรศัพท์เตือนฉัน คือ reminded me",
+        "remember แปลว่าจำได้เอง ใช้กับการเตือนคนอื่นไม่ได้",
+        "สลับคนทำ โทรศัพท์เป็นฝ่ายเตือน ไม่ใช่ฉัน",
+        "ฉันลืมไปแล้ว (had forgotten) และโทรศัพท์เป็นคนช่วย"
+      ],
+      "unit": "vocab-confusable",
+      "form": "case"
+    },
+    {
+      "id": "vocab-confusable-p09",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "If you know the answer, please ______ your hand.",
+      "choices": [
+        "rise",
+        "lose",
+        "remind",
+        "raise"
+      ],
+      "answer": 3,
+      "steps": [
+        "หลังช่องว่างมี your hand (มือของคุณ)",
+        "มีของตามหลัง แปลว่ามีคนทำให้ขึ้น คือ raise"
+      ],
+      "trap": "ไทยว่ายกขึ้น จึงลังเลระหว่าง rise กับ raise",
+      "why": [
+        "rise คือขึ้นเอง ไม่มีของตามหลัง เช่น The sun rises.",
+        "lose แปลว่าทำหาย เราไม่ได้ทำมือหาย",
+        "remind แปลว่าเตือน ใช้กับคน ไม่ใช้กับมือ",
+        "มี your hand ตามหลัง เราเป็นคนทำให้มือขึ้น จึงใช้ raise"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p10",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "The owner of our building has ______ the rent twice since last year.",
+      "choices": [
+        "risen",
+        "raised",
+        "rose",
+        "lent"
+      ],
+      "answer": 1,
+      "steps": [
+        "คนทำคือเจ้าของตึก และมี the rent (ค่าเช่า) ตามหลังช่องว่าง",
+        "มีคนทำให้ขึ้นและมีของตามหลัง ใช้ raise",
+        "หลัง has จึงเป็น raised"
+      ],
+      "trap": "เห็นค่าเช่าขึ้นแล้วนึกถึง risen โดยไม่ดูว่ามีของตามหลัง",
+      "why": [
+        "risen คือขึ้นเอง ถ้าขึ้นต้นด้วย The rent จึงจะใช้ The rent has risen.",
+        "มี the rent ตามหลัง เจ้าของเป็นคนทำให้ค่าเช่าขึ้น คือ raised",
+        "หลัง has ไม่ใช้ rose และ rose ก็ไม่มีของตามหลัง",
+        "lent แปลว่าให้ยืม ค่าเช่าไม่ใช่ของที่ให้ยืม"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p11",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "It rained all evening, and the water in the canal ______ by ten centimetres during the night.",
+      "choices": [
+        "raised",
+        "lent",
+        "advised",
+        "rose"
+      ],
+      "answer": 3,
+      "steps": [
+        "คนทำคือ the water (น้ำ) ฝนตกแล้วน้ำขึ้นเอง",
+        "by ten centimetres บอกว่าขึ้นเท่าไร ไม่ใช่ของที่ถูกยก",
+        "ขึ้นเองคือ rise รูปอดีตคือ rose"
+      ],
+      "trap": "คิดว่า ten centimetres เป็นของที่ตามหลัง จึงเลือก raised",
+      "why": [
+        "raised ต้องมีของตามหลัง แต่ by ten centimetres เป็นแค่จำนวนที่ขึ้น",
+        "lent แปลว่าให้ยืม ไม่เกี่ยวกับระดับน้ำ",
+        "advised แปลว่าแนะนำ น้ำแนะนำใครไม่ได้",
+        "น้ำขึ้นเอง ไม่มีของตามหลัง ใช้ rose"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p12",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Which sentence needs the word \"raised\", not \"rose\"?",
+      "choices": [
+        "The sun ______ at six this morning.",
+        "The river ______ after the storm.",
+        "The shop ______ its prices in June.",
+        "The cost of eggs ______ in June."
+      ],
+      "answer": 2,
+      "steps": [
+        "raise ต้องมีของตามหลังเสมอ ส่วน rise ไม่มี",
+        "ดูคำหลังช่องว่าง at six, after the storm, in June บอกเวลาทั้งนั้น",
+        "มีประโยคเดียวที่มีของตามหลัง คือ its prices (ราคาของร้าน)"
+      ],
+      "trap": "ดูแค่ว่าเป็นเรื่องราคา ไม่ได้ดูคำหลังช่องว่าง",
+      "why": [
+        "ดวงอาทิตย์ขึ้นเอง at six เป็นเวลา ไม่ใช่ของ จึงใช้ rose",
+        "แม่น้ำขึ้นเอง after the storm บอกเวลา จึงใช้ rose",
+        "มี its prices ตามหลัง ร้านเป็นคนทำให้ขึ้น จึงใช้ raised",
+        "ราคาไข่ขึ้นเอง หลังช่องว่างไม่มีของ จึงใช้ rose"
+      ],
+      "unit": "vocab-confusable",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-confusable-p13",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "A student wrote, \"Ticket prices will raise next week.\" Why is this wrong?",
+      "choices": [
+        "\"Raise\" needs a thing after it, and there is none here.",
+        "\"Raise\" can only be used when we talk about hands.",
+        "\"Raise\" cannot come after the word \"will\".",
+        "\"Raise\" means that something goes down, not up."
+      ],
+      "answer": 0,
+      "steps": [
+        "หลัง raise มีแค่ next week (สัปดาห์หน้า) เป็นเวลา",
+        "raise ต้องมีของตามหลัง เช่น raise the price",
+        "ถ้าไม่มีของตามหลัง ใช้ rise จึงเป็น Ticket prices will rise next week."
+      ],
+      "trap": "คิดว่าผิดเพราะ will ทั้งที่ผิดเพราะไม่มีของตามหลัง",
+      "why": [
+        "next week เป็นเวลา ไม่ใช่ของ ต้องใช้ will rise",
+        "raise ใช้กับค่าเช่าหรือราคาได้ เช่น raise the rent",
+        "will raise ใช้ได้ เช่น The shop will raise the price.",
+        "raise แปลว่าทำให้สูงขึ้น ไม่ได้แปลว่าลดลง"
+      ],
+      "unit": "vocab-confusable",
+      "form": "reason"
+    },
+    {
+      "id": "vocab-confusable-p14",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "My grandfather often gave me this ______: never ______ money from a friend.",
+      "choices": [
+        "advice / borrow",
+        "advise / borrow",
+        "advice / lend",
+        "advise / lend"
+      ],
+      "answer": 0,
+      "steps": [
+        "ช่องแรกหลัง this ต้องเป็นชื่อเรียกสิ่งที่ปู่ให้ คือ advice",
+        "ช่องหลังมี from a friend คือเอามาจากเพื่อน จึงเป็น borrow"
+      ],
+      "trap": "ช่องแรกได้แล้ว แต่ไม่ดู from ในช่องหลัง",
+      "why": [
+        "this ต้องการชื่อเรียก คือ advice (คำแนะนำ) และ from a friend คือยืมมา",
+        "ช่องหลังถูก แต่ช่องแรกต้องการชื่อเรียก advise เป็นการกระทำ",
+        "ช่องแรกถูก แต่ from a friend แปลว่าจากเพื่อน ให้ยืมต้องเป็น lend ... to",
+        "ผิดทั้งสองช่อง หลัง this ต้องเป็น advice และ from ใช้กับ borrow"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p15",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "Can you give me some advise?",
+        "Can you advice me about this?",
+        "Can you give me some advice?",
+        "Can I have your advise today?"
+      ],
+      "answer": 2,
+      "steps": [
+        "advice คือคำแนะนำ เป็นชื่อเรียก มักอยู่หลัง some, your, good",
+        "advise คือแนะนำ เป็นการกระทำ มักอยู่หลัง can, will, to หรือคนทำ",
+        "ประโยคที่ตรงคือ give me some advice"
+      ],
+      "trap": "อ่านออกเสียงคล้ายกัน จึงไม่สังเกต c กับ s",
+      "why": [
+        "หลัง some ต้องเป็นชื่อเรียก แต่ advise เป็นการกระทำ",
+        "หลัง can you ต้องเป็นการกระทำ ต้องใช้ advise",
+        "หลัง some ต้องเป็นชื่อเรียก คือ advice (คำแนะนำ)",
+        "หลัง your ต้องเป็นชื่อเรียก ต้องใช้ advice"
+      ],
+      "unit": "vocab-confusable",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-confusable-p16",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "How many of these sentences are correct?\n\n(1) Loud music affects my work.\n(2) The rain had a bad effect on the party.\n(3) The new rule will effect all drivers.\n(4) What is the affect of strong tea?",
+      "choices": [
+        "One",
+        "Three",
+        "Four",
+        "Two"
+      ],
+      "answer": 3,
+      "steps": [
+        "(1) music เป็นคนทำ ตามด้วยการกระทำ affects ถูก",
+        "(2) หลัง a bad เป็นชื่อเรียก effect ถูก",
+        "(3) หลัง will ต้องเป็น affect และ (4) หลัง the ต้องเป็น effect จึงถูกสองประโยค"
+      ],
+      "trap": "ดูแค่ความหมายว่าเกี่ยวกับผล ไม่ได้ดูคำหน้า",
+      "why": [
+        "ทั้ง (1) affects ที่เป็นการกระทำ และ (2) effect หลัง a bad ใช้ถูก จึงมีมากกว่าหนึ่ง",
+        "ยังมีที่ผิดอีกหนึ่ง ดู (3) หลัง will ต้อง affect และ (4) หลัง the ต้อง effect",
+        "(3) หลัง will ต้องเป็นการกระทำ และ (4) หลัง the ต้องเป็นชื่อเรียก สองประโยคนี้สลับกันอยู่",
+        "(1) กับ (2) ถูก ส่วน (3) ต้องใช้ affect และ (4) ต้องใช้ effect"
+      ],
+      "unit": "vocab-confusable",
+      "form": "count"
+    },
+    {
+      "id": "vocab-confusable-p17",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "There was almost no rain this year. One ______ is that vegetables cost more.",
+      "choices": [
+        "effect",
+        "affect",
+        "advice",
+        "except"
+      ],
+      "answer": 0,
+      "steps": [
+        "หลัง One และหน้า is ต้องเป็นชื่อเรียกของอย่างหนึ่ง",
+        "ฝนน้อยเป็นเหตุ ผักแพงเป็นผล คำว่าผลคือ effect"
+      ],
+      "trap": "เลือก affect เพราะสะกดใกล้และเสียงคล้ายกัน",
+      "why": [
+        "หลัง One ต้องเป็นชื่อเรียก ผักแพงเป็นผลของฝนน้อย คือ effect",
+        "ความหมายใกล้ แต่ affect เป็นการกระทำ ใช้หลัง One ไม่ได้",
+        "advice แปลว่าคำแนะนำ ผักแพงไม่ใช่คำแนะนำ",
+        "except แปลว่ายกเว้น ประโยคไม่ได้ยกเว้นอะไร"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p18",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "\"Noise affects the students.\" Which sentence has the same meaning and no mistake?",
+      "choices": [
+        "Noise has an affect on the students.",
+        "The students have an effect on noise.",
+        "Noise effects the students every day.",
+        "Noise has an effect on the students."
+      ],
+      "answer": 3,
+      "steps": [
+        "affect เป็นการกระทำ ส่งผลต่อ ส่วน effect เป็นชื่อเรียก แปลว่าผล",
+        "เปลี่ยนเป็นชื่อเรียกต้องมี has an effect on",
+        "เสียงยังต้องอยู่หน้า และนักเรียนอยู่หลัง on"
+      ],
+      "trap": "เปลี่ยนรูปประโยคแล้วลืมเปลี่ยน a เป็น e",
+      "why": [
+        "ความหมายที่ตั้งใจถูก แต่หลัง an ต้องเป็น effect",
+        "ไม่มีคำผิด แต่สลับกัน กลายเป็นนักเรียนส่งผลต่อเสียง",
+        "หลัง Noise ต้องเป็นการกระทำ คือ affects",
+        "หลัง an เป็นชื่อเรียก effect เสียงยังเป็นฝ่ายส่งผลต่อนักเรียน"
+      ],
+      "unit": "vocab-confusable",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-confusable-p19",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Please put this key in your bag. If you ______ it, nobody can open the front door.",
+      "choices": [
+        "loose",
+        "accept",
+        "lose",
+        "raise"
+      ],
+      "answer": 2,
+      "steps": [
+        "หน้าช่องว่างคือ you หลังช่องว่างคือ it จึงต้องเป็นการกระทำ",
+        "ถ้าเปิดประตูไม่ได้ แปลว่ากุญแจหาย คือ lose"
+      ],
+      "trap": "เขียน lose เป็น loose เพราะออกเสียงใกล้กัน",
+      "why": [
+        "loose แปลว่าหลวม บอกลักษณะ ไม่ใช่การกระทำ",
+        "accept แปลว่ารับไว้ รับกุญแจไว้แล้วก็ยังเปิดประตูได้",
+        "หลัง you ต้องเป็นการกระทำ ทำกุญแจหายคือ lose",
+        "raise แปลว่ายกขึ้น ยกกุญแจขึ้นไม่ทำให้เปิดประตูไม่ได้"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p20",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "A guest house put up this notice. Which part has a mistake?\n\n\"We accept cards and cash. Please be quiet after ten o'clock. If you loose your key, call this number. Breakfast is free every day except Sunday.\"",
+      "choices": [
+        "accept cards and cash",
+        "loose your key",
+        "be quiet after ten",
+        "except Sunday"
+      ],
+      "answer": 1,
+      "steps": [
+        "เขียนคำแปลทีละคำ accept รับ, quiet เงียบ, loose หลวม, except ยกเว้น",
+        "วางกลับ ถ้าคุณหลวมกุญแจ อ่านไม่รู้เรื่อง",
+        "ต้องเป็น lose ที่แปลว่าทำหาย"
+      ],
+      "trap": "จำได้ว่า accept กับ except สลับกันบ่อย จึงสงสัยสองคำนั้นก่อน",
+      "why": [
+        "accept แปลว่ารับ รับบัตรและเงินสด ใช้ถูกแล้ว",
+        "ทำกุญแจหายเป็นการกระทำ ต้องใช้ lose ส่วน loose แปลว่าหลวม",
+        "quiet แปลว่าเงียบ ขอให้เงียบหลังสี่ทุ่ม ใช้ถูกแล้ว",
+        "except แปลว่ายกเว้น ทุกวันยกเว้นวันอาทิตย์ ใช้ถูกแล้ว"
+      ],
+      "unit": "vocab-confusable",
+      "form": "error"
+    },
+    {
+      "id": "vocab-confusable-p21",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "These trousers are too big for Bas. They fall down when he walks. What can we say about them?",
+      "choices": [
+        "They are lose.",
+        "They are quite.",
+        "They are economical.",
+        "They are loose."
+      ],
+      "answer": 3,
+      "steps": [
+        "กางเกงใหญ่เกินและหลุดลงมา คือหลวม",
+        "หลวมคือ loose มี o สองตัว มีที่ว่างเยอะกว่า"
+      ],
+      "trap": "นับตัว o ผิด จึงเลือก lose",
+      "why": [
+        "lose เป็นการกระทำ แปลว่าทำหาย ใช้บอกลักษณะไม่ได้",
+        "quite แปลว่าค่อนข้าง ต้องมีคำต่อท้ายว่าค่อนข้างอะไร",
+        "economical แปลว่าประหยัด ไม่เกี่ยวกับขนาด",
+        "ใหญ่เกินจนหลุดลงมา คือหลวม ตรงกับ loose"
+      ],
+      "unit": "vocab-confusable",
+      "form": "case"
+    },
+    {
+      "id": "vocab-confusable-p22",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "What is the difference between these two sentences?\n\n(1) I lost my ring.\n(2) My ring is loose.",
+      "choices": [
+        "In (1) the ring is gone, and in (2) it is too big for my finger.",
+        "In (1) the ring is too big, and in (2) it is gone.",
+        "In (1) the ring is broken, and in (2) it is very cheap.",
+        "There is no difference, because I need a new ring."
+      ],
+      "answer": 0,
+      "steps": [
+        "lost คือรูปอดีตของ lose แปลว่าทำหาย แหวนไม่อยู่แล้ว",
+        "loose แปลว่าหลวม แหวนยังอยู่ที่นิ้ว"
+      ],
+      "trap": "เห็นตัวสะกดใกล้กัน จึงคิดว่าเป็นคำเดียวกันต่างเวลา",
+      "why": [
+        "lost คือทำหายไปแล้ว ส่วน loose คือหลวม แหวนยังอยู่",
+        "สลับกัน หลวมคือ loose หายคือ lost",
+        "lost ไม่ได้แปลว่าพัง และ loose ไม่เกี่ยวกับราคา",
+        "แหวนหลวมยังใส่หรือแก้ขนาดได้ ไม่ได้หายไป"
+      ],
+      "unit": "vocab-confusable",
+      "form": "compare"
+    },
+    {
+      "id": "vocab-confusable-p23",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "The shop is open every day accept Monday.",
+        "The shop does not except cards.",
+        "The shop is open every day except Monday.",
+        "The shop was happy to except the prize."
+      ],
+      "answer": 2,
+      "steps": [
+        "accept แปลว่ายอมรับ รับไว้ เป็นการกระทำ",
+        "except แปลว่ายกเว้น ex เหมือน exit คืออยู่ข้างนอก ไม่นับรวม",
+        "every day except Monday ทุกวันไม่นับวันจันทร์ รู้เรื่อง"
+      ],
+      "trap": "ฟังเสียงคล้ายกัน จึงไม่ได้ลองแปล",
+      "why": [
+        "accept แปลว่ารับ ต้องใช้ except ที่แปลว่ายกเว้น",
+        "ไม่รับบัตร ต้องใช้ accept หลัง does not ต้องเป็นการกระทำ",
+        "ทุกวันยกเว้นวันจันทร์ คือ except",
+        "ยินดีรับรางวัล ต้องใช้ accept"
+      ],
+      "unit": "vocab-confusable",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-confusable-p24",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Ann, Bee, Dao, Nat and Ploy were asked to a party. Everyone except Ploy accepted. How many of them said yes?",
+      "choices": [
+        "One",
+        "Five",
+        "Four",
+        "None"
+      ],
+      "answer": 2,
+      "steps": [
+        "นับทั้งหมดได้ห้าคน",
+        "except Ploy แปลว่ายกเว้นพลอย เอาออกหนึ่งคน",
+        "accepted แปลว่าตอบรับ จึงตอบรับสี่คน"
+      ],
+      "trap": "สลับ except กับ accept จึงคิดว่าพลอยเป็นคนตอบรับ",
+      "why": [
+        "คนเดียวในเรื่องคือพลอย ซึ่งเป็นคนที่ไม่ได้ตอบรับ",
+        "except แปลว่ายกเว้น ต้องเอาพลอยออกไปหนึ่งคน",
+        "except Ploy คือไม่นับพลอย ที่เหลืออีกสี่คน accepted คือตอบรับ",
+        "accepted แปลว่าตอบรับ ไม่ได้แปลว่าปฏิเสธ"
+      ],
+      "unit": "vocab-confusable",
+      "form": "count"
+    },
+    {
+      "id": "vocab-confusable-p25",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "The café was ______ full, but it was still ______ enough for us to talk.",
+      "choices": [
+        "quite / quiet",
+        "quiet / quite",
+        "quite / quite",
+        "quiet / quiet"
+      ],
+      "answer": 0,
+      "steps": [
+        "ช่องแรกตามด้วย full (เต็ม) เติมค่อนข้าง ได้ค่อนข้างเต็ม คือ quite",
+        "คุยกันได้เพราะเงียบพอ ช่องหลังจึงเป็น quiet"
+      ],
+      "trap": "e กับ t สลับที่กันนิดเดียว จึงวางผิดช่อง",
+      "why": [
+        "ค่อนข้างเต็ม (quite full) แต่ยังเงียบพอ (quiet enough) ให้คุยกันได้",
+        "สลับกัน เงียบเต็ม อ่านไม่รู้เรื่อง และหลังช่องสองคือ enough ไม่ใช่คำบอกลักษณะ",
+        "ช่องแรกถูก แต่ค่อนข้างพอให้คุยกัน ยังไม่บอกว่าค่อนข้างอะไร",
+        "ช่องหลังถูก แต่ช่องแรกหน้า full ต้องเป็นค่อนข้าง"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p26",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "A student wrote, \"My new room is quiet small.\" One word is wrong. What did the student want to say?",
+      "choices": [
+        "The room has no noise at all.",
+        "The room is not small at all.",
+        "The room is rather small.",
+        "The room is small and very old."
+      ],
+      "answer": 2,
+      "steps": [
+        "หน้า small ต้องเป็นคำที่บอกว่าเล็กแค่ไหน",
+        "quiet (เงียบ) วางตรงนี้ไม่รู้เรื่อง คำที่หน้าตาใกล้กันคือ quite (ค่อนข้าง)",
+        "ความหมายที่ตั้งใจจึงเป็นค่อนข้างเล็ก"
+      ],
+      "trap": "แปล quiet ตามที่เขียนผิด จึงคิดว่าห้องเงียบ",
+      "why": [
+        "ไม่มีเสียงคือ quiet แต่คำนี้วางหน้า small แล้วอ่านไม่ได้ จึงเป็นคำที่เขียนผิด",
+        "quite ไม่ได้แปลว่าไม่ quite small คือค่อนข้างเล็ก",
+        "ตั้งใจเขียน quite small แปลว่าค่อนข้างเล็ก",
+        "ไม่มีคำไหนในประโยคที่แปลว่าเก่า"
+      ],
+      "unit": "vocab-confusable",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-confusable-p27",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "A hospital wants a sign for a door that only people who work there may use. Which sign is right?",
+      "choices": [
+        "Hospital personnel only",
+        "Hospital personal only",
+        "Hospital advice only",
+        "Hospital economic only"
+      ],
+      "answer": 0,
+      "steps": [
+        "people who work there คือคนทำงานที่นั่น พนักงาน",
+        "พนักงานทั้งหมดคือ personnel มี n สองตัว นึกว่าคนหลายคน"
+      ],
+      "trap": "เห็นตัวอักษร person แล้วเลือก personal",
+      "why": [
+        "personnel แปลว่าพนักงานทั้งหมด เฉพาะพนักงานโรงพยาบาล",
+        "personal แปลว่าส่วนตัว ไม่ได้แปลว่าพนักงาน",
+        "advice แปลว่าคำแนะนำ ประตูนี้ไม่ได้มีไว้ให้คำแนะนำ",
+        "economic แปลว่าทางเศรษฐกิจ ไม่เกี่ยวกับคนที่เข้าได้"
+      ],
+      "unit": "vocab-confusable",
+      "form": "match"
+    },
+    {
+      "id": "vocab-confusable-p28",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "\"I am sorry, but that is a personal question,\" said Kim. What had someone asked him?",
+      "choices": [
+        "How many people work in this office?",
+        "How much money do you have in the bank?",
+        "What time does the post office open?",
+        "Where can visitors leave their cars?"
+      ],
+      "answer": 1,
+      "steps": [
+        "personal แปลว่าส่วนตัว",
+        "คิมขอโทษและไม่อยากตอบ จึงเป็นเรื่องของเขาเอง",
+        "เงินในธนาคารเป็นเรื่องส่วนตัวที่สุดในสี่คำถาม"
+      ],
+      "trap": "สลับกับ personnel จึงเลือกคำถามเรื่องคนทำงาน",
+      "why": [
+        "จำนวนพนักงานเกี่ยวกับ personnel ไม่ใช่เรื่องส่วนตัวของคิม",
+        "เงินในบัญชีเป็นเรื่องส่วนตัว ตรงกับ personal",
+        "เวลาเปิดที่ทำการไปรษณีย์ใครก็ตอบได้ ไม่ใช่เรื่องส่วนตัว",
+        "ที่จอดรถของผู้มาติดต่อเป็นข้อมูลทั่วไป"
+      ],
+      "unit": "vocab-confusable",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-confusable-p29",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "What do the two words mean here?\n\n(1) The country has economic problems.\n(2) My aunt drives an economical car.",
+      "choices": [
+        "(1) cheap to use, (2) about money and work in a country",
+        "(1) about money and work in a country, (2) very expensive",
+        "(1) small and not important, (2) cheap to use",
+        "(1) about money and work in a country, (2) cheap to use"
+      ],
+      "answer": 3,
+      "steps": [
+        "(1) พูดถึงทั้งประเทศ economic คือเรื่องเงินและงานของประเทศ",
+        "(2) พูดถึงรถคันเดียว economical คือกินน้ำมันน้อย ประหยัด"
+      ],
+      "trap": "จำได้ว่าเป็นเรื่องเงินทั้งคู่ แต่สลับว่าตัวไหนคือประหยัด",
+      "why": [
+        "สลับกัน ตัวที่ยาวกว่า economical คือประหยัด",
+        "ข้อความแรกถูก แต่ economical คือช่วยประหยัด ไม่ใช่แพง",
+        "ข้อความหลังถูก แต่ economic ไม่ได้บอกว่าปัญหาเล็กหรือใหญ่",
+        "economic คือทางเศรษฐกิจ economical คือประหยัด คุ้มเงิน"
+      ],
+      "unit": "vocab-confusable",
+      "form": "compare"
+    },
+    {
+      "id": "vocab-confusable-p30",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Who is NOT economical?",
+      "choices": [
+        "Nan turns off the lights when she goes out.",
+        "Pim writes on both sides of the paper.",
+        "Tee keeps rainwater for his garden.",
+        "Jo leaves the fan on all day in an empty room."
+      ],
+      "answer": 3,
+      "steps": [
+        "economical แปลว่าประหยัด ใช้ของไม่ให้เปลือง",
+        "ปิดไฟ ใช้กระดาษสองหน้า เก็บน้ำฝน ล้วนประหยัด",
+        "เปิดพัดลมในห้องว่างทั้งวันคือเปลืองไฟ"
+      ],
+      "trap": "ลืมคำว่า NOT แล้วเลือกคนที่ประหยัด",
+      "why": [
+        "ปิดไฟเมื่อออกไป คือประหยัดไฟ",
+        "ใช้กระดาษสองหน้า คือประหยัดกระดาษ",
+        "เก็บน้ำฝนไว้รดสวน คือประหยัดน้ำ",
+        "เปิดพัดลมทิ้งไว้ในห้องที่ไม่มีคน คือไม่ประหยัด โจทย์ถามหาคนนี้"
+      ],
+      "unit": "vocab-confusable",
+      "form": "not"
+    },
+    {
+      "id": "vocab-confusable-p31",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "In hard ______ times, when many people lose their jobs, families look for more ______ ways to cook.",
+      "choices": [
+        "economical / economic",
+        "economic / economical",
+        "economic / economic",
+        "economical / economical"
+      ],
+      "answer": 1,
+      "steps": [
+        "ช่องแรกมีคำอธิบายว่าหลายคนตกงาน เป็นเรื่องเงินและงานของสังคม คือ economic",
+        "ช่องหลังพูดถึงวิธีทำกับข้าวของครอบครัวตอนเงินน้อย คือประหยัด economical"
+      ],
+      "trap": "สองช่องพูดเรื่องเงินเหมือนกัน จึงใส่คำเดียวกัน",
+      "why": [
+        "สลับกัน ช่วงเวลาที่คนตกงานคือเรื่องเศรษฐกิจ ส่วนวิธีทำกับข้าวคือเรื่องประหยัด",
+        "ช่วงเศรษฐกิจไม่ดี (economic) คนหาวิธีทำกับข้าวที่ประหยัดกว่า (economical)",
+        "ช่องแรกถูก แต่วิธีทำกับข้าวที่เปลืองน้อยคือ economical",
+        "ช่องหลังถูก แต่ช่วงที่คนทั้งเมืองตกงานคือ economic"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p32",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Look at these three sentences.\n\n(1) The doctor advised me to walk every day.\n(2) Please remember me to lock the back door.\n(3) I have lent my ladder to Uncle Dam.\n\nWhich of them are correct?",
+      "choices": [
+        "(1) and (2) only",
+        "(1) and (3) only",
+        "(2) and (3) only",
+        "(1), (2) and (3)"
+      ],
+      "answer": 1,
+      "steps": [
+        "(1) หมอเป็นคนทำ ตามด้วยการกระทำ advised (แนะนำ) ถูก",
+        "(2) ขอให้คุณช่วยไม่ให้ฉันลืม ต้องใช้ remind me",
+        "(3) บันไดของฉัน ฉันให้ลุงดำยืม คือ lent ถูก"
+      ],
+      "trap": "แปล (2) ว่าจำให้ฉันด้วย จึงคิดว่าใช้ได้",
+      "why": [
+        "(2) ผิด ขอให้คนอื่นช่วยเตือนคือ remind me และ (3) ที่ตัดออกไปนั้นถูก",
+        "advised คือแนะนำ lent คือให้ยืม ใช้ถูก ส่วน (2) ต้องเป็น remind me",
+        "(2) ผิด ขอให้คนอื่นช่วยเตือนคือ remind me และ (1) ที่ตัดออกไปนั้นถูก",
+        "(2) ใช้ remember กับการเตือนคนอื่นไม่ได้ ต้องเป็น remind"
+      ],
+      "unit": "vocab-confusable",
+      "form": "statements"
+    },
+    {
+      "id": "vocab-confusable-p33",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Which sentence is NOT correct?",
+      "choices": [
+        "The students raised the flag at eight o'clock.",
+        "The sun rose a little before six today.",
+        "Taxi fares have risen two times this year.",
+        "The police officer rose his hand to stop the cars."
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูว่ามีของตามหลังไหม flag และ hand เป็นของ ต้องใช้ raise",
+        "the flag ใช้ raised ถูก แต่ his hand กลับใช้ rose",
+        "อีกสองประโยคขึ้นเอง rose กับ risen จึงถูก"
+      ],
+      "trap": "เห็น rose เป็นรูปอดีตที่ถูก จึงไม่ดูว่ามีของตามหลัง",
+      "why": [
+        "มี the flag ตามหลัง ใช้ raised ถูกแล้ว",
+        "ดวงอาทิตย์ขึ้นเอง ใช้ rose ถูกแล้ว",
+        "ค่าแท็กซี่ขึ้นเอง หลัง have ใช้ risen ถูกแล้ว",
+        "มี his hand ตามหลัง ต้องใช้ raised โจทย์ถามหาประโยคที่ผิด"
+      ],
+      "unit": "vocab-confusable",
+      "form": "not"
+    },
+    {
+      "id": "vocab-confusable-p34",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Put these events in the order that makes sense.\n\n(1) Ken reminded Fai about his book.\n(2) Fai borrowed a book from Ken.\n(3) Fai remembered, said sorry and gave the book back.",
+      "choices": [
+        "(2), (1), (3)",
+        "(1), (2), (3)",
+        "(2), (3), (1)",
+        "(3), (1), (2)"
+      ],
+      "answer": 0,
+      "steps": [
+        "borrow คือยืมมา ต้องเกิดก่อน",
+        "remind คือเคนเตือน แล้ว remember คือฝ้ายนึกออก",
+        "นึกออกแล้วจึงคืนหนังสือ อยู่สุดท้าย"
+      ],
+      "trap": "สลับ reminded กับ remembered ว่าใครช่วยใคร",
+      "why": [
+        "ยืมไปก่อน เคนเตือน ฝ้ายจึงนึกออกแล้วคืน",
+        "ยังไม่ได้ยืมหนังสือไป เคนจะเตือนเรื่องหนังสือไม่ได้",
+        "คืนหนังสือไปแล้ว ก็ไม่ต้องเตือนอีก",
+        "gave the book back คือคืน ต้องยืมไปก่อนจึงคืนได้"
+      ],
+      "unit": "vocab-confusable",
+      "form": "order"
+    },
+    {
+      "id": "vocab-confusable-p35",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Oat says, \"I cannot sleep at night.\" Four friends answer. Who gives him advice?",
+      "choices": [
+        "Jin: \"I cannot sleep at night either.\"",
+        "Pam: \"Do not drink coffee after lunch.\"",
+        "Max: \"What time did you go to bed?\"",
+        "Tan: \"You look very tired today.\""
+      ],
+      "answer": 1,
+      "steps": [
+        "advice คือคำแนะนำ บอกว่าควรทำหรือไม่ควรทำอะไร",
+        "คำตอบที่บอกให้งดกาแฟหลังอาหารกลางวันจึงเป็นคำแนะนำ"
+      ],
+      "trap": "คิดว่าทุกคำตอบจากเพื่อนคือคำแนะนำ",
+      "why": [
+        "จินแค่เล่าว่าเป็นเหมือนกัน ยังไม่ได้แนะนำอะไร",
+        "บอกว่าควรทำอะไร คือให้คำแนะนำ (advice)",
+        "แม็กซ์ถามคำถาม ยังไม่ได้บอกว่าควรทำอะไร",
+        "ตาลพูดถึงหน้าตาของโอ๊ต ไม่ได้บอกวิธีแก้"
+      ],
+      "unit": "vocab-confusable",
+      "form": "case"
+    },
+    {
+      "id": "vocab-confusable-p36",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Which two words are both names of things, not actions?",
+      "choices": [
+        "advise and affect",
+        "advice and affect",
+        "advise and effect",
+        "advice and effect"
+      ],
+      "answer": 3,
+      "steps": [
+        "advice ลงท้ายเหมือน ice (น้ำแข็ง) เป็นชื่อเรียก ส่วน advise เป็นการกระทำ",
+        "affect เป็นการกระทำที่มาก่อน effect เป็นผลที่ตามมา เป็นชื่อเรียก",
+        "คู่ที่เป็นชื่อเรียกทั้งคู่คือ advice กับ effect"
+      ],
+      "trap": "จำได้หนึ่งคู่ แล้วเดาอีกคู่",
+      "why": [
+        "สองคำนี้เป็นการกระทำทั้งคู่ คือแนะนำ และส่งผลต่อ",
+        "advice เป็นชื่อเรียก แต่ affect เป็นการกระทำ",
+        "effect เป็นชื่อเรียก แต่ advise เป็นการกระทำ",
+        "advice คือคำแนะนำ effect คือผล เป็นชื่อเรียกทั้งคู่"
+      ],
+      "unit": "vocab-confusable",
+      "form": "match"
+    },
+    {
+      "id": "vocab-confusable-p37",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "The school ______ every form ______ the two that came after the last day.",
+      "choices": [
+        "excepted / accept",
+        "accepted / accept",
+        "accepted / except",
+        "excepted / except"
+      ],
+      "answer": 2,
+      "steps": [
+        "ช่องแรกหลัง The school คือการกระทำ รับแบบฟอร์ม คือ accepted",
+        "สองใบมาหลังวันสุดท้าย จึงไม่รับ เดาว่า ยกเว้น คือ except"
+      ],
+      "trap": "สองคำเสียงใกล้กัน จึงสลับช่อง",
+      "why": [
+        "สลับกัน หลัง The school ต้องเป็นการรับ และหน้า the two ต้องเป็นยกเว้น",
+        "ช่องแรกถูก แต่ช่องหลังไม่ใช่การกระทำ ต้องแปลว่ายกเว้น",
+        "รับทุกใบ ยกเว้นสองใบที่มาช้า",
+        "ช่องหลังถูก แต่โรงเรียนทำอะไรกับแบบฟอร์ม คำตอบคือรับ accepted"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p38",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Two bottles of water are on the table in a hotel room. The card next to them says: \"Complimentary.\" What should the guest know?",
+      "choices": [
+        "The guest must pay for the water on the last day.",
+        "The guest does not have to pay for the water.",
+        "The guest should drink the water with a meal.",
+        "The guest must not open the two bottles."
+      ],
+      "answer": 1,
+      "steps": [
+        "ดูตัวที่อยู่หลัง compl บนป้ายเป็น i เหมือนใน gift (ของขวัญ)",
+        "complimentary แปลว่าฟรี แถมให้ แขกจึงไม่ต้องจ่ายค่าน้ำ"
+      ],
+      "trap": "คิดว่าของในห้องโรงแรมต้องจ่ายเงินทุกอย่าง จึงไม่ได้อ่านป้าย",
+      "why": [
+        "ตรงข้ามกัน complimentary แปลว่าฟรี ไม่มีการเก็บเงินทีหลัง",
+        "complimentary แปลว่าฟรี แถมให้ น้ำสองขวดนี้จึงดื่มได้โดยไม่ต้องจ่าย",
+        "น่าจะนึกถึง complementary (ตัว e) ที่แปลว่าเสริมกัน แต่บนป้ายเป็นตัว i",
+        "ถ้าห้ามเปิดต้องเขียนว่า Do not open. ส่วนป้ายนี้บอกว่าโรงแรมให้ฟรี"
+      ],
+      "unit": "vocab-confusable",
+      "form": "case"
+    },
+    {
+      "id": "vocab-confusable-p39",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Wit and Da want to open a small restaurant. In which case are their skills complementary?",
+      "choices": [
+        "Wit cooks well, and Da cooks the same dishes well.",
+        "Wit cooks well, and Da says that his food is great.",
+        "Wit cooks well, and Da eats at his house for free.",
+        "Wit cooks well, and Da is very good with money."
+      ],
+      "answer": 3,
+      "steps": [
+        "complementary ตัว e เหมือนใน complete (ครบ) แปลว่าเสริมกัน",
+        "ต้องหาสองคนที่เก่งคนละอย่าง และรวมกันแล้วครบสำหรับเปิดร้าน",
+        "วิทย์ทำอาหาร ดาเก่งเรื่องเงิน จึงเสริมกัน"
+      ],
+      "trap": "คิดว่าเสริมกันคือเก่งเหมือนกัน",
+      "why": [
+        "เก่งเรื่องเดียวกัน ยังขาดคนทำเรื่องอื่นของร้าน complementary ต้องเก่งคนละอย่างแล้วเติมกัน",
+        "ดาชมอาหารของวิทย์ คือ complimentary ตัว i ที่แปลว่าที่ชม",
+        "กินฟรีเข้ากับ complimentary ตัว i และไม่ได้บอกว่าดาเก่งเรื่องอะไร",
+        "คนหนึ่งทำอาหาร อีกคนดูแลเงิน คนละอย่างแต่รวมกันแล้วร้านไปได้ คือเสริมกัน"
+      ],
+      "unit": "vocab-confusable",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-confusable-p40",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "A guest wrote this about a small hotel. Which part has a mistake?\n\n\"Our room was quiet. They accepted our old card. The breakfast was complementary, so we paid nothing for it. The man at the desk gave us good advice about the trains.\"",
+      "choices": [
+        "was quiet",
+        "accepted our old card",
+        "was complementary",
+        "gave us good advice"
+      ],
+      "answer": 2,
+      "steps": [
+        "แปลทีละคำ เงียบ รับ คำแนะนำ อ่านรู้เรื่องทั้งหมด",
+        "we paid nothing for it บอกว่าอาหารเช้าฟรี",
+        "ฟรีคือ complimentary ตัว i เหมือนใน gift (ของขวัญ) แต่แขกเขียนตัว e"
+      ],
+      "trap": "สองคำนี้อ่านออกเสียงเหมือนกัน จึงมองข้ามตัวสะกด",
+      "why": [
+        "quiet แปลว่าเงียบ ห้องเงียบ ใช้ถูกแล้ว",
+        "accepted แปลว่ารับ เขารับบัตรเก่าของเรา ใช้ถูกแล้ว",
+        "paid nothing คือไม่ได้จ่ายเงิน อาหารเช้าฟรีต้องเขียน complimentary ตัว i ส่วนตัว e แปลว่าเสริมกัน",
+        "หลัง good เป็นชื่อเรียก advice แปลว่าคำแนะนำ ใช้ถูกแล้ว"
+      ],
+      "unit": "vocab-confusable",
+      "form": "error"
+    },
+    {
+      "id": "vocab-confusable-p41",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "The guests were very ______ about the grilled fish. The cook said that the fish and the lime sauce were ______, because each one made the other taste better.",
+      "choices": [
+        "complimentary / complementary",
+        "complementary / complimentary",
+        "complimentary / complimentary",
+        "complementary / complementary"
+      ],
+      "answer": 0,
+      "steps": [
+        "ช่องแรก คนกินพูดถึงปลา (were ... about the fish) คือพูดชม ใช้ complimentary ตัว i",
+        "ช่องหลังมีของสองอย่าง each one made the other taste better (ต่างทำให้อีกอย่างอร่อยขึ้น) คือเสริมกัน ใช้ complementary ตัว e"
+      ],
+      "trap": "จำได้แค่ว่าตัว i แปลว่าฟรี ลืมว่าแปลว่าที่ชมได้ด้วย",
+      "why": [
+        "แขกชมอาหาร ใช้ตัว i ปลากับน้ำจิ้มทำให้กันอร่อยขึ้น คือเสริมกัน ใช้ตัว e",
+        "สลับกัน แขกพูดชมใช้ตัว i ส่วนของสองอย่างที่เสริมกันใช้ตัว e",
+        "ช่องแรกถูก แต่ช่องหลังมี each one made the other taste better คือเสริมกัน ต้องใช้ตัว e",
+        "ช่องหลังถูก แต่ช่องแรกคนพูดถึงอาหารในทางที่ดี คือที่ชม ต้องใช้ตัว i"
+      ],
+      "unit": "vocab-confusable",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-confusable-p42",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.confusable",
+      "stem": "Look at these three sentences.\n\n(1) My boss was complimentary about my work.\n(2) Parking is complementary, so you can keep your money.\n(3) Her job and mine are complementary: she buys, and I sell.\n\nWhich of them are correct?",
+      "choices": [
+        "(1) and (2) only",
+        "(1) and (3) only",
+        "(2) and (3) only",
+        "(1), (2) and (3)"
+      ],
+      "answer": 1,
+      "steps": [
+        "(1) complimentary about my work แปลว่าชมงานของฉัน ถูก",
+        "(2) keep your money คือไม่ต้องจ่าย ที่จอดรถฟรีต้องเป็น complimentary จึงผิด",
+        "(3) complementary แปลว่าเสริมกัน งานซื้อกับงานขายเสริมกัน ถูก"
+      ],
+      "trap": "อ่านออกเสียงแล้วเหมือนกัน จึงไม่ได้ดูว่าเป็น i หรือ e",
+      "why": [
+        "(2) ผิด ที่จอดรถฟรีต้องเป็น complimentary ตัว i และ (3) ที่ตัดออกไปนั้นถูก",
+        "(1) หัวหน้าชมงาน ใช้ตัว i ถูก (3) คนหนึ่งซื้อ อีกคนขาย เสริมกัน ใช้ตัว e ถูก",
+        "(2) ผิด ที่จอดรถฟรีต้องเป็น complimentary ตัว i และ (1) ที่ตัดออกไปนั้นถูก",
+        "(2) keep your money แปลว่าไม่ต้องจ่าย คือฟรี ต้องใช้ตัว i ไม่ใช่ตัว e"
+      ],
+      "unit": "vocab-confusable",
+      "form": "statements"
+    }
+  ]
+}

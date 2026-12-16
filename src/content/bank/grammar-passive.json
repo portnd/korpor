@@ -1,0 +1,1125 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "grammar-passive-p01",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.passive",
+      "stem": "The classroom floor _____ every evening.",
+      "choices": [
+        "cleans",
+        "is clean by",
+        "is cleaning",
+        "is cleaned"
+      ],
+      "answer": 3,
+      "steps": [
+        "ประธานคือ floor (พื้น) เป็นฝ่ายโดนทำ",
+        "every evening (ทุกเย็น) ใช้ is + V3",
+        "แปลว่า พื้นห้องเรียนทำความสะอาดทุกเย็น"
+      ],
+      "trap": "ไทยพูดว่า พื้นทำความสะอาดทุกเย็น จึงเลือก cleans",
+      "why": [
+        "แปลว่าพื้นเป็นฝ่ายทำความสะอาด",
+        "clean เฉย ๆ ไม่ใช่ V3 และหลัง by ไม่มีคนทำ",
+        "แปลว่าพื้นกำลังทำความสะอาดอะไรอยู่",
+        "พื้นทำความสะอาดตัวเองไม่ได้ และเป็นเรื่องประจำ ใช้ is + V3"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p02",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.passive",
+      "stem": "Two students _____ the classroom floor every evening.",
+      "choices": [
+        "are cleaned",
+        "have been cleaned",
+        "clean",
+        "cleans"
+      ],
+      "answer": 2,
+      "steps": [
+        "ประธานคือ Two students ทำเองได้",
+        "หลังช่องว่างมีกรรม the classroom floor",
+        "แปลว่า นักเรียนสองคนทำความสะอาดพื้นห้องเรียนทุกเย็น"
+      ],
+      "trap": "เห็นเรื่องพื้นห้อง แล้วจำว่าต้องใช้ cleaned",
+      "why": [
+        "แปลว่านักเรียนโดนทำความสะอาด",
+        "แปลว่านักเรียนโดนทำความสะอาดเสร็จแล้ว",
+        "นักเรียนเป็นคนทำเอง มีกรรมคือ the classroom floor",
+        "นักเรียนสองคน กริยาไม่มี s"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p03",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "This song _____ by my father when he was a student.",
+      "choices": [
+        "is written",
+        "has been written",
+        "wrote",
+        "was written"
+      ],
+      "answer": 3,
+      "steps": [
+        "by my father บอกคนแต่ง ใช้ passive",
+        "when he was a student (ตอนเขาเป็นนักเรียน) เป็นอดีต",
+        "แปลว่า พ่อฉันแต่งเพลงนี้ตอนเป็นนักเรียน"
+      ],
+      "trap": "เห็นว่าเป็นอดีต แล้วเลือก wrote",
+      "why": [
+        "เป็น passive ถูกแล้ว แต่ when he was a student เป็นอดีต",
+        "บอกเวลาในอดีตไว้ชัด ใช้ has ไม่ได้",
+        "แปลว่าเพลงเป็นฝ่ายแต่ง ขัดกับ by my father",
+        "by my father พ่อเป็นคนแต่งเพลงนี้ และเป็นเรื่องในอดีต ใช้ was + V3"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p04",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "Lunch _____ in the main hall at noon tomorrow.",
+      "choices": [
+        "will be served",
+        "will served",
+        "was served",
+        "will serve"
+      ],
+      "answer": 0,
+      "steps": [
+        "serve แปลว่า เสิร์ฟ อาหารเสิร์ฟเองไม่ได้",
+        "tomorrow ใช้ will be + V3",
+        "แปลว่า พรุ่งนี้จะเสิร์ฟอาหารเที่ยงในห้องโถงใหญ่ตอนเที่ยง"
+      ],
+      "trap": "หลัง will ใช้ V1 จึงเลือก will serve",
+      "why": [
+        "อาหารเที่ยงมีคนเสิร์ฟ และ tomorrow เป็นอนาคต",
+        "หลัง will ต้องมี be ก่อน V3",
+        "เป็น passive ถูกแล้ว แต่ was เป็นอดีต",
+        "แปลว่าอาหารเที่ยงเป็นฝ่ายเสิร์ฟ"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p05",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "You may sit on that bench again. It has _____, and it is dry now.",
+      "choices": [
+        "being painted",
+        "painted",
+        "be painted",
+        "been painted"
+      ],
+      "answer": 3,
+      "steps": [
+        "it is dry now (ตอนนี้แห้งแล้ว) แปลว่าทาเสร็จแล้ว",
+        "ม้านั่งโดนทาสี หลัง has จึงเป็น been painted",
+        "แปลว่า นั่งม้านั่งตัวนั้นได้แล้ว ทาสีเสร็จและแห้งแล้ว"
+      ],
+      "trap": "สลับ been (เสร็จแล้ว) กับ being (กำลัง)",
+      "why": [
+        "being ใช้หลัง is แปลว่ากำลังทา แต่ตอนนี้แห้งแล้ว",
+        "has painted แปลว่าม้านั่งเป็นคนทาสี",
+        "be ใช้หลัง will, must ไม่ใช่หลัง has",
+        "ทาเสร็จแล้วและแห้งแล้ว หลัง has ใช้ been + V3"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p06",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "Please don't sit on that bench. It _____ at the moment.",
+      "choices": [
+        "is being painted",
+        "was being painted",
+        "has been painted",
+        "is painting"
+      ],
+      "answer": 0,
+      "steps": [
+        "ม้านั่งโดนทาสี ต้องเป็น passive",
+        "at the moment ใช้ is being + V3",
+        "แปลว่า อย่านั่งม้านั่งตัวนั้น กำลังทาสีอยู่"
+      ],
+      "trap": "ไทยพูดว่า ม้านั่งกำลังทาสี จึงเลือก is painting",
+      "why": [
+        "at the moment กำลังโดนทาอยู่ ใช้ is being + V3",
+        "was เป็นอดีต แต่ at the moment คือตอนนี้",
+        "แปลว่าทาเสร็จแล้ว ใช้กับ at the moment (ตอนนี้) ไม่ได้",
+        "แปลว่าม้านั่งกำลังทาสี"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p07",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "What _____ to your arm? Did you fall?",
+      "choices": [
+        "has been happened",
+        "is happened",
+        "happened",
+        "was happened"
+      ],
+      "answer": 2,
+      "steps": [
+        "happen แปลว่า เกิดขึ้น ไม่มีใครทำใส่ใคร",
+        "ตัดทุกตัวที่มี be นำหน้า",
+        "แปลว่า แขนคุณไปโดนอะไรมา หกล้มหรือเปล่า"
+      ],
+      "trap": "ไทยพูดว่า โดนอะไรมา จึงใช้ passive",
+      "why": [
+        "has happened ใช้ได้ แต่ใส่ been แล้วกลายเป็น passive ซึ่ง happen ไม่มี",
+        "happen ใส่ is ไม่ได้เหมือนกัน",
+        "happen ไม่มี passive และ What เป็นประธาน จึงใช้ V2 ได้เลย",
+        "happen ใส่ was ไม่ได้ เพราะไม่มีกรรม"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p08",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "A lot of old trees _____ during the storm last night.",
+      "choices": [
+        "were fallen",
+        "fell",
+        "have fallen",
+        "were falled"
+      ],
+      "answer": 1,
+      "steps": [
+        "fall ไม่มีกรรม ตัดตัวที่มี were",
+        "last night เป็นอดีต ใช้ V2 คือ fell",
+        "แปลว่า เมื่อคืนพายุเข้า ต้นไม้เก่าล้มไปหลายต้น"
+      ],
+      "trap": "คิดว่าพายุทำให้ต้นไม้ล้ม จึงใช้ were fallen",
+      "why": [
+        "fall ไม่มี passive ใส่ were ไม่ได้",
+        "fall (ล้ม) ไม่มีกรรม ใช้ V2 ธรรมดา",
+        "รูปถูก แต่ last night (เมื่อคืน) บอกเวลาในอดีต ต้องใช้ V2",
+        "falled ไม่มีอยู่จริง และ fall ก็ไม่มี passive"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p09",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "This clay bowl _____ to be more than five hundred years old.",
+      "choices": [
+        "believes",
+        "is believe",
+        "is believed",
+        "is believing"
+      ],
+      "answer": 2,
+      "steps": [
+        "believe แปลว่า เชื่อ ประธานคือชามดินเผา",
+        "คนอื่นเป็นฝ่ายเชื่อ ใช้ is + V3 + to",
+        "แปลว่า เชื่อกันว่าชามดินเผาใบนี้อายุกว่าห้าร้อยปี"
+      ],
+      "trap": "จำรูป is ได้ แต่ลืมว่าต้องเป็น V3",
+      "why": [
+        "แปลว่าชามเป็นฝ่ายเชื่อ",
+        "มี is แล้ว แต่ต้องตามด้วย V3 คือ believed",
+        "ชามเชื่ออะไรเองไม่ได้ คนเชื่อกันว่า ใช้ is believed to",
+        "แปลว่าชามกำลังเชื่ออยู่"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p10",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "At this temple, visitors _____ to take off their shoes before they go in.",
+      "choices": [
+        "are tell",
+        "are told",
+        "are telling",
+        "tell"
+      ],
+      "answer": 1,
+      "steps": [
+        "ช่องว่างตามด้วย to take off ไม่มีคนฟังคั่น จึงไม่ใช่ประธานบอกเอง",
+        "ผู้มาเยือนเป็นฝ่ายรับ ใช้ are + told + to",
+        "แปลว่า ที่วัดนี้จะบอกให้ผู้มาเยือนถอดรองเท้าก่อนเข้าไป"
+      ],
+      "trap": "ประธานเป็นคน จึงคิดว่าต้องทำเอง",
+      "why": [
+        "มี are แล้ว แต่ต้องตามด้วย V3 คือ told",
+        "มีคนบอกผู้มาเยือน ใช้ are told to",
+        "แปลว่าผู้มาเยือนกำลังบอก และไม่มีคนฟังตามหลัง",
+        "แปลว่าผู้มาเยือนเป็นคนบอก และ tell ต้องมีคนฟังตามหลัง"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p11",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.passive",
+      "stem": "My phone _____ on a bus yesterday, but luckily it _____ back to me an hour ago.",
+      "choices": [
+        "was left / was given",
+        "was left / gave",
+        "has been left / was giving",
+        "left / was given"
+      ],
+      "answer": 0,
+      "steps": [
+        "ถามทีละช่องว่า โทรศัพท์ทำเองไหม ไม่ทั้งคู่ give back แปลว่า คืน",
+        "yesterday กับ an hour ago เป็นอดีต ใช้ was + V3",
+        "แปลว่า เมื่อวานฉันลืมโทรศัพท์ไว้บนรถเมล์ แต่โชคดีมีคนเอามาคืนเมื่อชั่วโมงก่อน"
+      ],
+      "trap": "เปลี่ยนเป็น passive แค่ช่องเดียว",
+      "why": [
+        "โทรศัพท์ลืมตัวเองไม่ได้ และมีคนเอามาคืน เป็นฝ่ายโดนทำทั้งสองช่อง",
+        "ช่องแรกถูก แต่ gave แปลว่าโทรศัพท์เป็นฝ่ายให้ ต้องเป็น was given",
+        "yesterday ใช้กับ has ไม่ได้ และ was giving แปลว่าโทรศัพท์กำลังให้อะไรสักอย่าง",
+        "ช่องสองถูก แต่ left ไม่มี was แปลว่าโทรศัพท์เดินออกไปเอง"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p12",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.passive",
+      "stem": "When I got home, I saw that the kitchen _____, and dinner was on the table.",
+      "choices": [
+        "was cleaning",
+        "had been cleaned",
+        "had cleaned",
+        "has been cleaned"
+      ],
+      "answer": 1,
+      "steps": [
+        "ครัวเป็นฝ่ายโดนทำ ต้องมี be + V3",
+        "ทำเสร็จก่อนฉันถึงบ้าน ใช้ had been + V3",
+        "แปลว่า พอถึงบ้าน ฉันเห็นว่าครัวสะอาดแล้ว และมีอาหารเย็นวางบนโต๊ะ"
+      ],
+      "trap": "จำเรื่องเกิดก่อนได้ แต่ลืมว่าครัวทำเองไม่ได้",
+      "why": [
+        "แปลว่าครัวกำลังทำความสะอาดอะไรอยู่",
+        "มีคนทำความสะอาดครัวก่อนฉันถึงบ้าน ใช้ had been + V3",
+        "แปลว่าครัวเป็นฝ่ายทำความสะอาด",
+        "เป็น passive ถูกแล้ว แต่ got กับ saw เป็นอดีต ต้องใช้ had"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p13",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "How often _____ these machines _____?",
+      "choices": [
+        "have / checked",
+        "do / check",
+        "are / checked",
+        "do / checked"
+      ],
+      "answer": 2,
+      "steps": [
+        "machines (เครื่องจักร) เป็นฝ่ายโดนตรวจ",
+        "How often (บ่อยแค่ไหน) ถามเรื่องประจำ ใช้ are + V3",
+        "แปลว่า เครื่องจักรพวกนี้ตรวจบ่อยแค่ไหน"
+      ],
+      "trap": "คำถามเรื่องประจำ จึงใช้ do ทันที",
+      "why": [
+        "have checked แปลว่าเครื่องจักรตรวจอะไรไปแล้ว ต้องมี been",
+        "แปลว่าเครื่องจักรเป็นฝ่ายตรวจ",
+        "เครื่องจักรมีคนมาตรวจ ใช้ are + ประธาน + V3",
+        "หลัง do ต้องเป็น V1 และเครื่องจักรก็ตรวจเองไม่ได้"
+      ],
+      "unit": "grammar-passive",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-passive-p14",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "Which sentence means \"Someone sent the letter\"?",
+      "choices": [
+        "The letter sent.",
+        "The letter was sent.",
+        "The letter was sending.",
+        "The letter has sent."
+      ],
+      "answer": 1,
+      "steps": [
+        "Someone sent the letter. แปลว่า มีคนส่งจดหมาย",
+        "เอา the letter มาเป็นประธาน ต้องใช้ be + V3",
+        "sent เป็นอดีต จึงใช้ was sent (จดหมายส่งไปแล้ว)"
+      ],
+      "trap": "ไทยพูดว่า จดหมายส่งแล้ว จึงไม่ใส่ was",
+      "why": [
+        "ไม่มี was จึงแปลว่าจดหมายเป็นฝ่ายส่ง",
+        "จดหมายเป็นฝ่ายโดนส่ง ใช้ was + V3 ไม่ต้องบอกว่าใครส่ง",
+        "แปลว่าจดหมายกำลังส่งอะไรอยู่",
+        "ไม่มี been จึงแปลว่าจดหมายเป็นฝ่ายส่งไปแล้ว"
+      ],
+      "unit": "grammar-passive",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-passive-p15",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "\"The hotel requires guests to pay in cash.\"\n\nWhich sentence has the same meaning?",
+      "choices": [
+        "Guests are required to pay in cash.",
+        "Guests require to pay in cash.",
+        "Guests are required the hotel in cash.",
+        "The hotel is required to pay in cash."
+      ],
+      "answer": 0,
+      "steps": [
+        "โรงแรมเป็นคนกำหนด แขกเป็นคนจ่าย",
+        "เอา Guests มาเป็นประธาน ใช้ are required to pay",
+        "แปลว่า แขกต้องจ่ายเป็นเงินสด"
+      ],
+      "trap": "เห็น is required แล้วเลือก ไม่ดูว่าใครเป็นคนจ่าย",
+      "why": [
+        "แขกเป็นฝ่ายรับกฎ ใช้ are required to ความหมายเหมือนเดิม",
+        "ไม่มี are จึงแปลว่าแขกเป็นคนตั้งกฎ",
+        "ขาด to pay จึงไม่รู้ว่าแขกต้องทำอะไร",
+        "แปลว่าโรงแรมต้องจ่ายเงินสด สลับคนจ่าย"
+      ],
+      "unit": "grammar-passive",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-passive-p16",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "\"They are building a new school here.\"\n\nWhich sentence says the same thing?",
+      "choices": [
+        "A new school is building here.",
+        "A new school is being built here.",
+        "A new school was built here.",
+        "A new school has been built here."
+      ],
+      "answer": 1,
+      "steps": [
+        "ประโยคเดิมแปลว่า พวกเขากำลังสร้างโรงเรียนใหม่ที่นี่",
+        "โรงเรียนสร้างตัวเองไม่ได้ และตอนนี้ยังสร้างอยู่",
+        "ใช้ is being built"
+      ],
+      "trap": "แปลงเป็น passive ถูก แต่ลืมรักษาเวลาเดิม",
+      "why": [
+        "แปลว่าโรงเรียนกำลังสร้างอะไรสักอย่าง",
+        "are building กำลังสร้าง เปลี่ยนเป็น is being + V3",
+        "was เป็นอดีต สร้างเสร็จไปแล้ว",
+        "แปลว่าสร้างเสร็จแล้ว แต่ประโยคเดิมยังสร้างอยู่"
+      ],
+      "unit": "grammar-passive",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-passive-p17",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "Which of these verbs does NOT have a passive form?",
+      "choices": [
+        "break",
+        "disappear",
+        "give",
+        "keep"
+      ],
+      "answer": 1,
+      "steps": [
+        "โจทย์ถามหาคำที่ทำเป็น passive ไม่ได้",
+        "ลองใส่ของข้างหลัง break a cup, give a prize, keep money พูดได้",
+        "disappear something พูดไม่ได้"
+      ],
+      "trap": "จำได้แค่ happen กับ arrive แล้วไม่ได้ลองใส่ของข้างหลังคำอื่น",
+      "why": [
+        "The cup was broken by a child. (เด็กทำถ้วยแตก) ใช้ได้",
+        "disappear (หายไป) ไม่มีกรรม ไม่มีใครหายไปใส่ใคร",
+        "She was given a prize. (เธอได้รางวัล) ใช้ได้",
+        "The money is kept in a box. (เงินเก็บไว้ในกล่อง) ใช้ได้"
+      ],
+      "unit": "grammar-passive",
+      "form": "not"
+    },
+    {
+      "id": "grammar-passive-p18",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "\"The old wall _____ last year.\"\n\nWhich words do NOT fit the blank?",
+      "choices": [
+        "was painted white",
+        "fell down",
+        "was repaired",
+        "was fallen down"
+      ],
+      "answer": 3,
+      "steps": [
+        "โจทย์ถามหาคำที่ใส่ไม่ได้",
+        "paint กับ repair มีคนทำใส่กำแพงได้ จึงมี passive",
+        "fall (ล้ม) ไม่มีกรรม ใช้ was fallen ไม่ได้"
+      ],
+      "trap": "เห็น was + V3 เหมือนกัน แล้วคิดว่าตัวที่ไม่มี was คือตัวที่ผิด",
+      "why": [
+        "มีคนมาทาสี ใช้ was + V3 ถูกแล้ว",
+        "แปลว่า กำแพงล้มลง fall ใช้ V2 ธรรมดา ถูกแล้ว",
+        "มีคนมาซ่อม ใช้ was + V3 ถูกแล้ว",
+        "fall ไม่มี passive ต้องเป็น fell down"
+      ],
+      "unit": "grammar-passive",
+      "form": "not"
+    },
+    {
+      "id": "grammar-passive-p19",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "Which of these sentences are correct?\n\n(1) The market closes at six.\n(2) The market is closes at six.\n(3) The market was closed by the owner last year.",
+      "choices": [
+        "(1) and (3)",
+        "(2) and (3)",
+        "(1), (2) and (3)",
+        "(1) only"
+      ],
+      "answer": 0,
+      "steps": [
+        "close ใช้แบบไม่มีกรรมได้ (1) ตลาดปิดหกโมง",
+        "ถ้ามีคนทำ ใช้ was + V3 + by (3) ปีที่แล้วเจ้าของปิดตลาด",
+        "(2) is ตามด้วยกริยาเติม s ไม่ได้"
+      ],
+      "trap": "คิดว่า close ต้องเป็นแบบใดแบบหนึ่งเท่านั้น",
+      "why": [
+        "closes ไม่พูดถึงคนทำ ส่วน was closed by มีคนทำ ถูกทั้งคู่",
+        "(3) ถูก แต่ is closes มีกริยาหลักสองตัวติดกัน",
+        "(2) ผิด เพราะ is ตามด้วย closes ไม่ได้",
+        "(1) ถูก แต่ (3) มี by the owner (โดยเจ้าของ) ใช้ passive ถูกแล้ว"
+      ],
+      "unit": "grammar-passive",
+      "form": "statements"
+    },
+    {
+      "id": "grammar-passive-p20",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.passive",
+      "stem": "\"The boys _____ to go home early today.\"\n\nWhich words fit the blank?\n\n(1) were told\n(2) were tell\n(3) are allowed\n(4) are allow",
+      "choices": [
+        "(1) and (3)",
+        "(1), (3) and (4)",
+        "(2) and (4)",
+        "(1) and (2)"
+      ],
+      "answer": 0,
+      "steps": [
+        "ทุกข้อมี be แล้ว ให้ดูว่าคำหลังเป็น V3 ไหม",
+        "told กับ allowed เป็น V3 ส่วน tell กับ allow เป็น V1",
+        "แปลว่า เขาบอกให้ หรือ อนุญาตให้ เด็กผู้ชายกลับบ้านเร็ววันนี้"
+      ],
+      "trap": "เห็น were กับ are แล้วคิดว่าครบ",
+      "why": [
+        "were told (มีคนบอก) กับ are allowed (ได้รับอนุญาต) มี be + V3 ครบ",
+        "(1) กับ (3) ถูก แต่ allow ไม่ใช่ V3 ต้องเป็น allowed",
+        "ทั้งคู่มี be แต่ตามด้วย V1 จึงผิด",
+        "(1) ถูก แต่ tell ไม่ใช่ V3 ต้องเป็น told"
+      ],
+      "unit": "grammar-passive",
+      "form": "statements"
+    },
+    {
+      "id": "grammar-passive-p21",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "\"The park was opened in 1995. It closes at eight every night. Dogs are not allowed inside. The grass is cut every week.\"\n\nHow many of these sentences are passive?",
+      "choices": [
+        "Four",
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 3,
+      "steps": [
+        "หา be + V3 ทีละประโยค",
+        "was opened (เปิด) are not allowed (ไม่อนุญาต) is cut (ตัดหญ้า) เป็น passive",
+        "It closes at eight. (ปิดสองทุ่ม) ไม่มี be จึงไม่ใช่"
+      ],
+      "trap": "จำไม่ได้ว่า V3 ของ cut คือ cut",
+      "why": [
+        "closes ไม่มี be เป็นกริยาธรรมดา",
+        "อาจเห็นแค่ was opened แต่ are not allowed กับ is cut ก็เป็น be + V3",
+        "อาจไม่ได้นับ is cut เพราะ cut หน้าตาเหมือน V1 แต่ V3 ของ cut ก็คือ cut",
+        "was opened, are not allowed และ is cut เป็น be + V3"
+      ],
+      "unit": "grammar-passive",
+      "form": "count"
+    },
+    {
+      "id": "grammar-passive-p22",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "is sent, is sending, was sent, has sent, will be sent\n\nHow many of these are passive?",
+      "choices": [
+        "Three",
+        "Two",
+        "Five",
+        "Four"
+      ],
+      "answer": 0,
+      "steps": [
+        "passive ต้องมี be ติดกับ V3",
+        "is sending เป็น V-ing แปลว่ากำลังส่งเอง ส่วน has sent แปลว่าส่งแล้ว ประธานทำเอง",
+        "เหลือ is sent, was sent, will be sent"
+      ],
+      "trap": "นับ has sent ด้วย เพราะเห็น V3",
+      "why": [
+        "is sent, was sent, will be sent มี be ติดกับ V3",
+        "ขาดไปหนึ่ง will be sent ก็เป็น passive เพราะมี be + V3",
+        "is sending เป็น be + V-ing และ has sent ไม่มี be ไม่ใช่ passive ทั้งคู่",
+        "เกินไปหนึ่ง has sent ไม่มี been จึงไม่ใช่ passive"
+      ],
+      "unit": "grammar-passive",
+      "form": "count"
+    },
+    {
+      "id": "grammar-passive-p23",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "Which pair of sentences has the same meaning and time?",
+      "choices": [
+        "She will pay the bill. / The bill will paid.",
+        "She paid the bill. / The bill is paid by her.",
+        "She pays the bill. / The bill was paid.",
+        "She has paid the bill. / The bill has been paid."
+      ],
+      "answer": 3,
+      "steps": [
+        "เปลี่ยนเป็น passive ต้องรักษาเวลาเดิม",
+        "has + V3 เปลี่ยนเป็น has been + V3",
+        "แปลว่า เธอจ่ายบิลแล้ว / บิลจ่ายแล้ว"
+      ],
+      "trap": "ดูแค่ว่ามี paid ไม่ได้เทียบเวลา",
+      "why": [
+        "หลัง will ต้องมี be คือ will be paid",
+        "paid เป็นอดีต ต้องเป็น was paid",
+        "pays เป็นเรื่องประจำ ต้องเป็น is paid",
+        "has paid เปลี่ยนเป็น has been paid เวลาเดียวกัน"
+      ],
+      "unit": "grammar-passive",
+      "form": "match"
+    },
+    {
+      "id": "grammar-passive-p24",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "Which beginning and ending make a correct sentence?",
+      "choices": [
+        "The children / were eaten the cake.",
+        "The cake / was eating by the children.",
+        "The cake / was eaten by the children.",
+        "The cake / ate by the children."
+      ],
+      "answer": 2,
+      "steps": [
+        "เด็กเป็นฝ่ายกิน เค้กโดนกิน",
+        "ถ้าเค้กเป็นประธาน ใช้ was eaten by",
+        "แปลว่า เด็ก ๆ กินเค้กไปแล้ว"
+      ],
+      "trap": "เห็น by ก็คิดว่าพอ ไม่ได้ดู be + V3",
+      "why": [
+        "แปลว่าเด็ก ๆ โดนกิน",
+        "was eating แปลว่าเค้กกำลังกิน",
+        "เค้กโดนเด็กกิน ใช้ was + V3 + by",
+        "ไม่มี was จึงแปลว่าเค้กเป็นฝ่ายกิน"
+      ],
+      "unit": "grammar-passive",
+      "form": "match"
+    },
+    {
+      "id": "grammar-passive-p25",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "\"The boats are repair here every summer.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"are\" to \"is.\"",
+        "Take out \"are.\"",
+        "Change \"repair\" to \"repaired.\"",
+        "Change \"repair\" to \"repairing.\""
+      ],
+      "answer": 2,
+      "steps": [
+        "are ตามด้วย repair ที่เป็น V1 ไม่ได้",
+        "เรือเป็นฝ่ายโดนซ่อม ใช้ V3",
+        "แปลว่า เรือซ่อมที่นี่ทุกหน้าร้อน"
+      ],
+      "trap": "แก้ด้วยการตัด are ทิ้ง เพราะไทยพูดว่า เรือซ่อมที่นี่",
+      "why": [
+        "The boats หลายลำ ใช้ are ถูกแล้ว",
+        "เหลือ The boats repair แปลว่าเรือเป็นฝ่ายซ่อม",
+        "เรือโดนซ่อม ต้องเป็น are + V3",
+        "แปลว่าเรือกำลังซ่อมอะไรอยู่ และ every summer เป็นเรื่องประจำ"
+      ],
+      "unit": "grammar-passive",
+      "form": "error"
+    },
+    {
+      "id": "grammar-passive-p26",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "\"Something strange was happened at our house last night.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"happened\" to \"happen.\"",
+        "Take out \"was.\"",
+        "Change \"was\" to \"is.\"",
+        "Change \"was\" to \"has been.\""
+      ],
+      "answer": 1,
+      "steps": [
+        "ที่ผิดคือ was happened",
+        "happen (เกิดขึ้น) ไม่มีกรรม จึงใช้ V2 ตัวเดียว",
+        "แปลว่า เมื่อคืนมีเรื่องแปลก ๆ เกิดขึ้นที่บ้านเรา"
+      ],
+      "trap": "พยายามเปลี่ยน was เป็นรูปอื่น แทนที่จะตัดทิ้ง",
+      "why": [
+        "was happen ผิดเหมือนกัน was ตามด้วย V1 ไม่ได้",
+        "happen ไม่มี passive เหลือ Something strange happened",
+        "is happened ก็ยังเป็น passive ซึ่ง happen ไม่มี",
+        "has been happened ก็ยังเป็น passive และ last night ใช้กับ has ไม่ได้"
+      ],
+      "unit": "grammar-passive",
+      "form": "error"
+    },
+    {
+      "id": "grammar-passive-p27",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.passive",
+      "stem": "A notice at a swimming pool says: \"The pool is cleaned every morning. Food is not allowed here. Children must be watched by an adult. Shoes must leave at the door.\"\n\nWhich sentence has a mistake?",
+      "choices": [
+        "Shoes must leave at the door.",
+        "Food is not allowed here.",
+        "Children must be watched by an adult.",
+        "The pool is cleaned every morning."
+      ],
+      "answer": 0,
+      "steps": [
+        "ถามทุกประโยคว่า ประธานทำเองหรือโดนทำ",
+        "leave ตรงนี้แปลว่า วางทิ้งไว้ รองเท้าโดนวางไว้",
+        "ต้องเป็น Shoes must be left at the door. (ต้องถอดรองเท้าไว้ที่ประตู)"
+      ],
+      "trap": "หลัง must ใช้ V1 จึงคิดว่า must leave ถูก",
+      "why": [
+        "รองเท้าวางตัวเองไม่ได้ ต้องเป็น must be left",
+        "แปลว่าไม่อนุญาตให้นำอาหารเข้ามา ใช้ is not + V3 ถูกแล้ว",
+        "ผู้ใหญ่เป็นคนดูแลเด็ก ใช้ must be + V3 ถูกแล้ว",
+        "มีคนมาทำความสะอาดสระ ใช้ is + V3 ถูกแล้ว"
+      ],
+      "unit": "grammar-passive",
+      "form": "error"
+    },
+    {
+      "id": "grammar-passive-p28",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "Which sentence has a mistake?",
+      "choices": [
+        "Parents are expected to come to the meeting.",
+        "The school expects parents to come.",
+        "Many parents came to the meeting.",
+        "Parents are expected come to the meeting."
+      ],
+      "answer": 3,
+      "steps": [
+        "รูปเต็มคือ be + expected + to + V1",
+        "ประโยคหนึ่งมี expected แล้วต่อด้วย come เลย ขาด to",
+        "ที่ถูกแปลว่า คาดหวังให้ผู้ปกครองมาประชุม"
+      ],
+      "trap": "ไทยไม่มีคำว่า to จึงไม่รู้สึกว่าขาด",
+      "why": [
+        "ครบทั้ง are, expected และ to + V1",
+        "โรงเรียนเป็นฝ่ายคาดหวัง มีกรรมคือ parents ถูกแล้ว",
+        "come ไม่มีกรรม ใช้ V2 ธรรมดา ถูกแล้ว",
+        "หลัง are expected ต้องมี to คือ are expected to come"
+      ],
+      "unit": "grammar-passive",
+      "form": "error"
+    },
+    {
+      "id": "grammar-passive-p29",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "\"My wallet was stolen at the market.\"\n\nWhy doesn't the sentence say who did it?",
+      "choices": [
+        "The wallet did it by itself.",
+        "The sentence must always have \"by.\"",
+        "The speaker does not know who did it.",
+        "The speaker stole the wallet himself."
+      ],
+      "answer": 2,
+      "steps": [
+        "แปลว่า กระเป๋าสตางค์ฉันโดนขโมยที่ตลาด",
+        "passive ใช้บ่อยเมื่อไม่รู้ว่าใครทำ",
+        "จึงไม่ต้องมี by + คน"
+      ],
+      "trap": "คิดว่า passive ต้องมี by เสมอ",
+      "why": [
+        "กระเป๋าขโมยตัวเองไม่ได้",
+        "by ใส่เมื่ออยากบอกคนทำ ไม่ใส่ก็ได้",
+        "ไม่รู้ว่าใครขโมย จึงใช้ passive และไม่ใส่ by",
+        "was stolen แปลว่ากระเป๋าของผู้พูดโดนขโมย ไม่ใช่เขาขโมยเอง"
+      ],
+      "unit": "grammar-passive",
+      "form": "reason"
+    },
+    {
+      "id": "grammar-passive-p30",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "\"The door opened, and a cat walked in.\"\n\nWhy is it correct to say \"opened\" without \"was\"?",
+      "choices": [
+        "\"Opened\" is not a past form.",
+        "\"A cat\" is the person who opened it.",
+        "\"The door\" is the object of \"opened.\"",
+        "\"Open\" can be used without an object."
+      ],
+      "answer": 3,
+      "steps": [
+        "แปลว่า ประตูเปิดออก แล้วแมวตัวหนึ่งก็เดินเข้ามา",
+        "open, close, start, stop ใช้แบบไม่มีกรรมได้",
+        "ไม่ได้พูดถึงว่าใครเปิด จึงไม่ต้องใช้ passive"
+      ],
+      "trap": "คิดว่าสิ่งของเป็นประธานแล้วต้องใช้ passive ทุกครั้ง",
+      "why": [
+        "opened เป็น V2 ของ open เป็นอดีต",
+        "ประโยคไม่ได้บอกว่าแมวเปิดประตู บอกแค่ว่าแมวเดินเข้ามา",
+        "the door อยู่หน้ากริยา เป็นประธาน ไม่ใช่กรรม",
+        "open ใช้แบบไม่มีกรรมได้ แปลว่าประตูเปิดออก ไม่พูดถึงคนเปิด"
+      ],
+      "unit": "grammar-passive",
+      "form": "reason"
+    },
+    {
+      "id": "grammar-passive-p31",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "A: \"The chicken is eating.\"\nB: \"The chicken is eaten at every party.\"\n\nWhich is true?",
+      "choices": [
+        "In A it eats something; in B people eat it.",
+        "In both A and B, it eats something.",
+        "In A people eat it; in B it eats something.",
+        "In both A and B, people eat it."
+      ],
+      "answer": 0,
+      "steps": [
+        "A เป็น is + V-ing แปลว่า ไก่กำลังกินอาหาร",
+        "B เป็น is + V3 แปลว่า งานเลี้ยงทุกงานมีไก่ให้กิน",
+        "ต่างกันที่ eating กับ eaten"
+      ],
+      "trap": "เห็น is กับ eat เหมือนกัน แล้วไม่ดูท้ายคำ",
+      "why": [
+        "is eating ไก่กินเอง ส่วน is eaten ไก่โดนกิน",
+        "A ใช่ แต่ is eaten ใน B แปลว่าโดนกิน",
+        "สลับกัน V-ing แปลว่าทำเอง V3 แปลว่าโดนทำ",
+        "B ใช่ แต่ is eating ใน A แปลว่าไก่กำลังกิน"
+      ],
+      "unit": "grammar-passive",
+      "form": "compare"
+    },
+    {
+      "id": "grammar-passive-p32",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.passive",
+      "stem": "A: \"Your room has been cleaned.\"\nB: \"Your room is being cleaned.\"\n\nWhen is the room ready?",
+      "choices": [
+        "A: now; B: not yet",
+        "A: now; B: now",
+        "A: not yet; B: now",
+        "A: not yet; B: not yet"
+      ],
+      "answer": 0,
+      "steps": [
+        "A แปลว่า ห้องของคุณทำความสะอาดแล้ว",
+        "B แปลว่า กำลังทำความสะอาดห้องของคุณอยู่",
+        "not yet แปลว่า ยังไม่พร้อม"
+      ],
+      "trap": "อ่าน been กับ being แล้วคิดว่าแปลเหมือนกัน",
+      "why": [
+        "has been cleaned เสร็จแล้ว ส่วน is being cleaned ยังทำอยู่",
+        "A ใช่ แต่ B ยังทำความสะอาดไม่เสร็จ",
+        "สลับกัน been คือเสร็จแล้ว being คือกำลังทำ",
+        "B ใช่ แต่ A ทำความสะอาดเสร็จแล้ว"
+      ],
+      "unit": "grammar-passive",
+      "form": "compare"
+    },
+    {
+      "id": "grammar-passive-p33",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "Put these words in the right order.\n\nnot / by the manager / the letter / signed / was",
+      "choices": [
+        "The letter not was signed by the manager.",
+        "The letter was not signed by the manager.",
+        "The letter was signed not by the manager was.",
+        "By the manager not signed was the letter."
+      ],
+      "answer": 1,
+      "steps": [
+        "ประธานคือ the letter (จดหมาย)",
+        "was ตามด้วย not แล้วจึง signed",
+        "แปลว่า ผู้จัดการไม่ได้เซ็นจดหมายฉบับนี้"
+      ],
+      "trap": "วาง not ไว้หน้า was ตามคำไทยว่า ไม่ได้",
+      "why": [
+        "not ต้องอยู่หลัง was",
+        "was + not + V3 แล้วตามด้วย by + คนทำ",
+        "was ใช้ซ้ำสองครั้ง และ not อยู่ผิดที่",
+        "ต้องขึ้นต้นด้วยประธาน the letter"
+      ],
+      "unit": "grammar-passive",
+      "form": "order"
+    },
+    {
+      "id": "grammar-passive-p34",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "Put these words in the right order to make a question.\n\ntaken / this photo / where / was",
+      "choices": [
+        "Where this photo was taken?",
+        "Where was this photo taken?",
+        "Where taken was this photo?",
+        "Where was taken this photo?"
+      ],
+      "answer": 1,
+      "steps": [
+        "ประโยคบอกเล่าคือ This photo was taken.",
+        "ทำคำถาม ย้าย was ไปหน้าประธาน แล้ววาง Where หน้าสุด",
+        "แปลว่า รูปนี้ถ่ายที่ไหน"
+      ],
+      "trap": "เรียงแบบคำไทยว่า ที่ไหน รูปนี้ถ่าย",
+      "why": [
+        "คำถามต้องย้าย was มาไว้หน้าประธาน",
+        "Where + was + ประธาน + V3",
+        "ต้องย้าย was ไม่ใช่ taken",
+        "ประธาน this photo ต้องอยู่ระหว่าง was กับ taken"
+      ],
+      "unit": "grammar-passive",
+      "form": "order"
+    },
+    {
+      "id": "grammar-passive-p35",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.passive",
+      "stem": "A clerk asks, \"What is your place of birth?\" You come from Nan.\n\nWhat do you say?",
+      "choices": [
+        "I born in Nan.",
+        "I was borned in Nan.",
+        "I am born in Nan.",
+        "I was born in Nan."
+      ],
+      "answer": 3,
+      "steps": [
+        "place of birth แปลว่า สถานที่เกิด",
+        "เกิดในอดีต ใช้ was born",
+        "แปลว่า ฉันเกิดที่น่าน"
+      ],
+      "trap": "ไทยพูดว่า ฉันเกิดที่น่าน จึงลืม was",
+      "why": [
+        "ขาด was จึงไม่มีกริยาหลัก",
+        "born เป็น V3 อยู่แล้ว ไม่ต้องเติม ed",
+        "เราเกิดไปแล้ว ต้องใช้ was ไม่ใช่ am",
+        "เกิด ในภาษาอังกฤษใช้ was born"
+      ],
+      "unit": "grammar-passive",
+      "form": "case"
+    },
+    {
+      "id": "grammar-passive-p36",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "A guide wants to tell visitors that people say the lake is very deep. She does not know if it is true.\n\nWhat should she say?",
+      "choices": [
+        "This lake is said be very deep.",
+        "This lake has said to be very deep.",
+        "This lake is said to be very deep.",
+        "This lake says to be very deep."
+      ],
+      "answer": 2,
+      "steps": [
+        "people say (คนพูดกัน) เปลี่ยนเป็น is said to",
+        "รูปเต็มคือ is + said + to + V1",
+        "แปลว่า ว่ากันว่าทะเลสาบนี้ลึกมาก"
+      ],
+      "trap": "จำได้ว่าใช้ said แต่ลืมชิ้นใดชิ้นหนึ่ง",
+      "why": [
+        "is said ถูกแล้ว แต่ขาด to หน้า be",
+        "ไม่มี been จึงแปลว่าทะเลสาบพูดไปแล้ว",
+        "is said to แปลว่า ว่ากันว่า ไม่ได้ยืนยันเอง",
+        "แปลว่าทะเลสาบเป็นฝ่ายพูด"
+      ],
+      "unit": "grammar-passive",
+      "form": "case"
+    },
+    {
+      "id": "grammar-passive-p37",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.passive",
+      "stem": "The missing words are \"was given.\"\n\nWhich sentence is it?",
+      "choices": [
+        "Arun _____ a prize to his best student last year.",
+        "Arun has _____ three prizes by his school so far.",
+        "Arun _____ a prize by his school last year.",
+        "Arun will _____ a prize by his school next week."
+      ],
+      "answer": 2,
+      "steps": [
+        "was given แปลว่า ได้รับ และเป็นอดีต",
+        "หาประโยคที่มีคนอื่นให้ และเป็นเรื่องที่จบแล้ว",
+        "แปลว่า ปีที่แล้วโรงเรียนให้รางวัลกับอรุณ"
+      ],
+      "trap": "เห็น last year แล้วเลือก โดยไม่ดูว่าใครเป็นคนให้",
+      "why": [
+        "อรุณเป็นคนให้ ใช้ gave",
+        "หลัง has ใช้ been given",
+        "by his school โรงเรียนเป็นคนให้ อรุณเป็นฝ่ายรับ ใช้ was given",
+        "หลัง will ใช้ be given"
+      ],
+      "unit": "grammar-passive",
+      "form": "reverse"
+    },
+    {
+      "id": "grammar-passive-p38",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.passive",
+      "stem": "The missing word is \"being.\"\n\nWhich sentence is it?",
+      "choices": [
+        "The roof had _____ repaired before we moved in.",
+        "The roof is _____ repaired, so please don't park here now.",
+        "The roof must _____ repaired before the rain comes.",
+        "The roof has _____ repaired, so it is dry inside now."
+      ],
+      "answer": 1,
+      "steps": [
+        "being อยู่หลัง is, are, was, were และตามด้วย V3",
+        "หลัง has กับ had ใช้ been หลัง must ใช้ be จึงเหลือประโยคที่มี is",
+        "แปลว่า กำลังซ่อมหลังคาอยู่ ตอนนี้อย่าจอดรถตรงนี้"
+      ],
+      "trap": "อ่าน been กับ being เป็นคำเดียวกัน ไม่ได้ดูคำที่อยู่ข้างหน้า",
+      "why": [
+        "หลัง had ใช้ been เหมือนกัน",
+        "ตอนนี้กำลังซ่อม ใช้ is being + V3",
+        "หลัง must ใช้ be",
+        "หลัง has ใช้ been"
+      ],
+      "unit": "grammar-passive",
+      "form": "reverse"
+    },
+    {
+      "id": "grammar-passive-p39",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.passive",
+      "stem": "(1) The bag was found by a cleaner.\n(2) The bag was found by the door.\n(3) The bag was found by a small boy.\n(4) The bag was found by noon.\n\nIn how many of these sentences does \"by\" tell us who found the bag?",
+      "choices": [
+        "One",
+        "Four",
+        "Two",
+        "Three"
+      ],
+      "answer": 2,
+      "steps": [
+        "ดูคำหลัง by ทีละประโยค แล้วถามว่าเจอกระเป๋าได้ไหม",
+        "a cleaner (คนทำความสะอาด) กับ a small boy (เด็กผู้ชายตัวเล็ก) เป็นคน เจอได้",
+        "the door (ประตู) บอกว่าเจอที่ไหน noon (เที่ยง) บอกว่าเจอเมื่อไร เหลือ 2 ประโยค"
+      ],
+      "trap": "เห็น by แล้วแปลว่า โดย ทุกครั้ง",
+      "why": [
+        "ขาดไปหนึ่ง (1) คนทำความสะอาด กับ (3) เด็กผู้ชาย เป็นคนเจอทั้งคู่",
+        "by the door (ใกล้ประตู) บอกที่ และ by noon (ไม่เกินเที่ยง) บอกเวลา ไม่ใช่คนเจอ",
+        "by a cleaner กับ by a small boy ตามด้วยคน จึงบอกว่าใครเจอ",
+        "เกินไปหนึ่ง ประตูกับเที่ยงวันเจอกระเป๋าไม่ได้"
+      ],
+      "unit": "grammar-passive",
+      "form": "count"
+    },
+    {
+      "id": "grammar-passive-p40",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.passive",
+      "stem": "Put these words in the right order to make a full sentence.\n\nit / has / the lake / that / no bottom / is said",
+      "choices": [
+        "It has that the lake is said no bottom.",
+        "The lake that it is said has no bottom.",
+        "It that is said the lake has no bottom.",
+        "It is said that the lake has no bottom."
+      ],
+      "answer": 3,
+      "steps": [
+        "ขึ้นต้นด้วย It is said (ว่ากันว่า)",
+        "ตามด้วย that แล้วต่อด้วยประโยคเต็ม the lake has no bottom",
+        "แปลว่า ว่ากันว่าทะเลสาบนี้ไม่มีก้น"
+      ],
+      "trap": "รู้จักแต่ is said to จึงไม่รู้ว่า that วางตรงไหน",
+      "why": [
+        "It ต้องตามด้วย is said ไม่ใช่ has",
+        "that มาก่อน it is said ประโยคจึงไม่มีกริยาหลัก",
+        "that ต้องอยู่หลัง is said ไม่ใช่หลัง It",
+        "It is said that + ประโยคเต็ม แปลว่า ว่ากันว่า"
+      ],
+      "unit": "grammar-passive",
+      "form": "order"
+    }
+  ]
+}

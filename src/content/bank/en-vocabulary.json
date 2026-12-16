@@ -980,6 +980,7 @@
     },
     {
       "id": "ev-049",
+      "unit": "vocab-office",
       "skill": "en-vocabulary",
       "level": 1,
       "pattern": "en-vocabulary.office",
@@ -999,6 +1000,7 @@
     },
     {
       "id": "ev-050",
+      "unit": "vocab-office",
       "skill": "en-vocabulary",
       "level": 2,
       "pattern": "en-vocabulary.office",
@@ -1019,6 +1021,7 @@
     },
     {
       "id": "ev-051",
+      "unit": "vocab-office",
       "skill": "en-vocabulary",
       "level": 3,
       "pattern": "en-vocabulary.office",
@@ -1039,6 +1042,7 @@
     },
     {
       "id": "ev-052",
+      "unit": "vocab-office",
       "skill": "en-vocabulary",
       "level": 4,
       "pattern": "en-vocabulary.office",
@@ -1059,6 +1063,7 @@
     },
     {
       "id": "ev-053",
+      "unit": "vocab-office",
       "skill": "en-vocabulary",
       "level": 3,
       "pattern": "en-vocabulary.office",
@@ -1079,6 +1084,7 @@
     },
     {
       "id": "ev-054",
+      "unit": "vocab-public",
       "skill": "en-vocabulary",
       "level": 3,
       "pattern": "en-vocabulary.office",
@@ -1099,6 +1105,7 @@
     },
     {
       "id": "ev-055",
+      "unit": "vocab-public",
       "skill": "en-vocabulary",
       "level": 4,
       "pattern": "en-vocabulary.office",
@@ -1120,6 +1127,7 @@
     },
     {
       "id": "ev-056",
+      "unit": "vocab-office",
       "skill": "en-vocabulary",
       "level": 5,
       "pattern": "en-vocabulary.office",

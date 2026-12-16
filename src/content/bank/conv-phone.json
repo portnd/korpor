@@ -1,0 +1,981 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "conv-phone-p01",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.phone",
+      "stem": "On the phone.\nA: Hello, is that Ploy?\nB: ______\nA: Hi, Ploy. It's Mum.",
+      "choices": [
+        "Yes, speaking.",
+        "Hold on, please.",
+        "Yes, I'm calling.",
+        "No, she's out."
+      ],
+      "answer": 0,
+      "steps": [
+        "Is that Ploy? แปลว่านั่นพลอยใช่ไหม",
+        "บรรทัดหลังทัก Hi, Ploy แสดงว่าพลอยรับเอง"
+      ],
+      "trap": "นึกว่าต้องไปตามพลอยมาก่อนเสมอ",
+      "why": [
+        "แปลว่าใช่ค่ะ พลอยพูดอยู่ แม่จึงทักพลอยต่อได้เลย",
+        "แปลว่ารอสักครู่ ใช้ตอนจะไปตามคนอื่น แต่คนรับคือพลอยเอง",
+        "แปลว่าใช่ ฉันกำลังโทร แต่คนโทรคือแม่",
+        "แปลว่าเธอไม่อยู่ แต่บรรทัดหลังแม่คุยกับพลอยแล้ว"
+      ],
+      "unit": "conv-phone",
+      "form": "gap"
+    },
+    {
+      "id": "conv-phone-p02",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.phone",
+      "stem": "Who says, \"May I speak to Mr. Dan, please?\"",
+      "choices": [
+        "Mr. Dan's friend, who is sitting next to him",
+        "Mr. Dan, after he says hello",
+        "The person who makes the call",
+        "The person who answers the call"
+      ],
+      "answer": 2,
+      "steps": [
+        "May I speak to แปลว่าขอสาย",
+        "คนขอสายคือคนโทร"
+      ],
+      "trap": "เห็นคำว่า speak แล้วคิดว่าเป็นคนที่กำลังพูดสายอยู่",
+      "why": [
+        "เพื่อนนั่งอยู่ข้าง ๆ แดน คุยกันได้เลย ไม่ต้องขอสาย",
+        "แดนคงไม่ขอสายตัวเอง",
+        "คนโทรเป็นคนขอสาย",
+        "คนรับจะตอบว่าแดนอยู่หรือไม่อยู่ ไม่ได้เป็นคนขอสาย"
+      ],
+      "unit": "conv-phone",
+      "form": "choose"
+    },
+    {
+      "id": "conv-phone-p03",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.phone",
+      "stem": "The phone rings at your office, and you answer it. Which line is NOT for you to say?",
+      "choices": [
+        "Who's calling, please?",
+        "Hold on, please.",
+        "Can I take a message?",
+        "I'm calling about my bill."
+      ],
+      "answer": 3,
+      "steps": [
+        "คุณรับสาย คือคนรับ",
+        "หาประโยคที่เป็นของคนโทร"
+      ],
+      "trap": "ไม่ได้เช็กก่อนว่าตัวเองเป็นฝ่ายไหน",
+      "why": [
+        "คนรับใช้ถามว่าใครโทรมา คุณพูดได้",
+        "คนรับใช้บอกให้รอ คุณพูดได้",
+        "คนรับใช้เสนอจดข้อความ คุณพูดได้",
+        "แปลว่าโทรมาเรื่องบิล เป็นประโยคของคนโทร แต่คุณเป็นคนรับ"
+      ],
+      "unit": "conv-phone",
+      "form": "not"
+    },
+    {
+      "id": "conv-phone-p04",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.phone",
+      "stem": "You call your friend Ton at nine in the evening. His mother answers and says that he is in the shower. You want to phone again later. What do you say?",
+      "choices": [
+        "Could I take a message?",
+        "Thanks. I'll call back later.",
+        "Could you call back later?",
+        "Thanks. I'll hold on."
+      ],
+      "answer": 1,
+      "steps": [
+        "phone again later แปลว่าโทรใหม่ทีหลัง",
+        "ฉันจะโทรเอง ใช้ I'll call back"
+      ],
+      "trap": "สับสนว่าใครเป็นคนโทรกลับ ระหว่าง I'll กับ Could you",
+      "why": [
+        "take คือรับจด คุณเป็นคนโทร และคุณไม่ได้จะฝากข้อความ",
+        "แปลว่าขอบคุณค่ะ เดี๋ยวโทรมาใหม่ ตรงกับที่อยากโทรอีกรอบ",
+        "ขอให้แม่ของต้นโทรมาหาคุณ กลับข้างกัน",
+        "แปลว่าจะถือสายรอ แต่คุณอยากโทรใหม่ทีหลัง"
+      ],
+      "unit": "conv-phone",
+      "form": "case"
+    },
+    {
+      "id": "conv-phone-p05",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.phone",
+      "stem": "On the phone.\nA: ______\nB: She isn't home yet. Can I take a message?",
+      "choices": [
+        "Could I speak to your sister, please?",
+        "This is your sister speaking.",
+        "How old is your sister now?",
+        "Who's calling your sister, please?"
+      ],
+      "answer": 0,
+      "steps": [
+        "Can I take a message? B จึงเป็นคนรับ A เป็นคนโทร",
+        "She isn't home yet แปลว่าเธอยังไม่กลับบ้าน A ต้องเพิ่งขอสายเธอ"
+      ],
+      "trap": "ดูแค่คำว่า sister ทั้งที่ทุกข้อมี",
+      "why": [
+        "ขอสายพี่สาว B ตอบว่ายังไม่กลับบ้าน แล้วเสนอจดข้อความ",
+        "พี่สาวพูดอยู่ในสาย B จะบอกว่ายังไม่กลับบ้านทำไม",
+        "ถามอายุ ต้องตอบเป็นตัวเลข",
+        "ถามว่าใครโทรหาพี่สาว เป็นประโยคของคนรับ แต่ A เป็นคนโทร"
+      ],
+      "unit": "conv-phone",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-phone-p06",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.phone",
+      "stem": "Ben answers the phone. The caller asks a question, and Ben says, \"Speaking.\" What did the caller ask?",
+      "choices": [
+        "Do you speak English?",
+        "Could I speak to Ben, please?",
+        "What are you doing now, Ben?",
+        "Could you speak up, please?"
+      ],
+      "answer": 1,
+      "steps": [
+        "Speaking. ใช้ตอนมีคนขอสายเรา แล้วเรารับเอง",
+        "คำถามต้องเป็นการขอสายเบน"
+      ],
+      "trap": "จับคู่จากคำว่า speak ที่เหมือนกัน",
+      "why": [
+        "ถามว่าพูดอังกฤษได้ไหม ต้องตอบ Yes, I do. หรือ A little.",
+        "ขอสายเบน เบนรับเองจึงตอบว่า Speaking. คือผมเองครับ",
+        "ถามว่ากำลังทำอะไร ถ้าจะตอบ ต้องเป็นสิ่งที่ทำอยู่ ไม่ใช่คำรับสาย",
+        "ขอให้พูดดังขึ้น ต้องตอบว่า Sorry แล้วพูดดังขึ้น มีคำว่า speak เหมือนกันแต่คนละเรื่อง"
+      ],
+      "unit": "conv-phone",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-phone-p07",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.phone",
+      "stem": "On the phone.\nSecretary: He's here, but he's on another line. ______\nCaller: No, thanks. I'll try again in ten minutes.",
+      "choices": [
+        "Could you tell me your name?",
+        "Have you been waiting long?",
+        "Would you like to call again?",
+        "Would you like to hold?"
+      ],
+      "answer": 3,
+      "steps": [
+        "No, thanks ใช้ปฏิเสธสิ่งที่เขาเสนอ",
+        "I'll try again แปลว่าจะลองโทรใหม่ คือไม่ถือสายรอ"
+      ],
+      "trap": "เห็นว่าจะโทรใหม่แล้วเลือก call again ไม่ดูคำว่า No",
+      "why": [
+        "ขอทราบชื่อ ตอบว่า No, thanks ไม่ได้",
+        "ถามว่ารอนานหรือยัง ไม่ได้เสนออะไรให้ จึงไม่ตอบว่า No, thanks",
+        "ถามว่าจะโทรมาใหม่ไหม ถ้าตอบ No แล้วบอกว่าจะโทรใหม่ ก็ขัดกันเอง",
+        "ถามว่าจะถือสายรอไหม คนโทรไม่รอ จะโทรใหม่อีกสิบนาที"
+      ],
+      "unit": "conv-phone",
+      "form": "gap"
+    },
+    {
+      "id": "conv-phone-p08",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.phone",
+      "stem": "On the phone.\nSecretary: I'm afraid he's gone home. ______\nCaller: Yes, please. Tell him the meeting is at nine, not ten.",
+      "choices": [
+        "Shall I put you through?",
+        "Would you like to hold?",
+        "Can I take a message?",
+        "Can I leave a message?"
+      ],
+      "answer": 2,
+      "steps": [
+        "he's gone home แปลว่าเขากลับบ้านแล้ว รอหรือโอนสายไม่ได้",
+        "คนโทรบอกข้อความทันที เลขาต้องเสนอจดให้"
+      ],
+      "trap": "ใช้ประโยครอสายทุกครั้งที่อีกคนไม่ว่าง ทั้งที่เขากลับบ้านแล้ว",
+      "why": [
+        "เขาไม่อยู่แล้ว โอนสายไปก็ไม่มีคนรับ",
+        "เขากลับบ้านไปแล้ว จะถือสายรอใคร",
+        "เลขาเป็นคนรับ เสนอจดข้อความ คนโทรจึงบอกเรื่องเวลาประชุม",
+        "เลขาเป็นคนรับ ต้องใช้ take คนฝากคือคนโทร"
+      ],
+      "unit": "conv-phone",
+      "form": "gap"
+    },
+    {
+      "id": "conv-phone-p09",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.phone",
+      "stem": "Who says these lines on the phone?\n(1) Could I leave a message?\n(2) Could I take a message?",
+      "choices": [
+        "(1) the person who answers, (2) the caller",
+        "(1) the caller, (2) the person who answers",
+        "The person who answers says both lines.",
+        "The caller says both lines."
+      ],
+      "answer": 1,
+      "steps": [
+        "leave a message แปลว่าฝากข้อความ",
+        "take a message แปลว่ารับจดข้อความ"
+      ],
+      "trap": "คิดว่าสองประโยคแปลเหมือนกัน เพราะต่างกันคำเดียว",
+      "why": [
+        "สลับกัน คนรับเป็นคนจด จึงใช้ take",
+        "คนโทรฝากไว้ คือ leave คนรับจดไว้ คือ take",
+        "คนรับไม่ได้เป็นคนฝาก (1) จึงไม่ใช่ของคนรับ",
+        "คนโทรไม่ได้เป็นคนจด (2) จึงไม่ใช่ของคนโทร"
+      ],
+      "unit": "conv-phone",
+      "form": "compare"
+    },
+    {
+      "id": "conv-phone-p10",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.phone",
+      "stem": "A hotel clerk asks on the phone, \"Who's calling, please?\" Nok answers, \"I am calling, please.\" What should she say?",
+      "choices": [
+        "You are calling Nok.",
+        "Here is Nok calling you.",
+        "This is Nok from Phrae.",
+        "Nok is not available."
+      ],
+      "answer": 2,
+      "steps": [
+        "Who's calling? อยากรู้ชื่อคนโทร",
+        "This is + ชื่อ"
+      ],
+      "trap": "แปลจากไทยแล้วตอบว่า ฉันเป็นคนโทร",
+      "why": [
+        "แปลว่าคุณกำลังโทรหานก แต่คนโทรคือนกเอง",
+        "Here is ใช้ตอนยื่นของหรือชี้ของ ไม่ใช้บอกชื่อทางโทรศัพท์",
+        "บอกชื่อทางโทรศัพท์ใช้ This is แล้วตามด้วยชื่อ",
+        "แปลว่านกไม่สะดวกรับสาย ทั้งที่นกกำลังพูดอยู่"
+      ],
+      "unit": "conv-phone",
+      "form": "error"
+    },
+    {
+      "id": "conv-phone-p11",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.phone",
+      "stem": "How many of these lines ask the caller to wait?\n(1) Hold on, please.\n(2) Just a moment, please.\n(3) You can hang up now.\n(4) Could you call back later?",
+      "choices": [
+        "Four",
+        "Three",
+        "One",
+        "Two"
+      ],
+      "answer": 3,
+      "steps": [
+        "Hold on กับ Just a moment คือให้รอ",
+        "hang up คือวางสาย call back later คือโทรใหม่ทีหลัง"
+      ],
+      "trap": "คิดว่า call back later คือให้รอ",
+      "why": [
+        "(3) กับ (4) คือให้จบสายนี้ ไม่ใช่ให้รอ",
+        "(3) แปลว่าวางสายได้แล้ว (4) ขอให้โทรมาใหม่ ทั้งสองข้อไม่ได้ให้ถือสายรอ",
+        "Just a moment, please. ก็แปลว่ารอสักครู่ นับด้วย",
+        "(1) กับ (2) แปลว่ารอสักครู่ อย่าเพิ่งวางสาย"
+      ],
+      "unit": "conv-phone",
+      "form": "count"
+    },
+    {
+      "id": "conv-phone-p12",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.phone",
+      "stem": "A receptionist says, \"I'm afraid Ms. Rose is away this week.\" Which are true?\n(1) The receptionist is scared of Ms. Rose.\n(2) The caller cannot speak to Ms. Rose today.\n(3) The receptionist is being polite.",
+      "choices": [
+        "(2) and (3) only",
+        "(1), (2) and (3)",
+        "(1) and (2) only",
+        "(2) only"
+      ],
+      "answer": 0,
+      "steps": [
+        "I'm afraid ในโทรศัพท์แปลว่าเกรงว่า",
+        "away this week แปลว่าไม่อยู่ทั้งอาทิตย์ จึงคุยวันนี้ไม่ได้"
+      ],
+      "trap": "แปล afraid ว่ากลัว",
+      "why": [
+        "I'm afraid แปลว่าเกรงว่า เป็นคำสุภาพก่อนบอกข่าวไม่ดี คือคุณโรสไม่อยู่ทั้งอาทิตย์",
+        "(1) ไม่จริง พนักงานไม่ได้กลัวคุณโรส (scared แปลว่ากลัว)",
+        "(1) แปล afraid ว่ากลัว แต่ I'm afraid ตรงนี้แปลว่าเกรงว่า",
+        "(3) ก็จริง I'm afraid ใช้พูดให้นุ่มนวลขึ้น"
+      ],
+      "unit": "conv-phone",
+      "form": "statements"
+    },
+    {
+      "id": "conv-phone-p13",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.phone",
+      "stem": "Put these lines from a phone call in the right order.\n(1) Oh, sorry. I think I have the wrong number.\n(2) Hello. May I speak to Kai, please?\n(3) That's all right. Goodbye.\n(4) Kai? There's nobody called Kai here.",
+      "choices": [
+        "(4) (2) (1) (3)",
+        "(2) (4) (1) (3)",
+        "(2) (4) (3) (1)",
+        "(2) (1) (4) (3)"
+      ],
+      "answer": 1,
+      "steps": [
+        "เริ่มจากขอสาย (2)",
+        "(4) บอกว่าไม่มีคนชื่อนี้ (1) จึงรู้ว่าโทรผิดแล้วขอโทษ",
+        "(3) ไม่เป็นไร ตอบคำขอโทษ"
+      ],
+      "trap": "วางคำว่าไม่เป็นไรไว้ก่อนคำขอโทษ",
+      "why": [
+        "(4) ทวนชื่อ Kai? แสดงว่าต้องมีคนพูดชื่อไก่มาก่อน",
+        "ขอสายไก่ อีกคนบอกว่าไม่มีคนชื่อนี้ จึงขอโทษที่โทรผิด แล้วอีกคนบอกว่าไม่เป็นไร",
+        "That's all right แปลว่าไม่เป็นไร ต้องมาหลังคำขอโทษ",
+        "ยังไม่มีใครบอกว่าไม่มีคนชื่อไก่ จะรู้ได้ยังไงว่าโทรผิดเบอร์"
+      ],
+      "unit": "conv-phone",
+      "form": "order"
+    },
+    {
+      "id": "conv-phone-p14",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.phone",
+      "stem": "These lines are from phone calls. Which reply does NOT fit the first line?",
+      "choices": [
+        "Would you like to hold? / Yes, I'll hang up now.",
+        "Is Ann in? / I'm afraid she's out.",
+        "Can I take a message? / Yes. Tell him Bo called.",
+        "May I speak to Jo? / Speaking."
+      ],
+      "answer": 0,
+      "steps": [
+        "หาคู่ที่คำตอบไม่เข้ากับบรรทัดแรก",
+        "hold แปลว่ารอในสาย hang up แปลว่าวางสาย ตรงข้ามกัน"
+      ],
+      "trap": "เห็น Yes แล้วคิดว่าตอบรับถูกแล้ว",
+      "why": [
+        "hold คือถือสายรอ แต่ hang up คือวางสาย ตอบ Yes แล้วจะวางสาย ขัดกัน",
+        "ถามว่าแอนอยู่ไหม ตอบว่าออกไปข้างนอก เข้ากันแล้ว",
+        "เสนอจดข้อความ แล้วบอกข้อความ เข้ากันแล้ว",
+        "ขอสายโจ โจรับเอง เข้ากันแล้ว"
+      ],
+      "unit": "conv-phone",
+      "form": "match"
+    },
+    {
+      "id": "conv-phone-p15",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.phone",
+      "stem": "A: Hello, may I speak to Kate?\nB: Hold on, please. Kate! It's for you!\nWhy does B say, \"It's for you\"?",
+      "choices": [
+        "Someone has sent a gift to Kate.",
+        "B wants Kate to make a call.",
+        "B thinks that Kate is not home.",
+        "Someone on the phone wants Kate."
+      ],
+      "answer": 3,
+      "steps": [
+        "Hold on, please. B พูดกับคนโทร",
+        "It's for you! B หันไปเรียกเคต แปลว่ามีคนโทรหาเธอ"
+      ],
+      "trap": "แปลว่า อันนี้ให้เธอ แล้วนึกถึงของขวัญ",
+      "why": [
+        "It's for you ใช้ตอนให้ของได้ แต่ที่นี่คือโทรศัพท์ ไม่มีของขวัญ",
+        "คนโทรมาคือ A เคตแค่มารับ ไม่ได้ต้องโทรออก",
+        "ถ้าคิดว่าเคตไม่อยู่ จะเรียกเคตทำไม",
+        "มีคนโทรมาขอสายเคต B จึงเรียกเคตมารับ"
+      ],
+      "unit": "conv-phone",
+      "form": "reason"
+    },
+    {
+      "id": "conv-phone-p16",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.clarifying",
+      "stem": "On the phone.\nA: Could you tell her that the meeting has moved to Room 5?\nB: ______\nA: That's right. Same time, new room.",
+      "choices": [
+        "Which room did you say?",
+        "So it's at five o'clock now?",
+        "So it's in Room 5 now?",
+        "Can you spell your name?"
+      ],
+      "answer": 2,
+      "steps": [
+        "That's right แปลว่าถูกแล้ว B ต้องเพิ่งสรุปสิ่งที่เข้าใจออกมา",
+        "same time แปลว่าเวลาเดิม สิ่งที่เปลี่ยนคือห้อง"
+      ],
+      "trap": "เห็นเลข 5 แล้วคิดว่าเป็นเวลา",
+      "why": [
+        "A ต้องพูดซ้ำว่า Room 5 ไม่ใช่ตอบว่าถูกแล้ว",
+        "5 คือเลขห้อง ไม่ใช่เวลา และ A บอกว่าเวลาเดิม (same time)",
+        "สรุปกลับว่าย้ายไปห้อง 5 แล้วใช่ไหม A ยืนยันว่าถูกแล้ว",
+        "ขอให้สะกดชื่อ A ต้องบอกทีละตัวอักษร"
+      ],
+      "unit": "conv-phone",
+      "form": "gap"
+    },
+    {
+      "id": "conv-phone-p17",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.phone",
+      "stem": "On the phone.\nA: Hello again. It's Tim.\nB: Hi, Tim. ______\nA: I think so. The line just went dead. Can you hear me now?",
+      "choices": [
+        "Are you on another line?",
+        "Were we cut off?",
+        "Did you call the wrong number?",
+        "Shall I take a message?"
+      ],
+      "answer": 1,
+      "steps": [
+        "Hello again แปลว่าโทรมาอีกรอบ",
+        "The line just went dead แปลว่าอยู่ ๆ สายก็เงียบไป คือสายหลุด cut off"
+      ],
+      "trap": "แปล cut off (สายหลุด) ไม่ออก จึงเลือกประโยคโทรศัพท์ที่คุ้นกว่า",
+      "why": [
+        "ถามว่าติดอีกสายเหรอ แต่ทิมกำลังคุยกับ B อยู่",
+        "ถามว่าเมื่อกี้สายหลุดเหรอ ทิมตอบว่าน่าจะใช่ อยู่ ๆ สายก็เงียบไป",
+        "ทิมกับ B รู้จักกันและคุยต่อได้ จึงไม่ได้โทรผิดเบอร์",
+        "เสนอจดข้อความ ใช้ตอนคนที่ขอสายไม่อยู่ แต่ทิมกำลังคุยกับ B ได้แล้ว"
+      ],
+      "unit": "conv-phone",
+      "form": "gap"
+    },
+    {
+      "id": "conv-phone-p18",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.clarifying",
+      "stem": "On the phone.\nA: ______\nB: Sorry, the baby is asleep next to me. Is this loud enough?",
+      "choices": [
+        "Could you speak up, please?",
+        "Could you speak more slowly, please?",
+        "Could you call me later, please?",
+        "Could you spell the baby's name?"
+      ],
+      "answer": 0,
+      "steps": [
+        "loud enough แปลว่าดังพอ ปัญหาคือเสียงเบา",
+        "speak up แปลว่าพูดดังขึ้น"
+      ],
+      "trap": "แปล speak up ไม่ออก จึงไปเลือกข้อที่แปลได้",
+      "why": [
+        "ขอให้พูดดังขึ้น B ขอโทษ เพราะลูกหลับอยู่จึงพูดเบา แล้วถามว่าดังพอไหม",
+        "ขอให้พูดช้าลง แต่ B ถามเรื่องเสียงดัง (loud) ไม่ใช่ความเร็ว",
+        "ขอให้โทรมาใหม่ B ไม่ต้องถามว่าดังพอไหม",
+        "ขอให้สะกดชื่อลูก B ต้องบอกทีละตัวอักษร"
+      ],
+      "unit": "conv-phone",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-phone-p19",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.clarifying",
+      "stem": "A: ______\nB: Sorry. Everyone says I talk too fast.",
+      "choices": [
+        "Could you answer the phone, please?",
+        "Could you speak a little louder, please?",
+        "Could you spell your name, please?",
+        "Could you speak more slowly, please?"
+      ],
+      "answer": 3,
+      "steps": [
+        "too fast แปลว่าเร็วเกินไป",
+        "สิ่งที่ A ขอคือให้พูดช้าลง more slowly"
+      ],
+      "trap": "เลือกประโยคขอให้พูดดังขึ้นเพราะใช้บ่อย",
+      "why": [
+        "ขอให้รับโทรศัพท์ ไม่เกี่ยวกับความเร็ว",
+        "louder แปลว่าดังขึ้น แต่ B ขอโทษเรื่องพูดเร็ว ไม่ใช่พูดเบา",
+        "ขอให้สะกดชื่อ ไม่เกี่ยวกับความเร็ว",
+        "ขอให้พูดช้าลง B จึงขอโทษว่าใคร ๆ ก็บอกว่าพูดเร็วไป"
+      ],
+      "unit": "conv-phone",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-phone-p20",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.clarifying",
+      "stem": "At a village health centre.\nA: The dentist comes on Thursday for two hours.\nB: Sorry, ______\nA: Thursday. She isn't here tomorrow.",
+      "choices": [
+        "where is she now?",
+        "how long did you say?",
+        "which day did you say?",
+        "who did you say?"
+      ],
+      "answer": 2,
+      "steps": [
+        "A พูดซ้ำคำว่า Thursday แสดงว่า B ไม่ได้ยินวัน",
+        "ถามวันใช้ which day"
+      ],
+      "trap": "เห็น did you say แล้วเลือกข้อไหนก็ได้ ไม่ดูว่า A พูดซ้ำคำไหน",
+      "why": [
+        "ถามว่าตอนนี้หมออยู่ไหน A ต้องตอบเป็นสถานที่",
+        "ถามว่านานเท่าไรนะ A ต้องพูดซ้ำว่า Two hours",
+        "ถามว่าวันไหนนะ A จึงพูดซ้ำว่า Thursday",
+        "ถามว่าใครนะ A ต้องพูดซ้ำว่า The dentist (หมอฟัน)"
+      ],
+      "unit": "conv-phone",
+      "form": "gap"
+    },
+    {
+      "id": "conv-phone-p21",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.clarifying",
+      "stem": "A: My daughter is thirteen today.\nB: ______\nA: No! Thirteen. She's still at school.",
+      "choices": [
+        "Did you say thirteen?",
+        "Is she still at school?",
+        "When is her birthday?",
+        "Did you say thirty?"
+      ],
+      "answer": 3,
+      "steps": [
+        "A ตอบ No แล้วย้ำว่า 13 B ต้องเพิ่งพูดเลขอื่น",
+        "thirteen (13) เสียงคล้าย thirty (30)"
+      ],
+      "trap": "เลือกข้อที่เลขตรงกับบรรทัดแรก ไม่ดูคำว่า No",
+      "why": [
+        "ฟังถูกแล้ว A ต้องตอบ Yes",
+        "ถามว่ายังเรียนอยู่ไหม A ต้องตอบ Yes เพราะยังเรียนอยู่",
+        "A บอกแล้วว่าอายุครบวันนี้ และคำถามนี้ตอบด้วย No ไม่ได้",
+        "ได้ยิน 13 เป็น 30 A จึงรีบบอกว่าไม่ใช่ ยังเรียนหนังสืออยู่เลย"
+      ],
+      "unit": "conv-phone",
+      "form": "gap"
+    },
+    {
+      "id": "conv-phone-p22",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.clarifying",
+      "stem": "Someone tells you when to come, but you did not hear the time. Which question is best?",
+      "choices": [
+        "Sorry, when did you say that?",
+        "Sorry, can I have more time?",
+        "Sorry, what time did you say?",
+        "Sorry, what's the time now?"
+      ],
+      "answer": 2,
+      "steps": [
+        "ไม่ได้ยินเวลา ถามว่า what time",
+        "ลงท้ายด้วย did you say แปลว่าที่คุณพูดเมื่อกี้"
+      ],
+      "trap": "เห็นคำว่า time แล้วเลือกข้อไหนก็ได้",
+      "why": [
+        "ถามว่าคุณพูดเรื่องนั้นเมื่อไร ไม่ได้ถามเวลานัด",
+        "ขอเวลาเพิ่ม ไม่ได้ขอให้พูดเวลาซ้ำ",
+        "แปลว่าขอโทษค่ะ กี่โมงนะ ถามตรงส่วนที่ไม่ได้ยิน",
+        "ถามว่าตอนนี้กี่โมง ไม่ได้ถามเวลานัด"
+      ],
+      "unit": "conv-phone",
+      "form": "choose"
+    },
+    {
+      "id": "conv-phone-p23",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.clarifying",
+      "stem": "You work at a clinic. A patient tells you his name on the phone. You hear it well, but you don't know which letters to write. What do you ask?",
+      "choices": [
+        "Could you spell your name, please?",
+        "Who's calling, please?",
+        "What does your name mean, please?",
+        "Could you say your name louder, please?"
+      ],
+      "answer": 0,
+      "steps": [
+        "letters แปลว่าตัวอักษร สิ่งที่ไม่รู้คือตัวสะกด",
+        "spell แปลว่าสะกด"
+      ],
+      "trap": "ฟังไม่ชัดกับไม่รู้ตัวสะกดเป็นคนละปัญหา",
+      "why": [
+        "แปลว่าช่วยสะกดชื่อให้หน่อย ได้ตัวอักษรมาเขียน",
+        "ถามว่าใครโทรมา ซึ่งเขาบอกชื่อแล้ว",
+        "ถามความหมายของชื่อ ไม่ได้ช่วยเรื่องตัวสะกด",
+        "ได้ยินชัดอยู่แล้ว พูดดังขึ้นก็ยังไม่รู้ว่าสะกดยังไง"
+      ],
+      "unit": "conv-phone",
+      "form": "case"
+    },
+    {
+      "id": "conv-phone-p24",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.clarifying",
+      "stem": "How many of these ask someone to say something again?\n(1) Pardon?\n(2) Could you repeat that, please?\n(3) You can say that again!\n(4) Sorry, what did you say?",
+      "choices": [
+        "Four",
+        "Three",
+        "One",
+        "Two"
+      ],
+      "answer": 1,
+      "steps": [
+        "repeat แปลว่าพูดซ้ำ Pardon? ใช้ขอให้พูดใหม่",
+        "You can say that again. เป็นคำเห็นด้วย"
+      ],
+      "trap": "แปล You can say that again ตามตัว",
+      "why": [
+        "(3) You can say that again! แปลว่าใช่เลย พูดถูกมาก ไม่ได้ขอให้พูดซ้ำ",
+        "(1) (2) และ (4) ขอให้พูดซ้ำ ส่วน (3) แปลว่าใช่เลย เห็นด้วย",
+        "ทั้ง Pardon? และ Sorry, what did you say? ก็ขอให้พูดซ้ำเหมือนกัน",
+        "ขาดไปหนึ่ง Pardon? คำเดียวก็แปลว่าขอโทษ พูดอีกทีได้ไหม"
+      ],
+      "unit": "conv-phone",
+      "form": "count"
+    },
+    {
+      "id": "conv-phone-p25",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.clarifying",
+      "stem": "An officer says, \"Go to Room 14 at half past two.\" You heard the time but not the room. Which can you ask?\n(1) Which room did you say?\n(2) Did you say Room 40?\n(3) What time did you say?",
+      "choices": [
+        "(1) and (2) only",
+        "(2) and (3) only",
+        "(1) only",
+        "(1) and (3) only"
+      ],
+      "answer": 0,
+      "steps": [
+        "สิ่งที่ไม่ได้ยินคือห้อง ตัดคำถามเรื่องเวลา",
+        "ถามด้วย which ก็ได้ ถามด้วย Did you say ก็ได้"
+      ],
+      "trap": "คิดว่าต้องพูดเลขถูกเท่านั้นจึงถามได้",
+      "why": [
+        "(1) ถามห้องตรง ๆ (2) พูดเลขที่คิดว่าได้ยินแล้วให้เขาแก้ ใช้ได้ทั้งคู่",
+        "(3) ถามเวลาซึ่งได้ยินแล้ว และ (1) ก็ถามได้",
+        "(2) ก็ใช้ได้ ถ้าไม่แน่ใจก็พูดเลขที่ได้ยินออกไป ผิดแล้วเขาจะแก้ให้",
+        "(3) ถามเวลา แต่คุณได้ยินเวลาแล้ว"
+      ],
+      "unit": "conv-phone",
+      "form": "statements"
+    },
+    {
+      "id": "conv-phone-p26",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.clarifying",
+      "stem": "Which question and answer go together?",
+      "choices": [
+        "Did you say sixty? / Yes, one-six.",
+        "Did you say sixteen? / Yes, one-six.",
+        "Did you say ninety? / No, nine-zero.",
+        "Did you say nineteen? / Yes, nine-zero."
+      ],
+      "answer": 1,
+      "steps": [
+        "ลงท้าย teen คือ 13 ถึง 19 ขึ้นต้นด้วย one",
+        "ลงท้าย ty คือ 60, 90 ลงท้ายด้วย zero",
+        "ตรงกันตอบ Yes ไม่ตรงตอบ No"
+      ],
+      "trap": "ดูเลขตรงแล้วแต่ลืมดู Yes กับ No",
+      "why": [
+        "sixty คือ 60 ต้องเป็น six-zero",
+        "sixteen คือ 16 ตรงกับ one-six ตอบ Yes ถูกแล้ว",
+        "ninety คือ 90 ตรงกับ nine-zero แล้ว ต้องตอบ Yes",
+        "nineteen คือ 19 ต้องเป็น one-nine"
+      ],
+      "unit": "conv-phone",
+      "form": "match"
+    },
+    {
+      "id": "conv-phone-p27",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.clarifying",
+      "stem": "What does B want to know in each question?\n(1) Do you mean this form?\n(2) What is this form for?",
+      "choices": [
+        "Both ask where B can find the form.",
+        "(1) who wrote it, (2) where to send it",
+        "(1) how people use it, (2) if it is the right form",
+        "(1) if it is the right form, (2) how people use it"
+      ],
+      "answer": 3,
+      "steps": [
+        "Do you mean แปลว่าคุณหมายถึง ใช้เช็กว่าเข้าใจถูกไหม",
+        "What ... for? แปลว่าใช้ทำอะไร"
+      ],
+      "trap": "แปล mean ว่าความหมาย แล้วคิดว่าถามว่าใบนี้แปลว่าอะไร",
+      "why": [
+        "B มีแบบฟอร์มอยู่ตรงหน้าแล้ว จึงพูดว่า this form (ใบนี้)",
+        "ไม่มีคำว่า who (ใคร) หรือ where (ที่ไหน) ในสองคำถามนี้",
+        "สลับกัน Do you mean คือเช็กว่าเข้าใจตรงกันไหม",
+        "(1) เช็กว่าหมายถึงใบนี้ใช่ไหม (2) ถามว่าใบนี้ใช้ทำอะไร"
+      ],
+      "unit": "conv-phone",
+      "form": "compare"
+    },
+    {
+      "id": "conv-phone-p28",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.clarifying",
+      "stem": "A tourist did not hear the time. She says, \"Sorry, what time you said?\" What should she say?",
+      "choices": [
+        "Sorry, what time you did say?",
+        "Sorry, what time did you said?",
+        "Sorry, what time did you say?",
+        "Sorry, what time are you say?"
+      ],
+      "answer": 2,
+      "steps": [
+        "เขาพูดไปแล้ว ใช้ did",
+        "เรียงเป็น what time + did + you + say"
+      ],
+      "trap": "เรียงคำแบบไทยว่า กี่โมง คุณ พูด",
+      "why": [
+        "did ต้องอยู่หน้า you ไม่ใช่หลัง",
+        "มี did แล้ว คำกริยาต้องกลับเป็น say ไม่ใช่ said",
+        "คำถามต้องมี did หน้า you แล้วใช้ say แบบเดิม",
+        "are ใช้กับ say แบบนี้ไม่ได้ เรื่องที่พูดไปแล้วใช้ did"
+      ],
+      "unit": "conv-phone",
+      "form": "error"
+    },
+    {
+      "id": "conv-phone-p29",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.clarifying",
+      "stem": "At a school office.\nA: Both parents have to sign this form.\nB: ______\nA: No, I need two names. The father and the mother.",
+      "choices": [
+        "So do you need two names?",
+        "So can I sign it alone?",
+        "So we both have to sign it?",
+        "So where do we sign it?"
+      ],
+      "answer": 1,
+      "steps": [
+        "Both parents แปลว่าทั้งพ่อและแม่",
+        "A ตอบ No แล้วย้ำว่าสองชื่อ B ต้องเพิ่งเข้าใจว่าคนเดียวก็พอ"
+      ],
+      "trap": "เลือกข้อที่ตรงกับบรรทัดแรก ทั้งที่ A ตอบ No",
+      "why": [
+        "เข้าใจถูกแล้วว่าต้องมีสองชื่อ A ต้องตอบ Yes",
+        "ถามว่างั้นฉันเซ็นคนเดียวได้ไหม A ตอบว่าไม่ได้ ต้องมีสองชื่อ",
+        "เข้าใจถูกแล้วว่าต้องเซ็นทั้งคู่ A ต้องตอบ Yes",
+        "ถามว่าเซ็นตรงไหน ตอบด้วย No ไม่ได้"
+      ],
+      "unit": "conv-phone",
+      "form": "gap"
+    },
+    {
+      "id": "conv-phone-p30",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.clarifying",
+      "stem": "A: That's ninety baht, please.\nB: Nineteen?\nA: No, ninety. Nine-zero.\nWhy does A say \"nine-zero\"?",
+      "choices": [
+        "To agree that B is right",
+        "To give B a phone number",
+        "To ask B to pay less money",
+        "To make the number clear to B"
+      ],
+      "answer": 3,
+      "steps": [
+        "B ได้ยินเป็น nineteen (19)",
+        "A แก้เป็น ninety (90) แล้วอ่านทีละตัว nine-zero ให้ชัด"
+      ],
+      "trap": "ข้ามคำว่า No แล้วคิดว่า A เห็นด้วย",
+      "why": [
+        "A ตอบ No แสดงว่า B ฟังผิด",
+        "ตัวเลขนี้คือราคา ไม่ใช่เบอร์โทร",
+        "ราคายัง 90 เท่าเดิม ไม่ได้ให้จ่ายน้อยลง",
+        "nineteen กับ ninety เสียงคล้ายกัน A จึงอ่านทีละตัวให้ชัด"
+      ],
+      "unit": "conv-phone",
+      "form": "reason"
+    },
+    {
+      "id": "conv-phone-p31",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.clarifying",
+      "stem": "A: ______\nB: It's T-A-N. Just three letters.",
+      "choices": [
+        "How do you spell your name?",
+        "What does your name mean?",
+        "How many names do you have?",
+        "Who gave you your name?"
+      ],
+      "answer": 0,
+      "steps": [
+        "T-A-N พูดทีละตัวอักษร คือการสะกด",
+        "three letters แปลว่าสามตัวอักษร"
+      ],
+      "trap": "เห็นเลข three แล้วเลือกข้อที่ถามว่ากี่",
+      "why": [
+        "ถามว่าชื่อคุณสะกดยังไง B บอกทีละตัวอักษร",
+        "ถามความหมายของชื่อ B ต้องบอกว่าแปลว่าอะไร",
+        "ถามว่ามีกี่ชื่อ ต้องตอบจำนวนชื่อ ไม่ใช่จำนวนตัวอักษร",
+        "ถามว่าใครตั้งชื่อให้ ต้องตอบเป็นคน"
+      ],
+      "unit": "conv-phone",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-phone-p32",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.clarifying",
+      "stem": "Put these lines in the right order.\n(1) Did you say fifteen?\n(2) Your bus leaves from Stop 50.\n(3) Great, thanks. I can see it now.\n(4) No, fifty. It's the last one on the left.",
+      "choices": [
+        "(1) (4) (2) (3)",
+        "(2) (1) (3) (4)",
+        "(2) (1) (4) (3)",
+        "(2) (4) (1) (3)"
+      ],
+      "answer": 2,
+      "steps": [
+        "(2) บอกเลข (1) ถามกลับด้วยเลขผิด",
+        "(4) แก้ว่า 50 แล้วบอกทาง (3) ขอบคุณ"
+      ],
+      "trap": "วาง Did you say ไว้ก่อนทั้งที่ยังไม่มีใครพูดอะไร",
+      "why": [
+        "(1) ถามว่าคุณพูดว่า 15 ใช่ไหม ต้องมีคนพูดเลขมาก่อน",
+        "(3) ขอบคุณว่าเห็นแล้ว ทั้งที่ยังไม่มีใครแก้เลขให้",
+        "บอกป้าย 50 อีกคนได้ยินเป็น 15 จึงแก้ให้ แล้วอีกคนก็มองเห็นป้าย",
+        "No, fifty เป็นการแก้ ต้องมีคนพูดเลขผิดก่อน"
+      ],
+      "unit": "conv-phone",
+      "form": "order"
+    },
+    {
+      "id": "conv-phone-p33",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.phone",
+      "stem": "You answer the phone at work. The caller wants Ms. Kaew. She is at her desk, but she is talking on another phone. What do you say?",
+      "choices": [
+        "She's on another line. Would you like to hold?",
+        "Speaking. How can I help you today?",
+        "She's out of the office. Can I take a message?",
+        "She's on another line. I'll put you through now."
+      ],
+      "answer": 0,
+      "steps": [
+        "talking on another phone คือ on another line",
+        "คนโทรรอได้ จึงถามว่าจะถือสายรอไหม"
+      ],
+      "trap": "อ่านแค่ท่อนแรกแล้วเลือก ทั้งที่มีสองข้อขึ้นต้นเหมือนกัน",
+      "why": [
+        "บอกว่าติดอีกสาย แล้วถามว่าจะถือสายรอไหม ตรงกับสถานการณ์",
+        "Speaking แปลว่าฉันคือคุณแก้ว แต่คุณไม่ใช่",
+        "เธอนั่งอยู่ที่โต๊ะ ไม่ได้ออกไปข้างนอก",
+        "ท่อนแรกถูก แต่เธอติดสายอยู่ โอนไปตอนนี้ก็คุยไม่ได้"
+      ],
+      "unit": "conv-phone",
+      "form": "case"
+    },
+    {
+      "id": "conv-phone-p34",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.phone",
+      "stem": "A secretary says, \"I'm afraid he's not available.\" Which of these is NOT a possible reason?",
+      "choices": [
+        "He's on another line.",
+        "He's away on holiday.",
+        "He's free all morning.",
+        "He's in a meeting."
+      ],
+      "answer": 2,
+      "steps": [
+        "not available แปลว่าไม่ว่าง ไม่สะดวกรับสาย",
+        "free แปลว่าว่าง ตรงข้ามกัน"
+      ],
+      "trap": "ไม่ทันเห็นว่าคำถามถามหาข้อที่เป็นไปไม่ได้",
+      "why": [
+        "แปลว่ากำลังคุยอีกสาย เป็นเหตุผลที่รับสายไม่ได้",
+        "แปลว่าไปเที่ยววันหยุด เป็นเหตุผลที่รับสายไม่ได้",
+        "แปลว่าเขาว่างทั้งเช้า ถ้าว่างก็รับสายได้",
+        "แปลว่าติดประชุม เป็นเหตุผลที่รับสายไม่ได้"
+      ],
+      "unit": "conv-phone",
+      "form": "not"
+    },
+    {
+      "id": "conv-phone-p35",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.clarifying",
+      "stem": "A customer says on the phone, \"My number ends in oh, double four, nine.\" What are the last four numbers?",
+      "choices": [
+        "0249",
+        "0499",
+        "0449",
+        "8449"
+      ],
+      "answer": 2,
+      "steps": [
+        "oh คือ 0",
+        "double four คือเลข 4 สองตัวติดกัน ได้ 44",
+        "ปิดท้ายด้วย nine ได้ 0449"
+      ],
+      "trap": "ได้ยิน double แล้วเขียนเลข 2",
+      "why": [
+        "double ไม่ได้แปลว่าเขียนเลข 2 แต่แปลว่าเลขตัวต่อไปมี 2 ตัวติดกัน",
+        "เลขที่มี 2 ตัวคือเลขที่ตามหลัง double คือ 4 ไม่ใช่ 9",
+        "oh คือ 0 double four คือ 44 แล้วตามด้วย 9",
+        "oh คือเลขศูนย์ ไม่ใช่ 8 (eight)"
+      ],
+      "unit": "conv-phone",
+      "form": "case"
+    },
+    {
+      "id": "conv-phone-p36",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.phone",
+      "stem": "A: Did you speak to the bank?\nB: No. I called three times, but ______.\nA: Try again after lunch. Fewer people call then.",
+      "choices": [
+        "the line was busy",
+        "I was put through",
+        "I left a message",
+        "I had the wrong number"
+      ],
+      "answer": 0,
+      "steps": [
+        "B ไม่ได้คุยกับธนาคาร ทั้งที่โทรไป 3 ครั้ง",
+        "Fewer people call then. แปลว่าช่วงนั้นคนโทรน้อยกว่า ปัญหาจึงเป็นสายไม่ว่าง",
+        "the line was busy แปลว่าสายไม่ว่าง"
+      ],
+      "trap": "ไม่อ่านบรรทัดหลังที่บอกว่าหลังเที่ยงคนโทรไม่เยอะ",
+      "why": [
+        "แปลว่าสายไม่ว่าง โทรไม่ติด A จึงแนะนำให้โทรช่วงที่คนโทรน้อย",
+        "แปลว่าเขาโอนสายให้แล้ว ก็ต้องได้คุย แต่ B บอกว่าไม่ได้คุย",
+        "แปลว่าฝากข้อความไว้แล้ว ซึ่งไม่เกี่ยวกับเรื่องที่มีคนโทรเยอะ",
+        "แปลว่าโทรผิดเบอร์ ถ้าผิดเบอร์ต้องหาเบอร์ใหม่ รอให้คนโทรน้อยลงก็ไม่ช่วย"
+      ],
+      "unit": "conv-phone",
+      "form": "gap"
+    }
+  ]
+}

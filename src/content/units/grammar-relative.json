@@ -1,0 +1,1378 @@
+{
+  "id": "grammar-relative",
+  "skill": "en-grammar",
+  "order": 1117,
+  "title": "who, which, whose, where: คำว่า ที่ ในภาษาอังกฤษใช้คำไหน",
+  "minutes": 15,
+  "goal": "ดูคำนามข้างหน้าและดูว่าข้างหลังขาดอะไร แล้วเลือก who, which, that, whose, where หรือ whom ได้ถูก",
+  "patterns": [
+    "en-grammar.relative-clause"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "The woman _____ lives next door has six cats.",
+        "options": [
+          {
+            "text": "which",
+            "why": "which ใช้กับสิ่งของ แต่ woman เป็นคน"
+          },
+          {
+            "text": "who",
+            "why": "woman เป็นคน ใช้ who แปลว่า ผู้หญิงที่อยู่บ้านข้าง ๆ มีแมวหกตัว"
+          },
+          {
+            "text": "she",
+            "why": "มีกริยาหลัก has อยู่แล้ว ถ้าใส่ she จะเป็นสองประโยคที่ไม่มีคำเชื่อม"
+          },
+          {
+            "text": "whose",
+            "why": "whose แปลว่า ที่ ... ของเขา ต้องมีคำนามตามติด แต่ข้างหลังเป็นกริยา lives"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "who ใช้กับคน which ใช้กับสิ่งของ that ใช้ได้ทั้งสองอย่าง",
+      "paragraphs": [
+        "ไทยพูดว่า ผู้ชายที่ขายปลา และ ปลาที่เราซื้อ ใช้คำว่า ที่ เหมือนกัน ส่วนอังกฤษต้องดูคำนามข้างหน้าก่อนว่าเป็นคนหรือเป็นของ",
+        "คำพวกนี้ช่วยรวมสองประโยคเป็นประโยคเดียว เช่น The man is my uncle. กับ The man sells fish. รวมได้เป็น The man who sells fish is my uncle. (ผู้ชายที่ขายปลาเป็นลุงฉัน) ตั้งแต่ who ถึง fish เป็นส่วนขยาย คือส่วนที่บอกเพิ่มว่าผู้ชายคนไหน"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "ใช้กับ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "who",
+            "คน",
+            "the girl who won เด็กผู้หญิงที่ชนะ"
+          ],
+          [
+            "which",
+            "สิ่งของ สัตว์ (สัตว์เลี้ยงที่รักเหมือนคน บางคนใช้ who)",
+            "the pen which I use ปากกาที่ฉันใช้"
+          ],
+          [
+            "that",
+            "ได้ทั้งคนและของ",
+            "the girl that won เด็กที่ชนะ, the pen that I use ปากกาที่ฉันใช้"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The doctor _____ checked my eyes was kind. (who / which)\nหมอที่ตรวจตาฉันใจดี",
+          "notes": [
+            "คำนามหน้าช่องว่างคือ The doctor (หมอ) เป็นคน",
+            "ใช้ who"
+          ],
+          "answer": "The doctor who checked my eyes was kind."
+        },
+        {
+          "show": "The bus _____ goes to the beach is blue. (who / which)\nรถเมล์ที่ไปทะเลเป็นสีน้ำเงิน",
+          "notes": [
+            "คำนามหน้าช่องว่างคือ The bus (รถเมล์) เป็นของ",
+            "ใช้ which"
+          ],
+          "answer": "The bus which goes to the beach is blue."
+        },
+        {
+          "show": "The bus driver _____ helped me was kind. (who / which)\nคนขับรถเมล์ที่ช่วยฉันใจดี",
+          "notes": [
+            "มีคำว่า bus เหมือนกัน แต่ bus แค่บอกว่าขับอะไร",
+            "คำนามตัวจริงคือ driver (คนขับ) เป็นคน ใช้ who"
+          ],
+          "answer": "The bus driver who helped me was kind."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "กริยาหลัง who ต้องดูคำนามข้างหน้าว่ามีหนึ่งหรือหลาย",
+      "paragraphs": [
+        "ตัว who, which, that ไม่บอกว่ามีหนึ่งหรือหลาย ให้มองย้อนไปที่คำนามข้างหน้า the girl who sits มีคนเดียว กริยามี s ส่วน the girls who sit มีหลายคน กริยาไม่มี s",
+        "ถ้าหลัง who มีคนใหม่โผล่มาก่อนกริยา คนใหม่นั้นเป็นประธาน ให้กริยาตามคนใหม่"
+      ],
+      "examples": [
+        {
+          "show": "The girl who _____ next to me is Fon. (sit / sits)\nเด็กผู้หญิงที่นั่งข้างฉันคือฝน",
+          "notes": [
+            "หลัง who เป็นช่องว่างของกริยาเลย มองย้อนไปข้างหน้า",
+            "the girl มีคนเดียว ใช้ sits"
+          ],
+          "answer": "The girl who sits next to me is Fon."
+        },
+        {
+          "show": "The girls who _____ next to me are sisters. (sit / sits)\nเด็กผู้หญิงที่นั่งข้างฉันเป็นพี่น้องกัน",
+          "notes": [
+            "คราวนี้ข้างหน้าเป็น the girls มีหลายคน",
+            "ใช้ sit ไม่มี s"
+          ],
+          "answer": "The girls who sit next to me are sisters."
+        },
+        {
+          "show": "The girl who my brothers _____ is from Laos. (like / likes)\nผู้หญิงที่พี่ชายของฉันชอบเป็นคนลาว",
+          "notes": [
+            "หลัง who มี my brothers (พวกพี่ชาย) มาก่อนกริยา",
+            "พี่ชายเป็นคนชอบ จึงเป็นประธานของ like และมีหลายคน ใช้ like"
+          ],
+          "answer": "The girl who my brothers like is from Laos."
+        }
+      ],
+      "list": [
+        "กริยาหลักของประโยคก็ต้องดูเหมือนกัน ขีดส่วนขยายทิ้งก่อน The girls who sit next to me are sisters. เหลือ The girls are sisters."
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "มี who แล้ว ไม่ใส่ he หรือ it ซ้ำอีก",
+      "paragraphs": [
+        "who, which, that แทนคนหรือของนั้นไปแล้ว ข้างหลังจึงมีที่ว่างอยู่หนึ่งที่ เช่น the man who called ว่างตรงคนโทร และ the cake which you made ว่างตรงของที่ทำ",
+        "ตรงนี้พลาดง่าย เพราะไทยพูดว่า คนที่เขาโทรมา ได้ ส่วนอังกฤษห้ามเอา he หรือ it ไปใส่ในที่ว่างนั้น"
+      ],
+      "examples": [
+        {
+          "show": "The man who _____ this morning was my boss. (called / he called)\nคนที่โทรมาเมื่อเช้าคือหัวหน้าฉัน",
+          "notes": [
+            "who ทำหน้าที่เป็นคนโทรอยู่แล้ว",
+            "ใส่ he อีกจะซ้ำ ใช้ called"
+          ],
+          "answer": "The man who called this morning was my boss."
+        },
+        {
+          "show": "The cake which you _____ was very good. (made / made it)\nเค้กที่คุณทำอร่อยมาก",
+          "notes": [
+            "which แทนเค้กไปแล้ว",
+            "ใส่ it ที่แปลว่าเค้กอีกจะซ้ำ ใช้ made"
+          ],
+          "answer": "The cake which you made was very good."
+        },
+        {
+          "show": "The cake was very good. You _____ yesterday. (made / made it)\nเค้กอร่อยมาก คุณทำมันเมื่อวาน",
+          "notes": [
+            "คราวนี้ไม่มี which เป็นประโยคใหม่",
+            "made ต้องบอกว่าทำอะไร จึงต้องมี it"
+          ],
+          "answer": "The cake was very good. You made it yesterday."
+        }
+      ],
+      "list": [
+        "หน้ากริยาหลักก็ไม่ใส่ he ซ้ำ ผิด: The man who called he is my boss. ถูก: The man who called is my boss. (คนที่โทรมาคือหัวหน้าฉัน)",
+        "ดูให้ดีว่าที่ว่างอยู่ตรงไหน the boy who hit Tom คือเด็กที่ตีทอม ส่วน the boy who Tom hit คือเด็กที่ทอมตี"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "บางประโยคไม่มี who หรือ that เลย: the film we saw",
+      "paragraphs": [
+        "the film that we saw (หนังที่เราดู) ตัด that ออกเหลือ the film we saw ได้ ความหมายเท่าเดิม",
+        "ตัดได้เมื่อข้างหลังมีคนใหม่มาเป็นประธาน เช่น we saw ถ้าข้างหลังเป็นกริยาเลย ต้องเก็บ who, which หรือ that ไว้ ส่วน whose ตัดไม่ได้เลย"
+      ],
+      "examples": [
+        {
+          "show": "The film _____ last night was funny. (we saw / saw)\nหนังที่เราดูเมื่อคืนตลก",
+          "notes": [
+            "กริยาหลักคือ was แล้ว ช่องว่างบอกว่าหนังเรื่องไหน",
+            "we saw ย่อมาจาก that we saw ส่วน saw เฉย ๆ จะเป็นกริยาหลักอีกตัว"
+          ],
+          "answer": "The film we saw last night was funny."
+        },
+        {
+          "show": "The man _____ here is my uncle. (works / who works)\nผู้ชายที่ทำงานที่นี่เป็นลุงฉัน",
+          "notes": [
+            "ตรงนี้ไม่มีคนใหม่ ผู้ชายคนนั้นทำงานเอง",
+            "ตัด who ไม่ได้ ใช้ who works"
+          ],
+          "answer": "The man who works here is my uncle."
+        },
+        {
+          "show": "The woman we met _____ a doctor. (is / she is)\nผู้หญิงที่เราพบเป็นหมอ",
+          "notes": [
+            "we met (ที่เราพบ) เป็นส่วนขยาย ขีดทิ้ง เหลือ The woman _____ a doctor.",
+            "มีประธานแล้ว ขาดแค่กริยา ใช้ is"
+          ],
+          "answer": "The woman we met is a doctor."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "whose ที่ ... ของเขา: ต้องมีคำนามตามติด",
+      "paragraphs": [
+        "The boy is sad. กับ His bike is broken. รวมได้เป็น The boy whose bike is broken is sad. (เด็กที่จักรยานพังกำลังเศร้า) คำว่า whose มาแทน his",
+        "วิธีดู มองคำที่ติดหลังช่องว่าง ถ้าเป็นคำนามเปล่า ๆ อย่าง bike, house, son แล้วอ่านเป็น ของเขา ได้ ใช้ whose"
+      ],
+      "examples": [
+        {
+          "show": "I know a man _____ son is a pilot. (who / whose)\nฉันรู้จักผู้ชายคนหนึ่งที่ลูกชายเป็นนักบิน",
+          "notes": [
+            "หลังช่องว่างคือ son (ลูกชาย) เป็นลูกของเขา",
+            "ใช้ whose"
+          ],
+          "answer": "I know a man whose son is a pilot."
+        },
+        {
+          "show": "I know a man _____ is a pilot. (who / whose)\nฉันรู้จักผู้ชายคนหนึ่งที่เป็นนักบิน",
+          "notes": [
+            "หลังช่องว่างเป็นกริยา is เลย ไม่มีคำนาม",
+            "ใช้ who"
+          ],
+          "answer": "I know a man who is a pilot."
+        },
+        {
+          "show": "They live in a house _____ roof is blue. (which / whose)\nเขาอยู่ในบ้านที่หลังคาเป็นสีน้ำเงิน",
+          "notes": [
+            "หลังช่องว่างคือ roof (หลังคา) เป็นหลังคาของบ้าน",
+            "whose ใช้กับสิ่งของได้ด้วย"
+          ],
+          "answer": "They live in a house whose roof is blue."
+        }
+      ],
+      "list": [
+        "who's อ่านเหมือน whose แต่ย่อมาจาก who is หรือ who has เช่น a man who's late (ผู้ชายที่มาสาย) ลองอ่านเป็น who is กับ who has ถ้าไม่ได้ความทั้งคู่ ใช้ whose"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เป็นสถานที่ ไม่ได้ใช้ where เสมอ: ดูว่าข้างหลังขาดอะไรไหม",
+      "paragraphs": [
+        "เอามือปิดตั้งแต่ต้นจนถึงช่องว่าง แล้วอ่านที่เหลือ ถ้าครบแล้ว รู้ว่าใครทำอะไร ใช้ where ถ้ายังขาดคนทำหรือขาดสิ่งที่ถูกทำ ใช้ which"
+      ],
+      "examples": [
+        {
+          "show": "This is the shop _____ I buy my bread. (where / which)\nนี่คือร้านที่ฉันซื้อขนมปัง",
+          "notes": [
+            "ที่เหลือคือ I buy my bread (ฉันซื้อขนมปัง) ครบแล้ว",
+            "ใช้ where"
+          ],
+          "answer": "This is the shop where I buy my bread."
+        },
+        {
+          "show": "This is the shop _____ sells good bread. (where / which)\nนี่คือร้านที่ขายขนมปังอร่อย",
+          "notes": [
+            "ที่เหลือคือ sells good bread ขาดคนขาย",
+            "which มาเป็นคนขาย คือร้านนั้นเอง"
+          ],
+          "answer": "This is the shop which sells good bread."
+        },
+        {
+          "show": "This is the shop _____ my uncle built. (where / which)\nนี่คือร้านที่ลุงฉันสร้าง",
+          "notes": [
+            "ที่เหลือคือ my uncle built (ลุงสร้าง) ยังขาดว่าสร้างอะไร",
+            "สิ่งที่ถูกสร้างคือร้านนั้นเอง ใช้ which"
+          ],
+          "answer": "This is the shop which my uncle built."
+        }
+      ],
+      "list": [
+        "ถ้าคำนามข้างหน้าเป็นเวลา และข้างหลังครบแล้ว ใช้ when เช่น I remember the day when we met. (ฉันจำวันที่เราพบกันได้)",
+        "ถ้าคำนามข้างหน้าคือ the reason (เหตุผล) และข้างหลังครบแล้ว ใช้ why เช่น Tell me the reason why you left. (บอกเหตุผลที่คุณไปหน่อย)",
+        "กริยาสี่ตัวนี้ ถ้ายังไม่มีคำนามตามหลังถือว่าขาด: visit (ไปเที่ยว ไปเยี่ยม) build (สร้าง) own (เป็นเจ้าของ) like (ชอบ) เช่น the town which we visited (เมืองที่เราไปเที่ยว)"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "ดูส่วนที่อยู่หลังช่องว่าง ครบแล้วใช้ where ยังขาดใช้ which",
+        "groups": [
+          "where",
+          "which"
+        ],
+        "items": [
+          {
+            "text": "the park _____ we play football",
+            "group": 0,
+            "why": "we play football (เราเล่นฟุตบอล) ครบแล้ว"
+          },
+          {
+            "text": "the park _____ is near my house",
+            "group": 1,
+            "why": "is near my house ขาดประธาน which จึงมาเป็นประธาน"
+          },
+          {
+            "text": "the town _____ I was born",
+            "group": 0,
+            "why": "I was born (ฉันเกิด) ครบแล้ว แปลว่า เมืองที่ฉันเกิด"
+          },
+          {
+            "text": "the town _____ we visited in May",
+            "group": 1,
+            "why": "we visited (เราไปเที่ยว) ขาดว่าไปเที่ยวที่ไหน สิ่งที่ขาดคือเมืองนั้นเอง"
+          },
+          {
+            "text": "the room _____ has two windows",
+            "group": 1,
+            "why": "has two windows ขาดประธาน แปลว่า ห้องที่มีหน้าต่างสองบาน"
+          },
+          {
+            "text": "the room _____ the baby sleeps",
+            "group": 0,
+            "why": "the baby sleeps (ทารกนอน) ครบแล้ว sleep ไม่ต้องมีอะไรตามหลัง"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "หลัง to, in, of: ใช้ whom กับคน ใช้ which กับของ",
+      "paragraphs": [
+        "to, in, with, of เป็นบุพบท บางทีย้ายมาอยู่หน้าคำว่า ที่ เช่น the man to whom I spoke (ผู้ชายที่ฉันคุยด้วย) ติดหลังบุพบทแบบนี้ใช้ whom กับคน which กับของ และใช้ that ไม่ได้"
+      ],
+      "examples": [
+        {
+          "show": "The man to _____ I spoke was friendly. (whom / that)\nผู้ชายที่ฉันคุยด้วยเป็นมิตร",
+          "notes": [
+            "ติดหลัง to และเป็นคน",
+            "ใช้ whom ส่วน that ตามหลังบุพบทไม่ได้"
+          ],
+          "answer": "The man to whom I spoke was friendly."
+        },
+        {
+          "show": "The house in _____ they live is very old. (which / where)\nบ้านที่เขาอยู่เก่ามาก",
+          "notes": [
+            "ติดหลัง in และเป็นของ ใช้ which",
+            "where แปลว่า ในที่นั้น อยู่แล้ว มี in อีกจะซ้ำ"
+          ],
+          "answer": "The house in which they live is very old. พูดว่า The house where they live ก็ได้"
+        },
+        {
+          "show": "The man _____ I spoke to was friendly. (who / to whom)\nผู้ชายที่ฉันคุยด้วยเป็นมิตร",
+          "notes": [
+            "คราวนี้ to ไปอยู่ท้าย I spoke to แล้ว ใส่ to ข้างหน้าอีกจะซ้ำ",
+            "ใช้ who"
+          ],
+          "answer": "The man who I spoke to was friendly."
+        }
+      ],
+      "list": [
+        "ของก็เหมือนกัน ย้ายบุพบทไปท้ายได้ เช่น the house which they live in ตรงนี้ใช้ where ไม่ได้ เพราะ live in ยังขาดว่าอยู่ในอะไร",
+        "ในภาษาทางการ whom ไม่ต้องมีบุพบทก็ได้ ถ้าคนนั้นเป็นฝ่ายโดนทำ เช่น the man whom I met (ผู้ชายที่ฉันเจอ) แต่ถ้าเขาเป็นคนทำเอง ต้องใช้ who เช่น the man who met me (ผู้ชายที่มาเจอฉัน)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "มีจุลภาคคั่น: ใช้ that ไม่ได้ และตัดทิ้งไม่ได้",
+      "paragraphs": [
+        "ถ้ารู้อยู่แล้วว่าใครหรือที่ไหน เช่น เป็นชื่อ ส่วนที่ตามมาเป็นแค่เรื่องแถม จะมีจุลภาค (,) คั่นหน้าและหลัง ตรงนี้ใช้ who กับคน which กับของ แต่ใช้ that ไม่ได้",
+        "whose กับ where ใช้หลังจุลภาคได้ตามปกติ เช่น Lampang, where I was born, is small. (ลำปางที่ฉันเกิดเป็นเมืองเล็ก)"
+      ],
+      "examples": [
+        {
+          "show": "My father, _____ is 70, still drives. (who / that)\nพ่อฉันซึ่งอายุ 70 แล้วยังขับรถอยู่",
+          "notes": [
+            "พ่อมีคนเดียว รู้แล้วว่าใคร จึงมีจุลภาคคั่น",
+            "หลังจุลภาคใช้ who"
+          ],
+          "answer": "My father, who is 70, still drives."
+        },
+        {
+          "show": "The man _____ is driving that bus is my father. (that / which)\nคนที่ขับรถเมล์คันนั้นคือพ่อฉัน",
+          "notes": [
+            "คราวนี้ไม่มีจุลภาค ต้องบอกว่าผู้ชายคนไหน",
+            "that ใช้กับคนได้ ส่วน which ใช้กับของ"
+          ],
+          "answer": "The man that is driving that bus is my father."
+        },
+        {
+          "show": "Lampang, _____ is in the north, has many old houses. (which / that)\nลำปางซึ่งอยู่ทางเหนือมีบ้านเก่าเยอะ",
+          "notes": [
+            "Lampang เป็นชื่อเมือง มีจุลภาคคั่น",
+            "ใช้ which"
+          ],
+          "answer": "Lampang, which is in the north, has many old houses."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "หลังจุลภาค: both of whom ทั้งคู่ และ which ที่แทนทั้งเรื่อง",
+      "paragraphs": [
+        "จุลภาค (,) ยังไม่จบประโยค ถ้าจะพูดต่อด้วยอีกกริยาหนึ่ง ต้องมีคำที่เชื่อมได้ whom กับ which เชื่อมได้ ส่วน them กับ it เชื่อมไม่ได้"
+      ],
+      "examples": [
+        {
+          "show": "He has two sons, both of _____ are doctors. (them / whom)\nเขามีลูกชายสองคน ทั้งคู่เป็นหมอ",
+          "notes": [
+            "หน้า both เป็นจุลภาค ยังอยู่ในประโยคเดิม ต้องมีคำเชื่อม",
+            "ติดหลัง of และเป็นคน ใช้ whom"
+          ],
+          "answer": "He has two sons, both of whom are doctors."
+        },
+        {
+          "show": "He has two sons. Both of _____ are doctors. (them / whom)\nเขามีลูกชายสองคน ทั้งคู่เป็นหมอ",
+          "notes": [
+            "คราวนี้เป็นจุด ขึ้นประโยคใหม่แล้ว ไม่ต้องเชื่อม",
+            "ใช้ them"
+          ],
+          "answer": "He has two sons. Both of them are doctors."
+        },
+        {
+          "show": "He came late, _____ made the boss angry. (which / that)\nเขามาสาย ซึ่งทำให้หัวหน้าโกรธ",
+          "notes": [
+            "สิ่งที่ทำให้โกรธคือเรื่องที่เขามาสาย ทั้งเรื่อง ไม่ใช่คำนามคำเดียว",
+            "แทนทั้งเรื่องใช้ which"
+          ],
+          "answer": "He came late, which made the boss angry."
+        }
+      ],
+      "list": [
+        "ถ้าเป็นของ ใช้ of which เช่น We have two rooms, one of which is empty. (เรามีสองห้อง ห้องหนึ่งว่าง)"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "The old woman _____ fence we painted gave us some cakes, _____ were still warm.\n(1) who / which\n(2) whose / that\n(3) whose / which\n(4) who / that",
+      "steps": [
+        "ช่องแรก คำที่ติดหลังช่องว่างคือ fence (รั้ว) เป็นคำนาม และเป็นรั้วของหญิงชรา ใช้ whose",
+        "ตัดข้อ 1 กับข้อ 4 ที่ใช้ who ทิ้ง",
+        "ช่องหลัง คำนามข้างหน้าคือ some cakes (ขนม) เป็นของ และมีจุลภาคคั่น ใช้ that ไม่ได้",
+        "เหลือ which"
+      ],
+      "answer": "ข้อ 3 whose / which แปลว่า หญิงชราที่เราทาสีรั้วให้ เอาขนมมาให้เรา ขนมยังอุ่นอยู่เลย"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "The hospital _____ my sister works has its own garden.\n(who / whose / which / where)",
+      "given": [
+        "คำนามข้างหน้าคือ The hospital (โรงพยาบาล) ไม่ใช่คน ตัด who",
+        "หลังช่องว่างคือ my sister ไม่ใช่คำนามเปล่า ๆ ที่เป็นของโรงพยาบาล ตัด whose",
+        "ปิดข้างหน้า เหลือ my sister works (พี่สาวฉันทำงาน)"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ครบแล้วหรือยังขาด เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "which",
+            "why": "ใช้ which เมื่อข้างหลังขาดอะไรไป แต่ my sister works ครบแล้ว"
+          },
+          {
+            "text": "where",
+            "why": "my sister works ครบแล้ว ใช้ where แปลว่า โรงพยาบาลที่พี่สาวฉันทำงานมีสวนของตัวเอง"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "The neighbours _____ dog barks all night are moving out.",
+      "given": [
+        "กริยาหลักคือ are moving out (กำลังจะย้ายออก) ช่องว่างจึงอยู่ในส่วนขยายที่บอกว่าเพื่อนบ้านคนไหน"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "who",
+            "why": "dog barks (หมาเห่า) ครบแล้ว ไม่เหลือที่ให้ who"
+          },
+          {
+            "text": "which",
+            "why": "which ใช้กับของ และหลังช่องว่างเป็น หมาของเขา"
+          },
+          {
+            "text": "who's",
+            "why": "ลองอ่านเป็น who is dog barks ไม่ได้ความ"
+          },
+          {
+            "text": "whose",
+            "why": "dog เป็นคำนาม และเป็นหมาของเขา แปลว่า เพื่อนบ้านที่หมาเห่าทั้งคืนกำลังจะย้ายออก"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The bag _____ in the taxi had all my keys in it.",
+        "options": [
+          {
+            "text": "which I left it",
+            "why": "which แทนกระเป๋าไปแล้ว ใส่ it อีกจะซ้ำ"
+          },
+          {
+            "text": "I left",
+            "why": "ย่อมาจาก that I left แปลว่า กระเป๋าที่ฉันลืมไว้ในแท็กซี่มีกุญแจของฉันอยู่ทุกดอก"
+          },
+          {
+            "text": "I left it",
+            "why": "ไม่มีคำเชื่อม แต่มีประโยคเต็ม I left it แทรกอยู่กลางประโยค"
+          },
+          {
+            "text": "who I left",
+            "why": "who ใช้กับคน กระเป๋าเป็นของ"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The two officers to _____ I gave the form were very helpful.",
+        "options": [
+          {
+            "text": "whom",
+            "why": "ติดหลัง to และ officers เป็นคน แปลว่า เจ้าหน้าที่สองคนที่ฉันยื่นแบบฟอร์มให้ช่วยเหลือดีมาก"
+          },
+          {
+            "text": "that",
+            "why": "that ตามหลังบุพบท to ไม่ได้"
+          },
+          {
+            "text": "which",
+            "why": "which ใช้กับของ แต่ officers เป็นคน"
+          },
+          {
+            "text": "them",
+            "why": "them เชื่อมประโยคไม่ได้ จะเหลือกริยาหลักสองตัวคือ gave กับ were"
+          }
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี แยกกลับเป็นสองประโยค",
+    "question": "The café _____ we had lunch was full of tourists.\n(1) which\n(2) where\n(3) who\n(4) whose",
+    "steps": [
+      "ประโยคแรกคือส่วนหลัก The café was full of tourists. (ร้านกาแฟมีนักท่องเที่ยวเต็มเลย)",
+      "ประโยคที่สองคือส่วนขยาย ลองพูดเป็นประโยคเต็ม We had lunch there. (เรากินมื้อเที่ยงที่นั่น)",
+      "ดูคำที่ใช้แทนร้าน he กลายเป็น who, his กลายเป็น whose, it กลายเป็น which, there กลายเป็น where",
+      "ตรงนี้ใช้ there จึงเป็น where"
+    ],
+    "answer": "ข้อ 2 where แปลว่า ร้านกาแฟที่เรากินมื้อเที่ยงมีนักท่องเที่ยวเต็มเลย"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "grl-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The boy _____ broke the window ran away.",
+        "choices": [
+          "which",
+          "whose",
+          "who",
+          "he"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำนามหน้าช่องว่างคือ The boy (เด็กผู้ชาย) เป็นคน",
+          "หลังช่องว่างเป็นกริยา broke (ทำแตก) ใช้ who",
+          "แปลว่า เด็กผู้ชายที่ทำหน้าต่างแตกวิ่งหนีไป"
+        ],
+        "trap": "เห็นว่าเป็นเด็กผู้ชายแล้วใส่ he",
+        "why": [
+          "which ใช้กับของ แต่ boy เป็นคน",
+          "whose ต้องมีคำนามตามติด แต่ตรงนี้ตามด้วยกริยา broke",
+          "boy เป็นคน และหลังช่องว่างเป็นกริยา broke ใช้ who",
+          "he เชื่อมประโยคไม่ได้ broke กับ ran จะเป็นกริยาหลักสองตัว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "Where is the key _____ opens this door?",
+        "choices": [
+          "who",
+          "where",
+          "whose",
+          "which"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำนามหน้าช่องว่างคือ the key (กุญแจ) เป็นของ",
+          "opens this door ขาดว่าอะไรเปิด ใช้ which",
+          "แปลว่า กุญแจที่ใช้เปิดประตูนี้อยู่ไหน"
+        ],
+        "trap": "เห็น Where ต้นประโยคแล้วใส่ where ซ้ำ",
+        "why": [
+          "who ใช้กับคน แต่กุญแจเป็นของ",
+          "opens this door ยังขาดประธาน และ where เป็นประธานไม่ได้",
+          "หลัง whose ต้องเป็นคำนาม แต่ opens เป็นกริยา",
+          "key เป็นของ และหลังช่องว่างขาดประธานของ opens ใช้ which"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The girl _____ shoes are wet is my cousin.",
+        "choices": [
+          "who",
+          "whose",
+          "which",
+          "that"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำที่ติดหลังช่องว่างคือ shoes (รองเท้า) เป็นคำนาม",
+          "เป็นรองเท้าของเด็กผู้หญิง ใช้ whose",
+          "แปลว่า เด็กผู้หญิงที่รองเท้าเปียกเป็นลูกพี่ลูกน้องฉัน"
+        ],
+        "trap": "เห็น The girl เป็นคน แล้วเลือก who โดยไม่ดูคำข้างหลัง",
+        "why": [
+          "หลัง who ตรงนี้มี shoes are wet ที่ครบแล้ว ไม่เหลือที่ให้ who",
+          "shoes เป็นรองเท้าของเธอ ใช้ whose",
+          "which ใช้กับของ คำนามข้างหน้าคือ The girl",
+          "that ไม่ได้แปลว่า ของเธอ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "This is the field _____ we play football after school.",
+        "choices": [
+          "where",
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": 0,
+        "steps": [
+          "ปิดข้างหน้า เหลือ we play football after school (เราเล่นฟุตบอลหลังเลิกเรียน)",
+          "ครบแล้ว ไม่ขาดอะไร ใช้ where",
+          "แปลว่า นี่คือสนามที่เราเล่นฟุตบอลหลังเลิกเรียน"
+        ],
+        "trap": "เห็นว่าสนามเป็นสิ่งของ แล้วใส่ which",
+        "why": [
+          "we play football ครบแล้ว และ field เป็นที่ ใช้ where",
+          "which ใช้เมื่อข้างหลังขาดอะไรไป แต่ we play football ครบแล้ว",
+          "who ใช้กับคน สนามเป็นที่",
+          "หลังช่องว่างเป็น we ไม่ใช่คำนามที่เป็นของสนาม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The people who _____ upstairs make a lot of noise.",
+        "choices": [
+          "lives",
+          "living",
+          "is living",
+          "live"
+        ],
+        "answer": 3,
+        "steps": [
+          "มองย้อนหน้า who เจอ The people (ผู้คน) มีหลายคน",
+          "กริยาของหลายคนไม่มี s ใช้ live",
+          "แปลว่า คนที่อยู่ชั้นบนเสียงดังมาก"
+        ],
+        "trap": "คิดว่า who เป็นคนเดียวเสมอ",
+        "why": [
+          "lives ใช้กับคนเดียว แต่ people มีหลายคน",
+          "หลัง who ต้องมีกริยาที่ครบ living ต้องมี are อยู่ข้างหน้า",
+          "is ใช้กับคนเดียว",
+          "people มีหลายคน กริยาไม่มี s"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The photos that _____ were beautiful.",
+        "choices": [
+          "she took them",
+          "took her",
+          "she took",
+          "her took"
+        ],
+        "answer": 2,
+        "steps": [
+          "that แทน The photos (รูปถ่าย) ไปแล้ว ข้างหลังจึงไม่มี them",
+          "คนถ่ายอยู่หน้ากริยา ใช้ she took",
+          "แปลว่า รูปที่เธอถ่ายสวยมาก"
+        ],
+        "trap": "กลัวว่า took จะไม่มีอะไรตามหลัง แล้วเติม them",
+        "why": [
+          "that แทนรูปไปแล้ว ใส่ them จะซ้ำ",
+          "จะแปลว่า รูปเป็นฝ่ายถ่ายเธอ",
+          "she เป็นคนถ่าย ส่วนรูปมี that แทนแล้ว",
+          "คนทำที่อยู่หน้ากริยาต้องใช้ she ไม่ใช่ her"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "Mr. Ito, _____ teaches music, lives opposite the temple.",
+        "choices": [
+          "that",
+          "who",
+          "which",
+          "he"
+        ],
+        "answer": 1,
+        "steps": [
+          "Mr. Ito เป็นชื่อคน รู้แล้วว่าใคร จึงมีจุลภาค (,) คั่น",
+          "หลังจุลภาคใช้ who ไม่ใช้ that",
+          "แปลว่า คุณอิโตะซึ่งสอนดนตรีอยู่ตรงข้ามวัด"
+        ],
+        "trap": "จำว่า that ใช้ได้กับทุกอย่าง แล้วลืมดูจุลภาค",
+        "why": [
+          "มีจุลภาคคั่นอยู่ ใช้ that ไม่ได้",
+          "เป็นคน และมีจุลภาคคั่น ใช้ who",
+          "which ใช้กับของ Mr. Ito เป็นคน",
+          "he เชื่อมประโยคไม่ได้ จะมีกริยาหลักสองตัวคือ teaches กับ lives"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "Which marked part is NOT correct?\n\nThe farmers [(A) which] grow [(B) these] oranges [(C) live] near [(D) the] river.",
+        "choices": [
+          "(A) which",
+          "(B) these",
+          "(C) live",
+          "(D) the"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำนามหน้า which คือ The farmers (ชาวสวน) เป็นคน",
+          "ต้องแก้ which เป็น who",
+          "แปลว่า ชาวสวนที่ปลูกส้มพวกนี้อยู่ใกล้แม่น้ำ"
+        ],
+        "trap": "เห็น oranges แล้วคิดว่า which พูดถึงส้ม",
+        "why": [
+          "farmers (ชาวสวน) เป็นคน ต้องใช้ who หรือ that",
+          "these ใช้กับ oranges ที่มีหลายลูก ถูกแล้ว",
+          "ประธานคือ farmers มีหลายคน live ไม่มี s ถูกแล้ว",
+          "the river คือแม่น้ำที่รู้กันว่าสายไหน ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grl-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "We visited the house _____ my grandfather built in 1960.",
+        "choices": [
+          "where",
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": 1,
+        "steps": [
+          "ปิดข้างหน้า เหลือ my grandfather built in 1960 (ปู่สร้างเมื่อปี 1960)",
+          "ยังขาดว่าสร้างอะไร ใช้ which มาแทนบ้าน",
+          "แปลว่า เราไปดูบ้านที่ปู่สร้างเมื่อปี 1960"
+        ],
+        "trap": "เห็นบ้านเป็นสถานที่ แล้วใส่ where ทันที",
+        "why": [
+          "my grandfather built ยังขาดสิ่งที่ถูกสร้าง where มาแทนบ้านไม่ได้",
+          "built ยังขาดว่าสร้างอะไร สิ่งนั้นคือบ้าน ใช้ which",
+          "who ใช้กับคน คำนามข้างหน้าคือบ้าน",
+          "my grandfather ไม่ใช่ของบ้าน และมี my อยู่แล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The chair on _____ you are sitting is two hundred years old.",
+        "choices": [
+          "that",
+          "where",
+          "it",
+          "which"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องว่างติดหลังบุพบท on",
+          "เก้าอี้เป็นของ หลังบุพบทใช้ which",
+          "แปลว่า เก้าอี้ที่คุณนั่งอยู่มีอายุสองร้อยปี"
+        ],
+        "trap": "ใช้ that เพราะจำว่าแทน which ได้เสมอ",
+        "why": [
+          "that ตามหลังบุพบท on ไม่ได้",
+          "where แปลว่า ตรงนั้น อยู่แล้ว มี on อีกจะซ้ำ",
+          "it เชื่อมประโยคไม่ได้ จะมีกริยาหลักสองตัวคือ are sitting กับ is",
+          "ติดหลัง on และเก้าอี้เป็นของ ใช้ which"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The woman to _____ he sent the flowers never wrote back.",
+        "choices": [
+          "which",
+          "that",
+          "whom",
+          "her"
+        ],
+        "answer": 2,
+        "steps": [
+          "ช่องว่างติดหลังบุพบท to",
+          "The woman เป็นคน หลังบุพบทใช้ whom",
+          "แปลว่า ผู้หญิงที่เขาส่งดอกไม้ไปให้ไม่เคยเขียนตอบ"
+        ],
+        "trap": "จำว่าหลังบุพบทใช้ her แล้วลืมว่าต้องมีคำเชื่อม",
+        "why": [
+          "which ใช้กับของ คำนามข้างหน้าคือ The woman",
+          "that ตามหลังบุพบท to ไม่ได้",
+          "ติดหลัง to และเป็นคน ใช้ whom",
+          "her เชื่อมประโยคไม่ได้ จะมีกริยาหลักสองตัวคือ sent กับ wrote"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The letters that came this morning _____ all for my brother.",
+        "choices": [
+          "are",
+          "is",
+          "which are",
+          "they are"
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีด that came this morning (ที่มาเมื่อเช้า) ทิ้ง",
+          "เหลือ The letters _____ all for my brother ขาดกริยาหลัก ใช้ are",
+          "แปลว่า จดหมายที่มาเมื่อเช้าเป็นของพี่ชายฉันทั้งหมด"
+        ],
+        "trap": "เห็น this morning อยู่ติดช่องว่าง แล้วใช้ is",
+        "why": [
+          "ขีดส่วนขยายทิ้ง เหลือ The letters are all for my brother",
+          "is ใช้กับของชิ้นเดียว แต่ letters มีหลายฉบับ",
+          "ขึ้นต้นด้วย which จะเป็นส่วนขยายอีกชิ้น ประโยคยังไม่มีกริยาหลัก",
+          "มีประธาน The letters แล้ว ใส่ they อีกจะซ้ำ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "I'd like to thank the driver _____ lorry pulled us out of the mud.",
+        "choices": [
+          "who's",
+          "who",
+          "which",
+          "whose"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำที่ติดหลังช่องว่างคือ lorry (รถบรรทุก) เป็นคำนาม",
+          "เป็นรถของคนขับคนนั้น ใช้ whose",
+          "แปลว่า ฉันอยากขอบคุณคนขับที่รถบรรทุกของเขาลากเราขึ้นจากโคลน"
+        ],
+        "trap": "whose กับ who's อ่านเหมือนกัน จึงเลือกสลับกัน",
+        "why": [
+          "who's คือ who is อ่านว่า who is lorry ไม่ได้ความ",
+          "lorry pulled us ครบแล้ว ไม่เหลือที่ให้ who",
+          "which ใช้กับของ คำนามข้างหน้าคือ driver",
+          "lorry เป็นรถของคนขับ ใช้ whose"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The song _____ on the radio was from Brazil.",
+        "choices": [
+          "we heard",
+          "we heard it",
+          "which heard",
+          "who we heard"
+        ],
+        "answer": 0,
+        "steps": [
+          "กริยาหลักคือ was แล้ว ช่องว่างบอกว่าเพลงไหน",
+          "the song that we heard ตัด that ได้ เหลือ we heard",
+          "แปลว่า เพลงที่เราได้ยินทางวิทยุมาจากบราซิล"
+        ],
+        "trap": "คิดว่าต้องมี who หรือ which ทุกครั้ง",
+        "why": [
+          "ย่อมาจาก that we heard แปลว่า ที่เราได้ยิน",
+          "the song อยู่ข้างหน้าแล้ว ใส่ it จะซ้ำ และกลายเป็นประโยคเต็มแทรกกลาง",
+          "จะแปลว่า เพลงเป็นฝ่ายได้ยิน",
+          "who ใช้กับคน เพลงเป็นของ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The village _____ I grew up has only one shop, _____ closes at noon.",
+        "choices": [
+          "which / which",
+          "where / which",
+          "where / that",
+          "which / that"
+        ],
+        "answer": 1,
+        "steps": [
+          "ช่องแรก I grew up (ฉันโตมา) ครบแล้ว ใช้ where",
+          "ช่องหลัง closes at noon ขาดประธาน และอยู่หลังจุลภาค ใช้ which",
+          "แปลว่า หมู่บ้านที่ฉันโตมามีร้านแค่ร้านเดียว ซึ่งปิดตอนเที่ยง"
+        ],
+        "trap": "ดูช่องแรกถูกแล้วรีบตอบ ไม่ดูจุลภาคหน้าช่องหลัง",
+        "why": [
+          "ช่องแรก I grew up (ฉันโตมา) ครบแล้ว ต้องใช้ where",
+          "I grew up ครบแล้วใช้ where ส่วน closes ขาดประธานและมีจุลภาค ใช้ which",
+          "ช่องหลังมีจุลภาคคั่น ใช้ that ไม่ได้",
+          "ผิดทั้งสองช่อง I grew up ครบแล้ว และหลังจุลภาคใช้ that ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "Which sentence has a mistake?",
+        "choices": [
+          "The bus which we were waiting for never came.",
+          "The woman whose car hit ours has paid.",
+          "The man who I told you about him is here.",
+          "The road that goes to the lake is closed."
+        ],
+        "answer": 2,
+        "steps": [
+          "หาคำที่ซ้ำกับ who, which, that",
+          "The man who ... about him คำว่า him คือผู้ชายคนเดียวกับ who",
+          "ที่ถูกคือ The man who I told you about is here. (ผู้ชายที่ฉันเคยเล่าให้ฟังอยู่ที่นี่แล้ว)"
+        ],
+        "trap": "เห็นบุพบท for อยู่ท้าย แล้วคิดว่าผิด",
+        "why": [
+          "which แทนรถเมล์ และ for อยู่ท้ายได้ แปลว่า รถเมล์ที่เรารออยู่ไม่มาสักที",
+          "whose car คือรถของเธอ แปลว่า ผู้หญิงที่รถมาชนรถเราจ่ายเงินแล้ว",
+          "who แทนผู้ชายคนนั้นแล้ว ต้องตัด him ออก เหลือ who I told you about",
+          "that ใช้กับถนนได้ แปลว่า ถนนที่ไปทะเลสาบปิด"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grl-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "She has three brothers, all of _____ play the guitar.",
+        "choices": [
+          "whom",
+          "them",
+          "which",
+          "whose"
+        ],
+        "answer": 0,
+        "steps": [
+          "หน้า all เป็นจุลภาค (,) ไม่ใช่จุด ยังอยู่ในประโยคเดิม ต้องใช้คำที่เชื่อมได้",
+          "หลัง of และเป็นคน ใช้ whom",
+          "แปลว่า เธอมีพี่น้องผู้ชายสามคน ทุกคนเล่นกีตาร์"
+        ],
+        "trap": "อ่านแล้ว all of them คุ้นหู จึงเลือก them โดยไม่ดูจุลภาค",
+        "why": [
+          "ติดหลัง of เป็นคน และต้องเชื่อมประโยค ใช้ whom",
+          "หน้าช่องว่างมีแค่จุลภาค them เชื่อมประโยคไม่ได้",
+          "which ใช้กับของ brothers เป็นคน",
+          "หลัง whose ต้องเป็นคำนาม แต่ play เป็นกริยา"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "A: \"The boy who pushed Nan ran away.\"\nB: \"The boy who Nan pushed ran away.\"\n\nIn which sentence did Nan push somebody?",
+        "choices": [
+          "Only A",
+          "Only B",
+          "Both A and B",
+          "Neither A nor B"
+        ],
+        "answer": 1,
+        "steps": [
+          "A หลัง who เป็นกริยา pushed เลย คนผลักคือเด็กผู้ชาย",
+          "B หลัง who มี Nan pushed คนผลักคือแนน",
+          "A แปลว่า เด็กที่ผลักแนนวิ่งหนีไป ส่วน B แปลว่า เด็กที่แนนผลักวิ่งหนีไป"
+        ],
+        "trap": "เห็นคำชุดเดียวกัน แล้วคิดว่าแปลเหมือนกัน",
+        "why": [
+          "ใน A หลัง who เป็น pushed เลย เด็กผู้ชายเป็นคนผลักแนน",
+          "หลัง who มี Nan มาก่อน pushed แนนจึงเป็นคนผลัก",
+          "ใน A แนนเป็นคนโดนผลัก",
+          "ใน B มี Nan pushed คือแนนผลัก"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grl-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The drawer _____ I keep my passport in is locked.",
+        "choices": [
+          "where",
+          "who",
+          "whose",
+          "which"
+        ],
+        "answer": 3,
+        "steps": [
+          "ปิดข้างหน้า เหลือ I keep my passport in (ฉันเก็บพาสปอร์ตไว้ใน ...)",
+          "in ยังขาดว่าในอะไร ใช้ which มาแทนลิ้นชัก",
+          "แปลว่า ลิ้นชักที่ฉันเก็บพาสปอร์ตไว้ล็อกอยู่"
+        ],
+        "trap": "เห็น I keep my passport แล้วคิดว่าครบ โดยไม่เห็น in",
+        "why": [
+          "where แปลว่า ในที่นั้น อยู่แล้ว มี in อีกจะซ้ำ",
+          "who ใช้กับคน ลิ้นชักเป็นของ",
+          "หลังช่องว่างเป็น I ไม่ใช่คำนาม",
+          "มี in อยู่ข้างหลังแล้ว และ in ยังขาดคำนาม ใช้ which"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grl-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The man who my two sisters _____ every Sunday is our old teacher.",
+        "choices": [
+          "visits",
+          "visiting",
+          "visit",
+          "visit him"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลัง who มีคนใหม่คือ my two sisters เป็นคนไปเยี่ยม",
+          "มีสองคน กริยาไม่มี s ใช้ visit",
+          "แปลว่า ผู้ชายที่พี่สาวสองคนของฉันไปเยี่ยมทุกวันอาทิตย์คือครูเก่าของเรา"
+        ],
+        "trap": "มองย้อนไปที่ The man แล้วเติม s",
+        "why": [
+          "visits จะถูกถ้าคนไปเยี่ยมมีคนเดียว แต่ตรงนี้คือพี่สาวสองคน",
+          "visiting เดี่ยว ๆ เป็นกริยาไม่ได้ ต้องมี are อยู่ข้างหน้า",
+          "ประธานของช่องนี้คือ my two sisters มีสองคน ใช้ visit",
+          "who แทนผู้ชายคนนั้นแล้ว ใส่ him จะซ้ำ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-relative-t01",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "Put these words in the right order.\n\nis / who / my uncle / the man / lives here",
+        "choices": [
+          "The man is my uncle lives here who.",
+          "The man who lives here is my uncle.",
+          "The man who is lives here my uncle.",
+          "Who the man lives here is my uncle."
+        ],
+        "answer": 1,
+        "steps": [
+          "คำนามก่อน The man แล้ววาง who ติดข้างหลัง",
+          "ส่วนขยายคือ who lives here (ที่อยู่ที่นี่) แล้วค่อยต่อ is my uncle",
+          "แปลว่า ผู้ชายที่อยู่ที่นี่เป็นลุงฉัน"
+        ],
+        "trap": "เรียงตามคำไทยโดยไม่วาง who ให้ติดคำนาม",
+        "why": [
+          "who ต้องอยู่หน้าส่วนขยาย ไม่ใช่ท้ายประโยค",
+          "who ตามหลัง The man แล้วต่อด้วยกริยาหลัก is",
+          "is กับ lives ชนกันสองตัว",
+          "who ต้องอยู่หลังคำนามที่มันแทน"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-relative-t02",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "\"The colour _____ was too dark.\"\n\nWhich words fit the blank?\n\n(1) we chose\n(2) we chose it\n(3) which we chose\n(4) where we chose",
+        "choices": [
+          "(1) and (3)",
+          "(3) only",
+          "(1), (3) and (4)",
+          "(2) and (4)"
+        ],
+        "answer": 0,
+        "steps": [
+          "chose (เลือก) ขาดว่าเลือกอะไร สิ่งนั้นคือสี ใช้ which หรือตัดทิ้งก็ได้",
+          "(2) ใส่ it ซ้ำ และ (4) ใช้ where ซึ่งแทนสีไม่ได้",
+          "แปลว่า สีที่เราเลือกเข้มเกินไป"
+        ],
+        "trap": "คิดว่าไม่มี which แล้วต้องผิด",
+        "why": [
+          "which we chose กับ we chose ที่ตัด which ออก ใช้ได้ทั้งคู่",
+          "(1) ก็ใช้ได้ เพราะมี we เป็นคนใหม่ จึงตัด which ได้",
+          "ใน (4) สีไม่ใช่สถานที่ และ chose ยังขาดของที่เลือก",
+          "(2) มี it ซ้ำกับสี ส่วน (4) ใช้ where กับสีไม่ได้"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-relative-t03",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "the nurse / the train / the cook / the letter / the visitors\n\nHow many of these can come before \"who came late\"?",
+        "choices": [
+          "Two",
+          "Four",
+          "Five",
+          "Three"
+        ],
+        "answer": 3,
+        "steps": [
+          "who ใช้กับคน ถามทีละคำว่าเป็นคนไหม",
+          "คนคือ the nurse, the cook, the visitors รวมสาม",
+          "came ใช้ได้ทั้งคนเดียวและหลายคน จึงนับ the visitors ด้วย"
+        ],
+        "trap": "ตัด the visitors ทิ้งเพราะมีหลายคน",
+        "why": [
+          "ลืมนับไปหนึ่ง the visitors ก็เป็นคน ถึงจะมีหลายคน",
+          "the train (รถไฟ) หรือ the letter (จดหมาย) เป็นของ ใช้ which หรือ that",
+          "รถไฟกับจดหมายเป็นของ ใช้ who ไม่ได้",
+          "the nurse (พยาบาล) the cook (คนทำอาหาร) และ the visitors (แขก) เป็นคน"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-relative-t04",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "You are a police officer. A woman tells you: \"A boy took my bag. His bike is red.\"\n\nWhat do you write?",
+        "choices": [
+          "We are looking for a boy who bike is red.",
+          "We are looking for a boy which has a red bike.",
+          "We are looking for a boy whose bike is red.",
+          "We are looking for a boy who he has a red bike."
+        ],
+        "answer": 2,
+        "steps": [
+          "จาก His bike is red (จักรยานของเขาสีแดง) คำว่า his กลายเป็น whose",
+          "จึงเป็น a boy whose bike is red",
+          "แปลว่า เรากำลังตามหาเด็กผู้ชายที่จักรยานเป็นสีแดง"
+        ],
+        "trap": "เห็น a boy แล้วใช้ who โดยไม่ดูว่าตามด้วยคำนาม",
+        "why": [
+          "หลังช่องเป็นคำนาม bike ต้องใช้ whose",
+          "which ใช้กับของ เด็กเป็นคน",
+          "whose bike คือจักรยานของเด็กคนนั้น",
+          "who แทนเด็กแล้ว ใส่ he จะซ้ำ"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-relative-t05",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "Which sentence needs \"where\" in the blank?",
+        "choices": [
+          "The pool _____ I learned to swim is closed.",
+          "The pool _____ has warm water is closed.",
+          "The pool _____ they are repairing is closed.",
+          "The pool, _____ opened in May, is closed."
+        ],
+        "answer": 0,
+        "steps": [
+          "ทุกประโยคมี The pool (สระว่ายน้ำ) จึงต้องดูข้างหลังว่าอันไหนครบ",
+          "I learned to swim ครบ ไม่ขาดอะไร",
+          "แปลว่า สระที่ฉันหัดว่ายน้ำปิดแล้ว"
+        ],
+        "trap": "คิดว่าสระเป็นสถานที่ ใช้ where ได้ทุกประโยค",
+        "why": [
+          "I learned to swim (ฉันหัดว่ายน้ำ) ครบแล้ว ใช้ where",
+          "has warm water ขาดประธาน ต้องใช้ which หรือ that",
+          "they are repairing ขาดว่าซ่อมอะไร ต้องใช้ which หรือ that",
+          "opened in May ขาดประธาน และมีจุลภาค ต้องใช้ which"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-relative-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "Which two halves go together?",
+        "choices": [
+          "The cook who / soup won the prize is here.",
+          "The cook whose / soup won the prize is here.",
+          "The cook which / won the prize is here.",
+          "The cook to whom / won the prize is here."
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูต้นของครึ่งหลัง soup เป็นคำนาม ต้องต่อจาก whose",
+          "won เป็นกริยา ต้องต่อจาก who หรือ that",
+          "แปลว่า คนทำอาหารที่ซุปได้รางวัลอยู่ที่นี่"
+        ],
+        "trap": "จับคู่จากคำว่า cook อย่างเดียว ไม่ดูคำแรกของครึ่งหลัง",
+        "why": [
+          "soup won the prize ครบแล้ว ไม่เหลือที่ให้ who",
+          "soup เป็นซุปของคนทำอาหาร ใช้ whose",
+          "which ใช้กับของ คนทำอาหารเป็นคน",
+          "won ขาดคนชนะ และ to whom เป็นประธานไม่ได้"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-relative-t07",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "\"The house in which I was born has gone.\"\n\nWhy can't we change \"which\" to \"where\"?",
+        "choices": [
+          "A house is not a place.",
+          "The house has gone.",
+          "\"I was born\" is not complete.",
+          "The word \"in\" is already there."
+        ],
+        "answer": 3,
+        "steps": [
+          "in which แปลว่า ในบ้านนั้น ส่วน where ก็แปลว่า ในที่นั้น",
+          "มี in แล้วจึงใช้ where ไม่ได้ ถ้าจะใช้ where ต้องตัด in ออก",
+          "แปลว่า บ้านที่ฉันเกิดไม่อยู่แล้ว"
+        ],
+        "trap": "จำว่าสถานที่ใช้ where แล้วไม่เห็น in",
+        "why": [
+          "บ้านเป็นสถานที่ และพูดว่า the house where I was born ได้ ถ้าไม่มี in",
+          "บ้านจะยังอยู่หรือหายไปแล้ว ก็ใช้ where ได้",
+          "I was born (ฉันเกิด) ครบแล้ว",
+          "in which รวมกันแปลว่า ที่ซึ่ง ใส่ where แล้วจะเป็น ใน ซ้ำสองครั้ง"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-relative-t08",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "A: \"The man whose dog is ill has called.\"\nB: \"The man who is ill has called.\"\n\nWho is ill?",
+        "choices": [
+          "A: the man; B: the man",
+          "A: the dog; B: the dog",
+          "A: the dog; B: the man",
+          "A: the man; B: the dog"
+        ],
+        "answer": 2,
+        "steps": [
+          "A มี whose dog is ill แปลว่า ที่หมาของเขาป่วย",
+          "B มี who is ill แปลว่า ที่ป่วย คือตัวผู้ชายเอง",
+          "ทั้งสองประโยค คนที่โทรมาคือผู้ชาย"
+        ],
+        "trap": "อ่าน whose เป็น who แล้วข้ามคำว่า dog",
+        "why": [
+          "ใน A คำที่อยู่หน้า is ill คือ dog",
+          "ใน B ไม่มีหมาเลย",
+          "A whose dog is ill คือหมาของเขาป่วย B who is ill คือตัวเขาป่วย",
+          "สลับกัน ใน A มี dog หน้า is ill"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-relative-t09",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "2019 was the year _____ our twins were born.",
+        "choices": [
+          "which",
+          "where",
+          "whose",
+          "when"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำนามข้างหน้าคือ the year (ปี) เป็นเวลา",
+          "our twins were born (ฝาแฝดเราเกิด) ครบแล้ว ใช้ when",
+          "แปลว่า ปี 2019 เป็นปีที่ฝาแฝดของเราเกิด"
+        ],
+        "trap": "เห็นว่าปีไม่ใช่คน แล้วใส่ which",
+        "why": [
+          "our twins were born ครบแล้ว ไม่ขาดอะไรให้ which แทน",
+          "where ใช้กับสถานที่ ปีเป็นเวลา",
+          "มี our บอกเจ้าของแล้ว และฝาแฝดไม่ใช่ของปี",
+          "the year เป็นเวลา และ our twins were born ครบแล้ว ใช้ when"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-relative-t10",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "\"I know the girl who she won the first prize.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Take out \"she.\"",
+          "Change \"who\" to \"which.\"",
+          "Change \"who\" to \"whose.\"",
+          "Change \"she\" to \"her.\""
+        ],
+        "answer": 0,
+        "steps": [
+          "who กับ she คือคนเดียวกัน เป็นคนชนะซ้ำสองคำ",
+          "ตัด she ออก เหลือ the girl who won the first prize",
+          "แปลว่า ฉันรู้จักเด็กผู้หญิงที่ได้รางวัลที่หนึ่ง"
+        ],
+        "trap": "คิดว่า won ต้องมี she อยู่ข้างหน้า",
+        "why": [
+          "who แทนเด็กผู้หญิงแล้ว ตัด she เหลือ the girl who won",
+          "which ใช้กับของ และ she ก็ยังซ้ำอยู่",
+          "หลัง whose ต้องเป็นคำนาม she ไม่ใช่",
+          "her ก็ยังซ้ำกับ who อยู่"
+        ],
+        "form": "error"
+      }
+    ]
+  }
+}

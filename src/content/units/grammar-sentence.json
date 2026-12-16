@@ -1,0 +1,1556 @@
+{
+  "id": "grammar-sentence",
+  "skill": "en-grammar",
+  "order": 1101,
+  "title": "ประโยคอังกฤษต้องมีอะไรบ้าง และทำไม She is work ถึงผิด",
+  "minutes": 15,
+  "goal": "รู้ว่าประโยคขาดหรือเกินอะไร แล้วเลือกได้ว่าช่องว่างต้องเติม is, กริยาธรรมดา หรือ to + กริยา",
+  "patterns": [
+    "en-grammar.sentence"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "My aunt _____ in a small bakery near the bus station.",
+        "options": [
+          {
+            "text": "working",
+            "why": "working แปลว่ากำลังทำงาน ดูเข้ากับความหมาย แต่คำที่ลงท้ายด้วย ing ใช้เดี่ยว ๆ แบบนี้ไม่ได้ ต้องมี is อยู่ข้างหน้า เป็น is working"
+          },
+          {
+            "text": "is work",
+            "why": "is กับ work วางติดกันแบบนี้ไม่ได้ ถ้าจะพูดว่าทำงาน ใช้ works คำเดียวก็พอ ไม่ต้องมี is"
+          },
+          {
+            "text": "works",
+            "why": "works แปลว่าทำงาน ใช้คำเดียวประโยคก็ครบแล้ว แปลว่า ป้าฉันทำงานที่ร้านขนมปังเล็ก ๆ ใกล้สถานีขนส่ง"
+          },
+          {
+            "text": "to work",
+            "why": "to work แปลว่าเพื่อทำงาน หรือที่จะทำงาน ยังไม่ได้บอกว่าป้าทำอะไร ประโยคจึงยังไม่ครบ"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ทุกประโยคต้องมี 2 อย่าง คือ ใคร และ ทำอะไร",
+      "paragraphs": [
+        "The dog barked. แปลว่าหมาเห่า The dog คือตัวที่ประโยคพูดถึง เรียกว่าประธาน (subject) ส่วน barked บอกว่าประธานทำอะไร เรียกว่ากริยา (verb) คำว่า is ที่แปลว่าเป็น ก็นับเป็นกริยาเหมือนกัน",
+        "กริยาตัวที่ทำให้ประโยคครบ เรียกว่ากริยาหลัก (main verb) ถ้าขาดไป ต่อให้ยาวแค่ไหนก็ยังไม่เป็นประโยค",
+        "ภาษาไทยพูดว่า ร้อนมาก หรือ สายแล้ว ได้เลยโดยไม่บอกประธาน แต่ประโยคบอกเล่าในภาษาอังกฤษต้องมีประธาน ถ้าพูดเรื่องอากาศ วัน หรือเวลา ให้ใช้ It เป็นประธาน ที่ไม่ต้องมีประธานคือประโยคสั่งหรือขอร้อง เช่น Sit down. (นั่งลง) เพราะรู้อยู่แล้วว่าพูดกับคนฟัง"
+      ],
+      "table": {
+        "head": [
+          "ประโยค",
+          "ประธาน",
+          "กริยา"
+        ],
+        "rows": [
+          [
+            "The baby cried. ทารกร้องไห้",
+            "The baby",
+            "cried บอกว่าทำอะไร"
+          ],
+          [
+            "My uncle is a farmer. ลุงเป็นชาวนา",
+            "My uncle",
+            "is แปลว่าเป็น"
+          ],
+          [
+            "It is late. สายแล้ว",
+            "It",
+            "is"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The old bus stopped.\nคำไหนเป็นประธาน คำไหนเป็นกริยา",
+          "notes": [
+            "ถามว่าประโยคพูดถึงอะไร ตอบว่า The old bus (รถเมล์เก่า) นี่คือประธาน",
+            "ถามต่อว่ารถเมล์ทำอะไร ตอบว่า stopped (หยุดแล้ว) นี่คือกริยา"
+          ],
+          "answer": "ครบทั้งสองอย่าง เป็นประโยคแล้ว แปลว่ารถเมล์เก่าหยุด"
+        },
+        {
+          "show": "The old bus near the school.\nเป็นประโยคหรือยัง",
+          "notes": [
+            "พูดถึงรถเมล์เก่าคันที่อยู่ใกล้โรงเรียน มีประธานแล้ว",
+            "แต่ยังไม่บอกว่ารถทำอะไรหรือเป็นอย่างไร จึงไม่มีกริยา"
+          ],
+          "answer": "ยังไม่เป็นประโยค ถ้าเติมเป็น The old bus near the school is empty. (รถเมล์เก่าใกล้โรงเรียนว่าง) จึงจะครบ"
+        },
+        {
+          "show": "_____ very hot today. (Is / It is)\nวันนี้ร้อนมาก",
+          "notes": [
+            "ภาษาไทยไม่ต้องบอกว่าอะไรร้อน แต่ภาษาอังกฤษต้องมีประธาน",
+            "พูดเรื่องอากาศ ใช้ It เป็นประธาน ไม่ต้องแปลว่ามัน"
+          ],
+          "answer": "It is very hot today."
+        },
+        {
+          "show": "My brother _____ in a band. (sings / he sings)\nพี่ชายฉันร้องเพลงในวงดนตรี",
+          "notes": [
+            "My brother เป็นประธานอยู่แล้ว",
+            "he ก็หมายถึงพี่ชายคนเดิม ใส่เพิ่มจะมีประธานซ้ำสองตัว ไทยพูดว่า พี่ชายฉันเขาร้องเพลง ได้ แต่อังกฤษไม่ได้"
+          ],
+          "answer": "My brother sings in a band."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำนาม คำคุณศัพท์ และกรรม อยู่ตรงไหนของประโยค",
+      "paragraphs": [
+        "ดูประโยคนี้ Nid bought a red bag. (นิดซื้อกระเป๋าสีแดง) ประธานคือ Nid กริยาคือ bought (ซื้อ) ส่วนคำที่เหลือมีชื่อเรียกดังนี้"
+      ],
+      "table": {
+        "head": [
+          "ชื่อเรียก",
+          "คืออะไร",
+          "ในประโยคนี้"
+        ],
+        "rows": [
+          [
+            "คำนาม (noun)",
+            "คำเรียกคน สัตว์ สิ่งของ สถานที่",
+            "Nid, bag (กระเป๋า)"
+          ],
+          [
+            "คำคุณศัพท์ (adjective)",
+            "คำบอกลักษณะของคำนาม",
+            "red (สีแดง) บอกว่ากระเป๋าสีอะไร"
+          ],
+          [
+            "กรรม (object)",
+            "คนหรือสิ่งที่ถูกทำ อยู่ติดหลังกริยา",
+            "a red bag เพราะเป็นของที่นิดซื้อ"
+          ]
+        ]
+      },
+      "list": [
+        "กริยาบางตัวไม่ต้องมีกรรม เช่น The baby cried. (ทารกร้องไห้) เพราะร้องไห้ไม่ได้ทำกับใคร",
+        "คำบอกสถานที่และเวลา วางไว้หลังกรรม เช่น Nid bought a red bag at the market yesterday. (เมื่อวานนิดซื้อกระเป๋าสีแดงที่ตลาด) ส่วนคำบอกเวลาจะย้ายไปไว้ต้นประโยคก็ได้ เช่น Yesterday Nid bought a red bag."
+      ],
+      "examples": [
+        {
+          "show": "They live in _____. (a house old / an old house)\nเขาอยู่ในบ้านเก่า",
+          "notes": [
+            "house (บ้าน) เป็นคำนาม ส่วน old (เก่า) เป็นคำคุณศัพท์ บอกลักษณะของบ้าน",
+            "ไทยพูดว่า บ้านเก่า แต่อังกฤษเอาคำคุณศัพท์ไว้หน้าคำนาม"
+          ],
+          "answer": "They live in an old house."
+        },
+        {
+          "show": "This song is great. I really _____. (like / like it)\nเพลงนี้เพราะดี ฉันชอบจริง ๆ",
+          "notes": [
+            "like (ชอบ) ต้องบอกว่าชอบอะไร คำที่บอกนั้นคือกรรม",
+            "ไทยพูดแค่ว่า ชอบ ก็รู้เรื่อง แต่อังกฤษต้องใส่ it แทนเพลงนี้"
+          ],
+          "answer": "I really like it."
+        },
+        {
+          "show": "My mother _____ every morning. (waters the plants / the plants waters)\nแม่รดน้ำต้นไม้ทุกเช้า",
+          "notes": [
+            "waters ในประโยคนี้เป็นกริยา แปลว่ารดน้ำ",
+            "the plants (ต้นไม้) เป็นสิ่งที่ถูกรดน้ำ จึงเป็นกรรม ต้องอยู่หลังกริยา"
+          ],
+          "answer": "My mother waters the plants every morning."
+        },
+        {
+          "show": "The cat chased the dog.\nThe dog chased the cat.\nสองประโยคนี้ต่างกันอย่างไร",
+          "notes": [
+            "คำชุดเดียวกัน แต่สลับที่กัน chased แปลว่าวิ่งไล่",
+            "ตัวที่อยู่หน้ากริยาเป็นประธาน คือฝ่ายไล่ ตัวที่อยู่หลังกริยาเป็นกรรม คือฝ่ายถูกไล่"
+          ],
+          "answer": "ประโยคแรกแมวไล่หมา ประโยคที่สองหมาไล่แมว คำเดียวกันเป็นได้ทั้งประธานและกรรม แล้วแต่ว่าอยู่ตรงไหน"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำที่อยู่ใน [ ] ทำหน้าที่อะไรในประโยค",
+        "groups": [
+          "ประธาน",
+          "กริยา",
+          "กรรม",
+          "คำคุณศัพท์"
+        ],
+        "items": [
+          {
+            "text": "[The teacher] closed the window.",
+            "group": 0,
+            "why": "แปลว่าครูปิดหน้าต่าง ครูเป็นคนปิด และอยู่หน้ากริยา"
+          },
+          {
+            "text": "The teacher closed [the window].",
+            "group": 2,
+            "why": "หน้าต่างเป็นสิ่งที่ถูกปิด และอยู่ติดหลัง closed จึงเป็นกรรม"
+          },
+          {
+            "text": "My neighbour [sells] fried chicken.",
+            "group": 1,
+            "why": "แปลว่าเพื่อนบ้านขายไก่ทอด sells (ขาย) บอกว่าเพื่อนบ้านทำอะไร"
+          },
+          {
+            "text": "We need a [strong] rope.",
+            "group": 3,
+            "why": "แปลว่าเราต้องการเชือกที่แข็งแรง strong บอกลักษณะของ rope (เชือก)"
+          },
+          {
+            "text": "The boys [are] thirsty.",
+            "group": 1,
+            "why": "แปลว่าเด็กผู้ชายหิวน้ำ are เป็นกริยา ถึงไทยจะไม่แปลออกมาก็ตัดทิ้งไม่ได้"
+          },
+          {
+            "text": "The boys are [thirsty].",
+            "group": 3,
+            "why": "thirsty (หิวน้ำ) บอกว่าเด็กเป็นอย่างไร ภาษาอังกฤษนับเป็นคำคุณศัพท์ ไม่ใช่กริยา"
+          },
+          {
+            "text": "[The window] broke.",
+            "group": 0,
+            "why": "แปลว่าหน้าต่างแตก คราวนี้หน้าต่างอยู่หน้ากริยา และเป็นสิ่งที่ประโยคพูดถึง จึงเป็นประธาน"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "is, am, are ใช้เมื่อไร และเมื่อไรห้ามใช้",
+      "paragraphs": [
+        "กริยามีสองพวก พวกแรกคือ be แปลว่า เป็น อยู่ คือ รูปของ be เปลี่ยนตามประธาน ได้แก่ I am, he is, she is, it is, you are, we are, they are ถ้าเป็นอดีตใช้ was หรือ were",
+        "พวกที่สองคือกริยาธรรมดา เช่น eat (กิน) live (อาศัยอยู่) sell (ขาย) คำพวกนี้มีความหมายในตัวแล้ว จึงไม่ต้องมี is หรือ are นำหน้า",
+        "ไทยพูดว่า เขาสูง โดยไม่มีคำว่าเป็น คนไทยจึงมักเขียน He tall ซึ่งผิด เพราะ tall เป็นคำคุณศัพท์ ไม่ใช่กริยา ต้องเขียน He is tall."
+      ],
+      "table": {
+        "head": [
+          "หลังช่องว่างเป็น",
+          "ใช้",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "คำคุณศัพท์",
+            "be",
+            "He is tall. เขาสูง"
+          ],
+          [
+            "สถานที่",
+            "be",
+            "She is at home. เธออยู่บ้าน"
+          ],
+          [
+            "คำนามที่บอกว่าเป็นใคร เป็นอะไร",
+            "be",
+            "They are farmers. พวกเขาเป็นชาวนา"
+          ],
+          [
+            "กรรม คือของที่ถูกทำ",
+            "กริยาธรรมดา",
+            "They grow rice. พวกเขาปลูกข้าว"
+          ]
+        ]
+      },
+      "list": [
+        "s ท้ายกริยา เช่น sells, lives ใช้กับประธานคนเดียวหรือสิ่งเดียวที่ไม่ใช่ I กับ you บทต่อไปสอนเรื่องนี้โดยเฉพาะ บทนี้ยังไม่ถาม",
+        "บอกอายุก็ใช้ be เช่น She is thirty. (เธออายุ 30 ปี) ไม่ใช้ has ถึงไทยจะพูดว่ามีอายุ"
+      ],
+      "examples": [
+        {
+          "show": "My feet _____ cold. (are / have / ไม่ต้องเติม)\nเท้าฉันเย็น",
+          "notes": [
+            "cold (เย็น) เป็นคำคุณศัพท์ ประโยคจึงยังไม่มีกริยา ปล่อยว่างไม่ได้",
+            "ข้างหลังเป็นคำคุณศัพท์ ใช้ be ส่วน have แปลว่ามี ไม่เข้ากับคำว่าเย็น"
+          ],
+          "answer": "My feet are cold."
+        },
+        {
+          "show": "Her parents _____ in Trang. (live / are live)\nพ่อแม่ของเธออยู่ที่ตรัง",
+          "notes": [
+            "live แปลว่าอาศัยอยู่ เป็นกริยาธรรมดา มีตัวเดียวก็ครบแล้ว",
+            "are live มีกริยาสองตัวติดกัน ต้องตัดออกหนึ่งตัว"
+          ],
+          "answer": "Her parents live in Trang. หรือจะใช้ be ตัวเดียวก็ได้ เป็น Her parents are in Trang."
+        },
+        {
+          "show": "My children _____. (very love the sea / love the sea very much)\nลูกฉันรักทะเลมาก",
+          "notes": [
+            "very (มาก) วางหน้าคำคุณศัพท์ได้ เช่น very cold (เย็นมาก)",
+            "แต่ love (รัก) เป็นกริยา เอา very ไว้ข้างหน้าไม่ได้ ให้ใช้ very much ไว้หลังกรรม"
+          ],
+          "answer": "My children love the sea very much."
+        },
+        {
+          "show": "The bank _____ now. (is open / is opens)\nตอนนี้ธนาคารเปิดอยู่",
+          "notes": [
+            "open เป็นได้สองอย่าง ถ้าเป็นคำคุณศัพท์ แปลว่าเปิดอยู่ จึงอยู่หลัง is ได้ และคำตรงข้ามคือ closed (ปิดอยู่)",
+            "ถ้าเป็นกริยา แปลว่าเปิดทำการ ใช้ตัวเดียวโดยไม่มี is เช่น The bank opens at half past eight. (ธนาคารเปิดแปดโมงครึ่ง)"
+          ],
+          "answer": "The bank is open now. ตรงนี้ is ถูก เพราะ open เป็นคำคุณศัพท์ ไม่ใช่กริยา"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "V-ing กับ to + กริยา เป็นกริยาหลักด้วยตัวเองไม่ได้",
+      "paragraphs": [
+        "V-ing คือกริยาที่เติม ing เช่น reading, eating ส่วน to + กริยา เช่น to read, to eat สองรูปนี้วางหลังประธานเดี่ยว ๆ ไม่ได้",
+        "ถ้าจะใช้ V-ing เป็นกริยาหลัก ต้องมี be อยู่ข้างหน้า เช่น is reading (กำลังอ่าน)",
+        "คำว่า can (สามารถ) กับ will (จะ) เป็นกริยาช่วย คือคำที่วางหน้ากริยาตัวอื่นเพื่อเพิ่มความหมาย เช่น She can drive. (เธอขับรถได้) หลังสองคำนี้ใช้กริยาเฉย ๆ ไม่เติมอะไร และนับรวมเป็นกริยาชุดเดียว"
+      ],
+      "table": {
+        "head": [
+          "รูป",
+          "เป็นกริยาหลักได้ไหม",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "reads, read",
+            "ได้",
+            "He reads every night. เขาอ่านหนังสือทุกคืน"
+          ],
+          [
+            "is reading",
+            "ได้",
+            "He is reading. เขากำลังอ่านหนังสือ"
+          ],
+          [
+            "can read, will read",
+            "ได้",
+            "He can read. เขาอ่านหนังสือออก"
+          ],
+          [
+            "reading",
+            "ไม่ได้",
+            "He reading. ผิด ต้องมี is"
+          ],
+          [
+            "to read",
+            "ไม่ได้",
+            "He to read. ผิด"
+          ],
+          [
+            "is + กริยาเฉย ๆ",
+            "ไม่ได้",
+            "He is eat. ผิด ต้องเป็น He eats. หรือ He is eating."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The girls _____ an old song. (singing / are singing)\nเด็กผู้หญิงกำลังร้องเพลงเก่า",
+          "notes": [
+            "singing เป็น V-ing วางเดี่ยว ๆ ไม่ได้",
+            "เติม are ข้างหน้า กริยาจึงครบชุด"
+          ],
+          "answer": "The girls are singing an old song."
+        },
+        {
+          "show": "My uncle _____ a new roof. (to need / needs)\nลุงต้องการหลังคาใหม่",
+          "notes": [
+            "หลัง My uncle ยังไม่มีกริยา ช่องว่างต้องเป็นกริยาหลัก",
+            "to need เป็นกริยาหลักไม่ได้ จึงใช้ needs (ต้องการ)"
+          ],
+          "answer": "My uncle needs a new roof."
+        },
+        {
+          "show": "The shop _____ next week. (will close / will closing)\nร้านจะปิดสัปดาห์หน้า",
+          "notes": [
+            "will เป็นกริยาช่วย แปลว่าจะ",
+            "หลัง will ใช้กริยาเฉย ๆ คือ close ไม่เติม ing"
+          ],
+          "answer": "The shop will close next week."
+        },
+        {
+          "show": "They _____ lunch from home. (bring / are bring)\nพวกเขาเอาข้าวกลางวันมาจากบ้าน",
+          "notes": [
+            "bring (เอามา) ลงท้ายด้วย ing ก็จริง แต่คำนี้สะกดแบบนี้อยู่แล้ว ไม่ได้เติม ing ถ้าเติมจะเป็น bringing",
+            "bring จึงเป็นกริยาธรรมดา ใช้ตัวเดียวได้ และห้ามมี are นำหน้า"
+          ],
+          "answer": "They bring lunch from home."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ไปซื้อ อยากกิน: กริยาสองตัวติดกัน ต้องมีคำคั่น",
+      "paragraphs": [
+        "ไทยพูดกริยาติดกันได้ เช่น ไปซื้อ อยากกิน แต่ภาษาอังกฤษวางกริยาหลักสองตัวต่อกันโดยไม่มีคำคั่นไม่ได้ ถ้าไม่มีคำเชื่อมอย่าง and หนึ่งประโยคมีกริยาหลักได้ชุดเดียว กริยาตัวที่สองมักต้องมี to นำหน้า",
+        "to + กริยา แบบนี้มักแปลว่า เพื่อ หรือไม่ต้องแปลก็ได้ หลัง to ใช้กริยาเฉย ๆ ไม่เติม s และไม่เติม ing",
+        "ถ้าคนเดียวกันทำสองอย่างต่อกัน ให้คั่นด้วย and (และ แล้วก็) กริยาสองข้างของ and ใช้รูปแบบเดียวกัน เช่น washed and went (ล้างแล้วไป) เป็นอดีตทั้งคู่"
+      ],
+      "table": {
+        "head": [
+          "ไทย",
+          "ผิด",
+          "ถูก"
+        ],
+        "rows": [
+          [
+            "ฉันอยากกินข้าว",
+            "I want eat rice.",
+            "I want to eat rice."
+          ],
+          [
+            "เขาไปหาหมอ",
+            "He went see a doctor.",
+            "He went to see a doctor."
+          ],
+          [
+            "เธอล้างจานแล้วเข้านอน",
+            "She washed the dishes went to bed.",
+            "She washed the dishes and went to bed."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Many tourists come to Pai _____ the mountains. (see / to see)\nนักท่องเที่ยวหลายคนมาปายเพื่อดูภูเขา",
+          "notes": [
+            "กริยาหลักมีแล้ว คือ come (มา)",
+            "see (ดู) เป็นตัวที่สอง และบอกว่ามาเพื่ออะไร ต้องมี to"
+          ],
+          "answer": "Many tourists come to Pai to see the mountains."
+        },
+        {
+          "show": "Dad sat down _____ his shoes. (took off / and took off)\nพ่อนั่งลงแล้วถอดรองเท้า",
+          "notes": [
+            "sat down (นั่งลง) เป็นกริยาหลักแล้ว",
+            "took off (ถอด) เป็นสิ่งที่พ่อทำต่อจากนั้น ต้องมี and คั่น"
+          ],
+          "answer": "Dad sat down and took off his shoes."
+        },
+        {
+          "show": "I can _____ a boat. (row / to row)\nฉันพายเรือได้",
+          "notes": [
+            "can เป็นกริยาช่วย can กับกริยาข้างหลังนับเป็นชุดเดียว",
+            "กรณีนี้จึงไม่ต้องมี to คั่น"
+          ],
+          "answer": "I can row a boat. หลัง want (อยาก) ใส่ to แต่หลัง can และ will ไม่ใส่"
+        }
+      ],
+      "list": [
+        "กริยาบางตัวตามด้วย V-ing ไม่ใช่ to เช่น enjoy (ชอบ สนุกกับ) พูดว่า I enjoy reading. (ฉันชอบอ่านหนังสือ) บทหลังจะสอนว่าคำไหนใช้แบบไหน บทนี้ยังไม่ถาม"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เอาสองประโยคมาต่อกัน ต้องมีคำเชื่อม",
+      "paragraphs": [
+        "The shop was closed. (ร้านปิด) และ We went home. (เรากลับบ้าน) ต่างก็มีประธานและกริยาของตัวเอง จึงเป็นสองประโยค",
+        "ถ้าจะเขียนต่อกัน ใช้แค่เครื่องหมาย , ไม่พอ ต้องมีคำเชื่อม แล้วตามด้วยประธานกับกริยาของประโยคหลัง"
+      ],
+      "table": {
+        "head": [
+          "คำเชื่อม",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "and",
+            "และ แล้วก็",
+            "Tom cooked, and I washed the dishes. ทอมทำอาหาร และฉันล้างจาน"
+          ],
+          [
+            "but",
+            "แต่",
+            "He is rich, but he is not happy. เขารวย แต่เขาไม่มีความสุข"
+          ],
+          [
+            "so",
+            "เลย ดังนั้น",
+            "It was dark, so I turned on the light. มันมืด ฉันเลยเปิดไฟ"
+          ],
+          [
+            "because",
+            "เพราะ",
+            "I took a taxi because I was late. ฉันนั่งแท็กซี่เพราะฉันสาย"
+          ],
+          [
+            "when",
+            "ตอนที่",
+            "She smiled when she saw me. เธอยิ้มตอนที่เห็นฉัน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The shop was closed, _____. (we went home / so we went home)\nร้านปิด เราเลยกลับบ้าน",
+          "notes": [
+            "มีสองประโยค คือร้านปิด กับเรากลับบ้าน",
+            "ต้องมีคำเชื่อม so (เลย ดังนั้น) ต่อ"
+          ],
+          "answer": "The shop was closed, so we went home."
+        },
+        {
+          "show": "I like this shirt, _____. (but is too small / but it is too small)\nฉันชอบเสื้อตัวนี้ แต่มันเล็กไป",
+          "notes": [
+            "มี but (แต่) เป็นคำเชื่อมแล้ว",
+            "ประธานครึ่งแรกคือ I (ฉัน) แต่สิ่งที่เล็กคือเสื้อ เป็นคนละประธาน หลัง but จึงต้องใส่ it แทนเสื้อ"
+          ],
+          "answer": "I like this shirt, but it is too small."
+        },
+        {
+          "show": "The shop was closed. We went home.\nไม่มีคำเชื่อม ผิดไหม",
+          "notes": [
+            "คราวนี้มีจุด . จบประโยคแรก แล้วขึ้นต้นประโยคใหม่ด้วยตัวใหญ่",
+            "แยกเป็นสองประโยคแล้ว จึงไม่ต้องมีคำเชื่อม"
+          ],
+          "answer": "ไม่ผิด จุด . ใช้แยกประโยคได้ แต่ , ใช้ต่อประโยคเองไม่ได้"
+        }
+      ],
+      "list": [
+        "ถ้าสองครึ่งเป็นประธานคนเดียวกัน หลัง and กับ but ไม่ต้องพูดประธานซ้ำก็ได้ เช่น She washed the dishes and went to bed. (เธอล้างจานแล้วเข้านอน) แต่หลัง so กับ because ต้องมีประธานทุกครั้ง"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ประโยคยาว: ขีดส่วนขยายทิ้ง แล้วหากริยาหลัก",
+      "paragraphs": [
+        "The boy in the red cap is my nephew. แปลว่าเด็กชายที่ใส่หมวกแดงเป็นหลานฉัน in the red cap บอกเพิ่มว่าเด็กคนไหน ส่วนที่บอกเพิ่มแบบนี้เรียกว่าส่วนขยาย ขีดทิ้งแล้วยังเหลือประโยคเต็ม The boy is my nephew.",
+        "เจอประโยคยาวให้ขีดส่วนขยายทิ้งก่อน แล้วถามว่าส่วนที่เหลือมีกริยาหลักหรือยัง",
+        "ถ้ายังไม่มี ช่องว่างต้องเป็นกริยาหลัก ถ้ามีแล้วและไม่มีคำเชื่อม ช่องว่างเป็นกริยาหลักอีกตัวไม่ได้ ให้ลองดู to + กริยา"
+      ],
+      "table": {
+        "head": [
+          "ส่วนขยายขึ้นต้นด้วย",
+          "ประโยคเต็ม",
+          "ขีดทิ้งแล้วเหลือ"
+        ],
+        "rows": [
+          [
+            "in, on, at, of, with, near",
+            "The top of the table is wet. ด้านบนของโต๊ะเปียก",
+            "The top is wet."
+          ],
+          [
+            "who, which, that (ที่)",
+            "The man who helped us is a nurse. ผู้ชายที่ช่วยเราเป็นพยาบาล",
+            "The man is a nurse."
+          ],
+          [
+            "V-ing",
+            "The boy holding a cat is Ton. เด็กที่อุ้มแมวคือต้น",
+            "The boy is Ton."
+          ],
+          [
+            "to + กริยา",
+            "The best place to eat is near here. ที่กินที่ดีที่สุดอยู่ใกล้ ๆ นี้",
+            "The best place is near here."
+          ]
+        ]
+      },
+      "list": [
+        "โจทย์ฝึกบางข้อถามเป็นภาษาอังกฤษ: Which sentence is correct? ประโยคไหนถูก / Which sentence has a mistake? ประโยคไหนมีที่ผิด",
+        "a complete sentence แปลว่าประโยคที่ครบ / What is missing? ขาดอะไรไป / How many ...? มีกี่ ...",
+        "How can we correct this sentence? แก้ประโยคนี้อย่างไร / Put these words in the right order. เรียงคำให้ถูก / a blank แปลว่าช่องว่าง"
+      ],
+      "examples": [
+        {
+          "show": "The bridge that they built last year _____ strong. (is / which is)\nสะพานที่เขาสร้างปีที่แล้วแข็งแรง",
+          "notes": [
+            "ขีด that they built last year (ที่เขาสร้างปีที่แล้ว) ทิ้ง เหลือ The bridge _____ strong.",
+            "built (สร้าง) โดนขีดไปแล้ว ส่วนที่เหลือจึงยังไม่มีกริยา",
+            "which is ขึ้นต้นด้วย which จะกลายเป็นส่วนขยายอีกชิ้น ประโยคก็ยังไม่มีกริยาหลัก"
+          ],
+          "answer": "The bridge that they built last year is strong."
+        },
+        {
+          "show": "The woman selling flowers outside _____ my teacher. (is / being)\nผู้หญิงที่ขายดอกไม้อยู่ข้างนอกเป็นครูของฉัน",
+          "notes": [
+            "selling ไม่มี is อยู่ข้างหน้า จึงไม่ใช่กริยาหลัก แค่บอกว่าผู้หญิงคนไหน",
+            "ขีด selling flowers outside ทิ้ง เหลือ The woman _____ my teacher. ยังไม่มีกริยา"
+          ],
+          "answer": "The woman selling flowers outside is my teacher."
+        },
+        {
+          "show": "We bought some wood _____ a table. (made / to make)\nเราซื้อไม้มาทำโต๊ะ",
+          "notes": [
+            "กริยาหลักมีแล้ว คือ bought (ซื้อ) และไม่มีคำเชื่อม",
+            "ช่องว่างบอกว่าซื้อมาเพื่ออะไร ใช้ to make"
+          ],
+          "answer": "We bought some wood to make a table."
+        },
+        {
+          "show": "The man who _____ my car is honest. (repaired / to repair)\nผู้ชายที่ซ่อมรถให้ฉันเป็นคนซื่อสัตย์",
+          "notes": [
+            "กริยาหลักมีแล้ว คือ is แต่คราวนี้ช่องว่างอยู่หลัง who",
+            "หลัง who ก็ต้องมีกริยาของมันเอง บอกว่าคนนั้นทำอะไร จึงใช้ repaired (ซ่อม)"
+          ],
+          "answer": "The man who repaired my car is honest."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำเต็ม ๆ หนึ่งข้อ",
+      "question": "The letter that came for you this morning _____ on the kitchen table.\n(1) being\n(2) is\n(3) which is\n(4) to be",
+      "steps": [
+        "หาส่วนขยายก่อน เจอ that came for you this morning (ที่ส่งมาหาคุณเมื่อเช้า) ขีดทิ้ง",
+        "เหลือ The letter _____ on the kitchen table. ประธานคือ The letter (จดหมาย) ส่วน came โดนขีดไปแล้ว จึงยังไม่มีกริยาหลัก",
+        "being เป็น V-ing และ to be เป็น to + กริยา สองตัวนี้เป็นกริยาหลักเองไม่ได้ ตัดทิ้ง",
+        "which is ขึ้นต้นด้วย which เป็นส่วนขยายอีกชิ้น ประโยคก็ยังไม่ครบ ตัดทิ้ง",
+        "ข้างหลังคือ on the kitchen table (บนโต๊ะในครัว) เป็นสถานที่ ใช้ be จึงเหลือ is"
+      ],
+      "answer": "ข้อ 2 is แปลว่า จดหมายที่ส่งมาหาคุณเมื่อเช้าอยู่บนโต๊ะในครัว"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "The students in the front row _____ notes in every class.\n(take / are take / taking / to take)",
+      "given": [
+        "ขีด in the front row (แถวหน้า) ทิ้ง เหลือ The students _____ notes. ยังไม่มีกริยาหลัก",
+        "taking เป็น V-ing และ to take เป็น to + กริยา เป็นกริยาหลักเองไม่ได้ ตัดทิ้ง เหลือ take กับ are take"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก (take notes แปลว่าจดบันทึก)",
+        "options": [
+          {
+            "text": "are take",
+            "why": "are กับ take เป็นกริยาทั้งคู่ วางติดกันไม่ได้ ถ้าจะมี are ต้องเป็น are taking"
+          },
+          {
+            "text": "take",
+            "why": "take เป็นกริยาธรรมดา ใช้ตัวเดียวก็ครบ แปลว่านักเรียนแถวหน้าจดบันทึกทุกคาบ"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "My neighbour borrowed a ladder _____ his roof.",
+      "given": [
+        "หากริยาหลักก่อน เจอ borrowed (ยืม) แปลว่าเพื่อนบ้านยืมบันไดไป"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "repaired",
+            "why": "repaired เป็นกริยาหลักอีกตัว แต่ประโยคมี borrowed แล้ว และไม่มี and คั่น"
+          },
+          {
+            "text": "is repairing",
+            "why": "is repairing เป็นกริยาหลักอีกชุด วางต่อจาก borrowed a ladder เลยไม่ได้"
+          },
+          {
+            "text": "to repair",
+            "why": "มีกริยาหลักแล้ว ช่องว่างบอกว่ายืมไปเพื่ออะไร จึงใช้ to repair (เพื่อซ่อม)"
+          },
+          {
+            "text": "repairs",
+            "why": "repairs เป็นกริยาหลักเหมือนกัน ถ้าไม่มีคำเชื่อม หนึ่งประโยคมีกริยาหลักได้ชุดเดียว"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "My new neighbours _____.\n(เพื่อนบ้านใหม่ของฉันเป็นมิตรมาก)",
+        "options": [
+          {
+            "text": "very friendly",
+            "why": "friendly (เป็นมิตร) เป็นคำคุณศัพท์ ไทยไม่ต้องมีคำว่าเป็นก็ได้ แต่อังกฤษขาดกริยาไม่ได้"
+          },
+          {
+            "text": "have very friendly",
+            "why": "have แปลว่ามี หลัง have ต้องเป็นของที่มี แต่ friendly บอกว่าเป็นอย่างไร"
+          },
+          {
+            "text": "friendly very",
+            "why": "ไทยพูดว่า เป็นมิตรมาก แต่ very ต้องอยู่หน้าคำคุณศัพท์ และประโยคนี้ยังไม่มีกริยาด้วย"
+          },
+          {
+            "text": "are very friendly",
+            "why": "มี are เป็นกริยา ตามด้วย very แล้วจึงเป็นคำคุณศัพท์ ครบและเรียงถูก"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "order",
+        "prompt": "เรียงเป็นประโยคที่แปลว่า พี่สาวฉันซื้อร่มราคาถูกที่สถานี",
+        "items": [
+          "My sister",
+          "bought",
+          "a cheap",
+          "umbrella",
+          "at the station"
+        ],
+        "why": "ขึ้นต้นด้วยประธาน My sister ตามด้วยกริยา bought (ซื้อ) แล้วเป็นกรรม a cheap umbrella โดย cheap (ราคาถูก) อยู่หน้า umbrella (ร่ม) สถานที่ at the station อยู่ท้ายสุด"
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The boy who lost his ticket _____ at the information desk.",
+        "options": [
+          {
+            "text": "waiting",
+            "why": "waiting เป็น V-ing วางเดี่ยว ๆ ไม่ได้ ถึงจะมี lost อยู่ข้างหน้า แต่ lost อยู่ในส่วนขยาย who lost his ticket (ที่ทำตั๋วหาย)"
+          },
+          {
+            "text": "is waiting",
+            "why": "ขีด who lost his ticket ทิ้ง เหลือ The boy _____ at the information desk. ต้องเติมกริยาหลัก is waiting แปลว่ากำลังรออยู่"
+          },
+          {
+            "text": "to wait",
+            "why": "ถ้าเห็น lost แล้วคิดว่ามีกริยาหลักแล้ว จะเลือกข้อนี้ แต่ lost อยู่หลัง who จึงเป็นกริยาของส่วนขยาย"
+          },
+          {
+            "text": "is wait",
+            "why": "is กับ wait วางติดกันไม่ได้ ต้องเติม ing เป็น is waiting"
+          }
+        ],
+        "answer": 1
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี แยกประโยคยาวเป็นสองประโยคสั้น",
+    "question": "The restaurant that my friends like _____ very small.\n(1) it is\n(2) being\n(3) is\n(4) has",
+    "steps": [
+      "ประโยคนี้พูดสองเรื่อง แยกออกมาเป็นประโยคสั้นก่อน",
+      "เรื่องแรก My friends like the restaurant. (เพื่อนฉันชอบร้านนี้) ครบแล้ว กริยาคือ like",
+      "เรื่องที่สอง The restaurant _____ very small. (ร้านเล็กมาก) ยังไม่มีกริยา เรื่องนี้เป็นเรื่องหลักของประโยค",
+      "small (เล็ก) เป็นคำคุณศัพท์ ต้องใช้ be จึงตัด has (มี) และ being วางเดี่ยว ๆ ไม่ได้",
+      "เหลือ it is กับ is แต่ The restaurant เป็นประธานอยู่แล้ว ใส่ it อีกจะซ้ำ"
+    ],
+    "answer": "ข้อ 3 is แปลว่า ร้านอาหารที่เพื่อนฉันชอบเล็กมาก"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gsn-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.sentence",
+        "stem": "My grandfather _____ ninety years old.",
+        "choices": [
+          "is",
+          "has",
+          "being",
+          "to be"
+        ],
+        "answer": 0,
+        "steps": [
+          "ประธานคือ My grandfather (คุณปู่หรือคุณตา)",
+          "ข้างหลังคือ ninety years old คำว่า old เป็นคำคุณศัพท์ ต้องใช้ be",
+          "ประธานคนเดียวในตอนนี้ใช้ is แปลว่า คุณปู่อายุ 90 ปี"
+        ],
+        "trap": "แปลคำว่า มีอายุ เป็น has ตรงตัว",
+        "why": [
+          "ninety years old (อายุ 90 ปี) บอกว่าคุณปู่เป็นอย่างไร ประโยคยังไม่มีกริยา จึงใช้ is",
+          "ไทยพูดว่า มีอายุ 90 ปี จึงชวนให้ใช้ has แต่ old เป็นคำคุณศัพท์ ต้องใช้ is",
+          "being เป็น V-ing ของ be วางเดี่ยว ๆ หลังประธานไม่ได้",
+          "to be เป็น to + กริยา ใช้เป็นกริยาหลักของประโยคไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.sentence",
+        "stem": "My cousin _____ motorbikes behind his house.",
+        "choices": [
+          "repairing",
+          "repairs",
+          "to repair",
+          "is repair"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประธานคือ My cousin (ลูกพี่ลูกน้อง) หลังจากนั้นยังไม่มีกริยา",
+          "motorbikes (มอเตอร์ไซค์) เป็นกรรม คือของที่ถูกซ่อม จึงใช้กริยาธรรมดา ไม่มี is",
+          "แปลว่า ลูกพี่ลูกน้องฉันซ่อมมอเตอร์ไซค์อยู่หลังบ้าน"
+        ],
+        "trap": "ใส่ is นำหน้ากริยาธรรมดา เพราะคิดว่าทุกประโยคต้องมี is",
+        "why": [
+          "repairing เป็น V-ing ถ้าจะใช้ต้องมี is อยู่ข้างหน้า เป็น is repairing",
+          "ประโยคยังไม่มีกริยา repairs (ซ่อม) เป็นกริยาธรรมดา ใช้ตัวเดียวก็ครบ",
+          "to repair แปลว่าเพื่อซ่อม ใช้ตอนที่มีกริยาหลักแล้ว แต่ประโยคนี้ยังไม่มี",
+          "is กับ repair เป็นกริยาทั้งคู่ วางติดกันไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.sentence",
+        "stem": "_____ nearly midnight, and the baby is still awake.",
+        "choices": [
+          "Is",
+          "It",
+          "It is",
+          "It has"
+        ],
+        "answer": 2,
+        "steps": [
+          "พูดเรื่องเวลา ภาษาอังกฤษใช้ It เป็นประธาน",
+          "บอกว่าเป็นเวลาอะไร ใช้ be จึงได้ It is",
+          "แปลว่า เกือบเที่ยงคืนแล้ว ทารกยังไม่หลับ"
+        ],
+        "trap": "แปลจากไทยที่ไม่มีประธาน แล้วลืมใส่ It หรือ is",
+        "why": [
+          "ไทยพูดว่า เกือบเที่ยงคืนแล้ว ได้เลย แต่อังกฤษต้องมีประธาน ขึ้นต้นด้วย Is จึงขาดประธาน",
+          "มีประธานแล้ว แต่ nearly midnight (เกือบเที่ยงคืน) ไม่ใช่กริยา ประโยคจึงยังไม่มีกริยา",
+          "พูดเรื่องเวลา ใช้ It เป็นประธาน แล้วตามด้วยกริยา is",
+          "has แปลว่ามี ต้องตามด้วยของที่มี แต่ตรงนี้บอกว่าเป็นเวลาอะไร"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.sentence",
+        "stem": "Two dogs _____ in front of the school gate, so please drive slowly.",
+        "choices": [
+          "sleeping",
+          "are sleep",
+          "to sleep",
+          "are sleeping"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประธานคือ Two dogs (หมาสองตัว) ยังไม่มีกริยาหลัก",
+          "sleeping กับ to sleep เป็นกริยาหลักเองไม่ได้ ส่วน are sleep เป็นกริยาสองตัวติดกัน",
+          "เหลือ are sleeping แปลว่า หมาสองตัวกำลังนอนหลับอยู่หน้าประตูโรงเรียน ช่วยขับช้า ๆ ด้วย"
+        ],
+        "trap": "เห็น sleeping แล้วแปลว่ากำลังนอน จึงลืมว่าต้องมี are",
+        "why": [
+          "ความหมายตรง แต่ sleeping เป็น V-ing ขาด are ไม่ได้",
+          "หลัง are จะใช้ sleep เฉย ๆ ไม่ได้ ต้องเติม ing",
+          "to sleep เป็น to + กริยา จึงยังไม่มีกริยาหลักบอกว่าหมาทำอะไร",
+          "are กับ sleeping รวมเป็นกริยาหลักหนึ่งชุด แปลว่ากำลังนอนหลับ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.sentence",
+        "stem": "I want _____ another language before I am fifty.",
+        "choices": [
+          "learn",
+          "to learn",
+          "learned",
+          "am learning"
+        ],
+        "answer": 1,
+        "steps": [
+          "กริยาหลักคือ want (อยาก)",
+          "เรียน เป็นกริยาตัวที่สอง ต้องมี to นำหน้า",
+          "แปลว่า ฉันอยากเรียนอีกภาษาหนึ่งก่อนอายุ 50"
+        ],
+        "trap": "เขียนติดกันตามภาษาไทยว่า อยากเรียน",
+        "why": [
+          "ไทยพูดว่า อยากเรียน ติดกันได้ แต่ want กับ learn วางติดกันไม่ได้ ต้องมี to คั่น",
+          "want (อยาก) เป็นกริยาหลักแล้ว กริยาตัวที่สองต้องมี to เป็น to learn (เรียน)",
+          "learned เป็นกริยาหลักอีกตัว ประโยคมี want อยู่แล้ว และไม่มีคำเชื่อม",
+          "am learning เป็นกริยาหลักอีกชุด วางต่อจาก want เลยไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-018",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.sentence",
+        "stem": "My aunt lives alone in _____ near the sea.",
+        "choices": [
+          "a small house",
+          "a house small",
+          "house a small",
+          "a small"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลัง in ต้องเป็นสถานที่ คือบ้านหลังเล็ก",
+          "house เป็นคำนาม small เป็นคำคุณศัพท์ ต้องวาง small ไว้ก่อน",
+          "แปลว่า ป้าฉันอยู่คนเดียวในบ้านหลังเล็กใกล้ทะเล"
+        ],
+        "trap": "เรียงคำตามภาษาไทย เอาลักษณะไว้หลังคำนาม",
+        "why": [
+          "small (เล็ก) เป็นคำคุณศัพท์ อยู่หน้าคำนาม house (บ้าน) เรียงถูกแล้ว",
+          "เรียงแบบไทยว่า บ้านเล็ก แต่อังกฤษเอาคำคุณศัพท์ไว้หน้าคำนาม",
+          "a ต้องอยู่หน้าสุดของกลุ่มคำ แล้วตามด้วยคำคุณศัพท์และคำนาม",
+          "มีแค่คำคุณศัพท์ ยังไม่รู้ว่าอะไรเล็ก ขาดคำนาม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.sentence",
+        "stem": "My son likes mango ice cream _____.",
+        "choices": [
+          "very",
+          "is very",
+          "very much",
+          "very many"
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาหลักคือ likes (ชอบ) กรรมคือ mango ice cream (ไอศกรีมมะม่วง)",
+          "จะบอกว่าชอบมาก ใช้ very much หลังกรรม",
+          "แปลว่า ลูกชายฉันชอบไอศกรีมมะม่วงมาก"
+        ],
+        "trap": "คิดว่า very คำเดียวแปลว่ามาก ใช้ตรงไหนก็ได้",
+        "why": [
+          "very ต้องมีคำตามหลัง เช่น very cold (เย็นมาก) วางไว้ท้ายประโยคคำเดียวไม่ได้",
+          "ประโยคมีกริยา likes แล้ว เติม is เข้าไปอีกไม่ได้",
+          "likes เป็นกริยา คำว่ามากจึงใช้ very much และวางไว้หลังกรรม",
+          "many แปลว่าจำนวนมาก ใช้กับของที่นับได้ ไม่ได้บอกว่าชอบมากแค่ไหน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.sentence",
+        "stem": "The bus was full, _____ waited for the next one.",
+        "choices": [
+          "we",
+          "so",
+          "so us",
+          "so we"
+        ],
+        "answer": 3,
+        "steps": [
+          "ครึ่งแรก The bus was full (รถเมล์เต็ม) เป็นประโยคเต็มแล้ว",
+          "ครึ่งหลังมีกริยา waited แต่ยังไม่มีประธาน และยังไม่มีคำเชื่อม",
+          "ต้องเติมทั้งสองอย่าง แปลว่า รถเมล์เต็ม เราเลยรอคันต่อไป"
+        ],
+        "trap": "เติมแค่คำเดียว เพราะภาษาไทยละประธานหรือคำเชื่อมได้",
+        "why": [
+          "มีประธานแล้ว แต่ใช้แค่ , ต่อสองประโยคไม่ได้ ต้องมีคำเชื่อม",
+          "มีคำเชื่อมแล้ว แต่ไม่รู้ว่าใครรอ ขาดประธานของ waited",
+          "us แปลว่าพวกเราเหมือนกัน แต่ใช้เป็นกรรม ตรงนี้ต้องการประธาน จึงใช้ we",
+          "so (เลย) เชื่อมสองประโยค และ we เป็นประธานของ waited (รอ) ครบทั้งสองอย่าง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "The key to the storeroom _____ on a hook behind the door.",
+        "choices": [
+          "hangs",
+          "hanging",
+          "to hang",
+          "is hang"
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีด to the storeroom (ของห้องเก็บของ) ทิ้ง เหลือ The key _____ on a hook",
+          "ยังไม่มีกริยาหลัก ต้องใช้รูปที่เป็นกริยาหลักได้ คือ hangs",
+          "แปลว่า กุญแจห้องเก็บของแขวนอยู่ที่ตะขอหลังประตู"
+        ],
+        "trap": "แปลว่าแขวนอยู่ แล้วเลือก hanging โดยไม่มี is",
+        "why": [
+          "ขีดส่วนขยายทิ้งแล้วยังไม่มีกริยา hangs (แขวนอยู่) เป็นกริยาหลักได้",
+          "hanging เป็น V-ing แปลว่าแขวนอยู่ก็จริง แต่ขาด is จึงเป็นกริยาหลักไม่ได้",
+          "to the storeroom กับ to hang มี to เหมือนกัน แต่ทั้งประโยคจะไม่เหลือกริยาหลักเลย",
+          "is กับ hang วางติดกันไม่ได้ ต้องเป็น is hanging หรือใช้ hangs ตัวเดียว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "The two women who sold us the tickets _____ very friendly.",
+        "choices": [
+          "being",
+          "they were",
+          "who were",
+          "were"
+        ],
+        "answer": 3,
+        "steps": [
+          "ขีด who sold us the tickets (ที่ขายตั๋วให้เรา) ทิ้ง เหลือ The two women _____ very friendly.",
+          "friendly (เป็นมิตร) เป็นคำคุณศัพท์ ต้องใช้ be",
+          "เรื่องตอนขายตั๋วผ่านไปแล้ว ใช้ were แปลว่า ผู้หญิงสองคนที่ขายตั๋วให้เราเป็นมิตรมาก"
+        ],
+        "trap": "เห็น sold แล้วคิดว่าประโยคมีกริยาหลักครบแล้ว",
+        "why": [
+          "being เป็น V-ing เป็นกริยาหลักเองไม่ได้ ถึงจะมี sold แต่ sold อยู่ในส่วนขยาย",
+          "The two women เป็นประธานแล้ว เติม they อีกจะมีประธานซ้ำ",
+          "who were เป็นส่วนขยายอีกชิ้น ขีดทิ้งหมดแล้วประโยคไม่มีกริยาหลัก",
+          "ขีด who sold us the tickets ทิ้งแล้วยังไม่มีกริยา และ friendly เป็นคำคุณศัพท์ ใช้ be"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "After work, my neighbour stopped at the market _____ some vegetables.",
+        "choices": [
+          "buys",
+          "bought",
+          "to buy",
+          "is buying"
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาหลักคือ stopped และไม่มีคำเชื่อมอย่าง and",
+          "กริยาตัวที่สองบอกว่าแวะเพื่ออะไร ใช้ to + กริยา",
+          "แปลว่า หลังเลิกงาน เพื่อนบ้านฉันแวะตลาดเพื่อซื้อผัก"
+        ],
+        "trap": "แปลคำว่า แวะซื้อ เป็นกริยาสองตัวติดกัน",
+        "why": [
+          "ไทยพูดว่า แวะซื้อ ได้ แต่ stopped กับ buys เป็นกริยาหลักทั้งคู่ ไม่มีคำคั่นไม่ได้",
+          "เวลาเข้ากับ stopped ก็จริง แต่ต้องมี and คั่น เป็น stopped at the market and bought",
+          "กริยาหลักมีแล้ว คือ stopped (แวะ) ช่องว่างบอกว่าแวะเพื่ออะไร จึงใช้ to buy (เพื่อซื้อ)",
+          "is buying เป็นกริยาหลักอีกชุด ประโยคมี stopped อยู่แล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "Every evening my parents _____ dinner together and watch the news.",
+        "choices": [
+          "cooking",
+          "cook",
+          "to cook",
+          "are cook"
+        ],
+        "answer": 1,
+        "steps": [
+          "my parents (พ่อแม่ฉัน) ทำสองอย่าง คั่นด้วย and",
+          "หลัง and คือ watch เป็นกริยาเฉย ๆ ช่องว่างก็ต้องเป็นแบบเดียวกัน คือ cook",
+          "แปลว่า ทุกเย็นพ่อแม่ฉันทำอาหารเย็นด้วยกันแล้วดูข่าว"
+        ],
+        "trap": "เห็น watch แล้วคิดว่าช่องว่างไม่ต้องเป็นกริยาหลัก",
+        "why": [
+          "cooking เป็น V-ing ขาด are และไม่ใช่แบบเดียวกับ watch ที่อยู่หลัง and",
+          "cook (ทำอาหาร) กับ watch (ดู) เป็นกริยาของประธานเดียวกัน มี and คั่น และเป็นแบบเดียวกัน",
+          "ถ้าคิดว่า watch เป็นกริยาหลัก จะเลือกข้อนี้ แต่ watch อยู่หลัง and ต้องมีกริยาหลักอีกตัวอยู่ข้างหน้า",
+          "are กับ cook วางติดกันไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "The three boys sitting at the back of the bus _____ my students.",
+        "choices": [
+          "they are",
+          "being",
+          "are",
+          "to be"
+        ],
+        "answer": 2,
+        "steps": [
+          "sitting ไม่มี are นำหน้า จึงแค่บอกว่าเด็กคนไหน ขีด sitting at the back of the bus (ที่นั่งอยู่ท้ายรถ) ทิ้ง",
+          "เหลือ The three boys _____ my students.",
+          "เป็นนักเรียนของฉัน ใช้ are แปลว่า เด็กสามคนที่นั่งอยู่ท้ายรถเมล์เป็นนักเรียนของฉัน"
+        ],
+        "trap": "คิดว่า sitting เป็นกริยาหลักของประโยค",
+        "why": [
+          "The three boys เป็นประธานแล้ว ใส่ they เข้าไปจะซ้ำ",
+          "being เป็นกริยาหลักเองไม่ได้ ประโยคจะมีแต่ V-ing สองตัว",
+          "sitting เป็นส่วนของส่วนขยาย ประโยคยังไม่มีกริยาหลัก และ my students บอกว่าเป็นใคร ใช้ are",
+          "to be เป็น to + กริยา ประโยคมีแค่ sitting ซึ่งเป็นส่วนขยาย จึงยังขาดกริยาหลัก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "My daughter has a new bicycle, and she _____.",
+        "choices": [
+          "very likes it",
+          "likes very much",
+          "is like it very much",
+          "likes it very much"
+        ],
+        "answer": 3,
+        "steps": [
+          "she ต้องมีกริยา คือ likes (ชอบ)",
+          "หลัง likes ต้องมีกรรม ใช้ it แทน a new bicycle",
+          "คำว่ามาก ใช้ very much ต่อท้าย แปลว่า ลูกสาวฉันมีจักรยานคันใหม่ และเธอชอบมันมาก"
+        ],
+        "trap": "แปลว่า ชอบมาก แล้ววาง very ไว้หน้า likes หรือลืมกรรม",
+        "why": [
+          "very วางหน้าคำคุณศัพท์ได้ เช่น very cold (เย็นมาก) แต่ likes เป็นกริยา วาง very ไว้ข้างหน้าไม่ได้",
+          "ต้องบอกว่าชอบอะไร ไทยละได้ แต่อังกฤษขาดกรรม it ไม่ได้",
+          "is กับ like เป็นกริยาทั้งคู่ วางติดกันไม่ได้",
+          "มีกริยา likes มีกรรม it (จักรยาน) แล้วจึงเป็น very much เรียงถูก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "The phone rang three times, _____.",
+        "choices": [
+          "but nobody answered it",
+          "nobody answered it",
+          "but nobody answering it",
+          "but nobody to answer it"
+        ],
+        "answer": 0,
+        "steps": [
+          "ครึ่งแรก The phone rang three times (โทรศัพท์ดังสามครั้ง) เป็นประโยคแล้ว",
+          "จะต่อประโยคต้องมีคำเชื่อม แล้วตามด้วยประธานและกริยา",
+          "แปลว่า โทรศัพท์ดังสามครั้ง แต่ไม่มีใครรับ"
+        ],
+        "trap": "คิดว่ามี , แล้วต่อประโยคใหม่ได้เลย",
+        "why": [
+          "มีคำเชื่อม but (แต่) มีประธาน nobody (ไม่มีใคร) และกริยา answered (รับสาย) ครบ",
+          "เป็นประโยคเต็มก็จริง แต่จะต่อกับประโยคแรกด้วย , อย่างเดียวไม่ได้",
+          "answering เป็น V-ing ไม่มี was นำหน้า ครึ่งหลังจึงไม่มีกริยาหลัก",
+          "to answer เป็นกริยาหลักไม่ได้ ครึ่งหลังหลัง but ต้องมีประธานและกริยาครบ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-017",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "The new clinic near the bridge _____ next Monday.",
+        "choices": [
+          "will opening",
+          "will open",
+          "opening",
+          "will to open"
+        ],
+        "answer": 1,
+        "steps": [
+          "ขีด near the bridge (ใกล้สะพาน) ทิ้ง เหลือ The new clinic _____ next Monday. ยังไม่มีกริยา",
+          "หลัง will ต้องเป็นกริยาเฉย ๆ จึงเป็น will open",
+          "แปลว่า คลินิกใหม่ใกล้สะพานจะเปิดวันจันทร์หน้า"
+        ],
+        "trap": "เติม to หรือ ing หลัง will",
+        "why": [
+          "หลัง will ใช้กริยาเฉย ๆ ไม่เติม ing",
+          "will (จะ) เป็นกริยาช่วย ตามด้วย open เฉย ๆ รวมเป็นกริยาหลักหนึ่งชุด",
+          "opening เป็น V-ing ถ้าจะใช้ต้องมี is นำหน้า",
+          "หลัง want ใส่ to ได้ แต่หลัง will ใส่ to ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-006",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.sentence",
+        "stem": "The young doctor who treated my father last year now _____ at a hospital in Yala.",
+        "choices": [
+          "working",
+          "to work",
+          "who works",
+          "works"
+        ],
+        "answer": 3,
+        "steps": [
+          "ขีด who treated my father last year (ที่รักษาพ่อฉันเมื่อปีที่แล้ว) ทิ้ง",
+          "เหลือ The young doctor now _____ at a hospital in Yala. ยังไม่มีกริยาหลัก",
+          "ใช้ works แปลว่า คุณหมออายุน้อยที่รักษาพ่อฉันเมื่อปีที่แล้ว ตอนนี้ทำงานที่โรงพยาบาลในยะลา"
+        ],
+        "trap": "นับ treated เป็นกริยาหลัก หรือเห็น now แล้วเลือก V-ing",
+        "why": [
+          "now (ตอนนี้) ชวนให้คิดว่ากำลังทำงาน แต่ working ไม่มี is จึงเป็นกริยาหลักไม่ได้",
+          "treated (รักษา) อยู่ในส่วนขยายหลัง who ประโยคจึงยังไม่มีกริยาหลัก ใช้ to work ไม่ได้",
+          "เติม who จะได้ส่วนขยายอีกชิ้น ทั้งประโยคไม่มีกริยาหลัก",
+          "ขีดส่วนขยายหลัง who ทิ้งแล้วไม่เหลือกริยา works (ทำงาน) จึงเป็นกริยาหลัก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-014",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.sentence",
+        "stem": "The film that we watched last night _____ almost three hours long.",
+        "choices": [
+          "it was",
+          "was",
+          "which was",
+          "being"
+        ],
+        "answer": 1,
+        "steps": [
+          "ขีด that we watched last night (ที่เราดูเมื่อคืน) ทิ้ง เหลือ The film _____ almost three hours long.",
+          "watched โดนขีดไปแล้ว จึงต้องเติมกริยาหลัก",
+          "แปลว่า หนังที่เราดูเมื่อคืนยาวเกือบสามชั่วโมง"
+        ],
+        "trap": "เติม it ซ้ำกับประธาน เพราะประธานอยู่ไกลจากช่องว่าง",
+        "why": [
+          "The film เป็นประธานอยู่แล้ว เติม it อีกจะซ้ำ ไทยพูดว่า หนังมันยาว ได้ แต่อังกฤษไม่ได้",
+          "ขีด that we watched last night ทิ้งแล้วยังไม่มีกริยา และ long (ยาว) เป็นคำคุณศัพท์ ใช้ be",
+          "which was เป็นส่วนขยายอีกชิ้น ประโยคยังไม่มีกริยาหลัก",
+          "being ไม่มี is หรือ was นำหน้า เป็นกริยาหลักไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.sentence",
+        "stem": "The plan to build a new bridge over the river _____ a lot of money.",
+        "choices": [
+          "needing",
+          "to need",
+          "needs",
+          "is need"
+        ],
+        "answer": 2,
+        "steps": [
+          "ขีด to build a new bridge over the river (ที่จะสร้างสะพานใหม่ข้ามแม่น้ำ) ทิ้ง",
+          "เหลือ The plan _____ a lot of money. ยังไม่มีกริยาหลัก",
+          "เติม needs แปลว่า แผนสร้างสะพานใหม่ข้ามแม่น้ำต้องใช้เงินมาก"
+        ],
+        "trap": "คิดว่า build เป็นกริยาหลัก ทั้งที่มี to นำหน้า",
+        "why": [
+          "needing เป็น V-ing วางเดี่ยว ๆ ไม่ได้ ทั้งประโยคจะมีแต่ to build กับ needing",
+          "ประโยคมี to build อยู่แล้ว ถ้าเติม to need อีก ก็ยังไม่มีกริยาหลักเลยสักตัว",
+          "to build เป็นแค่ส่วนขยาย ประโยคยังไม่มีกริยาหลัก จึงเติม needs (ต้องใช้)",
+          "is กับ need วางติดกันไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gsn-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.sentence",
+        "stem": "The man who _____ next door _____ a taxi at night.",
+        "choices": [
+          "lives / drives",
+          "living / drives",
+          "lives / driving",
+          "lives / to drive"
+        ],
+        "answer": 0,
+        "steps": [
+          "ช่องแรกอยู่หลัง who ต้องมีกริยา จึงเป็น lives (อยู่) ตัด living ทิ้ง",
+          "ขีด who lives next door (ที่อยู่บ้านข้าง ๆ) ทิ้ง เหลือ The man _____ a taxi at night.",
+          "ยังไม่มีกริยาหลัก จึงเป็น drives แปลว่า ผู้ชายที่อยู่บ้านข้าง ๆ ขับแท็กซี่ตอนกลางคืน"
+        ],
+        "trap": "เติมช่องแรกแล้วคิดว่าประโยคมีกริยาหลักครบแล้ว",
+        "why": [
+          "ช่องแรกเป็นกริยาของส่วนขยายหลัง who ช่องที่สองเป็นกริยาหลัก ทั้งสองช่องต้องเป็นกริยาที่ใช้ได้เลย",
+          "ช่องที่สองถูก แต่หลัง who ต้องมีกริยาที่ใช้ได้เลย living ขาด is",
+          "ช่องแรกถูก แต่ driving ไม่มี is ประโยคจึงไม่มีกริยาหลัก",
+          "ช่องแรกถูก แต่ lives เป็นกริยาของส่วนขยาย ประโยคยังต้องการกริยาหลัก ใช้ to drive ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-sentence-t01",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "Most people in my village grow rice, but my uncle _____ a small fish farm.",
+        "choices": [
+          "running",
+          "runs",
+          "he runs",
+          "to run"
+        ],
+        "answer": 1,
+        "steps": [
+          "มี but (แต่) เชื่อม จึงมีสองประโยค",
+          "ครึ่งแรกมี grow (ปลูก) แล้ว ครึ่งหลังมีแค่ my uncle ยังไม่มีกริยา",
+          "ใช้ runs แปลว่า คนในหมู่บ้านฉันส่วนใหญ่ปลูกข้าว แต่ลุงฉันทำบ่อปลาเล็ก ๆ"
+        ],
+        "trap": "เห็น grow แล้วคิดว่าทั้งประโยคมีกริยาหลักครบแล้ว",
+        "why": [
+          "running เป็น V-ing ขาด is ครึ่งหลังจึงไม่มีกริยาหลัก",
+          "หลัง but ต้องมีประธานกับกริยาของตัวเอง ประธานคือ my uncle กริยาคือ runs (ดูแล ทำกิจการ)",
+          "my uncle เป็นประธานแล้ว ใส่ he อีกจะซ้ำ",
+          "grow เป็นกริยาของครึ่งแรก ครึ่งหลังมี but เชื่อม จึงต้องมีกริยาหลักของตัวเอง ใช้ to run ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-sentence-t02",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.sentence",
+        "stem": "A learner writes, \"My new boss very kind to everyone.\"\n\nWhat is missing?",
+        "choices": [
+          "A subject, such as \"she\"",
+          "An object, such as \"me\"",
+          "An adjective, such as \"good\"",
+          "A verb, such as \"is\""
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคตั้งใจบอกว่า หัวหน้าคนใหม่ของฉันใจดีกับทุกคนมาก",
+          "ประธานมีแล้ว คำคุณศัพท์มีแล้ว แต่ไม่มีกริยา",
+          "หน้าคำคุณศัพท์ต้องมี be จึงขาด is"
+        ],
+        "trap": "ไทยพูดว่า หัวหน้าใจดี จึงคิดว่า kind เป็นกริยา",
+        "why": [
+          "มีประธานแล้ว คือ My new boss (หัวหน้าคนใหม่ของฉัน)",
+          "ไม่ต้องมีกรรม เพราะประโยคบอกว่าหัวหน้าเป็นอย่างไร ไม่ได้ทำอะไรกับใคร",
+          "มีคำคุณศัพท์แล้ว คือ kind",
+          "kind (ใจดี) เป็นคำคุณศัพท์ ประโยคจึงยังไม่มีกริยา ต้องเป็น My new boss is very kind"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-sentence-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "(1) The children on the beach.\n(2) The children play on the beach.\n(3) The children playing on the beach.\n(4) The children are playing on the beach.\n\nHow many of these are complete sentences?",
+        "choices": [
+          "Two",
+          "One",
+          "Three",
+          "Four"
+        ],
+        "answer": 0,
+        "steps": [
+          "โจทย์ถามว่ามีกี่ประโยคที่ครบ ให้หากริยาหลักทีละประโยค",
+          "(1) ไม่มีกริยา (3) มี playing แต่ไม่มี are จึงยังไม่ครบ",
+          "(2) play และ (4) are playing เป็นกริยาหลักได้ รวมเป็น 2"
+        ],
+        "trap": "เห็น playing แล้วนับเป็นกริยาหลักทุกครั้ง",
+        "why": [
+          "(2) มี play และ (4) มี are playing เป็นกริยาหลัก ส่วน (1) กับ (3) ไม่มี",
+          "อาจนับแค่ (2) แต่ are playing ใน (4) มี be นำหน้า V-ing ก็เป็นกริยาหลักได้",
+          "อาจนับ (3) ไปด้วย แต่ playing ไม่มี are จึงไม่ใช่กริยาหลัก",
+          "(1) มีแค่ The children on the beach (เด็ก ๆ บนชายหาด) ยังไม่บอกว่าทำอะไร จึงไม่ครบ"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-sentence-t04",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "Put these words in the right order.\n\nvery much / her job / she / likes",
+        "choices": [
+          "She very much her job likes.",
+          "She likes very much her job.",
+          "She likes her job very much.",
+          "She her job likes very much."
+        ],
+        "answer": 2,
+        "steps": [
+          "หาว่าใครทำอะไร คือ She likes",
+          "ชอบอะไร คือ her job (งานของเธอ) วางติดหลัง likes",
+          "มาก คือ very much ต่อท้าย แปลว่า เธอชอบงานของเธอมาก"
+        ],
+        "trap": "ตัดกริยากับกรรมออกจากกัน เพราะอยากให้คำว่ามากอยู่ติดกับชอบ",
+        "why": [
+          "กริยา likes ต้องมาก่อนกรรม her job ไม่ใช่ไปอยู่ท้ายประโยค",
+          "กรรม her job ต้องอยู่ติดหลัง likes ก่อน แล้วค่อยตามด้วย very much",
+          "ประธาน She กริยา likes กรรม her job แล้วจึงเป็น very much",
+          "กรรม her job มาอยู่หน้ากริยา อังกฤษเอากรรมไว้หลังกริยา"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-sentence-t05",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.sentence",
+        "stem": "\"My aunt sells fresh fish at the market.\"\n\nWhich pair is right?",
+        "choices": [
+          "fresh = adjective",
+          "aunt = object",
+          "sells = noun",
+          "market = verb"
+        ],
+        "answer": 0,
+        "steps": [
+          "แปลว่า ป้าฉันขายปลาสดที่ตลาด",
+          "adjective คือคำคุณศัพท์ บอกลักษณะของคำนาม",
+          "fresh บอกลักษณะของ fish (ปลา) คู่นี้จึงถูก"
+        ],
+        "trap": "จำชื่อภาษาอังกฤษของคำแต่ละพวกสลับกัน",
+        "why": [
+          "fresh (สด) บอกลักษณะของปลา จึงเป็นคำคุณศัพท์",
+          "aunt (ป้า) เป็นคนขาย อยู่หน้ากริยา จึงเป็นประธาน",
+          "sells (ขาย) บอกว่าป้าทำอะไร จึงเป็นกริยา",
+          "market (ตลาด) เป็นชื่อสถานที่ จึงเป็นคำนาม"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-sentence-t06",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.sentence",
+        "stem": "A: \"The kitchen is clean.\"\nB: \"We clean the kitchen every night.\"\n\nWhat kind of word is \"clean\"?",
+        "choices": [
+          "A: verb; B: adjective",
+          "A: verb; B: verb",
+          "A: adjective; B: adjective",
+          "A: adjective; B: verb"
+        ],
+        "answer": 3,
+        "steps": [
+          "A แปลว่า ครัวสะอาด กริยาคือ is ส่วน clean บอกลักษณะของครัว จึงเป็นคำคุณศัพท์",
+          "B แปลว่า เราทำความสะอาดครัวทุกคืน We เป็นประธาน clean บอกว่าทำอะไร จึงเป็นกริยา",
+          "คำหน้าตาเดียวกันทำหน้าที่ต่างกันได้ ให้ดูว่าประโยคมีกริยาหลักหรือยัง"
+        ],
+        "trap": "คิดว่าคำหนึ่งคำเป็นได้แค่อย่างเดียวทุกประโยค",
+        "why": [
+          "สลับกัน ใน A มี is เป็นกริยาแล้ว clean จึงเป็นกริยาอีกตัวไม่ได้",
+          "B ถูก แต่ A มี is เป็นกริยาหลัก clean เป็นคำที่บอกว่าครัวเป็นอย่างไร",
+          "A ถูก แต่ B ถ้า clean เป็นคำคุณศัพท์ ประโยคจะไม่มีกริยาเลย",
+          "ใน A clean อยู่หลัง is บอกว่าครัวสะอาด ใน B clean บอกว่าเราทำความสะอาด"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-sentence-t07",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "\"Ann goes to the river to swim.\"\n\nWhy do we say \"to swim\" here, not \"swims\"?",
+        "choices": [
+          "The sentence does not have a subject.",
+          "The sentence already has a main verb.",
+          "The word \"swim\" is an adjective.",
+          "The word \"river\" needs an object."
+        ],
+        "answer": 1,
+        "steps": [
+          "แปลว่า แอนไปแม่น้ำเพื่อว่ายน้ำ",
+          "กริยาหลักคือ goes และไม่มี and คั่น",
+          "ตัวที่สองจึงเป็น to swim ไม่ใช่ swims"
+        ],
+        "trap": "แปลว่า ไปว่ายน้ำ แล้วคิดว่าใช้กริยาหลักสองตัวได้",
+        "why": [
+          "มีประธานแล้ว คือ Ann",
+          "goes (ไป) เป็นกริยาหลักแล้ว ตัวที่สองบอกว่าไปเพื่ออะไร จึงต้องมี to นำหน้า",
+          "swim แปลว่าว่ายน้ำ บอกการกระทำ ไม่ได้บอกลักษณะ",
+          "river (แม่น้ำ) เป็นคำนาม คำที่มีกรรมได้คือกริยา"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-sentence-t08",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "The right word for a blank is \"waiting.\"\n\nWhich sentence has that blank?",
+        "choices": [
+          "Two men _____ for you yesterday.",
+          "Two men will _____ for you outside.",
+          "Two men are _____ for you outside.",
+          "Two men want to _____ for you."
+        ],
+        "answer": 2,
+        "steps": [
+          "waiting เป็น V-ing ต้องมี be อยู่ข้างหน้า",
+          "หาประโยคที่มี is, am, are, was หรือ were ติดหน้าช่องว่าง",
+          "Two men are waiting for you outside. แปลว่า ผู้ชายสองคนกำลังรอคุณอยู่ข้างนอก"
+        ],
+        "trap": "ดูแค่ความหมายว่ารอ โดยไม่ดูคำหน้าช่องว่าง",
+        "why": [
+          "ไม่มี were อยู่ข้างหน้า waiting เป็นกริยาหลักเองไม่ได้",
+          "หลัง will ใช้กริยาเฉย ๆ คือ wait",
+          "หลัง are ใช้ V-ing รวมเป็น are waiting (กำลังรอ)",
+          "หลัง to ตรงนี้ใช้กริยาเฉย ๆ คือ wait"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-sentence-t09",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.sentence",
+        "stem": "Which of these sentences are correct?\n\n(1) Is raining hard.\n(2) It is raining hard.\n(3) The sky is dark.\n(4) The sky dark.",
+        "choices": [
+          "(1) and (3)",
+          "(2) and (3)",
+          "(2) and (4)",
+          "(1) and (4)"
+        ],
+        "answer": 1,
+        "steps": [
+          "(1) ฝนกำลังตกหนัก แต่ไม่มีประธาน ส่วน (2) มี It จึงครบ",
+          "(4) แปลว่าท้องฟ้ามืด แต่ไม่มีกริยา ส่วน (3) มี is จึงครบ"
+        ],
+        "trap": "แปลไทยรู้เรื่องทุกประโยค จึงคิดว่าถูก",
+        "why": [
+          "(3) ถูก แต่ (1) ไม่มีประธาน พูดเรื่องฝนต้องขึ้นต้นด้วย It",
+          "(2) มีประธาน It และกริยา is raining (3) มี The sky และ is",
+          "(2) ถูก แต่ (4) ไม่มีกริยา dark (มืด) เป็นคำคุณศัพท์",
+          "ตรงกับภาษาไทยทั้งคู่ แต่ (1) ขาดประธาน และ (4) ขาดกริยา"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-sentence-t10",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.sentence",
+        "stem": "Nok wants to tell her boss that she is ill today.\n\nWhich message is a correct sentence?",
+        "choices": [
+          "I ill today.",
+          "Am ill today.",
+          "I have ill today.",
+          "I am ill today."
+        ],
+        "answer": 3,
+        "steps": [
+          "ประธานคือ I (ฉัน)",
+          "ill เป็นคำคุณศัพท์ ต้องใช้ be ซึ่งคู่กับ I คือ am",
+          "แปลว่า วันนี้ฉันป่วย"
+        ],
+        "trap": "แปลว่า ฉันป่วย ทีละคำเป็น I ill",
+        "why": [
+          "ill เป็นคำคุณศัพท์ ไม่ใช่กริยา ประโยคจึงขาด am",
+          "ไทยพูดว่า ป่วยค่ะ ได้ แต่ประโยคอังกฤษที่ครบต้องมีประธาน I",
+          "have แปลว่ามี หลัง have ต้องเป็นคำนาม แต่ ill บอกว่าเป็นอย่างไร",
+          "มีประธาน I มีกริยา am แล้วตามด้วยคำคุณศัพท์ ill (ป่วย)"
+        ],
+        "form": "case"
+      }
+    ]
+  }
+}

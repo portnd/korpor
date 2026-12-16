@@ -4,7 +4,7 @@
   "order": 305,
   "title": "จดหมาย อีเมล ประกาศ: ใครเขียนถึงใคร เขียนมาทำไม",
   "minutes": 15,
-  "goal": "บอกได้ว่าใครเขียนถึงใคร เขียนมาเพื่ออะไร และใครต้องทำอะไรต่อ",
+  "goal": "บอกได้ว่าใครเขียนถึงใคร เขียนมาเพื่ออะไร ใครต้องทำอะไรต่อ และประโยคหนึ่งใส่มาทำไม",
   "patterns": [
     "en-reading.purpose"
   ],
@@ -433,6 +433,89 @@
       ]
     },
     {
+      "kind": "rule",
+      "heading": "โจทย์ชี้แค่ประโยคเดียว: ผู้เขียนใส่มาทำไม",
+      "paragraphs": [
+        "บางข้อไม่ได้ถามจุดประสงค์ของทั้งเรื่อง แต่ถามว่า Why does the writer include the sentence \"...\"? (ผู้เขียนใส่ประโยคนี้มาทำไม) หรือ Why does the writer mention ...? (ผู้เขียนพูดถึงสิ่งนี้ทำไม)",
+        "ให้อ่านประโยคที่อยู่ข้าง ๆ ก่อน ว่าเขากำลังบอกเรื่องอะไร แล้วถามว่า ประโยคในโจทย์มาช่วยเรื่องนั้นอย่างไร"
+      ],
+      "table": {
+        "head": [
+          "ประโยคนั้นช่วยอย่างไร",
+          "คำในตัวเลือก"
+        ],
+        "rows": [
+          [
+            "ยกตัวอย่างให้เห็น",
+            "to give an example of"
+          ],
+          [
+            "บอกเหตุผล",
+            "to explain why, to show why"
+          ],
+          [
+            "เตือนให้ระวัง",
+            "to warn"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ในเรื่อง: Write short labels on the boxes. \"Rice, May\" is enough.\n(เขียนป้ายสั้น ๆ ติดกล่อง แค่ ข้าว พฤษภาคม ก็พอ)\nคำถาม: Why does the writer include \"Rice, May\"?",
+          "notes": [
+            "ประโยคข้างหน้าบอกให้เขียนป้ายสั้น",
+            "\"Rice, May\" มีแค่สองคำ คือป้ายสั้นที่เขาเขียนให้ดู",
+            "ผู้เขียนไม่ได้กำลังขายข้าว และไม่ได้นัดเดือนพฤษภาคม"
+          ],
+          "answer": "To give an example of a short label (ยกตัวอย่างป้ายสั้น)"
+        },
+        {
+          "show": "ในเรื่อง: Please do not park in front of Gate 2. Fire engines need that space.\n(กรุณาอย่าจอดรถหน้าประตู 2 รถดับเพลิงต้องใช้ที่ตรงนั้น)\nคำถาม: Why does the writer mention fire engines?",
+          "notes": [
+            "ประโยคข้างหน้าห้ามจอด คนอ่านย่อมสงสัยว่าห้ามทำไม",
+            "เรื่องรถดับเพลิงมาตอบว่าทำไม",
+            "ไม่ได้บอกว่าเพิ่งเกิดไฟไหม้"
+          ],
+          "answer": "To explain why nobody may park there (บอกเหตุผลที่ห้ามจอด)"
+        },
+        {
+          "show": "ในเรื่อง: Last week a guest put her hand into the ice machine and cut her finger. Please use the scoop.\n(สัปดาห์ก่อนแขกคนหนึ่งเอามือล้วงเข้าไปในเครื่องทำน้ำแข็งแล้วโดนบาดนิ้ว กรุณาใช้ที่ตัก)\nคำถาม: Why does the writer mention the guest?",
+          "notes": [
+            "ดูเหมือนมาเล่าข่าวของแขกคนนั้น",
+            "แต่ประโยคข้าง ๆ ขอให้ใช้ที่ตัก เรื่องแขกจึงมีไว้ให้คนอ่านระวัง",
+            "คราวนี้ประโยคที่ช่วยเราอยู่ข้างหลัง ไม่ได้อยู่ข้างหน้า"
+          ],
+          "answer": "To warn people not to use their hands (เตือนไม่ให้ใช้มือ)"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Small changes can save power. My neighbour now turns off his water heater as soon as he has had a shower, and his bill has gone down.\n(เปลี่ยนนิดเดียวก็ประหยัดไฟได้ เพื่อนบ้านของฉันปิดเครื่องทำน้ำอุ่นทันทีที่อาบน้ำเสร็จ ค่าไฟของเขาลดลง)\n\nWhy does the writer mention the neighbour?",
+        "options": [
+          {
+            "text": "To complain about the neighbour's bill",
+            "why": "complain แปลว่าบ่น แต่ค่าไฟของเพื่อนบ้านลดลง ไม่มีอะไรให้บ่น"
+          },
+          {
+            "text": "To give an example of a small change",
+            "why": "ประโยคข้างหน้าบอกว่าเปลี่ยนนิดเดียวก็ประหยัดได้ เรื่องเพื่อนบ้านทำให้เห็นว่าเปลี่ยนแบบไหน และได้ผลจริง"
+          },
+          {
+            "text": "To explain how a water heater works",
+            "why": "มีคำว่า water heater จริง แต่เรื่องไม่ได้บอกว่าเครื่องทำงานอย่างไร บอกแค่ว่าเขาปิดเมื่อไร"
+          },
+          {
+            "text": "To ask readers to visit the neighbour",
+            "why": "ไม่มี Please หรือคำชวนให้ไปหาใคร เพื่อนบ้านเป็นแค่คนที่ถูกเล่าถึง"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
       "kind": "example",
       "heading": "ทำทั้งข้อ: จดหมายฉบับนี้เขียนมาทำไม",
       "passage": "epu-lesson-cook",
@@ -708,6 +791,26 @@
         "id": "epu-text-20",
         "title": "E-mail: Friday's meeting",
         "text": "Dear Suda,\n\nI know that we agreed to talk about the budget on Friday. Since then, the finance office has told me that last month's figures will not be ready until Monday, and there is not much point in meeting without them. Would Tuesday at 10 a.m. suit you? We can still use the same room.\n\nNop"
+      },
+      {
+        "id": "epu-y1",
+        "title": "Letter: Our drinking water",
+        "text": "Dear Customer,\n\nThank you for drinking Cool Hill water. We have kept the same price for six years. Since January, however, we have had to pay much more for fuel and bottles. From 1 October, a large bottle will cost 22 baht instead of 18. Our drivers will still carry the bottles to your kitchen free of charge.\n\nYours sincerely,\nSales Section"
+      },
+      {
+        "id": "epu-y2",
+        "title": "Letter: The post of accountant",
+        "text": "Dear Ms Nipa,\n\nThank you very much for your letter of 6 March. I enjoyed our interview, and I was very pleased to hear that you have chosen me. However, my father is ill, and I have decided to stay in my home town to look after him. I hope that you will soon find another person for the post.\n\nYours sincerely,\nRawee K."
+      },
+      {
+        "id": "epu-y3",
+        "title": "Memo: Friday car wash",
+        "text": "To: All drivers\nFrom: Manop, Transport Section\nSubject: Friday car wash\n\nYou do not need to wash your cars any more. From this week, a company will come and wash them every Friday at three. Please take your own things out of the car before then, and leave the key with the guard. The company will give the key back to him when it has finished."
+      },
+      {
+        "id": "epu-y4",
+        "title": "E-mail: The old house by the canal",
+        "text": "Hi Tida,\n\nDo you remember the old house by the canal? It has been turned into a small museum, and it opens on Saturday. I have two tickets for the afternoon. My sister wanted to see it too, but she has to work that day. Are you free? We could have coffee by the water afterwards.\n\nNim"
       }
     ],
     "items": [
@@ -1250,6 +1353,281 @@
           "ห้องยังใช้ได้ \"We can still use the same room\"",
           "\"Would Tuesday at 10 a.m. suit you?\" ถามว่าวันอังคารสะดวกไหม ก็คือเสนอวันใหม่"
         ]
+      },
+      {
+        "id": "en-purpose-t01",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-y1",
+        "stem": "What is the main purpose of this letter?",
+        "choices": [
+          "To thank customers for their orders",
+          "To tell customers about a higher price",
+          "To advertise a new size of bottle",
+          "To say that delivery is no longer free"
+        ],
+        "answer": 1,
+        "steps": [
+          "ปิดประโยคขอบคุณ แล้วหา however",
+          "หลัง however บอกว่าต้นทุนแพงขึ้น แล้วบอกราคาใหม่พร้อมวันที่เริ่ม",
+          "จึงเขียนมาแจ้งเรื่องขึ้นราคา"
+        ],
+        "trap": "หยิบคำขอบคุณหรือเรื่องส่งฟรีที่ฟังดูดี มาแทนเรื่องหลัก",
+        "why": [
+          "คำขอบคุณเป็นประโยคเปิด เรื่องจริงอยู่หลัง however",
+          "\"From 1 October, a large bottle will cost 22 baht instead of 18\" แจ้งว่าราคาจะขึ้นจาก 18 เป็น 22 บาท",
+          "ขวดใหญ่เป็นขนาดเดิมที่ขายอยู่แล้ว เปลี่ยนแค่ราคา",
+          "ตรงข้ามกัน ยังส่งถึงครัวฟรี \"free of charge\""
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-purpose-t02",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-y1",
+        "stem": "Why does the writer mention fuel and bottles?",
+        "choices": [
+          "To give examples of things that they sell",
+          "To warn customers not to keep old bottles",
+          "To ask customers to pay for the delivery",
+          "To explain why the price has to change"
+        ],
+        "answer": 3,
+        "steps": [
+          "อ่านประโยคถัดไป ราคาจะขึ้นเป็น 22 บาท",
+          "คนอ่านย่อมสงสัยว่าทำไมขึ้น เรื่องน้ำมันกับขวดมาตอบ",
+          "จึงเป็นการบอกเหตุผล to explain why"
+        ],
+        "trap": "มองว่าของสองอย่างคือสินค้าของบริษัท",
+        "why": [
+          "บริษัทขายน้ำดื่ม น้ำมันกับขวดเป็นสิ่งที่บริษัทต้องซื้อ",
+          "ไม่มีคำห้ามหรือคำขอเรื่องขวดเก่า",
+          "ส่งถึงครัวยังฟรีอยู่ ไม่ได้ขอให้จ่ายค่าส่ง",
+          "จ่ายค่าน้ำมันและค่าขวดแพงขึ้นมาก จึงต้องขึ้นราคา เป็นเหตุผล"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "en-purpose-t03",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-y2",
+        "stem": "Why did Rawee write this letter?",
+        "choices": [
+          "To turn down a job",
+          "To recommend another person",
+          "To apply for a job",
+          "To ask for a later interview"
+        ],
+        "answer": 0,
+        "steps": [
+          "ครึ่งแรกเป็นคำขอบคุณและดีใจที่ได้รับเลือก",
+          "หลัง However บอกว่าพ่อป่วย ตัดสินใจอยู่บ้านเกิด",
+          "\"I hope that you will soon find another person\" แปลว่าหวังว่าจะหาคนอื่นได้เร็ว ๆ นี้ ตัวเขาเองจึงไม่รับงาน"
+        ],
+        "trap": "เห็นคำว่า pleased กับ chosen me แล้วคิดว่าเขียนมาตอบรับ",
+        "why": [
+          "\"you have chosen me\" เขาได้งานแล้ว แต่หลัง However บอกว่าจะอยู่ดูแลพ่อ และขอให้หาคนอื่นได้เร็ว ๆ คือปฏิเสธงาน",
+          "หวังว่าจะหาคนอื่นได้ แต่ไม่ได้แนะนำชื่อใคร",
+          "สัมภาษณ์ไปแล้วและได้รับเลือกแล้ว ขั้นสมัครผ่านมานานแล้ว",
+          "สัมภาษณ์ผ่านไปแล้ว \"I enjoyed our interview\""
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-purpose-t04",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-y3",
+        "stem": "What must a driver do before three o'clock on Friday?",
+        "choices": [
+          "Get the key back from the company",
+          "Wait for the company beside the car",
+          "Wash the car and give the key to the company",
+          "Empty the car and give the key to the guard"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคแรก do not need to แปลว่าไม่ต้อง คนขับไม่ต้องล้างรถแล้ว",
+          "หา Please มีสองอย่างที่ต้องทำก่อนบ่ายสาม เอาของออก และฝากกุญแจไว้กับยาม",
+          "ประโยคที่ขึ้นต้นด้วย The company will บริษัททำเอง"
+        ],
+        "trap": "อ่านหัวเรื่อง car wash แล้วคิดว่าคนขับต้องล้างรถ",
+        "why": [
+          "บริษัทจะคืนกุญแจให้ยามเอง และเป็นเรื่องหลังล้างเสร็จ",
+          "ฝากกุญแจไว้ก็พอ ไม่มีคำขอให้รอ",
+          "ไม่ต้องล้างเองแล้ว และกุญแจฝากยาม ไม่ได้ให้บริษัทเอง",
+          "\"Please take your own things out of the car before then, and leave the key with the guard\" เอาของออก แล้วฝากกุญแจไว้กับยาม"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "en-purpose-t05",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epu-y4",
+        "stem": "What does Nim want to do by writing this e-mail?",
+        "choices": [
+          "Sell a ticket that her sister cannot use",
+          "Ask Tida to work on Saturday afternoon",
+          "Ask Tida to go to a museum with her",
+          "Tell Tida that an old house is for sale"
+        ],
+        "answer": 2,
+        "steps": [
+          "ไม่มีวลีเชิญตรง ๆ จึงรวมเบาะแส มีตั๋วสองใบ อีกคนไปไม่ได้",
+          "\"Are you free?\" ถามว่าว่างไหม และ \"We could have coffee by the water afterwards\" ไปดื่มกาแฟกันต่อได้",
+          "ทั้งหมดรวมเป็นการชวนไปด้วยกัน"
+        ],
+        "trap": "มองหาคำว่า invite แล้วไม่เจอ",
+        "why": [
+          "ไม่มีราคาหรือคำว่าขาย และยังชวนไปดื่มกาแฟด้วยกันต่อ",
+          "คนที่ต้องทำงานวันเสาร์คือพี่หรือน้องสาวของ Nim",
+          "มีตั๋วสองใบ พี่สาวหรือน้องสาวไปไม่ได้ แล้วถามว่า \"Are you free?\" ว่างไหม คือชวนไปด้วยกัน",
+          "บ้านเก่ากลายเป็นพิพิธภัณฑ์ ไม่ได้ประกาศขาย"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-purpose-t06",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.purpose",
+        "stem": "Which line and text go together?",
+        "choices": [
+          "\"Subject: Parking on Monday\" : a memo",
+          "\"I enclose my CV.\" : a notice",
+          "\"TO ALL RESIDENTS\" : a job application",
+          "\"Order now and save 20%!\" : a letter of apology"
+        ],
+        "answer": 0,
+        "steps": [
+          "memo มีสามบรรทัด To, From, Subject",
+          "ประกาศพูดกับคนทั้งกลุ่ม โฆษณาชวนซื้อ จดหมายสมัครงานแนบ CV",
+          "มีแค่ Subject กับ memo ที่เข้าคู่กัน"
+        ],
+        "trap": "จำเนื้อหาได้ แต่ไม่ได้ดูว่าแบบไหนใช้บรรทัดนั้น",
+        "why": [
+          "Subject (เรื่อง) เป็นบรรทัดหัวของ memo บันทึกในที่ทำงาน",
+          "แนบประวัติย่อ ใช้ในจดหมายสมัครงาน ไม่ใช่ประกาศ",
+          "พูดกับผู้อยู่อาศัยทุกคน เป็นหัวของประกาศ",
+          "ชวนให้สั่งและบอกส่วนลด เป็นโฆษณา"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "en-purpose-t07",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stem": "A writer wants to apologise for closing a shop early. Which sentence fits this purpose?",
+        "choices": [
+          "\"We are sorry that your parcel reached you a day late.\"",
+          "\"Please remember that we close at four on Fridays.\"",
+          "\"We are sorry that you found our door locked at four.\"",
+          "\"Would you like to visit our shop before four today?\""
+        ],
+        "answer": 2,
+        "steps": [
+          "ต้องถูกสองส่วน ทำอะไร คือขอโทษ กับเรื่องอะไร คือปิดร้านเร็ว",
+          "มีสองข้อที่ขอโทษ We are sorry that",
+          "ในสองข้อนั้น ข้อที่พูดเรื่องร้านปิดคือประตูล็อกตอนสี่โมง"
+        ],
+        "trap": "เจอ We are sorry ข้อแรกก็เลือก โดยไม่ตรวจว่าเป็นเรื่องอะไร",
+        "why": [
+          "ขอโทษจริง แต่เรื่องพัสดุช้า ไม่ใช่เรื่องปิดร้าน",
+          "อย่าลืมว่าวันศุกร์ปิดสี่โมง เป็นการเตือน เรื่องตรงแต่กริยาไม่ใช่",
+          "ขอโทษที่คุณมาแล้วประตูล็อกตอนสี่โมง คือขอโทษเรื่องปิดเร็ว",
+          "เป็นการชวนมา ไม่มีคำขอโทษ"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "en-purpose-t08",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.purpose",
+        "stem": "A: \"The hall is free on Friday. Could you tell me how many people will come?\"\nB: \"The hall is free on Friday. Unfortunately, we cannot open it for only six people.\"\nHow are the two replies different?",
+        "choices": [
+          "A still needs some information; B says no.",
+          "A offers the hall; B offers a different day.",
+          "A says no; B still needs some information.",
+          "A and B both say that the hall is full."
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคแรกเหมือนกัน จึงต้องดูประโยคที่สอง",
+          "A ใช้ Could you tell me ขอข้อมูลเพิ่ม",
+          "B ใช้ Unfortunately, we cannot บอกว่าทำให้ไม่ได้ คือปฏิเสธ"
+        ],
+        "trap": "อ่านแค่ประโยคแรกแล้วคิดว่าทั้งคู่ตอบตกลง",
+        "why": [
+          "A ถามจำนวนคนต่อ B บอกว่าเปิดให้หกคนไม่ได้ คือปฏิเสธ",
+          "B ไม่ได้เสนอวันอื่น",
+          "สลับกัน ข้อที่มี Unfortunately, we cannot คือ B",
+          "ทั้งสองบอกว่าวันศุกร์ห้องว่าง the hall is free"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "en-purpose-t09",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.purpose",
+        "stem": "\"______ that the library will be closed on Monday and Tuesday.\"\nWhich words make this a sentence that gives information?",
+        "choices": [
+          "We would like to invite you",
+          "We would like to inform you",
+          "Would Monday or Tuesday suit you",
+          "Could you please close the door"
+        ],
+        "answer": 1,
+        "steps": [
+          "gives information แปลว่าให้ข้อมูล คือแจ้ง",
+          "inform แปลว่าแจ้ง ใช้ว่า inform you that ...",
+          "อ่านเต็มได้ว่า ขอแจ้งให้ทราบว่าห้องสมุดจะปิด"
+        ],
+        "trap": "เลือกวลีสุภาพโดยไม่ดูว่าใช้ขอ เชิญ หรือแจ้ง",
+        "why": [
+          "เชิญคุณ ต้องตามด้วยสิ่งที่เชิญ เช่น to a party ไม่ใช่ that",
+          "ขอแจ้งให้ทราบว่าห้องสมุดจะปิดวันจันทร์กับอังคาร คือแจ้งข่าว",
+          "ถามว่าวันไหนสะดวก เป็นการเสนอวัน",
+          "ขอให้ปิดประตู เป็นการขอ ไม่ใช่การแจ้ง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "en-purpose-t10",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.purpose",
+        "stem": "\"Dear Guest, The manager of the airport has asked all hotels to send their buses earlier. Your bus will leave at 5.30 a.m. Som, Front Desk\"\nLek says that this note was written by the manager of the airport. What did he fail to check?",
+        "choices": [
+          "The word that comes after \"Dear\"",
+          "The name at the end of the note",
+          "The time when the bus will leave",
+          "The number of hotels in the note"
+        ],
+        "answer": 1,
+        "steps": [
+          "คนเขียนดูที่ชื่อลงท้าย หรือหลัง From",
+          "ท้ายเรื่องคือ \"Som, Front Desk\" ฝ่ายต้อนรับ",
+          "ผู้จัดการสนามบินแค่ถูกพูดถึงในเรื่อง ไม่ได้ลงชื่อ"
+        ],
+        "trap": "เลือกคนที่ตำแหน่งสูงที่สุดที่เห็นในเรื่อง",
+        "why": [
+          "หลัง Dear คือคนอ่าน ซึ่งคือแขก ไม่ได้บอกว่าใครเขียน",
+          "ท้ายเรื่องลงชื่อ Som, Front Desk คนเขียนคือพนักงานต้อนรับของโรงแรม",
+          "เวลารถออกไม่ได้บอกว่าใครเขียน",
+          "จำนวนโรงแรมไม่เกี่ยวกับคนเขียน"
+        ],
+        "form": "error"
       }
     ]
   }

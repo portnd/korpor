@@ -1,0 +1,1404 @@
+{
+  "id": "grammar-if",
+  "skill": "en-grammar",
+  "order": 1109,
+  "title": "ประโยค \"ถ้า\": ดูครึ่งที่ให้มา แล้วเลือกกริยาให้เข้าคู่",
+  "minutes": 15,
+  "goal": "อ่านครึ่งที่โจทย์ให้มา รู้ว่าเป็น if แบบไหน แล้วเลือกกริยาของอีกครึ่งได้ถูก",
+  "patterns": [
+    "en-grammar.conditional"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "If you _____ the last bus tonight, I will drive you home.",
+        "options": [
+          {
+            "text": "will miss",
+            "why": "ยังไม่เกิดก็จริง แต่ครึ่งที่ขึ้นต้นด้วย If ไม่ใส่ will ส่วน will อยู่ในอีกครึ่งแล้ว"
+          },
+          {
+            "text": "missed",
+            "why": "missed เป็นรูปอดีต ใช้คู่กับ would แต่อีกครึ่งเป็น will"
+          },
+          {
+            "text": "miss",
+            "why": "อีกครึ่งเป็น will drive ครึ่ง If จึงใช้ V1 แปลว่า ถ้าคืนนี้คุณตกรถเมล์เที่ยวสุดท้าย ฉันจะขับรถไปส่งที่บ้าน"
+          },
+          {
+            "text": "would miss",
+            "why": "would ไม่อยู่ในครึ่ง If แบบนี้"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ประโยค if มีสองครึ่ง: เงื่อนไข กับ ผล",
+      "paragraphs": [
+        "If it rains, we will stay at home. แปลว่า ถ้าฝนตก เราจะอยู่บ้าน ครึ่งที่มี if บอกเงื่อนไข (ถ้าอะไร) อีกครึ่งบอกผล (แล้วจะเป็นอย่างไร)",
+        "จะเอาครึ่งไหนขึ้นก่อนก็ได้ ความหมายเหมือนเดิม ถ้า if ขึ้นก่อน ให้ใส่จุลภาค (เครื่องหมาย ,) คั่นกลาง",
+        "โจทย์แบบนี้ให้ครึ่งหนึ่งมาครบ แล้วเว้นกริยาของอีกครึ่ง งานแรกคือหาว่าช่องว่างอยู่ครึ่งไหน"
+      ],
+      "examples": [
+        {
+          "show": "If you are hungry, there is some rice in the pot.\nครึ่งไหนเป็นเงื่อนไข",
+          "notes": [
+            "มองหาคำว่า If แล้วอ่านไปจนถึงจุลภาค",
+            "ได้ If you are hungry (ถ้าคุณหิว)",
+            "อีกครึ่ง there is some rice in the pot (มีข้าวอยู่ในหม้อ) เป็นผล"
+          ],
+          "answer": "เงื่อนไขคือ If you are hungry"
+        },
+        {
+          "show": "I will call you if the train _____ late.\nช่องว่างอยู่ครึ่งไหน",
+          "notes": [
+            "คราวนี้ if อยู่กลางประโยค",
+            "อ่านตั้งแต่ if ไปจนจบ ได้ if the train _____ late (ถ้ารถไฟช้า)",
+            "I will call you (ฉันจะโทรหาคุณ) เป็นผล"
+          ],
+          "answer": "ช่องว่างอยู่ครึ่ง if ถึงจะไม่ได้อยู่ต้นประโยค"
+        },
+        {
+          "show": "If the train is late, I _____ you.\nช่องว่างอยู่ครึ่งไหน",
+          "notes": [
+            "ครึ่ง If จบตรงจุลภาคหลัง late",
+            "ช่องว่างอยู่หลังจุลภาค"
+          ],
+          "answer": "ช่องว่างอยู่ครึ่งผล ประโยคขึ้นต้นด้วย If ก็จริง แต่ช่องว่างไม่ได้อยู่ในครึ่ง If"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เรื่องที่เป็นแบบนี้ทุกครั้ง: V1 ทั้งสองครึ่ง",
+      "paragraphs": [
+        "If you mix blue and yellow, you get green. แปลว่า ถ้าผสมสีน้ำเงินกับสีเหลือง จะได้สีเขียว ทำกี่ครั้งก็เหมือนเดิม เรื่องแบบนี้ใช้ V1 ทั้งคู่ (mix, get) V1 คือรูปแรกของกริยา ถ้าประธานมีคนเดียวหรือสิ่งเดียวให้เติม s เช่น she gets",
+        "ใช้กับความจริงทั่วไปและนิสัยประจำ ลองเปลี่ยน if เป็น every time (ทุกครั้งที่) ถ้าความหมายยังเหมือนเดิม แปลว่าเป็นแบบนี้"
+      ],
+      "examples": [
+        {
+          "show": "If my baby is hungry, she _____. (cries / cried)\nถ้าลูกฉันหิว เธอจะร้อง",
+          "notes": [
+            "ลองเปลี่ยนเป็น Every time my baby is hungry (ทุกครั้งที่ลูกหิว) ความหมายเหมือนเดิม",
+            "เป็นแบบนี้ทุกครั้ง ใช้ V1",
+            "she คนเดียว cry จึงเป็น cries"
+          ],
+          "answer": "If my baby is hungry, she cries."
+        },
+        {
+          "show": "Ice _____ if you leave it in the sun. (melts / melted)\nน้ำแข็งละลายถ้าทิ้งไว้กลางแดด",
+          "notes": [
+            "เป็นความจริงเสมอ",
+            "กริยาครึ่ง if คือ leave เป็น V1 อีกครึ่งก็ใช้ V1"
+          ],
+          "answer": "Ice melts if you leave it in the sun."
+        },
+        {
+          "show": "If the baby is hungry when we get home, I _____ her some milk. (will give / gave)\nถ้าถึงบ้านแล้วลูกหิว ฉันจะให้กินนม",
+          "notes": [
+            "คราวนี้พูดถึงวันนี้ครั้งเดียว ไม่ใช่ทุกครั้ง",
+            "ยังไม่เกิด และอาจเกิดได้ ครึ่งผลใช้ will"
+          ],
+          "answer": "I will give her some milk. พูดเรื่องลูกหิวเหมือนกัน แต่ครั้งเดียวในอนาคต จึงมี will"
+        }
+      ],
+      "list": [
+        "ไทยแปลว่า จะร้อง จะได้สีเขียว มีคำว่า จะ อยู่ด้วย แต่ไม่ได้แปลว่าเป็นอนาคต"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "อาจเกิดขึ้นจริง: ครึ่ง if ใช้ V1 อีกครึ่งใช้ will",
+      "paragraphs": [
+        "If we leave now, we will catch the train. แปลว่า ถ้าเราออกตอนนี้ เราจะทันรถไฟ ยังไม่เกิด แต่เกิดได้จริง",
+        "ทั้งสองครึ่งเป็นเรื่องข้างหน้า แต่ will อยู่ในครึ่งผลที่เดียว ครึ่ง if ใช้ V1 เหมือนที่เคยเรียนกับ when ว่า when I get home ไม่ใช่ when I will get home"
+      ],
+      "table": {
+        "head": [
+          "ครึ่ง if",
+          "ครึ่งผล",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "If you are late,",
+            "we will wait.",
+            "ถ้าคุณมาสาย เราจะรอ"
+          ],
+          [
+            "If you are late,",
+            "you can call me.",
+            "ถ้ามาสาย โทรหาฉันได้"
+          ],
+          [
+            "If you are late,",
+            "you must tell the guard.",
+            "ถ้ามาสาย ต้องบอกยาม"
+          ],
+          [
+            "If you are late,",
+            "call me.",
+            "ถ้ามาสาย โทรหาฉันนะ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "If it _____ too hot this afternoon, we will swim. (is / will be)\nถ้าบ่ายนี้ร้อนเกินไป เราจะไปว่ายน้ำ",
+          "notes": [
+            "ช่องว่างอยู่ครึ่ง If",
+            "this afternoon (บ่ายนี้) ชวนให้ใส่ will แต่ will อยู่ในครึ่งผลแล้ว"
+          ],
+          "answer": "If it is too hot this afternoon, we will swim."
+        },
+        {
+          "show": "If Malee passes the test, her father _____ very proud. (is / will be)\nถ้ามาลีสอบผ่าน พ่อจะภูมิใจมาก",
+          "notes": [
+            "กริยาครึ่ง If คือ passes เป็น V1",
+            "ช่องว่างอยู่ครึ่งผล ยังไม่เกิด ใช้ will + V1"
+          ],
+          "answer": "If Malee passes the test, her father will be very proud."
+        },
+        {
+          "show": "We will start without Pat if he _____ soon. (doesn't come / won't come)\nเราจะเริ่มโดยไม่รอแพท ถ้าเขาไม่มาเร็ว ๆ นี้",
+          "notes": [
+            "if อยู่กลางประโยค ช่องว่างอยู่ครึ่ง if",
+            "won't ย่อมาจาก will not จึงอยู่ครึ่ง if ไม่ได้",
+            "ปฏิเสธของ V1 คือ doesn't + V1"
+          ],
+          "answer": "if he doesn't come soon"
+        }
+      ],
+      "list": [
+        "ครึ่งผลไม่ต้องเป็น will เสมอ ใช้ can, must, should หรือประโยคบอกให้ทำก็ได้ แต่ครึ่ง if ยังเป็น V1"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำที่หายไปคือ rain (ฝนตก) ประธานคือ it แต่ละช่องต้องใช้รูปไหน",
+        "groups": [
+          "rains",
+          "will rain"
+        ],
+        "items": [
+          {
+            "text": "If it _____ tonight, the road will be wet.",
+            "group": 0,
+            "why": "ช่องว่างอยู่ครึ่ง If อีกครึ่งมี will แล้ว"
+          },
+          {
+            "text": "Take a coat. I think it _____ tonight.",
+            "group": 1,
+            "why": "ประโยคนี้ไม่มี if เลย แค่พูดถึงคืนนี้ ใช้ will ได้"
+          },
+          {
+            "text": "They will cancel the match if it _____ tomorrow.",
+            "group": 0,
+            "why": "if อยู่กลางประโยค it _____ tomorrow อยู่ในครึ่ง if"
+          },
+          {
+            "text": "If those clouds come closer, it _____ soon.",
+            "group": 1,
+            "why": "ครึ่ง If จบที่จุลภาค ช่องว่างอยู่ครึ่งผล ยังไม่เกิด ใช้ will"
+          },
+          {
+            "text": "If it _____, bring the clothes in.",
+            "group": 0,
+            "why": "ช่องว่างอยู่ครึ่ง If อีกครึ่งเป็นประโยคบอกให้ทำ คือ bring the clothes in (เก็บผ้าเข้ามา)"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "แค่สมมติ ตอนนี้ไม่ได้เป็นแบบนั้น: V2 คู่กับ would",
+      "paragraphs": [
+        "If I had a car, I would drive to work. แปลว่า ถ้าฉันมีรถ ฉันคงขับไปทำงาน ความจริงคือตอนนี้ฉันไม่มีรถ",
+        "had เป็น V2 แต่ไม่ได้พูดถึงอดีต ภาษาอังกฤษใช้ V2 บอกว่าเรื่องนี้ไม่จริง อีกครึ่งใช้ would + V1 (would ตรงนี้แปลว่า คงจะ)",
+        "ก่อนตอบให้พูดความจริงออกมาหนึ่งประโยค เช่น ตอนนี้ไม่มีรถ ถ้าพูดได้ แปลว่าเป็นแบบสมมติ"
+      ],
+      "table": {
+        "head": [
+          "ประโยค",
+          "ความจริงตอนนี้"
+        ],
+        "rows": [
+          [
+            "If I had a map, I would show you. ถ้ามีแผนที่ ฉันคงเปิดให้ดู",
+            "ฉันไม่มีแผนที่"
+          ],
+          [
+            "If he knew, he would be angry. ถ้าเขารู้ เขาคงโกรธ",
+            "เขาไม่รู้"
+          ],
+          [
+            "If I were you, I would wait. ถ้าฉันเป็นคุณ ฉันคงรอ",
+            "ฉันไม่ใช่คุณ"
+          ],
+          [
+            "If she didn't live so far away, we would visit her. ถ้าเธอไม่อยู่ไกล เราคงไปหา",
+            "เธออยู่ไกล"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "If we _____ a garden, we would grow vegetables. (have / had)\nถ้าเรามีสวน เราคงปลูกผัก",
+          "notes": [
+            "ครึ่งผลมี would grow",
+            "would คู่กับ V2 จึงเลือก had",
+            "ความจริงคือตอนนี้เราไม่มีสวน"
+          ],
+          "answer": "If we had a garden, we would grow vegetables."
+        },
+        {
+          "show": "If we _____ a garden, we will grow vegetables. (get / got)\nถ้าเราได้สวนมา เราจะปลูกผัก",
+          "notes": [
+            "คราวนี้ครึ่งผลมี will grow",
+            "will คู่กับ V1",
+            "คนพูดคิดว่าอาจได้สวนจริง ๆ"
+          ],
+          "answer": "If we get a garden, we will grow vegetables. ต่างกันแค่ will กับ would คำตอบก็เปลี่ยน"
+        },
+        {
+          "show": "If my grandfather were here, he _____ this song. (will love / would love)\nถ้าคุณตาอยู่ตรงนี้ คงชอบเพลงนี้มาก",
+          "notes": [
+            "ครึ่ง If มี were ทั้งที่ grandfather มีคนเดียว",
+            "were แบบนี้บอกว่าเป็นเรื่องสมมติ ตอนนี้คุณตาไม่อยู่ตรงนี้",
+            "อีกครึ่งใช้ would + V1"
+          ],
+          "answer": "he would love this song"
+        }
+      ],
+      "list": [
+        "ใช้กับเรื่องข้างหน้าที่คนพูดคิดว่าคงไม่เกิดก็ได้ เช่น If it snowed in Bangkok, I would take a hundred photos. (ถ้าหิมะตกที่กรุงเทพฯ ฉันคงถ่ายรูปเป็นร้อย) คนพูดไม่คิดว่าหิมะจะตก",
+        "ประโยคสมมติใช้ were กับประธานทุกตัวได้ เช่น If I were rich (ถ้าฉันรวย) ในภาษาพูดได้ยิน If I was ด้วย บทนี้ไม่ให้เลือกระหว่างสองคำนี้",
+        "นอกจาก would ใช้ could + V1 (คงทำได้) ก็ได้ เช่น If I had a boat, I could cross the river. (ถ้ามีเรือ ฉันคงข้ามแม่น้ำได้)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เรื่องจบไปแล้ว ย้อนไปแก้ไม่ได้: had + V3 คู่กับ would have + V3",
+      "paragraphs": [
+        "If we had left early, we would have seen the show. แปลว่า ถ้าตอนนั้นเราออกแต่เช้า เราคงได้ดูการแสดงไปแล้ว ความจริงคือเราออกสาย และไม่ได้ดู",
+        "เรื่องจบไปแล้ว ครึ่ง if ใช้ had + V3 อีกครึ่งใช้ would have + V3 หลัง would ใช้ have เสมอ ไม่ใช้ has",
+        "V3 คือรูปที่สามของกริยา เช่น see, saw, seen"
+      ],
+      "examples": [
+        {
+          "show": "If I had known about the sale, I _____ earlier. (would come / would have come)\nถ้ารู้ว่ามีลดราคา ฉันคงมาเร็วกว่านี้",
+          "notes": [
+            "ครึ่ง If เป็น had known คือ had + V3",
+            "ความจริงคือตอนนั้นไม่รู้ และมาสายไปแล้ว",
+            "อีกครึ่งใช้ would have + V3"
+          ],
+          "answer": "I would have come earlier"
+        },
+        {
+          "show": "If he _____ his helmet that day, he would have hurt his head. (didn't wear / had not worn)\nถ้าตอนนั้นเขาไม่ใส่หมวกกันน็อก หัวเขาคงเจ็บไปแล้ว",
+          "notes": [
+            "ครึ่งผลเป็น would have hurt เรื่องจบไปแล้ว",
+            "ครึ่ง If จึงเป็น had not + V3 และ V3 ของ wear คือ worn",
+            "ความจริงคือเขาใส่หมวก หัวเลยไม่เจ็บ"
+          ],
+          "answer": "If he had not worn his helmet that day, he would have hurt his head."
+        },
+        {
+          "show": "If I had a helmet, I would lend it to you. (ตอนนี้ไม่มี / ตอนนั้นไม่มี)\nคนพูดมีหมวกกันน็อกไหม",
+          "notes": [
+            "ตัวนี้มี had คำเดียว ไม่มี V3 ตามหลัง",
+            "had ตรงนี้เป็น V2 ของ have (มี) และอีกครึ่งเป็น would lend",
+            "จึงเป็นเรื่องสมมติตอนนี้ ไม่ใช่เรื่องที่จบไปแล้ว"
+          ],
+          "answer": "ตอนนี้ไม่มีหมวก แปลว่า ถ้ามีหมวกกันน็อก ฉันคงให้คุณยืม"
+        }
+      ],
+      "list": [
+        "ตัด if ทิ้งแล้วเอา Had ขึ้นก่อนก็ได้ Had we known, we would have waited. แปลเหมือน If we had known, we would have waited. (ถ้ารู้ เราคงรอไปแล้ว)",
+        "V3 ของ have ก็คือ had จึงเจอ had ติดกันสองตัวได้ เช่น If I had had a map, I would have shown you. (ถ้าตอนนั้นมีแผนที่ ฉันคงเปิดให้ดูไปแล้ว)",
+        "รูปย่อที่เจอบ่อย hadn't คือ had not และ wouldn't คือ would not"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "unless แปลว่า ถ้าไม่: มีคำว่าไม่อยู่ในตัวแล้ว",
+      "paragraphs": [
+        "I will go unless it rains. แปลเหมือน I will go if it doesn't rain. (ฉันจะไปถ้าฝนไม่ตก) unless มีคำว่าไม่อยู่ในตัวแล้ว จึงไม่ต้องเติม not อีก",
+        "วิธีเลือกระหว่าง if กับ unless: ใส่คำว่า ถ้า ลงไปก่อน แล้วแปลทั้งประโยค ถ้าความหมายกลับด้านกับเรื่อง ให้ลองใส่คำว่า ถ้าไม่"
+      ],
+      "examples": [
+        {
+          "show": "You will be cold _____ you take a coat. (if / unless)\nคุณจะหนาว ... เอาเสื้อกันหนาวไป",
+          "notes": [
+            "ลองใส่ ถ้า: คุณจะหนาวถ้าเอาเสื้อกันหนาวไป ฟังกลับด้าน",
+            "ลองใส่ ถ้าไม่: คุณจะหนาวถ้าไม่เอาเสื้อกันหนาวไป ถูกเรื่อง"
+          ],
+          "answer": "You will be cold unless you take a coat."
+        },
+        {
+          "show": "You will be warm _____ you take a coat. (if / unless)\nคุณจะอุ่น ... เอาเสื้อกันหนาวไป",
+          "notes": [
+            "ลองใส่ ถ้า: คุณจะอุ่นถ้าเอาเสื้อกันหนาวไป ถูกเรื่องแล้ว",
+            "เปลี่ยนแค่ cold เป็น warm คำเชื่อมก็เปลี่ยนตาม"
+          ],
+          "answer": "You will be warm if you take a coat."
+        },
+        {
+          "show": "The plant will die unless you _____ it. (water / don't water)\nต้นไม้จะตายถ้าคุณไม่รดน้ำ",
+          "notes": [
+            "unless แปลว่า ถ้าไม่ อยู่แล้ว",
+            "ถ้าใส่ don't อีก จะกลายเป็น ถ้าไม่ไม่รดน้ำ"
+          ],
+          "answer": "The plant will die unless you water it."
+        }
+      ],
+      "list": [
+        "หลัง unless ไม่ใส่ will เหมือนครึ่ง if เช่น unless you hurry ไม่ใช่ unless you will hurry"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "สรุปวิธีทำ: ให้ครึ่งที่มีอยู่เป็นคนบอก",
+      "paragraphs": [
+        "วงกริยาของครึ่งที่โจทย์ให้มาครบ แล้วหาคู่ของมัน ถ้าครึ่งนั้นเป็น V1 และไม่แน่ใจ ให้ถามว่าเกิดทุกครั้ง หรือครั้งนี้ครั้งเดียว"
+      ],
+      "table": {
+        "head": [
+          "ครึ่ง if",
+          "ครึ่งผล",
+          "ใช้เมื่อ"
+        ],
+        "rows": [
+          [
+            "V1",
+            "V1",
+            "เป็นแบบนี้ทุกครั้ง"
+          ],
+          [
+            "V1",
+            "will + V1",
+            "อาจเกิดจริง"
+          ],
+          [
+            "V2",
+            "would + V1",
+            "สมมติ ตอนนี้ไม่จริง"
+          ],
+          [
+            "had + V3",
+            "would have + V3",
+            "จบไปแล้ว แก้ไม่ได้"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "If he _____ the phone, he would have heard the news. (answered / had answered)\nถ้าตอนนั้นเขารับโทรศัพท์ เขาคงได้ยินข่าวไปแล้ว",
+          "notes": [
+            "วงกริยาที่ให้มา คือ would have heard",
+            "would have + V3 คู่กับ had + V3"
+          ],
+          "answer": "If he had answered the phone, he would have heard the news."
+        },
+        {
+          "show": "If he _____ the phone, he would hear the news. (answered / had answered)\nถ้าเขารับโทรศัพท์ เขาคงได้ยินข่าว แต่เขาไม่ยอมรับสาย",
+          "notes": [
+            "วงกริยาที่ให้มา คือ would hear ไม่มี have",
+            "would + V1 คู่กับ V2"
+          ],
+          "answer": "If he answered the phone, he would hear the news. หายไปแค่ have คำเดียว คู่ของมันก็เปลี่ยน"
+        }
+      ],
+      "list": [
+        "บางครั้งสองครึ่งพูดคนละเวลา เช่น If I had eaten breakfast, I would not be hungry now. (ถ้าเมื่อเช้ากินข้าว ตอนนี้ฉันคงไม่หิว) มี now บอกไว้ชัด บทนี้ไม่ถามแบบนี้"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "The sea was very dark that night. If the fishermen _____ a light, they would have turned the boat.\n(1) see\n(2) saw\n(3) had seen\n(4) would have seen",
+      "steps": [
+        "ช่องว่างอยู่ครึ่ง If ตัดข้อ 4 ทิ้ง เพราะ would have ต้องอยู่ครึ่งผล",
+        "วงกริยาที่ให้มา คือ would have turned เป็น would have + V3 และมี that night (คืนนั้น) เรื่องจบไปแล้ว",
+        "คู่ของมันคือ had + V3 กริยาคือ see (เห็น) เรียง see, saw, seen จึงได้ had seen",
+        "ข้อ 2 saw เป็น V2 คู่กับ would turn ส่วนข้อ 1 see เป็น V1 คู่กับ will turn"
+      ],
+      "answer": "ข้อ 3 had seen แปลว่า คืนนั้นทะเลมืดมาก ถ้าชาวประมงเห็นแสงไฟ พวกเขาคงหันเรือไปแล้ว"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "If I spoke Japanese, I _____ for a job in Osaka.\n(will look / would look / look / had looked)",
+      "given": [
+        "ช่องว่างอยู่ครึ่งผล",
+        "กริยาครึ่ง If คือ spoke เป็น V2 ของ speak (พูด)",
+        "ความจริงคือตอนนี้พูดญี่ปุ่นไม่ได้ เป็นเรื่องสมมติ"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "will look",
+            "why": "will คู่กับ V1 ถ้าจะใช้ will ครึ่งหน้าต้องเป็น If I speak"
+          },
+          {
+            "text": "would look",
+            "why": "spoke เป็น V2 คู่กับ would + V1 แปลว่า ถ้าฉันพูดญี่ปุ่นได้ ฉันคงหางานที่โอซากา"
+          },
+          {
+            "text": "look",
+            "why": "V1 คู่กับ V1 แต่ครึ่งหน้าเป็น spoke"
+          },
+          {
+            "text": "had looked",
+            "why": "had + V3 อยู่ในครึ่ง If แต่ช่องว่างนี้อยู่ครึ่งผล"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "The dog won't bite you unless you _____ its tail.",
+      "given": [
+        "unless แปลว่า ถ้าไม่ ช่องว่างจึงอยู่ในครึ่งเงื่อนไข"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "don't pull",
+            "why": "unless มีคำว่าไม่อยู่แล้ว ถ้าเติม don't จะกลายเป็นว่าต้องดึงหางถึงจะไม่โดนกัด"
+          },
+          {
+            "text": "will pull",
+            "why": "หลัง unless ไม่ใส่ will เหมือนหลัง if"
+          },
+          {
+            "text": "pulled",
+            "why": "อีกครึ่งเป็น won't bite คือ will not คู่กับ V1 ไม่ใช่ V2"
+          },
+          {
+            "text": "pull",
+            "why": "won't คู่กับ V1 แปลว่า หมาจะไม่กัดคุณ ถ้าคุณไม่ดึงหางมัน"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "We _____ the window if the room gets too hot.",
+        "options": [
+          {
+            "text": "would open",
+            "why": "would คู่กับ V2 แต่ครึ่ง if เป็น gets"
+          },
+          {
+            "text": "will open",
+            "why": "gets เป็น V1 ครึ่งผลใช้ will แปลว่า เราจะเปิดหน้าต่างถ้าห้องร้อนเกินไป"
+          },
+          {
+            "text": "opened",
+            "why": "opened เป็น V2 ไม่เข้าคู่กับ gets"
+          },
+          {
+            "text": "would have opened",
+            "why": "would have opened คู่กับ had got ไม่ใช่ gets"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "My aunt lives in a small flat. If she _____ more space, she would keep a dog.",
+        "options": [
+          {
+            "text": "has",
+            "why": "has คู่กับ will แต่ครึ่งผลเป็น would keep"
+          },
+          {
+            "text": "would have",
+            "why": "would อยู่ในครึ่งผลแล้ว ครึ่ง If ไม่ใส่ซ้ำ"
+          },
+          {
+            "text": "will have",
+            "why": "ครึ่ง If ไม่ใส่ will และอีกครึ่งก็เป็น would"
+          },
+          {
+            "text": "had",
+            "why": "would keep คู่กับ V2 แปลว่า ถ้าป้ามีที่มากกว่านี้ คงเลี้ยงหมา ความจริงคือห้องเล็ก"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Nobody told us about the flood. If someone _____ us, we would have moved the car.",
+        "options": [
+          {
+            "text": "told",
+            "why": "told คำเดียวเป็น V2 คู่กับ would move แต่ครึ่งผลเป็น would have moved"
+          },
+          {
+            "text": "had told",
+            "why": "would have moved คู่กับ had + V3 แปลว่า ถ้ามีใครบอกเรา เราคงย้ายรถไปแล้ว"
+          },
+          {
+            "text": "tells",
+            "why": "tells คู่กับ will แต่เรื่องนี้จบไปแล้ว"
+          },
+          {
+            "text": "would tell",
+            "why": "would ไม่อยู่ในครึ่ง If"
+          }
+        ],
+        "answer": 1
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี พูดความจริงออกมาก่อน",
+    "question": "This soup is too salty. If it _____ so salty, I would eat all of it.\n(1) isn't\n(2) weren't\n(3) won't be\n(4) hadn't been",
+    "steps": [
+      "อ่านครึ่งที่ให้มา I would eat all of it (ฉันคงกินหมด) แล้วถามว่า ตอนนี้คนพูดกินหมดไหม คำตอบคือไม่",
+      "พูดความจริงออกมา This soup is too salty (ซุปนี้เค็มเกินไป) เขาเลยกินไม่หมด",
+      "ความจริงเป็นเรื่องตอนนี้ และประโยค if พูดตรงข้ามกับความจริง จึงเป็นแบบสมมติ ใช้ V2",
+      "ข้อ 1 isn't คู่กับ will eat ข้อ 3 มี will อยู่ในครึ่ง If ข้อ 4 hadn't been คู่กับ would have eaten เหลือ weren't"
+    ],
+    "answer": "ข้อ 2 weren't แปลว่า ถ้าซุปไม่เค็มขนาดนี้ ฉันคงกินหมด"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gif-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.conditional",
+        "stem": "Don't touch that plate. It has just come out of the oven. If you touch it, you _____ your fingers.",
+        "choices": [
+          "will burn",
+          "burning",
+          "burned",
+          "would burn"
+        ],
+        "answer": 0,
+        "steps": [
+          "วงกริยาครึ่ง If ได้ touch เป็น V1",
+          "เรื่องนี้ยังไม่เกิดแต่เกิดได้จริง ครึ่งผลใช้ will + V1",
+          "แปลว่า อย่าจับจานใบนั้น เพิ่งออกจากเตาอบ ถ้าจับ นิ้วคุณจะพอง"
+        ],
+        "trap": "เลือก would เพราะแปลว่า จะ เหมือน will",
+        "why": [
+          "touch เป็น V1 ครึ่งผลใช้ will burn แปลว่า ถ้าจับ คุณจะนิ้วพอง",
+          "V-ing คำเดียวเป็นกริยาหลักไม่ได้",
+          "burned เป็นรูปอดีต แต่เรื่องนี้ยังไม่เกิด",
+          "would คู่กับ touched แต่ครึ่ง If เป็น touch"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.conditional",
+        "stem": "We will have lunch in the garden if the weather _____ nice on Sunday.",
+        "choices": [
+          "will be",
+          "would be",
+          "were",
+          "is"
+        ],
+        "answer": 3,
+        "steps": [
+          "หา if ก่อน if the weather _____ nice (ถ้าอากาศดี) คือครึ่งเงื่อนไข",
+          "อีกครึ่งมี will have คู่ของมันคือ V1",
+          "แปลว่า วันอาทิตย์เราจะกินข้าวกลางวันในสวน ถ้าอากาศดี"
+        ],
+        "trap": "เห็น on Sunday เป็นอนาคต แล้วใส่ will ในครึ่ง if",
+        "why": [
+          "วันอาทิตย์ยังไม่มาถึงก็จริง แต่ครึ่ง if ไม่ใส่ will",
+          "would ไม่อยู่ในครึ่ง if และอีกครึ่งก็เป็น will",
+          "were คู่กับ would have lunch แต่ประโยคนี้เป็น will have lunch",
+          "if the weather ... อยู่ครึ่งเงื่อนไข ใช้ V1 คือ is"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.conditional",
+        "stem": "I am not rich. If I _____ rich, I would travel all year.",
+        "choices": [
+          "have been",
+          "am",
+          "will be",
+          "were"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคแรกบอกความจริงว่า ตอนนี้ฉันไม่รวย",
+          "ครึ่งผลเป็น would travel คู่กับ V2",
+          "แปลว่า ถ้าฉันรวย ฉันคงเที่ยวทั้งปี"
+        ],
+        "trap": "เห็นว่าพูดเรื่องตอนนี้ แล้วเลือก am",
+        "why": [
+          "have + V3 ไม่เข้าคู่กับ would travel",
+          "am คู่กับ will travel แต่ประโยคนี้เป็น would travel",
+          "ครึ่ง If ไม่ใส่ will",
+          "ความจริงคือไม่รวย เป็นเรื่องสมมติ และอีกครึ่งเป็น would travel จึงใช้ were"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conditional",
+        "stem": "If you _____ water for a long time, the pot becomes dry.",
+        "choices": [
+          "boil",
+          "had boiled",
+          "will boil",
+          "boiled"
+        ],
+        "answer": 0,
+        "steps": [
+          "boil แปลว่า ต้ม ส่วน the pot becomes dry แปลว่า หม้อแห้ง",
+          "ลองเปลี่ยน If เป็น Every time (ทุกครั้งที่) ความหมายยังเหมือนเดิม",
+          "เป็นแบบนี้ทุกครั้ง ใช้ V1 ทั้งสองครึ่ง แปลว่า ถ้าต้มน้ำนาน ๆ หม้อจะแห้ง"
+        ],
+        "trap": "ไทยแปลว่า หม้อจะแห้ง จึงคิดว่าต้องมี will อยู่สักที่",
+        "why": [
+          "becomes เป็น V1 เรื่องนี้จริงทุกครั้ง ครึ่ง If ก็ใช้ V1",
+          "had boiled คู่กับ would have become",
+          "ครึ่ง If ไม่ใส่ will",
+          "boiled เป็น V2 คู่กับ would become"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conditional",
+        "stem": "If the shop _____ any bread, buy some rice instead.",
+        "choices": [
+          "not have",
+          "doesn't have",
+          "isn't have",
+          "won't have"
+        ],
+        "answer": 1,
+        "steps": [
+          "ครึ่งผลคือ buy some rice (ซื้อข้าวแทน) เป็นประโยคบอกให้ทำ",
+          "คู่ของมันคือครึ่ง If ที่ใช้ V1",
+          "แปลว่า ถ้าร้านไม่มีขนมปัง ให้ซื้อข้าวแทน"
+        ],
+        "trap": "คิดว่ายังไม่ได้ไปร้าน จึงใส่ won't",
+        "why": [
+          "not อยู่เดี่ยว ๆ ไม่ได้ ต้องมี doesn't นำหน้ากริยา",
+          "ครึ่ง If ใช้ V1 ปฏิเสธของ V1 คือ doesn't + V1",
+          "have เป็นกริยาธรรมดา ปฏิเสธด้วย doesn't ไม่ใช่ isn't",
+          "won't ย่อมาจาก will not ครึ่ง If ไม่ใส่ will"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conditional",
+        "stem": "Your phone is dead. It will not work _____ you charge the battery.",
+        "choices": [
+          "so",
+          "if",
+          "unless",
+          "because"
+        ],
+        "answer": 2,
+        "steps": [
+          "charge the battery แปลว่า ชาร์จแบต",
+          "ลองใส่ ถ้า: ใช้ไม่ได้ถ้าชาร์จแบต ฟังกลับด้าน",
+          "ลองใส่ ถ้าไม่: ใช้ไม่ได้ถ้าไม่ชาร์จแบต ถูกเรื่อง จึงใช้ unless"
+        ],
+        "trap": "แปลแค่ครึ่งหลังว่า ชาร์จแบต แล้วใส่ if โดยไม่ดู not ในครึ่งแรก",
+        "why": [
+          "so แปลว่า ดังนั้น การชาร์จไม่ใช่ผลของการใช้ไม่ได้",
+          "ใส่ if จะแปลว่า โทรศัพท์จะใช้ไม่ได้ถ้าคุณชาร์จแบต กลับด้านกับความจริง",
+          "unless แปลว่า ถ้าไม่ โทรศัพท์จะใช้ไม่ได้ ถ้าคุณไม่ชาร์จแบต",
+          "because แปลว่า เพราะ จะกลายเป็นว่าใช้ไม่ได้เพราะชาร์จแบต"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conditional",
+        "stem": "If I had seen you at the market yesterday, I _____ hello.",
+        "choices": [
+          "will say",
+          "would have said",
+          "would say",
+          "said"
+        ],
+        "answer": 1,
+        "steps": [
+          "วงกริยาครึ่ง If ได้ had seen คือ had + V3",
+          "มี yesterday เรื่องจบไปแล้ว",
+          "คู่ของมันคือ would have + V3 ของ say คือ said"
+        ],
+        "trap": "เห็น yesterday แล้วเลือก V2 ทันที",
+        "why": [
+          "will คู่กับ If I see แต่เรื่องนี้จบไปตั้งแต่เมื่อวาน",
+          "had seen คู่กับ would have + V3 แปลว่า ถ้าเมื่อวานฉันเห็นคุณ ฉันคงทักไปแล้ว",
+          "would say คู่กับ If I saw ไม่ใช่ If I had seen",
+          "ความจริงคือไม่ได้ทัก ใช้ said จะแปลว่าทักไปแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conditional",
+        "stem": "Which sentence is correct?",
+        "choices": [
+          "If she calls, I will tell her.",
+          "If she will call, I tell her.",
+          "If she calls, I told her.",
+          "If she call, I will tell her."
+        ],
+        "answer": 0,
+        "steps": [
+          "ดูครึ่ง If ก่อน ต้องไม่มี will และ she ใช้ calls",
+          "เหลือสองประโยคที่ขึ้นต้นว่า If she calls",
+          "ยังไม่เกิด ครึ่งผลจึงเป็น will tell"
+        ],
+        "trap": "ดูแค่ว่ามี will อยู่ แต่ไม่ดูว่าอยู่ครึ่งไหน",
+        "why": [
+          "ครึ่ง If เป็น calls ครึ่งผลเป็น will tell แปลว่า ถ้าเธอโทรมา ฉันจะบอกเธอ",
+          "will อยู่ผิดครึ่ง ต้องอยู่ครึ่งผล",
+          "calls เป็น V1 ไม่คู่กับ told ที่เป็น V2",
+          "she คนเดียว ต้องเป็น calls"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "gif-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "The manager will be very angry if you _____ the meeting again next week.",
+        "choices": [
+          "miss",
+          "will miss",
+          "would miss",
+          "missed"
+        ],
+        "answer": 0,
+        "steps": [
+          "if อยู่กลางประโยค if you _____ the meeting คือครึ่งเงื่อนไข",
+          "ครึ่งผลที่ให้มาคือ will be คู่กับ V1",
+          "miss the meeting แปลว่า ขาดประชุม"
+        ],
+        "trap": "next week อยู่ติดช่องว่าง จึงเลือก will miss",
+        "why": [
+          "ช่องว่างอยู่หลัง if ใช้ V1 แปลว่า ผู้จัดการจะโกรธมากถ้าสัปดาห์หน้าคุณขาดประชุมอีก",
+          "next week ชวนให้ใส่ will แต่ครึ่ง if ไม่ใส่",
+          "would อยู่ครึ่งผล ไม่อยู่ครึ่ง if",
+          "missed คู่กับ would be angry แต่ประโยคนี้เป็น will be"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "If you finish your work before five, you _____ home early today.",
+        "choices": [
+          "would go",
+          "can go",
+          "can going",
+          "went"
+        ],
+        "answer": 1,
+        "steps": [
+          "วงกริยาครึ่ง If ได้ finish เป็น V1",
+          "ครึ่งผลใช้ will, can, must หรือ should + V1 ได้",
+          "แปลว่า ถ้าทำงานเสร็จก่อนห้าโมง วันนี้คุณกลับบ้านเร็วได้"
+        ],
+        "trap": "จำว่าครึ่งผลต้องเป็น will เท่านั้น พอไม่เห็น will ก็เลือก would",
+        "why": [
+          "would คู่กับ finished ไม่ใช่ finish",
+          "finish เป็น V1 ครึ่งผลใช้ can แทน will ได้ แปลว่า กลับบ้านเร็วได้",
+          "หลัง can ใช้ V1 เฉย ๆ คือ can go",
+          "went เป็น V2 แต่งานยังไม่เสร็จ ยังไม่ได้กลับ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "The school is ten kilometres away. If it _____ nearer, the children would walk there.",
+        "choices": [
+          "is",
+          "would be",
+          "were",
+          "has been"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคแรกบอกความจริงว่า โรงเรียนอยู่ไกล",
+          "ครึ่งผลเป็น would walk คู่กับ V2",
+          "แปลว่า ถ้าโรงเรียนอยู่ใกล้กว่านี้ เด็ก ๆ คงเดินไป"
+        ],
+        "trap": "ประโยคแรกเป็น is จึงเลือก is ตามโดยไม่ดู would",
+        "why": [
+          "is คู่กับ will walk แต่ประโยคนี้เป็น would walk",
+          "would มีในครึ่งผลแล้ว ครึ่ง If ไม่ใส่ซ้ำ",
+          "ความจริงคือไกลสิบกิโล เป็นเรื่องสมมติ และครึ่งผลเป็น would walk",
+          "has + V3 ไม่เข้าคู่กับ would walk"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "Luckily the farmer closed the gate. If he had left it open, the cows _____ onto the road.",
+        "choices": [
+          "had walked",
+          "will walk",
+          "walked",
+          "would have walked"
+        ],
+        "answer": 3,
+        "steps": [
+          "Luckily แปลว่า โชคดี ความจริงคือชาวนาปิดประตูรั้วแล้ว",
+          "ครึ่ง If เป็น had left คือ had + V3",
+          "ครึ่งผลจึงเป็น would have walked"
+        ],
+        "trap": "เห็น had ในครึ่ง If แล้วใส่ had ในครึ่งผลให้เหมือนกัน",
+        "why": [
+          "had + V3 อยู่ครึ่ง If แต่ช่องว่างอยู่ครึ่งผล",
+          "will คู่กับ If he leaves แต่เรื่องนี้จบไปแล้ว",
+          "ใช้ walked จะแปลว่าวัวเดินออกไปจริง แต่ประตูปิดอยู่",
+          "had left คู่กับ would have + V3 แปลว่า วัวคงเดินออกไปบนถนนแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "\"If you press this button, the door _____.\"\n\nWhich words fit the blank?\n\n(1) opens\n(2) will open\n(3) opened\n(4) would have opened",
+        "choices": [
+          "(2) and (4)",
+          "(2) only",
+          "(1) and (2)",
+          "(1) and (3)"
+        ],
+        "answer": 2,
+        "steps": [
+          "วงกริยาครึ่ง If ได้ press (กด) เป็น V1",
+          "V1 มีคู่ได้สองแบบ คือ V1 เมื่อเป็นแบบนั้นทุกครั้ง และ will + V1 เมื่อพูดถึงครั้งนี้",
+          "opened เป็น V2 ไม่คู่กับ press ส่วน would have opened คู่กับ had pressed"
+        ],
+        "trap": "จำว่า If + V1 ต้องคู่กับ will อย่างเดียว",
+        "why": [
+          "will open ใช้ได้ แต่ would have opened คู่กับ had pressed",
+          "will open ใช้ได้ แต่ opens ก็ใช้ได้ ถ้าพูดว่าปุ่มนี้กดทีไรประตูเปิดทุกที",
+          "press เป็น V1 คู่กับ opens ถ้าพูดถึงทุกครั้ง และคู่กับ will open ถ้าพูดถึงครั้งนี้",
+          "opens ใช้ได้ แต่ opened เป็น V2 ไม่คู่กับ press"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "gif-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "\"If we will take a taxi, we will get there on time.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Change \"will take\" to \"took.\"",
+          "Change \"If\" to \"Unless.\"",
+          "Change \"will take\" to \"take.\"",
+          "Change \"will get\" to \"got.\""
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคมี will สองตัว ตัวที่อยู่ครึ่ง If ผิด",
+          "will get ในครึ่งผลถูกแล้ว คู่ของมันคือ V1",
+          "แปลว่า ถ้าเรานั่งแท็กซี่ เราจะไปถึงทันเวลา"
+        ],
+        "trap": "แก้ will ตัวหลังแทนตัวหน้า",
+        "why": [
+          "took คู่กับ would get แต่อีกครึ่งยังเป็น will get",
+          "หลัง Unless ก็ไม่ใส่ will และความหมายจะกลับด้าน",
+          "ครึ่ง If ไม่ใส่ will ได้ If we take a taxi, we will get there on time.",
+          "ครึ่ง If ยังมี will อยู่ จึงยังผิด"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gif-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "Ann: \"If I win the race, I will buy dinner for everyone.\"\nBee: \"If I won the race, I would buy dinner for everyone.\"\n\nWho thinks she has a real chance of winning?",
+        "choices": [
+          "Only Bee",
+          "Only Ann",
+          "Both Ann and Bee",
+          "Neither Ann nor Bee"
+        ],
+        "answer": 1,
+        "steps": [
+          "a real chance แปลว่า มีโอกาสจริง ๆ",
+          "Ann ใช้ win กับ will คือ V1 + will เรื่องที่อาจเกิดจริง",
+          "Bee ใช้ won กับ would คือ V2 + would เรื่องสมมติที่คนพูดไม่คิดว่าจริง"
+        ],
+        "trap": "คิดว่า won แปลว่า ชนะไปแล้ว",
+        "why": [
+          "Bee ใช้ won กับ would แปลว่าแค่สมมติ ไม่คิดว่าจะชนะ",
+          "Ann ใช้ win กับ will คือคิดว่าชนะได้จริง ส่วน Bee ใช้ won กับ would แค่สมมติ",
+          "ไทยแปลว่า ถ้าฉันชนะ เหมือนกัน แต่ won กับ would ของ Bee บอกว่าแค่สมมติ",
+          "win กับ will ของ Ann บอกว่าเธอเห็นว่าเกิดขึ้นได้จริง"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "gif-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "\"If I lived by the sea, I would swim every day.\"\n\nWhy does the speaker say \"lived\"?",
+        "choices": [
+          "The speaker doesn't live by the sea now.",
+          "The speaker will move to the sea soon.",
+          "The speaker lives by the sea every year.",
+          "The speaker lived by the sea as a child."
+        ],
+        "answer": 0,
+        "steps": [
+          "ครึ่งผลเป็น would swim ครึ่ง If จึงเป็น V2",
+          "V2 ตรงนี้บอกว่าไม่จริง ไม่ได้บอกเวลา",
+          "แปลว่า ถ้าฉันอยู่ริมทะเล ฉันคงว่ายน้ำทุกวัน ความจริงคือไม่ได้อยู่"
+        ],
+        "trap": "เห็น V2 แล้วคิดว่าเป็นเรื่องในอดีต",
+        "why": [
+          "lived คู่กับ would แปลว่าแค่สมมติ ตอนนี้ไม่ได้อยู่ริมทะเล",
+          "ถ้าจะย้ายไปจริง จะพูดว่า If I live กับ will",
+          "ถ้าเป็นเรื่องประจำ จะใช้ V1 ทั้งสองครึ่ง",
+          "lived หน้าตาเป็นอดีตก็จริง แต่หลัง If และคู่กับ would ไม่ได้พูดถึงอดีต"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "gif-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conditional",
+        "stem": "If you _____ me your address, I _____ you a postcard from Japan.",
+        "choices": [
+          "give / would send",
+          "will give / will send",
+          "give / will send",
+          "gave / will send"
+        ],
+        "answer": 2,
+        "steps": [
+          "ช่องแรกอยู่ครึ่ง If ตัดตัวที่มี will ทิ้ง",
+          "ช่องที่สองอยู่ครึ่งผล ต้องเป็นคู่ของช่องแรก",
+          "give คู่กับ will send ส่วน gave คู่กับ would send จึงเหลือคู่เดียวที่ถูก"
+        ],
+        "trap": "ดูทีละช่องว่าใช้ได้ แต่ไม่เช็กว่าเป็นคู่กันไหม",
+        "why": [
+          "would send คู่กับ gave ไม่ใช่ give",
+          "ช่องหลังถูก แต่ครึ่ง If ไม่ใส่ will",
+          "ครึ่ง If ใช้ V1 ครึ่งผลใช้ will แปลว่า ถ้าให้ที่อยู่มา ฉันจะส่งโปสการ์ดให้",
+          "gave คู่กับ would send ไม่ใช่ will send"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conditional",
+        "stem": "_____ I known about your accident, I would have come at once.",
+        "choices": [
+          "Unless",
+          "If",
+          "Have",
+          "Had"
+        ],
+        "answer": 3,
+        "steps": [
+          "ครึ่งผลเป็น would have come เรื่องจบไปแล้ว คู่ของมันคือ had + V3",
+          "หลังช่องว่างมี I known ซึ่งเป็น V3 แต่ยังไม่มี had",
+          "เอา Had ขึ้นก่อนแทน If ได้ เป็น Had I known"
+        ],
+        "trap": "เห็นว่าแปลว่า ถ้า แล้วเลือก If โดยไม่ดูว่าหลัง I ขาด had",
+        "why": [
+          "Unless ก็ต้องมี had และความหมายจะกลับด้าน",
+          "ถ้าใช้ If ต้องเป็น If I had known ขาด had ไม่ได้",
+          "would have come คู่กับ had known ไม่ใช่ have known",
+          "Had I known แปลเหมือน If I had known แปลว่า ถ้ารู้เรื่องอุบัติเหตุของคุณ ฉันคงรีบมาทันที"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conditional",
+        "stem": "The old cinema will close next month unless someone _____ it.",
+        "choices": [
+          "doesn't buy",
+          "buys",
+          "would buy",
+          "will buy"
+        ],
+        "answer": 1,
+        "steps": [
+          "unless someone _____ it คือครึ่งเงื่อนไข",
+          "อีกครึ่งเป็น will close คู่กับ V1",
+          "someone นับเป็นคนเดียว จึงเป็น buys"
+        ],
+        "trap": "แปลว่า ถ้าไม่มีใครซื้อ แล้วใส่ doesn't เพิ่มเข้าไป",
+        "why": [
+          "unless มีคำว่าไม่อยู่แล้ว ใส่ doesn't อีกจะกลับความหมาย",
+          "unless แปลว่า ถ้าไม่ ตามด้วย V1 แปลว่า โรงหนังจะปิดถ้าไม่มีใครซื้อ",
+          "would ไม่อยู่ครึ่งเงื่อนไข และอีกครึ่งเป็น will close",
+          "หลัง unless ไม่ใส่ will เหมือนหลัง if"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gif-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conditional",
+        "stem": "Chai walked in the forest without a map. He got lost and came home very late.\n\nWhat can he say about that day?",
+        "choices": [
+          "If I take a map, I won't get lost.",
+          "If I had taken a map, I would have got lost.",
+          "If I took a map, I wouldn't get lost.",
+          "If I had taken a map, I wouldn't have got lost."
+        ],
+        "answer": 3,
+        "steps": [
+          "get lost แปลว่า หลงทาง",
+          "that day บอกว่าเรื่องจบไปแล้ว ใช้ had + V3 กับ would have + V3",
+          "ความจริงคือไม่มีแผนที่และหลง ประโยค If ต้องพูดตรงข้าม คือมีแผนที่และไม่หลง"
+        ],
+        "trap": "ดูแค่รูปกริยา แล้วไม่ได้เช็กว่าความหมายตรงกับเรื่องไหม",
+        "why": [
+          "take กับ won't พูดถึงวันข้างหน้า ไม่ใช่วันนั้น",
+          "รูปกริยาถูก แต่แปลว่า ถ้าเอาแผนที่ไป คงหลง กลับด้านกับเรื่อง",
+          "took กับ wouldn't get เป็นเรื่องสมมติตอนนี้ ไม่ใช่วันนั้น",
+          "วันนั้นไม่ได้เอาแผนที่ไป และหลงไปแล้ว ใช้ had taken คู่กับ wouldn't have got"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-if-t01",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conditional",
+        "stem": "Which two halves go together?",
+        "choices": [
+          "If I had found your keys, / I will bring them to you.",
+          "If I find your keys, / I will bring them to you.",
+          "If I found your keys, / I will bring them to you.",
+          "If I find your keys, / I would have brought them to you."
+        ],
+        "answer": 1,
+        "steps": [
+          "วงกริยาครึ่ง If ของแต่ละคู่",
+          "find คู่กับ will, found คู่กับ would, had found คู่กับ would have",
+          "มีคู่เดียวที่เข้ากันคือ find กับ will bring"
+        ],
+        "trap": "อ่านแล้วได้ความ จึงไม่เช็กรูปกริยาสองครึ่ง",
+        "why": [
+          "had found ต้องคู่กับ would have brought",
+          "find เป็น V1 คู่กับ will bring แปลว่า ถ้าเจอกุญแจ ฉันจะเอาไปให้",
+          "found เป็น V2 ต้องคู่กับ would bring",
+          "would have brought ต้องคู่กับ had found"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-if-t02",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "Put these words in the right order.\n\nif / is / late / walk / the bus / we / will",
+        "choices": [
+          "We walk if the bus will is late.",
+          "We will if the bus is walk late.",
+          "We will walk if the bus is late.",
+          "We will walk if is the bus late."
+        ],
+        "answer": 2,
+        "steps": [
+          "แบ่งเป็นสองครึ่ง เงื่อนไขคือ รถเมล์ช้า ผลคือ เราเดิน",
+          "ครึ่งเงื่อนไขไม่มี will ได้ if the bus is late",
+          "will จึงไปอยู่กับ we ได้ We will walk"
+        ],
+        "trap": "เอา will ไปใส่ในครึ่ง if",
+        "why": [
+          "will กับ is ติดกันไม่ได้ และครึ่ง if ไม่ใส่ will",
+          "will ต้องตามด้วยกริยา และรถเมล์ไม่ได้เดิน",
+          "will อยู่ครึ่งผล ส่วนครึ่ง if ใช้ is แปลว่า เราจะเดินถ้ารถเมล์มาช้า",
+          "ครึ่ง if ไม่ใช่คำถาม ประธาน the bus ต้องอยู่หน้า is"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-if-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "(1) If you don't eat now, you will be hungry later.\n(2) If you eat now, you will be hungry later.\n(3) Unless you eat now, you will be hungry later.\n(4) Unless you don't eat now, you will be hungry later.\n\nHow many of these sentences tell you to eat now?",
+        "choices": [
+          "One",
+          "Three",
+          "Four",
+          "Two"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยค 1 ถ้าไม่กินจะหิว บอกให้กิน ประโยค 2 ถ้ากินจะหิว ไม่ได้บอกให้กิน",
+          "ประโยค 3 unless you eat แปลว่า ถ้าไม่กิน เหมือนประโยค 1",
+          "ประโยค 4 unless you don't eat ปฏิเสธซ้อนกัน กลับเป็น ถ้ากิน เหมือนประโยค 2"
+        ],
+        "trap": "เห็น unless กับ don't อยู่ด้วยกัน แล้วแปลว่า ถ้าไม่ ครั้งเดียว",
+        "why": [
+          "ประโยค 1 บอกให้กิน แต่ประโยค 3 ก็แปลเหมือนกัน เพราะ unless แปลว่า ถ้าไม่",
+          "ประโยค 4 มี unless กับ don't ซ้อนกัน แปลว่า ถ้ากิน เดี๋ยวจะหิว จึงไม่นับ",
+          "ประโยค 2 แปลว่า ถ้ากินตอนนี้ เดี๋ยวจะหิว ไม่ได้บอกให้กิน",
+          "ประโยค 1 กับ 3 แปลเหมือนกันว่า ถ้าไม่กินตอนนี้ เดี๋ยวจะหิว จึงบอกให้กิน"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-if-t04",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conditional",
+        "stem": "The missing words are \"would have.\"\n\nWhich sentence is it?",
+        "choices": [
+          "If the rope _____ broken, the boat would have floated away.",
+          "If the rope had broken, the boat _____ floated away.",
+          "If the rope broke, the boat _____ float away.",
+          "If the rope breaks, the boat _____ float away."
+        ],
+        "answer": 1,
+        "steps": [
+          "float away แปลว่า ลอยไป",
+          "would have ต้องอยู่ครึ่งผล และตามด้วย V3",
+          "มีประโยคเดียวที่ช่องว่างอยู่ครึ่งผล และตามด้วย floated"
+        ],
+        "trap": "ดูแค่ว่ามี broken แล้วเลือก โดยไม่ดูว่าช่องว่างอยู่ครึ่งไหน",
+        "why": [
+          "ช่องว่างอยู่ครึ่ง If ต้องเป็น had ไม่ใช่ would have",
+          "had broken คู่กับ would have + V3 และ floated เป็น V3",
+          "broke คู่กับ would คำเดียว เพราะข้างหลังเป็น V1",
+          "breaks คู่กับ will และข้างหลังเป็น float คือ V1"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-if-t05",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conditional",
+        "stem": "\"If you pour oil into water, the oil stays on top.\"\n\nWhy do we say \"stays,\" not \"stayed\"?",
+        "choices": [
+          "This is true every time.",
+          "This is only a dream.",
+          "This happened once.",
+          "This happened yesterday."
+        ],
+        "answer": 0,
+        "steps": [
+          "pour แปลว่า เท oil แปลว่า น้ำมัน stays on top แปลว่า ลอยอยู่ข้างบน",
+          "ลองเปลี่ยน If เป็น Every time ความหมายยังเหมือนเดิม",
+          "เป็นความจริงเสมอ จึงใช้ pour กับ stays"
+        ],
+        "trap": "ไทยพูดว่า ลอย เฉย ๆ จึงไม่รู้ว่าทำไมต้องเป็น stays",
+        "why": [
+          "น้ำมันลอยอยู่บนน้ำทุกครั้ง ใช้ V1 ทั้งสองครึ่ง",
+          "ถ้าแค่สมมติ จะเป็น poured กับ would stay",
+          "ถ้าเล่าเรื่องที่เกิดครั้งเดียว จะไม่ใช้ pour ที่เป็น V1",
+          "ไม่มีคำบอกอดีต และ pour ก็เป็น V1"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-if-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "Ken: \"I would help you if I had time.\"\nMax: \"I will help you if I have time.\"\n\nWho is telling you that he has no time?",
+        "choices": [
+          "Neither Ken nor Max",
+          "Only Ken",
+          "Only Max",
+          "Both Ken and Max"
+        ],
+        "answer": 1,
+        "steps": [
+          "Ken ใช้ V2 + would เป็นเรื่องสมมติ พูดความจริงได้ว่า ตอนนี้ไม่มีเวลา",
+          "Max ใช้ V1 + will เป็นเรื่องที่อาจเกิดจริง",
+          "Ken จึงปฏิเสธอย่างสุภาพ ส่วน Max อาจมาช่วย"
+        ],
+        "trap": "แปลทั้งสองประโยคว่า ฉันจะช่วยถ้ามีเวลา แล้วคิดว่าเหมือนกัน",
+        "why": [
+          "had ของ Ken ไม่ได้แปลว่าเคยมี แต่บอกว่าตอนนี้ไม่มี",
+          "Ken ใช้ had กับ would แปลว่าความจริงคือไม่มีเวลา",
+          "Max ใช้ have กับ will แปลว่ายังไม่รู้ อาจมีเวลาก็ได้",
+          "Max ยังไม่ได้ปฏิเสธ เขาใช้ have กับ will คือเป็นไปได้"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-if-t07",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "\"If the driver would have seen the red light, he would have stopped.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Change \"would have seen\" to \"had seen.\"",
+          "Change \"would have seen\" to \"sees.\"",
+          "Change \"would have stopped\" to \"will stop.\"",
+          "Change \"would have stopped\" to \"had stopped.\""
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคมี would have สองที่ ที่อยู่ครึ่ง If ผิด",
+          "would have stopped ในครึ่งผลถูกแล้ว คู่ของมันคือ had + V3",
+          "แปลว่า ถ้าคนขับเห็นไฟแดง เขาคงหยุดไปแล้ว"
+        ],
+        "trap": "อยากให้สองครึ่งหน้าตาเหมือนกัน จึงไม่เห็นว่า would have ในครึ่ง If ผิด",
+        "why": [
+          "ครึ่ง If ใช้ had + V3 ไม่ใช้ would have",
+          "sees คู่กับ will stop แต่ครึ่งผลเป็น would have stopped",
+          "เรื่องจบไปแล้ว และครึ่ง If ก็ยังไม่ได้แก้",
+          "ครึ่ง If ยังมี would have อยู่ จึงยังผิด"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-if-t08",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conditional",
+        "stem": "A worker wants to go into a building site, but he has no helmet. The guard stops him.\n\nWhat does the guard say?",
+        "choices": [
+          "You can't go in unless you wear a helmet.",
+          "You can't go in unless you don't wear a helmet.",
+          "You can't go in if you wear a helmet.",
+          "You can go in unless you wear a helmet."
+        ],
+        "answer": 0,
+        "steps": [
+          "building site แปลว่า ที่ก่อสร้าง helmet คือหมวกนิรภัย",
+          "ยามต้องการบอกว่า เข้าไม่ได้ถ้าไม่ใส่หมวก",
+          "ถ้าไม่ คือ unless และหลัง unless ไม่ต้องมี not อีก"
+        ],
+        "trap": "เห็น not แล้วคิดว่าปลอดภัย โดยไม่ได้แปลทั้งประโยค",
+        "why": [
+          "unless แปลว่า ถ้าไม่ คือ เข้าไม่ได้ถ้าไม่ใส่หมวก",
+          "unless กับ don't ซ้อนกัน กลายเป็นต้องไม่ใส่หมวกถึงจะเข้าได้",
+          "แปลว่า เข้าไม่ได้ถ้าใส่หมวก กลับด้าน",
+          "แปลว่า เข้าได้ถ้าไม่ใส่หมวก กลับด้าน"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-if-t09",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "Our teacher has a very soft voice. If she _____ a little louder, we would hear her at the back.",
+        "choices": [
+          "has spoken",
+          "speaks",
+          "spoke",
+          "will speak"
+        ],
+        "answer": 2,
+        "steps": [
+          "a soft voice แปลว่า เสียงเบา ความจริงคือครูพูดเบา",
+          "วงกริยาที่ให้มา คือ would hear คู่กับ V2",
+          "V2 ของ speak คือ spoke"
+        ],
+        "trap": "ประโยคแรกเป็น has จึงเลือกกริยาที่เป็นปัจจุบันตาม",
+        "why": [
+          "has + V3 ไม่เข้าคู่กับ would hear",
+          "speaks คู่กับ will hear แต่ประโยคนี้เป็น would hear",
+          "would hear คู่กับ V2 แปลว่า ถ้าครูพูดดังกว่านี้หน่อย พวกเราที่อยู่ข้างหลังคงได้ยิน",
+          "ครึ่ง If ไม่ใส่ will"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-if-t10",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conditional",
+        "stem": "\"If I had found your wallet, I would have called you.\"\n\nWhich of these are true?\n\n(1) I found your wallet.\n(2) I did not call you.\n(3) This is about something that is over.",
+        "choices": [
+          "(3) only",
+          "(1) and (3)",
+          "(1) and (2)",
+          "(2) and (3)"
+        ],
+        "answer": 3,
+        "steps": [
+          "had + V3 กับ would have + V3 ใช้กับเรื่องที่จบไปแล้ว ข้อความ 3 จึงถูก",
+          "ประโยคแบบนี้พูดตรงข้ามกับความจริง ความจริงคือไม่เจอกระเป๋าเงิน ข้อความ 1 จึงผิด",
+          "พอไม่เจอก็ไม่ได้โทร ข้อความ 2 จึงถูก"
+        ],
+        "trap": "เห็น had found แล้วคิดว่าเจอแล้ว",
+        "why": [
+          "ข้อความ 2 ก็ถูก would have called แปลว่าไม่ได้โทร",
+          "ข้อความ 1 ผิด had found หลัง If แปลว่าไม่ได้เจอ",
+          "ข้อความ 1 ผิด ประโยค If พูดตรงข้ามกับความจริง คือไม่เจอกระเป๋าเงิน",
+          "had found กับ would have called พูดตรงข้ามกับเรื่องที่จบไปแล้ว คือไม่เจอและไม่ได้โทร"
+        ],
+        "form": "statements"
+      }
+    ]
+  }
+}

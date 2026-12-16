@@ -1,0 +1,2029 @@
+{
+  "stimuli": [
+    {
+      "id": "syn-room",
+      "title": "Room for rent",
+      "text": "ROOM FOR RENT\nThis vacant room is on the second floor of an old house. It has an enormous window. The rent is reasonable, only 1,500 baht a month. The water is free, but you pay for electricity. We do not permit pets. The bus stop is two minutes away. If you would like to see the room, please call us. We reply to every message."
+    }
+  ],
+  "items": [
+    {
+      "id": "vocab-synonym-p01",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A notice on the door of a food shop says, \"We do not permit dogs in the shop.\"\n\nWhat does the shop want?",
+      "choices": [
+        "Dogs must be clean.",
+        "Dogs can come in.",
+        "Dogs must stay outside.",
+        "Dogs need something to eat."
+      ],
+      "answer": 2,
+      "steps": [
+        "permit = allow แปลว่าอนุญาต",
+        "do not permit = ไม่อนุญาต ป้ายจึงบอกว่าห้ามพาหมาเข้าร้าน",
+        "เมื่อเข้าร้านไม่ได้ หมาก็ต้องอยู่ข้างนอก"
+      ],
+      "trap": "รู้ว่า permit แปลว่าอนุญาต แล้วรีบตอบว่าเข้าได้ โดยไม่อ่าน do not",
+      "why": [
+        "แปลว่าหมาต้องสะอาด ป้ายไม่ได้ตั้งเงื่อนไขเรื่องความสะอาด ป้ายไม่ให้เข้าเลย",
+        "แปลว่าหมาเข้าได้ แบบนี้คืออ่านคำว่า permit (อนุญาต) แต่ข้าม do not ไป",
+        "permit แปลว่าอนุญาต พอมี do not อยู่หน้า ก็คือไม่อนุญาตให้หมาเข้า หมาจึงต้องอยู่ข้างนอก",
+        "แปลว่าหมาต้องการอาหาร ร้านนี้ขายอาหารก็จริง แต่ permit ไม่ได้แปลว่าต้องการ"
+      ],
+      "form": "case",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p02",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "This morning the motorbike was Krit's. Now it is Nida's, and Krit has her 20,000 baht.\n\nWhich sentence tells what Nida did?",
+      "choices": [
+        "She purchased the motorbike.",
+        "She sold the motorbike to Krit.",
+        "She rejected the motorbike.",
+        "She repaired the motorbike."
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูว่าใครได้อะไร นิดาได้รถ ส่วนกฤตได้เงิน",
+        "คนที่จ่ายเงินแล้วได้ของคือคนซื้อ",
+        "purchase = buy แปลว่าซื้อ"
+      ],
+      "trap": "เห็นว่ามีการซื้อขาย แต่สลับว่าใครเป็นคนซื้อ ใครเป็นคนขาย",
+      "why": [
+        "purchase แปลว่าซื้อ นิดาจ่ายเงินแล้วได้รถ ตรงกับเรื่องพอดี",
+        "sold แปลว่าขายไปแล้ว แต่รถเป็นของกฤตมาก่อน และกฤตเป็นคนได้เงิน คนขายจึงเป็นกฤต",
+        "rejected แปลว่าไม่รับ ถ้านิดาไม่รับ รถก็ยังเป็นของกฤต",
+        "repaired แปลว่าซ่อม ไม่มีส่วนไหนในเรื่องบอกว่ารถเสีย"
+      ],
+      "form": "reverse",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p03",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "The kitten looks \"tiny\" next to our old dog.\n\nThe word \"tiny\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "very small",
+        "modern",
+        "pleased",
+        "enormous"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำถามเขียนว่า OPPOSITE จึงหาคำตรงข้าม",
+        "tiny = very small แปลว่าเล็กมาก",
+        "ตรงข้ามกับเล็กมากคือใหญ่มาก = enormous"
+      ],
+      "trap": "รู้ว่า tiny แปลว่าเล็กมาก แล้วเลือก very small ทันที โดยไม่ดูคำว่า OPPOSITE",
+      "why": [
+        "very small แปลว่าเล็กมาก เหมือนกับ tiny แต่คำถามเขียนว่า OPPOSITE",
+        "modern แปลว่าสมัยใหม่ เป็นคำตรงข้ามของ ancient (เก่าแก่) ไม่เกี่ยวกับขนาด",
+        "pleased แปลว่าพอใจ เป็นความรู้สึก ไม่ใช่ขนาด",
+        "tiny แปลว่าเล็กมาก คำตรงข้ามคือ enormous แปลว่าใหญ่มาก"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p04",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "I sent her three messages, but she never ______.",
+      "choices": [
+        "increased",
+        "replied",
+        "purchased",
+        "required"
+      ],
+      "answer": 1,
+      "steps": [
+        "ส่งข้อความไปแล้ว สิ่งที่รออยู่คือคำตอบ",
+        "หน้าช่องว่างมี never (ไม่เคย) จึงต้องเติมคำที่แปลว่าตอบ",
+        "reply = answer รูปอดีตคือ replied"
+      ],
+      "trap": "จำ replied ไม่ได้ เพราะ y เปลี่ยนเป็น i ตอนเติม -ed",
+      "why": [
+        "increased แปลว่าเพิ่มขึ้น ใช้กับราคาหรือจำนวน คนที่ได้รับข้อความไม่ได้เพิ่มขึ้น",
+        "replied แปลว่าตอบแล้ว รวมกับ never คือไม่เคยตอบเลย เข้ากับการส่งข้อความไปสามครั้ง",
+        "purchased แปลว่าซื้อ ต้องบอกด้วยว่าซื้ออะไร และไม่เกี่ยวกับข้อความ",
+        "required แปลว่าต้องมี ต้องใช้ ต้องบอกด้วยว่าต้องใช้อะไร ประโยคนี้จึงไม่จบ"
+      ],
+      "form": "gap",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p05",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Which line goes from the smallest to the biggest?",
+      "choices": [
+        "small, tiny, big, enormous",
+        "tiny, small, big, enormous",
+        "tiny, small, enormous, big",
+        "enormous, big, small, tiny"
+      ],
+      "answer": 1,
+      "steps": [
+        "แปลทีละคำ tiny = เล็กมาก, small = เล็ก, big = ใหญ่, enormous = ใหญ่มาก",
+        "โจทย์ให้ไล่จาก smallest (เล็กที่สุด) ไป biggest (ใหญ่ที่สุด)",
+        "จึงได้ tiny, small, big, enormous"
+      ],
+      "trap": "จำได้แค่ว่า tiny กับ small อยู่ฝั่งเล็ก แต่ไม่รู้ว่าคำไหนแรงกว่า",
+      "why": [
+        "สองคำแรกสลับกัน tiny แปลว่าเล็กมาก จึงต้องมาก่อน small ที่แปลว่าเล็ก",
+        "tiny เล็กมาก แล้ว small เล็ก, big ใหญ่, enormous ใหญ่มาก ไล่จากเล็กสุดไปใหญ่สุดครบ",
+        "สองคำท้ายสลับกัน enormous แปลว่าใหญ่มาก จึงใหญ่กว่า big",
+        "ไล่ถูกลำดับ แต่กลับหัว แบบนี้คือจากใหญ่สุดไปเล็กสุด"
+      ],
+      "form": "order",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p06",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Ken wrote four sentences again. Each new sentence had to keep the same meaning.\n\nWhere did he make a mistake?",
+      "choices": [
+        "\"She answered me.\" became \"She replied to me.\"",
+        "\"I chose a hat.\" became \"I selected a hat.\"",
+        "\"They stayed here.\" became \"They remained here.\"",
+        "\"He sold a car.\" became \"He purchased a car.\""
+      ],
+      "answer": 3,
+      "steps": [
+        "วางคำใหม่แทนคำเดิม แล้วถามว่าเรื่องยังเหมือนเดิมไหม",
+        "ตอบ = ตอบ, เลือก = เลือก, อยู่ต่อ = อยู่ต่อ สามคู่นี้เรื่องไม่เปลี่ยน",
+        "ขายรถ กลายเป็นซื้อรถ เรื่องเปลี่ยน"
+      ],
+      "trap": "มองผ่านคู่ sold กับ purchased เพราะเห็นสองคำนี้อยู่ด้วยกันบ่อย",
+      "why": [
+        "reply กับ answer แปลว่าตอบเหมือนกัน เรื่องไม่เปลี่ยน คู่นี้เคนทำถูกแล้ว",
+        "chose เป็นรูปอดีตของ choose แปลว่าเลือก ตรงกับ selected คู่นี้เคนทำถูกแล้ว",
+        "stay กับ remain แปลว่าอยู่ต่อ ยังอยู่ที่เดิมเหมือนกัน คู่นี้เคนทำถูกแล้ว",
+        "sold คือขาย ส่วน purchased คือซื้อ คนขายกลายเป็นคนซื้อ ความหมายกลับด้าน"
+      ],
+      "form": "error",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p07",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The museum is closed, but the garden \"stays\" open until eight.\n\nThe word \"stays\" is closest in meaning to ______.",
+      "choices": [
+        "remains",
+        "completes",
+        "leaves",
+        "requires"
+      ],
+      "answer": 0,
+      "steps": [
+        "เล่าเป็นไทย: พิพิธภัณฑ์ปิดแล้ว แต่สวนยังเปิดถึงสองทุ่ม",
+        "stays open = ยังเปิดอยู่",
+        "คำที่แปลว่ายังคงเป็นอยู่เหมือนกันคือ remains"
+      ],
+      "trap": "คิดว่า stay แปลว่าพักหรืออยู่บ้านได้อย่างเดียว จึงไม่เห็นว่าใช้กับสวนได้",
+      "why": [
+        "stay กับ remain แปลว่ายังคงเป็นอยู่ The garden remains open คือสวนยังเปิดอยู่เหมือนเดิม",
+        "completes แปลว่าทำให้เสร็จ สวนไม่ได้ทำงานอะไรให้เสร็จ",
+        "leaves แปลว่าออกไป เป็นคำตรงข้ามของ stay",
+        "requires แปลว่าต้องมี ต้องใช้ ไม่ได้แปลว่ายังเป็นอยู่"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p08",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A school has a singing contest. It was held last January and the January before that, and it will be held again next January.\n\nWhich word fits this contest?",
+      "choices": [
+        "ancient",
+        "rapid",
+        "annual",
+        "vacant"
+      ],
+      "answer": 2,
+      "steps": [
+        "จัดมกราคมทุกปี คือปีละครั้ง",
+        "ปีละครั้ง = yearly",
+        "yearly = annual"
+      ],
+      "trap": "จำว่า annual แปลว่าทุกปี แต่พอโจทย์ไม่พูดคำว่า year กลับมองไม่ออก",
+      "why": [
+        "ancient แปลว่าเก่าแก่มาก เคยจัดสองปีติดกันยังไม่ได้แปลว่าเก่าแก่",
+        "rapid แปลว่าเร็ว เรื่องนี้บอกว่าจัดเมื่อไร ไม่ได้บอกว่าแข่งเร็วหรือช้า",
+        "annual แปลว่าปีละครั้ง ทุกปี งานนี้จัดทุกเดือนมกราคม จึงตรงพอดี",
+        "vacant แปลว่าว่าง ไม่มีคนใช้ ใช้กับห้องหรือที่นั่ง ไม่ใช่การแข่งขัน"
+      ],
+      "form": "reverse",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p09",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A: \"The school team rejected Dan.\"\nB: \"The school team selected Dan.\"\n\nWhat is the difference?",
+      "choices": [
+        "Only in A can Dan play for the team.",
+        "In A the team needs him; in B it does not.",
+        "In A the team asks him; in B it answers him.",
+        "Only in B can Dan play for the team."
+      ],
+      "answer": 3,
+      "steps": [
+        "rejected = ไม่เลือก ไม่รับ",
+        "selected = chose แปลว่าเลือก",
+        "ทีมเลือกแดนเฉพาะในประโยค B แดนจึงได้อยู่ในทีมเฉพาะในประโยค B"
+      ],
+      "trap": "จำได้ว่าสองคำเป็นคู่กัน แต่จำไม่ได้ว่าคำไหนคือเลือก คำไหนคือไม่รับ",
+      "why": [
+        "สลับกัน rejected ในประโยค A แปลว่าไม่รับ แดนจึงไม่ได้อยู่ในทีม",
+        "ถ้าจะพูดว่าต้องมี ต้องใช้ ต้องใช้คำว่า require ส่วน reject แปลว่าไม่รับ และ select แปลว่าเลือก",
+        "ถามกับตอบคือ ask กับ reply สองประโยคนี้พูดเรื่องรับหรือไม่รับแดนเข้าทีม",
+        "rejected แปลว่าไม่รับ ส่วน selected แปลว่าเลือก แดนจึงได้เข้าทีมเฉพาะในประโยค B"
+      ],
+      "form": "compare",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p10",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "The words \"wealthy\" and \"poor\" are opposites.\n\nWhich pair is also a pair of opposites?",
+      "choices": [
+        "annual / yearly",
+        "ancient / modern",
+        "correct / right",
+        "rapid / quick"
+      ],
+      "answer": 1,
+      "steps": [
+        "wealthy (รวย) กับ poor (จน) เป็นคำตรงข้าม",
+        "แปลแต่ละคู่ คู่ที่แปลเหมือนกันตัดทิ้ง",
+        "เก่าแก่มาก กับ สมัยใหม่ ตรงข้ามกัน"
+      ],
+      "trap": "เห็นว่าเป็นคู่ที่เคยจำ ก็เลือกเลย โดยไม่ถามว่าเป็นคู่เหมือนหรือคู่ตรงข้าม",
+      "why": [
+        "สองคำนี้แปลว่าปีละครั้งเหมือนกัน จึงเป็นคู่ที่ความหมายใกล้กัน",
+        "ancient คือเก่าแก่มาก ส่วน modern คือสมัยใหม่ ตรงข้ามกันเหมือนรวยกับจน",
+        "สองคำนี้แปลว่าถูกต้องเหมือนกัน ไม่ได้ตรงข้ามกัน",
+        "สองคำนี้แปลว่าเร็วเหมือนกัน ไม่ได้ตรงข้ามกัน"
+      ],
+      "form": "match",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p11",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "There were twenty buses last year, and there are twenty buses now. The number did not ______.",
+      "choices": [
+        "remain",
+        "assist",
+        "increase",
+        "reply"
+      ],
+      "answer": 2,
+      "steps": [
+        "ปีที่แล้ว 20 คัน ปีนี้ 20 คัน จำนวนเท่าเดิม",
+        "หน้าช่องว่างมี did not (ไม่ได้) อยู่แล้ว",
+        "ไม่ได้ + เพิ่มขึ้น = เท่าเดิม จึงเติม increase"
+      ],
+      "trap": "เห็นว่าจำนวนเท่าเดิมแล้วรีบเติม remain โดยลืมว่ามี not อยู่ข้างหน้า",
+      "why": [
+        "remain แปลว่ายังเป็นอยู่เหมือนเดิม พอรวมกับ did not จะกลายเป็นไม่เหมือนเดิม แต่จำนวนยังเท่าเดิม",
+        "assist แปลว่าช่วย จำนวนรถช่วยใครไม่ได้",
+        "increase แปลว่าเพิ่มขึ้น ยี่สิบคันเท่าเดิม จำนวนจึงไม่ได้เพิ่ม",
+        "reply แปลว่าตอบ จำนวนรถตอบใครไม่ได้"
+      ],
+      "form": "gap",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p12",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A job notice says, \"This work requires a car.\"\n\nWho can do this work?",
+      "choices": [
+        "Som, who drives her own car every day",
+        "Nat, who washes cars at a shop",
+        "Boy, who goes everywhere by bus",
+        "Fah, who hopes to buy her first car next year"
+      ],
+      "answer": 0,
+      "steps": [
+        "requires = needs แปลว่าต้องมี ต้องใช้",
+        "This work requires a car. = งานนี้ต้องมีรถ",
+        "หาคนที่มีรถใช้ตอนนี้ ไม่ใช่แค่ทำงานใกล้รถหรืออยากได้รถ"
+      ],
+      "trap": "เห็นคำว่า car ในประโยคของแนทแล้วเลือกเลย ทั้งที่ล้างรถกับมีรถเป็นคนละเรื่อง",
+      "why": [
+        "require แปลว่าต้องมี ต้องใช้ ส้มมีรถของตัวเองแล้ว จึงทำงานนี้ได้",
+        "แนทล้างรถให้คนอื่น ไม่ได้บอกว่ามีรถใช้เอง งานนี้ต้องมีรถ",
+        "บอยไปไหนมาไหนด้วยรถเมล์ แปลว่าไม่มีรถใช้ งานนี้ requires a car คือต้องมีรถ",
+        "ฟ้าแค่หวังว่าจะซื้อรถคันแรกปีหน้า ตอนนี้ยังไม่มี จึงยังไม่ตรงกับที่งานต้องการ"
+      ],
+      "form": "case",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p13",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "\"The hotel does not have a vacant room tonight.\"\n\nWhich sentence does NOT have the same meaning?",
+      "choices": [
+        "Every room there is full tonight.",
+        "There is no empty room there tonight.",
+        "Every room there is empty tonight.",
+        "All the rooms there have guests tonight."
+      ],
+      "answer": 2,
+      "steps": [
+        "vacant = empty แปลว่าว่าง ไม่มีคนใช้",
+        "ประโยคเดิม: คืนนี้โรงแรมไม่มีห้องว่าง แปลว่าเต็ม",
+        "หาประโยคที่เล่าคนละเรื่อง คือประโยคที่บอกว่าทุกห้องว่าง"
+      ],
+      "trap": "รู้ว่า vacant = empty จึงเห็น empty แล้วคิดว่าเหมือนกัน โดยไม่ดูว่าประโยคเดิมมี not",
+      "why": [
+        "full แปลว่าเต็ม ทุกห้องเต็มก็คือไม่มีห้องว่าง ความหมายเหมือนเดิม",
+        "empty = vacant แปลว่าว่าง ไม่มีห้องว่างเหมือนประโยคเดิม",
+        "แปลว่าทุกห้องว่าง แต่ประโยคเดิมบอกว่าไม่มีห้องว่างเลย ความหมายจึงกลับด้าน",
+        "ทุกห้องมีแขกพัก ก็คือไม่มีห้องว่าง ความหมายเหมือนเดิม"
+      ],
+      "form": "not",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p14",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The message said, \"The guard rarely sleeps at work.\"\n\nOy told her friend, \"The guard sleeps at work almost every night.\"\n\nWhat was Oy's mistake?",
+      "choices": [
+        "She thought that \"rarely\" means \"often.\"",
+        "She thought that \"rarely\" means \"not often.\"",
+        "She thought that \"sleeps\" means \"works.\"",
+        "She thought that \"guard\" means \"guest.\""
+      ],
+      "answer": 0,
+      "steps": [
+        "ข้อความเดิม: ยามหลับตอนทำงานไม่บ่อย",
+        "อ้อยเล่าว่า: ยามหลับเกือบทุกคืน",
+        "ส่วนที่เปลี่ยนคือความบ่อย อ้อยจึงแปล rarely ผิด"
+      ],
+      "trap": "rarely ไม่มีคำว่า not ให้เห็น จึงลืมไปว่าแปลว่าไม่บ่อย",
+      "why": [
+        "rarely แปลว่าไม่บ่อย อ้อยเล่าเป็นเกือบทุกคืน แสดงว่าเข้าใจเป็น often (บ่อย)",
+        "not often คือความหมายที่ถูกแล้ว ถ้าอ้อยเข้าใจแบบนี้ จะเล่าว่ายามแทบไม่หลับ",
+        "อ้อยยังพูดคำว่า sleeps ในความหมายเดิมคือหลับ ส่วนที่เปลี่ยนคือความบ่อย",
+        "อ้อยยังพูดถึงยามคนเดิม ไม่ได้เปลี่ยนเป็นแขก"
+      ],
+      "form": "error",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p15",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "(1) The ice was as hard as a rock.\n(2) It is hard to park near the market.\n(3) The last question was hard, and only Ann could answer it.\n(4) The bench was hard, so I sat on my bag.\n\nIn how many of these sentences does \"hard\" mean \"difficult\"?",
+      "choices": [
+        "One",
+        "Three",
+        "Four",
+        "Two"
+      ],
+      "answer": 3,
+      "steps": [
+        "hard แปลได้สองอย่าง คือแข็ง (not soft) และยาก (not easy)",
+        "น้ำแข็งและม้านั่งจับได้ ใช้ความหมายว่าแข็ง",
+        "การหาที่จอดรถและคำถามจับไม่ได้ ใช้ความหมายว่ายาก รวม 2 ประโยค"
+      ],
+      "trap": "แปล hard ด้วยความหมายเดียวทุกประโยค ไม่ได้ดูว่าพูดถึงสิ่งของหรือเรื่องที่ต้องทำ",
+      "why": [
+        "ถ้านับได้ประโยคเดียว แปลว่าพลาดไปหนึ่ง ทั้งการหาที่จอดรถและคำถามต่างก็ยากได้",
+        "ถ้านับได้สาม แปลว่านับน้ำแข็งหรือม้านั่งเข้ามาด้วย สองอย่างนี้ hard แปลว่าแข็ง",
+        "ถ้านับทั้งหมด แปลว่าคิดว่า hard แปลว่ายากอย่างเดียว แต่ hard แปลว่าแข็งได้ด้วย",
+        "(2) หาที่จอดยาก กับ (3) คำถามยาก รวม 2 ประโยค ส่วน (1) น้ำแข็งแข็ง และ (4) ม้านั่งแข็ง"
+      ],
+      "form": "count",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p16",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Look at the word \"free\" in these sentences.\n\n(1) Parking is free after six o'clock.\n(2) The doctor is free after lunch.\n(3) Children get a free drink with their meal.\n(4) I am never free on Mondays.\n\nIn which sentences does \"free\" mean \"at no cost\"?",
+      "choices": [
+        "(2) and (4)",
+        "(1) and (3)",
+        "(1) and (2)",
+        "(3) and (4)"
+      ],
+      "answer": 1,
+      "steps": [
+        "free แปลว่าไม่เสียเงิน (at no cost) หรือว่าง ไม่มีงาน (not busy)",
+        "(1) ที่จอดรถ และ (3) เครื่องดื่ม เป็นของที่ปกติต้องจ่ายเงิน",
+        "(2) หมอ และ (4) ฉัน พูดถึงเวลาว่างของคน"
+      ],
+      "trap": "คิดว่าหลัง is free ต้องแปลว่าฟรีเสมอ ทั้งที่ต้องดูว่าใครหรืออะไรอยู่ข้างหน้า",
+      "why": [
+        "หมอและฉันเป็นคน free ที่ใช้กับเวลาของคนแบบนี้แปลว่าว่าง ไม่มีงาน",
+        "จอดรถไม่เสียเงิน และเครื่องดื่มไม่เสียเงิน ทั้งสองประโยคพูดเรื่องเงิน",
+        "(1) ถูกแล้ว แต่ (2) พูดว่าหมอว่างหลังมื้อเที่ยง ไม่ได้บอกว่าหมอไม่คิดเงิน",
+        "(3) ถูกแล้ว แต่ (4) พูดว่าฉันไม่เคยว่างวันจันทร์ ไม่เกี่ยวกับเงิน"
+      ],
+      "form": "statements",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p17",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A: \"This room is light.\"\nB: \"This suitcase is light.\"\n\nWhat does \"light\" mean in each sentence?",
+      "choices": [
+        "A: not heavy; B: not dark",
+        "A: not dark; B: not heavy",
+        "A: not dark; B: not dark",
+        "A: not heavy; B: not heavy"
+      ],
+      "answer": 1,
+      "steps": [
+        "light แปลได้สองอย่าง คือสว่าง (not dark) และเบา (not heavy)",
+        "ห้องมีแสง จึงสว่าง",
+        "กระเป๋าเดินทางต้องยก จึงเบา"
+      ],
+      "trap": "แปลคำเดียวกันให้เหมือนกันทั้งสองประโยค โดยไม่ดูว่าพูดถึงอะไร",
+      "why": [
+        "สลับกัน ไม่มีใครยกห้อง และไม่มีใครพูดว่ากระเป๋าสว่าง",
+        "ห้องสว่าง กับกระเป๋าเดินทางเบา ความหมายต่างกันเพราะสิ่งที่พูดถึงต่างกัน",
+        "ความหมายนี้ใช้กับห้องได้ แต่กระเป๋าเดินทางเราสนใจว่าหนักหรือเบา",
+        "ความหมายนี้ใช้กับกระเป๋าได้ แต่ห้องเป็นสิ่งที่ยกไม่ได้ จึงต้องแปลว่าสว่าง"
+      ],
+      "form": "compare",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p18",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "\"What kind of work do you do?\"\n\nWhich sentence uses \"kind\" with the same meaning?",
+      "choices": [
+        "It is kind of you to wait for me.",
+        "The nurse was kind to my mother.",
+        "Our new teacher has a kind face.",
+        "This kind of mango is always sweet."
+      ],
+      "answer": 3,
+      "steps": [
+        "What kind of work = งานแบบไหน kind จึงแปลว่าชนิด แบบ",
+        "ลองเอา type (ชนิด) ไปวางแทนทีละประโยค",
+        "This type of mango อ่านได้ ความหมายเหมือนเดิม ส่วน It is type of you อ่านไม่รู้เรื่อง"
+      ],
+      "trap": "เห็น kind of เหมือนกันก็เลือกเลย ทั้งที่ It is kind of you แปลว่าคุณใจดี",
+      "why": [
+        "มี kind of เหมือนกัน แต่ประโยคนี้แปลว่าคุณใจดีที่รอฉัน kind แปลว่าใจดี",
+        "พยาบาลใจดีกับแม่ kind แปลว่าใจดี ไม่ใช่ชนิด",
+        "ครูหน้าตาใจดี kind บอกลักษณะของใบหน้า ไม่ใช่ชนิด",
+        "มะม่วงชนิดนี้หวานเสมอ kind แปลว่าชนิด แบบ ตรงกับงานแบบไหน"
+      ],
+      "form": "match",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p19",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "We need a \"big\" table, because six people will eat here.\n\nThe word \"big\" is closest in meaning to ______.",
+      "choices": [
+        "large",
+        "enormous",
+        "tiny",
+        "vacant"
+      ],
+      "answer": 0,
+      "steps": [
+        "big = ใหญ่ ไม่ได้แปลว่าใหญ่มาก",
+        "large กับ enormous อยู่ฝั่งใหญ่ทั้งคู่ จึงต้องเทียบว่าคำไหนแรงเท่ากัน",
+        "large = ใหญ่ แรงพอ ๆ กับ big จึงใกล้ที่สุด"
+      ],
+      "trap": "เจอ enormous ที่อยู่ฝั่งเดียวกันแล้วหยุดดู ไม่ได้เทียบกับคำที่เหลือ",
+      "why": [
+        "large แปลว่าใหญ่ แรงพอ ๆ กับ big โต๊ะสำหรับหกคนยังเป็นโต๊ะขนาดเดิม",
+        "enormous แปลว่าใหญ่มาก แรงกว่า big ถ้ามีคำที่ใหญ่พอ ๆ กันอยู่ ต้องเลือกคำนั้นก่อน",
+        "tiny แปลว่าเล็กมาก เป็นฝั่งตรงข้าม โต๊ะเล็กมากนั่งหกคนไม่ได้",
+        "vacant แปลว่าว่าง ไม่มีคนใช้ โต๊ะว่างอาจเล็กก็ได้ จึงไม่ใช่ความหมายของ big"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p20",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "\"The price of eggs increased last week.\"\n\nWhich words can take the place of \"increased\" and keep the same story?\n\n(1) changed\n(2) rose\n(3) fell\n(4) went up",
+      "choices": [
+        "(1) and (2)",
+        "(3) and (4)",
+        "(2) and (4)",
+        "(1), (2) and (4)"
+      ],
+      "answer": 2,
+      "steps": [
+        "increase = rise, go up แปลว่าเพิ่มขึ้น",
+        "รูปอดีตคือ rose และ went up",
+        "changed แค่เปลี่ยน ไม่บอกทิศทาง ส่วน fell คือลดลง"
+      ],
+      "trap": "คิดว่า changed ใช้ได้ เพราะวางแล้วประโยคอ่านรู้เรื่อง",
+      "why": [
+        "rose ใช้ได้ แต่ changed แปลว่าเปลี่ยน ราคาที่เปลี่ยนอาจถูกลงก็ได้ เรื่องจึงไม่เหมือนเดิม",
+        "went up ใช้ได้ แต่ fell แปลว่าลดลง เป็นคำตรงข้าม",
+        "rose เป็นรูปอดีตของ rise และ went up เป็นรูปอดีตของ go up ทั้งคู่แปลว่าเพิ่มขึ้น",
+        "rose กับ went up ถูกแล้ว แต่ changed ไม่ได้บอกว่าขึ้นหรือลง จึงแทน increased ไม่ได้"
+      ],
+      "form": "statements",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p21",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Question: The office does not \"permit\" food in this room. The word \"permit\" is closest in meaning to ______.\n\nNan answered \"ban.\" Why is her answer wrong?",
+      "choices": [
+        "The question asks for the OPPOSITE of \"permit.\"",
+        "The word \"ban\" can only be used about animals.",
+        "The office is happy for people to eat there.",
+        "The question asks about \"permit\" without \"does not.\""
+      ],
+      "answer": 3,
+      "steps": [
+        "ทั้งประโยคแปลว่าห้ามนำอาหารเข้าห้อง นันท์จึงนึกถึง ban (ห้าม)",
+        "แต่โจทย์ถามคำว่า permit คำเดียว ไม่รวม does not",
+        "permit = allow แปลว่าอนุญาต"
+      ],
+      "trap": "ตอบความหมายของทั้งประโยค แทนที่จะตอบความหมายของคำเดียว",
+      "why": [
+        "คำถามเขียนว่า closest ไม่ใช่ OPPOSITE ถ้าถามหาคำตรงข้าม ban จะกลายเป็นคำตอบที่ถูก",
+        "ban แปลว่าห้าม ใช้กับเรื่องใดก็ได้ ไม่ได้ใช้กับสัตว์อย่างเดียว",
+        "ออฟฟิศไม่ให้นำอาหารเข้าห้องนี้ นันท์เข้าใจทั้งประโยคถูก แต่ตอบผิดคำ",
+        "โจทย์ถามแค่คำในเครื่องหมายคำพูด permit แปลว่าอนุญาต ส่วน does not อยู่ข้างนอก"
+      ],
+      "form": "reason",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p22",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "A test shows this sentence: The wall around the town is \"ancient.\"\n\nThe right answer to the question is \"modern.\"\n\nWhat did the question ask for?",
+      "choices": [
+        "The word closest to \"ancient\"",
+        "The OPPOSITE of \"ancient\"",
+        "The OPPOSITE of \"around\"",
+        "The word closest to \"town\""
+      ],
+      "answer": 1,
+      "steps": [
+        "ancient = เก่าแก่มาก",
+        "modern = สมัยใหม่",
+        "สองคำนี้ตรงข้ามกัน คำถามจึงต้องเขียนว่า OPPOSITE"
+      ],
+      "trap": "คิดว่าโจทย์คำศัพท์ถามหาคำที่เหมือนกันเสมอ",
+      "why": [
+        "ถ้าถามหาคำที่ใกล้ที่สุด คำตอบต้องเป็น very old ไม่ใช่ modern",
+        "ancient แปลว่าเก่าแก่มาก ส่วน modern แปลว่าสมัยใหม่ คำตอบนี้ถูกได้เมื่อโจทย์ถามหาคำตรงข้าม",
+        "modern แปลว่าสมัยใหม่ ไม่ได้ตรงข้ามกับ around ที่แปลว่ารอบ ๆ",
+        "town แปลว่าเมือง ส่วน modern เป็นคำบอกลักษณะ ความหมายไม่ใกล้กัน"
+      ],
+      "form": "reverse",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p23",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stimulusId": "syn-room",
+      "stem": "Which of these are true?\n\n(1) Someone lives in the room now.\n(2) The window is very big.\n(3) You can keep a cat in the room.\n(4) You do not pay for the water.",
+      "choices": [
+        "(1) and (2) only",
+        "(3) and (4) only",
+        "(2) and (4) only",
+        "(2), (3) and (4)"
+      ],
+      "answer": 2,
+      "steps": [
+        "This vacant room = ห้องนี้ว่าง (1) จึงผิด",
+        "an enormous window = หน้าต่างใหญ่มาก (2) จึงถูก",
+        "do not permit pets = ไม่อนุญาตให้เลี้ยงสัตว์ (3) จึงผิด",
+        "The water is free = น้ำไม่เสียเงิน (4) จึงถูก"
+      ],
+      "trap": "เห็นคำว่า free แล้วคิดถึงห้องว่าง หรือเห็น permit แล้วลืมอ่าน do not",
+      "why": [
+        "(2) ถูกแล้ว แต่ vacant แปลว่าว่าง ไม่มีคนอยู่ (1) จึงผิด",
+        "(4) ถูกแล้ว แต่ do not permit pets คือไม่อนุญาตให้เลี้ยงสัตว์ (3) จึงผิด",
+        "enormous window คือหน้าต่างใหญ่มาก และ The water is free คือไม่เสียค่าน้ำ",
+        "(2) และ (4) ถูกแล้ว แต่แมวเป็นสัตว์เลี้ยง และประกาศเขียนว่า We do not permit pets"
+      ],
+      "form": "statements",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p24",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stimulusId": "syn-room",
+      "stem": "The word \"reasonable\" in this notice is closest in meaning to ______.",
+      "choices": [
+        "not too high",
+        "very expensive",
+        "paid every week",
+        "at no cost"
+      ],
+      "answer": 0,
+      "steps": [
+        "ประกาศเขียนว่า The rent is reasonable, only 1,500 baht a month.",
+        "only แปลว่าแค่ บอกว่าคนเขียนเห็นว่าค่าเช่าไม่แพง",
+        "วาง not too high แทนแล้ว ค่าเช่ายังไม่แพงเหมือนเดิม"
+      ],
+      "trap": "เห็น The water is free อยู่ใกล้กัน แล้วเอาความหมายนั้นมาใช้กับค่าเช่า",
+      "why": [
+        "reasonable ใช้กับราคาแปลว่าไม่แพงเกินไป ประกาศเขียนว่า only 1,500 baht a month (แค่เดือนละ 1,500 บาท)",
+        "very expensive แปลว่าแพงมาก ขัดกับคำว่า only (แค่) ที่บอกว่าราคาไม่สูง",
+        "paid every week แปลว่าจ่ายทุกสัปดาห์ แต่ประกาศเขียนว่า a month คือจ่ายรายเดือน",
+        "at no cost แปลว่าไม่เสียเงิน คำนี้ตรงกับค่าน้ำ ส่วนค่าเช่ายังต้องจ่ายเดือนละ 1,500 บาท"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p25",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A clerk says, \"First complete this form. Next, select a chair. Then remain there until I call your name.\"\n\nWhat should you do?",
+      "choices": [
+        "Choose a chair, finish the form, stay in it",
+        "Finish the form, choose a chair, leave it",
+        "Finish the form, choose a chair, stay in it",
+        "Start the form, reject a chair, stay in it"
+      ],
+      "answer": 2,
+      "steps": [
+        "First complete this form = ทำแบบฟอร์มให้เสร็จก่อน",
+        "Next, select a chair = ต่อไปเลือกเก้าอี้",
+        "Then remain there = แล้วอยู่ตรงนั้นต่อ"
+      ],
+      "trap": "แปลคำถูก แต่ไม่ดู First, Next, Then ว่าอะไรมาก่อน",
+      "why": [
+        "คำแปลถูกทั้งสามคำ แต่สลับสองขั้นแรก เจ้าหน้าที่บอกให้กรอกแบบฟอร์มก่อน (First)",
+        "สองขั้นแรกถูก แต่ remain แปลว่าอยู่ต่อ ส่วน leave แปลว่าออกไป ตรงข้ามกัน",
+        "complete = finish, select = choose, remain = stay ครบทั้งสามขั้นและเรียงถูก",
+        "complete คือทำให้เสร็จ ไม่ใช่แค่เริ่ม และ select คือเลือก ไม่ใช่ reject (ไม่รับ)"
+      ],
+      "form": "order",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p26",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "(1) remain / leave\n(2) rapid / fast\n(3) vacant / full\n(4) ban / permit\n\nHow many of these pairs are opposites?",
+      "choices": [
+        "Three",
+        "One",
+        "Two",
+        "Four"
+      ],
+      "answer": 0,
+      "steps": [
+        "(1) remain อยู่ต่อ กับ leave ออกไป ตรงข้ามกัน",
+        "(2) rapid กับ fast แปลว่าเร็วทั้งคู่ ไม่ตรงข้าม",
+        "(3) vacant ว่าง กับ full เต็ม และ (4) ban ห้าม กับ permit อนุญาต ตรงข้ามกัน รวม 3 คู่"
+      ],
+      "trap": "เห็นคำยากอยู่คู่คำง่ายแล้วคิดว่าเป็นคู่ที่เหมือนกันทุกคู่",
+      "why": [
+        "(1) อยู่ต่อกับออกไป (3) ว่างกับเต็ม (4) ห้ามกับอนุญาต ตรงข้ามกันทั้งสามคู่ ส่วน (2) เร็วเหมือนกัน",
+        "นับน้อยไป ลองแปลทุกคู่ อยู่ต่อกับออกไป ว่างกับเต็ม ห้ามกับอนุญาต ตรงข้ามกันทั้งหมด",
+        "ขาดไปหนึ่งคู่ คู่ที่มักลืมคือ ban (ห้าม) กับ permit (อนุญาต)",
+        "รวม rapid กับ fast เข้าไปด้วย แต่สองคำนี้แปลว่าเร็วเหมือนกัน"
+      ],
+      "form": "count",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p27",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A: \"They began the new road in May.\"\nB: \"They completed the new road in May.\"\n\nWhich sentence tells us that the road is finished?",
+      "choices": [
+        "Only A, because \"began\" means \"finished\"",
+        "Both, because both of them are about May",
+        "Neither, because both words mean \"started\"",
+        "Only B, because \"completed\" means \"finished\""
+      ],
+      "answer": 3,
+      "steps": [
+        "began = started แปลว่าเริ่มแล้ว",
+        "completed = finished แปลว่าทำเสร็จแล้ว",
+        "มีแค่ B ที่บอกว่าถนนเสร็จ"
+      ],
+      "trap": "จำได้แค่ว่า complete เกี่ยวกับงาน แต่ไม่แน่ใจว่าอยู่ตอนเริ่มหรือตอนจบ",
+      "why": [
+        "began เป็นรูปอดีตของ begin แปลว่าเริ่ม ประโยค A บอกแค่ตอนเริ่มทำ",
+        "เดือนเหมือนกัน แต่เรื่องต่างกัน A คือเริ่มทำในเดือนพฤษภาคม ส่วน B คือทำเสร็จ",
+        "began แปลว่าเริ่มจริง แต่ completed แปลว่าทำเสร็จ ไม่ได้แปลว่าเริ่ม",
+        "completed แปลว่าทำเสร็จแล้ว ประโยค B จึงเป็นประโยคเดียวที่บอกว่าถนนเสร็จ"
+      ],
+      "form": "compare",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p28",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "\"His garden is small, but it has three mango trees.\"\n\nWhy is \"tiny\" not the best word to take the place of \"small\"?",
+      "choices": [
+        "It is the opposite, because it means \"very big.\"",
+        "It is too strong, because it means \"very small.\"",
+        "It is about time, because it means \"very old.\"",
+        "It is about money, because it means \"very poor.\""
+      ],
+      "answer": 1,
+      "steps": [
+        "small = เล็ก",
+        "tiny = very small แปลว่าเล็กมาก",
+        "อยู่ฝั่งเดียวกันแต่แรงไม่เท่ากัน จึงยังไม่ใช่คำที่ใกล้ที่สุด"
+      ],
+      "trap": "คิดว่าอยู่ฝั่งเดียวกันก็พอแล้ว โดยไม่เทียบความแรงของคำ",
+      "why": [
+        "คำที่แปลว่าใหญ่มากคือ enormous ส่วน tiny แปลว่าเล็กมาก",
+        "tiny อยู่ฝั่งเล็กเหมือนกัน แต่แปลว่าเล็กมาก แรงกว่า small ที่แปลว่าเล็ก",
+        "คำที่แปลว่าเก่าแก่มากคือ ancient ส่วน tiny บอกขนาด",
+        "poor แปลว่าจน ส่วน tiny บอกขนาด ไม่ได้บอกเรื่องเงิน"
+      ],
+      "form": "reason",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p29",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The manager did not \"reject\" our plan, but he asked for two small changes.\n\nThe word \"reject\" is closest in meaning to ______.",
+      "choices": [
+        "say yes to",
+        "say no to",
+        "ask about",
+        "change"
+      ],
+      "answer": 1,
+      "steps": [
+        "reject = ไม่เลือก ไม่รับ เป็นคำตรงข้ามของ select",
+        "did not อยู่นอกเครื่องหมายคำพูด จึงไม่เกี่ยวกับคำที่ถาม",
+        "ไม่รับ = say no to"
+      ],
+      "trap": "เห็นว่าผู้จัดการรับแผน แล้วเลือก say yes to ทั้งที่ความหมายนั้นรวม did not ไว้แล้ว",
+      "why": [
+        "ทั้งประโยคออกมาในทางรับแผน เพราะมี did not อยู่ แต่โจทย์ถามคำว่า reject คำเดียว",
+        "reject แปลว่าไม่รับ ตรงกับ say no to (ปฏิเสธ) วางแล้วเรื่องยังเหมือนเดิม",
+        "ask มีอยู่ในครึ่งหลังของประโยค แต่ reject ไม่ได้แปลว่าถาม",
+        "change มาจากคำว่า two small changes ในประโยค ไม่ใช่ความหมายของ reject"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p30",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "My answer was not \"wrong,\" but it was too short.\n\nThe word \"wrong\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "not right",
+        "too long",
+        "incorrect",
+        "correct"
+      ],
+      "answer": 3,
+      "steps": [
+        "ชี้คำถามก่อน ข้อนี้เขียนว่า OPPOSITE",
+        "wrong = ผิด ไม่ต้องสนใจ not ที่อยู่ข้างนอก",
+        "ตรงข้ามกับผิดคือถูกต้อง = correct"
+      ],
+      "trap": "เอา not มารวมกับ wrong แล้วพลิกความหมายสองรอบ จนกลับมาเลือกคำที่แปลว่าผิด",
+      "why": [
+        "not right แปลว่าไม่ถูก เหมือนกับ wrong แต่คำถามเขียนว่า OPPOSITE",
+        "too long ตรงข้ามกับ too short ในประโยค แต่โจทย์ไม่ได้ถามคำนั้น",
+        "incorrect แปลว่าไม่ถูกต้อง เหมือนกับ wrong จึงไม่ใช่คำตรงข้าม",
+        "wrong แปลว่าผิด คำตรงข้ามคือ correct แปลว่าถูกต้อง ส่วน not อยู่นอกเครื่องหมายคำพูด"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p31",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Read the notice and what Ton told his mother.\n\nNotice: \"Select one gift. Reply by Friday. Children under five require a ticket.\"\n\nTon: \"We choose one gift. We answer by Friday. A child of four can go in without a ticket.\"\n\nWhich word did Ton understand wrongly?",
+      "choices": [
+        "require",
+        "select",
+        "reply",
+        "under"
+      ],
+      "answer": 0,
+      "steps": [
+        "เทียบทีละประโยค Select กับ choose ตรงกัน และ Reply กับ answer ตรงกัน",
+        "require = need แปลว่าต้องมี",
+        "ประกาศบอกว่าเด็กเล็กต้องมีตั๋ว แต่ต้นพูดว่าไม่ต้อง จึงผิดที่ require"
+      ],
+      "trap": "อ่านเรื่องเด็กเล็กแล้วเดาจากชีวิตจริงว่าเข้าฟรี โดยไม่แปลคำว่า require",
+      "why": [
+        "require แปลว่าต้องมี เด็กอายุต่ำกว่าห้าขวบจึงต้องมีตั๋ว แต่ต้นบอกว่าไม่ต้อง",
+        "select แปลว่าเลือก ต้นพูดว่า We choose one gift ตรงกันแล้ว",
+        "reply แปลว่าตอบ ต้นพูดว่า We answer by Friday ตรงกันแล้ว",
+        "under five คืออายุไม่ถึงห้าขวบ ต้นยกตัวอย่างเด็กสี่ขวบ แปลว่าเข้าใจคำนี้ถูก"
+      ],
+      "form": "error",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p32",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Four people talk about last week. Three of them bought something.\n\nWho did NOT buy anything?",
+      "choices": [
+        "\"I purchased two tickets for my parents.\"",
+        "\"I selected a lamp, paid for it and then took it home.\"",
+        "\"The shop refused my card, so I left without the fan.\"",
+        "\"Ann sold me her old bicycle for 900 baht.\""
+      ],
+      "answer": 2,
+      "steps": [
+        "คนซื้อคือคนที่จ่ายเงินแล้วได้ของ",
+        "purchased = ซื้อแล้ว, paid and took it home = จ่ายแล้วเอากลับบ้าน, Ann sold me = แอนขายให้ฉัน ทั้งสามคนได้ของ",
+        "left without the fan = ออกมาโดยไม่ได้พัดลม จึงไม่ได้ซื้อ"
+      ],
+      "trap": "เห็นคำว่า sold แล้วคิดว่าคนพูดเป็นคนขาย ทั้งที่แอนขายให้คนพูด",
+      "why": [
+        "purchased แปลว่าซื้อแล้ว เขาซื้อตั๋วสองใบ",
+        "เลือกโคมไฟ จ่ายเงิน แล้วเอากลับบ้าน รวมกันก็คือซื้อ",
+        "ร้านไม่รับบัตร เขาจึงออกมาโดยไม่มีพัดลม แปลว่าไม่ได้ซื้อ",
+        "แอนเป็นคนขาย ส่วนคนพูดจ่าย 900 บาทแล้วได้จักรยาน คนพูดจึงเป็นคนซื้อ"
+      ],
+      "form": "not",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p33",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Somchai runs a small shop. He tells his new worker, \"Please assist any customer who carries heavy bags.\"\n\nAn old man walks in with two heavy bags. What should the worker do?",
+      "choices": [
+        "Ask him to leave the shop",
+        "Sell him another bag",
+        "Count what is in the bags",
+        "Help him with the bags"
+      ],
+      "answer": 3,
+      "steps": [
+        "Please assist = กรุณาช่วย",
+        "any customer who carries heavy bags = ลูกค้าทุกคนที่ถือถุงหนัก",
+        "ชายชราถือถุงหนักสองใบ พนักงานจึงต้องช่วยถือ"
+      ],
+      "trap": "ไม่รู้จัก assist แล้วเดาจากคำว่า shop กับ bags",
+      "why": [
+        "assist แปลว่าช่วย ไม่ได้แปลว่าให้ออกไป",
+        "ร้านขายของก็จริง แต่คำสั่งไม่ได้บอกให้ขายถุงเพิ่ม",
+        "assist ไม่ได้แปลว่านับหรือตรวจ สมชายไม่ได้สั่งให้ดูของในถุง",
+        "assist = help แปลว่าช่วย ชายชราถือถุงหนัก จึงควรช่วยเขา"
+      ],
+      "form": "case",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p34",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The old man lives in a tiny wooden house, but he is really very ______. He owns four hotels.",
+      "choices": [
+        "poor",
+        "wealthy",
+        "tiny",
+        "vacant"
+      ],
+      "answer": 1,
+      "steps": [
+        "บ้านหลังเล็กมากชวนให้คิดว่าจน",
+        "but บอกว่าเรื่องจริงกลับด้าน และ owns four hotels แปลว่าเป็นเจ้าของโรงแรมสี่แห่ง",
+        "จึงรวย = rich = wealthy"
+      ],
+      "trap": "หยุดอ่านที่บ้านหลังเล็ก แล้วเลือก poor ก่อนถึงประโยคสุดท้าย",
+      "why": [
+        "poor แปลว่าจน เข้ากับบ้านหลังเล็กมาก แต่มี but (แต่) และเขามีโรงแรมสี่แห่ง",
+        "wealthy แปลว่ารวย มีโรงแรมสี่แห่งก็ต้องรวย แม้จะอยู่บ้านหลังเล็ก",
+        "tiny ใช้บอกขนาดบ้านไปแล้ว ไม่ได้อธิบายว่าทำไมเขามีโรงแรมสี่แห่ง",
+        "vacant แปลว่าว่าง ไม่มีคนใช้ ใช้กับห้องหรือบ้าน ไม่ใช้บอกว่าคนเป็นอย่างไร"
+      ],
+      "form": "gap",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p35",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Nok opened the letter, smiled and called her mother at once. \"I got the job!\" she said.\n\nHow did Nok feel?",
+      "choices": [
+        "sad",
+        "wealthy",
+        "pleased",
+        "rapid"
+      ],
+      "answer": 2,
+      "steps": [
+        "นกยิ้มและบอกแม่ว่าได้งานแล้ว แปลว่าดีใจ",
+        "ดีใจ = happy = pleased"
+      ],
+      "trap": "เห็น at once (ทันที) แล้วเลือกคำที่แปลว่าเร็ว ทั้งที่โจทย์ถามความรู้สึก",
+      "why": [
+        "sad แปลว่าเศร้า คนเศร้าไม่ยิ้มตอนได้งาน",
+        "wealthy แปลว่ารวย นกเพิ่งได้งาน ยังไม่มีอะไรบอกว่ารวย นกยิ้มเพราะดีใจ",
+        "pleased แปลว่าดีใจ พอใจ นกยิ้มและรีบโทรบอกแม่ว่าได้งาน",
+        "rapid แปลว่าเร็ว นกรีบโทรก็จริง แต่คำนี้ไม่ใช่ความรู้สึก"
+      ],
+      "form": "reverse",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p36",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The street had no name, so it took the driver an hour to \"locate\" our house.\n\nThe word \"locate\" is closest in meaning to ______.",
+      "choices": [
+        "find",
+        "build",
+        "leave",
+        "clean"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ The street had no name (ถนนไม่มีชื่อ)",
+        "ถนนไม่มีชื่อ จึงหาบ้านยาก",
+        "locate = find แปลว่าหาเจอ"
+      ],
+      "trap": "ไม่รู้จัก locate แล้วเลือกคำที่ใช้กับบ้านได้ โดยไม่ดูว่าถนนไม่มีชื่อ",
+      "why": [
+        "locate แปลว่าหาจนเจอว่าอยู่ที่ไหน ถนนไม่มีชื่อ คนขับจึงใช้เวลาหาหนึ่งชั่วโมง",
+        "build แปลว่าสร้าง คนขับรถมาที่บ้าน ไม่ได้มาสร้างบ้าน และสร้างไม่เสร็จในหนึ่งชั่วโมง",
+        "leave แปลว่าออกจาก ถนนไม่มีชื่อทำให้ไปถึงยาก ไม่ได้ทำให้ออกยาก",
+        "clean แปลว่าทำความสะอาด ไม่เกี่ยวกับถนนที่ไม่มีชื่อ"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p37",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "She \"attempted\" to lift the box three times, and then she asked for help.\n\nThe word \"attempted\" is closest in meaning to ______.",
+      "choices": [
+        "refused",
+        "forgot",
+        "tried",
+        "managed"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำใบ้คือ three times (สามครั้ง) และ asked for help (ขอความช่วยเหลือ)",
+        "ทำหลายครั้งแต่ยังไม่สำเร็จ แปลว่าพยายาม",
+        "attempted = tried"
+      ],
+      "trap": "เลือก managed เพราะวางแล้วประโยคอ่านลื่น ทั้งที่ความหมายคือยกได้แล้ว",
+      "why": [
+        "refused แปลว่าไม่ยอม ถ้าไม่ยอมยก ก็จะไม่ยกถึงสามครั้ง",
+        "forgot แปลว่าลืม คนที่ลืมจะไม่ทำซ้ำสามครั้ง",
+        "attempted แปลว่าพยายาม ยกสามครั้งแล้วต้องขอให้คนช่วย แปลว่าพยายามแต่ยกไม่ขึ้น",
+        "managed แปลว่าทำได้สำเร็จ ถ้ายกได้แล้วก็ไม่ต้องขอให้ใครช่วย"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p38",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "He tried to \"conceal\" the broken cup, but his mother saw it under the towel.\n\nThe word \"conceal\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "show",
+        "hide",
+        "wash",
+        "repair"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ under the towel (ใต้ผ้าขนหนู) แปลว่าเขาเอาถ้วยไปซ่อน",
+        "conceal = hide แปลว่าซ่อน",
+        "ตรงข้ามกับซ่อนคือให้เห็น = show"
+      ],
+      "trap": "เดาได้ว่า conceal แปลว่าซ่อน แล้วเลือก hide ทันทีโดยลืมคำว่า OPPOSITE",
+      "why": [
+        "conceal แปลว่าซ่อน ถ้วยอยู่ใต้ผ้าขนหนู คำตรงข้ามคือ show แปลว่าให้เห็น",
+        "hide แปลว่าซ่อน ความหมายเหมือน conceal แต่คำถามเขียนว่า OPPOSITE",
+        "wash แปลว่าล้าง ใช้กับถ้วยได้ แต่ไม่ใช่คำตรงข้ามของซ่อน",
+        "repair แปลว่าซ่อม เข้ากับถ้วยที่แตก แต่ซ่อมกับซ่อนไม่ได้ตรงข้ามกัน"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p39",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The rule for a flight says, \"Your bag must not exceed seven kilos.\"\n\nWhose bag is too heavy for this rule?",
+      "choices": [
+        "Ton's, which is six and a half kilos",
+        "Nid's, which is exactly seven kilos",
+        "Boy's, which is less than two kilos",
+        "Ploy's, which is seven and a half kilos"
+      ],
+      "answer": 3,
+      "steps": [
+        "must not exceed seven kilos = ต้องไม่ ... เจ็ดกิโล",
+        "กฎเรื่องน้ำหนักกระเป๋ามีไว้ไม่ให้หนักเกิน exceed จึงแปลว่าเกิน (go over)",
+        "เฉพาะ 7.5 กิโลที่เกิน 7 กิโล"
+      ],
+      "trap": "นับคนที่หนัก 7 กิโลพอดีว่าเกินด้วย ทั้งที่พอดียังไม่เกิน",
+      "why": [
+        "6.5 กิโลยังไม่เกิน 7 กิโล กระเป๋าของต้นจึงใช้ได้",
+        "exactly แปลว่าพอดี 7 กิโลพอดียังไม่เกิน 7 กิโล กระเป๋าของนิดจึงใช้ได้",
+        "less than แปลว่าน้อยกว่า ไม่ถึง 2 กิโลเบากว่ากฎมาก จึงใช้ได้",
+        "exceed แปลว่าเกิน 7.5 กิโลเกิน 7 กิโล กระเป๋าของปลอยจึงหนักเกินกฎ"
+      ],
+      "form": "case",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p40",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "It rained for the \"entire\" day, from early morning until midnight.\n\nThe word \"entire\" is closest in meaning to ______.",
+      "choices": [
+        "first",
+        "whole",
+        "cold",
+        "half"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ from early morning until midnight (ตั้งแต่เช้าตรู่ถึงเที่ยงคืน)",
+        "ฝนตกตลอดทั้งวัน",
+        "entire = whole แปลว่าทั้งหมด"
+      ],
+      "trap": "เลือกคำที่เข้ากับฝน เช่น หนาว โดยไม่ดูช่วงเวลาที่โจทย์บอก",
+      "why": [
+        "first แปลว่าแรก the first day คือวันแรก ประโยคเล่าว่าฝนตกนานแค่ไหนในหนึ่งวัน",
+        "entire แปลว่าทั้งหมด ฝนตกตั้งแต่เช้าถึงเที่ยงคืน ก็คือทั้งวัน (the whole day)",
+        "cold แปลว่าหนาว ฝนตกแล้วอาจหนาว แต่ entire บอกความนาน",
+        "half แปลว่าครึ่งหนึ่ง ตั้งแต่เช้าถึงเที่ยงคืนนานกว่าครึ่งวัน"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p41",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Please bring an \"additional\" copy of your ID card. We will keep one and send the other to the bank.\n\nThe word \"additional\" is closest in meaning to ______.",
+      "choices": [
+        "expired",
+        "extra",
+        "exact",
+        "empty"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ keep one and send the other (เก็บหนึ่งใบ ส่งอีกใบ) แปลว่าใช้สองใบ",
+        "จึงขอให้เอามาเพิ่ม",
+        "additional = extra แปลว่าเพิ่มจากเดิม"
+      ],
+      "trap": "เลือกคำที่ขึ้นต้นด้วย ex เหมือนกันโดยไม่แปล",
+      "why": [
+        "expired แปลว่าหมดอายุ สำนักงานจะไม่ขอสำเนาบัตรที่หมดอายุ",
+        "additional แปลว่าเพิ่มเติม ต้องใช้สองใบ จึงต้องเอามาเพิ่มอีกหนึ่ง ตรงกับ extra",
+        "exact แปลว่าตรงทุกอย่าง สำเนาย่อมเหมือนบัตรอยู่แล้ว แต่ประโยคต่อไปพูดถึงจำนวนสองใบ",
+        "empty แปลว่าว่างเปล่า สำเนาที่ไม่มีอะไรอยู่ใช้ไม่ได้"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p42",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Everyone sat down to listen to Mr Wit. Two minutes later he said \"Thank you\" and went back to his seat.\n\nWhich word fits his talk?",
+      "choices": [
+        "lengthy",
+        "rude",
+        "private",
+        "brief"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ Two minutes later (สองนาทีต่อมา) เขาก็กลับไปนั่งแล้ว",
+        "พูดแค่สองนาที แปลว่าสั้น",
+        "brief = short แปลว่าสั้น"
+      ],
+      "trap": "ไม่รู้จัก brief แล้วข้ามไป ทั้งที่แปลคำที่เหลือแล้วตัดออกได้หมด",
+      "why": [
+        "lengthy แปลว่ายาวมาก มาจาก length (ความยาว) สองนาทีไม่ถือว่ายาว",
+        "rude แปลว่าหยาบคาย เขาพูดขอบคุณก่อนลง จึงไม่ได้หยาบคาย",
+        "private แปลว่าส่วนตัว แต่ Everyone sat down to listen คือทุกคนนั่งฟัง",
+        "brief แปลว่าสั้น ใช้เวลาน้อย พูดแค่สองนาทีก็จบ"
+      ],
+      "form": "reverse",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p43",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Do not wait until tomorrow. The baby has a high fever, so call the doctor ______.",
+      "choices": [
+        "immediately",
+        "eventually",
+        "occasionally",
+        "previously"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ Do not wait until tomorrow (อย่ารอถึงพรุ่งนี้)",
+        "เดาเป็นไทยว่า เดี๋ยวนี้ ทันที",
+        "immediately = at once แปลว่าทันที"
+      ],
+      "trap": "คำทั้งสี่ยาวและลงท้ายด้วย -ly เหมือนกัน จึงเลือกจากหน้าตา ไม่ได้แปล",
+      "why": [
+        "immediately แปลว่าทันที ประโยคแรกบอกว่าอย่ารอถึงพรุ่งนี้",
+        "eventually แปลว่าในที่สุด หลังจากผ่านไปนาน ขัดกับที่บอกว่าอย่ารอ",
+        "occasionally แปลว่าเป็นบางครั้ง เด็กไข้สูงตอนนี้ ต้องโทรครั้งเดียวให้เร็ว",
+        "previously แปลว่าก่อนหน้านี้ ประโยคสั่งให้ทำต่อจากนี้ ไม่ได้เล่าเรื่องที่ผ่านมา"
+      ],
+      "form": "gap",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p44",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Which pair has two words with almost the same meaning?",
+      "choices": [
+        "purpose / accident",
+        "expert / beginner",
+        "consequence / result",
+        "profit / loss"
+      ],
+      "answer": 2,
+      "steps": [
+        "beginner มาจาก begin (เริ่ม) จึงเป็นคนเพิ่งเริ่ม ไม่เหมือน expert",
+        "loss มาจาก lose (เสียไป) จึงตรงข้ามกับ profit และ accident คือเรื่องไม่ตั้งใจ จึงไม่ใช่ purpose",
+        "ลองวางแทนกัน One result of the flood กับ One consequence of the flood เรื่องเหมือนเดิม"
+      ],
+      "trap": "เห็นว่าเป็นคู่ที่ใช้ในเรื่องเดียวกัน เช่น กำไรกับขาดทุน แล้วคิดว่าความหมายเหมือนกัน",
+      "why": [
+        "purpose แปลว่าจุดประสงค์ ส่วน accident แปลว่าอุบัติเหตุ เป็นเรื่องที่ไม่ได้ตั้งใจ",
+        "expert แปลว่าผู้เชี่ยวชาญ ส่วน beginner แปลว่าคนเพิ่งหัด เกือบจะตรงข้ามกัน",
+        "consequence แปลว่าผลที่ตามมา ส่วน result แปลว่าผล ความหมายใกล้กัน",
+        "profit แปลว่ากำไร ส่วน loss แปลว่าขาดทุน เป็นคู่ตรงข้าม"
+      ],
+      "form": "match",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p45",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A box in the post room has a red label: \"FRAGILE.\" There are four glass lamps inside.\n\nWhat should the worker do with the box?",
+      "choices": [
+        "Open it at once and turn on the lamps",
+        "Throw it onto the truck with the others",
+        "Send it back because it is already broken",
+        "Carry it slowly and put it down gently"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ four glass lamps (โคมไฟแก้วสี่อัน)",
+        "ของแก้วแตกง่าย ป้ายจึงเตือนให้ระวัง",
+        "fragile = easy to break แปลว่าแตกง่าย"
+      ],
+      "trap": "คิดว่า fragile แปลว่าแตกแล้ว ทั้งที่แปลว่าแตกง่าย",
+      "why": [
+        "แปลว่าเปิดกล่องทันทีแล้วเปิดไฟ ป้าย fragile บอกวิธีจับของ ไม่ได้สั่งให้เปิด",
+        "แปลว่าโยนขึ้นรถบรรทุก ของข้างในเป็นแก้ว ถ้าโยนก็แตก",
+        "แปลว่าส่งคืนเพราะแตกแล้ว fragile คือแตกได้ง่าย ยังไม่ได้แตก",
+        "fragile แปลว่าแตกง่าย ข้างในเป็นโคมไฟแก้ว จึงต้องยกช้า ๆ และวางเบา ๆ"
+      ],
+      "form": "case",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p46",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "The seller promised that the ring was \"genuine\" gold, not a cheap copy.\n\nThe word \"genuine\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "real",
+        "fake",
+        "heavy",
+        "old"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ not a cheap copy (ไม่ใช่ของเลียนแบบราคาถูก)",
+        "genuine จึงแปลว่าแท้",
+        "ตรงข้ามกับแท้คือปลอม = fake"
+      ],
+      "trap": "เดาความหมายได้แล้วว่าแท้ แต่ตอบ real เพราะลืมดูว่าถามหาคำตรงข้าม",
+      "why": [
+        "real แปลว่าจริง แท้ ความหมายเหมือน genuine แต่คำถามเขียนว่า OPPOSITE",
+        "genuine แปลว่าแท้ not a cheap copy บอกว่าไม่ใช่ของเลียนแบบ คำตรงข้ามคือ fake แปลว่าปลอม",
+        "heavy แปลว่าหนัก ทองหนักจริง แต่คำนี้ไม่ใช่คำตรงข้ามของแท้",
+        "old แปลว่าเก่า แหวนเก่าเป็นทองแท้ก็ได้ ทองปลอมก็ได้"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p47",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A sign at the gate says, \"Residents only. Visitors must park outside.\"\n\nWho can park inside the gate?\n\n(1) Mr Dam, who has lived in the village for ten years\n(2) Ms Jan, who has come to see her aunt for an hour\n(3) Mrs Lek, who moved into House 12 last week\n(4) Mr Pong, who is bringing a parcel to House 8",
+      "choices": [
+        "(1) only",
+        "(2) and (4)",
+        "(1) and (3)",
+        "(1), (2) and (3)"
+      ],
+      "answer": 2,
+      "steps": [
+        "ป้ายแยกคนเป็นสองกลุ่ม คือ residents กับ visitors (ผู้มาเยือน)",
+        "คนที่ไม่ใช่ผู้มาเยือนคือคนที่อาศัยอยู่ที่นั่น",
+        "(1) อยู่มาสิบปี (3) ย้ายเข้ามาอยู่แล้ว จึงเป็น residents"
+      ],
+      "trap": "คิดว่าคนที่เพิ่งย้ายเข้ายังไม่นับเป็นคนในหมู่บ้าน",
+      "why": [
+        "ดำเป็น resident จริง แต่เล็กย้ายเข้ามาอยู่แล้ว แม้จะเพิ่งมาก็เป็นคนที่อาศัยอยู่ที่นั่น",
+        "จันมาเยี่ยมป้า ส่วนป้องมาส่งของ ทั้งคู่เป็น visitors แปลว่าผู้มาเยือน",
+        "resident แปลว่าคนที่อาศัยอยู่ที่นั่น ดำอยู่มาสิบปี ส่วนเล็กเพิ่งย้ายเข้า ทั้งคู่อยู่ในหมู่บ้าน",
+        "ดำกับเล็กถูกแล้ว แต่จันแค่มาหาป้าหนึ่งชั่วโมง ไม่ได้อาศัยอยู่"
+      ],
+      "form": "statements",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p48",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A: \"Tam has a slight headache, but he can still work.\"\nB: \"Wan has a severe headache, so she has gone home to bed.\"\n\nWhat is the difference?",
+      "choices": [
+        "Wan's pain is worse than Tam's.",
+        "Tam's pain is worse than Wan's.",
+        "Only Tam has pain in his head.",
+        "Wan's pain started before Tam's."
+      ],
+      "answer": 0,
+      "steps": [
+        "A มีคำใบ้ว่า he can still work (ยังทำงานได้) slight จึงแปลว่าเล็กน้อย",
+        "B มีคำใบ้ว่า she has gone home to bed (กลับบ้านไปนอน) severe จึงแปลว่ารุนแรง",
+        "หวานจึงปวดมากกว่าแทม"
+      ],
+      "trap": "เห็นคำว่า headache เหมือนกันแล้วคิดว่าปวดเท่ากัน",
+      "why": [
+        "severe แปลว่ารุนแรง หวานต้องกลับไปนอน ส่วน slight แปลว่าเล็กน้อย แทมยังทำงานได้",
+        "สลับกัน แทมยังทำงานได้ (can still work) แปลว่าปวดแค่เล็กน้อย",
+        "headache แปลว่าปวดหัว ทั้งสองประโยคมีคำนี้ แปลว่าปวดหัวทั้งคู่",
+        "slight กับ severe บอกว่าปวดมากหรือน้อย ไม่ได้บอกว่าใครปวดก่อน"
+      ],
+      "form": "compare",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p49",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "Our working hours are \"flexible.\" You can start at seven, at eight or at nine.\n\nThe word \"flexible\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "changeable",
+        "short",
+        "fixed",
+        "late"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำใบ้คือ You can start at seven, at eight or at nine. (เริ่มเจ็ดโมง แปดโมง หรือเก้าโมงก็ได้)",
+        "flexible จึงแปลว่าปรับได้ ยืดหยุ่น",
+        "ตรงข้ามกับปรับได้คือตายตัว = fixed"
+      ],
+      "trap": "รู้จัก fixed แค่ความหมายว่าซ่อมแล้ว จึงตัดคำนี้ทิ้งเร็วเกินไป",
+      "why": [
+        "changeable แปลว่าเปลี่ยนได้ ความหมายใกล้กับ flexible ไม่ใช่คำตรงข้าม",
+        "short แปลว่าสั้น ชั่วโมงทำงานสั้นหรือยาวก็ปรับเวลาเริ่มได้",
+        "flexible แปลว่าปรับได้ เลือกเวลาเริ่มงานได้สามแบบ คำตรงข้ามคือ fixed แปลว่าตายตัว เปลี่ยนไม่ได้",
+        "late แปลว่าสาย ตรงข้ามกับ early (เช้า) ไม่ใช่คำตรงข้ามของปรับได้"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p50",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "I would like to \"book\" a room for two nights, please.\n\nThe word \"book\" is closest in meaning to ______.",
+      "choices": [
+        "reserve",
+        "read",
+        "paint",
+        "sell"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ a room for two nights (ห้องหนึ่งห้อง สองคืน)",
+        "คนที่จะมาพักต้องจองห้องก่อน",
+        "book = reserve แปลว่าจอง"
+      ],
+      "trap": "รู้จัก book แค่ว่าหนังสือ แล้วเลือก read",
+      "why": [
+        "book ในที่นี้แปลว่าจอง ตรงกับ reserve เพราะพูดถึงห้องพักสองคืน",
+        "read แปลว่าอ่าน ตรงกับ book ที่แปลว่าหนังสือ แต่ประโยคนี้พูดถึงห้องพัก",
+        "paint แปลว่าทาสี ใช้กับห้องได้ แต่ for two nights (สองคืน) บอกว่าจะมาพัก",
+        "sell แปลว่าขาย คนพูดอยากได้ห้องพัก ไม่ได้อยากขายห้อง"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p51",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The shop must \"cut\" its costs, so it will use fewer lights at night.\n\nThe word \"cut\" is closest in meaning to ______.",
+      "choices": [
+        "divide",
+        "increase",
+        "count",
+        "reduce"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ so it will use fewer lights (เลยจะใช้ไฟน้อยดวงลง)",
+        "ใช้ไฟน้อยลงเพื่อให้จ่ายน้อยลง",
+        "cut costs = reduce costs แปลว่าลดค่าใช้จ่าย"
+      ],
+      "trap": "แปล cut ว่าตัดเป็นชิ้น แล้วเลือก divide โดยไม่ดูว่าสิ่งที่ตัดคือค่าใช้จ่าย",
+      "why": [
+        "divide แปลว่าแบ่งออกเป็นส่วน ๆ ใช้ได้ตอนตัดเค้ก แต่ร้านไม่ได้แบ่งค่าใช้จ่ายให้ใคร",
+        "increase แปลว่าเพิ่มขึ้น ถ้าจะเพิ่มค่าใช้จ่าย ก็ไม่ต้องใช้ไฟน้อยลง",
+        "count แปลว่านับ การนับไม่ทำให้ต้องปิดไฟ",
+        "cut ใช้กับ costs (ค่าใช้จ่าย) แปลว่าลด ร้านจะเปิดไฟน้อยลงเพื่อให้จ่ายน้อยลง"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p52",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "In one of these sentences, \"change\" means \"coins or money that you get back.\"\n\nWhich sentence is it?",
+      "choices": [
+        "We must change trains at the next station.",
+        "The seller gave me my change and a bag.",
+        "I want to change my shirt before dinner.",
+        "There was a big change in the weather."
+      ],
+      "answer": 1,
+      "steps": [
+        "หาประโยคที่พูดถึงการซื้อของ เพราะเงินทอนได้จากคนขาย",
+        "The seller gave me (คนขายให้ฉัน) เป็นคำใบ้ว่าได้รับของ",
+        "อีกสามประโยค change แปลว่าเปลี่ยนหรือการเปลี่ยนแปลง"
+      ],
+      "trap": "รู้จัก change แค่ว่าเปลี่ยน จึงมองไม่ออกว่าเป็นเงินทอนได้",
+      "why": [
+        "change แปลว่าเปลี่ยน ต้องเปลี่ยนขบวนรถไฟที่สถานีหน้า",
+        "คนขายให้ของสองอย่างกับฉัน คือเงินทอนกับถุง change จึงแปลว่าเงินทอน",
+        "change แปลว่าเปลี่ยน อยากเปลี่ยนเสื้อก่อนมื้อเย็น",
+        "change แปลว่าการเปลี่ยนแปลง อากาศเปลี่ยนไปมาก ไม่ใช่เงิน"
+      ],
+      "form": "reverse",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p53",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The note said, \"The hotel provides towels, but not toothbrushes.\"\n\nFour friends packed their bags. Who did NOT understand the note?",
+      "choices": [
+        "Nok, who left her towel at home",
+        "May, who left her toothbrush at home",
+        "Pim, who took a toothbrush with her",
+        "Fon, who bought a toothbrush on the way"
+      ],
+      "answer": 1,
+      "steps": [
+        "provides towels = มีผ้าขนหนูให้",
+        "but not toothbrushes = แต่ไม่มีแปรงสีฟันให้",
+        "คนที่ไม่เอาแปรงสีฟันไปจึงอ่านผิด"
+      ],
+      "trap": "อ่านแค่ว่าโรงแรมมีของให้ แล้วไม่อ่านต่อหลัง but not",
+      "why": [
+        "โรงแรมมีผ้าขนหนูให้ นกไม่เอามาก็ใช้ของโรงแรมได้ นกเข้าใจถูกแล้ว",
+        "provides แปลว่าจัดเตรียมให้ not toothbrushes คือไม่มีแปรงสีฟันให้ เมย์จึงต้องเอามาเอง",
+        "โรงแรมไม่มีแปรงสีฟันให้ พิมเอาไปเองจึงถูกแล้ว",
+        "ฝนซื้อแปรงสีฟันระหว่างทาง แปลว่ารู้ว่าโรงแรมไม่มีให้"
+      ],
+      "form": "error",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p54",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Our old fridge \"consumes\" a lot of electricity, so the bill is high every month.\n\nThe word \"consumes\" is closest in meaning to ______.",
+      "choices": [
+        "saves",
+        "makes",
+        "stores",
+        "uses"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ so the bill is high (ค่าไฟเลยสูง)",
+        "ค่าไฟสูงเพราะใช้ไฟมาก",
+        "consumes = uses แปลว่าใช้ไป"
+      ],
+      "trap": "เลือกคำที่ใช้กับไฟฟ้าได้ เช่น saves โดยไม่ดูว่าค่าไฟสูง",
+      "why": [
+        "saves แปลว่าประหยัด ถ้าประหยัดไฟ ค่าไฟก็ไม่สูง",
+        "makes แปลว่าผลิต ตู้เย็นผลิตไฟฟ้าไม่ได้",
+        "stores แปลว่าเก็บ ตู้เย็นเก็บอาหารก็จริง แต่ไม่ได้เก็บไฟฟ้าไว้ ค่าไฟสูงเพราะใช้ไฟมาก",
+        "consumes แปลว่าใช้ไป กินไฟ ค่าไฟสูงทุกเดือนเพราะตู้เย็นใช้ไฟมาก"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p55",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Som has three jobs to do at the office.\n\n(1) Clean the shelves. It can wait until next month.\n(2) Answer an urgent letter. The sender needs it within an hour.\n(3) Print some papers for tomorrow's meeting.\n\nIn which order should she do them?",
+      "choices": [
+        "(2), (3), (1)",
+        "(1), (2), (3)",
+        "(3), (2), (1)",
+        "(2), (1), (3)"
+      ],
+      "answer": 0,
+      "steps": [
+        "urgent แปลว่าด่วน คำใบ้คือ within an hour (ภายในหนึ่งชั่วโมง)",
+        "เอกสารใช้พรุ่งนี้ (tomorrow) จึงเป็นงานที่สอง",
+        "can wait until next month = รอได้ถึงเดือนหน้า จึงไว้ท้ายสุด"
+      ],
+      "trap": "ทำตามลำดับเลขที่โจทย์เรียงมา โดยไม่ดูว่างานไหนต้องเสร็จก่อน",
+      "why": [
+        "จดหมายด่วนต้องเสร็จในหนึ่งชั่วโมง เอกสารใช้พรุ่งนี้ ส่วนชั้นวางของรอได้ถึงเดือนหน้า",
+        "เริ่มจากชั้นวางของที่รอได้ถึงเดือนหน้า แล้วจดหมาย urgent (ด่วน) อาจไม่ทันหนึ่งชั่วโมง",
+        "เอกสารใช้พรุ่งนี้ ยังมีเวลา แต่จดหมายต้องตอบภายในหนึ่งชั่วโมง จึงต้องมาก่อน",
+        "จดหมายมาก่อนถูกแล้ว แต่เอกสารต้องใช้พรุ่งนี้ จึงรีบกว่าชั้นวางของ"
+      ],
+      "form": "order",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p56",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A: \"There are frequent buses to the market.\"\nB: \"There are direct buses to the market.\"\n\nDao does not want to wait long at the bus stop. Which sentence is good news for her?",
+      "choices": [
+        "B, because buses come often",
+        "A, because the buses are cheap",
+        "A, because buses come often",
+        "B, because the buses are never full"
+      ],
+      "answer": 2,
+      "steps": [
+        "ดาวไม่อยากรอนาน จึงต้องการรถที่มาบ่อย",
+        "frequent = happening often แปลว่าเกิดบ่อย ส่วน direct = ตรง ไม่ต้องเปลี่ยนรถ",
+        "ประโยค A จึงเป็นข่าวดี"
+      ],
+      "trap": "คิดว่ารถสายตรงคือรถที่ไม่ต้องรอ ทั้งที่เป็นคนละเรื่องกัน",
+      "why": [
+        "direct แปลว่าตรง ไม่ต้องต่อรถ ไม่ได้บอกว่ารถมาบ่อย วันหนึ่งอาจมีคันเดียวก็ได้",
+        "ประโยค A เป็นข่าวดีจริง แต่ frequent ไม่ได้แปลว่าถูก แปลว่าบ่อย",
+        "frequent แปลว่าบ่อย รถมาบ่อย ดาวจึงไม่ต้องรอนาน",
+        "direct แปลว่าไปถึงโดยไม่ต้องเปลี่ยนรถ ไม่ได้บอกว่ารถไม่เต็ม"
+      ],
+      "form": "compare",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p57",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Ann could not speak English before. Then her company gave her the ______ to study for free, and she said yes.",
+      "choices": [
+        "punishment",
+        "salary",
+        "excuse",
+        "opportunity"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ to study for free (ได้เรียนฟรี) และ she said yes (เธอตอบตกลง)",
+        "เดาเป็นไทยว่า โอกาส",
+        "opportunity = chance แปลว่าโอกาส"
+      ],
+      "trap": "เห็น company แล้วรีบเลือก salary เพราะเข้ากับเรื่องบริษัท",
+      "why": [
+        "punishment แปลว่าการลงโทษ การเรียนฟรีเป็นเรื่องดี ไม่ใช่การลงโทษ",
+        "salary แปลว่าเงินเดือน คือเงินที่ได้จากงาน ต่อด้วย to study for free ไม่ได้ความ",
+        "excuse แปลว่าข้ออ้าง บริษัทไม่ได้ให้ข้ออ้างกับแอน",
+        "opportunity แปลว่าโอกาส บริษัทให้โอกาสเรียนฟรี แอนจึงตอบตกลง"
+      ],
+      "form": "gap",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p58",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Question: The school will \"inform\" parents by letter if a class is cancelled. The word \"inform\" is closest in meaning to ______.\n\nBee answered \"ask.\" Why is \"tell\" better?",
+      "choices": [
+        "The school wants the parents to answer it.",
+        "The school already has the news and gives it.",
+        "The word \"tell\" is the opposite of \"inform.\"",
+        "The word \"ask\" can never be used in a letter."
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ if a class is cancelled (ถ้างดเรียน) โรงเรียนเป็นฝ่ายที่รู้ข่าว",
+        "คนที่รู้ข่าวคือคนบอก ไม่ใช่คนถาม",
+        "inform = tell แปลว่าแจ้ง บอกให้รู้"
+      ],
+      "trap": "วาง ask แล้วประโยคอ่านรู้เรื่อง จึงไม่ได้ถามว่าใครเป็นฝ่ายรู้ข่าว",
+      "why": [
+        "ถ้าอยากให้ผู้ปกครองตอบ จะเป็น ask (ถาม) แต่จดหมายแค่แจ้งข่าวว่างดเรียน",
+        "inform แปลว่าแจ้งให้รู้ โรงเรียนรู้เรื่องงดเรียนแล้วจึงบอกผู้ปกครอง ตรงกับ tell (บอก)",
+        "tell กับ inform แปลว่าบอกให้รู้เหมือนกัน ไม่ได้ตรงข้ามกัน",
+        "เขียนจดหมายไปถามก็ได้ เหตุผลจริงอยู่ที่ความหมายของคำว่า inform"
+      ],
+      "form": "reason",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p59",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "The new café \"hired\" three students.\n\nWhich sentence does NOT fit this news?",
+      "choices": [
+        "Three students have started to work at the café.",
+        "The café has given jobs to three students.",
+        "Three students have just lost their jobs at the café.",
+        "The café will pay three students for their work."
+      ],
+      "answer": 2,
+      "steps": [
+        "hired = gave a job to แปลว่าจ้าง",
+        "คนที่ถูกจ้างจะได้งาน เริ่มงาน และได้ค่าแรง",
+        "lost their jobs = เสียงาน เป็นเรื่องตรงข้าม"
+      ],
+      "trap": "อ่าน lost กับ have just ผ่าน ๆ แล้วคิดว่าเป็นข่าวใหม่เหมือนกัน",
+      "why": [
+        "เริ่มทำงานที่ร้าน ตรงกับการถูกจ้าง",
+        "ให้งานทำ ก็คือจ้าง เรื่องเดียวกัน",
+        "hired แปลว่าจ้าง สามคนนี้จึงเพิ่งได้งาน ไม่ใช่เพิ่งเสียงาน",
+        "ร้านจ้างนักเรียน ร้านก็ต้องจ่ายค่าแรง เข้ากับข่าวนี้"
+      ],
+      "form": "not",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p60",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The ticket office will \"commence\" sales at nine. Nobody can buy a ticket before that.\n\nThe word \"commence\" is closest in meaning to ______.",
+      "choices": [
+        "start",
+        "finish",
+        "increase",
+        "cancel"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ Nobody can buy a ticket before that (ก่อนหน้านั้นไม่มีใครซื้อตั๋วได้)",
+        "ก่อนเก้าโมงยังไม่ขาย แปลว่าเริ่มขายตอนเก้าโมง",
+        "commence = begin, start แปลว่าเริ่ม"
+      ],
+      "trap": "จำ commence สลับกับ complete เพราะขึ้นต้นด้วย com เหมือนกัน แล้วเลือก finish",
+      "why": [
+        "commence เป็นคำทางการ แปลว่าเริ่ม ก่อนเก้าโมงซื้อไม่ได้ แปลว่าเริ่มขายตอนเก้าโมง",
+        "finish แปลว่าจบ เป็นคำตรงข้าม ถ้าเก้าโมงเลิกขาย คนก็ต้องซื้อก่อนเก้าโมง",
+        "increase แปลว่าเพิ่มขึ้น ถ้าแค่เพิ่มยอดขาย แปลว่ามีการขายก่อนหน้านั้นแล้ว",
+        "cancel แปลว่ายกเลิก ถ้ายกเลิกก็ไม่มีใครซื้อได้เลย ไม่ใช่แค่ก่อนเก้าโมง"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p61",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A: \"The number of passengers declined.\"\nB: \"Nida declined the cup of tea.\"\n\nWhat does \"declined\" mean in each sentence?",
+      "choices": [
+        "A: said no to; B: became smaller",
+        "A: became smaller; B: said no to",
+        "A: became smaller; B: became smaller",
+        "A: said no to; B: said no to"
+      ],
+      "answer": 1,
+      "steps": [
+        "decline พูดถึงจำนวนหรือราคา แปลว่าลดลง",
+        "decline พูดถึงคนกับของที่มีคนเสนอให้ แปลว่าปฏิเสธ",
+        "A คือ the number (จำนวน) ส่วน B คือ Nida กับ the cup of tea (ชาหนึ่งถ้วย)"
+      ],
+      "trap": "จำ decline ได้ความหมายเดียว แล้วใช้กับทั้งสองประโยค",
+      "why": [
+        "สลับกัน จำนวนพูดปฏิเสธใครไม่ได้ และนิดาไม่ได้ทำให้ชาเล็กลง",
+        "จำนวนลดลงได้ A จึงแปลว่าลดลง ส่วนนิดาไม่รับชาที่มีคนเสนอให้ B จึงแปลว่าปฏิเสธ",
+        "ความหมายนี้ใช้กับจำนวนใน A ได้ แต่ B เป็นคนกับชาที่มีคนเสนอให้ จึงแปลว่าไม่รับ",
+        "ความหมายนี้ใช้กับนิดาได้ แต่ A พูดถึง the number (จำนวน) จำนวนปฏิเสธไม่ได้"
+      ],
+      "form": "compare",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p62",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Falling rocks ______ the work on the mountain road, so it took two weeks longer than planned.",
+      "choices": [
+        "assisted",
+        "commenced",
+        "hindered",
+        "obtained"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำใบ้คือ so it took two weeks longer (เลยใช้เวลานานขึ้นสองสัปดาห์)",
+        "งานช้าลงเพราะมีอะไรมาขวาง",
+        "hinder = make difficult แปลว่าขัดขวาง ทำให้ลำบาก"
+      ],
+      "trap": "ไม่แน่ใจว่า hinder กับ assist คำไหนแปลว่าช่วย ทั้งที่งานช้าลงบอกไว้แล้วว่าไม่ใช่การช่วย",
+      "why": [
+        "assisted แปลว่าช่วย ถ้าหินช่วยงาน งานก็ต้องเร็วขึ้น ไม่ใช่ช้าลง",
+        "commenced แปลว่าเริ่ม หินเริ่มทำถนนไม่ได้ และไม่ได้บอกว่าทำไมงานช้า",
+        "hinder แปลว่าขัดขวาง ทำให้ลำบาก หินตกลงมา งานจึงช้าไปสองสัปดาห์",
+        "obtained แปลว่าได้มา หินไม่ได้เอางานไปเป็นของตัวเอง"
+      ],
+      "form": "gap",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p63",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A guide says, \"One bottle of water is adequate for this walk.\" Nida has one bottle in her bag.\n\nWhat should she do?",
+      "choices": [
+        "Buy more, because one is too few",
+        "Leave it, because water is banned",
+        "Share it, because one is too many",
+        "Start walking, because she has enough"
+      ],
+      "answer": 3,
+      "steps": [
+        "adequate = enough แปลว่าเพียงพอ",
+        "One bottle is adequate = หนึ่งขวดก็พอ",
+        "นิดามีหนึ่งขวด จึงพอแล้ว"
+      ],
+      "trap": "ไม่รู้จัก adequate แล้วเดาว่าไกด์กำลังเตือนให้เตรียมน้ำเพิ่ม",
+      "why": [
+        "ถ้าหนึ่งขวดไม่พอ ไกด์ต้องพูดว่า not adequate แต่ประโยคนี้ไม่มี not",
+        "banned แปลว่าถูกห้าม ไกด์ไม่ได้ห้ามเอาน้ำไป แต่บอกว่าต้องใช้แค่ไหน",
+        "adequate แปลว่าพอดีใช้ ไม่ได้แปลว่ามากเกินไป ถ้าแบ่งไปก็จะไม่พอ",
+        "adequate แปลว่าเพียงพอ ไกด์บอกว่าหนึ่งขวดพอ นิดามีหนึ่งขวดแล้ว จึงไปได้เลย"
+      ],
+      "form": "case",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p64",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Question: Clean water is \"vital\" for these fish. Without it, they die in a day. The word \"vital\" is closest in meaning to ______.\n\nPat answered \"useful.\" Why is \"essential\" better?",
+      "choices": [
+        "\"Useful\" is too weak, because the fish cannot live without it.",
+        "\"Useful\" is too strong, because the fish need only a little of it.",
+        "\"Useful\" is the opposite, because it means \"not important.\"",
+        "\"Useful\" is about people, because only people can use things."
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ Without it, they die in a day (ถ้าไม่มี ปลาตายในหนึ่งวัน)",
+        "vital = essential แปลว่าจำเป็นมาก ขาดไม่ได้",
+        "useful = มีประโยชน์ ไปทางเดียวกันแต่เบากว่า จึงยังไม่ใกล้ที่สุด"
+      ],
+      "trap": "เห็นว่า useful อยู่ฝั่งดีเหมือนกันแล้วหยุด ไม่ได้ถามว่าหนักเท่ากันไหม",
+      "why": [
+        "useful แปลว่ามีประโยชน์ ไม่มีก็ยังพออยู่ได้ แต่ปลาขาดน้ำสะอาดแล้วตาย จึงต้องใช้ essential (ขาดไม่ได้)",
+        "กลับกัน useful เบากว่า vital และเรื่องบอกว่าปลาตายในหนึ่งวัน จึงไม่ใช่ความต้องการเล็กน้อย",
+        "useful แปลว่ามีประโยชน์ อยู่ฝั่งเดียวกับ vital แค่เบากว่า ไม่ใช่คำตรงข้าม",
+        "useful ใช้กับสิ่งของได้ เช่น a useful map เหตุผลจริงคือน้ำหนักของคำไม่เท่ากัน"
+      ],
+      "form": "reason",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p65",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "Nit sent a message to her team. Her boss said, \"Your message is ambiguous.\"\n\nWhich message did Nit send?",
+      "choices": [
+        "\"Our meeting today is at ten in Room 4.\"",
+        "\"Ann called Fon this morning. She has the key.\"",
+        "\"Ann has the key. Please call her today.\"",
+        "\"The office will close at noon on Friday.\""
+      ],
+      "answer": 1,
+      "steps": [
+        "ambiguous = unclear เข้าใจได้หลายแบบ",
+        "ถามทีละข้อความว่าอ่านได้กี่แบบ",
+        "มีสองคนคือแอนกับฝน แต่เขียนว่า She (เธอ) จึงไม่รู้ว่ากุญแจอยู่กับใคร"
+      ],
+      "trap": "คิดว่า ambiguous แปลว่าผิด แล้วหาข้อความที่เขียนผิด ทั้งที่ข้อความกำกวมอาจเขียนถูกทุกคำ",
+      "why": [
+        "บอกวัน เวลา และห้องครบ อ่านได้แบบเดียว จึงชัดเจน",
+        "She อาจเป็นแอนหรือฝนก็ได้ อ่านได้สองแบบ จึงเป็นข้อความที่ ambiguous (กำกวม)",
+        "her คือแอน เพราะมีชื่อเดียว อ่านได้แบบเดียว",
+        "บอกวันและเวลาที่ปิดชัดเจน ไม่มีคำไหนที่เข้าใจได้สองแบบ"
+      ],
+      "form": "reverse",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p66",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A notice at work says, \"The fire safety class is compulsory. The cooking class is optional.\"\n\nBank is busy and wants to take as few classes as he can. What should he do?",
+      "choices": [
+        "Go to the cooking class only",
+        "Go to both of the classes",
+        "Go to the fire safety class only",
+        "Stay away from both classes"
+      ],
+      "answer": 2,
+      "steps": [
+        "compulsory = required แปลว่าบังคับ ต้องทำ",
+        "optional = เลือกได้ ไม่บังคับ",
+        "อยากเรียนให้น้อยที่สุด จึงไปเฉพาะวิชาที่บังคับ"
+      ],
+      "trap": "จำคู่ compulsory กับ optional ได้ แต่สลับว่าคำไหนคือบังคับ",
+      "why": [
+        "สลับกัน วิชาทำอาหารเป็น optional คือไม่บังคับ ส่วนวิชาที่ขาดไม่ได้คือเรื่องไฟ",
+        "ไปทั้งสองวิชาก็ได้ แต่แบงก์อยากเรียนให้น้อยที่สุด และวิชา optional ไม่ต้องไป",
+        "compulsory แปลว่าบังคับ จึงต้องไปเรียนเรื่องไฟ ส่วน optional แปลว่าเลือกได้ ไม่ไปก็ได้",
+        "ไม่ไปเลยไม่ได้ เพราะวิชาเรื่องไฟเป็น compulsory แปลว่าบังคับ"
+      ],
+      "form": "case",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p67",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.antonym",
+      "stem": "This is not our \"permanent\" office. We are going to move again in two months.\n\nThe word \"permanent\" is OPPOSITE in meaning to ______.",
+      "choices": [
+        "lasting",
+        "crowded",
+        "modern",
+        "temporary"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ move again in two months (อีกสองเดือนก็ย้ายอีก)",
+        "permanent = lasting แปลว่าถาวร",
+        "คำถามเขียนว่า OPPOSITE จึงตอบชั่วคราว = temporary"
+      ],
+      "trap": "เอา not มารวมกับ permanent จนได้ความหมายว่าชั่วคราว แล้วพลิกอีกรอบไปตอบ lasting",
+      "why": [
+        "lasting แปลว่าอยู่ได้นาน ความหมายเหมือน permanent แต่คำถามเขียนว่า OPPOSITE",
+        "crowded แปลว่าคนแน่น เป็นเหตุให้ย้ายออฟฟิศได้ แต่ไม่ใช่คำตรงข้ามของถาวร",
+        "modern แปลว่าสมัยใหม่ ตรงข้ามกับ ancient (เก่าแก่มาก) ไม่ใช่ permanent",
+        "permanent แปลว่าถาวร คำตรงข้ามคือ temporary แปลว่าชั่วคราว ส่วน not อยู่นอกเครื่องหมายคำพูด"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p68",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A visitor asks, \"Where is the post office?\"\n\nWhich answer is concise?",
+      "choices": [
+        "\"Go straight on. It is next to the bank.\"",
+        "\"It is near here. I think it is, or it was.\"",
+        "\"Well, let me see. My aunt worked there for years, and she always walked past the school and the bank.\"",
+        "\"The post office? It sells stamps.\""
+      ],
+      "answer": 0,
+      "steps": [
+        "concise = short and clear แปลว่าสั้นและได้ใจความ",
+        "ต้องครบทั้งสองอย่าง คือสั้น และตอบคำถามได้",
+        "Go straight on. It is next to the bank. (ตรงไป อยู่ติดธนาคาร) ครบทั้งสองอย่าง"
+      ],
+      "trap": "จำว่า concise แปลว่าสั้นอย่างเดียว แล้วเลือกประโยคที่สั้นที่สุด",
+      "why": [
+        "concise แปลว่าสั้นและได้ใจความ คำตอบนี้สั้น และคนถามไปถูกที่ได้",
+        "สั้นก็จริง แต่ไม่ชัดเจน คนถามยังไม่รู้ว่าต้องไปทางไหน",
+        "แบบนี้คือ lengthy (ยาวยืด) มีเรื่องป้าที่คนถามไม่ต้องรู้",
+        "สั้นมาก แต่ไม่ได้ตอบว่าอยู่ที่ไหน จึงไม่ได้ใจความ"
+      ],
+      "form": "reverse",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p69",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The car has only a \"minor\" problem. The garage will fix it in ten minutes.\n\nThe word \"minor\" is closest in meaning to ______.",
+      "choices": [
+        "major",
+        "small",
+        "strange",
+        "common"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ only (แค่) และ in ten minutes (ในสิบนาที)",
+        "ซ่อมเร็วแปลว่าปัญหาไม่ใหญ่",
+        "minor = small แปลว่าเล็กน้อย ไม่ร้ายแรง"
+      ],
+      "trap": "จำ minor กับ major สลับกัน เพราะหน้าตาคล้ายกัน",
+      "why": [
+        "major แปลว่าใหญ่ ร้ายแรง เป็นคำตรงข้าม ปัญหาใหญ่ซ่อมสิบนาทีไม่เสร็จ",
+        "minor แปลว่าเล็กน้อย ไม่ร้ายแรง ซ่อมแค่สิบนาทีก็เสร็จ จึงเป็นปัญหาเล็ก",
+        "strange แปลว่าแปลก ปัญหาแปลกอาจซ่อมนานก็ได้ ประโยคนี้บอกแค่ว่าซ่อมเร็ว",
+        "common แปลว่าเจอบ่อย ปัญหาที่เจอบ่อยอาจใหญ่ก็ได้ จึงไม่ใช่ความหมายของ minor"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p70",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A sign at a swimming pool says, \"You must obtain a card from the office before you enter.\"\n\nWhich of these are true?\n(1) You need a card to go in.\n(2) The office will take your card away.\n(3) You can get the card at the office.",
+      "choices": [
+        "(1) and (2)",
+        "(2) and (3)",
+        "(1) and (3)",
+        "(3) only"
+      ],
+      "answer": 2,
+      "steps": [
+        "obtain = get แปลว่าได้มา",
+        "obtain a card from the office = ไปเอาบัตรจากสำนักงาน (3) จึงถูก",
+        "must ... before you enter = ต้องทำก่อนเข้า (1) จึงถูก ส่วน (2) กลับด้าน"
+      ],
+      "trap": "เดาว่า obtain แปลว่าคืนหรือส่งให้ จึงคิดว่าต้องเอาบัตรไปให้สำนักงาน",
+      "why": [
+        "(1) ถูกแล้ว แต่ obtain from the office คือไปเอาบัตรมาจากสำนักงาน ไม่ใช่สำนักงานเอาบัตรไป",
+        "(3) ถูกแล้ว แต่ (2) กลับด้าน ถ้าสำนักงานเอาบัตรไป คนก็ไม่มีบัตรเข้าสระ",
+        "obtain แปลว่าได้มา ต้องไปเอาบัตรที่สำนักงาน (3) และต้องมีบัตรก่อนเข้า (1)",
+        "(3) ถูกแล้ว แต่ (1) ก็ถูกด้วย เพราะป้ายเขียนว่า must ... before you enter (ต้องทำก่อนเข้า)"
+      ],
+      "form": "statements",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p71",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "A driver wrote in his notebook: \"Depart 9:00. Repair tyre 11:00. Arrive 14:00.\"\n\nWhat happened first, second and third?",
+      "choices": [
+        "He reached the place, he fixed the tyre, he left.",
+        "He left, he broke the tyre, he reached the place.",
+        "He left, he fixed the tyre, he went back home.",
+        "He left, he fixed the tyre, he reached the place."
+      ],
+      "answer": 3,
+      "steps": [
+        "depart = leave แปลว่าออกเดินทาง",
+        "repair = fix แปลว่าซ่อม",
+        "arrive = reach a place แปลว่ามาถึง"
+      ],
+      "trap": "จำ depart กับ arrive สลับกัน จึงเรียงกลับหัวท้าย",
+      "why": [
+        "สลับหัวท้าย depart แปลว่าออกเดินทาง ส่วน arrive แปลว่ามาถึง",
+        "หัวท้ายถูกแล้ว แต่ repair แปลว่าซ่อม ส่วน break แปลว่าทำพัง ตรงข้ามกัน",
+        "สองขั้นแรกถูกแล้ว แต่ arrive แปลว่ามาถึงที่หมาย ไม่ได้แปลว่ากลับบ้าน",
+        "depart = leave ออกเดินทาง, repair = fix ซ่อม, arrive = มาถึง เรียงตามเวลาพอดี"
+      ],
+      "form": "order",
+      "unit": "vocab-synonym"
+    },
+    {
+      "id": "vocab-synonym-p72",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.synonym",
+      "stem": "The bakery wants to \"expand,\" so it has rented the empty shop next door as well.\n\nThe word \"expand\" is closest in meaning to ______.",
+      "choices": [
+        "become bigger",
+        "become better",
+        "move away",
+        "open earlier"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ rented the empty shop next door as well (เช่าร้านว่างข้าง ๆ ด้วย)",
+        "ร้านเดิม + ร้านข้าง ๆ คือใหญ่ขึ้น",
+        "expand = make bigger, become bigger แปลว่าขยาย"
+      ],
+      "trap": "เห็นว่าเป็นเรื่องดีของร้าน แล้วเลือก become better โดยไม่ดูคำใบ้",
+      "why": [
+        "expand แปลว่าขยาย เช่าร้านข้าง ๆ เพิ่ม (as well) พื้นที่จึงใหญ่ขึ้น",
+        "แปลว่าดีขึ้น ร้านอาจดีขึ้นได้โดยไม่ต้องมีที่เพิ่ม แต่คำใบ้คือการเช่าร้านข้าง ๆ เพิ่ม",
+        "แปลว่าย้ายออกไป แต่ as well (ด้วย) บอกว่ายังใช้ร้านเดิมอยู่",
+        "แปลว่าเปิดเช้าขึ้น ประโยคไม่ได้พูดถึงเวลา พูดถึงพื้นที่ร้าน"
+      ],
+      "form": "choose",
+      "unit": "vocab-synonym"
+    }
+  ]
+}

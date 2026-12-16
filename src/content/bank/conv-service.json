@@ -1,0 +1,897 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "conv-service-p01",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.shopping",
+      "stem": "In a shop, the assistant asks, \"Certainly. Are they for a man or a woman?\" What did the customer just say?",
+      "choices": [
+        "I'm just looking, thank you.",
+        "I'm looking at the weather.",
+        "I'm paying for my coffee.",
+        "I'm looking for some gloves."
+      ],
+      "answer": 3,
+      "steps": [
+        "they ต้องหมายถึงของที่ลูกค้าถามหา",
+        "looking for แปลว่ากำลังหา ส่วน just looking แปลว่าแค่ดู"
+      ],
+      "trap": "เห็น looking เหมือนกัน แล้วไม่ดูคำที่อยู่ข้าง ๆ",
+      "why": [
+        "แปลว่าแค่เดินดูเฉย ๆ พนักงานต้องตอบว่าตามสบาย ไม่ถามต่อ",
+        "แปลว่ากำลังดูอากาศ ไม่ได้ขอซื้ออะไร",
+        "แปลว่ากำลังจ่ายค่ากาแฟ กาแฟไม่มีแบบผู้ชายหรือผู้หญิง",
+        "กำลังหาถุงมือ พนักงานจึงถามว่าของผู้ชายหรือผู้หญิง"
+      ],
+      "form": "reverse",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p02",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.shopping",
+      "stem": "A customer is holding a hat. Which line means that he will buy it?",
+      "choices": [
+        "I'll leave it, thanks.",
+        "I'll take it.",
+        "I'll think about it.",
+        "I'll try it on."
+      ],
+      "answer": 1,
+      "steps": [
+        "หาประโยคที่แปลว่าเอาอันนี้",
+        "take คือเอา leave คือไม่เอา"
+      ],
+      "trap": "คิดว่าขอลองก็คือซื้อแล้ว",
+      "why": [
+        "leave แปลว่าทิ้งไว้ คือไม่เอา",
+        "take แปลว่าเอา ในร้านค้าแปลว่าตกลงซื้อ",
+        "แปลว่าขอคิดดูก่อน ยังไม่ซื้อ",
+        "แปลว่าขอลองใส่ ลองแล้วอาจไม่ซื้อก็ได้"
+      ],
+      "form": "choose",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p03",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.shopping",
+      "stem": "In a clothes shop.\nCustomer: How do these trousers look?\nAssistant: ______\nCustomer: Thank you, but I can't sit down in them!",
+      "choices": [
+        "They really suit you.",
+        "They look too big on you.",
+        "They're sold out now.",
+        "They're over there."
+      ],
+      "answer": 0,
+      "steps": [
+        "How do they look? ถามว่าใส่แล้วดูเป็นยังไง",
+        "Thank you, but ... ลูกค้าขอบคุณคำชม แล้วบอกปัญหา"
+      ],
+      "trap": "เห็นว่านั่งไม่ได้ จึงหาข้อที่พูดเรื่องขนาด ทั้งที่ลูกค้าขอบคุณคำชมก่อน",
+      "why": [
+        "suit แปลว่าเหมาะกับคุณ ใส่แล้วดูดี เป็นคำชม ลูกค้าจึงขอบคุณ แล้วบอกว่าแต่นั่งไม่ได้ คือคับไป",
+        "แปลว่าดูใหญ่ไปสำหรับคุณ ไม่ใช่คำชม และถ้าใหญ่ไปก็ต้องนั่งได้",
+        "แปลว่าขายหมดแล้ว แต่ลูกค้ากำลังใส่อยู่",
+        "แปลว่าอยู่ทางโน้น ใช้ตอบว่าของอยู่ไหน แต่เขาถามว่าดูเป็นยังไง"
+      ],
+      "form": "gap",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p04",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.shopping",
+      "stem": "You are trying on some shoes. They come off your feet when you walk, but you like the colour. What do you ask?",
+      "choices": [
+        "Do you have these in a bigger size?",
+        "Do you have these in another colour?",
+        "Do you have these in a smaller size?",
+        "Do you have these in the window?"
+      ],
+      "answer": 2,
+      "steps": [
+        "come off your feet แปลว่าหลุดจากเท้า คือหลวม (loose)",
+        "หลวมไปต้องขอเล็กลง smaller"
+      ],
+      "trap": "เห็นว่าใส่ไม่พอดี แล้วขอใหญ่ขึ้นโดยไม่ดูว่าคับหรือหลวม",
+      "why": [
+        "หลวมอยู่แล้ว เบอร์ใหญ่ขึ้นยิ่งหลุดง่าย",
+        "โจทย์บอกว่าชอบสีนี้แล้ว",
+        "รองเท้าหลุดเวลาเดิน คือหลวมไป ต้องขอเบอร์เล็กลง",
+        "แปลว่ามีคู่นี้โชว์หน้าร้านไหม ไม่ได้แก้เรื่องหลวม"
+      ],
+      "form": "case",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p05",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.shopping",
+      "stem": "In a shoe shop.\nCustomer: They're lovely, but my toes hurt in these.\nAssistant: ______\nCustomer: Yes, please. These are size 38.",
+      "choices": [
+        "Shall I bring you a 39?",
+        "Shall I bring you a 37?",
+        "Shall I bring you a chair?",
+        "Shall I bring you the bill?"
+      ],
+      "answer": 0,
+      "steps": [
+        "my toes hurt แปลว่าเจ็บนิ้วเท้า รองเท้าคับไป",
+        "ตอนนี้เบอร์ 38 ต้องเพิ่มเป็น 39"
+      ],
+      "trap": "รู้ว่าต้องเปลี่ยนเบอร์ แต่ไปผิดทาง",
+      "why": [
+        "เบอร์ 39 ใหญ่กว่า 38 เจ็บนิ้วเท้าเพราะคับ จึงต้องใหญ่ขึ้น",
+        "เบอร์ 37 เล็กกว่า 38 ยิ่งคับ ยิ่งเจ็บ",
+        "เก้าอี้ช่วยให้นั่งสบาย แต่รองเท้ายังคับเหมือนเดิม และลูกค้าตอบเป็นเบอร์รองเท้า",
+        "bill คือใบเก็บเงิน ลูกค้ายังใส่คู่นี้ไม่ได้ จึงยังไม่จ่าย"
+      ],
+      "form": "gap",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p06",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.shopping",
+      "stem": "In a clothes shop.\nCustomer: ______\nAssistant: Behind that curtain. You can take three things in.",
+      "choices": [
+        "Where can I pay for these?",
+        "Where did you buy that?",
+        "Where is the fitting room?",
+        "What size is that curtain?"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำตอบบอกที่ คำถามจึงขึ้นต้นด้วย Where",
+        "เอาของเข้าไปได้ 3 ชิ้น คือเอาเสื้อผ้าเข้าไปลอง"
+      ],
+      "trap": "เห็น curtain ในคำตอบแล้วเลือกข้อที่มีคำเดียวกัน",
+      "why": [
+        "ถามว่าจ่ายเงินตรงไหน ที่จ่ายเงินไม่จำกัดว่ากี่ชิ้น และไม่อยู่หลังม่าน",
+        "ถามว่าซื้อมาจากไหน ต้องตอบเป็นชื่อร้านหรือตลาด",
+        "fitting room แปลว่าห้องลอง อยู่หลังม่าน (curtain) เอาเข้าไปได้ 3 ชิ้น",
+        "ถามขนาดม่าน ต้องตอบเป็นตัวเลข"
+      ],
+      "form": "reverse",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p07",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.shopping",
+      "stem": "These lines are from a shop. Which reply does NOT fit the question?",
+      "choices": [
+        "Is this on sale? / Yes, it's only 99 baht today.",
+        "Do you take cards? / Sorry, only cash.",
+        "Does it fit you? / No, it's too tight.",
+        "Do you have this in red? / Yes, it's a large."
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูว่าคำถามถามเรื่องอะไร สี ราคา วิธีจ่าย หรือขนาด",
+        "แล้วดูว่าคำตอบเป็นเรื่องเดียวกันไหม"
+      ],
+      "trap": "เห็นคำตอบขึ้นต้นด้วย Yes แล้วคิดว่าเข้ากัน",
+      "why": [
+        "ถามว่าลดราคาไหม ตอบว่าวันนี้แค่ 99 บาท เข้ากันแล้ว",
+        "ถามว่ารับบัตรไหม ตอบว่ารับแต่เงินสด เข้ากันแล้ว",
+        "ถามว่าใส่พอดีไหม ตอบว่าคับไป เข้ากันแล้ว",
+        "in red ถามเรื่องสี แต่ a large ตอบเรื่องขนาด ไม่เข้ากัน"
+      ],
+      "form": "match",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p08",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.shopping",
+      "stem": "Clerk: That comes to 340 baht.\nCustomer: This sign says there's a discount of 20 baht today.\nClerk: Oh, you're right. I'm sorry.\nThe customer gives the clerk 400 baht. How much change does she get?",
+      "choices": [
+        "60 baht",
+        "80 baht",
+        "40 baht",
+        "320 baht"
+      ],
+      "answer": 1,
+      "steps": [
+        "discount แปลว่าส่วนลด 340 ลบ 20 เหลือ 320",
+        "change แปลว่าเงินทอน 400 ลบ 320 เหลือ 80"
+      ],
+      "trap": "ทำแค่ขั้นเดียว ลืมหักส่วนลดหรือลืมคิดเงินทอน",
+      "why": [
+        "400 ลบ 340 ได้ 60 แต่ลืมหักส่วนลด 20 บาท",
+        "340 ลบส่วนลด 20 เหลือ 320 จ่าย 400 จึงได้เงินทอน 80 บาท",
+        "เอาส่วนลดไปบวกเพิ่มเป็น 360 ส่วนลด (discount) ต้องลบออก",
+        "320 คือราคาที่ต้องจ่าย ไม่ใช่เงินทอน"
+      ],
+      "form": "count",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p09",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.shopping",
+      "stem": "What is the difference between these two lines?\n(1) I'd like a refund for this shirt.\n(2) I'd like to exchange this shirt.",
+      "choices": [
+        "(1) asks for another item, (2) asks for money.",
+        "(1) asks for a low price, (2) asks for a bag.",
+        "(1) asks for a bigger size, (2) asks for money.",
+        "(1) asks for money, (2) asks for another item."
+      ],
+      "answer": 3,
+      "steps": [
+        "refund แปลว่าเงินคืน",
+        "exchange แปลว่าเปลี่ยนของ"
+      ],
+      "trap": "รู้ว่าทั้งสองคำใช้ตอนคืนของ แต่จำสลับกัน",
+      "why": [
+        "สลับกัน refund คือเงิน exchange คือของ",
+        "ขอลดราคาคือ discount และไม่มีข้อไหนขอถุง",
+        "(1) ไม่ได้พูดเรื่องขนาด และ (2) ไม่ได้ขอเงิน",
+        "refund คือขอเงินคืน exchange คือขอเปลี่ยนเป็นของชิ้นอื่น"
+      ],
+      "form": "compare",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p10",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.shopping",
+      "stem": "At a shop counter.\nCustomer: Two of these glasses were broken when I opened the box.\nClerk: I'm so sorry. Shall I get you a new set?\nCustomer: ______\nClerk: Of course. You paid 320 baht, didn't you? Here you are.",
+      "choices": [
+        "Yes, please. I need them tonight.",
+        "No, thanks. They look fine to me.",
+        "No, I'd rather have my money back.",
+        "Yes, but could I have blue ones?"
+      ],
+      "answer": 2,
+      "steps": [
+        "พนักงานเสนอชุดใหม่ (a new set) ก่อน",
+        "บรรทัดหลังพูดถึงเงินที่จ่ายไป แล้วยื่นให้ คือคืนเงิน"
+      ],
+      "trap": "ตอบ Yes, please ตามความเคยชิน ไม่ได้ดูว่าพนักงานยื่นอะไรให้",
+      "why": [
+        "ถ้าเอาชุดใหม่ พนักงานต้องไปหยิบแก้วมา ไม่ใช่คืนเงิน 320 บาท",
+        "แปลว่าไม่เป็นไร ดูดีแล้ว แต่แก้วแตกสองใบ",
+        "I'd rather แปลว่าอยากได้มากกว่า ลูกค้าขอเงินคืน พนักงานจึงถามว่าจ่ายไป 320 ใช่ไหม แล้วคืนให้",
+        "ขอชุดใหม่สีฟ้า พนักงานต้องเช็กว่ามีสีฟ้าไหม"
+      ],
+      "form": "gap",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p11",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.shopping",
+      "stem": "A sign in a shop says, \"No refunds. Exchanges only, with a receipt.\" Mali bought a shirt here and still has the receipt. The shirt is too small. What can she do?\n(1) Get her money back\n(2) Change it for a bigger one\n(3) Change it for a different shirt",
+      "choices": [
+        "(1) and (2) only",
+        "(2) and (3) only",
+        "(1), (2) and (3)",
+        "(1) only"
+      ],
+      "answer": 1,
+      "steps": [
+        "No refunds แปลว่าไม่คืนเงิน ตัด (1)",
+        "Exchanges only แปลว่าเปลี่ยนของได้อย่างเดียว มะลิมีใบเสร็จ จึงทำ (2) และ (3) ได้"
+      ],
+      "trap": "คิดว่ามีใบเสร็จแล้วขอเงินคืนได้เสมอ",
+      "why": [
+        "(1) ไม่ได้ No refunds แปลว่าไม่คืนเงิน ส่วน (3) ก็เป็นการเปลี่ยนของเหมือนกัน",
+        "ร้านให้เปลี่ยนของได้ถ้ามีใบเสร็จ จะเปลี่ยนขนาดหรือเปลี่ยนแบบก็คือเปลี่ยนของ",
+        "(1) ไม่ได้ ป้ายเขียนว่า No refunds คือไม่คืนเงิน",
+        "กลับกัน ป้ายห้ามคืนเงิน แต่ให้เปลี่ยนของ"
+      ],
+      "form": "statements",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p12",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.shopping",
+      "stem": "Put these lines from a shop in the right order.\n(1) Thank you. I'll get your money for you.\n(2) This bag has a hole in it. I'd like a refund.\n(3) Yes, I do. It's here in my purse.\n(4) Oh, I'm sorry. Do you have the receipt?",
+      "choices": [
+        "(2) (4) (3) (1)",
+        "(2) (1) (4) (3)",
+        "(4) (3) (2) (1)",
+        "(2) (3) (4) (1)"
+      ],
+      "answer": 0,
+      "steps": [
+        "เริ่มที่ปัญหา (2) กระเป๋าเป็นรู",
+        "(4) ถาม Do you have จึงตอบ (3) Yes, I do",
+        "จบที่ (1) คืนเงิน"
+      ],
+      "trap": "ไม่จับคู่ Do you กับ I do",
+      "why": [
+        "ลูกค้าบอกปัญหา พนักงานขอใบเสร็จ ลูกค้ามีใบเสร็จ พนักงานคืนเงิน",
+        "(1) คืนเงินก่อนขอดูใบเสร็จ ปกติพนักงานดูใบเสร็จก่อน และคำว่า Thank you ต้องมาหลังลูกค้ายื่นให้",
+        "(4) ขอโทษและขอใบเสร็จ ทั้งที่ลูกค้ายังไม่ได้บอกว่ามีปัญหาอะไร",
+        "(3) Yes, I do. ต้องตอบคำถาม Do you have ... ? ใน (4) จึงมาก่อน (4) ไม่ได้"
+      ],
+      "form": "order",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p13",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.shopping",
+      "stem": "At a market, you like two baskets, but you think 500 baht is too much. What do you ask?",
+      "choices": [
+        "Can you give me a refund?",
+        "Can you give me a receipt?",
+        "Can you give me a discount?",
+        "Can you give me some change?"
+      ],
+      "answer": 2,
+      "steps": [
+        "too much แปลว่าแพงไป",
+        "ขอลดราคา ใช้ discount"
+      ],
+      "trap": "สี่คำนี้เกี่ยวกับเงินหมด เลยเลือกคำที่คุ้นที่สุด",
+      "why": [
+        "refund คือเงินคืน แต่คุณยังไม่ได้ซื้อ",
+        "receipt คือใบเสร็จ ได้หลังจ่ายเงิน ไม่ได้ทำให้ราคาลดลง",
+        "discount แปลว่าส่วนลด ขอให้ลดราคา",
+        "change คือเงินทอน คุณยังไม่ได้จ่ายเงิน"
+      ],
+      "form": "case",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p14",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.shopping",
+      "stem": "At a phone shop.\nCustomer: I'd like this phone cover, but I only have a 1,000-baht note.\nClerk: I'm sorry, I don't have any change. ______\nCustomer: Oh, good. Here's mine.",
+      "choices": [
+        "But we take cards.",
+        "But we take cash.",
+        "But it's on sale.",
+        "But it's sold out."
+      ],
+      "answer": 0,
+      "steps": [
+        "I don't have any change แปลว่าไม่มีเงินทอน (note คือธนบัตร)",
+        "ลูกค้ายื่นของตัวเองให้ได้ทันที Here's mine ต้องเป็นบัตร"
+      ],
+      "trap": "เห็นเรื่องเงินแล้วเลือก cash โดยลืมว่าไม่มีเงินทอน",
+      "why": [
+        "take cards แปลว่ารับบัตร ลูกค้าจึงยื่นบัตรของตัวเองให้ (mine คือบัตรของฉัน)",
+        "รับเงินสด แต่พนักงานเพิ่งบอกว่าไม่มีเงินทอน จ่ายใบ 1,000 ก็ยังไม่ได้",
+        "แปลว่าลดราคาอยู่ ก็ยังไม่มีเงินทอนเหมือนเดิม",
+        "แปลว่าขายหมดแล้ว เป็นข่าวไม่ดี ลูกค้าคงไม่พูดว่า Oh, good"
+      ],
+      "form": "gap",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p15",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.shopping",
+      "stem": "How many of these lines mean that you can't buy the thing in the shop right now?\n(1) It's out of stock.\n(2) It's on sale.\n(3) It's sold out.\n(4) It comes to 60 baht.",
+      "choices": [
+        "One",
+        "Three",
+        "Four",
+        "Two"
+      ],
+      "answer": 3,
+      "steps": [
+        "out of stock กับ sold out แปลว่าของหมด",
+        "on sale แปลว่าลดราคา comes to แปลว่ารวมเป็นเงิน"
+      ],
+      "trap": "นับ on sale เป็นของหมด เพราะหน้าตาคล้าย sold out",
+      "why": [
+        "ของหมดมีสองแบบ คือ out of stock กับ sold out",
+        "(2) on sale แปลว่าลดราคาอยู่ ซื้อได้และถูกลงด้วย",
+        "(2) ลดราคาอยู่ และ (4) ราคาทั้งหมด 60 บาท ซื้อได้ทั้งคู่",
+        "(1) กับ (3) แปลว่าของหมด ซื้อตอนนี้ไม่ได้"
+      ],
+      "form": "count",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p16",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.booking",
+      "stem": "A waiter asks, \"What would you like to drink?\" Which answer fits?",
+      "choices": [
+        "Yes, I would, thank you.",
+        "I'll have an orange juice, please.",
+        "I drink it every morning.",
+        "That's all. The bill, please."
+      ],
+      "answer": 1,
+      "steps": [
+        "What ถามว่าอะไร ต้องตอบเป็นเครื่องดื่ม",
+        "สั่งด้วย I'll have"
+      ],
+      "trap": "เห็น would you like แล้วตอบ Yes ทันที",
+      "why": [
+        "คำถามขึ้นต้นด้วย What (อะไร) ตอบ Yes ไม่ได้ ต้องบอกชื่อเครื่องดื่ม",
+        "I'll have แปลว่าขอ... ใช้สั่งของกินหรือเครื่องดื่ม",
+        "บอกว่าดื่มทุกเช้า ใช้ตอบ How often (บ่อยแค่ไหน)",
+        "แปลว่าเท่านี้ ขอบิลด้วย แต่พนักงานเพิ่งเริ่มถามเครื่องดื่ม"
+      ],
+      "form": "choose",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p17",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.booking",
+      "stem": "At a restaurant.\nWaiter: Would you like anything else?\nCustomer: ______\nWaiter: Certainly. I'll bring it with the bill.",
+      "choices": [
+        "No, that's all, thank you.",
+        "Yes, I liked it very much.",
+        "No, I ordered the soup.",
+        "Just one more coffee, please."
+      ],
+      "answer": 3,
+      "steps": [
+        "Anything else? แปลว่าเอาอะไรเพิ่มไหม",
+        "I'll bring it with the bill ต้องมีของหนึ่งอย่างที่ลูกค้าสั่งเพิ่ม"
+      ],
+      "trap": "เห็นคำว่า bill แล้วคิดว่าลูกค้าไม่เอาอะไรแล้ว",
+      "why": [
+        "แปลว่าเท่านี้ค่ะ ไม่ได้สั่งเพิ่ม แล้วพนักงานจะเอาอะไรมาพร้อมบิล",
+        "anything else ถามว่าเอาอะไรเพิ่มไหม ไม่ได้ถามว่าชอบไหม",
+        "แปลว่าไม่ใช่ ฉันสั่งซุป ใช้ตอนเสิร์ฟผิดจาน",
+        "ขอกาแฟอีกแก้ว พนักงานจะเอา it (กาแฟ) มาพร้อมบิล"
+      ],
+      "form": "gap",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p18",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.booking",
+      "stem": "At a restaurant.\nWaiter: ______\nCustomer: I'm afraid not. My soup is cold.",
+      "choices": [
+        "Are you ready to order?",
+        "Do you have a reservation?",
+        "Is everything all right?",
+        "Can I take your coat?"
+      ],
+      "answer": 2,
+      "steps": [
+        "I'm afraid not แปลว่าเกรงว่าจะไม่ ต้องมาจากคำถามที่ตอบ Yes หรือ No ได้",
+        "ลูกค้าบ่นเรื่องซุป คือกำลังกินอยู่ พนักงานถามว่าทุกอย่างดีไหม"
+      ],
+      "trap": "ทั้งสี่ข้อตอบ No ได้หมด ต้องดูท่อนหลังเรื่องซุป",
+      "why": [
+        "ถามว่าพร้อมสั่งไหม แต่ลูกค้าได้ซุปมาแล้ว",
+        "ถามว่าจองไว้ไหม ไม่เกี่ยวกับซุปเย็น",
+        "ถามว่าทุกอย่างเรียบร้อยไหม ลูกค้าตอบว่าไม่ ซุปเย็นแล้ว",
+        "เสนอเอาเสื้อนอกไปเก็บให้ ใช้ตอนลูกค้าเพิ่งมาถึง"
+      ],
+      "form": "reverse",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p19",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.booking",
+      "stem": "A woman goes to a restaurant. In which order does she say these lines?\n(1) Could we have the bill, please?\n(2) A table for three, please.\n(3) We'll have the grilled fish.\n(4) This fish is delicious.",
+      "choices": [
+        "(2) (4) (3) (1)",
+        "(2) (3) (4) (1)",
+        "(3) (2) (4) (1)",
+        "(2) (1) (3) (4)"
+      ],
+      "answer": 1,
+      "steps": [
+        "ขั้นของร้านอาหารคือ ขอโต๊ะ สั่ง กิน จ่าย",
+        "bill แปลว่าใบเก็บเงิน อยู่ขั้นสุดท้าย"
+      ],
+      "trap": "แปล bill ไม่ออก เลยวางไว้ผิดที่",
+      "why": [
+        "(4) ชมว่าปลาอร่อย ต้องได้กินก่อน จึงมาหลังสั่ง (3)",
+        "ขอโต๊ะ สั่งปลา กินแล้วชมว่าอร่อย แล้วขอบิล",
+        "(3) สั่งอาหารก่อนมีโต๊ะนั่ง สลับขั้นกัน",
+        "(1) ขอบิลก่อนสั่งอาหาร ยังไม่มีอะไรให้จ่าย"
+      ],
+      "form": "order",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p20",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.booking",
+      "stem": "Nan is in a café. She wants to order tea, and she tells the waiter, \"I am a lemon tea, please.\" What should she say?",
+      "choices": [
+        "I'll have a lemon tea, please.",
+        "I'll be a lemon tea, please.",
+        "I had a lemon tea, please.",
+        "You'll have a lemon tea, please."
+      ],
+      "answer": 0,
+      "steps": [
+        "ไทยพูดว่า ฉันเอาชามะนาว อังกฤษใช้ have ไม่ใช้ am",
+        "I'll have + ของที่สั่ง"
+      ],
+      "trap": "แปลจากไทยแล้วใส่ am ให้ครบประโยค",
+      "why": [
+        "I'll have แปลว่าขอ ใช้ตอนสั่ง",
+        "แปลว่าฉันจะเป็นชามะนาว ใช้ be ไม่ได้",
+        "had เป็นอดีต แปลว่าฉันดื่มชามะนาวไปแล้ว ไม่ใช่การสั่ง",
+        "You คือพนักงาน กลายเป็นให้พนักงานดื่ม"
+      ],
+      "form": "error",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p21",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.booking",
+      "stem": "At a hotel.\nClerk: How long will you be staying?\nGuest: ______\nClerk: So you'll check out on Thursday morning.",
+      "choices": [
+        "Since Thursday.",
+        "For Thursday.",
+        "On the third floor.",
+        "Until Thursday."
+      ],
+      "answer": 3,
+      "steps": [
+        "How long ถามว่านานเท่าไร ตอบด้วย until + วันสุดท้ายได้",
+        "check out on Thursday แปลว่าคืนห้องวันพฤหัส"
+      ],
+      "trap": "ทุกข้อมีวันพฤหัส เลยไม่ได้ดูคำเล็ก ๆ ข้างหน้า",
+      "why": [
+        "since แปลว่าตั้งแต่ ใช้กับเรื่องที่เริ่มมาแล้ว แต่แขกเพิ่งจะเข้าพัก",
+        "for ใช้กับความยาว เช่น for two nights (สองคืน) ถ้าวันเดียวก็ไม่ได้บอกว่าพักถึงเมื่อไร",
+        "แปลว่าชั้นสาม บอกที่ ไม่ได้บอกว่านานเท่าไร",
+        "until แปลว่าจนถึง พักจนถึงวันพฤหัส แล้วคืนห้องเช้าวันนั้น"
+      ],
+      "form": "gap",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p22",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.booking",
+      "stem": "At a hotel.\nGuest: Hello. I booked a room online.\nClerk: ______\nGuest: Gray. G, R, A, Y.",
+      "choices": [
+        "How many nights is it for?",
+        "What kind of room is it?",
+        "What name is it under?",
+        "When did you book it?"
+      ],
+      "answer": 2,
+      "steps": [
+        "แขกสะกดชื่อทีละตัวอักษร",
+        "under the name of แปลว่าในชื่อของ คำถามจึงใช้ What name is it under?"
+      ],
+      "trap": "แปล under ว่าข้างใต้ แล้วคิดว่าประโยคนี้ผิด",
+      "why": [
+        "ถามว่ากี่คืน ต้องตอบเป็นตัวเลข",
+        "ถามว่าห้องแบบไหน ต้องตอบว่า single หรือ double",
+        "ถามว่าจองไว้ในชื่ออะไร แขกจึงบอกนามสกุลแล้วสะกดให้",
+        "ถามว่าจองเมื่อไร ต้องตอบเป็นวัน"
+      ],
+      "form": "gap",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p23",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.booking",
+      "stem": "At a hotel.\nGuest: ______\nClerk: I'm sorry. We can move you to the top floor. It's much quieter there.",
+      "choices": [
+        "There are no pillows on my bed.",
+        "There's loud music under my room.",
+        "The stairs are too much for me.",
+        "I want to check out this morning."
+      ],
+      "answer": 1,
+      "steps": [
+        "quieter แปลว่าเงียบกว่า ปัญหาจึงเป็นเรื่องเสียงดัง",
+        "หาข้อที่พูดถึงเสียง"
+      ],
+      "trap": "เห็นว่าย้ายห้อง แล้วเลือกปัญหาอะไรก็ได้ของห้อง",
+      "why": [
+        "ไม่มีหมอน ให้คนเอาหมอนขึ้นไปก็พอ ไม่ต้องย้ายห้อง",
+        "มีเพลงดังอยู่ข้างใต้ห้อง พนักงานจึงให้ย้ายไปชั้นบนสุดที่เงียบกว่า (quieter)",
+        "แปลว่าขึ้นบันไดไม่ไหว ย้ายไปชั้นบนสุดยิ่งแย่",
+        "จะคืนห้องเช้านี้ ไม่ต้องย้ายห้อง"
+      ],
+      "form": "reverse",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p24",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.booking",
+      "stem": "At a hotel.\nGuest: The air conditioner in my room doesn't work.\nClerk: I'm sorry. I can send someone up this evening.\nGuest: ______\nClerk: In that case, I'll give you another room right away.",
+      "choices": [
+        "I can't wait that long. It's so hot.",
+        "That's fine. I'll be out all day.",
+        "Thanks. I'll be in my room, then.",
+        "It's all right. I've fixed it."
+      ],
+      "answer": 0,
+      "steps": [
+        "In that case แปลว่าถ้าอย่างนั้น พนักงานเปลี่ยนแผน",
+        "ตอนแรกให้รอช่างตอนเย็น ตอนหลังเปลี่ยนห้องทันที แขกจึงเพิ่งบอกว่ารอไม่ได้"
+      ],
+      "trap": "เลือกคำตอบที่สุภาพ ไม่ได้ดูว่าพนักงานเปลี่ยนแผนทำไม",
+      "why": [
+        "แปลว่ารอนานขนาดนั้นไม่ไหว ร้อนมาก พนักงานจึงเปลี่ยนห้องให้ทันที (right away)",
+        "แปลว่าได้เลย ทั้งวันไม่อยู่ห้อง ก็รอช่างตอนเย็นได้ ไม่ต้องเปลี่ยนห้อง",
+        "แปลว่าขอบคุณ งั้นจะรออยู่ในห้อง คือยอมรอช่าง",
+        "แปลว่าไม่เป็นไร ซ่อมเองได้แล้ว ก็ไม่ต้องเปลี่ยนห้อง"
+      ],
+      "form": "gap",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p25",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.booking",
+      "stem": "A hotel guest asks, \"Is breakfast included?\" What does he want to know?",
+      "choices": [
+        "If he can have breakfast late",
+        "If the breakfast is any good",
+        "If he has to pay more for breakfast",
+        "If he can eat in his room"
+      ],
+      "answer": 2,
+      "steps": [
+        "include แปลว่ารวมอยู่ด้วย",
+        "ถ้าราคาห้องรวมแล้ว ก็ไม่ต้องจ่ายเพิ่ม"
+      ],
+      "trap": "รู้ว่าถามเรื่องอาหารเช้า แต่เดาความหมาย included",
+      "why": [
+        "ถ้าถามเรื่องเวลา ต้องถามว่า What time is breakfast?",
+        "ถ้าถามว่าอร่อยไหม ต้องถามว่า Is the breakfast good?",
+        "included แปลว่ารวมอยู่ในราคาห้องแล้ว เขาอยากรู้ว่าต้องจ่ายเพิ่มไหม",
+        "ถ้าถามเรื่องกินในห้อง ต้องถามว่า Can I have breakfast in my room?"
+      ],
+      "form": "choose",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p26",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.booking",
+      "stem": "At an airport.\nClerk: ______\nPassenger: Here it is. And this is my ticket.\nClerk: Thank you. You look younger in the photo!",
+      "choices": [
+        "May I see your hand luggage, please?",
+        "May I see your receipt, please?",
+        "May I take your photo, please?",
+        "May I see your passport, please?"
+      ],
+      "answer": 3,
+      "steps": [
+        "Here it is ใช้ตอนยื่นของให้",
+        "ของชิ้นนั้นมีรูปถ่าย (the photo) คือหนังสือเดินทาง"
+      ],
+      "trap": "เห็นคำว่า photo แล้วเลือกข้อที่มีคำว่า photo",
+      "why": [
+        "hand luggage คือกระเป๋าถือขึ้นเครื่อง ไม่มีรูปหน้าคนให้ดู",
+        "receipt คือใบเสร็จ ใบเสร็จไม่มีรูปถ่าย",
+        "แปลว่าขอถ่ายรูปคุณได้ไหม ผู้โดยสารตอบว่า Here it is (นี่ค่ะ) ไม่ได้",
+        "passport แปลว่าหนังสือเดินทาง มีรูปถ่ายอยู่ข้างใน พนักงานจึงพูดถึงรูป"
+      ],
+      "form": "reverse",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p27",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.booking",
+      "stem": "You are at an airport with one small bag, and you want to keep it with you on the plane. The clerk asks, \"Are you checking in any bags?\" What do you say?",
+      "choices": [
+        "No, this is my hand luggage.",
+        "Yes, just this small one.",
+        "No, I haven't got a bag.",
+        "Yes, this is my hand luggage."
+      ],
+      "answer": 0,
+      "steps": [
+        "check in a bag แปลว่าโหลดกระเป๋าใต้เครื่อง",
+        "จะถือเอง ต้องตอบ No แล้วบอกว่าเป็น hand luggage"
+      ],
+      "trap": "คิดว่าเขาถามแค่ว่ามีกระเป๋าไหม จึงตอบ Yes",
+      "why": [
+        "hand luggage คือกระเป๋าที่ถือขึ้นเครื่องเอง จึงตอบ No ว่าไม่โหลด",
+        "แปลว่าค่ะ ใบเล็กใบนี้ใบเดียว พนักงานจะเอาไปโหลดใต้เครื่อง",
+        "แปลว่าไม่มีกระเป๋า แต่คุณถืออยู่หนึ่งใบ",
+        "Yes แปลว่าจะโหลด แต่ท่อนหลังบอกว่าถือขึ้นเครื่อง ขัดกันเอง"
+      ],
+      "form": "case",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p28",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.booking",
+      "stem": "At an airport.\nA: Excuse me. Is this the gate for Krabi?\nB: No, they've changed it. It's Gate 20 now, at the other end.\nA: ______\nB: Don't worry. The flight is delayed, so you won't miss it.",
+      "choices": [
+        "Good. We've got plenty of time.",
+        "Oh no! We leave in five minutes!",
+        "Oh no! I've bought the wrong ticket!",
+        "Good. Can I have a window seat?"
+      ],
+      "answer": 1,
+      "steps": [
+        "Don't worry แปลว่าไม่ต้องห่วง A ต้องเพิ่งบอกเรื่องที่กังวล",
+        "delayed แปลว่าล่าช้า จึงไม่ตกเครื่อง (miss) A กังวลเรื่องเวลา"
+      ],
+      "trap": "เห็น Don't worry แล้วเลือกเรื่องน่ากังวลเรื่องไหนก็ได้",
+      "why": [
+        "แปลว่าดีเลย มีเวลาเยอะ ถ้าไม่รีบ B จะบอกว่าไม่ต้องห่วงทำไม",
+        "แปลว่าตายจริง อีกห้านาทีเครื่องจะออกแล้ว B จึงปลอบว่าไม่ต้องห่วง เที่ยวบินล่าช้า",
+        "กังวลเหมือนกัน แต่ซื้อตั๋วผิด เที่ยวบินล่าช้าก็ไม่ช่วยอะไร ตั๋วยังผิดอยู่ดี",
+        "ขอที่นั่งริมหน้าต่าง ไม่มีอะไรให้ B ต้องปลอบ"
+      ],
+      "form": "gap",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p29",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.booking",
+      "stem": "Which line is matched with the right place?",
+      "choices": [
+        "Aisle or window? / at a restaurant",
+        "The fitting room is free. / at an airport",
+        "Are you ready to order? / at a shoe shop",
+        "How many nights? / at a hotel"
+      ],
+      "answer": 3,
+      "steps": [
+        "ขีดเส้นใต้คำที่บอกสถานที่ nights, aisle, fitting room, order",
+        "แล้วเทียบกับที่ที่จับคู่ไว้"
+      ],
+      "trap": "อ่านแค่ว่าประโยคถูกไหม ไม่ได้ดูสถานที่",
+      "why": [
+        "aisle กับ window คือที่นั่งบนเครื่องบิน ได้ยินที่สนามบิน",
+        "fitting room คือห้องลองเสื้อผ้า ได้ยินในร้านเสื้อผ้า",
+        "ready to order แปลว่าพร้อมสั่งอาหาร ได้ยินในร้านอาหาร",
+        "How many nights แปลว่ากี่คืน โรงแรมใช้ถามแขก"
+      ],
+      "form": "match",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p30",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.shopping",
+      "stem": "Customer: This dress is the right size, and I love the colour. But 3,000 baht? I'll leave it, thanks.\nWhy doesn't the customer buy the dress?",
+      "choices": [
+        "It costs too much.",
+        "It doesn't fit her.",
+        "It's the wrong colour.",
+        "It's already sold out."
+      ],
+      "answer": 0,
+      "steps": [
+        "I'll leave it แปลว่าไม่เอา",
+        "เหตุผลอยู่หลัง But คือราคา 3,000 บาท"
+      ],
+      "trap": "อ่านแค่ต้นประโยคที่เป็นคำชม",
+      "why": [
+        "But 3,000 baht? พูดถึงราคาด้วยความตกใจ คือแพงไป จึงไม่เอา",
+        "the right size แปลว่าขนาดพอดีแล้ว",
+        "I love the colour แปลว่าชอบสีมาก",
+        "sold out แปลว่าขายหมด แต่ชุดอยู่ในมือลูกค้า"
+      ],
+      "form": "reason",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p31",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.booking",
+      "stem": "You arrive at a hotel as a guest, and your room is already booked. Which line would you NOT say at the front desk?",
+      "choices": [
+        "My reservation is under Somsri.",
+        "Is breakfast included in the price?",
+        "I'm afraid we're fully booked.",
+        "What time do I have to check out?"
+      ],
+      "answer": 2,
+      "steps": [
+        "คุณเป็นแขก (guest)",
+        "fully booked แปลว่าเต็มแล้ว คนที่บอกคือโรงแรม"
+      ],
+      "trap": "เห็น booked เหมือนในโจทย์ที่บอกว่าจองไว้แล้ว เลยคิดว่าพูดได้",
+      "why": [
+        "บอกชื่อที่จองไว้ แขกพูดได้",
+        "ถามว่ารวมอาหารเช้าไหม แขกพูดได้",
+        "แปลว่าเกรงว่าห้องเต็มแล้วค่ะ พนักงานเป็นคนพูด ไม่ใช่แขก",
+        "ถามว่าต้องคืนห้องกี่โมง แขกพูดได้"
+      ],
+      "form": "not",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p32",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.booking",
+      "stem": "At a hotel front desk.\nClerk: So that's 2,400 baht for your stay.\nGuest: ______\nClerk: Oh, you're right. I'm sorry. It's 1,200 baht.",
+      "choices": [
+        "But I stayed for four nights.",
+        "But I only stayed one night.",
+        "Can you give me a discount?",
+        "Can I pay for it by card?"
+      ],
+      "answer": 1,
+      "steps": [
+        "you're right แปลว่าคุณพูดถูก แขกต้องบอกว่าพนักงานคิดเงินผิด",
+        "จาก 2,400 เหลือ 1,200 คือครึ่งเดียว จากสองคืนเหลือคืนเดียว"
+      ],
+      "trap": "เห็นราคาลดลงแล้วเลือกข้อขอส่วนลด",
+      "why": [
+        "ถ้าพักสี่คืน ราคาต้องเพิ่มขึ้น ไม่ใช่ลดเหลือครึ่งเดียว",
+        "พักคืนเดียว แต่พนักงานคิดเงินสองคืน ราคาจึงลดลงครึ่งหนึ่งพอดี",
+        "ขอลดราคา พนักงานไม่ต้องตอบว่า คุณพูดถูก แล้วขอโทษ",
+        "ถามวิธีจ่าย ราคาก็ยังเป็น 2,400 เหมือนเดิม"
+      ],
+      "form": "gap",
+      "unit": "conv-service"
+    },
+    {
+      "id": "conv-service-p33",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.booking",
+      "stem": "At a restaurant.\nWaiter: Here's your chicken rice, sir.\nCustomer: Oh, this isn't what I ordered.\nWhat is the problem?",
+      "choices": [
+        "The waiter has brought the wrong food.",
+        "The customer has not ordered yet.",
+        "The customer wants some more rice.",
+        "The waiter has brought the wrong bill."
+      ],
+      "answer": 0,
+      "steps": [
+        "what I ordered แปลว่าสิ่งที่ฉันสั่ง",
+        "isn't บอกว่าไม่ใช่ อาหารจึงผิดจาน"
+      ],
+      "trap": "เห็น isn't กับ ordered แล้วแปลว่ายังไม่ได้สั่ง",
+      "why": [
+        "this isn't what I ordered แปลว่าอันนี้ไม่ใช่ที่ฉันสั่ง คือเสิร์ฟผิดจาน",
+        "ordered แปลว่าสั่งไปแล้ว แต่ได้จานที่ไม่ใช่",
+        "ลูกค้าไม่ได้ขอเพิ่ม บอกแค่ว่าไม่ใช่จานนี้",
+        "พนักงานยกข้าวมันไก่มา ไม่ใช่บิล (bill คือใบเก็บเงิน)"
+      ],
+      "form": "reason",
+      "unit": "conv-service"
+    }
+  ]
+}

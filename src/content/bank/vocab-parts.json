@@ -1,0 +1,1077 @@
+{
+  "stimuli": [
+    {
+      "id": "par-lift",
+      "title": "Notice to all residents",
+      "text": "NOTICE TO ALL RESIDENTS\nThe lift stopped twice on Monday because it was overloaded. It is working again now. Please count the people before you get in: eight is the limit.\nThe door to the roof must be locked at all times. If you find it unlocked, do not go up. Please call the caretaker on the first floor.\nThank you for your help."
+    }
+  ],
+  "items": [
+    {
+      "id": "vocab-parts-p01",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stimulusId": "par-lift",
+      "stem": "What does \"overloaded\" mean in this notice?",
+      "choices": [
+        "It was carrying nothing.",
+        "It was loaded again.",
+        "It was carrying too much.",
+        "It was loaded the wrong way."
+      ],
+      "answer": 2,
+      "steps": [
+        "แยกเป็น over + load + ed",
+        "over- = มากเกินไป, load = บรรทุก",
+        "เช็กกับประกาศ eight is the limit (ไม่เกินแปดคน) แปลว่าคนขึ้นมากเกินไป"
+      ],
+      "trap": "รู้ว่าลิฟต์มีปัญหา แต่ไม่ได้ดูว่า over- บอกปัญหาแบบไหน",
+      "why": [
+        "แปลว่าไม่ได้บรรทุกอะไรเลย ไม่มีชิ้นไหนใน overloaded ที่แปลว่าไม่มี",
+        "แปลว่าบรรทุกอีกครั้ง ส่วนหน้าที่แปลว่าอีกครั้งคือ re- ไม่ใช่ over-",
+        "over- แปลว่ามากเกินไป load คือของหรือคนที่บรรทุก รวมกันคือบรรทุกมากเกินไป",
+        "แปลว่าบรรทุกผิดวิธี ส่วนหน้าที่แปลว่าผิดคือ mis- ไม่ใช่ over-"
+      ],
+      "form": "choose",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p02",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stimulusId": "par-lift",
+      "stem": "Mr Chai pushes the roof door, and it opens without a key. What does the notice ask him to do?",
+      "choices": [
+        "Tell the caretaker about the door",
+        "Go up and look at the roof",
+        "Open the lock with his own key",
+        "Count the people near the door"
+      ],
+      "answer": 0,
+      "steps": [
+        "unlocked = un (ไม่) + locked (ล็อกแล้ว) คือไม่ได้ล็อก",
+        "ประตูเปิดได้โดยไม่ใช้กุญแจ จึงตรงกับ If you find it unlocked",
+        "ประกาศให้ call the caretaker (โทรหาผู้ดูแล)"
+      ],
+      "trap": "อ่าน unlocked เป็น locked แล้วคิดว่าคุณชัยไม่ต้องทำอะไร",
+      "why": [
+        "เปิดได้โดยไม่ใช้กุญแจ แปลว่า unlocked (ไม่ได้ล็อก) ประกาศให้โทรบอก caretaker คือผู้ดูแลตึก",
+        "ประกาศเขียนว่า do not go up (อย่าขึ้นไป) แม้ประตูจะเปิดได้",
+        "ประตู unlocked อยู่แล้ว ไม่ต้องใช้กุญแจเปิด และประกาศไม่ได้ให้ทำแบบนั้น",
+        "การนับคน (count the people) เป็นคำขอเรื่องลิฟต์ ไม่ใช่เรื่องประตู"
+      ],
+      "form": "case",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p03",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Pim had a \"sleepless\" night before her wedding. What does this mean?",
+      "choices": [
+        "She slept too long.",
+        "She slept very well.",
+        "She woke up again.",
+        "She did not sleep."
+      ],
+      "answer": 3,
+      "steps": [
+        "แยกเป็น sleep + less",
+        "ไม่มี + การนอน",
+        "คืนก่อนแต่งงานตื่นเต้นจนไม่ได้นอน เข้ากับเรื่อง"
+      ],
+      "trap": "เห็น sleep แล้วตอบว่าหลับ โดยไม่แปลส่วนท้าย",
+      "why": [
+        "แปลว่านอนนานเกินไป ความหมายว่าเกินไปเป็นของ over- เช่น oversleep",
+        "แปลว่าหลับสบาย ลืมดู -less ที่แปลว่าไม่มี",
+        "แปลว่าตื่นอีกครั้ง ไม่มี re- ที่แปลว่าอีกครั้งในคำนี้",
+        "sleep (นอน) + -less (ไม่มี) คือคืนที่ไม่ได้นอน"
+      ],
+      "form": "choose",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p04",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "A bottle has the word \"refillable\" on it. It is empty now. What can Nok do with it?",
+      "choices": [
+        "Throw it away at once",
+        "Put water in it again",
+        "Wash it only one time",
+        "Fill it with too much"
+      ],
+      "answer": 1,
+      "steps": [
+        "แยกเป็น re + fill + able",
+        "อีกครั้ง + เติม + ได้",
+        "ขวดว่างแล้วจึงเติมน้ำใหม่ได้"
+      ],
+      "trap": "เห็นว่าขวดว่าง แล้วคิดว่าต้องทิ้ง",
+      "why": [
+        "แปลว่าทิ้งทันที ขวดที่เติมซ้ำได้ยังใช้ต่อได้ ไม่ต้องทิ้ง",
+        "re- แปลว่าอีกครั้ง fill แปลว่าเติม -able แปลว่าทำได้ รวมกันคือเติมซ้ำได้",
+        "แปลว่าล้างได้ครั้งเดียว fill แปลว่าเติม ไม่ได้แปลว่าล้าง",
+        "แปลว่าเติมมากเกินไป ความหมายว่าเกินไปเป็นของ over- ไม่ใช่ re-"
+      ],
+      "form": "case",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p05",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "The label on the shirt said 350 baht, but the shop asked me for 450. They ______ me.",
+      "choices": [
+        "recharged",
+        "overcharged",
+        "unchanged",
+        "refunded"
+      ],
+      "answer": 1,
+      "steps": [
+        "ราคาที่ติดไว้ 350 แต่ร้านขอ 450 คือเกินไป 100 บาท",
+        "ต้องหาส่วนหน้าที่แปลว่ามากเกินไป = over-",
+        "over + charged = คิดเงินเกิน"
+      ],
+      "trap": "ดูแต่คำว่า charge แล้วเลือกคำที่คุ้นตาอย่าง recharged",
+      "why": [
+        "re- แปลว่าอีกครั้ง recharge ใช้กับการชาร์จแบตเตอรี่ใหม่ ไม่ใช่การคิดเงินแพงไป",
+        "over- แปลว่ามากเกินไป charge แปลว่าคิดเงิน ร้านคิดเงินเกินไป 100 บาท",
+        "un- แปลว่าไม่ change แปลว่าเปลี่ยน คำนี้แปลว่าไม่เปลี่ยนแปลง ไม่เกี่ยวกับคิดเงินเกิน",
+        "refunded แปลว่าคืนเงินให้ ร้านเก็บเงินเพิ่ม ไม่ได้คืนเงิน"
+      ],
+      "form": "gap",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p06",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "(1) repaint\n(2) rent\n(3) reheat\n(4) remarry\n\nIn how many of these words does \"re\" mean \"again\"?",
+      "choices": [
+        "One",
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "answer": 3,
+      "steps": [
+        "ตัด re- ออก แล้วดูว่าที่เหลือเป็นคำไหม",
+        "paint, heat, marry เป็นคำ จึงบวกว่าอีกครั้งได้",
+        "nt ไม่ใช่คำ rent จึงไม่มีส่วนหน้า"
+      ],
+      "trap": "เห็น re ขึ้นต้นก็นับทุกคำ โดยไม่ตัดดูส่วนที่เหลือ",
+      "why": [
+        "ขาดไปสองคำ ตัด re- ออกแล้ว paint, heat, marry เป็นคำที่ใช้ได้ทั้งหมด",
+        "ขาดไปหนึ่งคำ ลองตัด re- ออกทีละคำ paint (ทาสี), heat (ทำให้ร้อน), marry (แต่งงาน) ใช้ได้ทั้งสามคำ",
+        "รวม rent เข้าไปด้วย แต่ตัด re ออกแล้วเหลือ nt ไม่ใช่คำ rent แปลว่าเช่าทั้งคำ",
+        "repaint ทาสีใหม่, reheat อุ่นอีกครั้ง, remarry แต่งงานอีกครั้ง รวม 3 คำ ส่วน rent แปลว่าเช่า"
+      ],
+      "form": "count",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p07",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "(1) unable\n(2) under\n(3) unkind\n(4) uniform\n\nIn how many of these words does \"un\" mean \"not\"?",
+      "choices": [
+        "Two",
+        "One",
+        "Three",
+        "Four"
+      ],
+      "answer": 0,
+      "steps": [
+        "ตัด un ออกทีละคำ",
+        "able และ kind เป็นคำ จึงได้ความหมายว่าไม่",
+        "der และ iform ไม่ใช่คำ จึงไม่ใช่ส่วนหน้า un- ได้ 2 คำ"
+      ],
+      "trap": "นับจากตัวอักษรสองตัวแรก โดยไม่ดูว่าที่เหลือเป็นคำหรือไม่",
+      "why": [
+        "unable ทำไม่ได้ และ unkind ไม่ใจดี รวม 2 คำ ส่วน under แปลว่าใต้ และ uniform แปลว่าเครื่องแบบ",
+        "ขาดไปหนึ่งคำ able (ทำได้) และ kind (ใจดี) เป็นคำทั้งคู่ จึงบวกว่าไม่ได้ทั้งสองคำ",
+        "นับเกินไปหนึ่งคำ under ตัดแล้วเหลือ der ส่วน uniform ตัดแล้วเหลือ iform ไม่ใช่คำทั้งคู่",
+        "นับทุกคำที่ขึ้นต้นด้วย un แต่ under (ใต้) และ uniform (เครื่องแบบ) ไม่มีความหมายว่าไม่"
+      ],
+      "form": "count",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p08",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Which word does NOT name a person?",
+      "choices": [
+        "singer",
+        "painter",
+        "cooker",
+        "farmer"
+      ],
+      "answer": 2,
+      "steps": [
+        "-er แปลว่าคนหรือสิ่งที่ทำ จึงเป็นสิ่งของได้ เช่น printer (เครื่องพิมพ์)",
+        "singer, painter, farmer เป็นคนแน่นอน",
+        "cooker จึงเป็นสิ่งของ คือเตา"
+      ],
+      "trap": "คนไทยมักเรียกคนทำอาหารว่า cooker ทั้งที่คำนั้นแปลว่าเตา",
+      "why": [
+        "sing (ร้องเพลง) + -er คือนักร้อง เป็นคน",
+        "paint (วาด ทาสี) + -er คือช่างทาสีหรือจิตรกร เป็นคน",
+        "cook (ทำอาหาร) + -er คือสิ่งที่ใช้ทำอาหาร แปลว่าเตา ส่วนคนทำอาหารใช้คำว่า cook",
+        "farm (ทำไร่ทำนา) + -er คือชาวนา เป็นคน"
+      ],
+      "form": "not",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p09",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "In which word is \"ee\" NOT an ending for a person?",
+      "choices": [
+        "trainee",
+        "employee",
+        "payee",
+        "coffee"
+      ],
+      "answer": 3,
+      "steps": [
+        "-ee บอกว่าเป็นคนที่อีกฝ่ายทำให้",
+        "ตัด ee ออก train, employ, pay เป็นคำทั้งหมด",
+        "coff ไม่ใช่คำ coffee จึงเป็นคำเต็มของมันเอง"
+      ],
+      "trap": "จำว่า -ee คือคน แล้วไม่ได้แปลทั้งคำ",
+      "why": [
+        "train (ฝึก) + -ee คือคนที่เขาฝึกให้",
+        "employ (จ้าง) + -ee คือลูกจ้าง",
+        "pay (จ่าย) + -ee คือคนที่ได้รับเงิน",
+        "coffee แปลว่ากาแฟ เป็นเครื่องดื่ม ee ตรงนี้ไม่ใช่ส่วนท้าย เพราะ coff ไม่ใช่คำ"
+      ],
+      "form": "not",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p10",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "\"Useful\" and \"useless\" are opposites.\n\nWhich word makes the same kind of opposite with \"harmful\"?",
+      "choices": [
+        "harmed",
+        "harmless",
+        "harming",
+        "harmfully"
+      ],
+      "answer": 1,
+      "steps": [
+        "useful มีประโยชน์ useless ไม่มีประโยชน์ ต่างกันที่ -ful กับ -less",
+        "harmful = มีอันตราย",
+        "เปลี่ยน -ful เป็น -less ได้ harmless = ไม่มีอันตราย"
+      ],
+      "trap": "เลือกคำที่หน้าตาเหมือน harmful ที่สุด โดยไม่แปลส่วนท้าย",
+      "why": [
+        "harmed แปลว่าถูกทำให้บาดเจ็บ ไม่ได้บอกว่าไม่มีอันตราย",
+        "harm แปลว่าอันตราย -less แปลว่าไม่มี harmless คือไม่มีอันตราย ตรงข้ามกับ harmful",
+        "harming แปลว่ากำลังทำให้เกิดอันตราย เป็นฝั่งเดียวกับ harmful",
+        "harmfully แปลว่าอย่างเป็นอันตราย ยังมี -ful อยู่ จึงไม่ใช่คำตรงข้าม"
+      ],
+      "form": "match",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p11",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "A: \"The fish is still uncooked.\"\nB: \"The fish is overcooked.\"\n\nWhat is the difference?",
+      "choices": [
+        "A was cooked for too long; B is raw.",
+        "A is cold; B has been cooked again.",
+        "A is raw; B was cooked for too long.",
+        "A tastes bad; B was cooked badly."
+      ],
+      "answer": 2,
+      "steps": [
+        "uncooked = un (ไม่) + cooked (ทำสุกแล้ว) คือยังดิบ",
+        "overcooked = over (มากเกินไป) + cooked คือสุกเกินไป",
+        "raw แปลว่าดิบ"
+      ],
+      "trap": "เข้าใจว่าทั้งสองคำแปลว่าทำอาหารไม่ดี จึงไม่แยกว่าไม่ดีแบบไหน",
+      "why": [
+        "สลับกัน un- แปลว่าไม่ ส่วน over- แปลว่ามากเกินไป",
+        "แปลว่าทำอีกครั้ง ส่วนหน้าที่แปลว่าอีกครั้งคือ re- ไม่ใช่ over-",
+        "un- แปลว่าไม่ ปลา A ยังไม่สุก ส่วน over- แปลว่ามากเกินไป ปลา B สุกเกินไป",
+        "un- ไม่ได้บอกว่ารสไม่ดี แค่ยังไม่ได้ทำ ส่วนทำผิดวิธีเป็นความหมายของ mis-"
+      ],
+      "form": "compare",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p12",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "A: \"The street is cleaner now.\"\nB: \"The cleaner comes at six.\"\n\nWhat does \"cleaner\" mean in each sentence?",
+      "choices": [
+        "A: less dirty; B: a person",
+        "A: a person; B: less dirty",
+        "A: less dirty; B: less dirty",
+        "A: a person; B: a person"
+      ],
+      "answer": 0,
+      "steps": [
+        "clean เป็นได้ทั้งคำบอกลักษณะ (สะอาด) และสิ่งที่ทำ (ทำความสะอาด)",
+        "-er ที่ต่อท้ายคำบอกลักษณะแปลว่ากว่า A จึงแปลว่าสะอาดกว่า",
+        "-er ที่ต่อท้ายสิ่งที่ทำแปลว่าคนที่ทำ B จึงแปลว่าคนทำความสะอาด"
+      ],
+      "trap": "จำ -er ได้ความหมายเดียว แล้วใช้กับทั้งสองประโยค",
+      "why": [
+        "A แปลว่าสะอาดกว่าเดิม ส่วน B แปลว่าคนทำความสะอาด เพราะคนมาตอนหกโมงได้",
+        "สลับกัน A มี is แล้วบอกว่าถนนเป็นอย่างไร ส่วน B มี The อยู่หน้าและเป็นผู้ที่มา",
+        "ใช้กับถนนได้ แต่ B เขียนว่า The cleaner comes ความสะอาดกว่ามาตอนหกโมงไม่ได้",
+        "ใช้กับ B ได้ แต่ถนนเป็นคนไม่ได้ A จึงแปลว่าสะอาดกว่าเดิม"
+      ],
+      "form": "compare",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p13",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Put the parts of \"unforgettable\" in the right order of meaning.\n\n\"I had an unforgettable day at the sea.\"",
+      "choices": [
+        "again + forget + can",
+        "not + forget + person",
+        "not + forget + can",
+        "forget + not + without"
+      ],
+      "answer": 2,
+      "steps": [
+        "แยกเป็น un + forget + able ตัว t เพิ่มมาอีกตัวตอนเติมส่วนท้าย",
+        "แปลทีละชิ้น ไม่ + ลืม + ได้",
+        "เป็นวันที่ลืมไม่ลง"
+      ],
+      "trap": "แปลส่วนท้าย -able ผิด เพราะมองแต่ส่วนหน้า",
+      "why": [
+        "ส่วนหน้าที่แปลว่าอีกครั้งคือ re- ส่วน un- แปลว่าไม่",
+        "-able แปลว่าทำได้ ไม่ใช่คน ส่วนท้ายที่เป็นคนคือ -er, -or, -ee",
+        "un (ไม่) + forget (ลืม) + able (ได้) รวมกันคือลืมไม่ได้ เข้ากับวันที่น่าจดจำ",
+        "un- อยู่หน้าสุด ต้องเริ่มด้วยไม่ และ -able ไม่ได้แปลว่าไม่มี ส่วนท้ายที่แปลว่าไม่มีคือ -less"
+      ],
+      "form": "order",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p14",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Why can we say that \"re\" in \"region\" does NOT mean \"again\"?",
+      "choices": [
+        "The rest of it, \"gion,\" is not a word.",
+        "The word \"region\" has only two parts.",
+        "The word \"region\" is the name of a place.",
+        "The letters \"re\" always mean \"not.\""
+      ],
+      "answer": 0,
+      "steps": [
+        "ตัดส่วนหน้าออกก่อน แล้วดูว่าที่เหลือเป็นคำที่รู้จักไหม",
+        "region ตัด re เหลือ gion ไม่ใช่คำ",
+        "region จึงเป็นคำเต็มของมันเอง แปลว่าภูมิภาค"
+      ],
+      "trap": "ตอบจากความหมายของ region แทนที่จะตอบด้วยวิธีตัดคำ",
+      "why": [
+        "ตัด re ออกแล้วเหลือ gion ไม่ใช่คำ re จึงไม่ใช่ส่วนหน้า region แปลว่าภูมิภาค",
+        "จำนวนชิ้นไม่ใช่เหตุผล redo มีสองชิ้นเหมือนกัน แต่ re- ก็ยังแปลว่าอีกครั้ง",
+        "region แปลว่าภูมิภาคจริง แต่ความหมายว่าอีกครั้งตัดสินจากส่วนที่เหลือว่าเป็นคำไหม",
+        "re- ไม่เคยแปลว่าไม่ ส่วนหน้าที่แปลว่าไม่ เช่น un-, in-, dis-"
+      ],
+      "form": "reason",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p15",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "A shop sign says, \"Imported fruit.\" Beam thinks, \"So nobody carried this fruit here.\"\n\nWhat was Beam's mistake?",
+      "choices": [
+        "He took \"port\" as \"carry,\" but here it means \"see.\"",
+        "He took \"im\" as \"in,\" but here it means \"not.\"",
+        "He took \"ed\" as \"done,\" but here it means \"a person.\"",
+        "He took \"im\" as \"not,\" but here it means \"in.\""
+      ],
+      "answer": 3,
+      "steps": [
+        "บีมแปลว่า nobody carried แปลว่าเอา im มาแปลว่าไม่",
+        "im- ใน impossible แปลว่าไม่ แต่ใน import แปลว่าเข้า",
+        "imported fruit = ผลไม้นำเข้าจากต่างประเทศ"
+      ],
+      "trap": "จำว่า im- แปลว่าไม่ทุกครั้ง โดยไม่เช็กกับเรื่อง ผลไม้อยู่ในร้านแล้ว ย่อมมีคนขนมา",
+      "why": [
+        "port แปลว่าขน พาไป บีมแปลชิ้นนี้ถูกแล้ว ส่วนรากที่แปลว่ามองเห็นคือ vis",
+        "สลับกัน บีมคิดว่า nobody carried แปลว่าเขาแปล im เป็นไม่ ซึ่งผิดสำหรับคำนี้",
+        "-ed บอกว่าทำไปแล้ว ไม่ใช่คน ส่วนท้ายที่เป็นคนคือ -er, -or, -ee",
+        "im- ใน import แปลว่าเข้า port แปลว่าขน รวมกันคือนำเข้ามา ไม่ใช่ไม่ได้ขน"
+      ],
+      "form": "error",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p16",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Wit is a trainee at a bank. Which sentence about him is true?",
+      "choices": [
+        "He is teaching all the new workers.",
+        "Someone is teaching him the job.",
+        "He is working on a train.",
+        "He is paying people at a bank."
+      ],
+      "answer": 1,
+      "steps": [
+        "แยกเป็น train + ee",
+        "-ee คือคนที่อีกฝ่ายทำให้",
+        "trainee = คนที่เขาฝึกให้ มีคนสอนงานให้วิทย์"
+      ],
+      "trap": "สลับ -ee กับ -er แล้วคิดว่าวิทย์เป็นคนสอน",
+      "why": [
+        "คนที่สอนคือ trainer ลงท้ายด้วย -er ส่วน trainee คือคนที่ถูกสอน",
+        "train (ฝึก) + -ee คือคนที่อีกฝ่ายฝึกให้ วิทย์จึงกำลังเรียนงาน",
+        "train แปลว่ารถไฟได้ แต่วิทย์อยู่ที่ธนาคาร และในคำนี้ train แปลว่าฝึก",
+        "คนที่จ่ายเงินคือ payer ไม่ใช่ trainee"
+      ],
+      "form": "case",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p17",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Only one ______ asked questions in the room, and each ______ had ten minutes to answer.",
+      "choices": [
+        "interviewee / interviewer",
+        "interviewer / interviewee",
+        "interviewer / interview",
+        "interview / interviewee"
+      ],
+      "answer": 1,
+      "steps": [
+        "ช่องแรกเป็นคนถาม (asked questions) = คนที่ทำ ใช้ -er",
+        "ช่องที่สองเป็นคนตอบ (to answer) = คนที่อีกฝ่ายสัมภาษณ์ ใช้ -ee",
+        "interviewer / interviewee"
+      ],
+      "trap": "จำได้ว่าเป็นคนทั้งคู่ แต่สลับว่าใครเป็นฝ่ายทำ",
+      "why": [
+        "สลับกัน คนถามคือ interviewer (ผู้สัมภาษณ์) ส่วนคนตอบคือ interviewee (ผู้ถูกสัมภาษณ์)",
+        "-er คือคนที่ทำ จึงเป็นคนถาม ส่วน -ee คือคนที่ถูกทำ จึงเป็นคนตอบ",
+        "ช่องแรกถูกแล้ว แต่ interview แปลว่าการสัมภาษณ์ เป็นเรื่อง ไม่ใช่คนที่มีเวลาตอบ",
+        "ช่องหลังถูกแล้ว แต่ interview แปลว่าการสัมภาษณ์ ถามคำถามไม่ได้ ต้องเป็นคน"
+      ],
+      "form": "gap",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p18",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "A storm is coming to the island. Nobody on the island can stop it or run from it.\n\nWhich word describes the storm?",
+      "choices": [
+        "avoidable",
+        "unavoided",
+        "avoiding",
+        "unavoidable"
+      ],
+      "answer": 3,
+      "steps": [
+        "เรื่องบอกว่า Nobody can ... run from it (ไม่มีใครหนีได้)",
+        "ต้องมีชิ้นที่แปลว่าไม่ และชิ้นที่แปลว่าได้",
+        "un + avoid + able = หลบไม่ได้"
+      ],
+      "trap": "ใส่ un- แล้วพอใจ ไม่ได้ดูว่าส่วนท้ายเป็น -able หรือ -ed",
+      "why": [
+        "avoid (หลบ) + able (ได้) คือหลบได้ ขาด un- ที่แปลว่าไม่",
+        "-ed บอกว่าเกิดไปแล้ว คำนี้แปลว่าไม่ได้หลบ แต่เรื่องบอกว่าหลบไม่ได้",
+        "avoiding แปลว่ากำลังหลบ พายุไม่ได้หลบใคร",
+        "un (ไม่) + avoid (หลบ) + able (ได้) คือหลบไม่ได้ ตรงกับเรื่อง"
+      ],
+      "form": "reverse",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p19",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "A lesson has a listening part and a \"visual\" part. What do students do in the visual part?",
+      "choices": [
+        "look at pictures",
+        "sing some songs",
+        "speak in pairs",
+        "carry the desks outside"
+      ],
+      "answer": 0,
+      "steps": [
+        "หารากในคำ visual = vis",
+        "vis แปลว่ามองเห็น เช่น visible (มองเห็นได้)",
+        "ส่วนที่ใช้ตาดู จึงเป็นการดูรูป"
+      ],
+      "trap": "ไม่เห็นราก vis แล้วเดาจากคำว่า listening",
+      "why": [
+        "vis แปลว่ามองเห็น ส่วนนี้จึงเป็นส่วนที่ใช้ตาดู เช่น ดูรูป",
+        "ร้องเพลงใช้เสียงและหู ไม่ใช่การมองเห็น",
+        "พูดเป็นคู่ใช้ปาก ไม่มีชิ้นไหนใน visual ที่แปลว่าพูด",
+        "ขนโต๊ะเป็นเรื่องของราก port (ขน) ไม่ใช่ vis (มองเห็น)"
+      ],
+      "form": "choose",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p20",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "At the station, a porter helped my grandmother. What did the porter do for her?",
+      "choices": [
+        "He sold her a ticket to Trang.",
+        "He drove the train for her.",
+        "He carried her bags to the train.",
+        "He showed her the times of the trains."
+      ],
+      "answer": 2,
+      "steps": [
+        "แยกเป็น port + er",
+        "port = ขน, -er = คนที่ทำ",
+        "คนขนของที่สถานี จึงช่วยขนกระเป๋า"
+      ],
+      "trap": "เดาจากคำว่า station แล้วนึกถึงตั๋ว โดยไม่แยกคำ",
+      "why": [
+        "คนขายตั๋วมาจากคำว่า sell คือ seller ไม่มีราก port",
+        "คนขับคือ driver มาจาก drive ส่วน port แปลว่าขน ไม่ใช่ขับ",
+        "port แปลว่าขน พาไป -er คือคนที่ทำ porter จึงเป็นคนขนกระเป๋า",
+        "การให้ดูเวลาไม่เกี่ยวกับการขน port ไม่ได้แปลว่าดู รากที่แปลว่ามองเห็นคือ vis"
+      ],
+      "form": "case",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p21",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Ms Lee is a rice \"exporter.\" What does she do?",
+      "choices": [
+        "She brings rice in from abroad.",
+        "She checks that rice is good.",
+        "She no longer sells any rice.",
+        "She sends rice to other countries."
+      ],
+      "answer": 3,
+      "steps": [
+        "แยกเป็น ex + port + er",
+        "ออก + ขน + คนที่ทำ",
+        "คนที่ส่งข้าวออกไปขายต่างประเทศ"
+      ],
+      "trap": "จำ import กับ export สลับกัน",
+      "why": [
+        "นำเข้าคือ im + port คนนำเข้าจึงเป็น importer ไม่ใช่ exporter",
+        "ตรวจข้าวไม่เกี่ยวกับการขน ex- แปลว่าออก ไม่ได้แปลว่าตรวจ",
+        "ไม่มีชิ้นไหนใน exporter แปลว่าไม่ ex- ในคำนี้แปลว่าออก",
+        "ex- แปลว่าออก port แปลว่าขน -er คือคนที่ทำ รวมกันคือคนส่งข้าวออกนอกประเทศ"
+      ],
+      "form": "choose",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p22",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Grandfather's bank account has been \"inactive\" for six years. This means that ______.",
+      "choices": [
+        "he uses it every day",
+        "nobody has used it",
+        "the bank has lost it",
+        "it is full of money"
+      ],
+      "answer": 1,
+      "steps": [
+        "แยกเป็น in + act + ive",
+        "in- = ไม่, act = ทำ",
+        "หกปีไม่มีการทำอะไรเลย คือไม่มีใครใช้บัญชี"
+      ],
+      "trap": "เห็น active แล้วแปลว่าใช้งานอยู่ โดยมองข้าม in- สองตัวหน้า",
+      "why": [
+        "แบบนี้คือ active (ใช้งานอยู่) ลืม in- ที่แปลว่าไม่",
+        "in- แปลว่าไม่ act แปลว่าทำ บัญชีที่ inactive คือไม่มีใครทำอะไรกับมัน",
+        "แปลว่าธนาคารทำหาย ไม่มีชิ้นไหนใน inactive แปลว่าหาย",
+        "แปลว่ามีเงินเต็ม ส่วนท้ายที่แปลว่าเต็มคือ -ful ไม่ใช่ -ive"
+      ],
+      "form": "choose",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p23",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "The clerk misspelled Somsak's name on his new card. What should Somsak ask the clerk to do?",
+      "choices": [
+        "Write his name in the empty space",
+        "Say his name again more loudly",
+        "Correct the letters in his name",
+        "Take away the second name"
+      ],
+      "answer": 2,
+      "steps": [
+        "misspelled = mis (ผิด) + spelled (สะกด)",
+        "ชื่อบนบัตรมีตัวอักษรผิด",
+        "ต้องขอให้แก้ตัวอักษร (correct the letters)"
+      ],
+      "trap": "คิดว่า mis- แปลว่าหายไป เพราะคล้ายคำว่า miss",
+      "why": [
+        "ถ้าไม่ได้เขียนชื่อไว้เลยจึงจะมีที่ว่าง mis- แปลว่าทำผิด คือเขียนแล้วแต่ผิด",
+        "re- จึงจะแปลว่าอีกครั้ง และ spell คือสะกด ไม่ใช่พูดเสียงดัง",
+        "mis- แปลว่าผิด spell แปลว่าสะกด ชื่อสะกดผิด จึงต้องขอให้แก้ตัวอักษร",
+        "เขียนชื่อเกินมาเป็นความหมายของ over- ไม่ใช่ mis-"
+      ],
+      "form": "case",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p24",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Which of these words have a part that means \"not\"?\n\n(1) irresponsible\n(2) illness\n(3) illogical\n(4) iron",
+      "choices": [
+        "(1) and (3)",
+        "(2) and (3)",
+        "(1) and (4)",
+        "(1), (2) and (3)"
+      ],
+      "answer": 0,
+      "steps": [
+        "ir- ใช้หน้า r และ il- ใช้หน้า l แปลว่าไม่",
+        "responsible กับ logical เป็นคำบอกลักษณะที่ใส่ไม่ข้างหน้าได้",
+        "illness = ill + ness (ความเจ็บป่วย) และ iron = เหล็ก ไม่มีชิ้นที่แปลว่าไม่"
+      ],
+      "trap": "ดูแค่ตัวอักษรสองตัวแรก ไม่ได้แปลทั้งคำแล้วเช็กความหมาย",
+      "why": [
+        "ir + responsible (รับผิดชอบ) คือไม่รับผิดชอบ และ il + logical (มีเหตุผล) คือไม่มีเหตุผล",
+        "(3) ถูกแล้ว แต่ illness คือ ill (ป่วย) + -ness แปลว่าความเจ็บป่วย ill ตรงนี้ไม่ใช่ส่วนหน้า il-",
+        "(1) ถูกแล้ว แต่ iron แปลว่าเหล็ก ตัด ir ออกเหลือ on ได้คำก็จริง แต่ไม่ + บน แปลไม่รู้เรื่อง",
+        "(1) และ (3) ถูกแล้ว แต่ illness มาจาก ill (ป่วย) ต่อด้วย -ness ไม่มีชิ้นที่แปลว่าไม่"
+      ],
+      "form": "statements",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p25",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "He had lost his job and his house, and nobody called him any more. He felt ______.",
+      "choices": [
+        "hopeful",
+        "helpful",
+        "hopeless",
+        "careful"
+      ],
+      "answer": 2,
+      "steps": [
+        "เสียงาน เสียบ้าน ไม่มีใครโทรหา เป็นเรื่องร้ายทั้งหมด",
+        "ความรู้สึกที่ตามมาคือไม่มีความหวัง",
+        "ไม่มี = -less จึงเป็น hopeless"
+      ],
+      "trap": "รู้ว่าเกี่ยวกับ hope แต่สลับ -ful กับ -less",
+      "why": [
+        "hope (ความหวัง) + -ful (มี) คือมีความหวัง ขัดกับเรื่องร้ายที่เล่ามา",
+        "help (ช่วย) + -ful (มี) คือชอบช่วยเหลือ เรื่องนี้ไม่ได้เล่าว่าเขาช่วยใคร",
+        "hope (ความหวัง) + -less (ไม่มี) คือสิ้นหวัง เข้ากับการเสียทั้งงานและบ้าน",
+        "care (ความระวัง) + -ful (มี) คือระวังตัว ไม่ใช่ความรู้สึกหลังเสียทุกอย่าง"
+      ],
+      "form": "gap",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p26",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "\"Loneliness\" is hard for many old people who live by themselves.\n\nWhat does \"loneliness\" mean?",
+      "choices": [
+        "the feeling of being alone",
+        "a person who lives alone",
+        "more alone than before",
+        "without being alone"
+      ],
+      "answer": 0,
+      "steps": [
+        "แยกเป็น lonely (เหงา) + ness ตัว y เปลี่ยนเป็น i",
+        "-ness ทำให้เป็นชื่อเรียกเรื่องหรือความรู้สึก",
+        "loneliness = ความเหงา เข้ากับคนแก่ที่อยู่คนเดียว"
+      ],
+      "trap": "เห็น -ness เป็น -less เพราะหน้าตาใกล้กัน",
+      "why": [
+        "lonely (เหงา) + -ness คือความเหงา เป็นชื่อเรียกความรู้สึก",
+        "คนต้องใช้ส่วนท้ายอย่าง -er หรือ -or ส่วน -ness บอกชื่อเรื่องหรือความรู้สึก",
+        "ความหมายว่ากว่าต้องใช้ -er เช่น lonelier ไม่ใช่ -ness",
+        "ความหมายว่าไม่มีต้องใช้ -less ดูดี ๆ คำนี้ลงท้ายด้วย -ness"
+      ],
+      "form": "choose",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p27",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "In which word does \"over\" NOT mean \"too much\"?",
+      "choices": [
+        "overheat",
+        "overspend",
+        "oversleep",
+        "overseas"
+      ],
+      "answer": 3,
+      "steps": [
+        "ลองแปลว่ามากเกินไปทีละคำ",
+        "ร้อนเกินไป ใช้เงินเกินไป นอนเกินไป แปลได้",
+        "ทะเลเกินไป แปลไม่รู้เรื่อง overseas จึงแปลว่าข้ามทะเล ต่างประเทศ"
+      ],
+      "trap": "จำ over- ความหมายเดียว แล้วไม่ลองแปลครบทุกคำ",
+      "why": [
+        "over + heat (ร้อน) คือร้อนเกินไป",
+        "over + spend (ใช้เงิน) คือใช้เงินเกินไป",
+        "over + sleep (นอน) คือนอนมากเกินไปจนตื่นสาย",
+        "overseas แปลว่าต่างประเทศ over ตรงนี้แปลว่าข้าม คือข้ามทะเล"
+      ],
+      "form": "not",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p28",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Please be careful with this old photo of my parents. It is \"irreplaceable.\"\n\nWhat does the speaker mean?",
+      "choices": [
+        "I can buy another one in any photo shop.",
+        "I can never get another one like it.",
+        "I have put it in the wrong place.",
+        "I have put it back in its place."
+      ],
+      "answer": 1,
+      "steps": [
+        "แยกเป็น ir + replace + able",
+        "ไม่ + หามาแทน + ได้",
+        "รูปเก่าของพ่อแม่มีรูปเดียว หาใหม่ไม่ได้ จึงต้องระวัง"
+      ],
+      "trap": "แยกไปจนถึง place แล้วหยุดที่ความหมายว่าที่วาง",
+      "why": [
+        "แบบนี้คือ replaceable (หามาแทนได้) ลืม ir- ที่แปลว่าไม่",
+        "ir (ไม่) + replace (หาของใหม่มาแทน) + able (ได้) คือหาอะไรมาแทนไม่ได้",
+        "วางผิดที่คือ misplaced มี mis- ไม่ใช่ ir-",
+        "replace แปลว่าวางกลับที่เดิมได้ แต่คำนี้มี ir- (ไม่) และ -able (ได้) ไม่ได้บอกว่าทำไปแล้ว"
+      ],
+      "form": "choose",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p29",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "One moment the cat was on the wall. The next moment it had ______, and we never saw it again.",
+      "choices": [
+        "reappeared",
+        "disappeared",
+        "appeared",
+        "disagreed"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ we never saw it again (เราไม่เห็นมันอีกเลย)",
+        "ต้องเป็นคำตรงข้ามของปรากฏให้เห็น",
+        "dis + appeared = หายไป"
+      ],
+      "trap": "เห็น again แล้วเลือกคำที่มี re- โดยลืมดู never",
+      "why": [
+        "re (อีกครั้ง) + appear คือโผล่มาอีก ขัดกับ never saw it again",
+        "dis (ตรงข้าม) + appear (ปรากฏ) คือหายไป ตรงกับไม่เห็นอีกเลย",
+        "appeared แปลว่าปรากฏให้เห็น แต่แมวอยู่บนกำแพงให้เห็นอยู่แล้ว แล้วก็ไม่เห็นอีก",
+        "dis + agree (เห็นด้วย) คือไม่เห็นด้วย แมวไม่ได้เถียงกับใคร"
+      ],
+      "form": "gap",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p30",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Which line has the right parts for \"not\"?",
+      "choices": [
+        "inpolite, illegal, irregular",
+        "impolite, inlegal, irregular",
+        "impolite, illegal, inregular",
+        "impolite, illegal, irregular"
+      ],
+      "answer": 3,
+      "steps": [
+        "in- เปลี่ยนหน้าตาตามตัวอักษรที่ตามมา",
+        "หน้า p เป็น im-, หน้า l เป็น il-, หน้า r เป็น ir-",
+        "impolite ไม่สุภาพ, illegal ผิดกฎหมาย, irregular ไม่สม่ำเสมอ"
+      ],
+      "trap": "คิดว่า in- ใช้ได้กับทุกคำ",
+      "why": [
+        "polite ขึ้นต้นด้วย p จึงต้องใช้ im- เป็น impolite (ไม่สุภาพ)",
+        "legal ขึ้นต้นด้วย l จึงต้องใช้ il- เป็น illegal (ผิดกฎหมาย)",
+        "regular ขึ้นต้นด้วย r จึงต้องใช้ ir- เป็น irregular (ไม่สม่ำเสมอ)",
+        "im- หน้า p, il- หน้า l, ir- หน้า r ถูกครบทั้งสามคำ"
+      ],
+      "form": "match",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p31",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "The sign pointed to the left, but the market was on the right. Many drivers were angry because the sign was ______.",
+      "choices": [
+        "misleading",
+        "invisible",
+        "unreadable",
+        "repeated"
+      ],
+      "answer": 0,
+      "steps": [
+        "ป้ายชี้ซ้าย แต่ตลาดอยู่ขวา คือพาไปผิดทาง",
+        "ผิด = mis-, นำทาง = lead",
+        "misleading = ชวนให้เข้าใจผิด พาไปผิดทาง"
+      ],
+      "trap": "คิดว่าป้ายมีปัญหาแล้วเลือกว่ามองไม่เห็น ทั้งที่คนขับทำตามป้าย",
+      "why": [
+        "mis (ผิด) + lead (นำทาง) คือนำทางผิด ป้ายชี้ซ้ายแต่ตลาดอยู่ขวา",
+        "in (ไม่) + vis (มองเห็น) + ible (ได้) คือมองไม่เห็น แต่คนขับเห็นป้ายจึงเลี้ยวตาม",
+        "un (ไม่) + read (อ่าน) + able (ได้) คืออ่านไม่ออก แต่ป้ายชี้ซ้ายให้เห็นชัด",
+        "re (อีกครั้ง) คือทำซ้ำ ป้ายมีอันเดียว ไม่ได้ทำซ้ำ"
+      ],
+      "form": "gap",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p32",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Dr Jan measured a young tree in May and again in June. Its height was still the same.\n\nWhich word should she write next to the height for June?",
+      "choices": [
+        "changeable",
+        "overgrown",
+        "unchanged",
+        "replanted"
+      ],
+      "answer": 2,
+      "steps": [
+        "still the same = ยังเท่าเดิม",
+        "เท่าเดิมก็คือไม่เปลี่ยน",
+        "un- (ไม่) + changed = unchanged"
+      ],
+      "trap": "เห็น again แล้วเลือกคำที่มี re- ทั้งที่สิ่งที่ทำอีกครั้งคือการวัด ไม่ใช่การปลูก",
+      "why": [
+        "change (เปลี่ยน) + able (ได้) คือเปลี่ยนได้ แต่ความสูงเดือนนี้ไม่ได้เปลี่ยน",
+        "over (มากเกินไป) + grown (โต) คือโตเกินไป แต่ต้นไม้ยังสูงเท่าเดิม",
+        "un (ไม่) + changed (เปลี่ยนแล้ว) คือไม่เปลี่ยน ตรงกับ still the same (ยังเท่าเดิม)",
+        "re (อีกครั้ง) + planted (ปลูก) คือปลูกใหม่อีกครั้ง ดร.แจนแค่วัด ไม่ได้ปลูกใหม่"
+      ],
+      "form": "reverse",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p33",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Ann wants to say that she and her brother have different ideas. She writes, \"We unagree about the colour of the door.\"\n\nHer teacher says that only the front part of \"unagree\" is wrong. Which word is right?",
+      "choices": [
+        "inagree",
+        "misagree",
+        "reagree",
+        "disagree"
+      ],
+      "answer": 3,
+      "steps": [
+        "ต้องการคำว่าไม่ + เห็นด้วย",
+        "agree (เห็นด้วย) ใช้ส่วนหน้า dis- ที่แปลว่าไม่หรือตรงข้าม",
+        "disagree = ไม่เห็นด้วย คิดต่างกัน"
+      ],
+      "trap": "คิดว่าส่วนหน้าที่แปลว่าไม่สลับกันใช้ได้ทุกคำ คำไหนใช้ส่วนหน้าตัวไหนต้องจำเป็นคำ ๆ ไป",
+      "why": [
+        "in- แปลว่าไม่ก็จริง แต่ไม่มีคำว่า inagree คำว่า agree ใช้ dis- เป็น disagree",
+        "mis- แปลว่าผิด ใช้กับการทำผิด เช่น misread (อ่านผิด) คิดต่างกันไม่ได้แปลว่าทำผิด",
+        "re- แปลว่าอีกครั้ง แต่แอนอยากบอกว่าคิดไม่เหมือนกัน ไม่ใช่เห็นด้วยอีกครั้ง",
+        "dis- แปลว่าไม่หรือตรงข้าม agree แปลว่าเห็นด้วย disagree คือไม่เห็นด้วย ตรงกับ have different ideas (คิดต่างกัน)"
+      ],
+      "form": "error",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p34",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "\"The company wants to rebuild the old market.\"\n\nWhich of these are true?\n\n(1) There was a market there before.\n(2) The company wants to build it one more time.\n(3) The company built it the wrong way.",
+      "choices": [
+        "(2) only",
+        "(1) and (2)",
+        "(1) and (3)",
+        "(2) and (3)"
+      ],
+      "answer": 1,
+      "steps": [
+        "rebuild = re (อีกครั้ง) + build (สร้าง)",
+        "สร้างอีกครั้ง (2) จึงถูก และต้องเคยมีมาก่อน (1) จึงถูก",
+        "ผิดวิธีเป็นความหมายของ mis- (3) จึงไม่ถูก"
+      ],
+      "trap": "คิดว่าที่ต้องสร้างใหม่เพราะครั้งแรกสร้างผิด แต่ในคำไม่มีชิ้นที่บอกแบบนั้น",
+      "why": [
+        "(2) ถูกแล้ว แต่ (1) ก็ถูกด้วย ประโยคเขียนว่า the old market (ตลาดเก่า) แปลว่าเคยมี",
+        "re- แปลว่าอีกครั้ง จะสร้างอีกครั้งได้ แปลว่าเคยมีตลาดมาก่อน",
+        "(1) ถูกแล้ว แต่สร้างผิดวิธีต้องมี mis- ไม่ใช่ re-",
+        "(2) ถูกแล้ว แต่ re- ไม่ได้บอกว่าใครสร้างผิด"
+      ],
+      "form": "statements",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p35",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Kai opened his sister's letter \"secretly.\" What does this tell us?",
+      "choices": [
+        "He had no secrets from his sister.",
+        "He opened the letter very fast.",
+        "He did not want people to know.",
+        "He opened the letter once again."
+      ],
+      "answer": 2,
+      "steps": [
+        "แยกเป็น secret + ly",
+        "-ly แปลว่าอย่าง...",
+        "secretly = อย่างลับ ๆ เข้ากับการเปิดจดหมายของคนอื่น"
+      ],
+      "trap": "เห็น -ly แล้วนึกถึง quickly ที่คุ้นที่สุด โดยไม่แปลส่วนหน้า",
+      "why": [
+        "แปลว่าไม่มีความลับกับพี่สาว ความหมายว่าไม่มีต้องใช้ -less ไม่ใช่ -ly",
+        "แปลว่าเปิดเร็วมาก คำนั้นคือ quickly มาจาก quick (เร็ว)",
+        "secret (ความลับ) + -ly (อย่าง) คือทำอย่างลับ ๆ ไม่อยากให้ใครรู้",
+        "แปลว่าเปิดอีกครั้ง ต้องมี re- อยู่ข้างหน้า เช่น reopen"
+      ],
+      "form": "choose",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p36",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "A: \"This is a colourful shirt.\"\nB: \"This is a colourless drink.\"\n\nWhat do the two words tell us?",
+      "choices": [
+        "A has many colours; B has none.",
+        "A has no colour; B has many.",
+        "A has one colour; B has fewer.",
+        "A can be coloured; B cannot."
+      ],
+      "answer": 0,
+      "steps": [
+        "colourful = colour (สี) + ful (มี เต็มไปด้วย)",
+        "colourless = colour (สี) + less (ไม่มี)",
+        "เสื้อมีหลายสี เครื่องดื่มไม่มีสี"
+      ],
+      "trap": "แปล -less ว่าน้อยกว่า เหมือนคำว่า less ที่ใช้เดี่ยว ๆ",
+      "why": [
+        "-ful แปลว่ามีเต็ม เสื้อจึงมีหลายสี ส่วน -less แปลว่าไม่มี เครื่องดื่มจึงไม่มีสี",
+        "สลับกัน -ful คือมี ส่วน -less คือไม่มี",
+        "-less ในคำนี้แปลว่าไม่มีเลย ไม่ได้แปลว่าน้อยกว่า",
+        "ความหมายว่าทำได้เป็นของ -able สองคำนี้ไม่มี -able"
+      ],
+      "form": "compare",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p37",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "\"I was really disappointed with the hotel. The room was dirty, and nobody helped us.\"\n\nTik cuts the word into \"dis + appoint + ed.\" He knows that \"appoint\" means \"give someone a job,\" but this does not fit the story.\n\nWhat does \"disappointed\" mean here?",
+      "choices": [
+        "not given a job there",
+        "pleased with the room",
+        "sad that it was not good",
+        "sent to the wrong hotel"
+      ],
+      "answer": 2,
+      "steps": [
+        "การแยกชิ้นเป็นแค่การเดา ต้องเอากลับไปเช็กกับประโยค",
+        "ไม่ + ให้งาน ไม่เข้ากับเรื่องพักโรงแรม จึงต้องทิ้งคำเดานี้",
+        "ดูคำใบ้แทน The room was dirty (ห้องสกปรก) และ nobody helped us (ไม่มีใครช่วยเรา) disappointed = ผิดหวัง"
+      ],
+      "trap": "เห็นว่าตัดแล้วเหลือคำจริง จึงเชื่อคำเดาโดยไม่เช็กกับเรื่อง",
+      "why": [
+        "แปลตามชิ้นคือ dis + appoint แต่เรื่องนี้ไม่มีใครสมัครงาน คนพูดเล่าว่าห้องสกปรก",
+        "pleased แปลว่าพอใจ แต่ห้องสกปรกและไม่มีใครช่วย คนพูดจึงไม่พอใจ",
+        "แปลว่าเสียใจที่มันไม่ดี ห้องสกปรกและไม่มีใครช่วย disappointed จึงแปลว่าผิดหวัง",
+        "ความหมายว่าผิดเป็นของ mis- ไม่ใช่ dis- และเรื่องนี้ไม่ได้บอกว่าไปผิดโรงแรม"
+      ],
+      "form": "choose",
+      "unit": "vocab-parts"
+    },
+    {
+      "id": "vocab-parts-p38",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-parts",
+      "stem": "Nid opened the envelope and found an \"invitation\" to Fon's wedding.\n\nWhat was in the envelope?",
+      "choices": [
+        "a card that tells her not to come",
+        "a card that asks her to come",
+        "a card that thanks her for coming",
+        "a card that asks her to come again"
+      ],
+      "answer": 1,
+      "steps": [
+        "เห็น -ation ท้ายคำ คำนี้จึงเป็นชื่อเรียกเรื่องหรือสิ่งของ",
+        "ข้างหน้าคือ invite (เชิญ) ตัว e หายไปตอนเติมส่วนท้าย",
+        "invitation = บัตรเชิญ คำเชิญ"
+      ],
+      "trap": "เห็น in- แล้วแปลว่าไม่ทันที ทั้งที่ตัดออกแล้วเหลือ vitation ซึ่งไม่ใช่คำ",
+      "why": [
+        "ไม่ให้มาคือแปล in- ว่าไม่ แต่ตัด in ออกแล้วเหลือ vitation ไม่ใช่คำ in ตรงนี้จึงไม่ใช่ส่วนหน้า",
+        "invite แปลว่าเชิญ เติม -ation เป็น invitation คือบัตรเชิญ ขอให้นิดไปงานแต่ง",
+        "การ์ดขอบคุณที่มาใช้หลังงานเลิก ส่วน invite แปลว่าเชิญ ไม่ได้แปลว่าขอบคุณ",
+        "มาอีกครั้งต้องมี re- ที่แปลว่าอีกครั้ง คำนี้ขึ้นต้นด้วย in"
+      ],
+      "form": "reverse",
+      "unit": "vocab-parts"
+    }
+  ]
+}

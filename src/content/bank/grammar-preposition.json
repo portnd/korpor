@@ -1,0 +1,952 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "grammar-preposition-p01",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "Please be careful. This pen belongs _____ my teacher.",
+      "choices": [
+        "of",
+        "for",
+        "to",
+        "at"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำหน้าช่องว่างคือ belongs (เป็นของ)",
+        "คู่ของมันคือ to",
+        "แปลว่า ระวังหน่อย ปากกานี้ของครูฉัน"
+      ],
+      "trap": "แปลว่า เป็นของ แล้วเลือก of",
+      "why": [
+        "แปลว่า ของ ก็จริง แต่ belong คู่กับ to",
+        "for ไม่ใช่คู่ของ belong",
+        "belong คู่กับ to แปลว่า เป็นของ",
+        "at ไม่ใช่คู่ของ belong"
+      ],
+      "form": "gap",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p02",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.preposition",
+      "stem": "This beautiful dress was made _____ my grandmother in 1960.",
+      "choices": [
+        "of",
+        "at",
+        "by",
+        "to"
+      ],
+      "answer": 2,
+      "steps": [
+        "was made แปลว่า ถูกทำ",
+        "my grandmother เป็นคนทำ ใช้ by",
+        "แปลว่า ชุดสวยตัวนี้ยายฉันตัดเมื่อปี 1960"
+      ],
+      "trap": "จำ made of ได้ แล้วใช้กับคน",
+      "why": [
+        "made of ใช้บอกว่าทำจากวัสดุอะไร แต่ my grandmother เป็นคน",
+        "at ใช้กับที่หรือเวลาบนนาฬิกา",
+        "ยายเป็นคนทำ ใช้ by",
+        "to ไม่ได้บอกว่าใครทำ"
+      ],
+      "form": "gap",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p03",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "She has lived in Loei _____ she was ten. She still loves it there.",
+      "choices": [
+        "until",
+        "for",
+        "since",
+        "during"
+      ],
+      "answer": 2,
+      "steps": [
+        "has lived (อยู่มาจนถึงตอนนี้) ต้องคู่กับจุดเริ่ม",
+        "she was ten (ตอนเธอสิบขวบ) คือจุดเริ่ม ใช้ since",
+        "แปลว่า เธออยู่เลยมาตั้งแต่สิบขวบ ตอนนี้ก็ยังรักที่นั่น"
+      ],
+      "trap": "เห็นเลขสิบแล้วเลือก for",
+      "why": [
+        "ถ้าอยู่จนถึงสิบขวบแล้วย้าย ต้องใช้ lived ไม่ใช่ has lived",
+        "for ตามด้วยความยาว เช่น for ten years",
+        "ตั้งแต่อายุสิบขวบ เป็นจุดเริ่ม และใช้กับ has lived",
+        "during ตามด้วยคำนาม แต่ตรงนี้มี she was"
+      ],
+      "form": "gap",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p04",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "She lived in Loei _____ she was ten. Then her family moved to Rayong.",
+      "choices": [
+        "until",
+        "since",
+        "by",
+        "during"
+      ],
+      "answer": 0,
+      "steps": [
+        "Then her family moved แปลว่า แล้วครอบครัวก็ย้าย การอยู่ที่เลยจบไปแล้ว",
+        "อยู่ต่อเนื่องจนถึงตอนสิบขวบ ใช้ until",
+        "แปลว่า เธออยู่เลยจนถึงสิบขวบ แล้วครอบครัวก็ย้ายไประยอง"
+      ],
+      "trap": "จำว่า she was ten คู่กับ since แล้วไม่ดู lived",
+      "why": [
+        "อยู่ต่อเนื่องจนถึงสิบขวบแล้วย้าย ใช้ until",
+        "since คู่กับ has lived แต่ประโยคนี้เป็น lived และย้ายไปแล้ว",
+        "by ใช้กับสิ่งที่ทำครั้งเดียวจบ และตามด้วยจุดของเวลา",
+        "during ตามด้วยคำนาม แต่ตรงนี้มี she was"
+      ],
+      "form": "gap",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p05",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "I can't go home _____ I finish this report.",
+      "choices": [
+        "by",
+        "during",
+        "within",
+        "until"
+      ],
+      "answer": 3,
+      "steps": [
+        "can't go home ต่อเนื่องไปจนถึงตอนที่ทำเสร็จ",
+        "not ... until แปลว่า ยังไม่ ... จนกว่า",
+        "แปลว่า ฉันกลับบ้านไม่ได้จนกว่าจะทำรายงานนี้เสร็จ"
+      ],
+      "trap": "แปลว่า ก่อน แล้วเลือก by",
+      "why": [
+        "by ไม่ตามด้วยประธานกับกริยา",
+        "during ตามด้วยคำนาม แต่ตรงนี้มี I finish",
+        "within ตามด้วยความยาวของเวลา",
+        "ยังกลับไม่ได้จนกว่าจะทำเสร็จ can't ... until"
+      ],
+      "form": "gap",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p06",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "You must answer all the questions _____ sixty minutes.",
+      "choices": [
+        "by",
+        "until",
+        "within",
+        "since"
+      ],
+      "answer": 2,
+      "steps": [
+        "sixty minutes (หกสิบนาที) เป็นความยาว",
+        "ไม่เกินเท่านี้ ใช้ within",
+        "แปลว่า ต้องตอบให้ครบทุกข้อภายในหกสิบนาที"
+      ],
+      "trap": "แปลว่า ภายใน แล้วเลือก by",
+      "why": [
+        "by ตามด้วยจุดของเวลา เช่น by ten o'clock",
+        "until ตามด้วยจุดของเวลา",
+        "sixty minutes เป็นความยาว ไม่เกินหกสิบนาที",
+        "since ตามด้วยจุดเริ่มที่ผ่านมาแล้ว"
+      ],
+      "form": "gap",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p07",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "Can you hold this bag _____ I look for my keys?",
+      "choices": [
+        "while",
+        "during",
+        "by",
+        "within"
+      ],
+      "answer": 0,
+      "steps": [
+        "หลังช่องว่างคือ I look for my keys มีประธานกับกริยา",
+        "ใช้ while",
+        "แปลว่า ช่วยถือกระเป๋านี้หน่อยตอนฉันหากุญแจ"
+      ],
+      "trap": "แปลว่า ระหว่าง แล้วเลือก during",
+      "why": [
+        "มีประธาน I และกริยา look ใช้ while",
+        "during ตามด้วยคำนาม",
+        "by ไม่ตามด้วยประธานกับกริยา",
+        "within ตามด้วยความยาวของเวลา"
+      ],
+      "form": "gap",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p08",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "My uncle's farm is famous _____ its sweet oranges.",
+      "choices": [
+        "of",
+        "at",
+        "for",
+        "with"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำหน้าช่องว่างคือ famous (มีชื่อเสียง)",
+        "มีชื่อเสียงเรื่องอะไร ใช้ famous for",
+        "แปลว่า ไร่ของลุงมีชื่อเสียงเรื่องส้มหวาน"
+      ],
+      "trap": "แปลจากไทยว่า มีชื่อเสียงด้วย แล้วเลือก with",
+      "why": [
+        "of เป็นคู่ของ proud, full, afraid",
+        "at เป็นคู่ของ good",
+        "famous คู่กับ for",
+        "with ไม่ใช่คู่ของ famous"
+      ],
+      "form": "gap",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p09",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "There has been a big increase _____ the number of tourists this year.",
+      "choices": [
+        "at",
+        "in",
+        "to",
+        "with"
+      ],
+      "answer": 1,
+      "steps": [
+        "a big increase เป็นคำนาม แปลว่า การเพิ่มขึ้นมาก",
+        "บอกว่าอะไรเพิ่ม ใช้ increase in",
+        "แปลว่า ปีนี้จำนวนนักท่องเที่ยวเพิ่มขึ้นมาก"
+      ],
+      "trap": "ไทยพูดว่า การเพิ่มขึ้นของ ซึ่งไม่ช่วยบอกว่าใช้ in",
+      "why": [
+        "at ไม่ใช่คู่ของ increase",
+        "increase (การเพิ่มขึ้น) คู่กับ in",
+        "to บอกว่าเพิ่มไปถึงเท่าไร แต่ตรงนี้บอกว่าอะไรเพิ่ม",
+        "with ไม่ใช่คู่ของ increase"
+      ],
+      "form": "gap",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p10",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "Pim is in charge _____ the design, and Nit is responsible _____ the cost.",
+      "choices": [
+        "of / for",
+        "for / of",
+        "of / of",
+        "for / for"
+      ],
+      "answer": 0,
+      "steps": [
+        "in charge (เป็นคนดูแล) คู่กับ of",
+        "responsible (รับผิดชอบ) คู่กับ for",
+        "แปลว่า พิมดูแลเรื่องการออกแบบ ส่วนนิดรับผิดชอบเรื่องค่าใช้จ่าย"
+      ],
+      "trap": "สองคำแปลเหมือนกัน เลยใส่บุพบทตัวเดียวกัน",
+      "why": [
+        "in charge of และ responsible for",
+        "สลับคู่กัน",
+        "ช่องแรกถูก แต่ responsible คู่กับ for",
+        "ช่องหลังถูก แต่ in charge คู่กับ of"
+      ],
+      "form": "gap",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p11",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "This town is very different _____ my home town. Life here depends _____ the sea.",
+      "choices": [
+        "from / on",
+        "of / on",
+        "from / of",
+        "with / from"
+      ],
+      "answer": 0,
+      "steps": [
+        "different (ต่าง) คู่กับ from",
+        "depends (พึ่ง ขึ้นอยู่กับ) คู่กับ on",
+        "แปลว่า เมืองนี้ต่างจากบ้านเกิดฉันมาก ชีวิตที่นี่พึ่งทะเล"
+      ],
+      "trap": "ไทยพูดว่า ต่างกับ ขึ้นอยู่กับ เลยใส่ with",
+      "why": [
+        "different from และ depend on",
+        "ช่องหลังถูก แต่ different คู่กับ from",
+        "ช่องแรกถูก แต่ depend คู่กับ on",
+        "different คู่กับ from ส่วน depend คู่กับ on"
+      ],
+      "form": "gap",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p12",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "She married with a farmer.",
+        "She married to a farmer.",
+        "She married a farmer.",
+        "She is married with a farmer."
+      ],
+      "answer": 2,
+      "steps": [
+        "กริยา marry (แต่งงานกับ) ตามด้วยคนได้เลย",
+        "is married (แต่งงานแล้ว) ตามด้วย to",
+        "ประโยคที่ถูกคือ She married a farmer."
+      ],
+      "trap": "ไทยพูดว่า แต่งงานกับ จึงใส่ with",
+      "why": [
+        "แปล กับ เป็น with แต่ marry มีคำว่า กับ อยู่แล้ว",
+        "to ใช้กับ is married เช่น She is married to a farmer.",
+        "marry ไม่ใส่บุพบท แปลว่า เธอแต่งงานกับชาวนา",
+        "is married ต้องคู่กับ to"
+      ],
+      "form": "choose",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p13",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "A letter arrived on 4 May. It said, \"Please reply within three days.\"\n\nOn which day is it too late to reply?",
+      "choices": [
+        "On 5 May",
+        "On 6 May",
+        "On 12 May",
+        "On 4 May"
+      ],
+      "answer": 2,
+      "steps": [
+        "within three days แปลว่า ไม่เกินสามวัน",
+        "จดหมายมาวันที่ 4 วันที่ 4, 5 และ 6 ยังไม่เกินสามวัน",
+        "วันที่ 12 ผ่านไปแปดวันแล้ว จึงสายเกินไป (too late)"
+      ],
+      "trap": "ไม่อ่านคำว่า too late (สายเกินไป) แล้วเลือกวันที่ยังตอบทัน",
+      "why": [
+        "ผ่านไปหนึ่งวัน ยังทัน",
+        "ผ่านไปสองวัน ยังทัน",
+        "เลยสามวันไปแล้ว ไม่อยู่ใน within three days",
+        "วันที่จดหมายมาถึง ตอบวันนั้นเลยก็ทัน"
+      ],
+      "form": "case",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p14",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "\"The guard was here _____.\"\n\nWhich words do NOT fit the blank?",
+      "choices": [
+        "until midnight",
+        "for an hour",
+        "during the show",
+        "since an hour"
+      ],
+      "answer": 3,
+      "steps": [
+        "an hour (หนึ่งชั่วโมง) เป็นความยาว ต้องใช้ for",
+        "until midnight (จนถึงเที่ยงคืน) และ during the show (ระหว่างการแสดง) ถูก",
+        "แปลว่า ยามอยู่ที่นี่ ..."
+      ],
+      "trap": "แปลว่า ตั้งแต่หนึ่งชั่วโมงก่อน แล้วคิดว่า since ถูก",
+      "why": [
+        "อยู่ต่อเนื่องจนถึงเที่ยงคืน ถูกแล้ว",
+        "หนึ่งชั่วโมงเป็นความยาว ใช้ for ถูกแล้ว",
+        "the show เป็นคำนาม ใช้ during ถูกแล้ว",
+        "an hour เป็นความยาว ใช้ for ส่วน since ต้องเป็นจุดเริ่ม"
+      ],
+      "form": "not",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p15",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "Which sentence is NOT correct?",
+      "choices": [
+        "We talked about the trip.",
+        "We discussed about the trip.",
+        "We paid for the trip.",
+        "We asked about the trip."
+      ],
+      "answer": 1,
+      "steps": [
+        "สี่ประโยคต่างกันที่กริยา discuss, talk, pay, ask",
+        "มีแค่ discuss ที่ตามด้วยคำนามได้เลย",
+        "แปลว่า เราปรึกษากันเรื่องทริป"
+      ],
+      "trap": "talk about ถูก เลยคิดว่า discuss about ถูกด้วย",
+      "why": [
+        "talk คู่กับ about ถูกแล้ว แปลว่า เราคุยเรื่องทริป",
+        "discuss ไม่ใส่ about ต้องเป็น We discussed the trip.",
+        "pay for แปลว่า จ่ายค่า ถูกแล้ว",
+        "ask about แปลว่า ถามเรื่อง ถูกแล้ว"
+      ],
+      "form": "not",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p16",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "\"He is good _____.\"\n\nWhich words fit the blank?\n\n(1) at chess\n(2) of chess\n(3) at fixing cars\n(4) at fix cars",
+      "choices": [
+        "(1) only",
+        "(1) and (4)",
+        "(2) and (3)",
+        "(1) and (3)"
+      ],
+      "answer": 3,
+      "steps": [
+        "คู่ของ good คือ at ตัด (2)",
+        "หลัง at ถ้าเป็นกริยาต้องเติม ing ตัด (4)",
+        "แปลว่า เขาเก่งหมากรุก หรือ เก่งเรื่องซ่อมรถ"
+      ],
+      "trap": "รู้ว่า good at แต่ลืมเติม ing",
+      "why": [
+        "at fixing cars ก็ถูก หลัง at ใช้ V-ing",
+        "หลัง at ใช้ fixing ไม่ใช่ fix",
+        "good คู่กับ at ไม่ใช่ of",
+        "good at ตามด้วยคำนาม chess หรือ V-ing fixing"
+      ],
+      "form": "statements",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p17",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition",
+      "stem": "A sign says, \"You can park here for two hours.\" Kim parks at 1 p.m.\n\nWhich sentences are true and correct?\n\n(1) Kim can leave his car here until 3 p.m.\n(2) Kim must take his car away by 3 p.m.\n(3) Kim can leave his car here since 3 p.m.",
+      "choices": [
+        "(1) and (2)",
+        "(1) only",
+        "(2) and (3)",
+        "(1) and (3)"
+      ],
+      "answer": 0,
+      "steps": [
+        "จอดบ่ายโมง ได้สองชั่วโมง ถึงบ่ายสาม",
+        "leave his car here (จอดทิ้งไว้) ต่อเนื่อง ใช้ until",
+        "take his car away (เอารถออก) ครั้งเดียวจบ ใช้ by"
+      ],
+      "trap": "คิดว่า until กับ by ต้องมีตัวเดียวที่ถูก",
+      "why": [
+        "จอดต่อเนื่องถึงบ่ายสาม ใช้ until เอารถออกไม่เกินบ่ายสาม ใช้ by",
+        "(2) ก็ถูก เอารถออกทำครั้งเดียวจบ ใช้ by",
+        "since 3 p.m. แปลว่า ตั้งแต่บ่ายสาม ไม่ตรงกับป้าย",
+        "(3) since ใช้กับจุดเริ่มที่ผ่านมาแล้ว และบ่ายสามคือเวลาที่ต้องออก"
+      ],
+      "form": "statements",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p18",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "\"Please hand in the form by 5 p.m. on Friday.\"\n\nAnn: Wednesday morning\nBo: Friday at noon\nCat: Saturday morning\nDan: Thursday evening\n\nHow many people were on time?",
+      "choices": [
+        "Three",
+        "Two",
+        "One",
+        "Four"
+      ],
+      "answer": 0,
+      "steps": [
+        "by 5 p.m. on Friday แปลว่า ไม่เกินห้าโมงเย็นวันศุกร์ ก่อนหน้านั้นก็ได้",
+        "วันพุธ วันพฤหัสบดี และเที่ยงวันศุกร์ ทันหมด",
+        "วันเสาร์ไม่ทัน"
+      ],
+      "trap": "คิดว่า by Friday ต้องส่งวันศุกร์วันเดียว",
+      "why": [
+        "แอน โบ และแดนส่งก่อนห้าโมงเย็นวันศุกร์",
+        "โบส่งเที่ยงวันศุกร์ ยังไม่ถึงห้าโมงเย็น จึงทันด้วย",
+        "by ไม่ได้แปลว่าต้องส่งวันศุกร์เท่านั้น ส่งก่อนก็ได้",
+        "แคตส่งวันเสาร์ เลยกำหนดแล้ว"
+      ],
+      "form": "count",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p19",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "depend / wait / apply / consist / responsible / interested\n\nHow many of these words go with \"for\"?",
+      "choices": [
+        "Two",
+        "Four",
+        "Five",
+        "Three"
+      ],
+      "answer": 3,
+      "steps": [
+        "พูดคู่ของแต่ละคำ depend on, wait for, apply for",
+        "consist of, responsible for, interested in",
+        "ที่คู่กับ for มีสามคำ"
+      ],
+      "trap": "จำไม่ได้ว่าคำไหนใช้ for เลยเดารวม",
+      "why": [
+        "นับขาดไปหนึ่ง ที่ใช้ for มี wait, apply, responsible",
+        "depend ใช้ on consist ใช้ of interested ใช้ in",
+        "มีสามคำที่ไม่ใช้ for คือ depend, consist, interested",
+        "wait for, apply for, responsible for"
+      ],
+      "form": "count",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p20",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "Which two halves go together?",
+      "choices": [
+        "Dan is interested / at music.",
+        "The dogs belong / for my uncle.",
+        "I am waiting / to the doctor.",
+        "The box is full / of old photos."
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูคำท้ายของครึ่งแรก full, interested, belong, waiting",
+        "คู่ที่ถูกคือ full of, interested in, belong to, wait for"
+      ],
+      "trap": "ดูแค่ว่าเรื่องเข้ากัน ไม่ดูบุพบท",
+      "why": [
+        "interested ต้องคู่กับ in",
+        "belong ต้องคู่กับ to",
+        "wait ต้องคู่กับ for",
+        "full คู่กับ of แปลว่า กล่องมีแต่รูปเก่าเต็มไปหมด"
+      ],
+      "form": "match",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p21",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition",
+      "stem": "Which instruction goes with the right meaning?",
+      "choices": [
+        "\"Stay until ten.\" / You can leave at nine.",
+        "\"Wait for ten minutes.\" / Start to wait at ten.",
+        "\"Pay within ten days.\" / Pay after ten days.",
+        "\"Come by ten.\" / You can come at nine."
+      ],
+      "answer": 3,
+      "steps": [
+        "by = ไม่เกิน until = จนถึง for = นาน within = ไม่เกินกี่วัน",
+        "มาเก้าโมงไม่เกินสิบโมง จึงทำตาม Come by ten. แล้ว"
+      ],
+      "trap": "แปล until กับ by เหมือนกัน",
+      "why": [
+        "until ten ต้องอยู่จนถึงสิบโมง ออกเก้าโมงไม่ได้",
+        "for ten minutes บอกว่านานสิบนาที ไม่ใช่เวลาเริ่ม",
+        "within ten days แปลว่า ไม่เกินสิบวัน ไม่ใช่หลังสิบวัน",
+        "by ten แปลว่า ไม่เกินสิบโมง มาเก้าโมงก็ได้"
+      ],
+      "form": "match",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p22",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "\"I have been waiting the bus for an hour.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"waiting\" to \"waiting for.\"",
+        "Change \"for\" to \"since.\"",
+        "Change \"have\" to \"has.\"",
+        "Change \"waiting\" to \"wait.\""
+      ],
+      "answer": 0,
+      "steps": [
+        "หาคำที่มีคู่ ได้ waiting ต้องมี for ก่อน the bus",
+        "for an hour ถูกแล้ว เป็น for คนละตัว",
+        "แปลว่า ฉันรอรถเมล์มาหนึ่งชั่วโมงแล้ว"
+      ],
+      "trap": "เห็น for ในประโยคแล้ว เลยคิดว่าครบ",
+      "why": [
+        "รออะไร ต้องเป็น wait for",
+        "an hour เป็นความยาว ใช้ for ถูกแล้ว",
+        "I ใช้ have ถูกแล้ว",
+        "have been ต้องตามด้วย waiting"
+      ],
+      "form": "error",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p23",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "An email says: \"I would like to apply for the job of driver. I am good at driving. I have worked as a driver since ten years, and I can start within two weeks.\"\n\nWhich words are wrong?",
+      "choices": [
+        "since ten years",
+        "apply for the job",
+        "good at driving",
+        "within two weeks"
+      ],
+      "answer": 0,
+      "steps": [
+        "ตรวจคำบอกเวลา ten years เป็นความยาว",
+        "ความยาวใช้ for ส่วน since ใช้กับจุดเริ่ม เช่น since 2015",
+        "แปลว่า ฉันทำงานขับรถมาสิบปีแล้ว"
+      ],
+      "trap": "มี have worked แล้วคิดว่าต้องคู่กับ since เสมอ",
+      "why": [
+        "ten years เป็นความยาว ต้องเป็น for ten years",
+        "สมัครงานใช้ apply for ถูกแล้ว",
+        "good at + V-ing ถูกแล้ว",
+        "two weeks เป็นความยาว ใช้ within ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p24",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "Which marked part is NOT correct?\nThe team [(A) consists] [(B) in] two nurses and a doctor, and it [(C) is] ready [(D) for] work.",
+      "choices": [
+        "(A) consists",
+        "(B) in",
+        "(C) is",
+        "(D) for"
+      ],
+      "answer": 1,
+      "steps": [
+        "หาคำที่มีคู่ ได้ consists และ ready",
+        "consist of กับ ready for จึงผิดที่ in",
+        "แปลว่า ทีมมีพยาบาลสองคนกับหมอหนึ่งคน พร้อมทำงานแล้ว"
+      ],
+      "trap": "คิดว่ามีคนอยู่ในทีม เลยใช้ in",
+      "why": [
+        "The team ทีมเดียว ใช้ consists ถูกแล้ว",
+        "consist คู่กับ of ต้องเป็น consists of",
+        "it ใช้กับ is ถูกแล้ว",
+        "ready for แปลว่า พร้อมสำหรับ ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p25",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "Which sentence has a mistake?",
+      "choices": [
+        "Please wait for the nurse.",
+        "Please enter the building.",
+        "Please listen to the teacher.",
+        "Please contact to our office."
+      ],
+      "answer": 3,
+      "steps": [
+        "กริยาที่ไม่ใส่บุพบทคือ discuss, contact, enter, marry, reach",
+        "contact to จึงผิด",
+        "ประโยคที่ถูกคือ Please contact our office. (กรุณาติดต่อสำนักงานของเรา)"
+      ],
+      "trap": "สงสัย enter the building เพราะไทยมีคำว่า ใน",
+      "why": [
+        "wait for ถูกแล้ว แปลว่า กรุณารอพยาบาล",
+        "enter ไม่ใส่บุพบท ถูกแล้ว แปลว่า กรุณาเข้าไปในตึก",
+        "listen to ถูกแล้ว แปลว่า กรุณาฟังครู",
+        "contact ไม่ใส่ to ต้องเป็น contact our office"
+      ],
+      "form": "error",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p26",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "\"The door was opened with a key.\"\n\nWhy do we say \"with,\" not \"by\"?",
+      "choices": [
+        "A key is a tool, not the person who opened it.",
+        "The sentence doesn't say who opened the door.",
+        "The door was opened in the past.",
+        "\"Opened\" always goes with \"with.\""
+      ],
+      "answer": 0,
+      "steps": [
+        "by ใช้กับคนทำ with ใช้กับของที่ใช้ทำ",
+        "a key (กุญแจ) เป็นของที่ใช้เปิด",
+        "แปลว่า ประตูเปิดด้วยกุญแจ"
+      ],
+      "trap": "คิดว่า with เป็นคู่ประจำของ opened",
+      "why": [
+        "กุญแจเป็นของที่คนหยิบมาใช้ ใช้ with",
+        "จริง แต่ไม่ใช่เหตุผลที่ใช้ with ถ้าบอกคนด้วยก็ยังเป็น with a key",
+        "อดีตหรือปัจจุบันก็ใช้ with กับเครื่องมือ",
+        "ถ้าบอกคนเปิด ก็เป็น opened by my father"
+      ],
+      "form": "reason",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p27",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "\"I will wait here until six.\"\n\nWhy do we say \"until,\" not \"by\"?",
+      "choices": [
+        "The waiting starts at six.",
+        "The waiting goes on up to six.",
+        "The waiting may end before six.",
+        "Six is a time on the clock."
+      ],
+      "answer": 1,
+      "steps": [
+        "wait (รอ) ทำต่อเนื่อง ไม่ใช่ครั้งเดียวจบ",
+        "ต่อเนื่องจนถึงหกโมง ใช้ until",
+        "แปลว่า ฉันจะรออยู่ตรงนี้จนถึงหกโมง"
+      ],
+      "trap": "ตอบว่าเพราะเป็นเวลาบนนาฬิกา ซึ่งใช้ได้ทั้งสองคำ",
+      "why": [
+        "ถ้าเริ่มรอตอนหกโมง ต้องเป็น from six",
+        "รอต่อเนื่องไปจนถึงหกโมง ใช้ until",
+        "ถ้าไม่เกินหกโมง ก่อนก็ได้ จะเป็นเรื่องของ by",
+        "by ก็ใช้กับเวลาบนนาฬิกาได้ เช่น by six"
+      ],
+      "form": "reason",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p28",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "A: \"Your noodles are good for me.\"\nB: \"You are good at making noodles.\"\n\nWhich sentence says that the person cooks well?",
+      "choices": [
+        "Only A",
+        "Only B",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answer": 1,
+      "steps": [
+        "good for แปลว่า ดีต่อ",
+        "good at แปลว่า เก่งเรื่อง",
+        "B แปลว่า คุณทำก๋วยเตี๋ยวเก่ง"
+      ],
+      "trap": "เห็น good เหมือนกัน เลยคิดว่าชมทั้งคู่",
+      "why": [
+        "good for แปลว่า ดีต่อ มีประโยชน์ต่อ ไม่ได้บอกว่าทำเก่ง",
+        "good at แปลว่า เก่งเรื่อง",
+        "A พูดว่าก๋วยเตี๋ยวดีต่อฉัน ไม่ได้ชมฝีมือ",
+        "B ชมว่าทำก๋วยเตี๋ยวเก่ง"
+      ],
+      "form": "compare",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p29",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition",
+      "stem": "A: \"He slept during the match.\"\nB: \"He slept for the whole match.\"\n\nWhich sentence tells us that he saw nothing of the match?",
+      "choices": [
+        "Only A",
+        "Only B",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answer": 1,
+      "steps": [
+        "during ตอบว่าหลับในช่วงไหน",
+        "for ตอบว่าหลับนานเท่าไร the whole match คือทั้งแมตช์"
+      ],
+      "trap": "แปล during ว่า ตลอดช่วง",
+      "why": [
+        "during บอกแค่ว่าหลับในช่วงนั้น อาจหลับแค่ไม่กี่นาที",
+        "for the whole match แปลว่า หลับตลอดทั้งแมตช์",
+        "A ไม่ได้บอกว่าหลับนานเท่าไร",
+        "B บอกว่าหลับตลอด จึงไม่ได้ดูเลย"
+      ],
+      "form": "compare",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p30",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "Put these words in the right order.\n\nof / is / he / the dark / afraid",
+      "choices": [
+        "He is of afraid the dark.",
+        "He is afraid of the dark.",
+        "He afraid is of the dark.",
+        "He is afraid the dark of."
+      ],
+      "answer": 1,
+      "steps": [
+        "ขึ้นต้น He is",
+        "ต่อด้วยคู่ afraid of แล้วจบที่ the dark (ความมืด)"
+      ],
+      "trap": "วาง of ไว้ท้ายประโยค เพราะไทยไม่มีคำนี้",
+      "why": [
+        "of ต้องอยู่หลัง afraid",
+        "afraid of ติดกัน แปลว่า เขากลัวความมืด",
+        "is ต้องอยู่หลัง He",
+        "of ต้องอยู่หน้า the dark"
+      ],
+      "form": "order",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p31",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "You want to work in a museum. In the interview, they ask, \"Why do you want this job?\"\n\nWhat is a good answer?",
+      "choices": [
+        "I'm interested on old things.",
+        "I'm interested in old things.",
+        "I'm interested old things.",
+        "I interested in old things."
+      ],
+      "answer": 1,
+      "steps": [
+        "อยากบอกว่า ฉันสนใจของเก่า",
+        "ใช้ I'm interested in ครบทั้ง am และ in"
+      ],
+      "trap": "ไทยพูดว่า ฉันสนใจของเก่า ไม่มีทั้ง am และ in",
+      "why": [
+        "interested คู่กับ in ไม่ใช่ on",
+        "interested in แปลว่า สนใจ",
+        "ขาด in",
+        "ขาดกริยา am"
+      ],
+      "form": "case",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p32",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "You have a meeting from two to three. You can't answer your phone in that time.\n\nWhat message do you send to your friend?",
+      "choices": [
+        "I can't answer my phone by three.",
+        "I can't answer my phone within three.",
+        "I can't answer my phone since three.",
+        "I can't answer my phone until three."
+      ],
+      "answer": 3,
+      "steps": [
+        "ช่วงที่รับไม่ได้ยาวไปถึงบ่ายสาม",
+        "ต่อเนื่องจนถึง ใช้ until",
+        "แปลว่า ฉันรับโทรศัพท์ไม่ได้จนถึงบ่ายสาม"
+      ],
+      "trap": "เห็น three เป็นกำหนดเวลา แล้วเลือก by",
+      "why": [
+        "by ใช้กับสิ่งที่ทำครั้งเดียวจบ ไม่ใช่ช่วงที่รับไม่ได้",
+        "within ต้องมีความยาว เช่น within an hour",
+        "since แปลว่า ตั้งแต่บ่ายสาม แต่บ่ายสามคือเวลาที่ว่างแล้ว",
+        "รับไม่ได้ต่อเนื่องจนถึงบ่ายสาม"
+      ],
+      "form": "case",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p33",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "The missing word is \"during.\"\n\nWhich sentence is it?",
+      "choices": [
+        "The lesson lasted _____ two hours.",
+        "Please turn off your phone _____ the lesson.",
+        "I wrote everything down _____ she was speaking.",
+        "We waited outside _____ the lesson ended."
+      ],
+      "answer": 1,
+      "steps": [
+        "during ตามด้วยคำนามที่เป็นช่วงหรือเหตุการณ์",
+        "the lesson ended มีกริยา ended จึงไม่ใช่",
+        "แปลว่า กรุณาปิดโทรศัพท์ระหว่างเรียน"
+      ],
+      "trap": "เห็น the lesson ในสองประโยค แล้วไม่ดูว่ามีกริยาตามมา",
+      "why": [
+        "two hours เป็นความยาว ต้องเป็น for",
+        "the lesson เป็นคำนาม ใช้ during",
+        "มีประธานกับกริยา ต้องเป็น while",
+        "รอจนกว่าเรียนเสร็จ มีประธานกับกริยา ต้องเป็น until"
+      ],
+      "form": "reverse",
+      "unit": "grammar-preposition"
+    },
+    {
+      "id": "grammar-preposition-p34",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition",
+      "stem": "The missing word is \"by.\"\n\nWhich sentence is it?",
+      "choices": [
+        "Visitors can stay on the island _____ sunset.",
+        "We have been on the island _____ Monday.",
+        "The last visitors must leave the island _____ sunset.",
+        "We stayed on the island _____ three days."
+      ],
+      "answer": 2,
+      "steps": [
+        "หากริยาที่ทำครั้งเดียวจบ",
+        "leave (ออกไป) ครั้งเดียวจบ ส่วน stay (อยู่) ต่อเนื่อง",
+        "แปลว่า นักท่องเที่ยวกลุ่มสุดท้ายต้องออกจากเกาะไม่เกินเวลาพระอาทิตย์ตก"
+      ],
+      "trap": "สองประโยคลงท้ายด้วย sunset เหมือนกัน เลยไม่ดูกริยา",
+      "why": [
+        "อยู่ต่อเนื่อง ต้องเป็น until",
+        "จุดเริ่ม คู่กับ have been ต้องเป็น since",
+        "ออกไปครั้งเดียวจบ ไม่เกินพระอาทิตย์ตก ใช้ by",
+        "ความยาว ต้องเป็น for"
+      ],
+      "form": "reverse",
+      "unit": "grammar-preposition"
+    }
+  ]
+}

@@ -1,0 +1,1541 @@
+{
+  "id": "grammar-mixed",
+  "skill": "en-grammar",
+  "order": 1120,
+  "title": "เจอโจทย์ไวยากรณ์แบบคละ: อ่านตัวเลือกก่อน แล้วรู้ว่าต้องใช้กฎไหน",
+  "minutes": 15,
+  "goal": "ดูตัวเลือกสี่ตัวแล้วบอกได้ว่าข้อนั้นถามเรื่องอะไร รู้ว่าต้องมองหาคำไหนในประโยค แล้วตัดตัวเลือกทีละเรื่องจนเหลือตัวเดียว",
+  "patterns": [
+    "en-grammar.sentence",
+    "en-grammar.subject-verb",
+    "en-grammar.question-form",
+    "en-grammar.question-tag",
+    "en-grammar.tense",
+    "en-grammar.perfect",
+    "en-grammar.passive",
+    "en-grammar.modal",
+    "en-grammar.gerund-infinitive",
+    "en-grammar.conditional",
+    "en-grammar.word-form",
+    "en-grammar.comparison",
+    "en-grammar.quantifier",
+    "en-grammar.article",
+    "en-grammar.pronoun",
+    "en-grammar.preposition",
+    "en-grammar.preposition-pair",
+    "en-grammar.conjunction",
+    "en-grammar.relative-clause",
+    "en-grammar.participle",
+    "en-grammar.wh-clause",
+    "en-grammar.reported-speech"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "The new bridge _____ by a Japanese company last year.",
+        "options": [
+          {
+            "text": "built",
+            "why": "สะพานสร้างเองไม่ได้ และมี by บอกคนสร้าง"
+          },
+          {
+            "text": "is built",
+            "why": "โดนสร้างถูกแล้ว แต่ last year เป็นอดีต"
+          },
+          {
+            "text": "was built",
+            "why": "สะพานโดนสร้าง และเป็นอดีต แปลว่า สะพานใหม่สร้างโดยบริษัทญี่ปุ่นเมื่อปีที่แล้ว"
+          },
+          {
+            "text": "were built",
+            "why": "มีสะพานเดียว ใช้ were ไม่ได้"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "อ่านตัวเลือกก่อน ตัวเลือกบอกว่าข้อนี้ถามเรื่องอะไร",
+      "paragraphs": [
+        "ก่อนอ่านประโยค ให้ดูตัวเลือกทั้งสี่ แล้วถามว่า มันต่างกันตรงไหน คำตอบจะบอกว่าข้อนี้ถามเรื่องอะไร ไม่ต้องคิดถึงกฎทุกข้อพร้อมกัน",
+        "ทำตามลำดับนี้ทุกข้อ 1. ดูตัวเลือก 2. หาคำในประโยคตามตารางนี้ 3. ตัดตัวเลือกที่ผิดทีละเรื่อง 4. ใส่ตัวที่เหลือลงไป แล้วอ่านทั้งประโยคอีกรอบ"
+      ],
+      "table": {
+        "head": [
+          "ตัวเลือกเป็นแบบนี้",
+          "ให้มองหา"
+        ],
+        "rows": [
+          [
+            "go, goes, went, going",
+            "คำหน้าช่องว่าง กริยาหลัก คนทำ เวลา จำนวน"
+          ],
+          [
+            "quick, quickly, quickness",
+            "ช่องว่างทำหน้าที่อะไร เช่น ขยายคำนาม ขยายกริยา หรือเป็นคำนาม"
+          ],
+          [
+            "because, although, despite",
+            "หลังช่องว่างเป็นประโยคหรือคำนาม"
+          ],
+          [
+            "in, on, at, of, for",
+            "คำที่เป็นคู่ เวลา หรือสถานที่"
+          ],
+          [
+            "who, which, whose, where",
+            "คำนามข้างหน้า และสิ่งที่ขาดข้างหลัง"
+          ],
+          [
+            "what, why, how, whether",
+            "สิ่งที่ยังไม่รู้"
+          ],
+          [
+            "she is, is she, does she",
+            "เป็นคำถามจริง หรือซ่อนอยู่ในประโยค"
+          ],
+          [
+            "much, many, a, an, so, such a",
+            "มีคำนามตามหลังไหม นับได้ไหม"
+          ],
+          [
+            "he, him, his, himself",
+            "อยู่หน้าหรือหลังกริยา มีคำนามตามไหม"
+          ],
+          [
+            "big, bigger, the biggest",
+            "คำว่า than, as และเทียบกี่สิ่ง"
+          ],
+          [
+            "can, must, don't have to",
+            "ความหมายของทั้งเรื่อง"
+          ],
+          [
+            "do, does, did, don't you",
+            "กริยาหลักเป็นรูปไหน เวลา คนทำ และมี not ไหม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ตัวเลือก: care / careful / carefully / careless",
+          "notes": [
+            "ทุกคำมี care (ความระวัง) อยู่ข้างใน ต่างกันที่ท้ายคำ",
+            "ถามเรื่องชนิดของคำ ให้ดูว่าช่องว่างทำหน้าที่อะไรในประโยค"
+          ],
+          "answer": "คำครอบครัวเดียวกัน"
+        },
+        {
+          "show": "ตัวเลือก: cared / is caring / has cared / cares",
+          "notes": [
+            "มี care เหมือนกัน แต่คราวนี้ต่างกันที่เวลา",
+            "ถามเรื่องรูปกริยา ให้หาคำบอกเวลา"
+          ],
+          "answer": "รูปกริยา"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "เห็นแค่ตัวเลือก ต้องมองหาอะไรในประโยค",
+        "groups": [
+          "เวลา คนทำ จำนวน",
+          "ช่องว่างทำหน้าที่อะไร",
+          "หลังช่องว่างเป็นประโยคหรือคำนาม"
+        ],
+        "items": [
+          {
+            "text": "wash / washes / washed / was washed",
+            "group": 0,
+            "why": "กริยาคำเดียวสี่รูป ดูว่าใครทำ เมื่อไร กี่คน"
+          },
+          {
+            "text": "noise / noisy / noisily",
+            "group": 1,
+            "why": "คำครอบครัวเดียวกัน ดูว่าช่องว่างขยายคำนาม ขยายกริยา หรือเป็นคำนาม"
+          },
+          {
+            "text": "while / during",
+            "group": 2,
+            "why": "while ตามด้วยประโยค during ตามด้วยคำนาม"
+          },
+          {
+            "text": "has left / had left / will leave",
+            "group": 0,
+            "why": "กริยา leave คำเดียว ต่างกันที่เวลา"
+          },
+          {
+            "text": "although / despite / in spite of",
+            "group": 2,
+            "why": "ทั้งหมดแปลว่า ถึงแม้ ต่างกันที่คำที่ตามหลัง"
+          },
+          {
+            "text": "slow / slowly / slowness",
+            "group": 1,
+            "why": "ต่างกันที่ท้ายคำ slow ขยายคำนาม slowly ขยายกริยา"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ตัวเลือกเป็นกริยา: ดูคำที่ติดหน้าช่องว่างก่อน",
+      "paragraphs": [
+        "บางคำบังคับรูปกริยาไว้แล้ว เจอแล้วตอบได้เลย ถ้าคำหน้าช่องว่างไม่ได้บังคับ ค่อยถามต่อว่ามีกริยาหลักหรือยัง ใครทำ และเมื่อไร"
+      ],
+      "table": {
+        "head": [
+          "คำหน้าช่องว่าง",
+          "ใช้รูป"
+        ],
+        "rows": [
+          [
+            "can, will, must, do, does, did",
+            "V1"
+          ],
+          [
+            "want, decide, plan, hope",
+            "to + V1"
+          ],
+          [
+            "enjoy, avoid, finish",
+            "V-ing"
+          ],
+          [
+            "in, of, without, look forward to",
+            "V-ing เพราะเป็นบุพบท"
+          ],
+          [
+            "have, has, had ที่เป็นตัวช่วย",
+            "V3"
+          ],
+          [
+            "is, are, was, were",
+            "ทำเองใช้ V-ing โดนทำใช้ V3"
+          ],
+          [
+            "let, make + คน",
+            "V1 เช่น let him go ปล่อยเขาไป"
+          ],
+          [
+            "told, asked + คน",
+            "to + V1 เช่น told me to wait บอกให้ฉันรอ"
+          ],
+          [
+            "stop, remember",
+            "ได้ทั้งสองแบบ แต่แปลต่างกัน stop working เลิกทำงาน stop to rest หยุดเพื่อพัก"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "She left without _____ goodbye. (say / saying)\nเธอไปโดยไม่ได้บอกลา",
+          "notes": [
+            "without เป็นบุพบท",
+            "ใช้ V-ing"
+          ],
+          "answer": "She left without saying goodbye."
+        },
+        {
+          "show": "He used to _____ at six. (get up / getting up)\nเมื่อก่อนเขาเคยตื่นหกโมง",
+          "notes": [
+            "หน้า used to ไม่มี is แปลว่า เคย",
+            "ใช้ V1"
+          ],
+          "answer": "He used to get up at six."
+        },
+        {
+          "show": "He is used to _____ at six. (get up / getting up)\nเขาชินกับการตื่นหกโมง",
+          "notes": [
+            "คราวนี้มี is อยู่ข้างหน้า แปลว่า ชิน",
+            "to ตัวนี้เป็นบุพบท ใช้ V-ing"
+          ],
+          "answer": "He is used to getting up at six."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำหน้าช่องว่างไม่ช่วย: ถามสี่คำถามตามลำดับ",
+      "table": {
+        "head": [
+          "ถามว่า",
+          "แล้วเลือกแบบนี้"
+        ],
+        "rows": [
+          [
+            "1. มีกริยาหลักแล้วหรือยัง",
+            "มีแล้วและไม่มีคำเชื่อม ใช้ V-ing, V3 หรือ to + V1"
+          ],
+          [
+            "2. ประธานโดนทำไหม",
+            "โดนทำ ใช้ be + V3"
+          ],
+          [
+            "3. เกิดเมื่อไร",
+            "ดูคำบอกเวลา ถ้าไม่มี ดูกริยาอีกตัวในประโยค"
+          ],
+          [
+            "4. ประธานมีหนึ่งหรือหลาย",
+            "หนึ่งใช้ is, was, has หรือ V1 เติม s หลายใช้ are, were, have หรือ V1"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The road _____ last month. (repaired / was repaired)\nถนนซ่อมไปเมื่อเดือนที่แล้ว",
+          "notes": [
+            "ยังไม่มีกริยาหลัก ช่องว่างต้องเป็นกริยาหลัก",
+            "ถนนโดนซ่อม และเป็นอดีต ใช้ was repaired"
+          ],
+          "answer": "The road was repaired last month."
+        },
+        {
+          "show": "The road _____ last month is full of holes again. (repaired / was repaired)\nถนนที่ซ่อมเมื่อเดือนที่แล้วเป็นหลุมอีกแล้ว",
+          "notes": [
+            "คราวนี้มี is เป็นกริยาหลักแล้ว ช่องว่างแค่บอกว่าถนนสายไหน",
+            "ถนนโดนซ่อม ใช้ V3 คือ repaired"
+          ],
+          "answer": "The road repaired last month is full of holes again."
+        },
+        {
+          "show": "The lifts in this building _____ every year. (is checked / are checked)\nลิฟต์ในตึกนี้มีคนตรวจทุกปี",
+          "notes": [
+            "โดนตรวจเหมือนกันทั้งสองตัวเลือก ต่างกันที่จำนวน",
+            "ประธานคือ The lifts มีหลายตัว ใช้ are"
+          ],
+          "answer": "The lifts in this building are checked every year."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เกิดเมื่อไร: หาคำบอกเวลาก่อน ถ้าไม่มี ดูกริยาอีกตัว",
+      "table": {
+        "head": [
+          "เจอคำนี้ในประโยค",
+          "ช่องว่างใช้"
+        ],
+        "rows": [
+          [
+            "every day, usually",
+            "V1"
+          ],
+          [
+            "now, right now",
+            "is, are + V-ing"
+          ],
+          [
+            "yesterday, last week, ago",
+            "V2"
+          ],
+          [
+            "since, yet, so far (จนถึงตอนนี้)",
+            "have, has + V3"
+          ],
+          [
+            "tomorrow, next week",
+            "will + V1"
+          ],
+          [
+            "by next month ไม่เกินเดือนหน้า",
+            "will have + V3"
+          ],
+          [
+            "ก่อนอีกเรื่องที่เป็น V2 เช่น by the time we came",
+            "had + V3"
+          ],
+          [
+            "when, as soon as, if ที่พูดถึงอนาคต",
+            "V1 ไม่ใส่ will"
+          ],
+          [
+            "if + V2 เรื่องสมมติ",
+            "อีกครึ่งใช้ would + V1"
+          ],
+          [
+            "if + had + V3 เรื่องจบไปแล้ว",
+            "อีกครึ่งใช้ would have + V3"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "She will phone us as soon as the plane _____. (lands / will land)\nเธอจะโทรหาเราทันทีที่เครื่องลง",
+          "notes": [
+            "ไม่มีคำบอกเวลา ดูกริยาอีกตัว will phone เป็นอนาคต",
+            "หลัง as soon as ใช้ V1 คือ lands"
+          ],
+          "answer": "She will phone us as soon as the plane lands."
+        },
+        {
+          "show": "By the time I woke up, my sister _____ breakfast. (has made / had made)\nกว่าฉันจะตื่น พี่สาวก็ทำอาหารเช้าเสร็จแล้ว",
+          "notes": [
+            "กริยาอีกตัวคือ woke เป็น V2 อาหารเช้าเสร็จก่อนนั้น",
+            "เรื่องที่เกิดก่อนใช้ had made"
+          ],
+          "answer": "By the time I woke up, my sister had made breakfast."
+        },
+        {
+          "show": "We would buy that house if it _____ a garden. (has / had)\nถ้าบ้านหลังนั้นมีสวน เราคงซื้อ",
+          "notes": [
+            "อีกครึ่งมี would buy เป็นเรื่องสมมติ บ้านไม่มีสวน",
+            "ครึ่ง if ใช้ V2 คือ had"
+          ],
+          "answer": "We would buy that house if it had a garden."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำครอบครัวเดียวกัน: ดูคำซ้ายและคำขวาของช่องว่าง",
+      "table": {
+        "head": [
+          "ช่องว่างอยู่ตรงไหน",
+          "ใช้คำแบบไหน"
+        ],
+        "rows": [
+          [
+            "หน้าคำนาม",
+            "คำคุณศัพท์ a quick lunch มื้อเที่ยงเร็ว ๆ"
+          ],
+          [
+            "หลัง be, look, feel, smell และไม่มีอะไรต่อ",
+            "คำคุณศัพท์ It looks nice. ดูดี"
+          ],
+          [
+            "บอกว่าทำอย่างไร",
+            "คำ ly She ran quickly. เธอวิ่งเร็ว ยกเว้น fast, hard, well ที่ไม่เติม ly"
+          ],
+          [
+            "หน้าคำคุณศัพท์หรือหน้า V3",
+            "คำ ly badly hurt เจ็บหนัก"
+          ],
+          [
+            "หลัง a, the, my และไม่มีคำนามตาม",
+            "คำนาม an agreement ข้อตกลง"
+          ],
+          [
+            "หลัง will, can หรือหลัง to ที่แปลว่า เพื่อ ที่จะ",
+            "กริยา to agree ตกลง"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "He gave me a _____ answer. (clear / clearly)\nเขาให้คำตอบที่ชัดเจนกับฉัน",
+          "notes": [
+            "ข้างขวาคือ answer (คำตอบ) เป็นคำนาม",
+            "ใช้คำคุณศัพท์ clear"
+          ],
+          "answer": "He gave me a clear answer."
+        },
+        {
+          "show": "He answered me _____. (clear / clearly)\nเขาตอบฉันอย่างชัดเจน",
+          "notes": [
+            "คราวนี้ answered เป็นกริยา ช่องว่างบอกว่าตอบอย่างไร",
+            "ใช้ clearly"
+          ],
+          "answer": "He answered me clearly."
+        },
+        {
+          "show": "His answer was _____ wrong. (clear / clearly)\nคำตอบของเขาผิดชัด ๆ",
+          "notes": [
+            "ข้างซ้ายมี was จึงอยากใช้ clear",
+            "แต่ข้างขวายังมี wrong (ผิด) เป็นคำคุณศัพท์ คำที่มาขยายต้องลงท้าย ly"
+          ],
+          "answer": "His answer was clearly wrong."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำเชื่อม บุพบท who, what: ดูว่าหลังช่องว่างเป็นอะไร",
+      "paragraphs": [
+        "ปิดตั้งแต่ต้นจนถึงช่องว่าง อ่านแต่ข้างหลัง แล้วตอบว่า ครบทั้งประธานและกริยา หรือมีแค่คำนาม หรือขึ้นต้นด้วยกริยา"
+      ],
+      "examples": [
+        {
+          "show": "He fell asleep _____ the film. (while / during)\nเขาหลับระหว่างดูหนัง",
+          "notes": [
+            "ข้างหลังมีแค่คำนาม the film",
+            "ใช้ during"
+          ],
+          "answer": "He fell asleep during the film."
+        },
+        {
+          "show": "He fell asleep _____ he was watching the film. (while / during)\nเขาหลับตอนที่กำลังดูหนัง",
+          "notes": [
+            "ข้างหลังมี he was watching ครบแล้ว",
+            "ใช้ while"
+          ],
+          "answer": "He fell asleep while he was watching the film."
+        },
+        {
+          "show": "I know the man _____ lives here. (who / that he)\nฉันรู้จักผู้ชายที่อยู่ที่นี่",
+          "notes": [
+            "ข้างหลังขึ้นต้นด้วยกริยา lives ขาดประธาน",
+            "ใช้ who ส่วน that he มีประธานซ้ำสองคำ"
+          ],
+          "answer": "I know the man who lives here."
+        },
+        {
+          "show": "I know _____ the man lives here. (what / that)\nฉันรู้ว่าผู้ชายคนนั้นอยู่ที่นี่",
+          "notes": [
+            "ข้างหลัง the man lives here ครบแล้ว",
+            "ใช้ that แปลว่า ว่า"
+          ],
+          "answer": "I know that the man lives here."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "much, many, a, an, it, them: หาคำนามให้เจอก่อน",
+      "paragraphs": [
+        "คำพวกนี้ต้องเข้ากับคำนามหนึ่งตัวในประโยค ให้วงคำนามนั้นไว้ แล้วถามว่า นับเป็นชิ้นได้ไหม มีหนึ่งหรือหลาย"
+      ],
+      "examples": [
+        {
+          "show": "We don't have _____ rice left. (much / many)\nเราเหลือข้าวไม่มาก",
+          "notes": [
+            "คำนามคือ rice (ข้าว) นับเป็นชิ้นไม่ได้",
+            "ใช้ much"
+          ],
+          "answer": "We don't have much rice left."
+        },
+        {
+          "show": "We don't have _____ eggs left. (much / many)\nเราเหลือไข่ไม่กี่ฟอง",
+          "notes": [
+            "เปลี่ยนเป็น eggs (ไข่) นับได้ และมี s",
+            "ใช้ many"
+          ],
+          "answer": "We don't have many eggs left."
+        },
+        {
+          "show": "The eggs smell bad. Don't eat _____. (it / them)\nไข่เหม็นแล้ว อย่ากินนะ",
+          "notes": [
+            "คำนามอยู่คนละประโยค คือ The eggs มีหลายฟอง",
+            "ใช้ them"
+          ],
+          "answer": "The eggs smell bad. Don't eat them."
+        }
+      ],
+      "list": [
+        "much อยู่หน้าคำขั้นกว่าก็ได้ แปลว่า กว่ามาก เช่น This shop is much cheaper. (ร้านนี้ถูกกว่ามาก)",
+        "Nobody แปลว่า ไม่มีใคร ใช้กริยาของคนเดียว และไม่ใส่ not ซ้ำ เช่น Nobody likes cold soup. (ไม่มีใครชอบซุปเย็นชืด)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ตัวเลือกต่างกันหลายเรื่อง หรือมีสองช่อง: ตัดทีละเรื่อง",
+      "paragraphs": [
+        "อย่าเทียบทั้งสี่ตัวพร้อมกัน เลือกเรื่องที่แน่ใจที่สุดมาหนึ่งเรื่อง ตัดตัวที่ผิด แล้วค่อยดูเรื่องต่อไป",
+        "ถ้ามีสองช่อง ไม่จำเป็นต้องเริ่มที่ช่องแรก ช่องไหนมีคำบอกใบ้ชัดกว่า ทำช่องนั้นก่อน"
+      ],
+      "examples": [
+        {
+          "show": "The tickets _____ to you last week.\n(sent / was sent / were sent / are sent)\nตั๋วส่งไปให้คุณเมื่อสัปดาห์ที่แล้ว",
+          "notes": [
+            "ตั๋วโดนส่ง ตัด sent",
+            "last week เป็นอดีต ตัด are sent",
+            "ตั๋วมีหลายใบ ตัด was sent เหลือ were sent"
+          ],
+          "answer": "The tickets were sent to you last week."
+        },
+        {
+          "show": "Nobody knows where _____ now.\n(is he / he is / was he / he was)\nไม่มีใครรู้ว่าตอนนี้เขาอยู่ไหน",
+          "notes": [
+            "คำถามซ่อนหลัง Nobody knows ประธานมาก่อน ตัด is he กับ was he",
+            "มี now (ตอนนี้) ตัด he was เหลือ he is"
+          ],
+          "answer": "Nobody knows where he is now."
+        },
+        {
+          "show": "_____ it was late, he finished _____ the car.\n(Despite / washing, Although / to wash, Although / washing)\nถึงจะดึกแล้ว เขาก็ล้างรถจนเสร็จ",
+          "notes": [
+            "ช่องหลังชัดกว่า finished ตามด้วย V-ing ตัดตัวที่มี to wash",
+            "ช่องแรก it was late เป็นประโยค ใช้ Although"
+          ],
+          "answer": "Although it was late, he finished washing the car."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ข้อที่ให้หาที่ผิด: ตรวจกริยาก่อน และต้องบอกคำที่ถูกได้",
+      "paragraphs": [
+        "เริ่มจากกริยา ดูจำนวน เวลา และรูป ถ้ากริยาไม่ผิด ค่อยดูคำอื่นทีละตัว คำเล็กอย่าง a, of, since คำลงท้าย ly คำเทียบอย่าง bigger คำแทนชื่ออย่าง he, him และ who, which, where",
+        "ก่อนตอบ ให้พูดคำที่ถูกออกมาแทน ถ้าบอกไม่ได้ว่าควรแก้เป็นอะไร ตรงนั้นอาจไม่ผิด แค่ไม่คุ้นตา"
+      ],
+      "examples": [
+        {
+          "show": "[(A) The news] on TV [(B) were] [(C) very] [(D) surprising].\nข่าวในทีวีน่าประหลาดใจมาก",
+          "notes": [
+            "ตรวจกริยาก่อน were ใช้กับประธานหลายสิ่ง",
+            "news มี s แต่นับเป็นหนึ่ง ต้องเป็น was"
+          ],
+          "answer": "(B) were แก้เป็น was"
+        },
+        {
+          "show": "My father [(A) has worked] [(B) here] [(C) since] ten [(D) years].\nพ่อทำงานที่นี่มาสิบปีแล้ว",
+          "notes": [
+            "กริยา has worked ถูกแล้ว เพราะทำมาถึงตอนนี้",
+            "ดูคำเล็ก ten years เป็นความยาวของเวลา ต้องใช้ for"
+          ],
+          "answer": "(C) since แก้เป็น for"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "The reports that the manager asked for _____ yet, so she is very _____.\n(1) haven't finished / worried\n(2) haven't been finished / worried\n(3) haven't been finished / worrying\n(4) hasn't been finished / worried",
+      "steps": [
+        "อ่านตัวเลือก ช่องแรกเป็น finish หลายรูป ช่องหลังเป็น worried กับ worrying",
+        "ช่องหลังง่ายกว่า she (เธอ) เป็นฝ่ายรู้สึกเป็นห่วง ใช้ worried ตัดข้อ 3",
+        "ช่องแรก ขีด that the manager asked for (ที่ผู้จัดการขอ) ทิ้ง ประธานคือ The reports รายงานโดนทำให้เสร็จ ตัดข้อ 1",
+        "The reports มีหลายฉบับ ใช้ haven't ตัดข้อ 4"
+      ],
+      "answer": "ข้อ 2 haven't been finished / worried แปลว่า รายงานที่ผู้จัดการขอยังไม่เสร็จ เธอเลยเป็นห่วงมาก"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "The museum is _____ visited by school groups.\n(regular / regularly / regulate / regularity)",
+      "given": [
+        "ตัวเลือกมี regul อยู่ข้างใน ต่างกันที่ท้ายคำ เป็นคำครอบครัวเดียวกัน ให้ดูคำข้างช่องว่าง",
+        "ข้างซ้ายคือ is ข้างขวาคือ visited เป็น V3 ไม่ต้องการกริยา regulate (ควบคุม) หรือคำนาม regularity (ความสม่ำเสมอ)"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "หน้า V3 ใช้คำแบบไหน",
+        "options": [
+          {
+            "text": "regularly",
+            "why": "หน้า V3 ใช้คำ ly แปลว่า มีกลุ่มนักเรียนมาชมพิพิธภัณฑ์เป็นประจำ"
+          },
+          {
+            "text": "regular",
+            "why": "regular เป็นคำคุณศัพท์ ใช้หน้าคำนาม เช่น a regular visitor"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "The river is still low, _____ we had heavy rain last month.",
+      "given": [
+        "ตัวเลือกเป็นคำเชื่อมกับบุพบท ให้ดูหลังช่องว่าง เจอ we had ครบทั้งประธานและกริยา"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "despite",
+            "why": "despite แปลว่า ถึงแม้ ก็จริง แต่ต้องตามด้วยคำนาม"
+          },
+          {
+            "text": "because",
+            "why": "ฝนตกหนักไม่ใช่เหตุที่ทำให้น้ำน้อย"
+          },
+          {
+            "text": "during",
+            "why": "during ต้องตามด้วยคำนาม"
+          },
+          {
+            "text": "although",
+            "why": "ฝนตกหนักแต่น้ำยังน้อย สองเรื่องขัดกัน และข้างหลังเป็นประโยค"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Each of the boxes _____ before it leaves the shop.",
+        "options": [
+          {
+            "text": "are checked",
+            "why": "Each นับทีละกล่อง ใช้กริยาของหนึ่งสิ่ง"
+          },
+          {
+            "text": "is checked",
+            "why": "กล่องโดนตรวจ และ Each นับเป็นหนึ่ง แปลว่า กล่องทุกใบมีคนตรวจก่อนออกจากร้าน"
+          },
+          {
+            "text": "checks",
+            "why": "กล่องตรวจเองไม่ได้"
+          },
+          {
+            "text": "checking",
+            "why": "checking เดี่ยว ๆ เป็นกริยาหลักไม่ได้"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "If I _____ you were coming, I would have cooked _____ rice.",
+        "options": [
+          {
+            "text": "have known / more",
+            "why": "would have cooked เป็นเรื่องจบไปแล้ว ครึ่ง if ใช้ had known ไม่ใช่ have known"
+          },
+          {
+            "text": "had known / many",
+            "why": "rice นับเป็นชิ้นไม่ได้ ใช้ many ไม่ได้"
+          },
+          {
+            "text": "had known / more",
+            "why": "had + V3 คู่กับ would have + V3 และ more ใช้กับ rice ได้ แปลว่า ถ้ารู้ว่าคุณจะมา ฉันคงหุงข้าวมากกว่านี้"
+          },
+          {
+            "text": "have known / many",
+            "why": "ผิดทั้งสองช่อง ครึ่ง if ต้องเป็น had known และ rice นับไม่ได้"
+          }
+        ],
+        "answer": 2
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี อ่านตัวเลือกแล้วพูดว่าต่างกันตรงไหน",
+    "question": "The tourists were _____ by the loud noise.\n(1) surprise\n(2) surprising\n(3) surprised\n(4) surprisingly",
+    "steps": [
+      "ปิดโจทย์ไว้ก่อน ดูแค่ตัวเลือก ทุกคำมี surprise (ทำให้ประหลาดใจ) ต่างกันที่ท้ายคำ",
+      "เปิดโจทย์ ดูข้างซ้าย เจอ were ตัด surprise ที่เป็น V1 และยังไม่มีคำคุณศัพท์ตามมา ตัด surprisingly",
+      "เหลือ surprising กับ surprised ดูข้างขวา เจอ by the loud noise (เพราะเสียงดัง)",
+      "เสียงทำให้นักท่องเที่ยวรู้สึก นักท่องเที่ยวเป็นฝ่ายรู้สึก ใช้ surprised"
+    ],
+    "answer": "ข้อ 3 surprised แปลว่า นักท่องเที่ยวตกใจเสียงดัง"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gmx-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "The keys to the front door _____ on the table.",
+        "choices": [
+          "are",
+          "is",
+          "be",
+          "being"
+        ],
+        "answer": 0,
+        "steps": [
+          "ตัวเลือกเป็น be หลายรูป ให้หาประธานและนับ",
+          "ขีด to the front door ทิ้ง เหลือ The keys มีหลายดอก ใช้ are",
+          "แปลว่า กุญแจประตูหน้าอยู่บนโต๊ะ"
+        ],
+        "trap": "เห็น door อยู่ติดช่องว่าง แล้วเลือก is",
+        "why": [
+          "ประธานคือ The keys มีหลายดอก ใช้ are",
+          "is จะถูกถ้าประธานคือ door แต่ door เป็นแค่ส่วนขยาย",
+          "be ต้องเปลี่ยนเป็น is หรือ are ตามประธาน",
+          "being เดี่ยว ๆ เป็นกริยาหลักไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.question-form",
+        "stem": "_____ your brother play football every weekend?",
+        "choices": [
+          "Is",
+          "Do",
+          "Does",
+          "Has"
+        ],
+        "answer": 2,
+        "steps": [
+          "ตัวเลือกเป็นตัวช่วยหน้าประโยค ให้ดูกริยาหลังประธาน",
+          "play เป็น V1 และ every weekend เป็นเรื่องประจำ ประธานคนเดียว ใช้ Does",
+          "แปลว่า พี่ชายคุณเล่นฟุตบอลทุกสุดสัปดาห์ไหม"
+        ],
+        "trap": "แปลไทยแล้วไม่มีคำว่า does จึงใช้ Is",
+        "why": [
+          "Is ต้องตามด้วย V-ing หรือคำคุณศัพท์ แต่ตรงนี้เป็น play",
+          "Do ใช้กับหลายคน แต่ your brother มีคนเดียว",
+          "กริยาธรรมดา play และประธานคนเดียว ใช้ Does",
+          "Has ต้องตามด้วย V3"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.preposition",
+        "stem": "The bank opens _____ half past eight.",
+        "choices": [
+          "in",
+          "on",
+          "for",
+          "at"
+        ],
+        "answer": 3,
+        "steps": [
+          "ตัวเลือกเป็นบุพบท ให้ดูคำที่ตามหลัง",
+          "half past eight (แปดโมงครึ่ง) เป็นเวลานาฬิกา ใช้ at",
+          "แปลว่า ธนาคารเปิดตอนแปดโมงครึ่ง"
+        ],
+        "trap": "ไทยพูดว่า ตอน เหมือนกันหมด จึงเดา",
+        "why": [
+          "in ใช้กับเดือน ปี หรือช่วงเช้าบ่าย",
+          "on ใช้กับวันและวันที่",
+          "for บอกว่านานเท่าไร",
+          "half past eight เป็นเวลานาฬิกา ใช้ at"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.tense",
+        "stem": "When I opened the door, two cats _____ on my bed.",
+        "choices": [
+          "are sleeping",
+          "sleep",
+          "were sleeping",
+          "was sleeping"
+        ],
+        "answer": 2,
+        "steps": [
+          "ตัวเลือกเป็น sleep หลายรูป หาคำบอกเวลา เจอ When I opened เป็นอดีต",
+          "เรื่องที่กำลังเกิดอยู่แล้วมีอีกเรื่องแทรก ใช้ was หรือ were + V-ing และแมวมีสองตัว",
+          "แปลว่า ตอนที่ฉันเปิดประตู แมวสองตัวกำลังนอนอยู่บนเตียงฉัน"
+        ],
+        "trap": "ดูเวลาแล้ว แต่ลืมนับแมว",
+        "why": [
+          "opened เป็นอดีต อีกครึ่งต้องเป็นอดีตด้วย",
+          "sleep ใช้กับเรื่องประจำ ไม่ใช่ตอนที่เปิดประตูเมื่อนั้น",
+          "แมวกำลังนอนอยู่ ตอนที่ฉันเปิดประตู",
+          "two cats มีสองตัว ใช้ was ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.comparison",
+        "stem": "Our house is _____ in the street. It was built in 1890.",
+        "choices": [
+          "the oldest",
+          "as old as",
+          "older than",
+          "the most oldest"
+        ],
+        "answer": 0,
+        "steps": [
+          "ตัวเลือกเป็น old หลายแบบ ให้ดูว่าเทียบกี่สิ่ง",
+          "in the street คือเทียบทั้งถนน ใช้ the oldest",
+          "แปลว่า บ้านเราเก่าที่สุดในถนนนี้ สร้างเมื่อปี 1890"
+        ],
+        "trap": "ใส่ most ซ้ำเพราะอยากเน้นว่า ที่สุด",
+        "why": [
+          "เทียบกับทุกหลังในถนน ใช้ the + est",
+          "as old as ต้องตามด้วยสิ่งที่เทียบ ไม่ใช่ in the street",
+          "older than ต้องตามด้วยสิ่งที่เทียบ ไม่ใช่ in the street",
+          "ใช้ most กับ est พร้อมกันไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.quantifier",
+        "stem": "There isn't _____ milk in the fridge, so I can't make a cake.",
+        "choices": [
+          "many",
+          "few",
+          "a few",
+          "much"
+        ],
+        "answer": 3,
+        "steps": [
+          "ตัวเลือกเป็นคำบอกจำนวน ให้หาคำนามข้างหลัง",
+          "milk (นม) นับเป็นชิ้นไม่ได้ ใช้ much",
+          "แปลว่า ในตู้เย็นมีนมไม่มาก ฉันเลยทำเค้กไม่ได้"
+        ],
+        "trap": "แปลว่า ไม่มาก แล้วเลือก many",
+        "why": [
+          "many ใช้กับของที่นับได้",
+          "few ใช้กับของที่นับได้ และมีความหมายว่าไม่อยู่แล้ว",
+          "a few ใช้กับของที่นับได้",
+          "milk นับเป็นชิ้นไม่ได้ และเป็นปฏิเสธ ใช้ much"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.modal",
+        "stem": "This pen is a gift. You can keep it, so you _____ give it back.",
+        "choices": [
+          "must not",
+          "don't have to",
+          "must",
+          "have to"
+        ],
+        "answer": 1,
+        "steps": [
+          "ตัวเลือกเป็นตัวช่วย ให้อ่านความหมายทั้งเรื่อง",
+          "You can keep it (เก็บไว้ได้) คือไม่จำเป็นต้องคืน",
+          "แปลว่า ปากกานี้เป็นของขวัญ คุณเก็บไว้ได้ ไม่ต้องคืน"
+        ],
+        "trap": "คิดว่า must not กับ don't have to แปลเหมือนกัน",
+        "why": [
+          "must not แปลว่า ห้าม แต่ไม่มีใครห้ามคืน แค่ไม่ต้องคืน",
+          "เก็บไว้ได้ จึงไม่จำเป็นต้องคืน",
+          "must แปลว่า ต้อง ขัดกับ You can keep it",
+          "have to แปลว่า ต้อง ขัดกับของขวัญ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.word-form",
+        "stem": "The two brothers look _____ different.",
+        "choices": [
+          "complete",
+          "completion",
+          "completes",
+          "completely"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำครอบครัวเดียวกัน ให้ดูคำข้าง ๆ",
+          "ข้างขวาคือ different (ต่างกัน) เป็นคำคุณศัพท์ คำที่มาขยายลงท้าย ly",
+          "แปลว่า พี่น้องสองคนนี้หน้าตาต่างกันสิ้นเชิง"
+        ],
+        "trap": "เห็น look แล้วเลือกคำคุณศัพท์ โดยไม่ดู different",
+        "why": [
+          "หลัง look ใช้คำคุณศัพท์ก็จริง แต่ตรงนั้นคือ different แล้ว",
+          "completion เป็นคำนาม วางหน้า different ไม่ได้",
+          "completes เป็นกริยา แต่มี look แล้ว",
+          "ขยาย different ที่เป็นคำคุณศัพท์ ใช้คำ ly"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.passive",
+        "stem": "The last bus _____ to arrive at nine.",
+        "choices": [
+          "expects",
+          "is expecting",
+          "is expected",
+          "is expect"
+        ],
+        "answer": 2,
+        "steps": [
+          "ตัวเลือกเป็น expect หลายรูป ถามว่ารถทำเองหรือโดนทำ",
+          "รถโดนคาด คือมีคนคาดว่ามันจะมาถึง ใช้ is expected to",
+          "แปลว่า คาดว่ารถเมล์คันสุดท้ายจะมาถึงตอนสามทุ่ม"
+        ],
+        "trap": "รู้ว่าต้องมี is แต่ลืมเติม ed",
+        "why": [
+          "รถเมล์คาดหวังเองไม่ได้",
+          "รถเมล์คาดหวังเองไม่ได้",
+          "คนคาดว่ารถจะมาถึง ใช้ is expected to",
+          "หลัง is ต้องเป็น V3 ไม่ใช่ V1"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "My aunt _____ in three countries since she left school.",
+        "choices": [
+          "has worked",
+          "works",
+          "is working",
+          "have worked"
+        ],
+        "answer": 0,
+        "steps": [
+          "ตัวเลือกเป็น work หลายรูป หาคำบอกเวลา เจอ since (ตั้งแต่)",
+          "since ใช้กับ has + V3 และป้ามีคนเดียว",
+          "แปลว่า ป้าฉันทำงานมาแล้วสามประเทศตั้งแต่เรียนจบ"
+        ],
+        "trap": "ตอนนี้ป้ายังทำงานอยู่ จึงใช้ is working",
+        "why": [
+          "since บอกว่าเริ่มตอนนั้นแล้วยาวมาถึงตอนนี้",
+          "works ใช้กับเรื่องประจำ ไม่เข้ากับ since she left school",
+          "is working บอกแค่ตอนนี้ ไม่ได้นับตั้งแต่เรียนจบ",
+          "My aunt มีคนเดียว ใช้ has"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "My son is afraid of _____ his new glasses again.",
+        "choices": [
+          "lose",
+          "lost",
+          "losing",
+          "to lose"
+        ],
+        "answer": 2,
+        "steps": [
+          "ดูคำหน้าช่องว่าง เจอ of เป็นบุพบท",
+          "หลังบุพบทใช้ V-ing คือ losing",
+          "แปลว่า ลูกชายฉันกลัวทำแว่นใหม่หายอีก"
+        ],
+        "trap": "เห็น again แล้วเลือก lost",
+        "why": [
+          "หลังบุพบทใช้ V1 ไม่ได้",
+          "again ชวนให้คิดว่าเคยหายแล้ว แต่หลัง of ต้องเป็น V-ing",
+          "of เป็นบุพบท ตามด้วย V-ing",
+          "afraid to lose ใช้ได้ถ้าไม่มี of แต่ตรงนี้มี of แล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "Take a coat, _____ you will be cold tonight.",
+        "choices": [
+          "or",
+          "so",
+          "because of",
+          "despite"
+        ],
+        "answer": 0,
+        "steps": [
+          "ตัวเลือกเป็นคำเชื่อม ดูข้างหลัง you will be cold เป็นประโยค ตัด because of กับ despite",
+          "แปลสองครึ่ง เอาเสื้อไป ไม่อย่างนั้นจะหนาว ใช้ or",
+          "แปลว่า เอาเสื้อโค้ตไปด้วย ไม่อย่างนั้นคืนนี้จะหนาว"
+        ],
+        "trap": "รู้จัก or แค่ความหมายว่า หรือ",
+        "why": [
+          "or ในคำเตือนแปลว่า ไม่อย่างนั้น",
+          "หนาวไม่ได้เป็นผลของการเอาเสื้อไป",
+          "you will be เป็นประโยค because of ต้องตามด้วยคำนาม",
+          "despite ต้องตามด้วยคำนาม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "If I _____ you were ill, I would have visited you.",
+        "choices": [
+          "have known",
+          "know",
+          "would know",
+          "had known"
+        ],
+        "answer": 3,
+        "steps": [
+          "มี if ให้ดูอีกครึ่ง เจอ would have visited",
+          "เรื่องจบไปแล้ว ครึ่ง if ใช้ had known",
+          "แปลว่า ถ้าฉันรู้ว่าคุณป่วย ฉันคงไปเยี่ยมแล้ว"
+        ],
+        "trap": "เห็น would have ข้างหลัง แล้วใส่ have ให้เหมือนกัน",
+        "why": [
+          "ครึ่ง if ของเรื่องที่จบไปแล้วใช้ had ไม่ใช้ have",
+          "know คู่กับ will + V1",
+          "ครึ่งที่มี if ไม่ใส่ would",
+          "would have visited คู่กับ had + V3"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Don't help Jim. He wants to do it all by _____.",
+        "choices": [
+          "him",
+          "himself",
+          "his",
+          "he"
+        ],
+        "answer": 1,
+        "steps": [
+          "ตัวเลือกเป็นคำแทน Jim ให้ดูที่และความหมาย",
+          "อย่าช่วย เขาอยากทำเอง by himself",
+          "แปลว่า อย่าช่วยจิม เขาอยากทำทั้งหมดด้วยตัวเอง"
+        ],
+        "trap": "รู้ว่าหลัง by ใช้ him แล้วไม่ดูความหมาย",
+        "why": [
+          "by him แปลว่าโดยผู้ชายอีกคน ไม่ได้แปลว่าทำเอง",
+          "by himself แปลว่า ด้วยตัวเอง",
+          "his ต้องมีคำนามตามหลัง หรือแปลว่า ของเขา",
+          "หลังบุพบท by ใช้ he ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.relative-clause",
+        "stem": "The man _____ car was stolen has _____ the police.",
+        "choices": [
+          "who / called",
+          "whose / call",
+          "whose / called",
+          "who / calling"
+        ],
+        "answer": 2,
+        "steps": [
+          "ช่องหลังอยู่หลัง has ใช้ V3 เหลือตัวที่มี called",
+          "ช่องแรกตามด้วย car (รถ) เป็นรถของเขา ใช้ whose",
+          "แปลว่า ผู้ชายที่รถโดนขโมยโทรหาตำรวจแล้ว"
+        ],
+        "trap": "ทำช่องหลังถูก แล้วเห็น The man จึงใส่ who",
+        "why": [
+          "ช่องแรกตามด้วยคำนาม car ต้องใช้ whose",
+          "หลัง has ต้องเป็น V3 ไม่ใช่ V1",
+          "car เป็นรถของเขา และหลัง has ใช้ V3",
+          "ผิดทั้งสองช่อง car เป็นรถของเขา และหลัง has ไม่ใช้ V-ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-016",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.participle",
+        "stem": "_____ by the thunder, the dog wanted _____ under the bed.",
+        "choices": [
+          "Frightening / to hide",
+          "Frightened / to hide",
+          "Frightened / hide",
+          "Frightening / hide"
+        ],
+        "answer": 1,
+        "steps": [
+          "ช่องแรก ประธานหลังจุลภาคคือ the dog และมี by the thunder (เสียงฟ้าร้อง) หมาเป็นฝ่ายกลัว ใช้ Frightened",
+          "ช่องหลังอยู่หลัง wanted (อยาก) ใช้ to hide",
+          "แปลว่า หมากลัวเสียงฟ้าร้อง เลยอยากไปซ่อนใต้เตียง"
+        ],
+        "trap": "เห็นว่าอยู่ต้นประโยค แล้วเลือก V-ing",
+        "why": [
+          "Frightening แปลว่าหมาทำให้ฟ้าร้องกลัว",
+          "หมาโดนทำให้กลัว และ wanted ตามด้วย to + V1",
+          "หลัง wanted ต้องมี to",
+          "ผิดทั้งสองช่อง หมาเป็นฝ่ายกลัว และหลัง wanted ต้องมี to"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.wh-clause",
+        "stem": "I don't know _____ he is late, but he _____ me that he is on the bus.",
+        "choices": [
+          "why / said",
+          "what / told",
+          "what / said",
+          "why / told"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องหลังชัดกว่า ตามด้วย me ใช้ told",
+          "ช่องแรก he is late ครบแล้ว สิ่งที่ไม่รู้คือเหตุ ใช้ why",
+          "แปลว่า ฉันไม่รู้ว่าทำไมเขามาสาย แต่เขาบอกฉันว่าอยู่บนรถเมล์แล้ว"
+        ],
+        "trap": "ไทยพูดว่า บอก จึงเลือก said",
+        "why": [
+          "ช่องหลังตามด้วย me ต้องใช้ told",
+          "he is late ครบแล้ว ไม่ขาดอะไรให้ what",
+          "ผิดทั้งสองช่อง he is late ครบแล้ว และ me ต้องคู่กับ told",
+          "ไม่รู้เหตุใช้ why และมีคนฟัง me ใช้ told"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmx-018",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.article",
+        "stem": "Which marked part is NOT correct?\n\nShe [(A) has been] [(B) an] teacher [(C) for] twenty [(D) years].",
+        "choices": [
+          "(A) has been",
+          "(B) an",
+          "(C) for",
+          "(D) years"
+        ],
+        "answer": 1,
+        "steps": [
+          "ตรวจกริยาก่อน has been คู่กับ for twenty years ถูก",
+          "ดูคำเล็ก an ใช้หน้าเสียงสระ แต่ teacher ไม่ใช่ ต้องเป็น a teacher",
+          "แปลว่า เธอเป็นครูมายี่สิบปีแล้ว"
+        ],
+        "trap": "สงสัย has been ก่อน เพราะดูยากกว่า",
+        "why": [
+          "เป็นครูมาถึงตอนนี้ ใช้ has been ถูกแล้ว",
+          "teacher ขึ้นต้นด้วยเสียง ท ไม่ใช่เสียงสระ ใช้ a",
+          "twenty years เป็นความยาวของเวลา ใช้ for ถูกแล้ว",
+          "ยี่สิบปี มี s ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gmx-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.preposition-pair",
+        "stem": "Which sentence has a mistake?",
+        "choices": [
+          "The price depends from the size.",
+          "My sister is good at drawing.",
+          "We are waiting for the doctor.",
+          "This soup is different from yours."
+        ],
+        "answer": 0,
+        "steps": [
+          "กริยาถูกหมดแล้ว ให้ดูคำเล็กที่เป็นคู่",
+          "depend คู่กับ on",
+          "ที่ถูกคือ The price depends on the size. (ราคาขึ้นอยู่กับขนาด)"
+        ],
+        "trap": "แปลจากไทยแล้วคิดว่า from ใช้ได้",
+        "why": [
+          "depend คู่กับ on ต้องเป็น depends on",
+          "good at (เก่งเรื่อง) ถูกแล้ว",
+          "wait for (รอ) ถูกแล้ว",
+          "different from (ต่างจาก) ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gmx-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.reported-speech",
+        "stem": "Which marked part is NOT correct?\n\nThe guard [(A) asked] us where [(B) were we] going and [(C) told] us [(D) to wait].",
+        "choices": [
+          "(A) asked",
+          "(B) were we",
+          "(C) told",
+          "(D) to wait"
+        ],
+        "answer": 1,
+        "steps": [
+          "ตรวจกริยาทีละตัว asked กับ told เป็นอดีตเหมือนกัน ถูก",
+          "where were we going เรียงแบบคำถามจริง ต้องเป็น where we were going",
+          "แปลว่า ยามถามว่าเรากำลังจะไปไหน แล้วบอกให้รอ"
+        ],
+        "trap": "เห็น where แล้วคิดว่าต้องเอา were ขึ้นก่อน",
+        "why": [
+          "asked us (ถามเรา) ถูกแล้ว",
+          "คำถามที่เล่าต่อ ประธานมาก่อน ต้องเป็น we were",
+          "มีคนฟัง us ตามมา ใช้ told ถูกแล้ว",
+          "told + คน + to + V1 ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-mixed-t01",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.word-form",
+        "stem": "A question has these four choices: danger / dangerous / dangerously / endanger\n\nWhat should you check first?",
+        "choices": [
+          "the time words",
+          "the number of people",
+          "the words next to the blank",
+          "the first word of the sentence"
+        ],
+        "answer": 2,
+        "steps": [
+          "ตัวเลือกมี danger (อันตราย) อยู่ข้างในทุกคำ เป็นคำครอบครัวเดียวกัน",
+          "ให้ดูคำที่อยู่ติดช่องว่าง เช่น มีคำนามตามหลังใช้ dangerous"
+        ],
+        "trap": "มองหาคำบอกเวลาทุกข้อโดยไม่ดูตัวเลือก",
+        "why": [
+          "คำบอกเวลาช่วยเลือกรูปกริยา แต่ตัวเลือกนี้ต่างกันที่ชนิดของคำ",
+          "จำนวนคนช่วยเลือก is กับ are",
+          "ต่างกันที่ชนิดของคำ คำข้าง ๆ บอกว่าต้องใช้ชนิดไหน",
+          "คำแรกไม่ได้บอกว่าตรงช่องว่างต้องเป็นคำชนิดไหน"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-mixed-t02",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.sentence",
+        "stem": "(1) My father very tired.\n(2) She is works here.\n(3) The children are hungry.\n(4) It is hot today.\n\nHow many of these sentences are correct?",
+        "choices": [
+          "Two",
+          "One",
+          "Three",
+          "Four"
+        ],
+        "answer": 0,
+        "steps": [
+          "นับกริยาหลัก ต้องมีหนึ่งตัวพอดี",
+          "(1) ไม่มีกริยา ต้องเป็น is very tired (2) is กับ works ชนกัน ต้องตัด is",
+          "(3) เด็ก ๆ หิว (4) วันนี้ร้อน ถูกทั้งคู่"
+        ],
+        "trap": "แปลไทยได้ความ จึงคิดว่าถูก",
+        "why": [
+          "ถูกคือ (3) กับ (4)",
+          "(3) มี are และ (4) มี is ครบทั้งคู่",
+          "(1) ไม่มีกริยา และ (2) มีกริยาสองตัวติดกัน",
+          "(1) กับ (2) ผิด"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-mixed-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "\"My cousin _____ here yesterday.\"\n\nWhich words fit the blank?\n\n(1) came\n(2) has come\n(3) was\n(4) comes",
+        "choices": [
+          "(1) only",
+          "(1) and (2)",
+          "(2) and (4)",
+          "(1) and (3)"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำบอกเวลาคือ yesterday (เมื่อวาน) ต้องเป็น V2",
+          "came เป็น V2 ของ come และ was เป็นอดีตของ is",
+          "แปลว่า เมื่อวานลูกพี่ลูกน้องฉันมาที่นี่ หรือ อยู่ที่นี่"
+        ],
+        "trap": "หา V2 เจอตัวเดียวแล้วหยุด",
+        "why": [
+          "was ก็เป็นอดีต แปลว่า อยู่ที่นี่เมื่อวาน",
+          "has + V3 ใช้กับ yesterday ไม่ได้",
+          "has come กับ comes ใช้กับ yesterday ไม่ได้",
+          "yesterday ใช้ V2 คือ came กับ was"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-mixed-t04",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.comparison",
+        "stem": "Put these words in the right order.\n\nas / my bag / heavy / is / yours / not / as",
+        "choices": [
+          "My bag is as not heavy as yours.",
+          "My bag is not as heavy as yours.",
+          "My bag is not heavy as as yours.",
+          "My bag as heavy is not as yours."
+        ],
+        "answer": 1,
+        "steps": [
+          "My bag is not แล้วตามด้วย as ... as",
+          "ตรงกลางคือ heavy และจบด้วย yours",
+          "แปลว่า กระเป๋าฉันไม่หนักเท่าของคุณ"
+        ],
+        "trap": "วาง as สองตัวติดกัน",
+        "why": [
+          "not ต้องติดหลัง is",
+          "as heavy as อยู่หน้าสิ่งที่เอามาเทียบ",
+          "heavy ต้องอยู่ระหว่าง as สองตัว",
+          "is not ต้องอยู่หลังประธาน"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-mixed-t05",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.modal",
+        "stem": "You work in a library. A boy opens a bag of chips. Food is not allowed.\n\nWhat do you tell him?",
+        "choices": [
+          "You don't have to eat in here.",
+          "You must not to eat in here.",
+          "You must not eat in here.",
+          "You didn't have to eat in here."
+        ],
+        "answer": 2,
+        "steps": [
+          "Food is not allowed (ไม่อนุญาตให้นำอาหารเข้า) คือห้าม",
+          "ห้ามใช้ must not + V1",
+          "แปลว่า ห้ามกินในนี้นะ"
+        ],
+        "trap": "คิดว่า don't have to สุภาพกว่า โดยไม่รู้ว่าความหมายเปลี่ยน",
+        "why": [
+          "แปลว่า ไม่จำเป็นต้องกินที่นี่ จะกินก็ได้",
+          "หลัง must not ใช้ V1 ไม่มี to",
+          "must not แปลว่า ห้าม",
+          "พูดถึงอดีต และไม่ได้ห้าม"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-mixed-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conditional",
+        "stem": "Which two halves go together?",
+        "choices": [
+          "If it rains tonight, / we would stay at home yesterday.",
+          "If I had wings, / I would fly to work.",
+          "If she had called, / I will help her.",
+          "If you will heat ice, / it melts."
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูกริยาครึ่ง if แล้วหาคู่ของมัน",
+          "had เป็น V2 คู่กับ would fly",
+          "แปลว่า ถ้าฉันมีปีก ฉันคงบินไปทำงาน"
+        ],
+        "trap": "ดูแต่ความหมาย ไม่ดูคู่ของกริยา",
+        "why": [
+          "yesterday ไม่เข้ากับคืนนี้ และ V1 คู่กับ will",
+          "V2 คู่กับ would + V1 เป็นเรื่องสมมติ",
+          "had + V3 คู่กับ would have + V3",
+          "ครึ่ง if ไม่ใส่ will"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-mixed-t07",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "The missing word is \"on.\"\n\nWhich sentence is it?",
+        "choices": [
+          "Our shop is closed _____ Sundays.",
+          "I like to walk _____ the morning.",
+          "The cat goes out _____ night.",
+          "It rains a lot _____ August."
+        ],
+        "answer": 0,
+        "steps": [
+          "on ใช้กับวันและวันที่",
+          "Sundays คือวันอาทิตย์",
+          "แปลว่า ร้านเราปิดทุกวันอาทิตย์"
+        ],
+        "trap": "จำว่าบอกเวลาใช้คำไหนก็ได้",
+        "why": [
+          "วันใช้ on",
+          "ช่วงเช้าใช้ in the morning",
+          "กลางคืนใช้ at night",
+          "เดือนใช้ in"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-mixed-t08",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.passive",
+        "stem": "A: \"Sue drove to the airport.\"\nB: \"Sue was driven to the airport.\"\n\nIn which sentence did somebody else drive?",
+        "choices": [
+          "Only A",
+          "Both A and B",
+          "Neither A nor B",
+          "Only B"
+        ],
+        "answer": 3,
+        "steps": [
+          "A drove เป็น V2 ซูขับเอง",
+          "B was driven เป็น be + V3 มีคนขับพาซูไป",
+          "คนอื่นขับคือ B"
+        ],
+        "trap": "เห็น Sue เป็นประธานทั้งคู่ แล้วคิดว่าซูขับทั้งสองประโยค",
+        "why": [
+          "ใน A ซูขับเอง",
+          "ใน A ประธานทำเอง ไม่มีคนอื่น",
+          "ใน B มี was + V3 บอกว่าคนอื่นทำ",
+          "was driven คือซูโดนขับพาไป คนอื่นเป็นคนขับ"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-mixed-t09",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "\"Although she was tired, but she finished the race.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Take out \"but.\"",
+          "Change \"but\" to \"so.\"",
+          "Change \"Although\" to \"Despite.\"",
+          "Change \"was\" to \"is.\""
+        ],
+        "answer": 0,
+        "steps": [
+          "มี Although กับ but สองตัว ทั้งที่มีแค่สองครึ่ง",
+          "ตัดตัวใดตัวหนึ่งออก",
+          "แปลว่า ถึงจะเหนื่อย เธอก็วิ่งจนจบ"
+        ],
+        "trap": "ไทยพูดว่า ถึงแม้ ... แต่ จึงไม่เห็นว่าผิด",
+        "why": [
+          "Although เชื่อมสองครึ่งแล้ว ไม่ต้องมี but",
+          "Although ก็ยังเชื่อมอยู่แล้ว ใส่ so จะซ้ำอีก",
+          "Despite ต้องตามด้วยคำนาม และ but ก็ยังเกิน",
+          "finished เป็นอดีต was ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-mixed-t10",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "My father stopped _____ ten years ago. He feels much _____ now.",
+        "choices": [
+          "to smoke / better",
+          "smoking / better",
+          "smoking / good",
+          "to smoke / good"
+        ],
+        "answer": 1,
+        "steps": [
+          "ช่องแรก เลิกทำอะไร ใช้ stop + V-ing",
+          "ช่องหลังมี much (กว่ามาก) ตามด้วยขั้นกว่า better",
+          "แปลว่า พ่อฉันเลิกสูบบุหรี่เมื่อสิบปีก่อน ตอนนี้รู้สึกดีขึ้นมาก"
+        ],
+        "trap": "stop to smoke กับ stop smoking จำสลับกัน",
+        "why": [
+          "stopped to smoke แปลว่า หยุดเพื่อสูบบุหรี่",
+          "เลิกสูบใช้ stop + V-ing และ much ใช้กับ better",
+          "much ต้องตามด้วยคำขั้นกว่า คือ better",
+          "ผิดทั้งสองช่อง เลิกสูบคือ stop smoking และ much good ใช้ไม่ได้"
+        ],
+        "form": "gap"
+      }
+    ]
+  }
+}

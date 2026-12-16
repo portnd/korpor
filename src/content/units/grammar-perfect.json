@@ -1,0 +1,1529 @@
+{
+  "id": "grammar-perfect",
+  "skill": "en-grammar",
+  "order": 1105,
+  "title": "ทำแล้วหรือยัง ทำมานานแค่ไหน: ใช้ have, has, had คู่กับ V3",
+  "minutes": 15,
+  "goal": "เลือกได้ว่าเมื่อไรใช้ has done, did, had done หรือ will have done โดยดูจากคำบอกเวลาและลำดับของเรื่อง",
+  "patterns": [
+    "en-grammar.perfect"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "My aunt _____ in this village since 1998.",
+        "options": [
+          {
+            "text": "has lived",
+            "why": "since 1998 แปลว่า ตั้งแต่ปี 1998 ป้าเริ่มอยู่ตั้งแต่ตอนนั้นและยังอยู่ถึงตอนนี้ จึงใช้ has lived แปลว่า ป้าอยู่หมู่บ้านนี้มาตั้งแต่ปี 1998"
+          },
+          {
+            "text": "lived",
+            "why": "lived เป็นอดีตที่จบไปแล้ว แต่ since 1998 (ตั้งแต่ปี 1998) นับยาวมาถึงตอนนี้"
+          },
+          {
+            "text": "lives",
+            "why": "lives บอกแค่ว่าตอนนี้อยู่ที่นี่ ไม่ได้บอกว่าอยู่มานาน จึงไม่เข้ากับ since (ตั้งแต่)"
+          },
+          {
+            "text": "is living",
+            "why": "is living แปลว่าตอนนี้กำลังอยู่ ไม่ได้นับย้อนไปถึงปี 1998"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "V3 คือรูปที่ใช้คู่กับ have, has, had",
+      "paragraphs": [
+        "กริยาหนึ่งตัวมี V1 เช่น go และ V2 เช่น went ซึ่งเป็นรูปอดีต รูปที่สามเรียกว่า V3 เช่น gone บทนี้ใช้ V3 คู่กับ have, has หรือ had เช่น He has gone home. (เขากลับบ้านไปแล้ว)",
+        "กริยาที่ V2 เติม ed ไม่ต้องจำเพิ่ม V3 หน้าตาเหมือน V2 เช่น work, worked, worked ที่ต้องจำคือกลุ่มที่ V3 ไม่เหมือน V2 ให้อ่านเรียงสามคำจนติดปาก"
+      ],
+      "table": {
+        "head": [
+          "V1",
+          "V2",
+          "V3"
+        ],
+        "rows": [
+          [
+            "go ไป",
+            "went",
+            "gone"
+          ],
+          [
+            "come มา",
+            "came",
+            "come"
+          ],
+          [
+            "see เห็น",
+            "saw",
+            "seen"
+          ],
+          [
+            "eat กิน",
+            "ate",
+            "eaten"
+          ],
+          [
+            "take เอาไป ใช้เวลา",
+            "took",
+            "taken"
+          ],
+          [
+            "give ให้",
+            "gave",
+            "given"
+          ],
+          [
+            "write เขียน",
+            "wrote",
+            "written"
+          ],
+          [
+            "break ทำแตก หัก",
+            "broke",
+            "broken"
+          ],
+          [
+            "begin เริ่ม",
+            "began",
+            "begun"
+          ],
+          [
+            "know รู้จัก รู้",
+            "knew",
+            "known"
+          ],
+          [
+            "do ทำ",
+            "did",
+            "done"
+          ],
+          [
+            "be เป็น อยู่",
+            "was, were",
+            "been"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "She has _____ a long letter. (wrote / written)\nเธอเขียนจดหมายยาวฉบับหนึ่งแล้ว",
+          "notes": [
+            "ข้างหน้าช่องว่างคือ has ต้องตามด้วย V3",
+            "write, wrote, written ตัวที่สามคือ written"
+          ],
+          "answer": "She has written a long letter."
+        },
+        {
+          "show": "She _____ a long letter last night. (wrote / written)\nเมื่อคืนเธอเขียนจดหมายยาวฉบับหนึ่ง",
+          "notes": [
+            "คราวนี้ไม่มี has อยู่ข้างหน้า และมี last night (เมื่อคืน)",
+            "V3 อยู่ตัวเดียวเป็นกริยาหลักไม่ได้ ต้องใช้ V2"
+          ],
+          "answer": "She wrote a long letter last night. มี has ใช้ written ไม่มี has ใช้ wrote"
+        },
+        {
+          "show": "The bus has _____. (came / come)\nรถเมล์มาแล้ว",
+          "notes": [
+            "หลัง has ใช้ V3",
+            "come, came, come ตัวที่สามกลับไปเหมือนตัวแรก"
+          ],
+          "answer": "The bus has come."
+        }
+      ],
+      "list": [
+        "กลุ่มที่ V2 กับ V3 เหมือนกัน: buy (ซื้อ) bought, make (ทำ) made, leave (ออกจาก) left, find (หาเจอ) found, lose (ทำหาย) lost, send (ส่ง) sent, meet (พบ) met",
+        "กลุ่มเดียวกันอีก: say (พูด) said, tell (บอก) told, sell (ขาย) sold, pay (จ่าย) paid, have (มี) had, get (ได้ ถึง) got ซึ่งคนอเมริกันใช้ V3 ว่า gotten",
+        "กลุ่มที่เหมือนกันทั้งสามรูป: cut (ตัด) put (วาง) hit (ชน ตี) และ read (อ่าน)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เริ่มในอดีตแล้วยาวมาถึงตอนนี้: has หรือ have + V3",
+      "paragraphs": [
+        "He has worked here since May. แปลว่า เขาทำงานที่นี่มาตั้งแต่เดือนพฤษภาคม เริ่มในอดีต และตอนนี้ก็ยังทำอยู่ เรื่องแบบนี้ใช้ has หรือ have + V3",
+        "has ใช้กับประธานคนเดียวหรือสิ่งเดียว ส่วน have ใช้กับหลายคน และใช้กับ I กับ you",
+        "ไทยพูดว่า เขาทำงานที่นี่มาห้าปี กริยาไม่เปลี่ยน คนไทยจึงมักเขียน He works here for five years. ซึ่งผิด ต้องเป็น He has worked here for five years."
+      ],
+      "table": {
+        "head": [
+          "คำบอกเวลา",
+          "ตามด้วย",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "since (ตั้งแต่)",
+            "จุดที่เริ่ม เช่น Monday, 2018",
+            "She has been ill since Monday. เธอป่วยมาตั้งแต่วันจันทร์"
+          ],
+          [
+            "for (เป็นเวลา)",
+            "ความยาว เช่น three days",
+            "She has been ill for three days. เธอป่วยมาสามวันแล้ว"
+          ],
+          [
+            "How long (นานแค่ไหน)",
+            "คำถาม",
+            "How long has she been ill? เธอป่วยมานานแค่ไหนแล้ว"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "We _____ this fan for ten years, and it still works well. (had / have had)\nเราใช้พัดลมตัวนี้มาสิบปีแล้ว และยังใช้ได้ดี",
+          "notes": [
+            "for ten years คือเป็นเวลาสิบปี และยังมีพัดลมอยู่ตอนนี้ จึงใช้ have + V3",
+            "have ตัวแรกเป็นตัวช่วย ส่วน V3 ของ have (มี) คือ had รวมกันเป็น have had"
+          ],
+          "answer": "We have had this fan for ten years. เห็น have had ติดกันไม่ต้องตกใจ เป็นรูปที่ถูก"
+        },
+        {
+          "show": "He _____ here for ten years, but he left in 2020. (worked / has worked)\nเขาทำงานที่นี่สิบปี แต่เขาออกไปเมื่อปี 2020",
+          "notes": [
+            "มี for ten years เหมือนกัน แต่ครึ่งหลังบอกว่าออกไปแล้ว",
+            "เรื่องไม่ได้ยาวมาถึงตอนนี้ จึงใช้ V2"
+          ],
+          "answer": "He worked here for ten years. เจอ for ต้องถามต่อว่า ตอนนี้ยังเป็นอยู่ไหม"
+        },
+        {
+          "show": "I have known Nid since we _____ children. (were / have been)\nฉันรู้จักนิดมาตั้งแต่เรายังเด็ก",
+          "notes": [
+            "หลัง since เป็นจุดเริ่ม คือตอนเป็นเด็ก ซึ่งผ่านไปแล้ว",
+            "จุดเริ่มใช้ V2 ส่วนเรื่องที่ยาวมาถึงตอนนี้ใช้ have known"
+          ],
+          "answer": "since we were children ครึ่งหลักใช้ have + V3 ครึ่งหลัง since ใช้ V2"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ทำแล้ว ยังไม่ทำ เคยทำ: already, yet, ever, never",
+      "paragraphs": [
+        "I have lost my key. แปลว่า ฉันทำกุญแจหาย ประโยคนี้ไม่ได้บอกว่าหายเมื่อไร บอกแค่ว่าตอนนี้ไม่มีกุญแจ เรื่องที่เกิดแล้วและสำคัญกับตอนนี้ ใช้ have หรือ has + V3"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า และวางตรงไหน",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "already",
+            "แล้ว มักวางหน้า V3",
+            "She has already paid. เธอจ่ายแล้ว"
+          ],
+          [
+            "just",
+            "เพิ่ง วางหน้า V3",
+            "He has just called. เขาเพิ่งโทรมา"
+          ],
+          [
+            "yet",
+            "หรือยัง ยังไม่ วางท้ายคำถามหรือประโยคที่มี not",
+            "Have you eaten yet? กินหรือยัง / I have not eaten yet. ฉันยังไม่ได้กิน"
+          ],
+          [
+            "ever",
+            "เคย ใช้ในคำถาม วางหน้า V3",
+            "Have you ever seen snow? คุณเคยเห็นหิมะไหม"
+          ],
+          [
+            "never",
+            "ไม่เคย ไม่ต้องมี not อีก",
+            "I have never seen snow. ฉันไม่เคยเห็นหิมะ"
+          ],
+          [
+            "so far",
+            "จนถึงตอนนี้",
+            "We have sold ten tickets so far. จนถึงตอนนี้เราขายตั๋วได้สิบใบ"
+          ],
+          [
+            "lately",
+            "ช่วงนี้ วางท้ายประโยค",
+            "I have been busy lately. ช่วงนี้ฉันยุ่ง"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: Is the report ready?\nB: No, I haven't finished it _____. (already / yet)\nรายงานเสร็จไหม ยังเลย ฉันยังทำไม่เสร็จ",
+          "notes": [
+            "haven't ย่อจาก have not ประโยคนี้จึงเป็นประโยคไม่",
+            "ความหมายคือ ยังไม่เสร็จ ใช้ yet วางท้ายประโยค"
+          ],
+          "answer": "I haven't finished it yet. ถ้าเสร็จแล้วจึงพูดว่า I have already finished it."
+        },
+        {
+          "show": "Mum is not at home. She _____ to the market. (has gone / has been)\nแม่ไม่อยู่บ้าน แม่ไปตลาด",
+          "notes": [
+            "has gone to แปลว่า ไปแล้วและยังไม่กลับ",
+            "has been to แปลว่า เคยไป หรือไปมาแล้ว ตอนนี้กลับมาแล้ว",
+            "แม่ไม่อยู่บ้าน แปลว่ายังไม่กลับ"
+          ],
+          "answer": "She has gone to the market."
+        },
+        {
+          "show": "Mum is cooking the fish now. She _____ to the market. (has gone / has been)\nแม่กำลังทำปลาอยู่ แม่ไปตลาดมาแล้ว",
+          "notes": [
+            "ตอนนี้แม่ทำปลาอยู่ แปลว่ากลับมาแล้ว",
+            "ไปแล้วกลับมาแล้ว ใช้ has been to"
+          ],
+          "answer": "She has been to the market. เรื่องตลาดเหมือนกัน แต่ดูว่าตอนนี้คนอยู่ที่ไหน"
+        }
+      ],
+      "list": [
+        "คนอเมริกันหลายคนพูดว่า Did you eat yet? หรือ I already ate. ด้วย บทนี้จึงไม่ให้เลือกระหว่างสองแบบนี้"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ถ้าบอกว่าเกิดเมื่อไรในอดีต ใช้ V2 ไม่ใช้ has + V3",
+      "paragraphs": [
+        "ไทยใช้คำว่า แล้ว ได้ทั้งสองแบบ เช่น กินแล้ว กับ เมื่อวานกินแล้ว แต่อังกฤษแยกกัน ถ้ามีคำบอกว่าเกิดเมื่อไร เช่น yesterday ให้ใช้ V2",
+        "ให้ขีดเส้นใต้คำบอกเวลา แล้วถามว่า จบอยู่ในอดีต หรือยาวมาถึงตอนนี้"
+      ],
+      "table": {
+        "head": [
+          "จบในอดีต ใช้ V2",
+          "ยาวมาถึงตอนนี้ ใช้ has, have + V3"
+        ],
+        "rows": [
+          [
+            "last week สัปดาห์ที่แล้ว",
+            "since last week ตั้งแต่สัปดาห์ที่แล้ว"
+          ],
+          [
+            "last year ปีที่แล้ว",
+            "for the last two years ตลอดสองปีที่ผ่านมา"
+          ],
+          [
+            "in 2015 ในปี 2015",
+            "since 2015 ตั้งแต่ปี 2015"
+          ],
+          [
+            "two days ago สองวันก่อน",
+            "for two days เป็นเวลาสองวัน (และยังเป็นอยู่)"
+          ],
+          [
+            "When ...? เมื่อไร",
+            "How long ...? นานแค่ไหน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Anan _____ his arm last Friday. (broke / has broken)\nอนันต์แขนหักเมื่อวันศุกร์ที่แล้ว",
+          "notes": [
+            "last Friday บอกว่าเกิดเมื่อไร",
+            "ใช้ V2 ของ break คือ broke"
+          ],
+          "answer": "Anan broke his arm last Friday."
+        },
+        {
+          "show": "Anan _____ his arm, so he can't drive now. (has broken / is broken)\nอนันต์แขนหัก ตอนนี้เลยขับรถไม่ได้",
+          "notes": [
+            "ไม่มีคำบอกว่าหักเมื่อไร มีแต่ผลที่เห็นตอนนี้ คือขับรถไม่ได้",
+            "ใช้ has + V3"
+          ],
+          "answer": "Anan has broken his arm. เรื่องเดียวกัน พอตัด last Friday ออก ก็ใช้ has broken ได้"
+        },
+        {
+          "show": "When _____ this phone? (did you buy / have you bought)\nคุณซื้อโทรศัพท์เครื่องนี้เมื่อไร",
+          "notes": [
+            "When ถามหาวันเวลาที่เกิดในอดีต จึงใช้ did",
+            "have you bought ไม่ใช้กับ When ที่ถามหาวันเวลา"
+          ],
+          "answer": "When did you buy this phone? ถ้าถามว่า มีมานานแค่ไหน จึงใช้ How long have you had this phone?"
+        }
+      ],
+      "list": [
+        "คำว่า today (วันนี้) this morning (เช้านี้) ใช้ได้ทั้งสองแบบ เช่น I saw him today. และ I have seen him today. ถ้าเจอคำพวกนี้ ให้หาคำใบ้อื่นในประโยค",
+        "เห็น last อย่าเพิ่งเลือก V2 ให้ดูว่ามี for หรือ since นำหน้าไหม It rained last week. (สัปดาห์ที่แล้วฝนตก) ใช้ V2 แต่ It has rained for the last two weeks. (ฝนตกมาตลอดสองสัปดาห์) ใช้ has + V3"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำบอกเวลาเหล่านี้เข้ากับกริยาแบบไหน",
+        "groups": [
+          "จบในอดีต ใช้ V2",
+          "ยาวมาถึงตอนนี้ ใช้ has, have + V3"
+        ],
+        "items": [
+          {
+            "text": "in 2012",
+            "group": 0,
+            "why": "in 2012 แปลว่า ในปี 2012 ปีนั้นจบไปแล้ว"
+          },
+          {
+            "text": "since 2012",
+            "group": 1,
+            "why": "since 2012 แปลว่า ตั้งแต่ปี 2012 นับยาวมาถึงตอนนี้"
+          },
+          {
+            "text": "three weeks ago",
+            "group": 0,
+            "why": "ago แปลว่า ที่แล้ว บอกจุดในอดีตว่าเกิดเมื่อไร"
+          },
+          {
+            "text": "so far",
+            "group": 1,
+            "why": "so far แปลว่า จนถึงตอนนี้"
+          },
+          {
+            "text": "last night",
+            "group": 0,
+            "why": "last night แปลว่า เมื่อคืน ผ่านไปแล้ว"
+          },
+          {
+            "text": "since last night",
+            "group": 1,
+            "why": "มี last night เหมือนกัน แต่ since (ตั้งแต่) ทำให้นับยาวจากเมื่อคืนมาถึงตอนนี้"
+          },
+          {
+            "text": "when I was ten",
+            "group": 0,
+            "why": "แปลว่า ตอนฉันอายุสิบขวบ ผ่านไปแล้ว"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ทำมาตั้งแต่ตอนนั้นและยังทำอยู่: have been + V-ing",
+      "paragraphs": [
+        "The baby has been crying since midnight. แปลว่า ทารกร้องไห้มาตั้งแต่เที่ยงคืน และยังร้องอยู่ ถ้าอยากบอกว่าทำต่อเนื่องไม่หยุด ใช้ has been หรือ have been + V-ing",
+        "อย่าใช้ is crying กับ since หรือ for ที่นับมาถึงตอนนี้ เพราะ is crying บอกแค่ตอนนี้ ไม่ได้นับย้อนหลัง"
+      ],
+      "examples": [
+        {
+          "show": "I _____ for you since five o'clock. Where are you? (am waiting / have been waiting)\nฉันรอคุณมาตั้งแต่ห้าโมง คุณอยู่ไหน",
+          "notes": [
+            "since five o'clock นับจากห้าโมงมาถึงตอนนี้",
+            "ยังรออยู่ ใช้ have been + waiting"
+          ],
+          "answer": "I have been waiting for you since five o'clock."
+        },
+        {
+          "show": "I _____ her for a long time. (have known / have been knowing)\nฉันรู้จักเธอมานานแล้ว",
+          "notes": [
+            "know (รู้จัก) เป็นเรื่องในใจ ไม่ใช่การลงมือทำ คำพวก know, like, want, need ปกติไม่เติม ing",
+            "ใช้ have + V3 ธรรมดา คือ have known"
+          ],
+          "answer": "I have known her for a long time. นับยาวมาถึงตอนนี้เหมือนกัน แต่ know ไม่ใช้ been + V-ing"
+        },
+        {
+          "show": "He _____ four cups of coffee since breakfast. (has had / has been having)\nเขาดื่มกาแฟไปสี่แก้วแล้วตั้งแต่มื้อเช้า",
+          "notes": [
+            "four cups บอกจำนวนที่ดื่มหมดไปแล้ว",
+            "นับจำนวนที่ทำเสร็จ ใช้ has + V3 ไม่ใช้ been + V-ing"
+          ],
+          "answer": "He has had four cups of coffee since breakfast. have ตรงนี้แปลว่าดื่ม"
+        }
+      ],
+      "list": [
+        "live (อยู่) กับ work (ทำงาน) ใช้ได้ทั้งสองแบบ เช่น He has lived here for years. และ He has been living here for years. บทนี้ไม่ให้เลือกระหว่างคู่นี้"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "สองเรื่องในอดีต เรื่องที่เกิดก่อนใช้ had + V3",
+      "paragraphs": [
+        "When I got home, the children had gone to bed. แปลว่า ตอนฉันถึงบ้าน เด็ก ๆ เข้านอนไปแล้ว ทั้งสองเรื่องจบไปแล้ว แต่เด็กเข้านอนก่อนฉันถึงบ้าน",
+        "ให้หาว่าเรื่องไหนเกิดก่อน เรื่องนั้นใช้ had + V3 ส่วนเรื่องที่เกิดทีหลังใช้ V2 คำว่า had ใช้กับประธานทุกแบบ"
+      ],
+      "table": {
+        "head": [
+          "ลำดับ",
+          "เรื่อง",
+          "ใช้"
+        ],
+        "rows": [
+          [
+            "เกิดก่อน",
+            "เด็ก ๆ เข้านอน",
+            "had gone to bed (had + V3)"
+          ],
+          [
+            "เกิดทีหลัง",
+            "ฉันถึงบ้าน",
+            "got home (V2)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Wan was hungry because she _____ breakfast. (hadn't had / hasn't had)\nวรรณหิวเพราะไม่ได้กินมื้อเช้า",
+          "notes": [
+            "was บอกว่าเป็นเรื่องในอดีต",
+            "ไม่ได้กินมื้อเช้าเกิดก่อน แล้วจึงหิว ใช้ had not + V3",
+            "hasn't ใช้เทียบกับตอนนี้ แต่เรื่องนี้เทียบกับตอนที่เธอหิวในอดีต"
+          ],
+          "answer": "Wan was hungry because she hadn't had breakfast."
+        },
+        {
+          "show": "By the time the police came, the thief _____. (had gone / has gone)\nกว่าตำรวจจะมาถึง ขโมยก็ไปแล้ว",
+          "notes": [
+            "By the time แปลว่า กว่าจะ หรือ พอถึงตอนที่",
+            "came เป็น V2 ขโมยไปก่อนหน้านั้นอีก ใช้ had + V3"
+          ],
+          "answer": "the thief had gone"
+        },
+        {
+          "show": "When I said hello, she _____ and smiled. (stopped / had stopped)\nพอฉันทักทาย เธอก็หยุดเดินแล้วยิ้ม",
+          "notes": [
+            "เธอหยุดหลังจากฉันทัก ไม่ได้หยุดก่อน",
+            "เรื่องเกิดต่อกันตามลำดับที่เล่า ใช้ V2 ทุกตัว"
+          ],
+          "answer": "she stopped and smiled มี when เหมือนกัน แต่ไม่มีเรื่องไหนเกิดก่อนหน้า จึงไม่ต้องใช้ had"
+        }
+      ],
+      "list": [
+        "ถ้ามี before (ก่อนที่) หรือ after (หลังจากที่) ลำดับชัดอยู่แล้ว ใช้ had + V3 หรือ V2 ก็ถูก เช่น After he had locked the door, he left. กับ After he locked the door, he left. (พอล็อกประตูแล้ว เขาก็ออกไป) บทนี้ไม่ให้เลือกระหว่างสองแบบนี้",
+        "แต่ถ้าอีกครึ่งเป็นอดีต ใช้ has หรือ have + V3 ไม่ได้ After he has locked the door, he left. ผิด เพราะ left เป็นอดีต"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "จะเสร็จก่อนถึงเวลานั้น: will have + V3",
+      "paragraphs": [
+        "By next month, they will have built the road. แปลว่า พอถึงเดือนหน้า พวกเขาจะสร้างถนนเสร็จแล้ว (built เป็นทั้ง V2 และ V3 ของ build) ตอนนี้ยังไม่เสร็จ แต่จะเสร็จก่อนถึงเดือนหน้า",
+        "By แปลว่า ไม่เกิน หรือ พอถึง คำว่า By อย่างเดียวบอกไม่ได้ว่าใช้กริยาแบบไหน ต้องดูเวลาที่อยู่ข้างหลัง"
+      ],
+      "table": {
+        "head": [
+          "หลัง By เป็น",
+          "ใช้",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "อดีต เช่น 2010",
+            "had + V3",
+            "By 2010, he had written two books. พอถึงปี 2010 เขาเขียนหนังสือไปแล้วสองเล่ม"
+          ],
+          [
+            "ตอนนี้ คือ now",
+            "has, have + V3",
+            "By now, he has written five books. ถึงตอนนี้เขาเขียนไปแล้วห้าเล่ม"
+          ],
+          [
+            "อนาคต เช่น next year",
+            "will have + V3",
+            "By next year, he will have written six books. พอถึงปีหน้าเขาจะเขียนครบหกเล่ม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "By the end of this year, she _____ all the money back. (will have paid / has paid)\nพอถึงสิ้นปีนี้ เธอจะจ่ายเงินคืนครบแล้ว",
+          "notes": [
+            "the end of this year (สิ้นปีนี้) ยังมาไม่ถึง",
+            "จะจ่ายครบก่อนถึงตอนนั้น ใช้ will have + V3"
+          ],
+          "answer": "she will have paid all the money back หลัง will ใช้ have เสมอ ไม่ใช้ has แม้ประธานเป็น she"
+        },
+        {
+          "show": "By the time you _____ this letter, I will have left the country. (get / will get)\nกว่าคุณจะได้จดหมายฉบับนี้ ฉันก็ออกนอกประเทศไปแล้ว",
+          "notes": [
+            "หลัง by the time ที่พูดถึงอนาคต ไม่ใส่ will เหมือนหลัง when และ before",
+            "will have left อยู่ในครึ่งหลักแล้ว"
+          ],
+          "answer": "By the time you get this letter, I will have left the country."
+        },
+        {
+          "show": "I will call you when I _____ my homework. (have finished / will have finished)\nทำการบ้านเสร็จแล้วฉันจะโทรหา",
+          "notes": [
+            "ครึ่งที่ขึ้นต้นด้วย when, after, until, as soon as ห้ามใส่ will",
+            "อยากเน้นว่าทำเสร็จก่อน ใช้ have + V3 ได้"
+          ],
+          "answer": "when I have finished my homework ใช้ when I finish ก็ถูกเหมือนกัน"
+        }
+      ],
+      "list": [
+        "will + V1 กับ by ก็ถูก เช่น I will finish it by Friday. (ฉันจะทำให้เสร็จไม่เกินวันศุกร์) บทนี้ไม่ให้เลือกระหว่าง will finish กับ will have finished"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "We _____ our neighbours since we moved here in 2012.\n(1) know\n(2) knew\n(3) have known\n(4) have been knowing",
+      "steps": [
+        "ขีดเส้นใต้คำบอกเวลา เจอ since we moved here แปลว่า ตั้งแต่เราย้ายมาที่นี่",
+        "ในประโยคมี in 2012 ก็จริง แต่ in 2012 บอกว่าย้ายมาเมื่อไร ไม่ได้บอกว่ารู้จักเมื่อไร",
+        "รู้จักตั้งแต่ตอนย้ายมา และตอนนี้ยังรู้จักอยู่ ต้องใช้ have + V3 ตัด know กับ knew",
+        "เหลือข้อ 3 กับข้อ 4 คำว่า know (รู้จัก) เป็นเรื่องในใจ ไม่ใช้ V-ing ตัดข้อ 4"
+      ],
+      "answer": "ข้อ 3 have known แปลว่า เรารู้จักเพื่อนบ้านมาตั้งแต่ย้ายมาที่นี่เมื่อปี 2012"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "When we got to the airport, her plane _____ an hour earlier.\n(has landed / had landed / lands / will have landed)",
+      "given": [
+        "got เป็น V2 จึงเป็นเรื่องในอดีต ตัด lands กับ will have landed",
+        "an hour earlier แปลว่า หนึ่งชั่วโมงก่อนหน้านั้น เครื่องบินลงจอดก่อน เราไปถึงทีหลัง"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "had landed",
+            "why": "เครื่องบินลงจอดก่อนที่เราไปถึง เรื่องที่เกิดก่อนในอดีตใช้ had + V3 แปลว่า ตอนเราไปถึงสนามบิน เครื่องบินของเธอลงจอดไปแล้วหนึ่งชั่วโมง"
+          },
+          {
+            "text": "has landed",
+            "why": "has landed เทียบกับตอนนี้ แต่ประโยคนี้เทียบกับตอนที่เราไปถึง คือ got ซึ่งเป็นอดีต"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "By this time next year, my son _____ high school.",
+      "given": [
+        "ดูหลัง By เจอ this time next year แปลว่า เวลานี้ของปีหน้า ยังมาไม่ถึง"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "had finished",
+            "why": "had finished ใช้เมื่อหลัง By เป็นอดีต เช่น By 2010 แต่ next year เป็นปีหน้า"
+          },
+          {
+            "text": "will has finished",
+            "why": "หลัง will ใช้ have เสมอ แม้ประธานเป็นคนเดียวอย่าง my son"
+          },
+          {
+            "text": "will have finished",
+            "why": "พอถึงปีหน้าเรื่องนี้จะเสร็จแล้ว ใช้ will have + V3 แปลว่า เวลานี้ปีหน้า ลูกชายฉันจะเรียนจบมัธยมแล้ว"
+          },
+          {
+            "text": "finished",
+            "why": "finished เป็นอดีตที่จบไปแล้ว แต่ next year ยังมาไม่ถึง"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The lights _____ out four times since Monday.",
+        "options": [
+          {
+            "text": "went",
+            "why": "went เป็น V2 ใช้เมื่อเรื่องจบในอดีต แต่ since Monday (ตั้งแต่วันจันทร์) นับมาถึงตอนนี้"
+          },
+          {
+            "text": "have went",
+            "why": "have ถูกแล้ว แต่ต้องตามด้วย V3 ของ go คือ gone ส่วน went เป็น V2"
+          },
+          {
+            "text": "have gone",
+            "why": "since Monday นับมาถึงตอนนี้ ใช้ have + V3 ส่วน go out ใช้กับไฟแปลว่าดับ ประโยคนี้แปลว่า ไฟดับไปสี่ครั้งแล้วตั้งแต่วันจันทร์"
+          },
+          {
+            "text": "are going",
+            "why": "are going บอกแค่ตอนนี้ นับจำนวนครั้งตั้งแต่วันจันทร์ไม่ได้"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "I _____ my umbrella on the bus last night. Can I borrow yours?",
+        "options": [
+          {
+            "text": "left",
+            "why": "last night (เมื่อคืน) บอกว่าเกิดเมื่อไรในอดีต ใช้ V2 แปลว่า เมื่อคืนฉันลืมร่มไว้บนรถเมล์ ขอยืมของคุณได้ไหม"
+          },
+          {
+            "text": "have left",
+            "why": "ตอนนี้ไม่มีร่มก็จริง ชวนให้ใช้ have + V3 แต่มี last night บอกเวลาในอดีตชัด จึงใช้ไม่ได้"
+          },
+          {
+            "text": "leave",
+            "why": "leave เป็น V1 ใช้กับเรื่องที่ทำเป็นประจำ ไม่ใช่เมื่อคืน"
+          },
+          {
+            "text": "have been leaving",
+            "why": "have been + V-ing คือทำต่อเนื่องมาถึงตอนนี้ แต่ลืมร่มเกิดครั้งเดียวเมื่อคืน"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The clerk was angry yesterday because nobody _____ him about the meeting.",
+        "options": [
+          {
+            "text": "has told",
+            "why": "has told เทียบกับตอนนี้ แต่ was angry เป็นอดีต"
+          },
+          {
+            "text": "tells",
+            "why": "tells เป็นเรื่องประจำ แต่เรื่องนี้เกิดก่อนที่เขาจะโกรธในอดีต"
+          },
+          {
+            "text": "will have told",
+            "why": "will have told คือจะเสร็จในอนาคต แต่ was บอกว่าเรื่องผ่านไปแล้ว"
+          },
+          {
+            "text": "had told",
+            "why": "ไม่มีใครบอกเขาก่อน แล้วเขาจึงโกรธ เรื่องที่เกิดก่อนใช้ had + V3 แปลว่า เมื่อวานเจ้าหน้าที่โกรธเพราะไม่มีใครบอกเขาเรื่องประชุม"
+          }
+        ],
+        "answer": 3
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี วางเรื่องลงบนเส้นเวลา",
+    "question": "We _____ ten kilometres so far, and we are still on the road.\n(1) walked\n(2) have walked\n(3) had walked\n(4) will have walked",
+    "steps": [
+      "ขีดเส้นหนึ่งเส้น ซ้ายคืออดีต กลางคือตอนนี้ ขวาคืออนาคต แล้วหาคำบอกเวลา so far แปลว่า จนถึงตอนนี้",
+      "เริ่มเดินอยู่ด้านซ้าย ลากมาหยุดตรงกลาง เพราะ we are still on the road (เรายังอยู่บนถนน) เส้นที่ลากจากอดีตมาถึงตอนนี้ คือ have + V3",
+      "ข้อ 1 walked เป็นจุดที่จบอยู่ด้านซ้าย ข้อ 3 had walked เป็นเส้นที่จบก่อนเรื่องอื่นในอดีต ทั้งสองไม่ถึงตรงกลาง",
+      "ข้อ 4 will have walked ลากไปจบด้านขวา ต้องมีคำอย่าง by tonight (พอถึงคืนนี้)"
+    ],
+    "answer": "ข้อ 2 have walked แปลว่า จนถึงตอนนี้เราเดินมาแล้วสิบกิโลเมตร และยังเดินอยู่"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gpf-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.perfect",
+        "stem": "My two sons _____ at this school since 2019, and they still love it.",
+        "choices": [
+          "are",
+          "have been",
+          "were",
+          "are being"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำบอกเวลาคือ since 2019 แปลว่า ตั้งแต่ปี 2019",
+          "เริ่มในอดีตและยังเป็นอยู่ ใช้ have + V3",
+          "แปลว่า ลูกชายสองคนของฉันเรียนโรงเรียนนี้มาตั้งแต่ปี 2019 และยังชอบมาก"
+        ],
+        "trap": "ตอนนี้ยังเรียนอยู่ จึงใช้ are โดยไม่ดู since",
+        "why": [
+          "are บอกแค่ตอนนี้ ใช้กับ since ที่นับย้อนหลังไม่ได้",
+          "since 2019 (ตั้งแต่ปี 2019) นับยาวมาถึงตอนนี้ ใช้ have + V3 ของ be คือ been",
+          "were คือเคยอยู่แล้วจบไปแล้ว แต่ still (ยัง) บอกว่าตอนนี้ยังเรียนอยู่",
+          "are being ไม่ใช้บอกว่าอยู่ที่ไหน และไม่ได้นับมาจากปี 2019"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.perfect",
+        "stem": "Don't look for the dictionary. Nid has already _____ it to school.",
+        "choices": [
+          "took",
+          "taking",
+          "take",
+          "taken"
+        ],
+        "answer": 3,
+        "steps": [
+          "ข้างหน้าช่องว่างมี has กับ already (แล้ว)",
+          "take, took, taken ตัวที่สามคือ V3",
+          "แปลว่า ไม่ต้องหาพจนานุกรม นิดเอาไปโรงเรียนแล้ว"
+        ],
+        "trap": "มี already คั่นอยู่ เลยไม่เห็นว่าช่องว่างคู่กับ has",
+        "why": [
+          "took เป็น V2 ใช้ได้เมื่อไม่มี has อยู่ข้างหน้า",
+          "ถ้าจะใช้ taking หลัง has ต้องมี been คั่น",
+          "take เป็น V1 ใช้หลัง will หรือ did ไม่ใช่หลัง has",
+          "หลัง has ใช้ V3 ของ take (เอาไป) คือ taken"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.perfect",
+        "stem": "My brother _____ a used motorbike two months ago.",
+        "choices": [
+          "buys",
+          "has been buying",
+          "bought",
+          "has bought"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำบอกเวลาคือ two months ago",
+          "มีคำว่า ago ใช้ V2 ของ buy คือ bought",
+          "แปลว่า พี่ชายฉันซื้อมอเตอร์ไซค์มือสองเมื่อสองเดือนก่อน"
+        ],
+        "trap": "แปลว่า ซื้อแล้ว จึงใช้ has bought",
+        "why": [
+          "buys เป็นเรื่องที่ทำประจำ ไม่ใช่เรื่องเมื่อสองเดือนก่อน",
+          "has been buying คือซื้อต่อเนื่องมาถึงตอนนี้ แต่ซื้อคันเดียวครั้งเดียวจบไปแล้ว",
+          "two months ago (สองเดือนก่อน) บอกว่าเกิดเมื่อไรในอดีต ใช้ V2",
+          "has + V3 ใช้กับ ago ไม่ได้ เพราะ ago บอกจุดเวลาที่จบไปแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.perfect",
+        "stem": "Ms. Ratana has been a nurse _____ fifteen years.",
+        "choices": [
+          "in",
+          "ago",
+          "since",
+          "for"
+        ],
+        "answer": 3,
+        "steps": [
+          "has been a nurse คือเป็นพยาบาลมาจนถึงตอนนี้",
+          "ข้างหลังเป็นจำนวนปี คือความยาว ไม่ใช่จุดเริ่ม",
+          "แปลว่า คุณรัตนาเป็นพยาบาลมาสิบห้าปีแล้ว"
+        ],
+        "trap": "เห็น has been แล้วใช้ since ทุกครั้ง",
+        "why": [
+          "in fifteen years แปลว่า อีกสิบห้าปี เป็นอนาคต",
+          "ago วางหลังจำนวนปี และใช้กับ V2 ไม่ใช่ has been",
+          "since ใช้กับจุดเริ่ม เช่น since 2009 ไม่ใช้กับจำนวนปี",
+          "fifteen years (สิบห้าปี) เป็นความยาว ใช้ for"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.perfect",
+        "stem": "_____ your sister ever been to Laos?",
+        "choices": [
+          "Have",
+          "Is",
+          "Did",
+          "Has"
+        ],
+        "answer": 3,
+        "steps": [
+          "หลังประธานมี ever been คำว่า been เป็น V3 ของ be",
+          "V3 คู่กับ have หรือ has ประธานคนเดียวใช้ has",
+          "แปลว่า น้องสาวคุณเคยไปลาวไหม"
+        ],
+        "trap": "แปลว่า เคยไปไหม เห็นเป็นอดีต จึงใช้ Did",
+        "why": [
+          "คู่กับ V3 ถูกแล้ว แต่ your sister คนเดียวใช้ Has",
+          "Is ไม่ใช้นำหน้า been",
+          "หลัง Did ต้องเป็น V1 แต่ been เป็น V3",
+          "been เป็น V3 และ your sister คนเดียว ใช้ Has"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.perfect",
+        "stem": "I haven't filled in the form _____. Please give me five more minutes.",
+        "choices": [
+          "yet",
+          "since",
+          "ever",
+          "already"
+        ],
+        "answer": 0,
+        "steps": [
+          "haven't filled in แปลว่า ยังไม่ได้กรอก",
+          "ยังไม่ ในภาษาอังกฤษคือ not กับ yet",
+          "แปลว่า ฉันยังกรอกแบบฟอร์มไม่เสร็จ ขอเวลาอีกห้านาที"
+        ],
+        "trap": "สลับ already (แล้ว) กับ yet (ยังไม่)",
+        "why": [
+          "ประโยคมี haven't และขอเวลาอีก แปลว่ายังไม่เสร็จ ใช้ yet ท้ายประโยค",
+          "since ต้องมีจุดเริ่มตามมา เช่น since Monday",
+          "ever แปลว่า เคย วางหน้า V3 ไม่ได้วางท้ายประโยคแบบนี้",
+          "already แปลว่า แล้ว ขัดกับ haven't และการขอเวลาเพิ่ม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.perfect",
+        "stem": "The old school _____ in 2011, and today the building is a small museum.",
+        "choices": [
+          "closed",
+          "has been closing",
+          "closes",
+          "has closed"
+        ],
+        "answer": 0,
+        "steps": [
+          "ช่องว่างอยู่ครึ่งแรก คำบอกเวลาของครึ่งนี้คือ in 2011",
+          "today (ปัจจุบัน) เป็นของครึ่งหลัง",
+          "แปลว่า โรงเรียนเก่าปิดไปในปี 2011 ปัจจุบันอาคารเป็นพิพิธภัณฑ์เล็ก ๆ"
+        ],
+        "trap": "เห็น today แล้วคิดว่าเรื่องยาวมาถึงตอนนี้",
+        "why": [
+          "in 2011 (ในปี 2011) บอกว่าปิดเมื่อไร ใช้ V2",
+          "แปลว่าปิดต่อเนื่องมาถึงตอนนี้ แต่โรงเรียนปิดครั้งเดียวในปี 2011",
+          "closes ใช้กับเรื่องประจำ เช่น ปิดทุกหกโมง",
+          "ตอนนี้ยังปิดอยู่ก็จริง แต่มี in 2011 บอกเวลาในอดีต จึงใช้ has + V3 ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.perfect",
+        "stem": "When I got to the bakery, they _____ all the bread, so I went home with nothing.",
+        "choices": [
+          "will have sold",
+          "sell",
+          "had sold",
+          "have sold"
+        ],
+        "answer": 2,
+        "steps": [
+          "got เป็น V2 เรื่องทั้งหมดจึงอยู่ในอดีต",
+          "ขายขนมปังหมดเกิดก่อน ฉันไปถึงทีหลัง",
+          "แปลว่า ตอนฉันไปถึงร้าน ขนมปังขายหมดแล้ว ฉันเลยกลับบ้านมือเปล่า"
+        ],
+        "trap": "รู้ว่าขายไปแล้ว จึงใช้ have sold โดยไม่ดู got",
+        "why": [
+          "will have sold เป็นอนาคต แต่เรื่องนี้จบไปแล้ว",
+          "sell เป็นเรื่องประจำ แต่ got กับ went เป็นอดีต",
+          "ขายหมดก่อนที่ฉันไปถึง เรื่องที่เกิดก่อนในอดีตใช้ had + V3",
+          "have sold เทียบกับตอนนี้ แต่เรื่องนี้เทียบกับตอนที่ฉันไปถึงร้านในอดีต"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "A: How long _____ Mr. Preecha?\nB: Since we were at school.",
+        "choices": [
+          "do you know",
+          "are you knowing",
+          "have you known",
+          "have you been knowing"
+        ],
+        "answer": 2,
+        "steps": [
+          "How long แปลว่า นานแค่ไหน คำตอบคือ ตั้งแต่สมัยเรียน",
+          "เริ่มตอนเรียนและตอนนี้ยังรู้จัก ใช้ have + V3",
+          "know ไม่ใช้รูป ing จึงเหลือ have you known (คุณรู้จักคุณปรีชามานานแค่ไหนแล้ว)"
+        ],
+        "trap": "แปลว่า รู้จักมานานแค่ไหน แล้วใช้ do you know",
+        "why": [
+          "do you know ถามแค่ตอนนี้ ตอบด้วย Since ไม่ได้",
+          "know (รู้จัก) เป็นเรื่องในใจ ไม่ใช้ V-ing",
+          "How long กับ Since นับมาถึงตอนนี้ ใช้ have + V3 ของ know",
+          "นับมาถึงตอนนี้ถูกแล้ว แต่ know ไม่ใช้ been + V-ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "It _____ since early this morning, and the road is now under water.",
+        "choices": [
+          "is raining",
+          "has been raining",
+          "rained",
+          "rains"
+        ],
+        "answer": 1,
+        "steps": [
+          "since early this morning แปลว่า ตั้งแต่เช้ามืดวันนี้",
+          "ตกต่อเนื่องมาถึงตอนนี้ ใช้ has been + V-ing",
+          "แปลว่า ฝนตกมาตั้งแต่เช้ามืด ตอนนี้ถนนน้ำท่วมแล้ว"
+        ],
+        "trap": "เห็น now แล้วเลือก is raining",
+        "why": [
+          "is raining บอกแค่ตอนนี้ ใช้กับ since ไม่ได้",
+          "ฝนเริ่มตั้งแต่เช้าและตกต่อเนื่อง ใช้ has been + V-ing",
+          "rained เป็นอดีตที่จบแล้ว ไม่เข้ากับ since ที่นับมาถึงตอนนี้",
+          "rains ใช้กับฝนที่ตกเป็นประจำ ไม่ใช่ฝนตั้งแต่เช้าวันนี้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "By the time you wake up tomorrow, the bus _____ Chiang Rai.",
+        "choices": [
+          "will have reached",
+          "had reached",
+          "has reached",
+          "reached"
+        ],
+        "answer": 0,
+        "steps": [
+          "By the time แปลว่า กว่าจะ ตามด้วย wake up กับ tomorrow จึงเป็นอนาคต",
+          "รถถึงก่อนคุณตื่น เป็นเรื่องที่จะเสร็จก่อนเวลานั้น",
+          "แปลว่า กว่าคุณจะตื่นพรุ่งนี้ รถก็ถึงเชียงรายแล้ว"
+        ],
+        "trap": "จำว่า By the time คู่กับ had เสมอ",
+        "why": [
+          "พรุ่งนี้ยังมาไม่ถึง และรถจะถึงก่อนคุณตื่น ใช้ will have + V3",
+          "had + V3 ใช้เมื่อหลัง By the time เป็นอดีต เช่น woke up",
+          "has reached คือถึงแล้วตอนนี้ แต่ประโยคพูดถึงพรุ่งนี้",
+          "reached เป็นอดีต ขัดกับ tomorrow"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "The shop stayed closed until Somsak came back because he _____ the only key home.",
+        "choices": [
+          "takes",
+          "had taken",
+          "will have taken",
+          "has taken"
+        ],
+        "answer": 1,
+        "steps": [
+          "stayed (ยังคง) กับ came เป็น V2 เรื่องทั้งหมดอยู่ในอดีต",
+          "สาเหตุเกิดก่อน คือสมศักดิ์เอากุญแจกลับบ้านไป",
+          "แปลว่า ร้านปิดอยู่จนสมศักดิ์กลับมา เพราะเขาเอากุญแจดอกเดียวกลับบ้านไป"
+        ],
+        "trap": "เห็นว่าเอาไปแล้ว จึงเลือก has taken โดยไม่ดู came",
+        "why": [
+          "takes เป็นเรื่องประจำ ไม่เข้ากับ stayed และ came ที่เป็นอดีต",
+          "เอากุญแจกลับบ้านไปก่อน ร้านจึงเปิดไม่ได้ เรื่องที่เกิดก่อนใช้ had + V3",
+          "will have taken เป็นอนาคต แต่เรื่องผ่านไปแล้ว",
+          "has taken เทียบกับตอนนี้ แต่ stayed กับ came บอกว่าเรื่องจบในอดีต"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "The doctor is not in her room. She _____ to the second floor, but she will be back soon.",
+        "choices": [
+          "has gone",
+          "has been",
+          "had gone",
+          "has went"
+        ],
+        "answer": 0,
+        "steps": [
+          "is not in her room กับ will be back soon บอกว่าตอนนี้หมอยังไม่กลับ",
+          "ไปแล้วยังไม่กลับ ใช้ has gone to",
+          "แปลว่า หมอไม่อยู่ในห้อง หมอขึ้นไปชั้นสอง แต่เดี๋ยวกลับมา"
+        ],
+        "trap": "สลับ has gone to (ไปแล้วยังไม่กลับ) กับ has been to (ไปมาแล้ว)",
+        "why": [
+          "ไปแล้วและยังไม่กลับ ใช้ has gone to",
+          "has been to แปลว่าไปมาแล้วและกลับมาแล้ว แต่หมอยังไม่อยู่ในห้อง",
+          "had gone ใช้เมื่อเกิดก่อนอีกเรื่องในอดีต แต่ประโยคนี้พูดถึงตอนนี้",
+          "หลัง has ใช้ V3 คือ gone ส่วน went เป็น V2"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "She _____ in Japan for six years, but she moved back to Thailand in 2018.",
+        "choices": [
+          "has been living",
+          "has lived",
+          "lived",
+          "lives"
+        ],
+        "answer": 2,
+        "steps": [
+          "เจอ for six years ให้ถามต่อว่า ตอนนี้ยังอยู่ไหม",
+          "moved back to Thailand in 2018 บอกว่าไม่อยู่แล้ว จึงใช้ V2",
+          "แปลว่า เธออยู่ญี่ปุ่นหกปี แต่ย้ายกลับไทยเมื่อปี 2018"
+        ],
+        "trap": "เห็น for แล้วใช้ has + V3 ทันที",
+        "why": [
+          "แปลว่ายังอยู่ญี่ปุ่นถึงตอนนี้ แต่เธอกลับมาตั้งแต่ปี 2018",
+          "has lived for six years แปลว่าตอนนี้ยังอยู่ญี่ปุ่น ขัดกับครึ่งหลัง",
+          "ย้ายกลับมาแล้ว หกปีนั้นจบไปแล้ว ใช้ V2",
+          "lives แปลว่าตอนนี้อยู่ญี่ปุ่น ขัดกับ moved back (ย้ายกลับ)"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "I _____ this film before. I _____ it with my sister last year.",
+        "choices": [
+          "have seen / have seen",
+          "saw / have seen",
+          "see / saw",
+          "have seen / saw"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องสองมี last year ใช้ V2 คือ saw ตัดคู่ที่ลงท้ายด้วย have seen",
+          "ช่องแรกมี before แปลว่า มาก่อน ไม่ได้บอกว่าเมื่อไร ใช้ have seen",
+          "แปลว่า ฉันเคยดูหนังเรื่องนี้แล้ว ดูกับพี่สาวเมื่อปีที่แล้ว"
+        ],
+        "trap": "ใช้กริยาแบบเดียวกันทั้งสองช่อง เพราะเป็นเรื่องเดียวกัน",
+        "why": [
+          "ช่องแรกถูก แต่ last year บอกเวลาในอดีต ช่องสองต้องเป็น saw",
+          "ช่องสองใช้ have seen กับ last year (ปีที่แล้ว) ไม่ได้",
+          "ช่องสองถูก แต่ see before พูดถึงเรื่องประจำ ใช้บอกว่าเคยดูไม่ได้",
+          "ช่องแรกเคยดูแต่ไม่บอกว่าเมื่อไร ช่องสองมี last year จึงใช้ V2"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "Which sentence has a mistake?",
+        "choices": [
+          "We have known them since ten years.",
+          "We have known them for a long time.",
+          "We have known them since 2010.",
+          "We have known them since we were young."
+        ],
+        "answer": 0,
+        "steps": [
+          "ทุกประโยคใช้ have known เหมือนกัน ต่างกันที่คำบอกเวลา",
+          "since ตามด้วยจุดเริ่ม ส่วน for ตามด้วยความยาว",
+          "ten years (สิบปี) เป็นความยาว จึงต้องเป็น for ten years (เรารู้จักพวกเขามาสิบปีแล้ว)"
+        ],
+        "trap": "แปลว่า ตั้งแต่สิบปี แล้วเห็นว่า since ใช้ได้",
+        "why": [
+          "ten years เป็นความยาว ต้องใช้ for ten years",
+          "a long time (เวลานาน) เป็นความยาว ใช้ for ถูกแล้ว",
+          "2010 เป็นจุดเริ่ม ใช้ since ถูกแล้ว",
+          "ตอนที่เรายังเด็กเป็นจุดเริ่ม ใช้ since กับ V2 ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gpf-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.perfect",
+        "stem": "When I reached the office, I remembered that I _____ my phone on the kitchen table.",
+        "choices": [
+          "leave",
+          "will have left",
+          "have left",
+          "had left"
+        ],
+        "answer": 3,
+        "steps": [
+          "กริยาที่ให้มาคือ reached (ถึง) กับ remembered (นึกได้) เป็น V2 ทั้งคู่",
+          "วางโทรศัพท์ทิ้งไว้เกิดก่อนออกจากบ้าน จึงเกิดก่อนสองเรื่องนั้น",
+          "แปลว่า พอถึงที่ทำงาน ฉันนึกได้ว่าลืมโทรศัพท์ไว้บนโต๊ะในครัว"
+        ],
+        "trap": "ตอนพูดไม่มีโทรศัพท์ จึงคิดว่าใช้ have left",
+        "why": [
+          "leave เป็นเรื่องประจำ ไม่เข้ากับ reached และ remembered",
+          "will have left เป็นอนาคต แต่เขาลืมไปแล้ว",
+          "have left เทียบกับตอนนี้ แต่เรื่องนี้เทียบกับ remembered ซึ่งเป็นอดีต",
+          "ลืมโทรศัพท์ไว้ก่อน แล้วมานึกได้ตอนถึงที่ทำงาน ใช้ had + V3"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.perfect",
+        "stem": "By 2005 the company _____ three shops, and by next December it _____ fifty.",
+        "choices": [
+          "will have opened / had opened",
+          "had opened / will have opened",
+          "has opened / will have opened",
+          "had opened / has opened"
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูหลัง by ทีละช่อง ช่องแรก 2005 เป็นอดีต ใช้ had + V3",
+          "ช่องสอง next December เป็นอนาคต ใช้ will have + V3",
+          "แปลว่า พอถึงปี 2005 บริษัทเปิดไปแล้วสามร้าน และพอถึงธันวาคมหน้าจะเปิดครบห้าสิบร้าน"
+        ],
+        "trap": "เห็น by เหมือนกัน จึงใช้กริยาแบบเดียวกัน",
+        "why": [
+          "สลับกัน ปี 2005 เป็นอดีต ส่วนธันวาคมหน้าเป็นอนาคต",
+          "By 2005 เป็นอดีตใช้ had + V3 ส่วน by next December เป็นอนาคตใช้ will have + V3",
+          "ช่องสองถูก แต่ By 2005 ผ่านไปแล้ว ใช้ has + V3 ที่เทียบกับตอนนี้ไม่ได้",
+          "ช่องแรกถูก แต่ next December (ธันวาคมหน้า) ยังมาไม่ถึง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpf-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.perfect",
+        "stem": "A: \"Somchai has gone to Hua Hin.\"\nB: \"Somchai has been to Hua Hin.\"\n\nWhat do these sentences tell us?",
+        "choices": [
+          "A: he visited it before; B: he visited it before",
+          "A: he visited it before; B: he is still away",
+          "A: he is still away; B: he visited it before",
+          "A: he is still away; B: he is still away"
+        ],
+        "answer": 2,
+        "steps": [
+          "A มี gone แปลว่า สมชายไปหัวหินแล้ว ตอนนี้ไม่อยู่ที่นี่",
+          "B มี been แปลว่า สมชายเคยไปหัวหินมาแล้ว",
+          "still away แปลว่ายังไม่กลับ visited it before แปลว่าเคยไปมาก่อน"
+        ],
+        "trap": "แปลทั้งสองประโยคว่า สมชายไปหัวหินแล้ว",
+        "why": [
+          "B ถูก แต่ has gone to บอกว่าตอนนี้ยังอยู่ที่นั่นหรือกำลังเดินทาง",
+          "สลับกัน คนที่ยังไม่กลับคือ has gone to",
+          "has gone to คือไปแล้วยังไม่กลับ ส่วน has been to คือเคยไปมาแล้ว",
+          "A ถูก แต่ has been to แปลว่าเคยไป ไม่ได้บอกว่ายังอยู่ที่นั่น"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "gpf-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.perfect",
+        "stem": "The meeting can begin as soon as everyone _____.",
+        "choices": [
+          "will have arrived",
+          "has arrived",
+          "will arrive",
+          "had arrived"
+        ],
+        "answer": 1,
+        "steps": [
+          "as soon as แปลว่า ทันทีที่ ครึ่งนี้ห้ามใส่ will ตัดสองตัวที่มี will",
+          "can begin ไม่ใช่อดีต ตัด had arrived",
+          "แปลว่า เริ่มประชุมได้ทันทีที่ทุกคนมาถึง"
+        ],
+        "trap": "แปลไทยว่า จะมาถึงครบ แล้วใส่ will",
+        "why": [
+          "เป็นเรื่องที่จะเสร็จก่อน แต่ครึ่งที่ขึ้นต้นด้วย as soon as ห้ามใส่ will",
+          "หลัง as soon as (ทันทีที่) ไม่ใส่ will ใช้ has + V3 เน้นว่ามาถึงครบก่อน",
+          "ยังไม่เกิดก็จริง แต่หลัง as soon as ห้ามใส่ will",
+          "had + V3 เทียบกับอดีต แต่ can begin พูดถึงตอนนี้และต่อไป"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-perfect-t01",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "They _____ the wall three times this year, but the paint still comes off.",
+        "choices": [
+          "have been painting",
+          "have painted",
+          "are painting",
+          "has painted"
+        ],
+        "answer": 1,
+        "steps": [
+          "ปีนี้ยังไม่จบ และนับได้สามครั้งจนถึงตอนนี้",
+          "นับจำนวนครั้งที่เสร็จ ใช้ have + V3 และ They ใช้ have",
+          "แปลว่า ปีนี้พวกเขาทาสีผนังไปสามครั้งแล้ว แต่สีก็ยังหลุด"
+        ],
+        "trap": "เห็นว่าทำหลายครั้ง จึงใช้ been + V-ing",
+        "why": [
+          "been + V-ing เน้นว่าทำต่อเนื่อง ไม่ใช้นับจำนวนครั้งที่ทำเสร็จ",
+          "three times (สามครั้ง) นับครั้งที่ทำเสร็จแล้ว ใช้ have + V3",
+          "are painting คือกำลังทาอยู่ตอนนี้ นับสามครั้งที่ผ่านมาไม่ได้",
+          "has + V3 ถูกแบบแล้ว แต่ They หลายคนใช้ have"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-perfect-t02",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.perfect",
+        "stem": "\"Let's go in. The film has began.\"\n\nHow can we correct this?",
+        "choices": [
+          "Change \"began\" to \"begun.\"",
+          "Change \"began\" to \"beginning.\"",
+          "Change \"began\" to \"begin.\"",
+          "Change \"has\" to \"have.\""
+        ],
+        "answer": 0,
+        "steps": [
+          "หลัง has ต้องเป็น V3",
+          "begin, began, begun ตัวที่สามคือ begun",
+          "แปลว่า เข้าไปกันเถอะ หนังเริ่มแล้ว"
+        ],
+        "trap": "จำ began กับ begun สลับกัน",
+        "why": [
+          "หลัง has ใช้ V3 ของ begin (เริ่ม) คือ begun",
+          "V-ing หลัง has ต้องมี been คั่น",
+          "begin เป็น V1 ใช้หลัง will หรือ did ไม่ใช่หลัง has",
+          "The film เรื่องเดียว ใช้ has ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-perfect-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "\"When Fon woke up, her sister had made breakfast and gone to work.\"\n\nWhat happened first, second and third?",
+        "choices": [
+          "Her sister cooked, her sister left, Fon woke up.",
+          "Her sister cooked, Fon woke up, her sister left.",
+          "Fon woke up, her sister cooked, her sister left.",
+          "Her sister left, her sister cooked, Fon woke up."
+        ],
+        "answer": 0,
+        "steps": [
+          "woke up เป็น V2 เป็นเรื่องที่เกิดทีหลังสุด",
+          "had made และ (had) gone เป็นเรื่องที่เกิดก่อน",
+          "แปลว่า ตอนคุณฝนตื่น พี่สาวทำอาหารเช้าและออกไปทำงานแล้ว"
+        ],
+        "trap": "เรียงตามลำดับคำในประโยค ไม่ได้ดู had",
+        "why": [
+          "had made กับ had gone เกิดก่อน woke up",
+          "gone ใช้ had ตัวเดียวกับ made จึงออกไปก่อนคุณฝนตื่นเหมือนกัน",
+          "เรียงตามที่อ่านเจอ แต่ had + V3 บอกว่าสองเรื่องนั้นเกิดก่อนคุณฝนตื่น",
+          "สองเรื่องเกิดก่อนคุณฝนตื่นถูกแล้ว แต่ต้องทำอาหารก่อน แล้วจึงไปทำงาน"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-perfect-t04",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.perfect",
+        "stem": "\"By the time we sat down, the soup had gone cold.\"\n\nWhy do we say \"had gone,\" not \"went\"?",
+        "choices": [
+          "The soup was cold after we sat down.",
+          "The soup is still cold now.",
+          "The soup was cold before we sat down.",
+          "The soup gets cold every day."
+        ],
+        "answer": 2,
+        "steps": [
+          "sat down (นั่งลง) เป็น V2 เป็นจุดในอดีต",
+          "had gone cold (เย็นไปแล้ว) เกิดก่อนจุดนั้น",
+          "แปลว่า กว่าเราจะได้นั่ง ซุปก็เย็นหมดแล้ว"
+        ],
+        "trap": "รู้ว่าเป็นอดีต แต่ไม่ได้ดูว่าเรื่องไหนเกิดก่อน",
+        "why": [
+          "ถ้าเย็นทีหลังจะไม่ใช้ had แต่ By the time บอกว่าเย็นก่อนแล้ว",
+          "ประโยคเล่าเรื่องอดีต ไม่ได้บอกว่าตอนนี้ซุปเป็นอย่างไร",
+          "had + V3 บอกว่าซุปเย็นก่อนที่เราจะนั่ง",
+          "เรื่องที่เกิดทุกวันใช้ V1 คือ goes"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-perfect-t05",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.perfect",
+        "stem": "Which three forms are right?",
+        "choices": [
+          "write / wrote / written",
+          "give / gave / gave",
+          "take / took / took",
+          "see / saw / saw"
+        ],
+        "answer": 0,
+        "steps": [
+          "เรียง V1, V2, V3 ทีละชุด",
+          "take took taken, see saw seen, give gave given",
+          "ชุดที่ครบและถูกคือ write wrote written"
+        ],
+        "trap": "คิดว่า V3 เหมือน V2 ทุกคำ",
+        "why": [
+          "V3 ของ write (เขียน) คือ written",
+          "V3 ของ give (ให้) คือ given",
+          "V3 ของ take (เอาไป) คือ taken",
+          "V3 ของ see (เห็น) คือ seen"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-perfect-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "\"My uncle has had this truck _____.\"\n\nWhich words fit the blank?\n\n(1) since 2008\n(2) for many years\n(3) in 2008\n(4) many years ago",
+        "choices": [
+          "(1), (2) and (4)",
+          "(1) and (2)",
+          "(1) only",
+          "(3) and (4)"
+        ],
+        "answer": 1,
+        "steps": [
+          "has had แปลว่า มีมาจนถึงตอนนี้",
+          "คำที่นับมาถึงตอนนี้คือ since กับ for",
+          "in 2008 และ ago บอกจุดในอดีต ใช้กับ V2"
+        ],
+        "trap": "เห็น many years เหมือนกัน จึงคิดว่า ago ใช้แทน for ได้",
+        "why": [
+          "สองอันแรกถูก แต่ many years ago (หลายปีก่อน) ใช้กับ has + V3 ไม่ได้",
+          "since 2008 กับ for many years นับมาถึงตอนนี้ เข้ากับ has had",
+          "since 2008 ถูก แต่ for many years (เป็นเวลาหลายปี) ก็นับมาถึงตอนนี้ได้",
+          "in 2008 กับ many years ago จบในอดีต ต้องใช้ bought หรือ had"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-perfect-t07",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.perfect",
+        "stem": "(1) She has gone home.\n(2) She has went home.\n(3) She went home an hour ago.\n(4) She has gone home an hour ago.\n\nHow many of these sentences are correct?",
+        "choices": [
+          "Four",
+          "Two",
+          "Three",
+          "One"
+        ],
+        "answer": 1,
+        "steps": [
+          "(2) หลัง has ต้องเป็น gone ไม่ใช่ went",
+          "(4) an hour ago (หนึ่งชั่วโมงก่อน) บอกเวลาในอดีต ต้องใช้ went",
+          "(1) เธอกลับบ้านไปแล้ว และ (3) เธอกลับบ้านเมื่อหนึ่งชั่วโมงก่อน ถูกทั้งคู่"
+        ],
+        "trap": "ดูแค่รูป has gone ใน (4) โดยไม่ดู ago",
+        "why": [
+          "(2) ต้องเป็น has gone และ (4) ต้องเป็น went home an hour ago",
+          "ถูกคือ (1) has + V3 และ (3) V2 กับ ago",
+          "(4) ใช้ has gone กับ an hour ago ไม่ได้ ส่วน (2) went ไม่ใช่ V3",
+          "อาจเห็นว่าถูกแค่ประโยคเดียว แต่ (1) She has gone home. กับ (3) She went home an hour ago. ถูกทั้งคู่"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-perfect-t08",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "The missing word is \"for.\"\n\nWhich sentence is it?",
+        "choices": [
+          "Dad's train leaves _____ ten minutes.",
+          "Dad went to bed ten hours _____.",
+          "Dad has been asleep _____ ten o'clock.",
+          "Dad has been asleep _____ ten hours."
+        ],
+        "answer": 3,
+        "steps": [
+          "for ตามด้วยความยาวของเวลา",
+          "ten hours คือความยาว ส่วน ten o'clock คือจุดเวลา",
+          "แปลว่า พ่อหลับมาสิบชั่วโมงแล้ว"
+        ],
+        "trap": "เห็น ten เหมือนกันทุกประโยค ไม่ได้ดูคำหลัง ten",
+        "why": [
+          "แปลว่า รถไฟจะออกในอีกสิบนาที ใช้ in",
+          "went เป็น V2 ท้ายประโยคใช้ ago",
+          "ten o'clock (สิบโมงหรือสี่ทุ่ม) เป็นจุดเริ่ม ใช้ since",
+          "ten hours (สิบชั่วโมง) เป็นความยาวที่นับมาถึงตอนนี้ ใช้ for"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-perfect-t09",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.perfect",
+        "stem": "You want to know if your friend has any experience of travelling by plane.\n\nWhat should you ask?",
+        "choices": [
+          "Did you ever been on a plane?",
+          "Are you ever been on a plane?",
+          "Have you ever be on a plane?",
+          "Have you ever been on a plane?"
+        ],
+        "answer": 3,
+        "steps": [
+          "any experience แปลว่า มีประสบการณ์บ้างไหม คือถามว่า เคย",
+          "เคยไหม ใช้ Have you ever + V3",
+          "แปลว่า คุณเคยขึ้นเครื่องบินไหม"
+        ],
+        "trap": "รู้ว่าต้องมี ever แต่จับคู่ตัวช่วยกับ V3 ผิด",
+        "why": [
+          "been เป็น V3 ต้องคู่กับ Have ไม่ใช่ Did",
+          "Are ไม่ใช้นำหน้า been",
+          "Have ถูกแล้ว แต่ต้องตามด้วย V3 คือ been",
+          "ถามว่าเคยไหม ใช้ Have + ever + V3"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-perfect-t10",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.perfect",
+        "stem": "A: \"Nok worked at the bank for five years.\"\nB: \"Nok has worked at the bank for five years.\"\n\nIn which sentence does Nok work at the bank now?",
+        "choices": [
+          "In neither A nor B",
+          "In both A and B",
+          "Only in B",
+          "Only in A"
+        ],
+        "answer": 2,
+        "steps": [
+          "A ใช้ V2 แปลว่า นกเคยทำงานธนาคารห้าปี จบไปแล้ว",
+          "B ใช้ has + V3 กับ for แปลว่า นกทำงานธนาคารมาห้าปีแล้ว",
+          "ประโยคที่ตอนนี้ยังทำอยู่คือ B"
+        ],
+        "trap": "เห็น for five years เหมือนกัน จึงคิดว่าความหมายเหมือนกัน",
+        "why": [
+          "A ไม่ใช่ก็จริง แต่ has worked ใน B บอกว่ายังทำอยู่",
+          "B ใช่ แต่ A ใช้ worked แปลว่าเคยทำ ตอนนี้ไม่ได้ทำแล้ว",
+          "has worked for five years นับมาถึงตอนนี้ นกยังทำอยู่",
+          "worked เป็น V2 ห้าปีนั้นจบไปแล้ว"
+        ],
+        "form": "compare"
+      }
+    ]
+  }
+}

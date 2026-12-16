@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { reachUnitAction } from '@/app/actions';
 import type { Unit, UnitStep } from '@/content/schema';
-import { GATE_PASS, GATE_SIZE, type UnitStage } from '@/engine/units';
+import { GATE_PASS, GATE_SIZE, ROUND_SIZE, type UnitStage } from '@/engine/units';
 import { Examples } from './Examples';
 import { LessonTable } from './LessonTable';
 import { Marked, Material } from './Question';
@@ -13,13 +13,13 @@ import { Steps, UnitTask } from './UnitTask';
 
 /** The unit without its gate: those questions and keys never reach the page. */
 export type OpenUnit = Pick<Unit, 'id' | 'skill' | 'title' | 'goal' | 'minutes' | 'steps' | 'again' | 'stimuli' | 'source'>;
-interface Props { unit: OpenUnit; /** Topic and place in it, such as "เงื่อนไขสัญลักษณ์ บทที่ 2 จาก 5". */ topic: string; at: number | 'again'; stage: UnitStage; waiting: string | null }
+interface Props { unit: OpenUnit; /** Topic and place in it, such as "เงื่อนไขสัญลักษณ์ บทที่ 2 จาก 5". */ topic: string; at: number | 'again'; stage: UnitStage; waiting: string | null; /** Practice questions not met yet; null when they never run out. */ left: number | null }
 
 const LABEL: Record<UnitStep['kind'], string> = { try: 'ลองก่อน ยังไม่คิดคะแนน', rule: 'หลักที่ต้องจำ', example: 'ดูวิธีทำ', finish: 'ทำต่อให้จบ', do: 'ทำเอง' };
 const NONE: TaskAnswer = { picks: [], typed: '' };
 
 /** One screen at a time: try, read one rule, follow a solution, finish one, do some alone, then the test. */
-export function UnitRunner({ unit, topic, at: start, stage, waiting }: Props): ReactNode {
+export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Props): ReactNode {
   const last = unit.steps.length;
   const [at, setAt] = useState(start);
   const [answer, setAnswer] = useState<TaskAnswer | null>(null);
@@ -98,8 +98,10 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting }: Props): R
               {stage === 0 && waiting !== null && <p className="mt-2 text-soft">{waiting}</p>}
               <div className="mt-5 flex flex-wrap gap-3">
                 <StartButton kind="unit" unit={unit.id} plain={waiting !== null}>{stage > 0 ? `ทำข้อใหม่ ${String(GATE_SIZE)} ข้อ` : 'เริ่มทดสอบ'}</StartButton>
+                <StartButton kind="unit-practice" unit={unit.id} plain={waiting === null}>ฝึกบทนี้ {ROUND_SIZE} ข้อ</StartButton>
                 <button type="button" className="btn btn-plain" onClick={() => { move(0); }}>เรียนบทนี้ตั้งแต่ต้น</button>
               </div>
+              <p className="mt-4 text-sm text-soft">{left === 0 ? 'คุณทำข้อฝึกของบทนี้ครบทุกข้อแล้ว รอบต่อไปจะเริ่มวนจากข้อที่ทำไว้นานที่สุด' : `ฝึกได้ทุกเมื่อ แม้ผ่านบทนี้แล้ว แต่ละรอบเป็นข้อที่ยังไม่เคยเจอ${left === null ? '' : ` ตอนนี้เหลืออีก ${String(left)} ข้อ`}`}</p>
             </section>
           )
           : passage === undefined ? <div key={String(at)} className="fade-in">{content}</div>

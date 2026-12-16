@@ -1,0 +1,954 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "grammar-pronoun-p01",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Who are those boys? Do you know _____?",
+      "choices": [
+        "they",
+        "their",
+        "him",
+        "them"
+      ],
+      "answer": 3,
+      "steps": [
+        "ช่องว่างอยู่หลังกริยา know (รู้จัก)",
+        "แทน those boys (เด็กผู้ชายพวกนั้น) ใช้ them",
+        "แปลว่า เด็กพวกนั้นเป็นใคร คุณรู้จักพวกเขาไหม"
+      ],
+      "trap": "ดูแค่ว่าเป็นผู้ชาย แล้วเลือก him โดยไม่นับคน",
+      "why": [
+        "they อยู่หน้ากริยา แต่ช่องว่างอยู่หลัง know",
+        "their ต้องมีคำนามตามหลัง เช่น their names",
+        "him ใช้กับผู้ชายคนเดียว แต่ those boys มีหลายคน",
+        "อยู่หลังกริยา know แทน those boys หลายคน ใช้ them"
+      ],
+      "form": "gap",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p02",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.pronoun",
+      "stem": "That big white house is _____. We built it ten years ago.",
+      "choices": [
+        "our",
+        "ours",
+        "us",
+        "ourselves"
+      ],
+      "answer": 1,
+      "steps": [
+        "We built it (เราสร้างมัน) บอกว่าเป็นบ้านของเรา",
+        "หลังช่องว่างจบประโยค ใช้ ours",
+        "แปลว่า บ้านหลังใหญ่สีขาวนั้นเป็นของเรา เราสร้างเมื่อสิบปีก่อน"
+      ],
+      "trap": "เห็น house แล้วเลือก our ทั้งที่ house อยู่หน้าช่องว่าง ไม่ใช่ข้างหลัง",
+      "why": [
+        "our ต้องมีคำนามตามหลัง เช่น our house",
+        "ไม่มีคำนามตามหลัง แปลว่า ของเรา ใช้ ours",
+        "us แปลว่า เรา แต่บ้านไม่ใช่ตัวเรา",
+        "ourselves แปลว่า ตัวเราเอง ไม่ได้แปลว่า ของเรา"
+      ],
+      "form": "gap",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p03",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Don't help the children. They can dress _____.",
+      "choices": [
+        "theirselves",
+        "themselves",
+        "themself",
+        "their"
+      ],
+      "answer": 1,
+      "steps": [
+        "dress แปลว่า แต่งตัวให้ คนทำคือ They",
+        "ไม่ให้คนอื่นช่วย แปลว่าแต่งให้ตัวเอง ใช้ themselves",
+        "แปลว่า อย่าช่วยเด็ก ๆ พวกเขาแต่งตัวเองได้"
+      ],
+      "trap": "จำได้ว่าต้องมี self แต่จำตัวสะกดไม่ได้",
+      "why": [
+        "ไม่มีคำนี้ ต้องเป็น themselves",
+        "เด็ก ๆ แต่งตัวให้ตัวเอง คนทำกับคนถูกทำเป็นกลุ่มเดียวกัน",
+        "เด็กมีหลายคน ต้องลงท้ายด้วย selves",
+        "their ต้องมีคำนามตามหลัง"
+      ],
+      "form": "gap",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p04",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "This fish smells bad. I don't want to eat _____.",
+      "choices": [
+        "it",
+        "them",
+        "they",
+        "its"
+      ],
+      "answer": 0,
+      "steps": [
+        "ย้อนไปดู This fish smells มี This และ s ท้ายกริยา จึงเป็นสิ่งเดียว",
+        "อยู่หลัง eat ใช้ it",
+        "แปลว่า ปลานี้กลิ่นไม่ดี ฉันไม่อยากกิน"
+      ],
+      "trap": "ไม่ดู This แล้วคิดว่า fish มีหลายตัว",
+      "why": [
+        "แทน This fish ปลาจานเดียว ใช้ it",
+        "This กับ smells บอกว่าเป็นสิ่งเดียว",
+        "they อยู่หน้ากริยา และใช้กับหลายสิ่ง",
+        "its แปลว่า ของมัน ต้องมีคำนามตามหลัง"
+      ],
+      "form": "gap",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p05",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "_____ at the door. Can you go and see who it is?",
+      "choices": [
+        "Someone are",
+        "Someone is",
+        "Nobody is",
+        "Anyone are"
+      ],
+      "answer": 1,
+      "steps": [
+        "see who it is (ดูว่าเป็นใคร) แปลว่ามีคนอยู่",
+        "Someone (ใครบางคน) ใช้กับ is",
+        "แปลว่า มีคนอยู่ที่ประตู ไปดูหน่อยว่าใคร"
+      ],
+      "trap": "เลือกคำถูกแล้ว แต่ใส่ are เพราะไม่รู้ว่ามากี่คน",
+      "why": [
+        "Someone ใช้กริยาแบบคนเดียว ต้องเป็น is",
+        "ประโยคบอกเล่า มีคนอยู่ที่ประตู Someone ใช้กับ is",
+        "แปลว่า ไม่มีใครอยู่ที่ประตู แล้วจะให้ไปดูทำไม",
+        "Anyone ใช้กริยาแบบคนเดียว และไม่ใช้บอกว่ามีคนอยู่"
+      ],
+      "form": "gap",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p06",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "The phone rang and rang. We were all out in the garden, so _____ answered it.",
+      "choices": [
+        "anybody",
+        "nobody",
+        "somebody",
+        "everybody"
+      ],
+      "answer": 1,
+      "steps": [
+        "We were all out in the garden แปลว่า เราออกไปอยู่ในสวนกันหมด จึงไม่มีคนรับ",
+        "answered ยังไม่มี not ต้องใช้คำที่มีคำว่าไม่อยู่ในตัว คือ nobody",
+        "แปลว่า โทรศัพท์ดังแล้วดังอีก เราอยู่ในสวนกันหมด เลยไม่มีใครรับ"
+      ],
+      "trap": "แปลว่า ไม่มีใคร แล้วเลือก anybody ทั้งที่ไม่มี not",
+      "why": [
+        "anybody ใช้กับ not หรือใช้ในคำถาม แต่ประโยคนี้ไม่มี not และไม่ใช่คำถาม",
+        "ทุกคนอยู่ในสวน จึงไม่มีใครรับ และประโยคยังไม่มี not",
+        "แปลว่า มีคนรับ แต่ทุกคนออกไปอยู่ในสวนหมด",
+        "แปลว่า ทุกคนรับ ไม่ตรงกับเรื่อง"
+      ],
+      "form": "gap",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p07",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "I knocked three times, but there wasn't _____ in the house.",
+      "choices": [
+        "nobody",
+        "somebody",
+        "everybody",
+        "anybody"
+      ],
+      "answer": 3,
+      "steps": [
+        "there wasn't มี not อยู่แล้ว",
+        "ในประโยคที่มี not ใช้ anybody",
+        "แปลว่า ฉันเคาะสามครั้ง แต่ไม่มีใครอยู่ในบ้าน"
+      ],
+      "trap": "แปลจากไทยว่า ไม่มีใคร แล้วเลือก nobody",
+      "why": [
+        "nobody มีคำว่าไม่อยู่แล้ว ใช้กับ wasn't จะเป็นไม่สองครั้ง",
+        "somebody ใช้ในประโยคบอกเล่า แต่ตรงนี้มี not",
+        "แปลว่า ไม่ใช่ทุกคนอยู่ในบ้าน ไม่ใช่เรื่องที่เล่า",
+        "มี wasn't แล้ว ใช้ anybody แปลว่า ไม่มีใครเลย"
+      ],
+      "form": "gap",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p08",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Mr. Lim has four children. One lives with him, and _____ live in Korea.",
+      "choices": [
+        "the other",
+        "another",
+        "other",
+        "the others"
+      ],
+      "answer": 3,
+      "steps": [
+        "ลูกสี่คน อยู่กับพ่อหนึ่งคน เหลือสามคน",
+        "ไม่มีคำนามตามหลัง และหมายถึงทุกคนที่เหลือ ใช้ the others",
+        "แปลว่า คุณลิมมีลูกสี่คน คนหนึ่งอยู่กับเขา ที่เหลืออยู่เกาหลี"
+      ],
+      "trap": "เห็นคำว่าที่เหลือแล้วเลือก the other โดยไม่นับคน",
+      "why": [
+        "the other อยู่คนเดียวหมายถึงหนึ่งคน แต่กริยาคือ live ไม่ใช่ lives",
+        "another หมายถึงหนึ่งคน แต่เหลือสามคน",
+        "other ต้องมีคำนามตามหลัง",
+        "สี่คน อยู่ด้วยหนึ่ง ที่เหลือสามคนทั้งหมด ใช้ the others"
+      ],
+      "form": "gap",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p09",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Mr. Lim has only two children. One lives with him, and _____ lives in Korea.",
+      "choices": [
+        "the other",
+        "the others",
+        "others",
+        "other"
+      ],
+      "answer": 0,
+      "steps": [
+        "ลูกสองคน อยู่กับพ่อหนึ่งคน เหลือหนึ่งคน",
+        "เหลือคนเดียว รู้ว่าคนไหน ใช้ the other และ lives มี s ตรงกัน",
+        "แปลว่า คุณลิมมีลูกแค่สองคน คนหนึ่งอยู่กับเขา อีกคนอยู่เกาหลี"
+      ],
+      "trap": "จำคำตอบจากเรื่องที่มีลูกหลายคน แล้วเลือก the others",
+      "why": [
+        "สองคน อยู่ด้วยหนึ่ง เหลือคนเดียว และกริยาคือ lives",
+        "the others หมายถึงหลายคน แต่กริยาคือ lives มี s",
+        "others หมายถึงหลายคน แต่เหลือคนเดียว",
+        "other อยู่คนเดียวไม่ได้ ต้องมี the"
+      ],
+      "form": "gap",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p10",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.pronoun",
+      "stem": "That is not _____ bag. _____ is black, and it has a red handle.",
+      "choices": [
+        "my / Mine",
+        "mine / My",
+        "my / My",
+        "me / Mine"
+      ],
+      "answer": 0,
+      "steps": [
+        "ช่องแรกตามด้วย bag ใช้ my",
+        "ช่องหลังตามด้วย is ไม่มีคำนาม ใช้ Mine แทน My bag",
+        "แปลว่า นั่นไม่ใช่กระเป๋าฉัน ของฉันสีดำ มีหูหิ้วสีแดง"
+      ],
+      "trap": "คิดว่า mine อยู่ได้แค่ท้ายประโยค",
+      "why": [
+        "my มี bag ตามหลัง Mine อยู่หน้า is ไม่มีคำนาม",
+        "สลับกัน mine มี bag ตามหลังไม่ได้",
+        "ช่องแรกถูก แต่ช่องหลังไม่มีคำนามตาม ต้องเป็น Mine",
+        "ช่องหลังถูก แต่ช่องแรกต้องแปลว่า ของฉัน"
+      ],
+      "form": "gap",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p11",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "_____ late again, Somsak. Where is _____ ticket?",
+      "choices": [
+        "Your / you're",
+        "Your / your",
+        "You're / you're",
+        "You're / your"
+      ],
+      "answer": 3,
+      "steps": [
+        "ช่องแรกอ่านเต็มว่า You are late ได้ความ ใช้ You're",
+        "ช่องหลังมีคำนาม ticket (ตั๋ว) ใช้ your",
+        "แปลว่า คุณมาสายอีกแล้ว สมศักดิ์ ตั๋วของคุณอยู่ไหน"
+      ],
+      "trap": "ออกเสียงคล้ายกัน เลยเขียนแบบเดียวทั้งสองที่",
+      "why": [
+        "สลับกัน อ่านช่องหลังเต็มว่า you are ticket ไม่ได้ความ",
+        "ช่องหลังถูก แต่ประโยคแรกยังไม่มีกริยา",
+        "ช่องแรกถูก แต่ช่องหลังต้องแปลว่า ของคุณ",
+        "You are late (คุณสาย) และ your ticket (ตั๋วของคุณ)"
+      ],
+      "form": "gap",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p12",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "Her uncle drove we home.",
+        "Hers uncle drove us home.",
+        "Her uncle drove us home.",
+        "She uncle drove us home."
+      ],
+      "answer": 2,
+      "steps": [
+        "หน้า uncle ต้องเป็นคำที่แปลว่า ของเธอ และมีคำนามตามได้ คือ Her",
+        "หลัง drove (ขับรถไปส่ง) ต้องเป็น us"
+      ],
+      "trap": "ตรวจแค่คำแรก ไม่ได้ตรวจคำหลังกริยา",
+      "why": [
+        "we อยู่หลังกริยาไม่ได้ ต้องเป็น us",
+        "Hers มีคำนามตามหลังไม่ได้ ต้องเป็น Her",
+        "Her มี uncle ตามหลัง และ us อยู่หลังกริยา drove แปลว่า ลุงของเธอขับรถมาส่งเรา",
+        "She แปลว่า เธอ ไม่ได้แปลว่า ของเธอ"
+      ],
+      "form": "choose",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p13",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Which sentence tells us that Paul had no help?",
+      "choices": [
+        "Paul fixed the roof by himself.",
+        "Paul fixed his own roof.",
+        "Paul fixed the roof with him.",
+        "Somebody fixed the roof for Paul."
+      ],
+      "answer": 0,
+      "steps": [
+        "had no help แปลว่า ไม่มีคนช่วย คือทำคนเดียว",
+        "คำที่แปลว่า คนเดียว คือ by himself",
+        "his own บอกว่าหลังคาเป็นของใคร ไม่ได้บอกว่าทำคนเดียว"
+      ],
+      "trap": "เห็น his own (ของเขาเอง) แล้วคิดว่าแปลว่า ทำเอง",
+      "why": [
+        "by himself แปลว่า คนเดียว ด้วยตัวเอง",
+        "his own roof แปลว่า หลังคาของเขาเอง ไม่ได้บอกว่ามีคนช่วยไหม",
+        "with him แปลว่า กับผู้ชายอีกคน คือมีคนช่วย",
+        "มีคนอื่นซ่อมให้พอล พอลไม่ได้ทำ"
+      ],
+      "form": "choose",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p14",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "\"The red car over there is _____.\"\n\nWhich word does NOT fit the blank?",
+      "choices": [
+        "his",
+        "hers",
+        "our",
+        "theirs"
+      ],
+      "answer": 2,
+      "steps": [
+        "หลังช่องว่างไม่มีคำนาม",
+        "his, hers, theirs อยู่คนเดียวได้ ส่วน our ต้องเป็น ours",
+        "แปลว่า รถสีแดงตรงนั้นเป็นของ ..."
+      ],
+      "trap": "คิดว่า his ผิด เพราะเคยเห็นแต่ his car",
+      "why": [
+        "his อยู่คนเดียวได้ แปลว่า ของเขา",
+        "hers แปลว่า ของเธอ อยู่คนเดียวได้",
+        "our ต้องมีคำนามตามหลัง เช่น our car",
+        "theirs แปลว่า ของพวกเขา อยู่คนเดียวได้"
+      ],
+      "form": "not",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p15",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Which sentence is NOT correct?",
+      "choices": [
+        "Both of the rooms are clean.",
+        "None of the rice are cooked.",
+        "All of the shops are open.",
+        "Neither of the boys is here."
+      ],
+      "answer": 1,
+      "steps": [
+        "ดูคำหลัง of ทีละประโยค",
+        "rice นับเป็นชิ้นไม่ได้ None of the rice ใช้ is",
+        "แปลว่า ข้าวยังไม่สุกเลย"
+      ],
+      "trap": "แปล Neither ว่า ทั้งสองคนไม่ แล้วคิดว่าต้องใช้ are",
+      "why": [
+        "Both ใช้กับ are ถูกแล้ว แปลว่า ห้องสะอาดทั้งสองห้อง",
+        "rice (ข้าว) นับเป็นชิ้นไม่ได้ ต้องเป็น is",
+        "shops มีหลายร้าน ใช้ are ถูกแล้ว แปลว่า ทุกร้านเปิด",
+        "Neither of ใช้กับ is ถูกแล้ว แปลว่า เด็กชายทั้งสองคนไม่อยู่ที่นี่"
+      ],
+      "form": "not",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p16",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "\"Kay and Jo made this table themselves.\"\n\nWhat does this sentence tell us?\n\n(1) Nobody made the table for them.\n(2) They bought the table in a shop.\n(3) Two people made the table.",
+      "choices": [
+        "(1) only",
+        "(2) and (3)",
+        "(1) and (3)",
+        "(1) and (2)"
+      ],
+      "answer": 2,
+      "steps": [
+        "themselves เน้นว่าพวกเขาทำเอง จึงได้ (1)",
+        "Kay and Jo สองคนเป็นคนทำ จึงได้ (3)",
+        "ซื้อมาจากร้านไม่ใช่การทำเอง ตัด (2)"
+      ],
+      "trap": "เห็น (1) ถูกแล้วหยุด ไม่ได้ตรวจ (3)",
+      "why": [
+        "(3) ก็จริง เพราะ Kay and Jo คือสองคน",
+        "made แปลว่า ทำ ไม่ได้ซื้อมา",
+        "ทำกันเอง ไม่มีใครทำให้ และคนทำมีสองคน",
+        "(2) ขัดกับคำว่า made ... themselves"
+      ],
+      "form": "statements",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p17",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.pronoun",
+      "stem": "\"_____ has left the lights on.\"\n\nWhich words fit the blank?\n\n(1) Somebody\n(2) Both of them\n(3) One of the boys\n(4) They",
+      "choices": [
+        "(1) and (3)",
+        "(1) only",
+        "(2) and (4)",
+        "(1), (3) and (4)"
+      ],
+      "answer": 0,
+      "steps": [
+        "กริยาคือ has ต้องเป็นประธานแบบคนเดียว",
+        "Somebody และ One of the boys (เด็กคนหนึ่งในกลุ่ม) ใช้ has ส่วน Both of them และ They ใช้ have",
+        "แปลว่า มีคนเปิดไฟทิ้งไว้"
+      ],
+      "trap": "เห็น boys มี s แล้วตัด (3) ทิ้ง",
+      "why": [
+        "Somebody กับ One of the boys ใช้ has",
+        "One of the boys ก็ใช้ has เพราะพูดถึงคนเดียว",
+        "Both of them กับ They ต้องใช้ have",
+        "They ต้องใช้ have"
+      ],
+      "form": "statements",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p18",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "he / him / us / their / we / them\n\nHow many of these words can be the subject of a sentence?",
+      "choices": [
+        "Three",
+        "Four",
+        "Two",
+        "One"
+      ],
+      "answer": 2,
+      "steps": [
+        "subject คือประธาน คนทำ อยู่หน้ากริยา",
+        "he (เขา) กับ we (เรา) อยู่หน้ากริยาได้",
+        "him, us, them อยู่หลังกริยา ส่วน their ต้องมีคำนามตามหลัง"
+      ],
+      "trap": "นับ them ด้วย เพราะแปลว่า พวกเขา เหมือน they",
+      "why": [
+        "นอกจาก he กับ we คำอื่นอยู่หลังกริยา หรืออยู่หน้าคำนาม",
+        "him, us, them อยู่หลังกริยา their อยู่หน้าคำนาม",
+        "he กับ we อยู่หน้ากริยาได้",
+        "he ได้ และ we ก็ได้"
+      ],
+      "form": "count",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p19",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "\"There are five cups on the shelf. One is blue, and another is green. The others are white.\"\n\nHow many cups are white?",
+      "choices": [
+        "Three",
+        "One",
+        "Four",
+        "Two"
+      ],
+      "answer": 0,
+      "steps": [
+        "One is blue หนึ่งใบ another is green อีกหนึ่งใบ รวมสอง",
+        "The others คือที่เหลือทั้งหมด 5 ลบ 2 ได้ 3"
+      ],
+      "trap": "คิดว่า another กับ One เป็นใบเดียวกัน",
+      "why": [
+        "ห้าใบ หักสีฟ้าหนึ่ง สีเขียวหนึ่ง เหลือสาม",
+        "The others หมายถึงหลายใบ และใช้กับ are ถ้าใบเดียวต้องเป็น The other is",
+        "another คืออีกใบหนึ่ง ต้องหักใบสีเขียวออกด้วย",
+        "หักแค่สีฟ้ากับสีเขียวอย่างละหนึ่งใบ เหลือสาม ไม่ใช่สอง"
+      ],
+      "form": "count",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p20",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Look at this group: he / him / his\n\nWhich group is in the same order?",
+      "choices": [
+        "she / hers / her",
+        "we / our / us",
+        "they / them / their",
+        "my / me / I"
+      ],
+      "answer": 2,
+      "steps": [
+        "he อยู่หน้ากริยา him อยู่หลังกริยา his อยู่หน้าคำนาม",
+        "เรียงแบบเดียวกันได้ they, them, their",
+        "she ต้องเป็น she, her, her และ we ต้องเป็น we, us, our"
+      ],
+      "trap": "ดูแค่ว่าอยู่กลุ่มเดียวกัน ไม่ดูลำดับ",
+      "why": [
+        "ตัวกลางต้องเป็นคำหลังกริยา คือ her ไม่ใช่ hers",
+        "สลับ our กับ us ตัวกลางต้องเป็น us",
+        "หน้ากริยา หลังกริยา แล้วคำหน้าคำนาม เรียงแบบเดียวกัน",
+        "ตัวแรกต้องเป็นคำหน้ากริยา คือ I"
+      ],
+      "form": "match",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p21",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Which sentence goes with the right fact?",
+      "choices": [
+        "Ben hurt him. / Ben needs a doctor.",
+        "This is their car. / The car is ours.",
+        "Ben hurt himself. / Ben needs a doctor.",
+        "I met a friend of hers. / I met her."
+      ],
+      "answer": 2,
+      "steps": [
+        "himself หมายถึงตัวเบนเอง",
+        "him หมายถึงผู้ชายอีกคน",
+        "คู่ที่ตรงกันคือ Ben hurt himself. (เบนทำตัวเองเจ็บ) กับ Ben needs a doctor. (เบนต้องหาหมอ)"
+      ],
+      "trap": "แปล him กับ himself ว่า เขา เหมือนกัน",
+      "why": [
+        "him คือผู้ชายอีกคน คนที่เจ็บไม่ใช่เบน",
+        "their แปลว่า ของพวกเขา ไม่ใช่ของเรา",
+        "คนที่เจ็บคือตัวเบนเอง เบนจึงต้องไปหาหมอ",
+        "คนที่ฉันเจอคือเพื่อนของเธอ ไม่ใช่ตัวเธอ"
+      ],
+      "form": "match",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p22",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "\"This book is my. I bought it last week.\"\n\nHow can we correct the first sentence?",
+      "choices": [
+        "Change \"my\" to \"me.\"",
+        "Change \"my\" to \"myself.\"",
+        "Change \"This\" to \"These.\"",
+        "Change \"my\" to \"mine.\""
+      ],
+      "answer": 3,
+      "steps": [
+        "This book is my. จบที่ my ไม่มีคำนามตามหลัง",
+        "my ต้องเปลี่ยนเป็น mine",
+        "แปลว่า หนังสือเล่มนี้ของฉัน ฉันซื้อเมื่อสัปดาห์ก่อน"
+      ],
+      "trap": "book อยู่ในประโยคแล้ว เลยคิดว่า my ถูก",
+      "why": [
+        "me แปลว่า ฉัน หนังสือไม่ใช่ตัวฉัน",
+        "myself แปลว่า ตัวฉันเอง ไม่ได้แปลว่า ของฉัน",
+        "หนังสือมีเล่มเดียว This ถูกแล้ว",
+        "ไม่มีคำนามตามหลัง ต้องใช้ mine"
+      ],
+      "form": "error",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p23",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "\"Everybody in my classes have a computer.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"have\" to \"are having.\"",
+        "Change \"Everybody\" to \"Everyone.\"",
+        "Change \"my\" to \"mine.\"",
+        "Change \"have\" to \"has.\""
+      ],
+      "answer": 3,
+      "steps": [
+        "ขีด in my classes ทิ้ง เหลือ Everybody have a computer",
+        "Everybody ใช้ has",
+        "แปลว่า ทุกคนในชั้นเรียนของฉันมีคอมพิวเตอร์"
+      ],
+      "trap": "เห็น classes อยู่หน้า have แล้วคิดว่าถูก",
+      "why": [
+        "have ที่แปลว่า มีของ ไม่ใช้รูป ing และ are ใช้กับหลายคน",
+        "Everyone แปลเหมือน Everybody ยังต้องใช้ has อยู่ดี",
+        "my มี classes ตามหลัง ถูกแล้ว",
+        "Everybody ใช้กริยาแบบคนเดียว"
+      ],
+      "form": "error",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p24",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "A sign says: \"This lift is broken. Please do not use them. The stairs are behind you. They are easy to find.\"\n\nWhich word is wrong?",
+      "choices": [
+        "This",
+        "them",
+        "you",
+        "They"
+      ],
+      "answer": 1,
+      "steps": [
+        "them อยู่หลัง use ต้องย้อนไปหาว่าใช้อะไร ได้ This lift ลิฟต์ตัวเดียว",
+        "ของสิ่งเดียวใช้ it",
+        "They แทน The stairs ถูกแล้ว"
+      ],
+      "trap": "สงสัย They เพราะบันไดมีที่เดียว แต่ stairs ใช้กับ are",
+      "why": [
+        "lift มีตัวเดียว ใช้ This ถูกแล้ว",
+        "แทน This lift ลิฟต์ตัวเดียว ต้องเป็น it",
+        "behind you แปลว่า ข้างหลังคุณ ถูกแล้ว",
+        "แทน The stairs (บันได) มี are จึงใช้ They ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p25",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Jo writes: \"My two cats sleep all day. Both of them is fat. They like their food, and they can open the fridge themselves.\"\n\nWhich words must she change?",
+      "choices": [
+        "My two cats sleep",
+        "They like their food",
+        "open the fridge themselves",
+        "Both of them is"
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูกริยากับประธานทีละประโยค",
+        "Both of them หมายถึงแมวสองตัว ใช้ are ไม่ใช่ is",
+        "แปลว่า อ้วนทั้งสองตัว"
+      ],
+      "trap": "คิดว่า Both นับเป็นคู่เดียว แล้วใช้ is",
+      "why": [
+        "แมวสองตัว กริยาไม่มี s ถูกแล้ว",
+        "They อยู่หน้ากริยา their มี food ตามหลัง ถูกแล้ว",
+        "แมวหลายตัวทำเอง ใช้ themselves ถูกแล้ว",
+        "Both แปลว่า ทั้งสอง ต้องเป็น Both of them are"
+      ],
+      "form": "error",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p26",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "\"The bag is Tim's, so I gave it to him.\"\n\nWhy do we say \"him,\" not \"he\"?",
+      "choices": [
+        "It is the last word.",
+        "It comes after \"to.\"",
+        "Tim is a man.",
+        "The bag belongs to Tim."
+      ],
+      "answer": 1,
+      "steps": [
+        "he กับ him แปลว่า เขา เหมือนกัน ต่างกันที่ตำแหน่ง",
+        "หลังบุพบท to ใช้ him",
+        "แปลว่า กระเป๋าเป็นของทิม ฉันเลยเอาไปให้เขา"
+      ],
+      "trap": "จำว่าท้ายประโยคใช้ him ซึ่งไม่ใช่เหตุผลจริง",
+      "why": [
+        "คำท้ายประโยคไม่ได้เป็น him เสมอไป เช่น Who is he? ลงท้ายด้วย he",
+        "to เป็นบุพบท หลังบุพบทใช้ him",
+        "จริง แต่ he กับ him ใช้กับผู้ชายทั้งคู่",
+        "ถ้าจะบอกว่าของทิม ต้องใช้ his"
+      ],
+      "form": "reason",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p27",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "\"The bird is sitting on its nest.\"\n\nWhy is there no apostrophe (') in \"its\"?",
+      "choices": [
+        "It means \"belonging to the bird.\"",
+        "It means \"it is.\"",
+        "A bird is not a person.",
+        "There is only one nest."
+      ],
+      "answer": 0,
+      "steps": [
+        "อ่านเต็มว่า on it is nest ไม่ได้ความ",
+        "ตรงนี้แปลว่า รังของมัน จึงเขียน its",
+        "แปลว่า นกกำลังนั่งอยู่บนรังของมัน"
+      ],
+      "trap": "จำสลับว่า its คือ it is",
+      "why": [
+        "its แปลว่า ของมัน คือของนก ไม่ใช้ '",
+        "ถ้าแปลว่า it is ต้องเขียน it's มี '",
+        "it's ที่มี ' ก็ใช้กับสัตว์ได้ เช่น It's hungry.",
+        "จำนวนรังไม่เกี่ยว มีหลายรังก็เขียน its"
+      ],
+      "form": "reason",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p28",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "A: \"The mother is looking at her in the mirror.\"\nB: \"The mother is looking at herself in the mirror.\"\n\nIn which sentence does the mother see her own face?",
+      "choices": [
+        "Only B",
+        "Only A",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answer": 0,
+      "steps": [
+        "her own face แปลว่า หน้าของตัวเอง",
+        "her หมายถึงคนอื่น herself หมายถึงตัวเอง",
+        "จึงเป็น B เท่านั้น"
+      ],
+      "trap": "มี mirror (กระจก) ทั้งสองประโยค เลยคิดว่ามองตัวเองทั้งคู่",
+      "why": [
+        "herself คือตัวแม่เอง",
+        "her คือผู้หญิงหรือเด็กผู้หญิงอีกคน",
+        "A ใช้ her จึงเป็นคนอื่น",
+        "B ใช้ herself แปลว่า มองตัวเอง"
+      ],
+      "form": "compare",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p29",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.pronoun",
+      "stem": "A: \"Both shops are closed.\"\nB: \"All the shops are closed.\"\n\nThere are four shops in our street. Which sentence can be about these four shops?",
+      "choices": [
+        "Only A",
+        "Only B",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answer": 1,
+      "steps": [
+        "นับร้านได้สี่ร้าน",
+        "Both ใช้กับสอง All ใช้กับสามขึ้นไป",
+        "จึงเป็น B แปลว่า ทุกร้านปิด"
+      ],
+      "trap": "แปล Both กับ All ว่า ทั้งหมด เหมือนกัน",
+      "why": [
+        "Both แปลว่า ทั้งสอง แต่มีสี่ร้าน",
+        "All ใช้กับสามขึ้นไป สี่ร้านใช้ได้",
+        "A พูดถึงสองร้านเท่านั้น",
+        "B ใช้กับสี่ร้านได้"
+      ],
+      "form": "compare",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p30",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Put these words in the right order.\n\nis / cousin / hers / a / he / of",
+      "choices": [
+        "He is hers of a cousin.",
+        "He is a hers of cousin.",
+        "He is a cousin of hers.",
+        "Hers is a cousin of he."
+      ],
+      "answer": 2,
+      "steps": [
+        "ขึ้นต้นด้วยประธาน He ตามด้วย is",
+        "ต่อด้วย a cousin of hers แบบเดียวกับ a friend of mine (เพื่อนคนหนึ่งของฉัน)"
+      ],
+      "trap": "แปลจากไทยแล้ววาง hers ไว้หน้า cousin",
+      "why": [
+        "of ต้องอยู่หลัง cousin และ hers อยู่ท้าย",
+        "หลัง a ต้องเป็นคำนาม cousin",
+        "a cousin of hers แปลว่า ลูกพี่ลูกน้องคนหนึ่งของเธอ",
+        "หลัง of ใช้ he ไม่ได้ และคนที่พูดถึงคือ he"
+      ],
+      "form": "order",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p31",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "You and your sister are in a taxi. You want to go to the airport.\n\nWhat do you say to the driver?",
+      "choices": [
+        "Please take us to the airport.",
+        "Please take we to the airport.",
+        "Please take them to the airport.",
+        "Please take ours to the airport."
+      ],
+      "answer": 0,
+      "steps": [
+        "คนที่จะไปคือคุณกับน้องสาว คือ เรา",
+        "อยู่หลังกริยา take (พาไป) ใช้ us",
+        "แปลว่า ช่วยพาเราไปสนามบินหน่อย"
+      ],
+      "trap": "แปลว่า เรา แล้วใช้ we ทันที",
+      "why": [
+        "เราเป็นคนที่ถูกพาไป อยู่หลัง take ใช้ us",
+        "we อยู่หน้ากริยา แต่ตรงนี้อยู่หลัง take",
+        "them แปลว่า พวกเขา แต่คนที่จะไปคือเรา",
+        "ours แปลว่า ของเรา แต่คนขับต้องพาตัวเราไป"
+      ],
+      "form": "case",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p32",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "You are in a café. You have finished your tea, and you want one more cup.\n\nWhat do you say?",
+      "choices": [
+        "Can I have other cup of tea?",
+        "Can I have others cup of tea?",
+        "Can I have an another cup of tea?",
+        "Can I have another cup of tea?"
+      ],
+      "answer": 3,
+      "steps": [
+        "one more cup แปลว่า อีกหนึ่งถ้วย",
+        "เพิ่มอีกหนึ่ง ใช้ another ซึ่งมี an อยู่ในตัวแล้ว",
+        "แปลว่า ขอชาอีกถ้วยได้ไหม"
+      ],
+      "trap": "แปลว่า อีก แล้วใส่ an เพิ่มหน้า another",
+      "why": [
+        "other ใช้กับหลายสิ่ง ถ้าเป็นหนึ่งถ้วยใช้ another",
+        "others มีคำนามตามหลังไม่ได้",
+        "another มีคำว่า an อยู่ในตัวแล้ว ไม่ใส่ an ซ้ำ",
+        "ขออีกถ้วยหนึ่ง ใช้ another"
+      ],
+      "form": "case",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p33",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "The missing words are \"the other.\"\n\nWhich sentence is it?",
+      "choices": [
+        "We have time for _____ cup of coffee.",
+        "Some students walk. _____ take the bus.",
+        "One sock has a hole in it, but _____ one is fine.",
+        "I have been to Nan, Loei and many _____ places."
+      ],
+      "answer": 2,
+      "steps": [
+        "the other ใช้กับอันเดียวที่เหลือ และรู้ว่าอันไหน",
+        "ถุงเท้าคู่หนึ่งมีสองข้าง พูดถึงข้างที่ขาดไปแล้ว เหลืออีกข้าง",
+        "แปลว่า ถุงเท้าข้างหนึ่งเป็นรู แต่อีกข้างยังดี"
+      ],
+      "trap": "เห็นคำว่า อีก ในคำแปลทุกประโยค แล้วไม่ได้นับของ",
+      "why": [
+        "ขออีกถ้วย ถ้วยไหนก็ได้ ต้องเป็น another",
+        "หลายคน ไม่มีคำนามตาม ต้องเป็น Others",
+        "ถุงเท้าคู่หนึ่งมีสองข้าง ข้างหนึ่งขาด เหลือข้างเดียว",
+        "many places หลายที่ ต้องเป็น other ไม่มี the"
+      ],
+      "form": "reverse",
+      "unit": "grammar-pronoun"
+    },
+    {
+      "id": "grammar-pronoun-p34",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.pronoun",
+      "stem": "The missing word is \"is.\"\n\nWhich sentence is it?",
+      "choices": [
+        "Both answers _____ wrong.",
+        "None of the money _____ mine.",
+        "My glasses _____ broken.",
+        "The others _____ waiting outside."
+      ],
+      "answer": 1,
+      "steps": [
+        "หาประธานที่นับเป็นสิ่งเดียวหรือนับไม่ได้",
+        "None of the money ใช้ is ส่วน Both answers, glasses, The others ใช้ are",
+        "แปลว่า ไม่มีเงินส่วนไหนเป็นของฉันเลย"
+      ],
+      "trap": "คิดว่า แว่นตา มีอันเดียว แล้วเลือก glasses",
+      "why": [
+        "Both ต้องใช้ are",
+        "money (เงิน) นับเป็นชิ้นไม่ได้ ใช้ is",
+        "glasses (แว่นตา) ใช้ are",
+        "The others หลายคน ใช้ are"
+      ],
+      "form": "reverse",
+      "unit": "grammar-pronoun"
+    }
+  ]
+}

@@ -1,0 +1,1129 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "grammar-agreement-p01",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "I _____ a nurse, and you _____ a doctor.",
+      "choices": [
+        "am / are",
+        "are / are",
+        "is / are",
+        "am / is"
+      ],
+      "answer": 0,
+      "steps": [
+        "ช่องแรกมีประธานคือ I ใช้ am",
+        "ช่องที่สองมีประธานคือ you ใช้ are เสมอ",
+        "แปลว่า ฉันเป็นพยาบาล และคุณเป็นหมอ"
+      ],
+      "trap": "นับ I หรือ you เป็นคนเดียว แล้วใช้ is",
+      "why": [
+        "I ใช้กับ am และ you ใช้กับ are",
+        "you are ถูกแล้ว แต่ I ใช้ are ไม่ได้ ต้องเป็น I am",
+        "you are ถูกแล้ว แต่ I ไม่ใช้ is ต้องเป็น I am",
+        "I am ถูกแล้ว แต่ you ใช้ are แม้พูดกับคนคนเดียว"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p02",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Those women _____ my aunts.",
+      "choices": [
+        "has",
+        "was",
+        "is",
+        "are"
+      ],
+      "answer": 3,
+      "steps": [
+        "ประธานคือ Those women (ผู้หญิงพวกนั้น)",
+        "women ไม่มี s แต่แปลว่าผู้หญิงหลายคน เป็นพหูพจน์ ตัด is, has, was",
+        "แปลว่า ผู้หญิงพวกนั้นเป็นป้าของฉัน"
+      ],
+      "trap": "เห็น women ไม่มี s แล้วนับเป็นคนเดียว",
+      "why": [
+        "has ใช้กับคนเดียว และแปลว่ามี ผิดทั้งจำนวนและความหมาย",
+        "was เป็นอดีต แต่ก็ใช้กับคนเดียวเหมือนกัน หลายคนต้องเป็น were",
+        "is ใช้กับคนเดียว ถ้าคนเดียวต้องเป็น woman ส่วน women คือหลายคน",
+        "women คือผู้หญิงหลายคน และ my aunts บอกว่าเป็นใคร จึงใช้ are"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p03",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "My boss _____ to work by boat.",
+      "choices": [
+        "come",
+        "comes",
+        "is come",
+        "are come"
+      ],
+      "answer": 1,
+      "steps": [
+        "ถามว่ามีกี่คน boss คือหัวหน้าคนเดียว ถ้าหลายคนคือ bosses",
+        "ประธานหนึ่งเดียว กริยามี s จึงใช้ comes",
+        "แปลว่า หัวหน้าของฉันมาทำงานทางเรือ"
+      ],
+      "trap": "เห็น boss ลงท้ายด้วย s แล้วคิดว่าเป็นพหูพจน์",
+      "why": [
+        "come ใช้กับหลายคน คือ bosses ส่วน boss ลงท้ายด้วย s อยู่แล้ว แต่มีคนเดียว",
+        "boss คือหัวหน้าคนเดียว กริยาจึงมี s",
+        "มี is แล้วตามด้วย come เฉย ๆ ไม่ได้ ต้องเป็น comes หรือ is coming",
+        "are ใช้กับหลายคน และตามด้วย come เฉย ๆ ไม่ได้"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p04",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "The road to the two waterfalls _____ very dark at night.",
+      "choices": [
+        "have",
+        "are",
+        "is",
+        "has"
+      ],
+      "answer": 2,
+      "steps": [
+        "ขีด to the two waterfalls (ไปน้ำตกสองแห่ง) ทิ้ง",
+        "เหลือ The road _____ very dark เป็นเอกพจน์ และบอกว่าเป็นอย่างไร",
+        "แปลว่า ถนนไปน้ำตกสองแห่งมืดมากตอนกลางคืน"
+      ],
+      "trap": "ดู waterfalls ที่ติดช่องว่างเป็นประธาน",
+      "why": [
+        "have ใช้กับพหูพจน์และแปลว่ามี แต่ถนนมีสายเดียวและ dark บอกลักษณะ",
+        "are เข้ากับ waterfalls (น้ำตก) แต่สิ่งที่มืดคือถนน ซึ่งมีสายเดียว",
+        "ขีด to the two waterfalls ทิ้ง เหลือ The road ถนนสายเดียว และ dark บอกว่าเป็นอย่างไร",
+        "จำนวนถูกแล้ว แต่ very dark (มืดมาก) บอกว่าเป็นอย่างไร ไม่ใช่ของที่มี"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p05",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "The small roads behind the temple _____ very dark at night.",
+      "choices": [
+        "are",
+        "have",
+        "has",
+        "is"
+      ],
+      "answer": 0,
+      "steps": [
+        "ขีด behind the temple (หลังวัด) ทิ้ง",
+        "เหลือ The small roads _____ very dark มี s เป็นพหูพจน์",
+        "แปลว่า ถนนเล็ก ๆ หลังวัดมืดมากตอนกลางคืน"
+      ],
+      "trap": "ดู temple ที่ติดช่องว่าง แล้วใช้ is",
+      "why": [
+        "ขีด behind the temple ทิ้ง เหลือ The small roads ถนนหลายสาย",
+        "จำนวนถูกแล้ว แต่ very dark (มืดมาก) บอกว่าเป็นอย่างไร ต้องใช้ are",
+        "has ใช้กับเอกพจน์และแปลว่ามี แต่ถนนมีหลายสาย",
+        "is เข้ากับ temple (วัด) แต่สิ่งที่มืดคือ roads ซึ่งมี s เป็นหลายสาย"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p06",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "The boy who feeds the elephants _____ at the top of the hill.",
+      "choices": [
+        "live",
+        "is live",
+        "are live",
+        "lives"
+      ],
+      "answer": 3,
+      "steps": [
+        "ส่วนขยายขึ้นต้นด้วย who ขีด who feeds the elephants (ที่ให้อาหารช้าง) ทิ้ง",
+        "เหลือ The boy _____ at the top of the hill เป็นเอกพจน์",
+        "แปลว่า เด็กผู้ชายที่ให้อาหารช้างอยู่บนยอดเขา"
+      ],
+      "trap": "ดู elephants ที่ติดช่องว่างเป็นประธาน",
+      "why": [
+        "live เข้ากับ elephants (ช้างหลายตัว) แต่ช้างอยู่ในส่วนขยาย ประธานคือเด็กผู้ชายคนเดียว",
+        "จำนวนถูกแล้ว แต่หลัง is ใช้ live เฉย ๆ ไม่ได้ ต้องเป็น lives",
+        "are ใช้กับพหูพจน์ และหลัง are ใช้ live เฉย ๆ ไม่ได้",
+        "ขีด who feeds the elephants ทิ้ง เหลือ The boy คนเดียว กริยามี s"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p07",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "I have two friends who _____ snakes at home.",
+      "choices": [
+        "is keep",
+        "keep",
+        "keeps",
+        "are keep"
+      ],
+      "answer": 1,
+      "steps": [
+        "ช่องว่างอยู่หลัง who จึงดูคำที่อยู่หน้า who",
+        "คำนั้นคือ two friends (เพื่อนสองคน) เป็นพหูพจน์ กริยาไม่มี s",
+        "แปลว่า ฉันมีเพื่อนสองคนที่เลี้ยงงูไว้ที่บ้าน"
+      ],
+      "trap": "คิดว่าหลัง who ต้องใช้กริยามี s เสมอ",
+      "why": [
+        "is ใช้กับคนเดียว และหลัง is ใช้ keep เฉย ๆ ไม่ได้",
+        "ช่องว่างอยู่หลัง who ให้ดูคำข้างหน้า คือ two friends เพื่อนสองคน กริยาไม่มี s",
+        "keeps ใช้กับเพื่อนคนเดียว แต่หน้า who คือ two friends",
+        "จำนวนถูกแล้ว แต่หลัง are ใช้ keep เฉย ๆ ไม่ได้"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p08",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "My neighbour, as well as his two sons, _____ the guitar.",
+      "choices": [
+        "is play",
+        "are play",
+        "plays",
+        "play"
+      ],
+      "answer": 2,
+      "steps": [
+        "as well as his two sons (พร้อมกับลูกชายสองคน) อยู่ระหว่าง , ให้ขีดทิ้ง",
+        "เหลือ My neighbour _____ the guitar เพื่อนบ้านคนเดียว",
+        "แปลว่า เพื่อนบ้านของฉันเล่นกีตาร์ และลูกชายสองคนก็เล่นด้วย"
+      ],
+      "trap": "คิดว่า as well as นับรวมเหมือน and",
+      "why": [
+        "จำนวนถูกแล้ว แต่หลัง is ใช้ play เฉย ๆ ไม่ได้",
+        "are ใช้กับพหูพจน์ และหลัง are ใช้ play เฉย ๆ ไม่ได้",
+        "ขีดส่วนที่อยู่ระหว่าง , ทิ้ง เหลือ My neighbour คนเดียว กริยามี s",
+        "play จะถูกถ้าใช้ and เป็น My neighbour and his two sons แต่ข้อนี้ใช้ as well as"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p09",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "There _____ some money under those two boxes.",
+      "choices": [
+        "is",
+        "are",
+        "has",
+        "have"
+      ],
+      "answer": 0,
+      "steps": [
+        "ขึ้นต้นด้วย There ให้อ่านข้างหลังทันที เจอ some money",
+        "money (เงิน) นับเป็นเอกพจน์ จะมีมากแค่ไหนก็ใช้ is",
+        "แปลว่า มีเงินอยู่ใต้กล่องสองใบนั้น"
+      ],
+      "trap": "เห็น some หรือ two boxes แล้วคิดว่าเป็นพหูพจน์",
+      "why": [
+        "ข้างหลังคือ some money เงินนับเป็นเอกพจน์เสมอ จึงใช้ is",
+        "are เข้ากับ two boxes แต่สิ่งที่มีอยู่คือ money ซึ่งนับเป็นเอกพจน์",
+        "แปลว่ามีเหมือนกัน แต่ขึ้นต้นด้วย There ใช้ has ไม่ได้",
+        "หลัง There ใช้ have ไม่ได้ และ money ก็ไม่ใช่พหูพจน์"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p10",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "There _____ three doctors at this clinic, but the clinic _____ only one nurse.",
+      "choices": [
+        "is / have",
+        "have / has",
+        "are / is",
+        "are / has"
+      ],
+      "answer": 3,
+      "steps": [
+        "ช่องแรก There กับ three doctors (หมอสามคน) ใช้ are",
+        "ช่องที่สอง ประธานคือ the clinic เป็นเจ้าของ มีแห่งเดียว ใช้ has",
+        "แปลว่า คลินิกนี้มีหมอสามคน แต่มีพยาบาลแค่คนเดียว"
+      ],
+      "trap": "ไทยใช้คำว่า มี ทั้งสองช่อง จึงใช้ has หรือ have ทั้งคู่",
+      "why": [
+        "three doctors เป็นพหูพจน์ใช้ is ไม่ได้ และคลินิกแห่งเดียวใช้ have ไม่ได้",
+        "ช่องที่สองถูกแล้ว แต่ขึ้นต้นด้วย There ใช้ have ไม่ได้",
+        "ช่องแรกถูกแล้ว แต่ the clinic is only one nurse แปลว่าคลินิกเป็นพยาบาล",
+        "ช่องแรกข้างหลังคือ three doctors ช่องที่สองคลินิกเป็นฝ่ายมีพยาบาล"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p11",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Each of the houses on the hill _____ its own well, and the wells _____ very deep.",
+      "choices": [
+        "has / is",
+        "has / are",
+        "have / is",
+        "have / are"
+      ],
+      "answer": 1,
+      "steps": [
+        "ช่องแรก ขีด on the hill และ of the houses ทิ้ง เหลือ Each (แต่ละหลัง) ใช้ has",
+        "ช่องที่สอง ประธานใหม่คือ the wells (บ่อน้ำหลายบ่อ) ใช้ are",
+        "แปลว่า บ้านแต่ละหลังบนเขามีบ่อน้ำของตัวเอง และบ่อเหล่านั้นลึกมาก"
+      ],
+      "trap": "ใช้ประธานตัวแรกกับกริยาทั้งสองช่อง",
+      "why": [
+        "ช่องแรกถูกแล้ว แต่ the wells มี s คือบ่อหลายบ่อ",
+        "Each เป็นเอกพจน์ใช้ has ส่วน the wells เป็นพหูพจน์ใช้ are",
+        "สลับกันทั้งสองช่อง Each เป็นเอกพจน์ และ wells เป็นพหูพจน์",
+        "ช่องที่สองถูกแล้ว แต่ Each คิดทีละหลัง ใช้ have ไม่ได้"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p12",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "The number of boats in the harbour _____ small, but a number of boats _____ new.",
+      "choices": [
+        "are / are",
+        "is / is",
+        "is / are",
+        "are / is"
+      ],
+      "answer": 2,
+      "steps": [
+        "ช่องแรกขึ้นต้นด้วย The แปลว่าจำนวนของ เป็นเอกพจน์",
+        "ช่องที่สองขึ้นต้นด้วย a แปลว่าหลาย เป็นพหูพจน์",
+        "แปลว่า จำนวนเรือในท่ามีน้อย แต่มีเรือใหม่หลายลำ"
+      ],
+      "trap": "เห็น number of เหมือนกัน แล้วใช้กริยาเหมือนกันทั้งสองช่อง",
+      "why": [
+        "ช่องที่สองถูกแล้ว แต่ The number of พูดถึงตัวเลขจำนวน ไม่ใช่เรือ",
+        "ช่องแรกถูกแล้ว แต่ a number of boats คือเรือหลายลำ",
+        "The number of คือจำนวนเดียว ใช้ is ส่วน a number of แปลว่าหลาย ใช้ are",
+        "สลับกัน The number of เป็นเอกพจน์ และ a number of เป็นพหูพจน์"
+      ],
+      "unit": "grammar-agreement",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-agreement-p13",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "My sister has two jobs.",
+        "My sister is two jobs.",
+        "My sister have two jobs.",
+        "My sisters has two jobs."
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูประธานก่อน sister คนเดียวคู่กับ is หรือ has ส่วน sisters คู่กับ are หรือ have",
+        "two jobs (งานสองที่) คือสิ่งที่มี จึงใช้ has",
+        "แปลว่า พี่สาวของฉันทำงานสองที่"
+      ],
+      "trap": "เห็น two jobs เป็นพหูพจน์ แล้วเปลี่ยนกริยาตาม",
+      "why": [
+        "sister คนเดียว ใช้ has และ two jobs คือสิ่งที่มี",
+        "จำนวนถูกแล้ว แต่ is two jobs แปลว่าเป็นงานสองงาน คนเป็นงานไม่ได้",
+        "have ใช้กับพหูพจน์ แต่ sister ไม่มี s คือคนเดียว",
+        "has ใช้กับเอกพจน์ แต่ sisters มี s คือหลายคน"
+      ],
+      "unit": "grammar-agreement",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-agreement-p14",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "The woman in the red car are my cousin.",
+        "The woman in the red cars are my cousin.",
+        "The women in the red car is my cousin.",
+        "The women in the red car are my cousins."
+      ],
+      "answer": 3,
+      "steps": [
+        "ขีดส่วนที่ขึ้นต้นด้วย in ทิ้งทุกประโยค",
+        "woman คือคนเดียว ใช้ is ส่วน women คือหลายคน ใช้ are",
+        "ประโยคที่ตรงคือ The women ... are my cousins แปลว่า ผู้หญิงในรถสีแดงเป็นลูกพี่ลูกน้องของฉัน"
+      ],
+      "trap": "อ่าน woman กับ women ปนกัน",
+      "why": [
+        "woman คือผู้หญิงคนเดียว ต้องใช้ is",
+        "are เข้ากับ cars แต่ cars อยู่ในส่วนขยาย ประธาน woman มีคนเดียว",
+        "is เข้ากับ car แต่ประธานคือ women ผู้หญิงหลายคน",
+        "women หลายคน คู่กับ are และ cousins มี s ตรงกันทั้งประโยค"
+      ],
+      "unit": "grammar-agreement",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-agreement-p15",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "\"The smell of the fried onions makes me hungry.\"\n\nWhich word does \"makes\" go with?",
+      "choices": [
+        "fried",
+        "smell",
+        "onions",
+        "me"
+      ],
+      "answer": 1,
+      "steps": [
+        "ถามเป็นไทยว่าอะไรทำให้หิว ตอบว่ากลิ่น",
+        "ขีด of the fried onions (ของหัวหอมทอด) ทิ้ง เหลือ The smell makes me hungry",
+        "smell เป็นเอกพจน์ จึงใช้ makes มี s"
+      ],
+      "trap": "เลือกคำที่อยู่ติดกริยา",
+      "why": [
+        "fried (ทอด) บอกว่าหัวหอมเป็นแบบไหน ไม่ใช่ประธาน",
+        "ขีด of the fried onions ทิ้ง เหลือ The smell กลิ่นคือสิ่งที่ทำให้หิว",
+        "onions อยู่ติด makes แต่อยู่ในส่วนขยายหลัง of และถ้าเป็นประธานต้องใช้ make",
+        "me อยู่หลังกริยา เป็นคนที่ถูกทำให้หิว"
+      ],
+      "unit": "grammar-agreement",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-agreement-p16",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "\"The letters from my old teacher are in this drawer.\"\n\nWhich word can take the place of \"The letters from my old teacher\"?",
+      "choices": [
+        "He",
+        "It",
+        "They",
+        "She"
+      ],
+      "answer": 2,
+      "steps": [
+        "ขีด from my old teacher (จากครูเก่าของฉัน) ทิ้ง เหลือ The letters",
+        "จดหมายหลายฉบับ แทนด้วย They",
+        "ลองอ่าน They are in this drawer แปลว่า จดหมายพวกนั้นอยู่ในลิ้นชักนี้"
+      ],
+      "trap": "แทน teacher ซึ่งเป็นแค่ส่วนขยาย",
+      "why": [
+        "He แทน my old teacher ได้ถ้าเป็นผู้ชาย แต่สิ่งที่อยู่ในลิ้นชักคือจดหมาย",
+        "It แทนของสิ่งเดียว แต่ letters มี s",
+        "ประธานคือ The letters จดหมายหลายฉบับ แทนด้วย They และได้ They are",
+        "She แทน my old teacher ได้ถ้าเป็นผู้หญิง แต่ครูไม่ได้อยู่ในลิ้นชัก"
+      ],
+      "unit": "grammar-agreement",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-agreement-p17",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "\"_____ is very old.\"\n\nWhich words do NOT fit the blank?",
+      "choices": [
+        "The people in the photo",
+        "One of the trees",
+        "The news on this page",
+        "The furniture in the hall"
+      ],
+      "answer": 0,
+      "steps": [
+        "ช่องว่างตามด้วย is จึงต้องเป็นเอกพจน์ ข้อนี้หาคำที่ใส่ไม่ได้",
+        "ขีดส่วนขยายทิ้ง เหลือ furniture, One, news ซึ่งเป็นเอกพจน์ทั้งหมด",
+        "people เป็นพหูพจน์ ต้องพูดว่า The people are"
+      ],
+      "trap": "เห็น people ไม่มี s แล้วคิดว่าใช้ is ได้",
+      "why": [
+        "people แปลว่าคนหลายคน ต้องใช้ are",
+        "One คือต้นเดียว ใช้ is ได้",
+        "news (ข่าว) ลงท้ายด้วย s แต่นับเป็นเอกพจน์ ใช้ is ได้",
+        "furniture (เฟอร์นิเจอร์) นับเป็นเอกพจน์ ใช้ is ได้"
+      ],
+      "unit": "grammar-agreement",
+      "form": "not"
+    },
+    {
+      "id": "grammar-agreement-p18",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Which sentence is NOT correct?",
+      "choices": [
+        "The children in my family like fish.",
+        "My mother and my brother like fish.",
+        "Every child in my family likes fish.",
+        "Everyone in my family like fish."
+      ],
+      "answer": 3,
+      "steps": [
+        "หาประธานทีละประโยค ขีด in my family ทิ้ง",
+        "children และ mother and brother เป็นพหูพจน์ ใช้ like",
+        "Every child และ Everyone เป็นเอกพจน์ ต้องใช้ likes ประโยคที่เขียน Everyone ... like จึงผิด"
+      ],
+      "trap": "แปล Everyone ว่าทุกคน แล้วนับเป็นหลายคน",
+      "why": [
+        "children คือเด็กหลายคน ใช้ like ไม่มี s ถูกแล้ว",
+        "and รวมเป็นสองคน ใช้ like ไม่มี s ถูกแล้ว",
+        "Every คิดทีละคน ใช้ likes มี s ถูกแล้ว",
+        "Everyone นับเป็นเอกพจน์ ต้องใช้ likes"
+      ],
+      "unit": "grammar-agreement",
+      "form": "not"
+    },
+    {
+      "id": "grammar-agreement-p19",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "\"_____ has a small garden.\"\n\nWhich of these can begin the sentence?\n\n(1) Every house in this street\n(2) The houses in this street\n(3) One of the houses in this street",
+      "choices": [
+        "(1) only",
+        "(1) and (3)",
+        "(1) and (2)",
+        "(2) and (3)"
+      ],
+      "answer": 1,
+      "steps": [
+        "has ต้องคู่กับประธานเอกพจน์ ขีดส่วนขยายทิ้งทีละข้อ",
+        "(1) เหลือ Every house และ (3) เหลือ One เป็นเอกพจน์",
+        "(2) เหลือ The houses มี s เป็นพหูพจน์ ต้องใช้ have"
+      ],
+      "trap": "เห็นคำว่า houses ใน (3) แล้วคิดว่าเป็นพหูพจน์",
+      "why": [
+        "(1) ถูก แต่ (3) ก็ใช้ได้ เพราะ One คือหลังเดียว",
+        "Every house กับ One เป็นเอกพจน์ทั้งคู่ ใช้ has ได้",
+        "(1) ถูกแล้ว แต่ The houses เป็นพหูพจน์ ต้องใช้ have",
+        "(3) ถูกแล้ว แต่ The houses เป็นพหูพจน์ ต้องใช้ have"
+      ],
+      "unit": "grammar-agreement",
+      "form": "statements"
+    },
+    {
+      "id": "grammar-agreement-p20",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Which of these sentences are correct?\n\n(1) Neither the cat nor the dogs are hungry.\n(2) Either the cat or the dogs is hungry.\n(3) The cat, together with the dogs, is hungry.",
+      "choices": [
+        "(2) and (3)",
+        "(1) only",
+        "(1) and (3)",
+        "(1) and (2)"
+      ],
+      "answer": 2,
+      "steps": [
+        "(1) กับ (2) มี Neither ... nor และ Either ... or ทั้งคู่ให้ดูตัวที่อยู่ใกล้กริยา",
+        "ตัวที่ใกล้คือ the dogs ทั้งสองประโยค ต้องใช้ are (1) จึงถูก ส่วน (2) ใช้ is จึงผิด",
+        "(3) together with the dogs เป็นส่วนขยาย เหลือ The cat ใช้ is ถูก"
+      ],
+      "trap": "คิดว่า Either แปลว่าตัวใดตัวหนึ่ง จึงใช้ is เสมอ",
+      "why": [
+        "(3) ถูกแล้ว แต่ (2) ตัวใกล้กริยาคือ the dogs หมาหลายตัว ต้องใช้ are",
+        "(1) ถูก แต่ (3) ก็ถูก ขีด together with the dogs ทิ้ง เหลือ The cat is",
+        "(1) ตัวใกล้กริยาคือ the dogs ใช้ are ส่วน (3) ดู The cat ตัวเดียว ใช้ is",
+        "(1) ถูกแล้ว แต่ (2) ตัวใกล้กริยาก็คือ the dogs เหมือนกัน จึงต้องใช้ are ไม่ใช่ is"
+      ],
+      "unit": "grammar-agreement",
+      "form": "statements"
+    },
+    {
+      "id": "grammar-agreement-p21",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "the news, the men, the information, the shops, the money, the children\n\nHow many of these go with \"are\"?",
+      "choices": [
+        "Three",
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "answer": 0,
+      "steps": [
+        "news, information, money นับเป็นเอกพจน์ ใช้ is",
+        "men (ผู้ชายหลายคน) shops (ร้านหลายร้าน) children (เด็กหลายคน) เป็นพหูพจน์ ใช้ are",
+        "รวมที่ใช้ are ได้ 3 คำ"
+      ],
+      "trap": "นับจากตัว s ท้ายคำอย่างเดียว",
+      "why": [
+        "ที่เป็นพหูพจน์มี the men, the shops, the children",
+        "ขาดไปหนึ่ง men กับ children ไม่มี s แต่เป็นพหูพจน์ทั้งคู่ รวมกับ shops เป็นสาม",
+        "นับเกินหนึ่ง news ลงท้ายด้วย s แต่ใช้ is",
+        "information กับ money มีมากแค่ไหนก็ใช้ is และ news ก็ใช้ is"
+      ],
+      "unit": "grammar-agreement",
+      "form": "count"
+    },
+    {
+      "id": "grammar-agreement-p22",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "(1) The bus stop here.\n(2) The buses stops here.\n(3) The buses from the city stop here.\n(4) One of the buses stop here.\n\nHow many of these sentences are correct?",
+      "choices": [
+        "Four",
+        "Two",
+        "Three",
+        "One"
+      ],
+      "answer": 3,
+      "steps": [
+        "(1) The bus คันเดียว ต้องใช้ stops ผิด",
+        "(2) The buses หลายคัน ต้องใช้ stop ผิด",
+        "(3) ขีด from the city ทิ้ง เหลือ The buses stop ถูก",
+        "(4) ขีด of the buses ทิ้ง เหลือ One ต้องใช้ stops ผิด"
+      ],
+      "trap": "เห็น buses ใน (4) แล้วคิดว่าเป็นประธาน",
+      "why": [
+        "ลองดู (2) The buses หลายคัน กริยาต้องไม่มี s แต่เขียนว่า stops จึงผิด",
+        "น่าจะนับ (4) ด้วย แต่ One คือคันเดียว ต้องเป็น One of the buses stops",
+        "(1) รถคันเดียวต้องเป็น stops และ (4) ประธานคือ One ก็ต้องเป็น stops",
+        "ถูกประโยคเดียวคือ (3) The buses ... stop"
+      ],
+      "unit": "grammar-agreement",
+      "form": "count"
+    },
+    {
+      "id": "grammar-agreement-p23",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Which blank is filled correctly?",
+      "choices": [
+        "There _____ a man at the door. → has",
+        "The man _____ lost. → is",
+        "There _____ two men at the door. → have",
+        "The man _____ a map. → is"
+      ],
+      "answer": 1,
+      "steps": [
+        "ประโยคที่ขึ้นต้นด้วย There ใช้ is หรือ are เท่านั้น",
+        "a map เป็นของที่มี ต้องใช้ has",
+        "lost บอกว่าเป็นอย่างไร จึงใช้ is แปลว่า ผู้ชายคนนั้นหลงทาง"
+      ],
+      "trap": "แปลว่า มี แล้วใช้ has หรือ have กับ There",
+      "why": [
+        "ขึ้นต้นด้วย There ใช้ has ไม่ได้ ต้องใช้ is",
+        "lost (หลงทาง) บอกว่าเขาเป็นอย่างไร และมีคนเดียว จึงใช้ is",
+        "จำนวนถูกแล้ว แต่ขึ้นต้นด้วย There ต้องใช้ are",
+        "is a map แปลว่าเป็นแผนที่ คนมีแผนที่ ต้องใช้ has"
+      ],
+      "unit": "grammar-agreement",
+      "form": "match"
+    },
+    {
+      "id": "grammar-agreement-p24",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Which beginning and ending make a correct sentence?",
+      "choices": [
+        "Some of the chairs / is broken.",
+        "Most of the money / are gone.",
+        "Some of the furniture / is broken.",
+        "Most of the books / is gone."
+      ],
+      "answer": 2,
+      "steps": [
+        "เจอ Some of หรือ Most of อย่าขีด of ทิ้ง ให้ดูคำหลัง of",
+        "chairs กับ books เป็นพหูพจน์ ใช้ are ส่วน money กับ furniture เป็นเอกพจน์ ใช้ is",
+        "คู่ที่ตรงคือ Some of the furniture is broken แปลว่า เฟอร์นิเจอร์บางส่วนพัง"
+      ],
+      "trap": "คิดว่า Some หรือ Most แปลว่าหลาย จึงใช้ are เสมอ",
+      "why": [
+        "หลัง of คือ chairs หลายตัว ต้องใช้ are",
+        "หลัง of คือ money นับเป็นเอกพจน์ ต้องใช้ is",
+        "หลัง of คือ furniture นับเป็นเอกพจน์ ใช้ is ได้",
+        "หลัง of คือ books หลายเล่ม ต้องใช้ are"
+      ],
+      "unit": "grammar-agreement",
+      "form": "match"
+    },
+    {
+      "id": "grammar-agreement-p25",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "\"My father and my uncle works on a ship.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"works\" to \"work.\"",
+        "Change \"uncle\" to \"uncles.\"",
+        "Change \"works\" to \"is work.\"",
+        "Change \"works\" to \"has.\""
+      ],
+      "answer": 0,
+      "steps": [
+        "ประธานคือ My father and my uncle (พ่อกับลุง) and รวมเป็นสองคน",
+        "พหูพจน์ กริยาไม่มี s",
+        "แก้เป็น My father and my uncle work on a ship แปลว่า พ่อกับลุงทำงานบนเรือ"
+      ],
+      "trap": "ดู my uncle คนเดียวที่ติดกริยา",
+      "why": [
+        "and รวมพ่อกับลุงเป็นสองคน กริยาจึงไม่มี s",
+        "ถึงจะมีลุงหลายคน ประธานก็ยังเป็นพหูพจน์ และ works ก็ยังผิด",
+        "is ใช้กับคนเดียว และหลัง is ใช้ work เฉย ๆ ไม่ได้",
+        "has ใช้กับคนเดียว และ has on a ship ไม่มีความหมาย"
+      ],
+      "unit": "grammar-agreement",
+      "form": "error"
+    },
+    {
+      "id": "grammar-agreement-p26",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Which marked part is NOT correct?\nThe [(A) children] at the bus stop [(B) has] no umbrellas, but their teacher [(C) has] two in [(D) her] bag.",
+      "choices": [
+        "(A) children",
+        "(B) has",
+        "(C) has",
+        "(D) her"
+      ],
+      "answer": 1,
+      "steps": [
+        "มี has สองตัว ให้หาประธานทีละตัว",
+        "ตัวแรก ขีด at the bus stop ทิ้ง เหลือ The children เป็นพหูพจน์ ต้องแก้เป็น have",
+        "ตัวที่สอง ประธานคือ their teacher คนเดียว ถูกแล้ว",
+        "แปลว่า เด็ก ๆ ที่ป้ายรถเมล์ไม่มีร่ม แต่ครูมีสองคันในกระเป๋า"
+      ],
+      "trap": "เห็น stop ติดกับ has แล้วคิดว่าประธานมีหนึ่งเดียว",
+      "why": [
+        "children แปลว่าเด็กหลายคน ใช้ถูกแล้ว และไม่ต้องเติม s",
+        "ขีด at the bus stop ทิ้ง เหลือ The children เด็กหลายคน ต้องใช้ have",
+        "ประธานคือ their teacher ครูคนเดียว ใช้ has ถูกแล้ว",
+        "her bag แปลว่ากระเป๋าของเธอ ใช้ถูกแล้ว"
+      ],
+      "unit": "grammar-agreement",
+      "form": "error"
+    },
+    {
+      "id": "grammar-agreement-p27",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Which marked part is NOT correct?\nThe men who [(A) repairs] boats on the beach [(B) are] friends of [(C) my father], and he [(D) visits] them every week.",
+      "choices": [
+        "(A) repairs",
+        "(B) are",
+        "(C) my father",
+        "(D) visits"
+      ],
+      "answer": 0,
+      "steps": [
+        "กริยาที่ขีดเส้นใต้มีสามตัว คือ repairs, are, visits ให้หาประธานทีละตัว",
+        "repairs อยู่หลัง who ให้ดู The men หลายคน จึงต้องเป็น repair",
+        "are คู่กับ The men และ visits คู่กับ he ถูกแล้ว",
+        "แปลว่า ผู้ชายที่ซ่อมเรือบนชายหาดเป็นเพื่อนของพ่อ และพ่อไปหาทุกสัปดาห์"
+      ],
+      "trap": "เห็น men ไม่มี s แล้วคิดว่า repairs ถูก",
+      "why": [
+        "กริยาอยู่หลัง who ให้ดู The men ผู้ชายหลายคน ต้องใช้ repair ไม่มี s",
+        "ขีด who ... on the beach ทิ้ง เหลือ The men are ถูกแล้ว",
+        "friends of my father แปลว่าเพื่อนของพ่อ ใช้ถูกแล้ว",
+        "ประธานคือ he คนเดียว กริยามี s ถูกแล้ว"
+      ],
+      "unit": "grammar-agreement",
+      "form": "error"
+    },
+    {
+      "id": "grammar-agreement-p28",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Which marked part is NOT correct?\n[(A) The colour] of the walls in the new rooms [(B) are] light blue, and there [(C) are] two windows which [(D) face] the sea.",
+      "choices": [
+        "(A) The colour",
+        "(B) are",
+        "(C) are",
+        "(D) face"
+      ],
+      "answer": 1,
+      "steps": [
+        "กริยาที่ขีดเส้นใต้มี are, are และ face",
+        "are ตัวแรก ขีดส่วนขยายสองชั้นทิ้ง เหลือ The colour เป็นเอกพจน์ ต้องแก้เป็น is",
+        "are ตัวที่สองกับ face ดู two windows ถูกทั้งคู่",
+        "แปลว่า สีผนังในห้องใหม่เป็นสีฟ้าอ่อน และมีหน้าต่างสองบานที่หันไปทางทะเล"
+      ],
+      "trap": "เห็น walls กับ rooms มี s แล้วปล่อย are ผ่าน",
+      "why": [
+        "The colour (สี) เป็นประธานของครึ่งแรก ใช้ถูกแล้ว จุดที่ผิดคือกริยาของมัน",
+        "ขีด in the new rooms และ of the walls ทิ้ง เหลือ The colour สีเดียว ต้องใช้ is",
+        "ขึ้นต้นด้วย there ข้างหลังคือ two windows ใช้ are ถูกแล้ว",
+        "กริยาหลัง which ให้ดู two windows หน้าต่างสองบาน ไม่มี s ถูกแล้ว"
+      ],
+      "unit": "grammar-agreement",
+      "form": "error"
+    },
+    {
+      "id": "grammar-agreement-p29",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Pim writes about her village: \"The village is small. There are a river behind it. The people are kind. Everyone knows my name.\"\n\nWhich sentence must she correct?",
+      "choices": [
+        "The people are kind.",
+        "Everyone knows my name.",
+        "The village is small.",
+        "There are a river behind it."
+      ],
+      "answer": 3,
+      "steps": [
+        "ตรวจทีละประโยค หาประธานแล้วดูกริยา",
+        "There are a river ข้างหลังคือ a river สายเดียว ต้องเป็น There is a river",
+        "แปลว่า มีแม่น้ำอยู่หลังหมู่บ้าน"
+      ],
+      "trap": "สงสัย people are กับ Everyone knows เพราะแปลแล้วดูสลับกัน",
+      "why": [
+        "people แปลว่าคนหลายคน ใช้ are ถูกแล้ว",
+        "Everyone นับเป็นเอกพจน์ กริยามี s ถูกแล้ว",
+        "The village แห่งเดียว ใช้ is ถูกแล้ว",
+        "ข้างหลังคือ a river แม่น้ำสายเดียว ต้องใช้ There is"
+      ],
+      "unit": "grammar-agreement",
+      "form": "error"
+    },
+    {
+      "id": "grammar-agreement-p30",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "\"The news about the storms is bad.\"\n\nWhy do we use \"is\" here?",
+      "choices": [
+        "\"Storms\" is the subject here.",
+        "\"Bad\" always comes after \"is.\"",
+        "\"News\" is counted as one thing.",
+        "\"About\" makes a word singular."
+      ],
+      "answer": 2,
+      "steps": [
+        "ขีด about the storms (เรื่องพายุ) ทิ้ง เหลือ The news",
+        "news นับเป็นเอกพจน์ จึงใช้ is",
+        "แปลว่า ข่าวเรื่องพายุเป็นข่าวร้าย"
+      ],
+      "trap": "รู้ว่าใช้ is แต่หาเหตุผลจากคำที่อยู่ใกล้ที่สุด",
+      "why": [
+        "storms อยู่ในส่วนขยายหลัง about และถ้าเป็นประธานต้องใช้ are",
+        "bad ตามหลัง are ก็ได้ เช่น The roads are bad",
+        "news (ข่าว) ลงท้ายด้วย s แต่ภาษาอังกฤษนับเป็นเอกพจน์เสมอ",
+        "about แค่ขึ้นต้นส่วนขยาย ไม่ได้เปลี่ยนจำนวนของคำไหน"
+      ],
+      "unit": "grammar-agreement",
+      "form": "reason"
+    },
+    {
+      "id": "grammar-agreement-p31",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "\"Neither the teachers nor the driver has a phone.\"\n\nWhy do we use \"has\" here, not \"have\"?",
+      "choices": [
+        "\"A phone\" is only one thing.",
+        "\"The teachers\" is nearer to the verb.",
+        "\"The driver\" is nearer to the verb.",
+        "\"Neither\" always goes with \"has.\""
+      ],
+      "answer": 2,
+      "steps": [
+        "มี Neither ... nor ให้ดูตัวที่อยู่ใกล้กริยา",
+        "ตัวนั้นคือ the driver (คนขับ) คนเดียว จึงใช้ has",
+        "แปลว่า ทั้งครูและคนขับไม่มีโทรศัพท์"
+      ],
+      "trap": "คิดว่า Neither ใช้กับเอกพจน์ทุกครั้ง",
+      "why": [
+        "a phone คือของที่มี ไม่ใช่ประธาน กริยาไม่เปลี่ยนตามของ",
+        "the teachers อยู่ไกลกว่า และถ้าอยู่ใกล้ต้องใช้ have",
+        "Neither ... nor ให้ดูตัวที่อยู่ใกล้กริยา คือ the driver คนเดียว จึงใช้ has",
+        "ถ้าสลับเป็น Neither the driver nor the teachers ต้องใช้ have"
+      ],
+      "unit": "grammar-agreement",
+      "form": "reason"
+    },
+    {
+      "id": "grammar-agreement-p32",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "A: \"The number of shops is small.\"\nB: \"A number of shops are small.\"\n\nWhat is small in each sentence?",
+      "choices": [
+        "A: the number; B: the number",
+        "A: the shops; B: the shops",
+        "A: the shops; B: the number",
+        "A: the number; B: the shops"
+      ],
+      "answer": 3,
+      "steps": [
+        "A แปลว่า จำนวนร้านมีน้อย สิ่งที่ small คือจำนวน",
+        "B แปลว่า ร้านหลายร้านมีขนาดเล็ก สิ่งที่ small คือร้าน",
+        "ดูที่กริยาก็ได้ is คู่กับจำนวนเดียว are คู่กับร้านหลายร้าน"
+      ],
+      "trap": "เห็นคำเกือบเหมือนกัน แล้วแปลเหมือนกัน",
+      "why": [
+        "A ถูกแล้ว แต่ B ใช้ are จึงพูดถึงร้านหลายร้าน ไม่ใช่ตัวเลข",
+        "B ถูกแล้ว แต่ A ใช้ is จึงพูดถึงจำนวน ไม่ใช่ขนาดของร้าน",
+        "สลับกัน A ใช้ is เพราะพูดถึงจำนวนเดียว ส่วน B ใช้ are เพราะพูดถึงร้านหลายร้าน",
+        "The number of คือจำนวนของ ส่วน A number of แปลว่าหลาย จึงพูดถึงตัวร้าน"
+      ],
+      "unit": "grammar-agreement",
+      "form": "compare"
+    },
+    {
+      "id": "grammar-agreement-p33",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "A: \"The girl with the two cats sings well.\"\nB: \"The girls with the cat sing well.\"\n\nHow many girls are there in each sentence?",
+      "choices": [
+        "A: one; B: more than one",
+        "A: more than one; B: one",
+        "A: one; B: one",
+        "A: more than one; B: more than one"
+      ],
+      "answer": 0,
+      "steps": [
+        "ขีด with the two cats กับ with the cat ทิ้ง",
+        "A เหลือ The girl sings คนเดียว",
+        "B เหลือ The girls sing หลายคน"
+      ],
+      "trap": "นับแมวแทนนับเด็ก หรือคิดว่า s ท้าย sings แปลว่าหลายคน",
+      "why": [
+        "A คือ The girl และ sings ส่วน B คือ The girls และ sing",
+        "two cats ใน A คือแมวสองตัว ไม่ใช่เด็กสองคน ส่วน B มี girls หลายคน",
+        "A ถูกแล้ว แต่ B เขียน The girls มี s คนเดียวคือแมวที่มีตัวเดียว",
+        "B ถูกแล้ว แต่ A เขียน The girl ไม่มี s และ sings มี s จึงมีคนเดียว"
+      ],
+      "unit": "grammar-agreement",
+      "form": "compare"
+    },
+    {
+      "id": "grammar-agreement-p34",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "A: \"The box has old photos in it.\"\nB: \"There are old photos in the box.\"\n\nWhat does the verb go with in each sentence?",
+      "choices": [
+        "A: the photos; B: the photos",
+        "A: the photos; B: the box",
+        "A: the box; B: the box",
+        "A: the box; B: the photos"
+      ],
+      "answer": 3,
+      "steps": [
+        "A ประธานคือ The box กล่องใบเดียว จึงใช้ has",
+        "B ขึ้นต้นด้วย There ประธานอยู่ข้างหลัง คือ old photos หลายใบ จึงใช้ are",
+        "สองประโยคบอกเรื่องเดียวกัน แต่ดูประธานคนละตัว"
+      ],
+      "trap": "เห็นว่าความหมายเหมือนกัน แล้วคิดว่าประธานเป็นตัวเดียวกัน",
+      "why": [
+        "B ถูกแล้ว แต่ A ใช้ has รูปหลายใบใช้ has ไม่ได้",
+        "สลับกัน ถ้า A ดูรูปหลายใบ ต้องเป็น have และถ้า B ดูกล่อง ต้องเป็น is",
+        "A ถูกแล้ว แต่ B ใช้ are กล่องใบเดียวใช้ are ไม่ได้",
+        "A กล่องเป็นฝ่ายมีของ ใช้ has ส่วน B ขึ้นต้นด้วย There ให้ดูข้างหลัง คือรูปหลายใบ"
+      ],
+      "unit": "grammar-agreement",
+      "form": "compare"
+    },
+    {
+      "id": "grammar-agreement-p35",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Put these words in the right order.\n\nis / the doors / the key / to / lost",
+      "choices": [
+        "The key is to the doors lost.",
+        "The key to the doors is lost.",
+        "To the doors the key lost is.",
+        "The doors to the key is lost."
+      ],
+      "answer": 1,
+      "steps": [
+        "มี is จึงต้องหาประธานเอกพจน์ คือ the key ไม่ใช่ the doors",
+        "to the doors เป็นส่วนขยาย วางต่อจาก The key",
+        "ได้ The key to the doors is lost แปลว่า กุญแจของประตูพวกนั้นหาย"
+      ],
+      "trap": "เอาคำไหนขึ้นต้นก็ได้ โดยไม่ดูว่ากริยาคือ is",
+      "why": [
+        "lost ต้องอยู่ติดหลัง is และ to the doors ต้องอยู่ติดหลัง The key",
+        "is คู่กับ The key ดอกเดียว ส่วน to the doors บอกว่าเป็นกุญแจของประตูไหน",
+        "ประโยคอังกฤษขึ้นต้นด้วยประธาน แล้วตามด้วย is และ lost",
+        "The doors เป็นพหูพจน์ ใช้ is ไม่ได้ และประตูของกุญแจก็ไม่มีความหมาย"
+      ],
+      "unit": "grammar-agreement",
+      "form": "order"
+    },
+    {
+      "id": "grammar-agreement-p36",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "Wichai has three brothers. Only one of them lives in Laos. Wichai wants to tell a friend about this.\n\nWhat should he say?",
+      "choices": [
+        "One of my brothers live in Laos.",
+        "My brothers live in Laos.",
+        "One of my brothers lives in Laos.",
+        "My brothers lives in Laos."
+      ],
+      "answer": 2,
+      "steps": [
+        "เรื่องบอกว่าคนเดียวอยู่ลาว จึงต้องขึ้นต้นด้วย One of my brothers",
+        "ขีด of my brothers ทิ้ง เหลือ One กริยาจึงเป็น lives",
+        "แปลว่า พี่น้องผู้ชายของผมคนหนึ่งอยู่ที่ลาว"
+      ],
+      "trap": "ดูแค่ว่าไวยากรณ์ถูก ไม่ดูว่าความหมายตรงกับเรื่องไหม",
+      "why": [
+        "ความหมายตรง แต่ประธานคือ One คนเดียว ต้องใช้ lives",
+        "ไวยากรณ์ถูก แต่แปลว่าพี่น้องทุกคนอยู่ลาว ไม่ตรงกับเรื่อง",
+        "One คือคนเดียว กริยามี s และความหมายตรงกับเรื่อง",
+        "brothers หลายคนใช้ lives ไม่ได้ และความหมายก็ไม่ตรง"
+      ],
+      "unit": "grammar-agreement",
+      "form": "case"
+    },
+    {
+      "id": "grammar-agreement-p37",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "A hotel has two lifts beside the stairs. The manager wants to put up a notice about them.\n\nWhich notice is correct?",
+      "choices": [
+        "There are two lifts beside the stairs.",
+        "Two lifts has beside the stairs.",
+        "There have two lifts beside the stairs.",
+        "There is two lifts beside the stairs."
+      ],
+      "answer": 0,
+      "steps": [
+        "จะบอกว่ามีอะไรอยู่ที่ไหน ให้ขึ้นต้นด้วย There is หรือ There are",
+        "two lifts (ลิฟต์สองตัว) เป็นพหูพจน์ จึงใช้ are",
+        "แปลว่า มีลิฟต์สองตัวอยู่ข้างบันได"
+      ],
+      "trap": "แปลคำว่า มี เป็น have ตรงตัว",
+      "why": [
+        "บอกว่ามีของอยู่ที่ไหน ใช้ There are กับ two lifts",
+        "ลิฟต์ไม่ได้เป็นฝ่ายมีของ และ two lifts ใช้ has ไม่ได้",
+        "แปลว่ามีเหมือนกัน แต่หลัง There ใช้ have ไม่ได้",
+        "There is ใช้กับของสิ่งเดียว ตรงนี้มีลิฟต์สองตัว"
+      ],
+      "unit": "grammar-agreement",
+      "form": "case"
+    },
+    {
+      "id": "grammar-agreement-p38",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "The missing word is \"have.\" Which sentence is it?",
+      "choices": [
+        "The man with three bags _____ no seat.",
+        "Everyone on this bus _____ a ticket.",
+        "There _____ no free seats on this bus.",
+        "The seats on this bus _____ no belts."
+      ],
+      "answer": 3,
+      "steps": [
+        "have ต้องมีประธานพหูพจน์ที่เป็นเจ้าของ",
+        "ตัดประโยคที่ขึ้นต้นด้วย There ออก แล้วตัด The man กับ Everyone ที่เป็นเอกพจน์",
+        "เหลือ The seats on this bus have no belts แปลว่า ที่นั่งบนรถคันนี้ไม่มีเข็มขัด"
+      ],
+      "trap": "ดูแค่ว่าแปลว่ามี ไม่ได้ดูประธาน",
+      "why": [
+        "ขีด with three bags ทิ้ง เหลือ The man คนเดียว ต้องใช้ has",
+        "Everyone นับเป็นเอกพจน์ ต้องใช้ has",
+        "แปลว่าไม่มีเหมือนกัน แต่ขึ้นต้นด้วย There ต้องใช้ are",
+        "The seats หลายที่นั่ง และ no belts คือสิ่งที่ไม่มี จึงใช้ have"
+      ],
+      "unit": "grammar-agreement",
+      "form": "reverse"
+    },
+    {
+      "id": "grammar-agreement-p39",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "The missing word is \"was.\" Which sentence is it?",
+      "choices": [
+        "My parents _____ at home last night.",
+        "The money in the two bags _____ wet yesterday.",
+        "The floor _____ wet now, so please be careful.",
+        "Two lights in the hall _____ broken last week."
+      ],
+      "answer": 1,
+      "steps": [
+        "was ต้องมีสองอย่าง คือประธานเอกพจน์ และเรื่องผ่านไปแล้ว",
+        "now ไม่ใช่อดีต ส่วน parents กับ Two lights เป็นพหูพจน์",
+        "เหลือ The money in the two bags ขีด in the two bags ทิ้ง เงินเป็นเอกพจน์ แปลว่า เมื่อวานเงินในกระเป๋าสองใบเปียก"
+      ],
+      "trap": "ดูแค่เวลา หรือดูแค่จำนวน อย่างเดียว",
+      "why": [
+        "เวลาเป็นอดีต แต่ parents (พ่อแม่) สองคน ต้องใช้ were",
+        "money นับเป็นเอกพจน์ และ yesterday เป็นเรื่องผ่านไปแล้ว จึงใช้ was",
+        "พื้นเป็นเอกพจน์ แต่มี now ต้องใช้ is",
+        "เวลาเป็นอดีต แต่ Two lights หลายดวง ต้องใช้ were"
+      ],
+      "unit": "grammar-agreement",
+      "form": "reverse"
+    },
+    {
+      "id": "grammar-agreement-p40",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "The sentence ends \"... are waiting outside.\"\n\nHow does it begin?",
+      "choices": [
+        "Each of the two drivers",
+        "The driver, together with his sons,",
+        "The driver and his sons",
+        "The driver who has two sons"
+      ],
+      "answer": 2,
+      "steps": [
+        "are ต้องคู่กับประธานพหูพจน์",
+        "together with และ who เป็นส่วนขยาย ขีดทิ้งแล้วเหลือ The driver ส่วน Each นับเป็นเอกพจน์",
+        "มีแต่ and ที่นับรวมกัน แปลว่า คนขับกับลูกชายกำลังรออยู่ข้างนอก"
+      ],
+      "trap": "เห็น sons หรือ drivers มี s แล้วคิดว่าใช้ are ได้หมด",
+      "why": [
+        "ขีด of the two drivers ทิ้ง เหลือ Each (แต่ละคน) นับเป็นเอกพจน์ ต้องใช้ is",
+        "together with his sons เป็นส่วนขยาย เหลือ The driver คนเดียว ต้องใช้ is",
+        "and รวมคนขับกับลูกชายเป็นหลายคน จึงใช้ are",
+        "ขีด who has two sons ทิ้ง เหลือ The driver คนเดียว ต้องใช้ is"
+      ],
+      "unit": "grammar-agreement",
+      "form": "reverse"
+    }
+  ]
+}

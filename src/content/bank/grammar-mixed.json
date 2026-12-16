@@ -1,0 +1,1122 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "grammar-mixed-p01",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.sentence",
+      "stem": "Her two sons _____ six and nine years old.",
+      "choices": [
+        "have",
+        "is",
+        "are",
+        "has"
+      ],
+      "answer": 2,
+      "steps": [
+        "บอกอายุในภาษาอังกฤษใช้ be ไม่ใช้ have",
+        "ลูกชายสองคน ใช้ are",
+        "แปลว่า ลูกชายสองคนของเธออายุหกขวบกับเก้าขวบ"
+      ],
+      "trap": "แปลจากคำว่า มีอายุ",
+      "why": [
+        "ไทยพูดว่า มีอายุ แต่อังกฤษไม่ใช้ have",
+        "ลูกมีสองคน ใช้ is ไม่ได้",
+        "บอกอายุใช้ be และมีลูกสองคน",
+        "has ไม่ใช้บอกอายุ และไม่เข้ากับสองคน"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p02",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.question-form",
+      "stem": "What time _____ you get home last night?",
+      "choices": [
+        "did",
+        "do",
+        "were",
+        "have"
+      ],
+      "answer": 0,
+      "steps": [
+        "ตัวเลือกเป็นตัวช่วย ดูกริยาหลังประธาน คือ get เป็น V1",
+        "คำบอกเวลา last night (เมื่อคืน) ใช้ did",
+        "แปลว่า เมื่อคืนคุณถึงบ้านกี่โมง"
+      ],
+      "trap": "เห็น get แล้วเลือก do โดยไม่ดูเวลา",
+      "why": [
+        "get เป็น V1 และ last night เป็นอดีต ใช้ did",
+        "do ใช้กับปัจจุบัน แต่มี last night",
+        "were ไม่ใช้คู่กับ get ที่เป็น V1",
+        "have ต้องตามด้วย V3 และไม่ใช้กับ last night"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p03",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.question-tag",
+      "stem": "Which two go together?",
+      "choices": [
+        "She is ill, / doesn't she?",
+        "They left early, / weren't they?",
+        "He lives here, / isn't he?",
+        "You can't swim, / can you?"
+      ],
+      "answer": 3,
+      "steps": [
+        "หาตัวช่วยของครึ่งแรก แล้วกลับข้าง",
+        "can't เป็นปฏิเสธ ส่วนท้ายจึงเป็น can you",
+        "แปลว่า คุณว่ายน้ำไม่เป็นใช่ไหม"
+      ],
+      "trap": "คิดว่าใช้ isn't ได้กับทุกประโยค",
+      "why": [
+        "ตัวช่วยคือ is ต้องเป็น isn't she",
+        "left เป็นกริยาธรรมดา ต้องใช้ didn't they",
+        "lives เป็นกริยาธรรมดา ต้องใช้ doesn't he",
+        "ปฏิเสธกลับเป็นบอกเล่า และใช้ can ตัวเดิม"
+      ],
+      "form": "match",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p04",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.tense",
+      "stem": "I'll buy you dinner when I _____ paid.",
+      "choices": [
+        "will get",
+        "get",
+        "got",
+        "getting"
+      ],
+      "answer": 1,
+      "steps": [
+        "ครึ่งหลักคือ I'll buy เป็นอนาคต",
+        "หลัง when ที่แปลว่า ตอนที่ ใช้ V1",
+        "แปลว่า เงินออกแล้วฉันจะเลี้ยงข้าวเย็นคุณ"
+      ],
+      "trap": "ยังไม่เกิดทั้งสองเรื่อง จึงใส่ will ทั้งคู่",
+      "why": [
+        "when ที่แปลว่า ตอนที่ ใส่ will ไม่ได้",
+        "when แปลว่า ตอนที่ ใช้ V1 ไม่ใส่ will",
+        "got เป็นอดีต แต่ยังไม่ได้รับเงิน",
+        "หลัง I ต้องเป็นกริยาที่ครบ"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p05",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.passive",
+      "stem": "The gate _____ by the guard every night at ten.",
+      "choices": [
+        "locks",
+        "is locking",
+        "are locked",
+        "is locked"
+      ],
+      "answer": 3,
+      "steps": [
+        "ประธานคือ The gate (ประตูรั้ว) โดนยามล็อก ใช้ be + V3",
+        "every night เป็นเรื่องประจำ ประตูบานเดียว ใช้ is",
+        "แปลว่า ยามล็อกประตูรั้วทุกคืนตอนสี่ทุ่ม"
+      ],
+      "trap": "เห็น every night แล้วเลือก V1 เติม s",
+      "why": [
+        "มี by the guard บอกคนล็อก ประตูจึงไม่ได้ล็อกเอง",
+        "is + V-ing แปลว่าประตูกำลังล็อกเอง",
+        "The gate มีบานเดียว ใช้ is",
+        "ประตูโดนล็อก และเป็นเรื่องประจำ"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p06",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "The guard _____ the gate every night at ten.",
+      "choices": [
+        "locks",
+        "is locked",
+        "lock",
+        "locking"
+      ],
+      "answer": 0,
+      "steps": [
+        "ประธานคือ The guard (ยาม) ทำเอง",
+        "every night เป็นเรื่องประจำ คนเดียว ใช้ locks",
+        "แปลว่า ยามล็อกประตูรั้วทุกคืนตอนสี่ทุ่ม"
+      ],
+      "trap": "รู้ว่าประตูโดนล็อก จึงเลือก is locked โดยไม่ดูว่าประธานคือยาม",
+      "why": [
+        "ยามล็อกเอง เป็นเรื่องประจำ และมีคนเดียว",
+        "is locked แปลว่ายามโดนล็อก",
+        "ยามมีคนเดียว กริยาต้องมี s",
+        "locking เดี่ยว ๆ เป็นกริยาหลักไม่ได้"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p07",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.perfect",
+      "stem": "I _____ this film three times. Let's watch another one.",
+      "choices": [
+        "have saw",
+        "am seeing",
+        "have seen",
+        "was seen"
+      ],
+      "answer": 2,
+      "steps": [
+        "three times (สามครั้ง) นับจากอดีตมาถึงตอนนี้ ใช้ have + V3",
+        "V3 ของ see คือ seen",
+        "แปลว่า ฉันดูหนังเรื่องนี้มาสามรอบแล้ว ดูเรื่องอื่นกันเถอะ"
+      ],
+      "trap": "จำ saw กับ seen สลับกัน",
+      "why": [
+        "หลัง have ต้องเป็น V3 คือ seen",
+        "am seeing แปลว่ากำลังดูอยู่ ไม่ใช้กับ three times",
+        "นับมาถึงตอนนี้สามครั้ง ใช้ have + V3",
+        "was seen แปลว่าฉันโดนเห็น"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p08",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.article",
+      "stem": "We waited for _____ hour, but nobody came.",
+      "choices": [
+        "a",
+        "any",
+        "many",
+        "an"
+      ],
+      "answer": 3,
+      "steps": [
+        "hour นับได้ และมีหนึ่ง ใช้ a หรือ an",
+        "h ไม่ออกเสียง เสียงแรกเป็นสระ ใช้ an",
+        "แปลว่า เรารอหนึ่งชั่วโมง แต่ไม่มีใครมา"
+      ],
+      "trap": "ดูตัวหนังสือ h แทนที่จะฟังเสียง",
+      "why": [
+        "a ใช้หน้าเสียงพยัญชนะ แต่ h ในคำนี้ไม่ออกเสียง",
+        "any ไม่ใช้กับหนึ่งชั่วโมง",
+        "many ต้องตามด้วยคำนามหลายสิ่ง",
+        "hour อ่านว่า อาวเออร์ ขึ้นต้นด้วยเสียงสระ"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p09",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.modal",
+      "stem": "The ground is wet. It _____ last night.",
+      "choices": [
+        "must have rained",
+        "must rain",
+        "must have rain",
+        "has rained"
+      ],
+      "answer": 0,
+      "steps": [
+        "พื้นเปียก คนพูดเดาว่าเมื่อคืนฝนตก",
+        "เดาเรื่องอดีตใช้ must have + V3",
+        "แปลว่า พื้นเปียก เมื่อคืนฝนคงตก"
+      ],
+      "trap": "รู้ว่าต้องมี must have แต่ลืมเติม ed",
+      "why": [
+        "เดาเรื่องที่ผ่านไปแล้ว ใช้ must have + V3",
+        "must rain ไม่ได้พูดถึงเมื่อคืน",
+        "หลัง have ต้องเป็น V3 คือ rained",
+        "has + V3 ไม่ใช้กับ last night"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p10",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.conjunction",
+      "stem": "_____ her bad cold, she sang beautifully.",
+      "choices": [
+        "Although",
+        "Despite",
+        "Because of",
+        "So"
+      ],
+      "answer": 1,
+      "steps": [
+        "หลังช่องว่างคือ her bad cold (หวัดหนักของเธอ) เป็นคำนาม ตัด Although กับ So",
+        "เป็นหวัดแต่ร้องเพราะ ขัดกัน ใช้ Despite",
+        "แปลว่า ถึงจะเป็นหวัดหนัก เธอก็ร้องเพลงเพราะมาก"
+      ],
+      "trap": "แปลว่า ถึงแม้ แล้วเลือก Although",
+      "why": [
+        "Although ต้องตามด้วยประโยค เช่น Although she had a bad cold",
+        "ข้างหลังเป็นคำนาม และสองเรื่องขัดกัน",
+        "เป็นหวัดไม่ใช่เหตุที่ร้องเพลงเพราะ",
+        "So ต้องอยู่หน้าผลที่เป็นประโยค"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p11",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.participle",
+      "stem": "The people _____ in the next room are very noisy.",
+      "choices": [
+        "talk",
+        "are talking",
+        "talking",
+        "who talking"
+      ],
+      "answer": 2,
+      "steps": [
+        "ถามก่อนว่ามีกริยาหลักหรือยัง เจอ are (are very noisy)",
+        "ช่องว่างแค่บอกว่าคนไหน คนพูดเอง ใช้ talking",
+        "แปลว่า คนที่คุยกันอยู่ห้องข้าง ๆ เสียงดังมาก"
+      ],
+      "trap": "อ่านไม่จบประโยค แล้วตอบ are talking",
+      "why": [
+        "talk เป็นกริยาหลักอีกตัว ชนกับ are",
+        "มี are อีกตัวข้างหลัง ไม่มีคำเชื่อม",
+        "กริยาหลักคือ are แล้ว และคนพูดเอง",
+        "หลัง who ต้องมี are ด้วย"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p12",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.word-form",
+      "stem": "It was _____ cold night that the water in the bowl turned to ice.",
+      "choices": [
+        "such a",
+        "so",
+        "very",
+        "such"
+      ],
+      "answer": 0,
+      "steps": [
+        "ข้างหลังมี that บอกผล แปลว่า ... มากจน",
+        "cold night มีคำนาม night ใช้ such a",
+        "แปลว่า คืนนั้นหนาวมากจนน้ำในชามเป็นน้ำแข็ง"
+      ],
+      "trap": "เห็น cold แล้วใส่ so โดยไม่ดู night",
+      "why": [
+        "มีคำนาม night ใช้ such a ... that",
+        "so ตามด้วยคำคุณศัพท์เฉย ๆ เช่น so cold that",
+        "very ไม่คู่กับ that ที่แปลว่า จน",
+        "night นับได้และมีคืนเดียว ต้องมี a"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p13",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition",
+      "stem": "We waited _____ midnight, _____ nobody came.",
+      "choices": [
+        "by / but",
+        "until / but",
+        "until / despite",
+        "by / so"
+      ],
+      "answer": 1,
+      "steps": [
+        "ช่องแรก รอต่อเนื่องไปจนถึงเที่ยงคืน ใช้ until",
+        "ช่องหลัง อุตส่าห์รอ แต่ไม่มีใครมา ใช้ but",
+        "แปลว่า เรารอจนถึงเที่ยงคืน แต่ไม่มีใครมา"
+      ],
+      "trap": "แปล by กับ until ว่า ถึง เหมือนกัน",
+      "why": [
+        "by แปลว่า ไม่เกิน ใช้กับเรื่องที่ต้องเสร็จ ส่วนการรอทำต่อเนื่อง",
+        "รอไปจนถึงเที่ยงคืน แต่ไม่มีใครมา ขัดกัน",
+        "nobody came เป็นประโยค แต่ despite ต้องตามด้วยคำนาม",
+        "ผิดทั้งสองช่อง การรอใช้ until และสองเรื่องขัดกัน"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p14",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Her kitchen is _____ than _____.",
+      "choices": [
+        "bigger / my",
+        "more bigger / mine",
+        "big / me",
+        "bigger / mine"
+      ],
+      "answer": 3,
+      "steps": [
+        "มี than ต้องเป็นขั้นกว่า big เป็น bigger ไม่ใส่ more",
+        "ช่องหลังไม่มีคำนามตาม ใช้ mine (ของฉัน)",
+        "แปลว่า ครัวของเธอใหญ่กว่าของฉัน"
+      ],
+      "trap": "ดูช่องแรกถูก แล้วใส่ my เพราะแปลว่า ของฉัน",
+      "why": [
+        "my ต้องมีคำนามตามหลัง",
+        "ใช้ more กับ er พร้อมกันไม่ได้",
+        "มี than ต้องใช้ bigger และต้องเทียบครัวกับครัว",
+        "big เติม er และ mine อยู่คนเดียวได้"
+      ],
+      "form": "gap",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p15",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "Nobody knows why did she leave.",
+        "Nobody know why she left.",
+        "Nobody knows why she left.",
+        "Nobody doesn't know why she left."
+      ],
+      "answer": 2,
+      "steps": [
+        "ตรวจกริยาตัวแรก Nobody ใช้ knows",
+        "ตรวจส่วนที่ซ่อน why she left ไม่มี did",
+        "แปลว่า ไม่มีใครรู้ว่าทำไมเธอไป"
+      ],
+      "trap": "เห็น why แล้วคิดว่าต้องมี did",
+      "why": [
+        "เรียงแบบคำถามจริง",
+        "Nobody ใช้กริยาของคนเดียว ต้องเป็น knows",
+        "คำถามที่ซ่อนอยู่ ประธานมาก่อน ไม่มี did",
+        "Nobody แปลว่า ไม่มีใคร อยู่แล้ว ใส่ doesn't จะเป็นไม่สองครั้ง"
+      ],
+      "form": "choose",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p16",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.quantifier",
+      "stem": "\"Few people came to the show.\"\n\nWhat does this sentence mean?",
+      "choices": [
+        "A lot of people came.",
+        "Some people came, and that was enough.",
+        "Nobody came.",
+        "Almost nobody came."
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูว่ามี a ไหม ตรงนี้ไม่มี",
+        "few แปลว่า แทบไม่มี ส่วน a few แปลว่า พอมีบ้าง",
+        "แปลว่า แทบไม่มีคนมาดูการแสดง"
+      ],
+      "trap": "อ่าน few เป็น a few",
+      "why": [
+        "few แปลว่าน้อย ตรงข้ามกับ a lot of",
+        "พอมี ต้องเป็น a few",
+        "few คือมีบ้างแต่น้อยมาก ไม่ใช่ไม่มีเลย",
+        "few ไม่มี a แปลว่า แทบไม่มี"
+      ],
+      "form": "choose",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p17",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.relative-clause",
+      "stem": "A question has these four choices: who / whose / which / where\n\nWhat tells you the answer?",
+      "choices": [
+        "the noun before the blank and the words after it",
+        "the time words at the end of the sentence",
+        "the number of words in the sentence",
+        "the last letter of the word before the blank"
+      ],
+      "answer": 0,
+      "steps": [
+        "who, whose, which, where แปลว่า ที่ เหมือนกัน",
+        "ดูคำนามข้างหน้าว่าเป็นคน ของ หรือสถานที่ แล้วดูข้างหลังว่าขาดอะไร"
+      ],
+      "trap": "ดูแค่คำนามข้างหน้าแล้วหยุด",
+      "why": [
+        "ข้างหน้าบอกว่าเป็นคนหรือของ ข้างหลังบอกว่าขาดอะไร",
+        "คำบอกเวลาใช้เลือกรูปกริยา ไม่ได้เลือก who กับ which",
+        "ประโยคสั้นหรือยาวไม่ได้บอกอะไรเลย",
+        "ตัวอักษรท้ายคำไม่ได้บอกว่าเป็นคนหรือของ"
+      ],
+      "form": "choose",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p18",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "\"Please sit down,\" the doctor said to me.\n\nWhich sentence says the same thing?",
+      "choices": [
+        "The doctor asked me sit down.",
+        "The doctor said me to sit down.",
+        "The doctor asked me to sit down.",
+        "The doctor asked me that I sit down."
+      ],
+      "answer": 2,
+      "steps": [
+        "หมอขอให้ทำ ใช้ asked me to",
+        "to ตามด้วย V1 คือ sit down",
+        "แปลว่า หมอขอให้ฉันนั่งลง"
+      ],
+      "trap": "ใช้ said me เพราะเห็น said ในโจทย์",
+      "why": [
+        "ขาด to",
+        "said ตามด้วย me เลยไม่ได้",
+        "ขอร้องใช้ asked + คน + to + V1",
+        "asked + คน ในการขอร้อง ตามด้วย to ไม่ใช่ that"
+      ],
+      "form": "choose",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p19",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.sentence",
+      "stem": "\"My neighbour _____ to work by bus.\"\n\nWhich words do NOT fit the blank?",
+      "choices": [
+        "goes",
+        "is go",
+        "went",
+        "used to go"
+      ],
+      "answer": 1,
+      "steps": [
+        "ประโยคหนึ่งมีกริยาหลักชุดเดียว",
+        "is go มีกริยาสองตัวติดกัน",
+        "แปลว่า เพื่อนบ้านฉันไปทำงานด้วยรถเมล์"
+      ],
+      "trap": "เห็น used to go ยาวแล้วคิดว่าผิด",
+      "why": [
+        "เพื่อนบ้านคนเดียว ไปเป็นประจำ ใช้ goes ได้",
+        "is กับ go ติดกันไม่ได้ ต้องเป็น goes หรือ is going",
+        "พูดถึงอดีต ใช้ went ได้",
+        "เมื่อก่อนเคยไป ใช้ used to go ได้"
+      ],
+      "form": "not",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p20",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.gerund-infinitive",
+      "stem": "Which sentence is NOT correct?",
+      "choices": [
+        "I enjoy to cook for my friends.",
+        "I want to cook for my friends.",
+        "I finished cooking at nine.",
+        "I went home to cook dinner."
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูกริยาตัวแรกของแต่ละประโยค",
+        "enjoy (ชอบ สนุกกับ) ตามด้วย V-ing",
+        "ที่ถูกคือ I enjoy cooking for my friends. (ฉันชอบทำอาหารให้เพื่อน)"
+      ],
+      "trap": "เห็น to cook หลายประโยค แล้วคิดว่าใช้ได้กับทุกกริยา",
+      "why": [
+        "enjoy ตามด้วย V-ing ต้องเป็น enjoy cooking",
+        "want ตามด้วย to + V1 ถูกแล้ว",
+        "finish ตามด้วย V-ing ถูกแล้ว",
+        "to + V1 บอกว่าไปเพื่ออะไร ถูกแล้ว"
+      ],
+      "form": "not",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p21",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "\"She was born _____.\"\n\nWhich words fit the blank?\n\n(1) in May\n(2) on 5 May\n(3) at May\n(4) on a Monday",
+      "choices": [
+        "(1) and (2)",
+        "(2), (3) and (4)",
+        "(1), (2) and (4)",
+        "(1) only"
+      ],
+      "answer": 2,
+      "steps": [
+        "เดือนเดี่ยว ๆ ใช้ in พอมีเลขวันที่ใช้ on",
+        "วันจันทร์เป็นวัน ใช้ on ส่วน at ใช้กับนาฬิกา",
+        "แปลว่า เธอเกิดเดือนพฤษภาคม / วันที่ 5 พฤษภาคม / วันจันทร์"
+      ],
+      "trap": "เห็น May แล้วใช้คำเดียวกันหมด",
+      "why": [
+        "a Monday เป็นวัน ใช้ on ได้ (4) จึงถูกด้วย",
+        "at ไม่ใช้กับเดือน (3) ผิด",
+        "เดือนใช้ in วันที่และวันใช้ on",
+        "วันที่กับวันใช้ on ถูกทั้งคู่"
+      ],
+      "form": "statements",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p22",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.quantifier",
+      "stem": "\"We don't need _____ chairs.\"\n\nWhich words fit the blank?\n\n(1) many\n(2) much\n(3) any\n(4) a lot of",
+      "choices": [
+        "(1) only",
+        "(2), (3) and (4)",
+        "(1) and (3)",
+        "(1), (3) and (4)"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำนามคือ chairs (เก้าอี้) นับได้และมี s",
+        "ตัด much ตัวเดียว ที่เหลือใช้ได้",
+        "แปลว่า เราไม่ต้องใช้เก้าอี้มาก หรือ ไม่ต้องใช้เลย"
+      ],
+      "trap": "คิดว่าแต่ละคำนามคู่กับคำเดียว",
+      "why": [
+        "any กับ a lot of ก็ใช้กับของที่นับได้",
+        "much ใช้กับของที่นับไม่ได้",
+        "a lot of ใช้ได้ทั้งบอกเล่าและปฏิเสธ",
+        "chairs นับได้ ใช้ many, any, a lot of ได้"
+      ],
+      "form": "statements",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p23",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.passive",
+      "stem": "(1) The accident was happened at night.\n(2) The accident happened at night.\n(3) The road was closed for two days.\n(4) The shop opens at ten.\n\nHow many of these sentences are correct?",
+      "choices": [
+        "Two",
+        "Three",
+        "One",
+        "Four"
+      ],
+      "answer": 1,
+      "steps": [
+        "(1) happen (เกิดขึ้น) ใช้ was happened ไม่ได้ ต้องเป็น happened",
+        "(3) ถนนโดนปิด ใช้ was closed (4) ร้านเปิดสิบโมง ใช้ opens ได้",
+        "จึงถูกสามประโยค"
+      ],
+      "trap": "คิดว่าสิ่งของเป็นประธานต้องใช้ passive เสมอ",
+      "why": [
+        "(4) ร้านเป็นสิ่งของก็จริง แต่พูดว่า The shop opens ได้",
+        "ถูกคือ (2) (3) (4)",
+        "(2) (3) (4) ถูกทั้งสาม",
+        "(1) happen ไม่มีรูป passive"
+      ],
+      "form": "count",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p24",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.article",
+      "stem": "apple / uniform / hour / umbrella / house\n\nHow many of these words take \"an\"?",
+      "choices": [
+        "Three",
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "answer": 0,
+      "steps": [
+        "ฟังเสียงแรก ไม่ดูตัวหนังสือ",
+        "apple, hour, umbrella เสียงแรกเป็นสระ",
+        "uniform เสียง ย และ house เสียง ฮ ใช้ a"
+      ],
+      "trap": "ดูตัวหนังสือ u กับ h แทนเสียง",
+      "why": [
+        "apple, hour, umbrella ขึ้นต้นด้วยเสียงสระ",
+        "hour เขียนด้วย h แต่ไม่ออกเสียง จึงใช้ an ด้วย",
+        "uniform อ่านว่า ยูนิฟอร์ม ขึ้นต้นด้วยเสียง ย ใช้ a",
+        "uniform กับ house ใช้ a"
+      ],
+      "form": "count",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p25",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.perfect",
+      "stem": "Which time words go with the right sentence?",
+      "choices": [
+        "yesterday / She has called.",
+        "right now / It rains.",
+        "since Monday / He has been ill.",
+        "two days ago / They leave."
+      ],
+      "answer": 2,
+      "steps": [
+        "ดูคำบอกเวลาก่อน แล้วดูรูปกริยา",
+        "since (ตั้งแต่) คู่กับ has + V3",
+        "แปลว่า เขาป่วยมาตั้งแต่วันจันทร์"
+      ],
+      "trap": "เห็น has called แล้วคิดว่าเป็นอดีต ใช้กับ yesterday ได้",
+      "why": [
+        "yesterday คู่กับ V2 คือ She called",
+        "right now คู่กับ is + V-ing คือ It is raining",
+        "since คู่กับ has + V3",
+        "ago คู่กับ V2 คือ They left"
+      ],
+      "form": "match",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p26",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition-pair",
+      "stem": "Which two words go together?",
+      "choices": [
+        "afraid / from",
+        "responsible / of",
+        "good / on",
+        "interested / in"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำบอกลักษณะแต่ละคำมีบุพบทคู่ประจำ",
+        "interested คู่กับ in",
+        "เช่น She is interested in music. (เธอสนใจดนตรี)"
+      ],
+      "trap": "แปลบุพบทจากภาษาไทย",
+      "why": [
+        "กลัวใช้ afraid of",
+        "รับผิดชอบใช้ responsible for",
+        "เก่งเรื่องอะไร ใช้ good at",
+        "interested in (สนใจ)"
+      ],
+      "form": "match",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p27",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.subject-verb",
+      "stem": "\"Every room in these hotels have a fridge.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"room\" to \"rooms.\"",
+        "Change \"have\" to \"has.\"",
+        "Change \"these\" to \"this.\"",
+        "Change \"a\" to \"an.\""
+      ],
+      "answer": 1,
+      "steps": [
+        "ตรวจกริยาก่อน ประธานคือ Every room",
+        "Every ใช้กริยาของหนึ่งสิ่ง คือ has",
+        "แปลว่า ทุกห้องในโรงแรมพวกนี้มีตู้เย็น"
+      ],
+      "trap": "เห็น hotels อยู่หน้า have แล้วคิดว่าเข้ากัน",
+      "why": [
+        "หลัง Every ใช้คำนามหนึ่งสิ่ง",
+        "Every room นับทีละห้อง ใช้ has",
+        "this ใช้กับ hotels ที่มีหลายแห่งไม่ได้",
+        "fridge ขึ้นต้นด้วยเสียง ฟ ใช้ a ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p28",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.comparison",
+      "stem": "Lin writes: \"Our new office is more bigger than the old one. It has many windows, and everyone likes it. The best thing is the garden.\"\n\nWhich words must she change?",
+      "choices": [
+        "more bigger",
+        "many windows",
+        "everyone likes",
+        "The best"
+      ],
+      "answer": 0,
+      "steps": [
+        "ตรวจกริยาก่อน is, has, likes ถูกหมด",
+        "ดูคำเปรียบเทียบ bigger มี er แล้ว ตัด more ออก",
+        "แปลว่า สำนักงานใหม่เราใหญ่กว่าที่เก่า"
+      ],
+      "trap": "เห็น everyone แล้วคิดว่าต้องเป็น like",
+      "why": [
+        "ใช้ more กับ er พร้อมกันไม่ได้ ต้องเป็น bigger",
+        "windows นับได้ ใช้ many ถูกแล้ว",
+        "everyone ใช้กริยาของคนเดียว ถูกแล้ว",
+        "good เป็น the best ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p29",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.pronoun",
+      "stem": "Which marked part is NOT correct?\n\nPlease [(A) give] this letter to [(B) she] when [(C) she] [(D) arrives].",
+      "choices": [
+        "(A) give",
+        "(B) she",
+        "(C) she",
+        "(D) arrives"
+      ],
+      "answer": 1,
+      "steps": [
+        "ตรวจกริยา give กับ arrives ถูกทั้งคู่",
+        "ดูคำแทนชื่อ หลัง to ใช้ her",
+        "แปลว่า ช่วยเอาจดหมายนี้ให้เธอตอนที่เธอมาถึงนะ"
+      ],
+      "trap": "เห็น arrives เป็นเรื่องที่ยังไม่เกิด แล้วคิดว่าต้องมี will",
+      "why": [
+        "หลัง Please ใช้ V1 ถูกแล้ว",
+        "อยู่หลังบุพบท to ต้องเป็น her",
+        "อยู่หน้ากริยา arrives เป็นประธาน ถูกแล้ว",
+        "หลัง when ที่แปลว่า ตอนที่ ใช้ V1 ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p30",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.word-form",
+      "stem": "Which sentence has a mistake?",
+      "choices": [
+        "He speaks very good English.",
+        "His English is very good.",
+        "He speaks English very good.",
+        "He speaks English very well."
+      ],
+      "answer": 2,
+      "steps": [
+        "ดูว่า good ขยายอะไร",
+        "speaks ... very good ขยายกริยา ต้องเป็น well",
+        "แปลว่า เขาพูดภาษาอังกฤษดีมาก"
+      ],
+      "trap": "ไทยใช้ ดี คำเดียว จึงไม่เห็นว่าต่าง",
+      "why": [
+        "good ขยายคำนาม English ถูกแล้ว",
+        "good อยู่หลัง is ถูกแล้ว",
+        "ขยาย speaks ต้องใช้ well",
+        "well ขยาย speaks ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p31",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.modal",
+      "stem": "\"I'm used to getting up at five.\"\n\nWhy do we say \"getting,\" not \"get\"?",
+      "choices": [
+        "The speaker is getting up now.",
+        "\"To\" always takes V-ing.",
+        "It happened in the past.",
+        "Here \"to\" works like \"in\" or \"for.\""
+      ],
+      "answer": 3,
+      "steps": [
+        "be used to แปลว่า ชินกับ to ตัวนี้เป็นบุพบท",
+        "หลังบุพบทใช้ V-ing เหมือน good at getting",
+        "แปลว่า ฉันชินกับการตื่นตีห้า"
+      ],
+      "trap": "จำว่า used to แปลว่า เคย อย่างเดียว",
+      "why": [
+        "getting ตรงนี้ไม่ได้แปลว่ากำลังตื่น",
+        "want to get ใช้ V1 ได้",
+        "I'm used to พูดถึงตอนนี้ว่าชินแล้ว",
+        "to ใน be used to เป็นบุพบท ตามด้วย V-ing"
+      ],
+      "form": "reason",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p32",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.conditional",
+      "stem": "\"If I had a boat, I would live on it.\"\n\nWhy do we say \"had\"?",
+      "choices": [
+        "The speaker sold his boat last year.",
+        "The speaker has no boat.",
+        "The speaker will buy a boat soon.",
+        "The boat is very old."
+      ],
+      "answer": 1,
+      "steps": [
+        "มี would live คู่กับ V2 ในครึ่ง if",
+        "V2 ตรงนี้บอกว่าแค่สมมติ ไม่จริงตอนนี้",
+        "แปลว่า ถ้าฉันมีเรือ ฉันจะไปอยู่บนเรือเลย"
+      ],
+      "trap": "เห็น had แล้วคิดว่าเป็นอดีต",
+      "why": [
+        "V2 ตรงนี้ไม่ได้แปลว่าอดีต",
+        "เป็นเรื่องสมมติ ตอนนี้ไม่มีเรือ ใช้ V2",
+        "ถ้าเป็นไปได้จริง ต้องใช้ If I have ... I will",
+        "ไม่ได้พูดถึงอายุเรือ"
+      ],
+      "form": "reason",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p33",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.gerund-infinitive",
+      "stem": "A: \"She stopped to talk to us.\"\nB: \"She stopped talking to us.\"\n\nIn which sentence did she want to talk to us?",
+      "choices": [
+        "Only B",
+        "Both A and B",
+        "Neither A nor B",
+        "Only A"
+      ],
+      "answer": 3,
+      "steps": [
+        "A to talk บอกว่าหยุดเพื่ออะไร แปลว่า เธอหยุดเพื่อคุยกับเรา",
+        "B talking คือสิ่งที่เลิกทำ แปลว่า เธอเลิกคุยกับเรา"
+      ],
+      "trap": "แปลทั้งสองประโยคว่า หยุดคุย",
+      "why": [
+        "stop talking คือเลิกคุย",
+        "B แปลว่าเธอเลิกคุยกับเรา",
+        "A เธอหยุดเพื่อมาคุย",
+        "stop to talk คือหยุดเดินเพื่อจะคุย"
+      ],
+      "form": "compare",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p34",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.conditional",
+      "stem": "A: \"If she comes, we will start.\"\nB: \"If she had come, we would have started.\"\n\nIn which sentence can she still come?",
+      "choices": [
+        "Only B",
+        "Only A",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answer": 1,
+      "steps": [
+        "A แปลว่า ถ้าเธอมา เราจะเริ่ม ยังไม่รู้ว่าจะมาไหม",
+        "B แปลว่า ถ้าตอนนั้นเธอมา เราคงเริ่มไปแล้ว แต่เธอไม่ได้มา"
+      ],
+      "trap": "คิดว่า if แปลว่าไม่แน่เสมอ",
+      "why": [
+        "had + V3 กับ would have + V3 เรื่องจบไปแล้ว",
+        "V1 กับ will เป็นเรื่องที่ยังเกิดได้",
+        "B เธอไม่ได้มา และไม่ได้เริ่ม",
+        "A ยังเป็นไปได้"
+      ],
+      "form": "compare",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p35",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.question-form",
+      "stem": "Put these words in the right order. The sentence is a question.\n\ndoes / your / what / do / father",
+      "choices": [
+        "What does your father do?",
+        "What your father does do?",
+        "What do your father does?",
+        "Does what your father do?"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำถาม What ขึ้นต้น ตามด้วยตัวช่วย does",
+        "แล้วตามด้วย your father และ V1 คือ do",
+        "แปลว่า พ่อคุณทำงานอะไร"
+      ],
+      "trap": "วาง does หลังประธานเหมือนประโยคบอกเล่า",
+      "why": [
+        "What + does + ประธาน + V1",
+        "does ต้องอยู่หน้าประธาน",
+        "father มีคนเดียว ตัวช่วยต้องเป็น does และกริยาท้ายเป็น V1",
+        "What ต้องขึ้นต้น"
+      ],
+      "form": "order",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p36",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.comparison",
+      "stem": "Put these words in the right order. Start with \"This is.\"\n\nshirt / the shop / this / expensive / is / in / the most",
+      "choices": [
+        "This is the most shirt expensive in the shop.",
+        "This is the shirt most expensive in the shop.",
+        "This is the most expensive shirt in the shop.",
+        "This is expensive the most shirt in the shop."
+      ],
+      "answer": 2,
+      "steps": [
+        "expensive (แพง) เป็นคำยาว ขั้นสุดใช้ the most expensive",
+        "วางหน้าคำนาม shirt แล้วจบด้วย in the shop",
+        "แปลว่า นี่คือเสื้อเชิ้ตที่แพงที่สุดในร้าน"
+      ],
+      "trap": "เรียงตามไทยว่า เสื้อ แพง ที่สุด",
+      "why": [
+        "the most ต้องติดกับ expensive",
+        "the most expensive ต้องวางติดกัน และอยู่หน้าคำนาม shirt",
+        "the most + คำคุณศัพท์ + คำนาม",
+        "expensive ต้องอยู่หลัง the most"
+      ],
+      "form": "order",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p37",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.word-form",
+      "stem": "A friend shows you her garden for the first time. You love it.\n\nWhat do you say?",
+      "choices": [
+        "What beautiful garden!",
+        "What a beautiful garden!",
+        "How a beautiful garden!",
+        "How beautiful garden!"
+      ],
+      "answer": 1,
+      "steps": [
+        "มีคำนาม garden (สวน) ใช้ What ไม่ใช้ How",
+        "garden นับได้ มีหนึ่ง ต้องมี a",
+        "แปลว่า สวนสวยจังเลย"
+      ],
+      "trap": "จำได้แค่ What แล้วลืม a",
+      "why": [
+        "garden นับได้และมีสวนเดียว ต้องมี a",
+        "What a + คำคุณศัพท์ + คำนาม",
+        "How ตามด้วยคำคุณศัพท์เฉย ๆ เช่น How beautiful!",
+        "มีคำนาม garden ต้องใช้ What a"
+      ],
+      "form": "case",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p38",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "Your office needs a form from a customer. Friday is the last day. Thursday or Wednesday is fine too.\n\nWhat do you write?",
+      "choices": [
+        "Please send us the form until Friday.",
+        "Please send us the form since Friday.",
+        "Please send us the form by Friday.",
+        "Please send us the form at Friday."
+      ],
+      "answer": 2,
+      "steps": [
+        "วันศุกร์เป็นวันสุดท้าย ส่งก่อนได้",
+        "กำหนดเส้นตายใช้ by",
+        "แปลว่า กรุณาส่งแบบฟอร์มให้เราภายในวันศุกร์"
+      ],
+      "trap": "แปล until ว่า ภายใน",
+      "why": [
+        "until ใช้กับเรื่องที่ทำต่อเนื่อง ไม่ใช่การส่งครั้งเดียว",
+        "since ใช้กับเรื่องที่เริ่มในอดีต",
+        "by แปลว่า ไม่เกินวันศุกร์ ส่งก่อนก็ได้",
+        "at ใช้กับเวลานาฬิกา ไม่ใช้กับวัน"
+      ],
+      "form": "case",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p39",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.perfect",
+      "stem": "The missing word is \"since.\"\n\nWhich sentence is it?",
+      "choices": [
+        "We have lived here _____ ten years.",
+        "We moved here _____ 2008.",
+        "Our office will be closed _____ Friday.",
+        "We have lived here _____ 2008."
+      ],
+      "answer": 3,
+      "steps": [
+        "since ตามด้วยจุดเริ่ม และคู่กับ have + V3",
+        "2008 เป็นปีที่เริ่ม และอยู่มาถึงตอนนี้",
+        "แปลว่า เราอยู่ที่นี่มาตั้งแต่ปี 2008"
+      ],
+      "trap": "เห็น 2008 สองประโยค แล้วไม่ดูรูปกริยา",
+      "why": [
+        "ten years เป็นความยาวของเวลา ใช้ for",
+        "moved เป็น V2 เกิดครั้งเดียวในปีนั้น ใช้ in",
+        "will be closed เป็นเรื่องข้างหน้า ใช้ on หรือ until",
+        "2008 เป็นจุดเริ่ม และมี have lived"
+      ],
+      "form": "reverse",
+      "unit": "grammar-mixed"
+    },
+    {
+      "id": "grammar-mixed-p40",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.relative-clause",
+      "stem": "The missing word is \"which.\"\n\nWhich sentence is it?",
+      "choices": [
+        "The garden _____ she works in is open to everyone.",
+        "The garden _____ she works is open to everyone.",
+        "The gardener _____ works there is my aunt.",
+        "The gardener _____ son works there is my aunt."
+      ],
+      "answer": 0,
+      "steps": [
+        "which ใช้กับของ และข้างหลังต้องยังขาดอะไรอยู่",
+        "she works in (เธอทำงานใน ...) ยังขาดคำนาม",
+        "แปลว่า สวนที่เธอทำงานอยู่เปิดให้ทุกคนเข้า"
+      ],
+      "trap": "ไม่เห็นคำว่า in ที่ทำให้สองประโยคแรกต่างกัน",
+      "why": [
+        "in ยังขาดคำนาม ใช้ which",
+        "she works ครบแล้ว ใช้ where",
+        "gardener (คนสวน) เป็นคน ใช้ who",
+        "son เป็นลูกของเธอ ใช้ whose"
+      ],
+      "form": "reverse",
+      "unit": "grammar-mixed"
+    }
+  ]
+}

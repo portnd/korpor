@@ -1,0 +1,1030 @@
+{
+  "stimuli": [
+    {
+      "id": "epu-x01",
+      "title": "Letter: Office chairs",
+      "text": "Dear Ms Renu,\n\nThank you for delivering our twenty office chairs so quickly. They look very good. Unfortunately, five of them have a broken wheel, as you can see in the photographs that I enclose. We need all the chairs for a training day on 8 August. Could you please exchange the five chairs before then?\n\nYours sincerely,\nSomboon\nSupplies Section"
+    },
+    {
+      "id": "epu-x02",
+      "title": "Letter: Order number 218",
+      "text": "Dear Sir or Madam,\n\nI am writing to cancel order number 218, which we placed on 3 June. You told us that the desks would arrive within two weeks, but we have now waited for five. Our new office opens tomorrow, so we have bought desks from another shop.\n\nPlease do not send the desks, and please return our deposit of 5,000 baht.\n\nYours faithfully,\nMalai S.\nOffice Manager"
+    },
+    {
+      "id": "epu-x03",
+      "title": "Letter: The answer to Ms Malai",
+      "text": "Dear Ms Malai,\n\nWe have received your letter about order number 218. We apologise for the long delay. A storm closed the road to our factory for three weeks, and we should have told you at once.\n\nWe have already returned your deposit, and it should reach your account by Friday.\n\nYours sincerely,\nPreecha N.\nSales Manager"
+    },
+    {
+      "id": "epu-x04",
+      "title": "Letter: The post of night guard",
+      "text": "Dear Ms Kannika,\n\nI am writing in answer to your advertisement for a night guard. I have looked after a school building for eight years, and nothing was ever stolen during that time. The school is now closing, so I am looking for a new post. I enclose a letter from the head teacher. You can reach me by phone on any afternoon.\n\nYours sincerely,\nSuchat P."
+    },
+    {
+      "id": "epu-x05",
+      "title": "E-mail: Monday 15 May",
+      "text": "Dear Mr Suchat,\n\nThank you for your letter about the post of night guard. Your eight years at the school interest us very much, and we would like to meet you. Would Monday 15 May at 10 a.m. suit you? Our hotel is opposite the bus station. Please bring your ID card with you.\n\nBest regards,\nKannika"
+    },
+    {
+      "id": "epu-x06",
+      "title": "Letter: The post of receptionist",
+      "text": "Dear Ms Aree,\n\nThank you for coming to see us last Tuesday. We enjoyed talking to you, and your English is excellent. Unfortunately, we had only one place, and we have given it to a person who has worked in a clinic before. We will keep your letter, and we hope that you will write to us again next year.\n\nYours sincerely,\nDr Niran"
+    },
+    {
+      "id": "epu-x07",
+      "title": "Notice: The fire alarm",
+      "text": "The fire alarm in this building will be tested on Wednesday at 10 a.m. You will hear three short bells. This is only a test, so you do not have to leave your desk. If you hear one long bell, however, there is a real fire. You must then go down the stairs to the car park at once."
+    },
+    {
+      "id": "epu-x08",
+      "title": "Advertisement: Happy Walks",
+      "text": "DOES YOUR DOG WAIT AT THE DOOR ALL DAY?\n\nYou work late, and your best friend needs a walk. We can help. We walk dogs in this area every morning and evening, seven days a week, even in the rain. Every dog gets its own walker. The first walk is free, so call Happy Walks today."
+    },
+    {
+      "id": "epu-x09",
+      "title": "Poster: The ice cream shop",
+      "text": "WANTED: TWO FRIENDLY PEOPLE\n\nOur ice cream shop is always full at weekends, and we need more hands. The hours are from 10 a.m. to 6 p.m. on Saturday and Sunday. You do not need to know how to make ice cream, because we will teach you. Come in on any weekday and ask for Nok."
+    },
+    {
+      "id": "epu-x10",
+      "title": "Memo: New passwords",
+      "text": "To: Section heads\nFrom: Pim, IT Section\nSubject: New passwords\n\nAll passwords will stop working on Friday at midnight. On Monday morning I will send a new password to every member of staff who uses a computer. Please tell your teams to finish any urgent work before the weekend. Drivers and guards do not use our system, so nothing will change for them."
+    },
+    {
+      "id": "epu-x11",
+      "title": "Letter: A midnight stop",
+      "text": "Dear Mr Banjong,\n\nOur school bus broke down outside your shop on Sunday night. You got out of bed, opened the door and gave thirty tired children water and a place to sit. You would not take any money for it. The children have drawn some pictures for you, and I am sending them with this letter. We will never forget your kindness.\n\nYours sincerely,\nWilai, Grade 4 teacher"
+    },
+    {
+      "id": "epu-x13",
+      "title": "E-mail: Lunch on Monday",
+      "text": "Hi Arun,\n\nYou asked me where twelve of us could have lunch after the visit on Monday. The Garden House is the nearest place, but it is closed on Mondays. Why don't we try the noodle shop by the river? It is only five minutes further, and they can put three tables together for us if we call before ten.\n\nJit"
+    },
+    {
+      "id": "epu-x14",
+      "title": "Letter: Bus number 7",
+      "text": "Dear Manager,\n\nI take bus number 7 to work every day. On 4 June, the driver was talking on his phone while he was driving. When I asked him to stop, he turned up the radio. I am not asking for my money back. I would like you to speak to this driver before somebody is hurt.\n\nYours faithfully,\nDuangjai R."
+    },
+    {
+      "id": "epu-x15",
+      "title": "Notice: The tree beside Gate 3",
+      "text": "There is a nest of bees in the tree beside Gate 3. Last Saturday a boy threw a stone at it, and he had to be taken to a clinic. A team will move the nest on Friday. Until then, Gate 3 will stay closed. Please use Gate 1, which is open from 6 a.m. to 8 p.m."
+    },
+    {
+      "id": "epu-x16",
+      "title": "E-mail: Career day",
+      "text": "Dear Ms Linda,\n\nThank you for asking me to speak at your school's career day on 12 September. I would be very happy to come and tell your students about my work as a nurse. I will bring some pictures, so I will need a screen. Please let me know where I can park.\n\nBest regards,\nOrathai"
+    }
+  ],
+  "items": [
+    {
+      "id": "en-purpose-p01",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x01",
+      "stem": "What is the main purpose of this letter?",
+      "choices": [
+        "To order twenty chairs for an office",
+        "To ask for five chairs to be changed",
+        "To thank a shop for a quick delivery",
+        "To invite a shop to a training day"
+      ],
+      "answer": 1,
+      "steps": [
+        "ปิดประโยคขอบคุณไว้ก่อน แล้วอ่านที่เหลือ",
+        "Unfortunately แปลว่าน่าเสียดายที่ ตามด้วยปัญหา เก้าอี้ห้าตัวล้อเสีย",
+        "Could you please ... แปลว่าช่วย...ได้ไหม จึงเขียนมาขอให้เปลี่ยน"
+      ],
+      "trap": "ตอบเรื่องขอบคุณเพราะเป็นประโยคแรก",
+      "why": [
+        "เก้าอี้ยี่สิบตัวมาถึงแล้ว ไม่ได้สั่งใหม่",
+        "ประโยคท้ายขอตรง ๆ \"Could you please exchange the five chairs before then?\" ช่วยเปลี่ยนเก้าอี้ห้าตัวให้ก่อนวันนั้น",
+        "คำขอบคุณอยู่ตอนต้น แต่หลัง Unfortunately มีปัญหาและคำขอ นั่นคือเรื่องจริง",
+        "วันอบรมพูดถึงเพื่อบอกว่าต้องใช้เก้าอี้เมื่อไร ไม่ได้ชวนร้านมา"
+      ],
+      "form": "choose",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p02",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x01",
+      "stem": "Why does the writer mention the training day on 8 August?",
+      "choices": [
+        "To warn Ms Renu not to come on that day",
+        "To explain why the chairs are needed soon",
+        "To give an example of a good training day",
+        "To explain how the wheels were broken"
+      ],
+      "answer": 1,
+      "steps": [
+        "อ่านประโยคข้าง ๆ ประโยคถัดไปขอให้เปลี่ยนเก้าอี้ before then (ก่อนวันนั้น)",
+        "ถามว่า วันอบรมช่วยเรื่องนี้อย่างไร ก็คือบอกว่าทำไมต้องรีบ",
+        "จึงเป็นการบอกเหตุผล to explain why"
+      ],
+      "trap": "คิดว่าวันที่ในจดหมายคือการนัดหมายกับร้าน",
+      "why": [
+        "ไม่มีคำไหนห้ามใครมา",
+        "ต้องใช้เก้าอี้ครบทุกตัววันนั้น จึงขอให้เปลี่ยนก่อน before then แปลว่าก่อนวันนั้น",
+        "จดหมายไม่ได้เล่าว่าอบรมเรื่องอะไรหรือดีอย่างไร",
+        "ล้อเสียตั้งแต่ของมาถึง และวันอบรมยังมาไม่ถึง"
+      ],
+      "form": "reason",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p03",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x02",
+      "stem": "Why did Malai write this letter?",
+      "choices": [
+        "To cancel an order for desks",
+        "To invite the shop to see her new office",
+        "To order more desks from the shop",
+        "To ask when the desks will arrive"
+      ],
+      "answer": 0,
+      "steps": [
+        "มองหาวลี I am writing to ... แปลว่าเขียนมาเพื่อ",
+        "ข้างหลังคือ cancel order number 218 ยกเลิกคำสั่งซื้อ",
+        "ประโยคอื่นบอกเหตุผล คือรอนาน และซื้อที่อื่นแล้ว"
+      ],
+      "trap": "เห็นว่าของมาช้า แล้วคิดว่าเขียนมาทวงของ",
+      "why": [
+        "ประโยคแรกบอกไว้เลย \"I am writing to cancel order number 218\" เขียนมายกเลิกคำสั่งซื้อ",
+        "ออฟฟิศใหม่เปิดพรุ่งนี้ ใช้บอกว่าทำไมรอไม่ได้",
+        "เธอซื้อโต๊ะจากร้านอื่นแล้ว และบอกว่า \"Please do not send the desks\"",
+        "รอมาห้าสัปดาห์แล้วและไม่รออีก ไม่ได้ถามว่าจะมาเมื่อไร"
+      ],
+      "form": "choose",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p04",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x02",
+      "stem": "What does the shop have to do after reading this letter?",
+      "choices": [
+        "Send 5,000 baht back to Malai's office",
+        "Buy some desks from another shop",
+        "Send the desks before the office opens",
+        "Pay for the opening of the new office"
+      ],
+      "answer": 0,
+      "steps": [
+        "วงคำว่า please มีสองที่ คนที่ต้องทำคือคนอ่าน คือร้าน",
+        "ที่แรก do not send the desks ไม่ต้องส่งโต๊ะ",
+        "ที่สอง return our deposit คืนเงินมัดจำ จึงเป็นสิ่งที่ร้านต้องทำ"
+      ],
+      "trap": "สลับว่าใครทำอะไร เอาสิ่งที่ Malai ทำแล้วมาให้ร้าน",
+      "why": [
+        "\"please return our deposit of 5,000 baht\" ขอเงินมัดจำคืน คนที่ต้องทำคือคนอ่าน คือร้าน",
+        "ฝ่าย Malai ซื้อเองไปแล้ว \"we have bought desks from another shop\"",
+        "ขอไว้ว่า \"Please do not send the desks\" ไม่ต้องส่งมาแล้ว",
+        "จดหมายไม่ได้ขอเงินค่าเปิดสำนักงาน"
+      ],
+      "form": "case",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p05",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x03",
+      "stem": "The main purpose of this letter is to ______.",
+      "choices": [
+        "tell Malai when her desks will arrive",
+        "warn Malai about a storm on the road",
+        "say sorry and tell Malai about her money",
+        "ask Malai to pay for her desks again"
+      ],
+      "answer": 2,
+      "steps": [
+        "We apologise for แปลว่าเราขอโทษที่ คู่กับ to apologise หรือ say sorry",
+        "ย่อหน้าท้าย \"We have already returned your deposit\" คืนเงินมัดจำให้แล้ว",
+        "รวมสองส่วนได้ ขอโทษ และแจ้งเรื่องเงิน"
+      ],
+      "trap": "หยิบเรื่องพายุมาตอบเพราะเป็นเรื่องที่จำง่าย",
+      "why": [
+        "เธอยกเลิกไปแล้ว จดหมายไม่ได้พูดถึงการส่งโต๊ะอีก",
+        "พายุผ่านไปแล้ว เล่ามาเป็นเหตุผลที่ของช้า ไม่ได้เตือนให้ระวัง",
+        "\"We apologise for the long delay\" ขอโทษที่ช้า แล้วบอกว่าคืนเงินมัดจำแล้วและจะถึงเมื่อไร",
+        "ตรงข้ามกัน ร้านเป็นฝ่ายคืนเงิน"
+      ],
+      "form": "gap",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p06",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x03",
+      "stem": "Why does the writer mention the storm?",
+      "choices": [
+        "To explain why the desks were late",
+        "To complain about the workers on the road",
+        "To give an example of bad weather",
+        "To warn Malai not to use the road"
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูประโยคข้างหน้า \"We apologise for the long delay\" ขอโทษที่ช้ามาก",
+        "คนอ่านย่อมสงสัยว่าทำไมช้า ประโยคเรื่องพายุมาตอบ",
+        "จึงเป็นการบอกเหตุผล to explain why"
+      ],
+      "trap": "มองว่าพายุต้องมาคู่กับคำเตือนเสมอ",
+      "why": [
+        "พายุปิดถนนไปโรงงานสามสัปดาห์ โต๊ะจึงส่งไม่ได้ เป็นเหตุผลของความล่าช้า",
+        "เขาขอโทษในส่วนของตัวเอง \"we should have told you at once\" ไม่ได้บ่นใคร",
+        "จดหมายไม่ได้กำลังพูดเรื่องสภาพอากาศ แต่พูดเรื่องของที่ช้า",
+        "ไม่มีคำห้ามใช้ถนน และเรื่องนี้ผ่านไปแล้ว"
+      ],
+      "form": "reason",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p07",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x04",
+      "stem": "Who is Ms Kannika, most likely?",
+      "choices": [
+        "Someone who wants to work at night",
+        "A person who sells school buildings",
+        "The head teacher of a school",
+        "Someone who is looking for a guard"
+      ],
+      "answer": 3,
+      "steps": [
+        "ชื่อหลัง Dear คือ Ms Kannika เธอเป็นคนอ่าน คือ you กับ your ในจดหมาย",
+        "\"your advertisement for a night guard\" เธอเป็นคนลงประกาศ",
+        "คนลงประกาศหายาม คือคนที่ต้องการยาม"
+      ],
+      "trap": "สลับคนเขียนกับคนอ่าน",
+      "why": [
+        "คนที่อยากได้งานคือ I ในจดหมาย คือ Suchat",
+        "อาคารโรงเรียนเป็นที่ที่เขาเคยดูแล ไม่มีใครขาย",
+        "ครูใหญ่เป็นคนเขียนจดหมายที่แนบมา ไม่ใช่คนอ่าน",
+        "\"your advertisement for a night guard\" ประกาศของคุณ คนอ่านจึงเป็นคนที่ลงประกาศหายาม"
+      ],
+      "form": "choose",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p08",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x04",
+      "stem": "Why does Suchat write that \"nothing was ever stolen during that time\"?",
+      "choices": [
+        "To complain about his old post",
+        "To warn Ms Kannika about thieves",
+        "To show that he does his work well",
+        "To explain why the school is closing"
+      ],
+      "answer": 2,
+      "steps": [
+        "ครึ่งหน้าของประโยคบอกว่าดูแลอาคารโรงเรียนมาแปดปี",
+        "ไม่มีของหายเลยตลอดเวลานั้น คือผลงานของเขา",
+        "จดหมายสมัครงานใส่ผลงานมาเพื่อให้เห็นว่าเหมาะกับงาน"
+      ],
+      "trap": "เห็นคำว่า stolen แล้วคิดถึงการเตือนเรื่องขโมย",
+      "why": [
+        "เขาเล่าเรื่องที่ดีของงานเดิม ไม่ได้บ่น",
+        "ไม่มีอะไรถูกขโมย จึงไม่มีอะไรให้เตือน",
+        "ดูแลมาแปดปี ไม่มีอะไรหายเลย บอกว่าเขาเป็นยามที่ดี ซึ่งเป็นสิ่งที่นายจ้างอยากรู้",
+        "ประโยคถัดไปบอกแค่ว่าโรงเรียนกำลังปิด ไม่ได้ให้เหตุผล"
+      ],
+      "form": "reason",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p09",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x05",
+      "stem": "What is the main purpose of this e-mail?",
+      "choices": [
+        "To ask Suchat for an ID card number",
+        "To thank Suchat for working at a school",
+        "To tell Suchat that he has got the job",
+        "To invite Suchat to an interview"
+      ],
+      "answer": 3,
+      "steps": [
+        "ปิดประโยคขอบคุณ ที่เหลือคืออยากพบ และถามว่าวันที่ 15 พฤษภาคมสะดวกไหม",
+        "Would ... suit you? แปลว่าสะดวกไหม ใช้เสนอวันเวลา",
+        "นัดคนที่สมัครงานมาพบ ก็คือเชิญมาสัมภาษณ์ แม้ไม่มีคำว่า interview"
+      ],
+      "trap": "เห็นคำชม \"interest us very much\" แล้วคิดว่ารับเข้าทำงานแล้ว",
+      "why": [
+        "ให้เอาบัตรประชาชนมาด้วยในวันนั้น ไม่ได้ขอเลข",
+        "คำขอบคุณตอนต้นเป็นเรื่องจดหมายของเขา แล้วจึงเข้าเรื่องนัด",
+        "ยังไม่ได้บอกว่ารับ เพิ่งจะนัดมาพบ",
+        "\"we would like to meet you\" อยากพบคุณ แล้วเสนอวันเวลา \"Would Monday 15 May at 10 a.m. suit you?\" คือเชิญมาสัมภาษณ์"
+      ],
+      "form": "choose",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p10",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x06",
+      "stem": "What is the main purpose of this letter?",
+      "choices": [
+        "To ask Aree to write to the clinic again",
+        "To thank Aree for her excellent English",
+        "To tell Aree that she did not get a job",
+        "To invite Aree to a meeting next Tuesday"
+      ],
+      "answer": 2,
+      "steps": [
+        "ปิดคำขอบคุณและคำชมสองประโยคแรก",
+        "หลัง Unfortunately บอกว่าให้ที่เดียวที่มีกับคนอื่นไปแล้ว",
+        "ประโยคท้ายให้กำลังใจ จุดประสงค์คือแจ้งว่าไม่ได้งาน"
+      ],
+      "trap": "หยิบประโยคสุดท้ายมา เพราะเป็นสิ่งที่ขอให้คนอ่านทำ",
+      "why": [
+        "ชวนให้เขียนมาอีกปีหน้า เป็นคำปลอบท้ายจดหมาย เรื่องหลักคือไม่ได้งาน",
+        "คำชมมาก่อนคำว่า Unfortunately ยังไม่ใช่เรื่องจริง",
+        "\"we had only one place, and we have given it to a person ...\" มีที่เดียวและให้คนอื่นไปแล้ว เป็นการปฏิเสธอย่างสุภาพ",
+        "วันอังคารคือวันที่มาพบแล้ว last Tuesday ไม่ใช่นัดใหม่"
+      ],
+      "form": "choose",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p11",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x07",
+      "stem": "What is the purpose of this notice?",
+      "choices": [
+        "To ask people to leave the building on Wednesday",
+        "To explain how a fire in the building began",
+        "To tell people about a test of the alarm",
+        "To remind people not to park near the stairs"
+      ],
+      "answer": 2,
+      "steps": [
+        "ประโยคแรก \"will be tested on Wednesday at 10 a.m.\" แจ้งการทดสอบล่วงหน้า",
+        "ประโยคอื่นบอกวิธีแยกเสียงทดสอบกับเสียงไฟไหม้จริง",
+        "จึงเขียนมาแจ้งเรื่องการทดสอบ"
+      ],
+      "trap": "เห็น must go down the stairs แล้วคิดว่าทุกคนต้องออกจากตึกวันพุธ",
+      "why": [
+        "ตรงข้ามกัน \"you do not have to leave your desk\" วันทดสอบไม่ต้องลุกไปไหน",
+        "ยังไม่มีไฟไหม้ ประกาศพูดถึงการทดสอบ",
+        "ประโยคแรกแจ้งว่าจะทดสอบสัญญาณวันพุธสิบโมง แล้วบอกว่าจะได้ยินเสียงแบบไหน",
+        "ลานจอดรถเป็นที่ที่ต้องไปเมื่อไฟไหม้ ไม่ได้พูดถึงการจอดรถ"
+      ],
+      "form": "choose",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p12",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x07",
+      "stem": "On Wednesday at 10 a.m., Kit hears three short bells. What should he do?",
+      "choices": [
+        "Test the fire alarm",
+        "Use the stairs at once",
+        "Go to the car park",
+        "Stay at his desk"
+      ],
+      "answer": 3,
+      "steps": [
+        "เทียบเสียงที่ได้ยินกับประกาศ \"three short bells\" คือการทดสอบ",
+        "do not have to แปลว่าไม่ต้องทำ จึงไม่ต้องออกจากโต๊ะ",
+        "must อยู่หลังประโยคเรื่องเสียงยาวหนึ่งครั้ง ไม่เกี่ยวกับกรณีนี้"
+      ],
+      "trap": "เห็น must แล้วคิดว่าใช้กับทุกเสียง",
+      "why": [
+        "คนทดสอบคือฝ่ายอาคาร ไม่ใช่คนที่นั่งทำงาน",
+        "must ใช้กับกรณีเสียงยาวหนึ่งครั้งเท่านั้น",
+        "ใช้กับเสียงยาวหนึ่งครั้ง ซึ่งคือไฟไหม้จริง",
+        "สามครั้งสั้น ๆ คือการทดสอบ \"you do not have to leave your desk\" ไม่ต้องลุก"
+      ],
+      "form": "case",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p13",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x08",
+      "stem": "Who is this advertisement mainly written for?",
+      "choices": [
+        "People who want a job as a dog walker",
+        "People who want to buy a young dog",
+        "Dog owners who are moving to a new area",
+        "Dog owners who have little free time"
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูคำถามเปิดเรื่อง \"DOES YOUR DOG WAIT AT THE DOOR ALL DAY?\" คนที่ตอบว่าใช่ต้องมีหมา",
+        "ประโยคต่อมา \"You work late\" ทำงานเลิกดึก จึงไม่มีเวลาพาหมาเดิน",
+        "บริการที่ขายคือพาหมาเดิน คนอ่านจึงเป็นเจ้าของหมาที่ไม่มีเวลา"
+      ],
+      "trap": "เห็นคำว่า walker แล้วคิดว่าเป็นประกาศรับคน",
+      "why": [
+        "คนพาเดินคือ we ในโฆษณา ไม่ได้ประกาศหาคนงาน",
+        "ไม่มีหมาขาย มีบริการพาเดิน",
+        "this area เป็นพื้นที่ที่ให้บริการ ไม่ได้พูดถึงการย้ายบ้าน",
+        "คำถามเปิดเรื่องคือหมารออยู่ที่ประตูทั้งวันไหม และ \"You work late\" คนที่ตอบว่าใช่คือเจ้าของหมาที่ไม่มีเวลา"
+      ],
+      "form": "choose",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p14",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x08",
+      "stem": "Ken says, \"Happy Walks is looking for people who can walk dogs.\" Which words show that he is wrong?",
+      "choices": [
+        "\"so call Happy Walks today\"",
+        "\"We walk dogs in this area\"",
+        "\"seven days a week, even in the rain\"",
+        "\"every morning and evening\""
+      ],
+      "answer": 1,
+      "steps": [
+        "Ken คิดว่าเป็นประกาศหาคนงาน ให้หาว่าใครเป็นคนพาหมาเดิน",
+        "We คือคนเขียนโฆษณา walk dogs คือสิ่งที่เขาทำเอง",
+        "ถ้าหาคนงาน จะต้องเขียนว่าต้องการคน ไม่ใช่เราพาเดิน"
+      ],
+      "trap": "ไม่ได้แยกว่า we คือคนเขียน และ you คือคนอ่าน",
+      "why": [
+        "ประกาศรับคนก็ให้โทรหาได้เหมือนกัน จึงยังแยกไม่ออก",
+        "we คือฝ่ายคนเขียน เขาพาเดินเองอยู่แล้ว จึงไม่ได้หาคนมาทำ",
+        "บอกว่าทำทุกวัน ประกาศรับคนก็เขียนแบบนี้ได้",
+        "บอกเวลาที่พาเดิน ประกาศรับคนก็บอกเวลาทำงานแบบนี้ได้"
+      ],
+      "form": "error",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p15",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x09",
+      "stem": "This poster was made to ______.",
+      "choices": [
+        "teach people to make ice cream",
+        "sell ice cream at the weekend",
+        "find new workers for a shop",
+        "tell customers the new opening hours"
+      ],
+      "answer": 2,
+      "steps": [
+        "หัวโปสเตอร์ \"WANTED: TWO FRIENDLY PEOPLE\" ต้องการคนสองคน",
+        "ต่อด้วยเวลาทำงาน และบอกว่าไม่ต้องทำเป็นมาก่อน",
+        "จึงเขียนมาหาคนทำงาน"
+      ],
+      "trap": "เห็นคำว่า ice cream shop แล้วคิดว่าโฆษณาขายไอศกรีม",
+      "why": [
+        "สอนให้จริง แต่สอนคนที่มาทำงาน ไม่ได้เปิดสอนทั่วไป",
+        "ร้านขายไอศกรีมจริง แต่โปสเตอร์ไม่ได้บอกรสหรือราคา",
+        "WANTED แปลว่าต้องการ และ \"we need more hands\" ต้องการคนช่วยเพิ่ม",
+        "เวลาที่เขียนคือเวลาทำงาน ไม่ใช่เวลาเปิดใหม่"
+      ],
+      "form": "gap",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p16",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x10",
+      "stem": "What does Pim want the section heads to do?",
+      "choices": [
+        "Ask the drivers and guards to change their passwords",
+        "Tell their teams to finish urgent work this week",
+        "Stop using their computers until Friday night",
+        "Send a new password to each member of staff"
+      ],
+      "answer": 1,
+      "steps": [
+        "คนอ่านดูที่ To คือ Section heads หัวหน้าฝ่าย",
+        "หาคำว่า Please เจอ \"Please tell your teams to finish any urgent work before the weekend\"",
+        "ส่วน I will send คือสิ่งที่ Pim ทำเอง หัวหน้าฝ่ายไม่ต้องทำ"
+      ],
+      "trap": "ไม่ได้แยกงานที่ I will กับงานที่ Please",
+      "why": [
+        "คนขับรถและยามไม่ได้ใช้ระบบ \"nothing will change for them\"",
+        "\"Please tell your teams to finish any urgent work before the weekend\" please พูดกับคนอ่าน คือหัวหน้าฝ่าย",
+        "รหัสยังใช้ได้ถึงเที่ยงคืนวันศุกร์ ก่อนหน้านั้นใช้ได้ตามปกติ",
+        "อันนี้ Pim จะทำเอง \"I will send a new password\""
+      ],
+      "form": "case",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p17",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x10",
+      "stem": "Who will NOT get a new password on Monday?",
+      "choices": [
+        "A driver of an office car",
+        "A section head with a computer",
+        "A clerk who types letters",
+        "A new typist in the sales team"
+      ],
+      "answer": 0,
+      "steps": [
+        "วงคำว่า NOT หาคนที่ไม่ได้รหัส",
+        "กฎคือ \"every member of staff who uses a computer\" ทุกคนที่ใช้คอมพิวเตอร์ได้รหัส",
+        "คนขับรถกับยามไม่ได้ใช้ระบบ จึงไม่ได้รหัส"
+      ],
+      "trap": "อ่านแค่ every member of staff แล้วคิดว่าได้ทุกคน",
+      "why": [
+        "\"Drivers and guards do not use our system\" คนขับรถไม่ได้ใช้ระบบ จึงไม่มีรหัสให้เปลี่ยน",
+        "หัวหน้าฝ่ายก็เป็นคนที่ใช้คอมพิวเตอร์ จึงได้รหัสใหม่",
+        "พิมพ์จดหมายต้องใช้คอมพิวเตอร์ memo บอกว่าส่งรหัสให้ทุกคนที่ใช้คอมพิวเตอร์",
+        "typist คือพนักงานพิมพ์ ต้องใช้คอมพิวเตอร์ ถึงจะมาใหม่ก็ได้รหัสเหมือนกัน"
+      ],
+      "form": "not",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p18",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x11",
+      "stem": "Why did Wilai write this letter?",
+      "choices": [
+        "To thank Mr Banjong for his help",
+        "To send Mr Banjong some money",
+        "To ask Mr Banjong to repair a bus",
+        "To tell Mr Banjong about an art class"
+      ],
+      "answer": 0,
+      "steps": [
+        "ลองหาคำขอหรือเรื่องแจ้งอื่น ไม่มีเลย",
+        "ทุกประโยคเล่าสิ่งที่เขาช่วย และของที่เด็กทำให้",
+        "จดหมายฉบับนี้จึงเขียนมาขอบคุณจริง ๆ แม้ไม่มีคำว่า thank you"
+      ],
+      "trap": "มองหาคำว่า thank แล้วไม่เจอ จึงไปเลือกเรื่องอื่น",
+      "why": [
+        "ทั้งฉบับเล่าสิ่งดีที่เขาทำ และปิดด้วย \"We will never forget your kindness\" เราจะไม่ลืมความใจดีของคุณ",
+        "เขาไม่ยอมรับเงิน และสิ่งที่ส่งมาด้วยคือภาพวาด",
+        "รถเสียหน้าร้านจริง แต่ไม่ได้ขอให้เขาซ่อม",
+        "เด็ก ๆ วาดรูปให้เพื่อขอบคุณ ไม่ได้เล่าเรื่องชั้นเรียน"
+      ],
+      "form": "choose",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p19",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x11",
+      "stem": "Why does the writer include the sentence \"You would not take any money for it\"?",
+      "choices": [
+        "To explain why the bus had to stop there",
+        "To show how kind the shop owner was",
+        "To complain that the owner was not polite",
+        "To ask the owner to send a bill later"
+      ],
+      "answer": 1,
+      "steps": [
+        "อ่านประโยคข้าง ๆ ข้างหน้าเล่าว่าเขาเปิดร้านให้เด็ก ๆ กลางดึก",
+        "ประโยคนี้เพิ่มว่าเขาไม่รับเงินด้วย",
+        "ประโยคท้ายพูดถึง your kindness (ความใจดีของคุณ) ประโยคนี้จึงช่วยให้เห็นความใจดี"
+      ],
+      "trap": "แปล would not ว่าไม่ยอม แล้วคิดว่าเป็นเรื่องไม่ดี",
+      "why": [
+        "รถหยุดเพราะเสีย เรื่องนั้นอยู่ประโยคแรก",
+        "ช่วยเด็กสามสิบคนตอนดึกแล้วยังไม่รับเงิน ยิ่งเห็นว่าใจดี เข้ากับคำว่า kindness ในประโยคท้าย",
+        "would not take ตรงนี้คือไม่ยอมรับเงิน เป็นเรื่องดี ไม่ใช่เสียมารยาท",
+        "จดหมายไม่ได้ขอใบเรียกเก็บเงิน"
+      ],
+      "form": "reason",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p20",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x13",
+      "stem": "What is the main purpose of this e-mail?",
+      "choices": [
+        "To ask Arun to put some tables together",
+        "To say that the Garden House is the best",
+        "To tell Arun that the visit is cancelled",
+        "To suggest a place for lunch"
+      ],
+      "answer": 3,
+      "steps": [
+        "ประโยคแรกบอกว่า Arun ถามมาว่าจะกินที่ไหนดี อีเมลนี้จึงเป็นคำตอบ",
+        "ร้านแรกตามด้วย but it is closed ปิดวันจันทร์ ตัดออก",
+        "Why don't we ... แปลว่า...กันไหม ใช้เสนอ จึงเป็นการเสนอร้านริมน้ำ"
+      ],
+      "trap": "หยุดที่ร้านแรกที่พูดถึง ไม่ได้อ่านหลัง but",
+      "why": [
+        "คนที่ต่อโต๊ะคือร้าน they ไม่ใช่ Arun",
+        "ร้านนี้ใกล้ที่สุด แต่ปิดวันจันทร์ จึงไปไม่ได้",
+        "การไปเยี่ยมวันจันทร์ยังมีอยู่ คุยแค่เรื่องมื้อเที่ยงหลังจากนั้น",
+        "\"Why don't we try the noodle shop by the river?\" แปลว่าลองไปร้านก๋วยเตี๋ยวริมน้ำกันไหม คือเสนอที่กิน"
+      ],
+      "form": "choose",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p21",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x14",
+      "stem": "What does Duangjai want the manager to do?",
+      "choices": [
+        "Talk to the driver about his driving",
+        "Give back the money for her ticket",
+        "Turn off the radio on every bus",
+        "Buy a new phone for the driver"
+      ],
+      "answer": 0,
+      "steps": [
+        "หาวลีที่บอกสิ่งที่อยากได้ I would like you to แปลว่าอยากให้คุณ",
+        "ข้างหลังคือ speak to this driver พูดกับคนขับคนนี้",
+        "ประโยคก่อนหน้าตัดเรื่องเงินทิ้งไปแล้ว"
+      ],
+      "trap": "คิดว่าจดหมายร้องเรียนต้องขอเงินคืนเสมอ",
+      "why": [
+        "\"I would like you to speak to this driver\" อยากให้ผู้จัดการคุยกับคนขับ ก่อนจะมีคนเจ็บ",
+        "เธอเขียนไว้ชัด \"I am not asking for my money back\" ไม่ได้ขอเงินคืน",
+        "คนขับเปิดวิทยุดังขึ้น เป็นส่วนหนึ่งของเรื่องที่บ่น แต่ไม่ได้ขอให้ปิดทุกคัน",
+        "โทรศัพท์คือสิ่งที่ทำให้อันตราย ไม่มีใครขอให้ซื้อ"
+      ],
+      "form": "choose",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p22",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x14",
+      "stem": "Why does Duangjai write \"I am not asking for my money back\"?",
+      "choices": [
+        "To explain why she does not pay for the bus",
+        "To make it clear that she wants something else",
+        "To thank the manager for his kind offer",
+        "To show that the ticket was not expensive"
+      ],
+      "answer": 1,
+      "steps": [
+        "อ่านประโยคถัดไป \"I would like you to speak to this driver before somebody is hurt\"",
+        "สองประโยควางคู่กัน ไม่ได้อยากได้เงิน แต่อยากให้คุยกับคนขับ",
+        "ประโยคแรกจึงมีไว้ให้ชัดว่าเธอต้องการอย่างอื่น คือความปลอดภัย"
+      ],
+      "trap": "แปลประโยคนี้แยกจากประโยคถัดไป",
+      "why": [
+        "เธอขึ้นรถสายนี้ทุกวัน ไม่มีคำไหนบอกว่าไม่จ่าย",
+        "ประโยคถัดไปบอกสิ่งที่อยากได้จริง คือให้พูดกับคนขับ ประโยคนี้กันไม่ให้ผู้จัดการเข้าใจผิดว่าอยากได้เงิน",
+        "ผู้จัดการยังไม่ได้เสนออะไร จดหมายนี้เป็นฉบับแรกที่เล่าเรื่องให้ฟัง",
+        "จดหมายไม่ได้พูดถึงราคาตั๋ว"
+      ],
+      "form": "reason",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p23",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x15",
+      "stem": "What does this notice ask people to do?",
+      "choices": [
+        "Take a boy to the clinic",
+        "Use a different gate until Friday",
+        "Help a team to move some bees",
+        "Stay at home after 8 p.m."
+      ],
+      "answer": 1,
+      "steps": [
+        "หาคำว่า Please อยู่ประโยคท้าย \"Please use Gate 1\"",
+        "Until then แปลว่าจนถึงตอนนั้น คือวันศุกร์ที่ทีมมาย้ายรัง",
+        "ส่วน A team will move ทีมงานทำเอง"
+      ],
+      "trap": "อ่านเรื่องผึ้งแล้วคิดว่าต้องไปช่วยจัดการ",
+      "why": [
+        "เด็กถูกพาไปคลินิกตั้งแต่วันเสาร์ที่แล้ว",
+        "\"Please use Gate 1\" ให้ใช้ประตู 1 ระหว่างที่ประตู 3 ปิดจนย้ายรังผึ้งวันศุกร์",
+        "ทีมงานจะย้ายเอง \"A team will move the nest\" คนอ่านไม่ต้องช่วย",
+        "สองทุ่มคือเวลาที่ประตู 1 ปิด ไม่ได้ห้ามออกจากบ้าน"
+      ],
+      "form": "choose",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p24",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x15",
+      "stem": "Why does the writer mention the boy?",
+      "choices": [
+        "To warn people to leave the bees alone",
+        "To explain how the bees got into the tree",
+        "To give an example of a good pupil",
+        "To ask people to visit him at the clinic"
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูเหมือนเล่าข่าวของเด็ก แต่ให้ดูประโยคข้าง ๆ ซึ่งพูดถึงรังผึ้งและการปิดประตู",
+        "ถามว่าเรื่องเด็กช่วยประกาศอย่างไร ทำให้เห็นว่ารังผึ้งอันตรายแค่ไหน",
+        "จึงเป็นการเตือนให้ระวัง to warn"
+      ],
+      "trap": "คิดว่าผู้เขียนแค่เล่าข่าวของเด็ก",
+      "why": [
+        "เด็กปาหินใส่รังแล้วต้องไปคลินิก เล่าให้คนอ่านระวังและไม่ไปยุ่งกับรัง",
+        "ผึ้งมาทำรังอยู่ก่อนแล้ว เด็กมาปาหินทีหลัง",
+        "ปาหินใส่รังผึ้งไม่ใช่ตัวอย่างที่ดี",
+        "ไม่มีคำชวนหรือคำขอให้ไปเยี่ยม"
+      ],
+      "form": "reason",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p25",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stimulusId": "epu-x16",
+      "stem": "Orathai's main purpose is to ______.",
+      "choices": [
+        "ask the school for a new screen",
+        "invite students to visit her hospital",
+        "accept an invitation to speak",
+        "turn down an invitation politely"
+      ],
+      "answer": 2,
+      "steps": [
+        "ปิดคำขอบคุณไว้ ประโยคถัดไปบอกคำตอบ ยินดีไป",
+        "ถามต่อว่า ถ้าไม่ไป จะต้องขอจอและถามที่จอดรถไหม ไม่ต้อง สองเรื่องนี้จึงเป็นเรื่องตามมา",
+        "accept แปลว่าตอบรับ จึงตรงกับเรื่องหลัก"
+      ],
+      "trap": "หยิบคำขอท้ายอีเมลมาเป็นจุดประสงค์หลัก",
+      "why": [
+        "ขอจอเพราะจะเอารูปไป เป็นเรื่องเสริมหลังจากตอบรับแล้ว",
+        "เธอเป็นฝ่ายไปหาเด็กที่โรงเรียน ไม่ได้ชวนเด็กมา",
+        "\"I would be very happy to come\" ยินดีไป คือตอบรับคำเชิญให้ไปพูด",
+        "คำขอบคุณตอนต้นคล้ายจดหมายปฏิเสธ แต่ไม่มี Unfortunately และเธอบอกว่ายินดีไป"
+      ],
+      "form": "gap",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p26",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stem": "Which sentence is matched with the right purpose?",
+      "choices": [
+        "\"Please remember to lock the door.\" : to apologise",
+        "\"Would Friday suit you better?\" : to complain",
+        "\"I would like to apply for the post of cook.\" : to invite",
+        "\"Unfortunately, the hall is full on that day.\" : to refuse"
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูวลีเปิดของแต่ละประโยค Would ... suit you เสนอ, Please remember เตือน, apply for สมัคร",
+        "Unfortunately ใช้บอกข่าวที่คนฟังไม่อยากได้ยิน",
+        "หอประชุมเต็ม แปลว่าจองไม่ได้ จึงคู่กับ to refuse (ปฏิเสธ)"
+      ],
+      "trap": "จำวลีได้แต่จับคู่กับคำอังกฤษในตัวเลือกผิด",
+      "why": [
+        "อย่าลืมล็อกประตู เป็นการเตือนให้นึกได้ ไม่ใช่ขอโทษ",
+        "วันศุกร์สะดวกกว่าไหม เป็นการเสนอวัน ไม่ใช่การบ่น",
+        "ขอสมัครตำแหน่งคนทำอาหาร เป็นการสมัครงาน ไม่ใช่เชิญ",
+        "น่าเสียดายที่วันนั้นหอประชุมเต็ม คือบอกว่าให้ใช้ไม่ได้ เป็นการปฏิเสธ"
+      ],
+      "form": "match",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p27",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stem": "Which sentence would you most likely find in a letter of complaint?",
+      "choices": [
+        "I am not happy with the way your staff spoke to me.",
+        "I would be happy to come and help on Saturday.",
+        "We are happy to inform you that your card is ready.",
+        "I hope that you will be happy in your new home."
+      ],
+      "answer": 0,
+      "steps": [
+        "letter of complaint แปลว่าจดหมายร้องเรียน ต้องมีเรื่องที่ไม่พอใจ",
+        "ทุกข้อมีคำว่า happy จึงต้องดูคำข้าง ๆ",
+        "I am not happy with แปลว่าฉันไม่พอใจกับ มีข้อเดียว"
+      ],
+      "trap": "จำคำว่า happy แต่ไม่เห็นคำว่า not",
+      "why": [
+        "ไม่พอใจที่พนักงานพูดกับฉันแบบนั้น คือร้องเรียน",
+        "ยินดีไปช่วยวันเสาร์ เป็นการตอบรับ มีคำว่า happy แต่ไม่มี not",
+        "ยินดีแจ้งว่าบัตรเสร็จแล้ว เป็นการแจ้งข่าวดี",
+        "ขอให้มีความสุขในบ้านใหม่ เป็นคำอวยพร"
+      ],
+      "form": "reverse",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p28",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stem": "A: \"Would Tuesday at ten suit you?\"\nB: \"Please remember our meeting on Tuesday at ten.\"\nHow are A and B different?",
+      "choices": [
+        "A suggests a time; B reminds someone of a time.",
+        "A invites someone; B says sorry to someone.",
+        "A cancels a meeting; B asks for a new one.",
+        "A reminds someone of a time; B suggests a time."
+      ],
+      "answer": 0,
+      "steps": [
+        "A มี Would ... suit you? แปลว่าสะดวกไหม ใช้เสนอ",
+        "B มี Please remember แปลว่าอย่าลืม ใช้เตือน",
+        "เสนอใช้ก่อนตกลงกัน เตือนใช้หลังตกลงกันแล้ว"
+      ],
+      "trap": "เห็นวันและเวลาเดียวกัน แล้วคิดว่าเขียนมาด้วยเรื่องเดียวกัน",
+      "why": [
+        "A ถามว่าสะดวกไหม ยังไม่ตกลง B บอกว่าอย่าลืม ตกลงกันไปแล้ว",
+        "B ไม่มีคำขอโทษ",
+        "ไม่มีข้อไหนยกเลิกประชุม",
+        "สลับกัน Please remember แปลว่าอย่าลืม จึงเป็นการเตือน"
+      ],
+      "form": "compare",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p29",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.purpose",
+      "stem": "Who is applying for a job?\n(1) \"I would like to apply for the post of gardener.\"\n(2) \"We would like to invite you to apply for the post of gardener.\"\n(3) \"I saw your advertisement for a gardener, and I enclose my CV.\"",
+      "choices": [
+        "The writer of (1) only",
+        "The writers of (1) and (3)",
+        "The writers of (1), (2) and (3)",
+        "The writers of (1) and (2)"
+      ],
+      "answer": 1,
+      "steps": [
+        "(1) I would like to apply คนเขียนขอสมัครเอง",
+        "(2) invite you to apply คนที่จะสมัครคือ you คนเขียนเป็นฝ่ายหาคน",
+        "(3) เห็นประกาศของคุณ และแนบ CV (ประวัติย่อ) มา คือสมัคร"
+      ],
+      "trap": "นับทุกประโยคที่มีคำว่า apply",
+      "why": [
+        "(3) ก็สมัครเหมือนกัน แม้ไม่มีคำว่า apply แต่แนบ CV มากับประกาศที่เห็น",
+        "(1) ขอสมัคร (3) เห็นประกาศแล้วแนบประวัติ ทั้งสองคนเป็นฝ่ายอยากได้งาน",
+        "คำว่า apply ใน (2) เป็นสิ่งที่คนอ่านจะทำ ไม่ใช่คนเขียน",
+        "(2) เป็นฝ่ายที่หาคน เขาเชิญให้คนอ่านมาสมัคร"
+      ],
+      "form": "statements",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p30",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stem": "Put the parts of this e-mail in the best order.\n(1) However, we have no large boxes left.\n(2) Would two small ones be all right?\n(3) Thank you for your order of 2 May.",
+      "choices": [
+        "(1), (3), (2)",
+        "(2), (1), (3)",
+        "(3), (2), (1)",
+        "(3), (1), (2)"
+      ],
+      "answer": 3,
+      "steps": [
+        "จดหมายมักเปิดด้วยคำขอบคุณ คือ (3)",
+        "However พาไปเรื่องจริง กล่องใหญ่หมด คือ (1)",
+        "ปิดด้วยคำถามให้คนอ่านตอบ เอาสองกล่องเล็กแทนไหม คือ (2)"
+      ],
+      "trap": "วาง However ไว้ประโยคแรก",
+      "why": [
+        "However แปลว่าแต่ ต้องมีประโยคก่อนหน้าให้ขัด จะขึ้นต้นไม่ได้",
+        "ขึ้นต้นด้วย two small ones ยังไม่รู้ว่าพูดถึงกล่อง",
+        "ถามเรื่องสองกล่องเล็กก่อนที่จะบอกว่ากล่องใหญ่หมด คนอ่านจะงง",
+        "ขอบคุณก่อน แล้ว However บอกปัญหา แล้วจึงเสนอทางเลือก"
+      ],
+      "form": "order",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p31",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stem": "Read the five sentences from one memo.\n\"Please sign the list. I will collect it at noon. Mali will order the food. You do not need to bring plates. Please tell me if you cannot come.\"\nHow many of them ask the reader to do something?",
+      "choices": [
+        "Four",
+        "Three",
+        "Two",
+        "One"
+      ],
+      "answer": 2,
+      "steps": [
+        "Please อยู่ต้นประโยค คนอ่านต้องทำ มีสองประโยค คือเซ็นชื่อ และบอกถ้ามาไม่ได้",
+        "I will กับ Mali will คนเหล่านั้นทำเอง",
+        "do not need to แปลว่าไม่ต้องทำ จึงไม่นับ"
+      ],
+      "trap": "นับทุกประโยคที่มีงานให้ทำ โดยไม่ดูว่าใครทำ",
+      "why": [
+        "I will collect กับ Mali will order คนอื่นทำเอง คนอ่านไม่ต้องทำ",
+        "อาจนับ You do not need to bring plates ด้วย แต่นั่นแปลว่าไม่ต้องเอาจานมา",
+        "Please sign the list กับ Please tell me สองประโยคนี้ขอให้คนอ่านทำ",
+        "ขาดไปหนึ่ง ประโยคท้ายก็มี Please ขอให้บอกถ้ามาไม่ได้"
+      ],
+      "form": "count",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p32",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.purpose",
+      "stem": "\"Thank you for inviting us to the opening of your new shop. Unfortunately, ______.\"\nWhich ending is the most natural?",
+      "choices": [
+        "we are looking forward to it",
+        "we will be there before ten",
+        "we would love to bring a cake",
+        "we will all be away that week"
+      ],
+      "answer": 3,
+      "steps": [
+        "Unfortunately แปลว่าน่าเสียดายที่ ข้างหลังต้องเป็นข่าวไม่ดี",
+        "จดหมายนี้ตอบคำเชิญ ข่าวไม่ดีก็คือไปไม่ได้",
+        "มีข้อเดียวที่บอกว่าไปไม่ได้ คือไม่อยู่สัปดาห์นั้น"
+      ],
+      "trap": "ดูแค่ว่าเข้ากับงานเปิดร้าน ไม่ได้ดูคำว่า Unfortunately",
+      "why": [
+        "ตั้งตารอแปลว่าอยากไปและจะไป ขัดกับ Unfortunately",
+        "ไปถึงก่อนสิบโมงแปลว่าไปได้ ไม่ใช่เรื่องน่าเสียดาย",
+        "อยากเอาเค้กไปให้ ก็คือจะไป",
+        "ทุกคนไม่อยู่สัปดาห์นั้น เป็นเหตุผลที่ไปไม่ได้ เข้ากับ Unfortunately"
+      ],
+      "form": "gap",
+      "unit": "en-purpose"
+    },
+    {
+      "id": "en-purpose-p33",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.purpose",
+      "stem": "\"Lunch will be at one o'clock today, because the cook is at the dentist's.\"\nSom says that the purpose of this notice is \"to ask the cook to come on time\". What is the main problem with her answer?",
+      "choices": [
+        "The notice does not say anything about the cook.",
+        "The notice was written by the cook's dentist.",
+        "The notice tells people something; it does not ask.",
+        "The notice asks the cook to go home early."
+      ],
+      "answer": 2,
+      "steps": [
+        "ตัวเลือกจุดประสงค์มีสองส่วน ทำอะไร กับเรื่องอะไร",
+        "คำตอบของ Som ใช้กริยา ask (ขอ) แต่ประกาศใช้ will be บอกว่าจะเป็นอย่างไร",
+        "กริยาที่ถูกคือ tell หรือ inform (แจ้ง) เรื่องเวลามื้อเที่ยง"
+      ],
+      "trap": "เห็นคำว่า cook ตรงกันแล้วคิดว่าถูก ไม่ได้ตรวจกริยา",
+      "why": [
+        "พูดไว้ \"the cook is at the dentist's\" แม่ครัวไปหาหมอฟัน",
+        "หมอฟันแค่ถูกพูดถึง ไม่ใช่คนเขียน",
+        "ประกาศมาแจ้งว่ามื้อเที่ยงเลื่อนเป็นบ่ายโมง ไม่มี please หรือคำขอ กริยา ask จึงผิด",
+        "ประกาศไม่ได้ขอให้ใครทำอะไรเลย"
+      ],
+      "form": "error",
+      "unit": "en-purpose"
+    }
+  ]
+}

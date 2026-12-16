@@ -1,7 +1,7 @@
 import { formatNumber as f, type Draft, type Level, type Template } from '../item.ts';
 import type { Rng } from '../rng.ts';
 
-const COMPARE = ['ปริมาณ ก มากกว่า', 'ปริมาณ ข มากกว่า', 'ปริมาณทั้งสองเท่ากัน', 'สรุปไม่ได้จากข้อมูลที่ให้'] as const;
+export const COMPARE = ['ปริมาณ ก มากกว่า', 'ปริมาณ ข มากกว่า', 'ปริมาณทั้งสองเท่ากัน', 'สรุปไม่ได้จากข้อมูลที่ให้'] as const;
 
 interface Comparison {
   id: string; given?: string; a: string; b: string;
@@ -50,8 +50,8 @@ const COMPARISONS: Record<1 | 2 | 3 | 4, ((r: Rng) => Comparison)[]> = {
     (r) => {
       const n = r.int(3, 6), avg = r.int(20, 60), k = r.int(1, 5);
       return { id: 'average-unknown', given: `จำนวนเต็มบวก ${String(n)} จำนวนที่ไม่ซ้ำกันมีค่าเฉลี่ย ${String(avg)}`, a: 'จำนวนที่มากที่สุด', b: f(avg + k * 6),
-        cases: [{ label: 'ชุดที่เกาะกลุ่มกัน', a: avg + Math.ceil(n / 2), b: avg + k * 6 }, { label: 'ชุดที่กระจายมาก', a: n * avg - ((n - 1) * n) / 2, b: avg + k * 6 }],
-        steps: [`ชุดที่เกาะกลุ่มกัน จำนวนมากสุดอยู่ใกล้ ${String(avg + Math.ceil(n / 2))}`, `ชุดที่กระจาย เช่น 1, 2, … จำนวนมากสุดไปได้ถึง ${String(n * avg - ((n - 1) * n) / 2)}`], trap: 'ค่าเฉลี่ยบอกผลรวม แต่ไม่บอกการกระจาย' };
+        cases: [{ label: 'ชุดที่เกาะกลุ่มกัน', a: avg + Math.floor(n / 2), b: avg + k * 6 }, { label: 'ชุดที่กระจายมาก', a: n * avg - ((n - 1) * n) / 2, b: avg + k * 6 }],
+        steps: [`ชุดที่เกาะกลุ่มกัน จำนวนมากสุดคือ ${String(avg + Math.floor(n / 2))}`, `ชุดที่กระจาย เช่น 1, 2, … จำนวนมากสุดไปได้ถึง ${String(n * avg - ((n - 1) * n) / 2)}`], trap: 'ค่าเฉลี่ยบอกผลรวม แต่ไม่บอกการกระจาย' };
     },
   ],
 };
@@ -68,7 +68,7 @@ function compare(rng: Rng, level: Level): Draft | null {
     correct: COMPARE[key], wrong: COMPARE.filter((_, i) => i !== key), steps: [...c.steps, c.cases.length === 1 ? COMPARE[key] : verdict], trap: c.trap };
 }
 
-const SUFFICIENT = [
+export const SUFFICIENT = [
   'ใช้ข้อมูล (1) อย่างเดียวก็พอ แต่ข้อมูล (2) อย่างเดียวไม่พอ',
   'ใช้ข้อมูล (2) อย่างเดียวก็พอ แต่ข้อมูล (1) อย่างเดียวไม่พอ',
   'ต้องใช้ข้อมูล (1) และ (2) ร่วมกันจึงจะพอ',
@@ -133,6 +133,6 @@ function sufficiency(rng: Rng, level: Level): Draft | null {
 }
 
 export const quantityTemplates: Template[] = [
-  { id: 'quantity', skill: 'quantity', levels: [1, 2, 3, 4], draw: compare, fixedOrder: COMPARE },
-  { id: 'sufficiency', skill: 'sufficiency', levels: [1, 2, 3], draw: sufficiency, fixedOrder: SUFFICIENT },
+  { id: 'quantity', skill: 'quantity', levels: [1, 2, 3, 4], draw: compare, fixedOrder: COMPARE, retired: true },
+  { id: 'sufficiency', skill: 'sufficiency', levels: [1, 2, 3], draw: sufficiency, fixedOrder: SUFFICIENT, retired: true },
 ];

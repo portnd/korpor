@@ -1,0 +1,979 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "conv-appointment-p01",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.appointment",
+      "stem": "At a hair salon.\nA: When would you like to come?\nB: ______\nA: I'm sorry, we're closed at weekends.",
+      "choices": [
+        "Is Saturday possible?",
+        "Is Wednesday possible?",
+        "For about an hour.",
+        "By bus, I think."
+      ],
+      "answer": 0,
+      "steps": [
+        "When would you like to come? ถามวัน",
+        "closed at weekends แปลว่าปิดเสาร์อาทิตย์ วันที่ขอจึงเป็นวันเสาร์"
+      ],
+      "trap": "เห็นว่าเป็นวันเหมือนกันก็เลือกวันไหนก็ได้",
+      "why": [
+        "วันเสาร์เป็นวันหยุดสุดสัปดาห์ (weekend) ร้านปิดพอดี",
+        "วันพุธไม่ใช่วันหยุดสุดสัปดาห์ ร้านเปิด",
+        "บอกความนาน ใช้ตอบ How long ไม่ใช่ When",
+        "บอกวิธีเดินทาง ใช้ตอบ How ไม่ใช่ When"
+      ],
+      "unit": "conv-appointment",
+      "form": "gap"
+    },
+    {
+      "id": "conv-appointment-p02",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.appointment",
+      "stem": "Which question asks if someone has time to meet you?",
+      "choices": [
+        "What time is it, please?",
+        "How long did you wait?",
+        "Are you free this evening?",
+        "Is it free for children?"
+      ],
+      "answer": 2,
+      "steps": [
+        "has time to meet you แปลว่ามีเวลามาเจอคุณ คือว่าง",
+        "Are you free? ถามคนว่าว่างไหม"
+      ],
+      "trap": "เห็นคำว่า time หรือ free แล้วเลือกเลย",
+      "why": [
+        "ถามว่าตอนนี้กี่โมง ไม่ได้ถามว่าว่างไหม",
+        "ถามว่ารอนานไหม เป็นเรื่องที่ผ่านไปแล้ว",
+        "free แปลว่าว่าง ถามว่าเย็นนี้ว่างไหม",
+        "ถามว่าเด็กเข้าฟรีไหม free ตรงนี้แปลว่าไม่เสียเงิน"
+      ],
+      "unit": "conv-appointment",
+      "form": "choose"
+    },
+    {
+      "id": "conv-appointment-p03",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.appointment",
+      "stem": "Someone asks, \"Does Friday suit you?\" Which reply does NOT fit?",
+      "choices": [
+        "I'm afraid I'm busy then.",
+        "Yes, it's a nice suit.",
+        "Yes, Friday is fine.",
+        "Could we make it Thursday?"
+      ],
+      "answer": 1,
+      "steps": [
+        "Does Friday suit you? แปลว่าวันศุกร์สะดวกไหม",
+        "หาคำตอบที่ไม่เกี่ยวกับวันนัด"
+      ],
+      "trap": "แปล suit ว่าชุดสูท จึงเห็นว่าข้อนี้เข้ากัน",
+      "why": [
+        "แปลว่าเกรงว่าตอนนั้นไม่ว่าง เป็นการปฏิเสธ เข้ากัน",
+        "แปลว่าใช่ ชุดสวยดี หลงความหมายของ suit ซึ่งตรงนี้แปลว่าสะดวก",
+        "แปลว่าวันศุกร์ได้ เป็นการตกลง เข้ากัน",
+        "ขอเปลี่ยนเป็นวันพฤหัส ก็เป็นคำตอบได้ เข้ากัน"
+      ],
+      "unit": "conv-appointment",
+      "form": "not"
+    },
+    {
+      "id": "conv-appointment-p04",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.appointment",
+      "stem": "A: Can you be here at eight tomorrow?\nB: ______ The first bus from my village is at half past.",
+      "choices": [
+        "Could we make it half past seven?",
+        "Yes, eight suits me very well.",
+        "Yes, I'll be there before you.",
+        "I'm afraid I can't make it by then."
+      ],
+      "answer": 3,
+      "steps": [
+        "half past ตรงนี้คือ 8:30 รถเพิ่งออก",
+        "มาถึงแปดโมงไม่ได้ can't make it แปลว่ามาไม่ได้"
+      ],
+      "trap": "ไม่ได้เทียบเวลารถออกกับเวลานัด",
+      "why": [
+        "7:30 เร็วกว่าเดิมอีก รถยังไม่ออก",
+        "แปลว่าแปดโมงสะดวกมาก ขัดกับรถที่ออก 8:30",
+        "แปลว่าจะไปถึงก่อนคุณ แต่รถเที่ยวแรกยังไม่ออก",
+        "รถเที่ยวแรกออก 8:30 จึงมาถึงตอนแปดโมงไม่ได้"
+      ],
+      "unit": "conv-appointment",
+      "form": "gap"
+    },
+    {
+      "id": "conv-appointment-p05",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.appointment",
+      "stem": "On the phone.\nGarage: It's twelve now, and your car needs two more hours.\nCustomer: ______\nGarage: Yes, please. It will be ready then.",
+      "choices": [
+        "So shall I come at ten?",
+        "So shall I come at two?",
+        "So shall I come right now?",
+        "So shall I come in two days?"
+      ],
+      "answer": 1,
+      "steps": [
+        "ตอนนี้เที่ยง (twelve)",
+        "two more hours แปลว่าอีก 2 ชั่วโมง ได้บ่ายสอง"
+      ],
+      "trap": "เห็นเลข two แล้วไม่ดูว่าตามด้วยชั่วโมงหรือวัน",
+      "why": [
+        "สิบโมงคือเที่ยงลบ 2 ชั่วโมง ผ่านไปแล้ว",
+        "เที่ยงบวก 2 ชั่วโมงได้บ่ายสอง อู่จึงตอบว่าใช่ รถเสร็จตอนนั้น",
+        "รถยังไม่เสร็จ ไปตอนนี้ก็ต้องรอ",
+        "two more hours คือ 2 ชั่วโมง ไม่ใช่ 2 วัน"
+      ],
+      "unit": "conv-appointment",
+      "form": "gap"
+    },
+    {
+      "id": "conv-appointment-p06",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.appointment",
+      "stem": "A: ______\nB: No, the time is the same, but the place is different.",
+      "choices": [
+        "Has the time of the meeting changed?",
+        "Is the meeting in a different place?",
+        "Where is the meeting going to be?",
+        "Is the meeting at the same time?"
+      ],
+      "answer": 0,
+      "steps": [
+        "B ตอบ No แล้วบอกว่าเวลาเดิม",
+        "คำถามที่ตอบ No ได้คือ เวลาเปลี่ยนไหม"
+      ],
+      "trap": "เห็นคำว่า same time ซ้ำกันแล้วเลือก โดยไม่ดูคำว่า No",
+      "why": [
+        "ถามว่าเวลาเปลี่ยนไหม B ตอบว่าไม่ เวลาเดิม แต่ที่เปลี่ยน",
+        "ถามว่าที่เปลี่ยนไหม ที่เปลี่ยนจริง ต้องตอบ Yes",
+        "Where ต้องตอบเป็นสถานที่ ไม่ขึ้นต้นด้วย No",
+        "ถามว่าเวลาเดิมไหม ถ้าเวลาเดิมต้องตอบ Yes ไม่ใช่ No"
+      ],
+      "unit": "conv-appointment",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-appointment-p07",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.appointment",
+      "stem": "You have an appointment at a clinic on Monday. You are well again, and you don't need to go at all. What do you say on the phone?",
+      "choices": [
+        "Could I come an hour later?",
+        "Could we make it Tuesday instead?",
+        "I'd like to cancel my appointment.",
+        "I'd like to make an appointment."
+      ],
+      "answer": 2,
+      "steps": [
+        "don't need to go at all แปลว่าไม่ต้องไปเลย",
+        "ไม่ไปแล้วคือยกเลิก cancel ไม่ใช่เลื่อน"
+      ],
+      "trap": "สับสนระหว่างเลื่อนกับยกเลิก",
+      "why": [
+        "ขอไปช้าลง 1 ชั่วโมง คือยังจะไปอยู่",
+        "ขอเปลี่ยนเป็นวันอังคาร คือยังจะไปอยู่",
+        "cancel แปลว่ายกเลิก ไม่ต้องไปแล้ว",
+        "แปลว่าขอนัด คุณมีนัดอยู่แล้วและไม่อยากไป"
+      ],
+      "unit": "conv-appointment",
+      "form": "case"
+    },
+    {
+      "id": "conv-appointment-p08",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.appointment",
+      "stem": "How do these two sentences change the date of a party?\n(1) Let's put it off.\n(2) Let's bring it forward.",
+      "choices": [
+        "(1) cancels it, (2) keeps the same date.",
+        "Both make it later, but by different days.",
+        "(1) makes it earlier, (2) makes it later.",
+        "(1) makes it later, (2) makes it earlier."
+      ],
+      "answer": 3,
+      "steps": [
+        "put off แปลว่าเลื่อนออกไป ช้าลง",
+        "bring forward แปลว่าเลื่อนเข้ามา เร็วขึ้น"
+      ],
+      "trap": "แปลว่าเลื่อนเหมือนกันทั้งคู่",
+      "why": [
+        "put off แค่เลื่อน ไม่ได้ยกเลิก และ bring forward ก็เปลี่ยนวัน",
+        "(2) ไม่ได้ทำให้ช้าลง แต่ทำให้เร็วขึ้น",
+        "สลับกัน forward ฟังเหมือนไปข้างหน้า แต่ความหมายคือเร็วขึ้น",
+        "put off คือเลื่อนออกไป bring forward คือเลื่อนเข้ามา"
+      ],
+      "unit": "conv-appointment",
+      "form": "compare"
+    },
+    {
+      "id": "conv-appointment-p09",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.appointment",
+      "stem": "A: Our meeting is on Friday, but the boss is flying to Laos on Thursday.\nB: ______\nA: Yes, Wednesday would be good.",
+      "choices": [
+        "Let's cancel it, then.",
+        "Let's bring it forward, then.",
+        "Let's put it off, then.",
+        "Let's keep it on Friday."
+      ],
+      "answer": 1,
+      "steps": [
+        "เดิมวันศุกร์ ใหม่วันพุธ คือเร็วขึ้น",
+        "เร็วขึ้นใช้ bring it forward"
+      ],
+      "trap": "เห็นว่าหัวหน้าไม่อยู่แล้วคิดถึงการเลื่อนออกไปทันที",
+      "why": [
+        "แปลว่ายกเลิก ถ้ายกเลิก A จะเสนอวันพุธทำไม",
+        "วันพุธมาก่อนวันศุกร์ คือเลื่อนเข้ามา ได้ประชุมก่อนหัวหน้าบิน",
+        "put off ต้องเป็นวันหลังวันศุกร์ แต่ A พูดว่าวันพุธ",
+        "แปลว่าเอาวันศุกร์เหมือนเดิม แต่หัวหน้าไม่อยู่ และ A พูดว่าวันพุธ"
+      ],
+      "unit": "conv-appointment",
+      "form": "gap"
+    },
+    {
+      "id": "conv-appointment-p10",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.appointment",
+      "stem": "The sports day was on 5 May. It has been put off for two weeks. When is it now?",
+      "choices": [
+        "On 21 April",
+        "On 12 May",
+        "On 7 May",
+        "On 19 May"
+      ],
+      "answer": 3,
+      "steps": [
+        "put off แปลว่าเลื่อนออกไป ต้องบวก",
+        "two weeks คือ 14 วัน",
+        "5 บวก 14 ได้วันที่ 19 พฤษภาคม"
+      ],
+      "trap": "บวก 2 แทนที่จะบวก 14",
+      "why": [
+        "ย้อนไป 14 วัน เป็นการเลื่อนเข้ามา คือ bring forward",
+        "5 บวก 7 ได้ 12 คือแค่ 1 อาทิตย์ แต่โจทย์บอก 2 อาทิตย์",
+        "5 บวก 2 ได้ 7 คือ 2 วัน ไม่ใช่ 2 อาทิตย์",
+        "put off คือบวก two weeks คือ 14 วัน 5 บวก 14 ได้ 19"
+      ],
+      "unit": "conv-appointment",
+      "form": "count"
+    },
+    {
+      "id": "conv-appointment-p11",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.appointment",
+      "stem": "A says to B, \"Something has come up. Can we make it Thursday instead?\" Which are true?\n(1) A can't come on the day they chose.\n(2) A wants to meet on another day.\n(3) A doesn't want to meet B any more.",
+      "choices": [
+        "(2) and (3) only",
+        "(1), (2) and (3)",
+        "(1) and (2) only",
+        "(1) only"
+      ],
+      "answer": 2,
+      "steps": [
+        "Something has come up แปลว่ามีเรื่องด่วนเข้ามา",
+        "instead แปลว่าแทน คือเปลี่ยนวัน ยังจะเจอกันอยู่"
+      ],
+      "trap": "คิดว่ามีเรื่องด่วนแปลว่ายกเลิก",
+      "why": [
+        "(3) ไม่จริง ถ้าไม่อยากเจอแล้วคงไม่เสนอวันพฤหัส",
+        "(3) ไม่จริง A แค่เลื่อน ไม่ได้ยกเลิก",
+        "มีเรื่องด่วน วันเดิมมาไม่ได้ จึงขอเปลี่ยนเป็นวันพฤหัสแทน",
+        "(2) ก็จริง Can we make it Thursday instead? คือขอวันใหม่"
+      ],
+      "unit": "conv-appointment",
+      "form": "statements"
+    },
+    {
+      "id": "conv-appointment-p12",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.appointment",
+      "stem": "Put these lines in the right order.\n(1) How about the day after, then?\n(2) Are you free for coffee tomorrow?\n(3) That suits me. Shall we say three?\n(4) I'm afraid I'm working all day.",
+      "choices": [
+        "(2) (4) (1) (3)",
+        "(2) (1) (4) (3)",
+        "(2) (3) (1) (4)",
+        "(4) (2) (3) (1)"
+      ],
+      "answer": 0,
+      "steps": [
+        "(2) ชวน (4) ไม่ว่าง",
+        "(1) เสนอวันถัดไป (the day after) (3) ตกลง"
+      ],
+      "trap": "ไม่สังเกตคำว่า then ที่แปลว่างั้น",
+      "why": [
+        "ชวนพรุ่งนี้ อีกคนทำงานทั้งวัน จึงเสนอวันถัดไป แล้วตกลงกันได้",
+        "(1) มี then แปลว่างั้น ต้องรู้ก่อนว่าพรุ่งนี้ไม่ได้",
+        "ตกลงบ่ายสามไปแล้ว จะเสนอวันใหม่ทำไม",
+        "(4) เป็นคำตอบ ต้องมีคนชวนก่อน"
+      ],
+      "unit": "conv-appointment",
+      "form": "order"
+    },
+    {
+      "id": "conv-appointment-p13",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.appointment",
+      "stem": "Which reply does NOT fit the first line?",
+      "choices": [
+        "Does ten suit you? / Yes, ten is fine.",
+        "Can you make it on Monday? / I'm afraid not.",
+        "So that's Friday at two. / Yes, see you then.",
+        "When would you like to come? / By taxi."
+      ],
+      "answer": 3,
+      "steps": [
+        "ตรวจว่าคำตอบตรงกับสิ่งที่ถามไหม",
+        "When ต้องตอบเป็นวันหรือเวลา"
+      ],
+      "trap": "อ่าน When กับ How ปนกัน",
+      "why": [
+        "ถามว่าสิบโมงสะดวกไหม ตอบว่าได้ เข้ากันแล้ว",
+        "ถามว่าวันจันทร์มาได้ไหม ตอบว่าเกรงว่าไม่ได้ เข้ากันแล้ว",
+        "ทวนนัด แล้วตอบว่าเจอกันตอนนั้น เข้ากันแล้ว",
+        "When ถามว่าเมื่อไร แต่ By taxi บอกวิธีเดินทาง"
+      ],
+      "unit": "conv-appointment",
+      "form": "match"
+    },
+    {
+      "id": "conv-appointment-p14",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.appointment",
+      "stem": "A student wants to say that she has no time on Monday. She says, \"I don't free on Monday.\" What should she say?",
+      "choices": [
+        "I have no free on Monday.",
+        "I'm not free on Monday.",
+        "I can't free on Monday.",
+        "I haven't free on Monday."
+      ],
+      "answer": 1,
+      "steps": [
+        "ว่างคือ I'm free. (ใช้ am)",
+        "ไม่ว่างเติม not เป็น I'm not free."
+      ],
+      "trap": "แปลจากไทยว่า ฉันไม่ว่าง แล้วลืม am",
+      "why": [
+        "free ไม่ใช่สิ่งของ จะมีหรือไม่มีไม่ได้ ต้องใช้ am",
+        "free เป็นคำบอกลักษณะ ต้องใช้กับ am แปลว่าฉันไม่ว่าง",
+        "can't ต้องตามด้วยคำกริยา เช่น I can't come on Monday.",
+        "have ใช้กับของที่มี free ไม่ใช่ของ ต้องใช้ am"
+      ],
+      "unit": "conv-appointment",
+      "form": "error"
+    },
+    {
+      "id": "conv-appointment-p15",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.appointment",
+      "stem": "A: Let's meet at the station at six.\nB: Could we make it half past? My class ends at six.\nWhy does B want to change the time?",
+      "choices": [
+        "B can't be at the station by six.",
+        "B doesn't want to meet A today.",
+        "B has to leave the station at six.",
+        "B's class starts at half past six."
+      ],
+      "answer": 0,
+      "steps": [
+        "My class ends at six แปลว่าเรียนเลิกหกโมง",
+        "half past ตรงนี้คือ 6:30 ช้าลงครึ่งชั่วโมงให้เดินทางทัน"
+      ],
+      "trap": "สลับว่าเวลาไหนเป็นเวลาเรียน เวลาไหนเป็นเวลานัด",
+      "why": [
+        "เรียนเลิกหกโมงพอดี ไปถึงสถานีหกโมงไม่ทัน จึงขอ 6:30",
+        "B ขอแค่ช้าลงครึ่งชั่วโมง ยังจะเจออยู่",
+        "หกโมงคือเวลาเลิกเรียน ไม่ใช่เวลาออกจากสถานี",
+        "6:30 คือเวลาที่ B ขอนัด ไม่ใช่เวลาเรียน"
+      ],
+      "unit": "conv-appointment",
+      "form": "reason"
+    },
+    {
+      "id": "conv-appointment-p16",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.appointment",
+      "stem": "A: The film starts at seven, so let's meet at a quarter to.\nB: ______\nA: All right, six it is. That gives us time to eat.",
+      "choices": [
+        "Could we make it a bit later? I'm working.",
+        "Could we see the film another day?",
+        "Could we make it a bit earlier? I'm hungry.",
+        "That's fine. I'll have dinner at home."
+      ],
+      "answer": 2,
+      "steps": [
+        "a quarter to ตรงนี้คือ 6:45 เพราะหนังเริ่มเจ็ดโมง",
+        "six it is แปลว่างั้นหกโมง เร็วกว่า 6:45",
+        "time to eat แปลว่ามีเวลากินข้าว เข้ากับคำว่าหิว"
+      ],
+      "trap": "คิดว่า a quarter to คือเวลาหลังเจ็ดโมง",
+      "why": [
+        "later คือช้าลง แต่หกโมงเร็วกว่า 6:45",
+        "ขอเปลี่ยนวัน แต่ A ตอบเป็นเวลาหกโมง และยังไปวันเดิม",
+        "จาก 6:45 เป็นหกโมง คือเร็วขึ้น และมีเวลากินข้าวก่อนเพราะ B หิว",
+        "ตกลง 6:45 แล้ว A จะเปลี่ยนเป็นหกโมงทำไม"
+      ],
+      "unit": "conv-appointment",
+      "form": "gap"
+    },
+    {
+      "id": "conv-appointment-p17",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.appointment",
+      "stem": "A: My plane lands at one, and it takes an hour to get to your office.\nB: ______\nA: Yes, I can be there by then.",
+      "choices": [
+        "Would a quarter to two suit you?",
+        "Would half past two suit you?",
+        "Would half past one suit you?",
+        "Would twelve o'clock suit you?"
+      ],
+      "answer": 1,
+      "steps": [
+        "บ่ายโมงบวก 1 ชั่วโมง ถึงเร็วที่สุดบ่ายสอง",
+        "เวลานัดต้องเป็นบ่ายสองหรือหลังจากนั้น มีแค่ 2:30"
+      ],
+      "trap": "คิดว่าลงเครื่องแล้วถึงออฟฟิศเลย ลืมบวกเวลาเดินทาง",
+      "why": [
+        "1:45 ยังขาดอีก 15 นาทีกว่าจะถึง",
+        "ลงเครื่องบ่ายโมง บวก 1 ชั่วโมง ถึงบ่ายสอง เวลา 2:30 จึงมาทัน",
+        "1:30 ยังอยู่ระหว่างทาง",
+        "เที่ยงเครื่องยังไม่ลงเลย"
+      ],
+      "unit": "conv-appointment",
+      "form": "gap"
+    },
+    {
+      "id": "conv-appointment-p18",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.appointment",
+      "stem": "At the end of a phone call, Dan says, \"See you then.\" What does this tell us?",
+      "choices": [
+        "They can't find a good time.",
+        "Dan can see the other person now.",
+        "They have agreed on a time.",
+        "Dan wants to cancel."
+      ],
+      "answer": 2,
+      "steps": [
+        "See you then แปลว่าแล้วเจอกันตอนนั้น",
+        "ต้องมีเวลานัดที่ตกลงกันแล้ว"
+      ],
+      "trap": "แปล see ว่ามองเห็น",
+      "why": [
+        "ถ้ายังตกลงเวลาไม่ได้ จะบอกว่าเจอกันตอนนั้นไม่ได้",
+        "See you then พูดถึงวันข้างหน้า ไม่ใช่มองเห็นตอนนี้",
+        "then แปลว่าตอนนั้น คือเวลาที่ตกลงกันไว้แล้ว",
+        "cancel คือยกเลิก แต่แดนบอกว่าแล้วเจอกัน"
+      ],
+      "unit": "conv-appointment",
+      "form": "choose"
+    },
+    {
+      "id": "conv-appointment-p19",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.appointment",
+      "stem": "A: So we're meeting on Tuesday at my office?\nB: ______\nA: Oh, yes. At the coffee shop. Sorry.",
+      "choices": [
+        "No, I'd like to cancel it.",
+        "That's right. See you there.",
+        "Right place, but wrong day.",
+        "Right day, but wrong place."
+      ],
+      "answer": 3,
+      "steps": [
+        "A แก้จาก my office เป็น the coffee shop",
+        "สิ่งที่ผิดคือสถานที่ (place) ไม่ใช่วัน"
+      ],
+      "trap": "ไม่ได้เทียบว่าบรรทัดแรกกับบรรทัดหลังต่างกันตรงไหน",
+      "why": [
+        "ขอยกเลิก A คงไม่พูดถึงร้านกาแฟต่อ",
+        "แปลว่าถูกแล้ว A ก็ไม่ต้องขอโทษ",
+        "ถ้าวันผิด A ต้องแก้เป็นวันใหม่ ไม่ใช่แก้ที่",
+        "วันถูกแล้วแต่ที่ผิด A จึงแก้ว่าเป็นร้านกาแฟ"
+      ],
+      "unit": "conv-appointment",
+      "form": "gap"
+    },
+    {
+      "id": "conv-appointment-p20",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.appointment",
+      "stem": "How many of these mean \"I can come\"?\n(1) I can make it.\n(2) That suits me.\n(3) Something has come up.\n(4) That's fine with me.",
+      "choices": [
+        "Three",
+        "Four",
+        "Two",
+        "One"
+      ],
+      "answer": 0,
+      "steps": [
+        "(1) (2) (4) เป็นคำตกลง",
+        "(3) come up ไม่ได้แปลว่าขึ้นมาหา แต่แปลว่ามีเรื่องเกิดขึ้น"
+      ],
+      "trap": "เห็นคำว่า come ใน (3) แล้วนับว่ามาได้",
+      "why": [
+        "(1) มาได้ (2) สะดวก (4) ได้ค่ะ รวม 3 ข้อ",
+        "(3) แปลว่ามีเรื่องด่วนเข้ามา มักหมายความว่ามาไม่ได้",
+        "ขาดไปหนึ่ง ลองดู (1) อีกที I can make it แปลว่ามาได้ ไม่ใช่ทำของ",
+        "make it, suits me และ fine with me ล้วนแปลว่าตกลง"
+      ],
+      "unit": "conv-appointment",
+      "form": "count"
+    },
+    {
+      "id": "conv-appointment-p21",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.meeting",
+      "stem": "At the start of a meeting.\nA: Good morning. ______\nB: Nearly. Nid is parking her car.",
+      "choices": [
+        "How is everyone?",
+        "Any more questions?",
+        "Who is everyone?",
+        "Is everyone here?"
+      ],
+      "answer": 3,
+      "steps": [
+        "Nearly แปลว่าเกือบ คือเกือบครบ",
+        "คำถามคือ มากันครบหรือยัง"
+      ],
+      "trap": "เห็นคำว่า everyone เหมือนกันแล้วไม่ดูคำขึ้นต้น",
+      "why": [
+        "ถามว่าสบายดีไหม ต้องตอบว่า Fine, thanks.",
+        "ถามว่ามีคำถามอีกไหม ใช้ตอนคุยไปแล้ว และไม่ตอบว่า Nearly",
+        "ถามว่าทุกคนเป็นใคร ต้องตอบเป็นชื่อ ไม่ใช่ Nearly (เกือบ)",
+        "ถามว่ามากันครบไหม B ตอบว่าเกือบครบ นิดกำลังจอดรถ"
+      ],
+      "unit": "conv-appointment",
+      "form": "gap"
+    },
+    {
+      "id": "conv-appointment-p22",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.meeting",
+      "stem": "What is the agenda of a meeting?",
+      "choices": [
+        "The time when the meeting ends",
+        "A list of things to talk about",
+        "The room where people meet",
+        "The person who leads the talk"
+      ],
+      "answer": 1,
+      "steps": [
+        "agenda แปลว่าวาระ เช่น 1. ที่จอดรถ 2. ชุดใหม่",
+        "a list of things to talk about แปลว่ารายการเรื่องที่จะคุย"
+      ],
+      "trap": "จำได้แค่ว่าเกี่ยวกับประชุม",
+      "why": [
+        "เวลาเลิกประชุม ไม่ใช่วาระ",
+        "agenda แปลว่าวาระ คือรายการเรื่องที่จะคุย",
+        "ห้องประชุมคือ meeting room",
+        "คนนำประชุมเรียกว่า chair"
+      ],
+      "unit": "conv-appointment",
+      "form": "choose"
+    },
+    {
+      "id": "conv-appointment-p23",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.meeting",
+      "stem": "You are leading a meeting. Your team has finished talking about the first point, and there are two more points. What do you say?",
+      "choices": [
+        "Let's move on to the next point.",
+        "Can we bring the meeting forward?",
+        "Is everyone here? Let's get started.",
+        "That's all for today. Thank you."
+      ],
+      "answer": 0,
+      "steps": [
+        "จบเรื่องแรกแล้ว ยังเหลืออีก 2 เรื่อง",
+        "move on แปลว่าไปต่อ"
+      ],
+      "trap": "แยกประโยคเปิด เปลี่ยนเรื่อง และปิดไม่ออก",
+      "why": [
+        "แปลว่าไปเรื่องต่อไปกัน ยังเหลืออีก 2 เรื่อง",
+        "ขอเลื่อนประชุมให้เร็วขึ้น แต่ประชุมกำลังทำอยู่",
+        "ใช้เปิดประชุม แต่ตอนนี้คุยไปแล้ว 1 เรื่อง",
+        "ใช้ปิดประชุม แต่ยังเหลืออีก 2 เรื่อง"
+      ],
+      "unit": "conv-appointment",
+      "form": "case"
+    },
+    {
+      "id": "conv-appointment-p24",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.meeting",
+      "stem": "How are these two reports different?\n(1) We're ahead of schedule.\n(2) We're behind schedule.",
+      "choices": [
+        "(1) the work is done, (2) it has not begun",
+        "(1) the plan is good, (2) the plan is bad",
+        "(1) the work is early, (2) the work is late",
+        "(1) the work is late, (2) the work is early"
+      ],
+      "answer": 2,
+      "steps": [
+        "schedule แปลว่ากำหนดการ",
+        "ahead of เร็วกว่า behind ช้ากว่า"
+      ],
+      "trap": "ไม่แน่ใจว่าข้างหลังแปลว่าเร็วหรือช้า",
+      "why": [
+        "ทั้งสองข้อกำลังทำอยู่ ไม่ได้บอกว่าเสร็จแล้วหรือยังไม่เริ่ม",
+        "พูดถึงเวลา ไม่ได้บอกว่าแผนดีหรือไม่ดี",
+        "ahead แปลว่านำหน้า คือเร็ว behind แปลว่าตามหลัง คือช้า",
+        "สลับกัน behind แปลว่าอยู่ข้างหลัง คือยังตามไม่ทัน"
+      ],
+      "unit": "conv-appointment",
+      "form": "compare"
+    },
+    {
+      "id": "conv-appointment-p25",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.meeting",
+      "stem": "In a meeting.\nA: Can you finish the posters by Monday?\nB: ______\nA: But the party is on Tuesday! Shall I find someone to help you?",
+      "choices": [
+        "They're ready now, in fact.",
+        "I'm afraid I need until Wednesday.",
+        "Yes, you'll have them on Sunday.",
+        "Yes, Monday is fine with me."
+      ],
+      "answer": 1,
+      "steps": [
+        "But the party is on Tuesday! แปลว่าแต่งานเลี้ยงวันอังคารนะ A กังวลว่าไม่ทัน",
+        "B ต้องเพิ่งบอกวันที่ช้ากว่าวันอังคาร"
+      ],
+      "trap": "เลือกคำตอบรับเพราะฟังดูดี ไม่ดูว่า A กังวล",
+      "why": [
+        "เสร็จแล้ว ไม่ต้องหาคนช่วย",
+        "ต้องใช้เวลาถึงวันพุธ แต่งานวันอังคาร A จึงตกใจแล้วจะหาคนช่วย",
+        "วันอาทิตย์ทันกำหนด A ไม่ต้องตกใจ",
+        "ทันกำหนดพอดี ไม่ต้องหาคนช่วย"
+      ],
+      "unit": "conv-appointment",
+      "form": "gap"
+    },
+    {
+      "id": "conv-appointment-p26",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.meeting",
+      "stem": "In a meeting.\nA: ______\nB: Nid is. She has already called two restaurants.",
+      "choices": [
+        "Where is the food coming from?",
+        "Who likes the food there?",
+        "Who's taking care of the food?",
+        "When will the food be ready?"
+      ],
+      "answer": 2,
+      "steps": [
+        "Nid is. ตอบคำถามว่าใคร และใช้ is",
+        "โทรหาร้านอาหารแล้ว คือกำลังจัดการเรื่องอาหาร take care of"
+      ],
+      "trap": "เห็น Who แล้วเลือกเลย ไม่ดู is กับ does",
+      "why": [
+        "Where ถามที่ ต้องตอบเป็นชื่อร้าน",
+        "ถามว่าใครชอบ ต้องตอบ Nid does. ไม่ใช่ Nid is.",
+        "ถามว่าใครดูแลเรื่องอาหาร ตอบว่านิดค่ะ ใช้ is ตามคำถาม",
+        "When ถามเวลา"
+      ],
+      "unit": "conv-appointment",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-appointment-p27",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.meeting",
+      "stem": "The plan says that a new bridge must be finished by 1 June. Now the team thinks it will be ready on 10 June. The leader writes, \"We are on schedule.\" What should he write?",
+      "choices": [
+        "We are ahead of schedule.",
+        "We are moving on to June.",
+        "We are getting started now.",
+        "We are behind schedule."
+      ],
+      "answer": 3,
+      "steps": [
+        "กำหนดคือภายในวันที่ 1 จะเสร็จวันที่ 10",
+        "ช้ากว่ากำหนด 9 วัน ใช้ behind schedule"
+      ],
+      "trap": "คิดว่าเสร็จในเดือนเดียวกันก็คือตรงกำหนด",
+      "why": [
+        "ahead คือเร็วกว่ากำหนด แต่วันที่ 10 มาหลังวันที่ 1",
+        "move on แปลว่าไปเรื่องต่อไป ไม่ได้บอกว่างานช้า",
+        "get started แปลว่าเริ่ม แต่งานทำมาแล้ว",
+        "เสร็จ 10 มิถุนายน ช้ากว่ากำหนด 1 มิถุนายน คือ behind"
+      ],
+      "unit": "conv-appointment",
+      "form": "error"
+    },
+    {
+      "id": "conv-appointment-p28",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.meeting",
+      "stem": "Put these lines from a meeting in the right order.\n(1) First on the agenda is our new website. How is it going?\n(2) Excellent. Then let's move on to the next point.\n(3) Is everyone here? Then let's get started.\n(4) We're a day ahead. It will be ready on Thursday.",
+      "choices": [
+        "(3) (1) (4) (2)",
+        "(3) (1) (2) (4)",
+        "(1) (4) (3) (2)",
+        "(3) (4) (1) (2)"
+      ],
+      "answer": 0,
+      "steps": [
+        "(3) เปิดประชุม (1) เรื่องแรก",
+        "(4) ตอบความคืบหน้า (2) ชมแล้วไปเรื่องต่อไป"
+      ],
+      "trap": "วางประโยคไปเรื่องต่อไปก่อนที่เรื่องแรกจะจบ",
+      "why": [
+        "เปิดประชุม ถามความคืบหน้าเรื่องแรก ตอบว่าเร็วกว่ากำหนด แล้วไปเรื่องต่อไป",
+        "(2) Excellent แปลว่าเยี่ยม ต้องได้ยินคำตอบ (4) ก่อน",
+        "(3) ถามว่ามาครบไหม แล้วเริ่ม ต้องอยู่ก่อนเรื่องแรก",
+        "(4) เป็นคำตอบของ How is it going? จึงต้องมาหลัง (1)"
+      ],
+      "unit": "conv-appointment",
+      "form": "order"
+    },
+    {
+      "id": "conv-appointment-p29",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.meeting",
+      "stem": "In a meeting.\nA: We have three reports today, and Somchai's train leaves at half past four.\nB: Then let's begin with his.\nWhy does B want to begin with Somchai's report?",
+      "choices": [
+        "Somchai's report is about trains.",
+        "Somchai has to leave early.",
+        "Somchai's report is the shortest.",
+        "Somchai arrived before the others."
+      ],
+      "answer": 1,
+      "steps": [
+        "train leaves at half past four แปลว่ารถไฟออก 4:30",
+        "ถ้ารอท้ายสุด สมชายอาจไปขึ้นรถไม่ทัน"
+      ],
+      "trap": "จับคำว่า train ไปโยงกับเนื้อหารายงาน",
+      "why": [
+        "รถไฟคือสิ่งที่สมชายต้องไปขึ้น ไม่ใช่เรื่องในรายงาน",
+        "รถไฟออก 4:30 สมชายต้องไปก่อน จึงให้รายงานก่อน",
+        "ไม่มีใครพูดถึงความยาวของรายงาน",
+        "leaves แปลว่าออก ไม่ได้บอกว่าใครมาถึงก่อน"
+      ],
+      "unit": "conv-appointment",
+      "form": "reason"
+    },
+    {
+      "id": "conv-appointment-p30",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.meeting",
+      "stem": "A: Who can write the letter to the school?\nB: I can, but not before Thursday.\nA: ______\nB: Then I'll have it ready on time.",
+      "choices": [
+        "That's fine. We need it by Friday.",
+        "Thanks. Who else can write it?",
+        "That's too late. We need it by Wednesday.",
+        "That's fine. We needed it last week."
+      ],
+      "answer": 0,
+      "steps": [
+        "not before Thursday แปลว่าเร็วที่สุดคือวันพฤหัส",
+        "on time แปลว่าตรงเวลา ไม่เกินกำหนด วันที่ต้องใช้จึงต้องเป็นวันพฤหัสหรือหลังจากนั้น"
+      ],
+      "trap": "ไม่ได้เทียบวันสองวันว่าอะไรมาก่อน",
+      "why": [
+        "ต้องใช้ภายในวันศุกร์ B เขียนวันพฤหัสก็ทัน",
+        "ถามหาคนอื่น B คงไม่ตอบว่างั้นจะทำให้เสร็จทัน",
+        "วันพุธมาก่อนวันพฤหัส B เขียนไม่ทัน",
+        "needed คืออดีต ต้องใช้ไปตั้งแต่อาทิตย์ก่อน B จะทันได้ยังไง"
+      ],
+      "unit": "conv-appointment",
+      "form": "gap"
+    },
+    {
+      "id": "conv-appointment-p31",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.meeting",
+      "stem": "These lines are from a meeting. Which reply fits the first line?",
+      "choices": [
+        "Who's going to call them? / By Friday.",
+        "When do you need it? / I'll take care of it.",
+        "How's the work going? / We're a bit behind.",
+        "Shall we get started? / Yes, in 2019."
+      ],
+      "answer": 2,
+      "steps": [
+        "จับคู่คำถามกับชนิดคำตอบ Who ตอบคน When ตอบเวลา",
+        "a bit behind แปลว่าช้าไปหน่อย ตอบเรื่องความคืบหน้า"
+      ],
+      "trap": "เห็นเป็นคำในที่ประชุมเหมือนกันก็ผ่าน",
+      "why": [
+        "Who ถามคน แต่ By Friday บอกเวลา",
+        "When ถามเวลา แต่คำตอบบอกว่าใครทำ",
+        "ถามว่างานไปถึงไหน ตอบว่าช้าไปหน่อย เข้ากัน",
+        "ชวนเริ่มประชุมตอนนี้ แต่ตอบเป็นปีในอดีต"
+      ],
+      "unit": "conv-appointment",
+      "form": "match"
+    },
+    {
+      "id": "conv-appointment-p32",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.meeting",
+      "stem": "Your boss says, \"Send me the list by noon.\" Which times are all right?\n(1) at ten in the morning\n(2) at half past eleven\n(3) at one in the afternoon",
+      "choices": [
+        "(1), (2) and (3)",
+        "(2) only",
+        "(3) only",
+        "(1) and (2) only"
+      ],
+      "answer": 3,
+      "steps": [
+        "noon แปลว่าเที่ยง",
+        "by แปลว่าภายใน ก่อนได้ แต่ห้ามเกิน"
+      ],
+      "trap": "แปล by noon ว่าประมาณเที่ยง",
+      "why": [
+        "(3) บ่ายโมงเกินกำหนด",
+        "ส่งสิบโมงก็ได้ by คือส่งก่อนได้ ไม่ต้องรอใกล้เที่ยง",
+        "บ่ายโมงเลยเที่ยงไปแล้ว",
+        "by noon แปลว่าภายในเที่ยง สิบโมงกับสิบเอ็ดโมงครึ่งมาก่อนเที่ยงทั้งคู่"
+      ],
+      "unit": "conv-appointment",
+      "form": "statements"
+    },
+    {
+      "id": "conv-appointment-p33",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.meeting",
+      "stem": "A: That's all for today. Thank you for coming.\nB: ______\nA: On Monday, at the same time.",
+      "choices": [
+        "How long is the next meeting?",
+        "When is the next meeting?",
+        "What's first on the agenda?",
+        "When did this meeting start?"
+      ],
+      "answer": 1,
+      "steps": [
+        "That's all for today แปลว่าวันนี้หมดเท่านี้",
+        "On Monday ตอบคำถาม When และ the same time คือเวลาเดิม จึงเป็นครั้งหน้า"
+      ],
+      "trap": "เห็น When แล้วเลือกเลย ไม่ดูว่าครั้งนี้หรือครั้งหน้า",
+      "why": [
+        "How long ถามความนาน ต้องตอบเช่น An hour.",
+        "ถามว่าประชุมครั้งหน้าเมื่อไร A ตอบว่าวันจันทร์ เวลาเดิม",
+        "ถามเรื่องแรกในวาระ ใช้ตอนเริ่ม แต่ A เพิ่งปิดประชุม",
+        "ถามเรื่องที่ผ่านไปแล้ว และเพิ่งประชุมกันวันนี้"
+      ],
+      "unit": "conv-appointment",
+      "form": "gap"
+    },
+    {
+      "id": "conv-appointment-p34",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.appointment",
+      "stem": "A meeting was planned for Tuesday. On which day is it now in each sentence?\n(1) It has been put off until Friday.\n(2) It has been put off for a day.",
+      "choices": [
+        "(1) Friday, (2) Monday",
+        "(1) Friday, (2) Wednesday",
+        "(1) Thursday, (2) Wednesday",
+        "(1) Friday, (2) Saturday"
+      ],
+      "answer": 1,
+      "steps": [
+        "(1) until + วันใหม่ อ่านได้เลยว่าวันศุกร์",
+        "(2) for + จำนวนวัน ต้องบวกเอง วันอังคารบวก 1 วัน เป็นวันพุธ"
+      ],
+      "trap": "เห็น put off เหมือนกันแล้วไม่ดูว่าตามด้วย until หรือ for",
+      "why": [
+        "(2) put off คือช้าลง ต้องบวก 1 วัน วันจันทร์คือลบ 1 วัน",
+        "until ตามด้วยวันใหม่ คือวันศุกร์ ส่วน for a day คือบวก 1 วันจากวันอังคาร ได้วันพุธ",
+        "until Friday บอกวันใหม่ตรง ๆ ว่าวันศุกร์ ไม่ใช่วันก่อนหน้า",
+        "for a day ให้บวกจากวันเดิมคือวันอังคาร ไม่ใช่บวกจากวันศุกร์"
+      ],
+      "unit": "conv-appointment",
+      "form": "compare"
+    },
+    {
+      "id": "conv-appointment-p35",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.appointment",
+      "stem": "A colleague wants to plan a meeting with you. She asks, \"Does Monday work for you?\" What does she want to know?",
+      "choices": [
+        "If you go to work on Mondays",
+        "If you like your job on Mondays",
+        "If your work will be ready on Monday",
+        "If you can meet her on Monday"
+      ],
+      "answer": 3,
+      "steps": [
+        "plan a meeting แปลว่านัดประชุม เธอกำลังหาวัน",
+        "วัน + work for you แปลว่าวันนั้นสะดวกสำหรับคุณ เหมือน suit you"
+      ],
+      "trap": "แปล work ว่าทำงานทุกครั้ง",
+      "why": [
+        "work ตรงนี้ไม่ได้แปลว่าทำงาน ประธานของประโยคคือ Monday ไม่ใช่ you",
+        "job แปลว่างานที่ทำ แต่เธอไม่ได้ถามว่าชอบงานไหม เธอกำลังหาวันประชุม",
+        "แปลว่างานของคุณจะเสร็จวันจันทร์ไหม แต่ในประโยคนี้ work พูดถึงวันจันทร์ ไม่ได้พูดถึงงานของคุณ",
+        "Does Monday work for you? แปลว่าวันจันทร์สะดวกไหม คือถามว่ามาเจอกันได้ไหม"
+      ],
+      "unit": "conv-appointment",
+      "form": "choose"
+    },
+    {
+      "id": "conv-appointment-p36",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.appointment",
+      "stem": "A clinic writes to a patient, \"We have to postpone your appointment.\" Which sentence means the same?",
+      "choices": [
+        "We have to put off your appointment.",
+        "We have to cancel your appointment.",
+        "We have to confirm your appointment.",
+        "We have to bring your appointment forward."
+      ],
+      "answer": 0,
+      "steps": [
+        "postpone แปลว่าเลื่อนออกไป ช้ากว่าเดิม",
+        "คำที่แปลเหมือนกันคือ put off"
+      ],
+      "trap": "แปล postpone ว่าเลื่อนเฉย ๆ แล้วไม่ดูว่าเร็วขึ้นหรือช้าลง",
+      "why": [
+        "postpone กับ put off แปลว่าเลื่อนออกไปเหมือนกัน postpone เป็นทางการกว่า",
+        "cancel แปลว่ายกเลิก ไม่มีนัดแล้ว แต่ postpone ยังมีนัด แค่ช้าลง",
+        "confirm แปลว่ายืนยัน คือวันเวลาเดิม ไม่ได้เปลี่ยน",
+        "bring forward คือเลื่อนเข้ามาให้เร็วขึ้น ตรงข้ามกับ postpone"
+      ],
+      "unit": "conv-appointment",
+      "form": "match"
+    }
+  ]
+}

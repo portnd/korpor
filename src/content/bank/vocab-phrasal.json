@@ -1,0 +1,1024 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "vocab-phrasal-p01",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Nobody is in the room now, so please ______ the fan and the lights.",
+      "choices": [
+        "look after",
+        "hand in",
+        "turn off",
+        "give up"
+      ],
+      "answer": 2,
+      "steps": [
+        "ต้นประโยคบอกว่าไม่มีใครอยู่ในห้องแล้ว",
+        "สิ่งที่ตามหลังช่องว่างคือพัดลมกับไฟ เดาเป็นไทยว่า ปิด",
+        "ปิดเครื่องหรือปิดไฟคือ turn off"
+      ],
+      "trap": "จำได้แค่ว่าลงท้าย off หรือ up แต่ไม่ได้จำทั้งก้อน",
+      "why": [
+        "look after แปลว่าดูแล ใช้กับคนหรือสัตว์ที่ต้องมีคนดูแล",
+        "hand in แปลว่าส่งงานหรือส่งเอกสาร พัดลมกับไฟไม่ใช่ของที่ต้องส่ง",
+        "turn off แปลว่าปิดเครื่องหรือปิดไฟ ไม่มีคนอยู่แล้วจึงควรปิด",
+        "give up แปลว่าเลิกทำ เช่น เลิกกินน้ำตาล ไม่ได้แปลว่าปิด"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-phrasal-p02",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Nid says, \"I am looking for my cat.\" What do we know?",
+      "choices": [
+        "She is giving her cat its dinner.",
+        "Her cat is not with her now.",
+        "She is watching her cat play.",
+        "Her cat is asleep on her bed."
+      ],
+      "answer": 1,
+      "steps": [
+        "look for ทั้งก้อนแปลว่ามองหา",
+        "เรามองหาสิ่งที่ยังไม่รู้ว่าอยู่ไหน แมวจึงไม่ได้อยู่กับนิดตอนนี้"
+      ],
+      "trap": "แปลแค่ look ว่ามอง จึงคิดว่านิดกำลังมองแมวอยู่",
+      "why": [
+        "ให้อาหารแมวคือการดูแล ตรงกับ look after ไม่ใช่ look for",
+        "look for แปลว่ามองหา ต้องหาเพราะแมวไม่อยู่ตรงนั้น",
+        "มองแมวเล่นคือ look at หรือ watch ส่วน look for คือยังหาไม่เจอ",
+        "ถ้ารู้ว่าแมวนอนอยู่บนเตียง ก็ไม่ต้องมองหา"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "case"
+    },
+    {
+      "id": "vocab-phrasal-p03",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "\"I looked after my neighbour's dog last week.\" What did this person do?",
+      "choices": [
+        "Walked around the village to find the dog",
+        "Asked why the dog was barking at night",
+        "Waited happily for the dog to come",
+        "Gave the dog food and water every day"
+      ],
+      "answer": 3,
+      "steps": [
+        "look after ทั้งก้อนแปลว่าดูแล",
+        "หาสิ่งที่เป็นการดูแลหมา คือให้อาหารและน้ำทุกวัน"
+      ],
+      "trap": "after คำเดียวแปลว่าหลังจาก จึงนึกถึงการเดินตามหา",
+      "why": [
+        "เดินหาหมาคือ look for ไม่ใช่ look after",
+        "หาสาเหตุว่าเห่าเพราะอะไรคือ look into ไม่ใช่ look after",
+        "ตั้งตารอคือ look forward to ไม่ใช่ look after",
+        "ให้อาหารและน้ำทุกวัน คือการดูแล ตรงกับ look after"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-phrasal-p04",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "The school is LOOKING INTO why the lunch was two hours late. The phrase \"LOOKING INTO\" is closest in meaning to ______.",
+      "choices": [
+        "trying to learn the cause of",
+        "watching through a window",
+        "feeling very happy about",
+        "giving food and care to"
+      ],
+      "answer": 0,
+      "steps": [
+        "look into ทั้งก้อนแปลว่าตรวจดูว่าเกิดอะไรขึ้น",
+        "หลังก้อนนี้มี why (ทำไม) ยิ่งบอกว่ากำลังหาสาเหตุ",
+        "วางแทนได้ว่าโรงเรียนกำลังหาสาเหตุที่อาหารมาช้าสองชั่วโมง"
+      ],
+      "trap": "แปล into ว่าเข้าไปข้างใน จึงนึกถึงการมองเข้าไป",
+      "why": [
+        "look into แปลว่าตรวจดูว่าเกิดอะไรขึ้น คือหาสาเหตุ",
+        "แปลตรงตัวว่ามองเข้าไปข้างใน แต่ทั้งก้อนหมายถึงตรวจสอบ",
+        "รู้สึกดีและรอคอยคือ look forward to ไม่มีใครดีใจที่อาหารมาช้า",
+        "การดูแลคือ look after เรื่องนี้โรงเรียนกำลังหาเหตุผล ไม่ได้ดูแลใคร"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-phrasal-p05",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "My brother comes home on Friday after two years in Japan. The whole family is ______ the day.",
+      "choices": [
+        "looking after",
+        "looking forward to",
+        "looking into",
+        "looking for"
+      ],
+      "answer": 1,
+      "steps": [
+        "ไม่ได้เจอกันสองปี และจะกลับวันศุกร์ ทุกคนน่าจะดีใจและรอ",
+        "หลังช่องว่างคือ the day (วันนั้น) ตั้งตารอวันนั้นคือ look forward to the day"
+      ],
+      "trap": "เห็นว่าเป็น look ทุกตัว จึงเลือกตัวที่คุ้นที่สุด",
+      "why": [
+        "look after แปลว่าดูแล เราดูแลคน ไม่ได้ดูแลวัน",
+        "look forward to แปลว่าตั้งตารอ ทั้งบ้านรอวันที่พี่ชายกลับ",
+        "look into แปลว่าตรวจหาสาเหตุ วันศุกร์ไม่ใช่ปัญหาที่ต้องตรวจ",
+        "look for แปลว่ามองหา แต่รู้อยู่แล้วว่าเป็นวันศุกร์ จึงไม่ต้องหา"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-phrasal-p06",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Beam wrote to a guest house. Which part of his letter is wrong?\n\n\"I have filled in the form on your website. My sister will hand in our papers at the desk, and we will pick up the keys at noon. We look after meeting you on Monday.\"",
+      "choices": [
+        "filled in",
+        "hand in",
+        "look after",
+        "pick up"
+      ],
+      "answer": 2,
+      "steps": [
+        "แปลทีละก้อน กรอกแบบฟอร์ม ส่งเอกสาร รับกุญแจ เข้าเรื่องทั้งหมด",
+        "ประโยคสุดท้ายแปลว่า เราดูแลการพบคุณวันจันทร์ อ่านแล้วไม่รู้เรื่อง",
+        "ที่ต้องการคือ ตั้งตารอที่จะได้พบ จึงเป็น look forward to meeting you"
+      ],
+      "trap": "เห็น look แล้วอ่านผ่าน ไม่ได้ดูคำสั้นที่ตามมา",
+      "why": [
+        "filled in the form แปลว่ากรอกแบบฟอร์มแล้ว ใช้ถูก",
+        "hand in our papers แปลว่าส่งเอกสาร ใช้ถูก",
+        "look after แปลว่าดูแล ท้ายจดหมายต้องการคำว่าตั้งตารอ คือ look forward to",
+        "pick up the keys แปลว่าไปรับกุญแจ ใช้ถูก"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "error"
+    },
+    {
+      "id": "vocab-phrasal-p07",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "What is the difference between these two sentences?\n\n(1) They put off the concert.\n(2) They called off the concert.",
+      "choices": [
+        "In (1) it will not happen, and in (2) it will be on another day.",
+        "In (1) it was too loud, and in (2) someone phoned about it.",
+        "There is no difference, because both end with \"off\".",
+        "In (1) it will be on another day, and in (2) it will not happen."
+      ],
+      "answer": 3,
+      "steps": [
+        "put off แปลว่าเลื่อนไปวันอื่น คอนเสิร์ตยังมีอยู่",
+        "call off แปลว่ายกเลิก คอนเสิร์ตไม่มีแล้ว",
+        "สองก้อนนี้ต่างกันที่มีวันใหม่หรือไม่มี"
+      ],
+      "trap": "เห็น off เหมือนกัน จึงคิดว่าใช้แทนกันได้",
+      "why": [
+        "สลับกัน เลื่อนคือ put off ยกเลิกคือ call off",
+        "แปล call ว่าโทร แต่ call off ทั้งก้อนแปลว่ายกเลิก ไม่เกี่ยวกับโทรศัพท์",
+        "ลงท้ายเหมือนกัน แต่ความหมายคนละอย่าง คำที่แยกคือมีวันใหม่หรือไม่",
+        "put off คือเลื่อน ยังมีวันใหม่ ส่วน call off คือยกเลิก"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "compare"
+    },
+    {
+      "id": "vocab-phrasal-p08",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "NOTICE: The cooking class on 5 June will not take place. Everyone will get their money back. There will be no other class this year.\n\nWhat happened to the class?",
+      "choices": [
+        "It was put off.",
+        "It was called off.",
+        "It was taken over.",
+        "It was set up."
+      ],
+      "answer": 1,
+      "steps": [
+        "หาว่ามีวันใหม่ไหม ประกาศบอก no other class this year คือไม่มี",
+        "ไม่มีวันใหม่แปลว่ายกเลิก คือ call off"
+      ],
+      "trap": "เห็น will not take place แล้วเลือก put off โดยไม่อ่านประโยคสุดท้าย",
+      "why": [
+        "put off คือเลื่อนไปวันอื่น แต่ประกาศบอกว่าปีนี้ไม่มีอีกแล้ว",
+        "ไม่มีสอน คืนเงิน และไม่มีวันอื่น คือยกเลิก ตรงกับ called off",
+        "taken over คือมีคนใหม่มารับช่วงต่อ ประกาศไม่ได้พูดถึงครูคนใหม่",
+        "set up คือตั้งขึ้นมาใหม่ ตรงข้ามกับเรื่องนี้ที่ไม่มีสอน"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "case"
+    },
+    {
+      "id": "vocab-phrasal-p09",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "NOTICE: The teacher is ill, so there will be no cooking class on 5 June. Please keep your ticket and come on 12 June at the same time.\n\nWhat happened to the class?",
+      "choices": [
+        "It was called off.",
+        "It was turned down.",
+        "It was put off.",
+        "It was given up."
+      ],
+      "answer": 2,
+      "steps": [
+        "หาว่ามีวันใหม่ไหม ประกาศบอก come on 12 June คือมี",
+        "มีวันใหม่แปลว่าเลื่อน คือ put off"
+      ],
+      "trap": "เห็น no cooking class on 5 June แล้วสรุปว่ายกเลิก",
+      "why": [
+        "called off คือยกเลิก แต่ประกาศให้เก็บตั๋วไว้และมาวันที่ 12 ยังมีสอนอยู่",
+        "turned down คือปฏิเสธหรือลดเสียง ไม่มีใครปฏิเสธอะไรในประกาศนี้",
+        "ไม่มีวันที่ 5 แต่ไปเรียนวันที่ 12 แทน คือเลื่อน ตรงกับ put off",
+        "given up คือเลิกทำไปเลย แต่ครูแค่ป่วยและจะสอนสัปดาห์หน้า"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "case"
+    },
+    {
+      "id": "vocab-phrasal-p10",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Nok wants a library card. Which order makes sense?\n\n(1) She hands in the form at the desk.\n(2) She finds out which form she needs.\n(3) She picks up her new card.\n(4) She fills in the form.",
+      "choices": [
+        "(2), (4), (1), (3)",
+        "(2), (1), (4), (3)",
+        "(4), (2), (1), (3)",
+        "(2), (4), (3), (1)"
+      ],
+      "answer": 0,
+      "steps": [
+        "find out คือรู้ว่าต้องใช้แบบฟอร์มไหน ต้องมาก่อน",
+        "fill in คือกรอก แล้วจึง hand in คือส่ง",
+        "pick up คือไปรับบัตรที่ทำเสร็จแล้ว จึงอยู่สุดท้าย"
+      ],
+      "trap": "สลับ fill in กับ hand in เพราะลงท้าย in เหมือนกัน",
+      "why": [
+        "รู้ก่อนว่าใช้แบบไหน กรอก ส่ง แล้วจึงไปรับบัตร",
+        "hand in คือส่ง ถ้าส่งก่อนกรอก (fill in) เจ้าหน้าที่จะได้แบบฟอร์มเปล่า",
+        "ยังไม่รู้ว่าต้องใช้แบบฟอร์มไหน (find out) จึงยังกรอกไม่ได้",
+        "pick up her new card คือไปรับบัตร จะได้บัตรก่อนส่งแบบฟอร์มไม่ได้"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "order"
+    },
+    {
+      "id": "vocab-phrasal-p11",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Do not ______ the form yet. You have not ______ your phone number on page two.",
+      "choices": [
+        "fill in / handed in",
+        "hand in / found out",
+        "hand in / filled in",
+        "call off / filled in"
+      ],
+      "answer": 2,
+      "steps": [
+        "ประโยคหลังบอกเหตุผล มีบางอย่างที่ยังไม่ได้ทำกับเบอร์โทรในหน้าสอง เดาว่า กรอก คือ filled in",
+        "ยังกรอกไม่ครบ จึงอย่าเพิ่งส่ง คือ hand in"
+      ],
+      "trap": "จำได้ว่ามีทั้งกรอกและส่ง แต่วางสลับช่อง",
+      "why": [
+        "สลับกัน เบอร์โทรเป็นสิ่งที่ต้องกรอก ไม่ใช่เอกสารที่ต้องส่ง",
+        "ช่องแรกถูก แต่ found out แปลว่าเพิ่งรู้ เบอร์โทรตัวเองไม่ต้องไปค้นหา",
+        "อย่าเพิ่งส่ง เพราะยังไม่ได้กรอกเบอร์โทรหน้าสอง เหตุผลเข้ากัน",
+        "ช่องหลังถูก แต่ call off คือยกเลิกงานหรือกิจกรรม ไม่ใช้กับแบบฟอร์ม"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-phrasal-p12",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Which sentence means the same as \"Please fill in both pages\"?",
+      "choices": [
+        "Please write the answers on both pages.",
+        "Please give both pages to the teacher.",
+        "Please put two more pages in the file.",
+        "Please read both pages one more time."
+      ],
+      "answer": 0,
+      "steps": [
+        "fill in ทั้งก้อนแปลว่ากรอก (complete)",
+        "กรอกทั้งสองหน้า ก็คือเขียนคำตอบลงทั้งสองหน้า"
+      ],
+      "trap": "แปล fill ว่าเติม จึงนึกถึงการเติมกระดาษ",
+      "why": [
+        "fill in แปลว่ากรอก คือเขียนข้อมูลลงไปทั้งสองหน้า",
+        "ยื่นให้ครูคือ hand in ไม่ใช่ fill in",
+        "fill แปลว่าเติมก็จริง แต่ fill in คือเติมข้อความในช่อง ไม่ใช่เติมกระดาษ",
+        "fill in ต้องเขียน ไม่ใช่แค่อ่าน"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-phrasal-p13",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "The workers CARRIED OUT the plan in three days. The phrase \"CARRIED OUT\" is closest in meaning to ______.",
+      "choices": [
+        "did everything in",
+        "took outside",
+        "talked about",
+        "made changes to"
+      ],
+      "answer": 0,
+      "steps": [
+        "carry out ทั้งก้อนแปลว่าลงมือทำตามที่วางไว้ (do, conduct)",
+        "แผนเป็นเรื่องที่ทำตาม ไม่ใช่ของที่หยิบถือ",
+        "วางแทน The workers did everything in the plan in three days. คนงานทำตามแผนครบในสามวัน ความหมายเท่าเดิม"
+      ],
+      "trap": "แปลทีละคำว่า ถือ กับ ออก",
+      "why": [
+        "carry out แปลว่าลงมือทำตามที่วางไว้ did everything in the plan คือทำทุกอย่างที่อยู่ในแผน ความหมายเท่าเดิม",
+        "carry แปลว่าถือ out แปลว่าออก แต่รวมกันแล้วไม่ได้แปลว่าถือออกไปข้างนอก",
+        "คุยเรื่องแผนยังไม่ได้ลงมือ carry out คือทำจริง",
+        "carry out คือทำตามแผน ไม่ใช่เปลี่ยนแผน"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-phrasal-p14",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "In which sentence can you understand the verb and the small word one by one, with no new meaning?",
+      "choices": [
+        "My aunt gave up meat last year.",
+        "Our bus ran out of petrol.",
+        "The boys are sitting on the floor.",
+        "She set up a small flower shop."
+      ],
+      "answer": 2,
+      "steps": [
+        "ลองแปลทีละคำในแต่ละประโยค",
+        "gave up (เลิก) ran out of (หมด) set up (เปิดกิจการ) แปลทีละคำแล้วเดาไม่ถูก",
+        "sitting on the floor นั่งอยู่บนพื้น แปลตรงตัวได้เลย"
+      ],
+      "trap": "คิดว่าคำกริยาที่มีคำสั้นตามหลังเป็น phrasal verb ทุกตัว",
+      "why": [
+        "gave up แปลว่าเลิก ไม่ได้แปลว่าให้ขึ้นไป จึงมีความหมายใหม่",
+        "ran out of แปลว่าใช้จนหมด ไม่ได้แปลว่าวิ่งออก จึงมีความหมายใหม่",
+        "sit ยังแปลว่านั่ง on ยังแปลว่าบน แปลทีละคำแล้วรู้เรื่อง",
+        "set up แปลว่าตั้งขึ้นมาใหม่ ไม่ได้แปลว่าวางขึ้น จึงมีความหมายใหม่"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "match"
+    },
+    {
+      "id": "vocab-phrasal-p15",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "(1) We ran out of rice.\n(2) The boys ran out of the house.\n\nBoth sentences have \"ran out of\", but only (1) has a phrasal verb. Why not (2)?",
+      "choices": [
+        "Because in (2) there is nobody left in the house.",
+        "Because in (2) there is more than one person.",
+        "Because in (2) the action happened in the past.",
+        "Because in (2) the boys really ran and went out."
+      ],
+      "answer": 3,
+      "steps": [
+        "phrasal verb คือคำกริยากับคำสั้นที่รวมกันแล้วได้ความหมายใหม่",
+        "(1) ran out of rice ไม่มีใครวิ่ง ทั้งก้อนแปลว่าข้าวสารหมด เป็นความหมายใหม่",
+        "(2) เด็กผู้ชายวิ่งออกจากบ้านจริง ๆ ran และ out of แปลตรงตัว จึงไม่ใช่ phrasal verb"
+      ],
+      "trap": "เห็น ran out of หน้าตาเหมือนกัน จึงคิดว่าแปลว่าหมดทุกครั้ง",
+      "why": [
+        "ในบ้านจะเหลือคนหรือไม่ ประโยคไม่ได้บอก และ (2) ไม่ได้แปลว่าใช้จนหมดเหมือน (1)",
+        "คนทำจะมีกี่คนก็ไม่เกี่ยว We ใน (1) ก็มากกว่าหนึ่งคนเหมือนกัน",
+        "ran เป็นรูปอดีตทั้งสองประโยค เวลาจึงไม่ใช่สิ่งที่ทำให้ต่างกัน",
+        "ran ยังแปลว่าวิ่ง out of ยังแปลว่าออกจาก แปลทีละคำแล้วรู้เรื่อง จึงไม่มีความหมายใหม่"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "reason"
+    },
+    {
+      "id": "vocab-phrasal-p16",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Three friends ______ a small bakery in 2020. Before that, there was no bakery in this town.",
+      "choices": [
+        "took over",
+        "called off",
+        "ran out of",
+        "set up"
+      ],
+      "answer": 3,
+      "steps": [
+        "ประโยคหลังบอกว่าก่อนหน้านั้นเมืองนี้ไม่มีร้านขนมปัง (no bakery)",
+        "ในปี 2020 จึงมีร้านเกิดขึ้นใหม่ เดาว่า เปิด ตั้งขึ้น",
+        "ตรงกับ set up (รูปอดีตเขียนเหมือนเดิม)"
+      ],
+      "trap": "ไม่ได้ใช้ Before that ช่วย จึงเลือก took over",
+      "why": [
+        "took over คือรับช่วงต่อจากคนเดิม แต่ no bakery บอกว่าก่อนหน้านั้นไม่มีร้านเลย จึงไม่มีอะไรให้รับต่อ",
+        "called off แปลว่ายกเลิก ใช้กับงานหรือกิจกรรม ถ้ายกเลิกไปก็จะยังไม่มีร้านขนมปัง",
+        "ran out of แปลว่าใช้ของจนหมด ร้านไม่ใช่ของที่ใช้หมด",
+        "set up แปลว่าตั้งขึ้นมาใหม่ ก่อนหน้านั้นเมืองนี้ไม่มีร้านขนมปัง"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-phrasal-p17",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Fon's aunt started a café and ran it for ten years. In May the aunt stopped working, and Fon became the new boss. Which sentence is true?",
+      "choices": [
+        "Fon took over the café in May.",
+        "Fon set up the café in May.",
+        "Fon gave up the café in May.",
+        "Fon turned down the café in May."
+      ],
+      "answer": 0,
+      "steps": [
+        "ร้านมีอยู่ก่อนแล้ว ป้าเป็นคนเปิด",
+        "ฝนมาเป็นเจ้าของต่อจากป้า เดาว่า รับช่วงต่อ",
+        "รับช่วงต่อคือ take over รูปอดีตคือ took over"
+      ],
+      "trap": "เห็น started a café แล้วเลือก set up ทั้งที่คนเปิดคือป้า",
+      "why": [
+        "รับช่วงต่อจากป้า ตรงกับ took over",
+        "set up คือเปิดใหม่ แต่ร้านนี้ป้าเปิดไว้สิบปีแล้ว",
+        "give up คือเลิกทำ คนที่หยุดคือป้า ส่วนฝนเพิ่งเริ่ม",
+        "turn down คือปฏิเสธ แต่ฝนรับมาเป็นเจ้าของคนใหม่"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "case"
+    },
+    {
+      "id": "vocab-phrasal-p18",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "When did you FIND OUT that the shop had closed? The phrase \"FIND OUT\" is closest in meaning to ______.",
+      "choices": [
+        "decide",
+        "learn",
+        "forget",
+        "search"
+      ],
+      "answer": 1,
+      "steps": [
+        "find out ทั้งก้อนแปลว่ารู้เรื่องที่ไม่เคยรู้ (discover)",
+        "วางแทน When did you learn that the shop had closed? คุณรู้เมื่อไรว่าร้านปิดแล้ว ความหมายเท่าเดิม"
+      ],
+      "trap": "เห็น find แล้วนึกถึงการค้นหาของ",
+      "why": [
+        "decide แปลว่าตัดสินใจ คนถามไม่ได้ถามเจ้าของร้านว่าตัดสินใจปิดเมื่อไร",
+        "find out แปลว่ารู้เรื่องที่ไม่เคยรู้ learn ในประโยคนี้ก็แปลว่าได้รู้",
+        "forget แปลว่าลืม ตรงข้ามกับการได้รู้",
+        "search แปลว่าค้นหา ใกล้กับ look for การค้นหายังไม่ได้แปลว่ารู้แล้ว"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-phrasal-p19",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Kai wrote, \"I found out my keys for an hour, but I still do not have them.\" He used the wrong phrase. Which sentence is right?",
+      "choices": [
+        "I looked after my keys for an hour.",
+        "I looked for my keys for an hour.",
+        "I looked into my keys for an hour.",
+        "I looked forward to my keys for an hour."
+      ],
+      "answer": 1,
+      "steps": [
+        "found out คือได้รู้เรื่องหนึ่ง ใช้กับข่าวหรือคำตอบ ไม่ใช้กับของที่หาย",
+        "for an hour และ still do not have them บอกว่ากำลังหาและยังไม่เจอ",
+        "มองหาคือ look for รูปอดีตคือ looked for"
+      ],
+      "trap": "เห็น find แล้วคิดว่าใช้กับการหาของได้ทุกแบบ",
+      "why": [
+        "looked after คือดูแล แต่กุญแจไม่อยู่กับเขา จึงดูแลไม่ได้",
+        "หาอยู่หนึ่งชั่วโมงและยังไม่ได้กุญแจ คือมองหา ตรงกับ looked for",
+        "looked into ใช้กับการหาสาเหตุของปัญหา ไม่ใช่การหาของ",
+        "look forward to คือตั้งตารอเรื่องดี ๆ ไม่ใช่การหาของหาย"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "error"
+    },
+    {
+      "id": "vocab-phrasal-p20",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "\"Do not worry about the broken window. I will deal with it.\" What is the speaker going to do?",
+      "choices": [
+        "Do something to solve the problem",
+        "Sell the window to someone else",
+        "Break another window in the house",
+        "Live with the broken window"
+      ],
+      "answer": 0,
+      "steps": [
+        "deal with ทั้งก้อนแปลว่าจัดการเรื่องหรือปัญหา (handle)",
+        "Do not worry บอกว่าผู้พูดจะทำให้เรียบร้อยเอง"
+      ],
+      "trap": "แปล deal ว่าซื้อขาย",
+      "why": [
+        "deal with แปลว่าจัดการ คือทำให้ปัญหาจบ",
+        "deal เกี่ยวกับการค้าขายได้ แต่ deal with it ในที่นี้คือจัดการปัญหา",
+        "ไม่มีใครบอกว่าไม่ต้องห่วงแล้วไปทำแตกอีกบาน",
+        "ทนอยู่กับมันคือ put up with ไม่ใช่ deal with"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-phrasal-p21",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "The radio was very loud. Then Bow did something. Now the radio is still playing, but very quietly. What did Bow do?",
+      "choices": [
+        "She turned down the radio.",
+        "She turned off the radio.",
+        "She took off the radio.",
+        "She picked up the radio."
+      ],
+      "answer": 0,
+      "steps": [
+        "still playing แปลว่ายังเล่นอยู่ เครื่องจึงยังไม่ปิด",
+        "very quietly แปลว่าเบามาก เสียงลดลง",
+        "ลดเสียงคือ turn down ส่วนปิดคือ turn off"
+      ],
+      "trap": "ไม่ได้อ่าน still playing จึงเลือก turned off",
+      "why": [
+        "ยังเล่นอยู่แต่เบาลง คือลดเสียง ตรงกับ turned down",
+        "turned off คือปิดเครื่อง ถ้าปิดแล้วจะไม่มีเสียงเลย",
+        "took off แปลว่าถอดเสื้อผ้าหรือบินขึ้น ไม่ใช้กับเสียงวิทยุ",
+        "picked up คือไปรับหรือหยิบขึ้นมา ไม่ทำให้เสียงเบาลง"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "case"
+    },
+    {
+      "id": "vocab-phrasal-p22",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "In how many of these sentences does \"turned down\" mean \"said no to\"?\n\n(1) He turned down the music.\n(2) She turned down the job.\n(3) They turned down our offer.\n(4) Mum turned down the TV.",
+      "choices": [
+        "One",
+        "Three",
+        "Four",
+        "Two"
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูคำที่ตามหลัง music กับ TV มีเสียง จึงแปลว่าลดเสียง (lower)",
+        "job (งาน) กับ offer (ข้อเสนอ) ตอบรับหรือไม่รับก็ได้ จึงแปลว่าปฏิเสธ (refuse)",
+        "แปลว่าปฏิเสธจึงมีสองประโยค"
+      ],
+      "trap": "จำความหมายเดียวแล้วใช้กับทุกประโยค",
+      "why": [
+        "เจอแล้วหนึ่ง แต่ทั้ง job และ offer ปฏิเสธได้ จึงมีสองประโยค",
+        "ดู music กับ TV ใหม่ ทั้งสองอย่างมีเสียง turned down จึงแปลว่าลดเสียง",
+        "turn down มีสองความหมาย ถ้าตามด้วยของที่มีเสียง จะแปลว่าลดเสียง",
+        "job กับ offer ตอบรับหรือไม่รับก็ได้ จึงแปลว่าปฏิเสธ คือ (2) และ (3)"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "count"
+    },
+    {
+      "id": "vocab-phrasal-p23",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "\"The plane took off at noon.\" In which sentence does \"took off\" have this same meaning?",
+      "choices": [
+        "Dad took off his wet shoes.",
+        "She took off her ring before cooking.",
+        "The pilot took off his hat and sat down.",
+        "Our flight took off in the rain."
+      ],
+      "answer": 3,
+      "steps": [
+        "The plane took off แปลว่าเครื่องบินบินขึ้น ไม่มีของตามหลัง",
+        "ถ้ามีของที่สวมอยู่ตามหลัง เช่น shoes, ring, hat จะแปลว่าถอด",
+        "Our flight took off ไม่มีของตามหลัง จึงแปลว่าบินขึ้น"
+      ],
+      "trap": "เห็นคำว่า pilot (นักบิน) แล้วเลือกทันที",
+      "why": [
+        "ตามด้วยรองเท้า จึงแปลว่าถอด",
+        "ตามด้วยแหวนที่สวมอยู่ จึงแปลว่าถอด",
+        "คนทำเป็นนักบินก็จริง แต่ตามด้วยหมวก จึงแปลว่าถอด",
+        "คนทำคือเที่ยวบิน และไม่มีของให้ถอด จึงแปลว่าบินขึ้น เหมือนกัน"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "match"
+    },
+    {
+      "id": "vocab-phrasal-p24",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "My aunt's train arrives at six. I will drive to the station to ______ my aunt.",
+      "choices": [
+        "put off",
+        "take over",
+        "pick up",
+        "carry out"
+      ],
+      "answer": 2,
+      "steps": [
+        "รถไฟมาถึงหกโมง และฉันขับรถไปสถานี เดาว่าไปรับ",
+        "ไปรับคนหรือของคือ pick up"
+      ],
+      "trap": "เห็นคำแปลไทยว่ารับช่วงต่อ จึงสับสนกับไปรับ",
+      "why": [
+        "put off แปลว่าเลื่อนวัน ใช้กับงานหรือนัด ไม่ใช่กับคนที่มาถึงแล้ว",
+        "take over แปลว่ารับช่วงงานต่อ คำว่ารับเหมือนกันแต่คนละเรื่อง",
+        "pick up แปลว่าไปรับ ขับรถไปสถานีเพื่อรับป้า",
+        "carry out แปลว่าลงมือทำตามแผน ไม่ได้แปลว่าอุ้มหรือพาคนออกมา"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-phrasal-p25",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "\"My father gave up sugar last year.\" Which sentence about him is true?",
+      "choices": [
+        "He gave his sugar to a friend last year.",
+        "He had no sugar left, so he bought more.",
+        "He used to have sugar, but now he does not.",
+        "He began to put more sugar in his coffee."
+      ],
+      "answer": 2,
+      "steps": [
+        "give up ทั้งก้อนแปลว่าเลิกทำ (stop)",
+        "จะเลิกได้ต้องเคยทำมาก่อน พ่อจึงเคยกินน้ำตาล แต่ตอนนี้ไม่กินแล้ว"
+      ],
+      "trap": "แปล gave ว่าให้",
+      "why": [
+        "ให้ของคนอื่นคือ give away ส่วน give up คือเลิก",
+        "ของหมดคือ run out of ไม่ใช่ give up",
+        "give up แปลว่าเลิก เคยกิน แล้วหยุดกิน",
+        "ตรงข้าม give up คือหยุด ไม่ใช่เพิ่ม"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-phrasal-p26",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "What is the difference between these two sentences?\n\n(1) Dad gave up coffee.\n(2) Dad ran out of coffee.",
+      "choices": [
+        "In (1) there was none left, and in (2) he chose to stop.",
+        "In (1) he chose to stop, and in (2) there was none left.",
+        "In (1) he gave it away, and in (2) he went out to buy it.",
+        "In (1) he drank too much, and in (2) he drank too little."
+      ],
+      "answer": 1,
+      "steps": [
+        "gave up coffee คือเลิกดื่มกาแฟ เป็นการตัดสินใจ",
+        "ran out of coffee คือกาแฟที่บ้านหมด พรุ่งนี้ซื้อใหม่ก็ดื่มต่อได้"
+      ],
+      "trap": "ผลคือไม่ได้ดื่มกาแฟเหมือนกัน จึงคิดว่าสองก้อนนี้สลับกันได้",
+      "why": [
+        "สลับกัน เลิกเองคือ give up ของหมดคือ run out of",
+        "give up คือเลิกเอง ส่วน run out of คือใช้จนหมด",
+        "แปลทีละคำ ให้กับวิ่งออก ทั้งก้อนแปลว่าเลิก กับ ใช้จนหมด",
+        "ทั้งสองก้อนไม่ได้พูดถึงกินมากหรือน้อย พูดถึงเลิกกับของหมด"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "compare"
+    },
+    {
+      "id": "vocab-phrasal-p27",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "We have ______ clean plates, and ten more guests are coming. Could you wash some now, please?",
+      "choices": [
+        "run out of",
+        "put up with",
+        "given up",
+        "looked into"
+      ],
+      "answer": 0,
+      "steps": [
+        "ประโยคหลังขอให้ล้างจานเดี๋ยวนี้ แปลว่าไม่มีจานสะอาดเหลือ",
+        "เดาว่า หมด คือ run out of (หลัง have ใช้ run)"
+      ],
+      "trap": "เห็นว่าไม่มีเหลือ แล้วเลือก given up เพราะแปลว่าไม่มีอีกต่อไป",
+      "why": [
+        "run out of แปลว่าใช้จนหมด จานสะอาดหมดแล้วจึงต้องล้าง",
+        "put up with แปลว่าทน จานสะอาดไม่ใช่เรื่องที่ต้องทน",
+        "given up แปลว่าเลิก เช่น เลิกน้ำตาล ไม่ได้แปลว่าของหมด",
+        "looked into แปลว่าตรวจหาสาเหตุ ไม่มีปัญหาอะไรในจานให้ตรวจ"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-phrasal-p28",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "The room was very cheap, so I ______ the hard bed and the old fan for a month.",
+      "choices": [
+        "ran out of",
+        "put up with",
+        "called off",
+        "looked forward to"
+      ],
+      "answer": 1,
+      "steps": [
+        "hard bed กับ old fan เป็นเรื่องไม่สบาย แต่ so บอกว่าอยู่ได้เพราะห้องถูก",
+        "อยู่กับเรื่องไม่สบายเดือนหนึ่ง เดาว่า ทน คือ put up with"
+      ],
+      "trap": "เห็นว่าห้องถูกเป็นเรื่องดี จึงเลือกคำที่มีความหมายดีใจ",
+      "why": [
+        "ran out of แปลว่าหมด เตียงกับพัดลมยังอยู่ ไม่ได้ใช้หมดไป",
+        "put up with แปลว่าทน เตียงแข็งพัดลมเก่า แต่ห้องถูกจึงทนอยู่",
+        "called off แปลว่ายกเลิกงานหรือกิจกรรม ใช้กับเตียงไม่ได้",
+        "looked forward to แปลว่าตั้งตารอ ไม่มีใครตั้งตารอเตียงแข็ง"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-phrasal-p29",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Nobody should have to PUT UP WITH rude words at work. The phrase \"PUT UP WITH\" is closest in meaning to ______.",
+      "choices": [
+        "write down",
+        "join in with",
+        "tolerate",
+        "answer"
+      ],
+      "answer": 2,
+      "steps": [
+        "put up with ทั้งก้อนแปลว่าทน",
+        "วาง tolerate แทน ไม่ควรมีใครต้องทนคำหยาบในที่ทำงาน ความหมายเท่าเดิม"
+      ],
+      "trap": "เลือกตัวที่มี with เหมือนกัน",
+      "why": [
+        "write down แปลว่าจดไว้ ไม่ตรงกับ ทน",
+        "join in with แปลว่าเข้าไปร่วมด้วย มี with เหมือนกันแต่คนละความหมาย",
+        "put up with แปลว่าทน ตรงกับ tolerate",
+        "answer แปลว่าตอบ คนที่ทนอาจไม่ได้ตอบอะไรเลย"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-phrasal-p30",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Which sentence does NOT make sense?",
+      "choices": [
+        "I am looking forward to my sister's wedding.",
+        "I am looking forward to the long holiday.",
+        "I am looking forward to seeing my old friends.",
+        "I am looking forward to my next toothache."
+      ],
+      "answer": 3,
+      "steps": [
+        "look forward to แปลว่าตั้งตารอ (be excited about) ใช้กับเรื่องที่อยากให้ถึง",
+        "งานแต่ง วันหยุด และการเจอเพื่อนเป็นเรื่องที่อยากให้ถึง",
+        "toothache คือปวดฟัน ไม่มีใครอยากให้มาถึง"
+      ],
+      "trap": "ดูแค่ว่าประโยคเขียนถูกไหม ไม่ได้ดูว่าเรื่องนั้นน่ารอหรือไม่",
+      "why": [
+        "งานแต่งของพี่สาวเป็นเรื่องน่ารอ ประโยคนี้ใช้ได้",
+        "วันหยุดยาวเป็นเรื่องน่ารอ ประโยคนี้ใช้ได้",
+        "เจอเพื่อนเก่าเป็นเรื่องน่ารอ ประโยคนี้ใช้ได้",
+        "look forward to คือตั้งตารอเรื่องดี ๆ ไม่มีใครตั้งตารอปวดฟัน โจทย์ถามหาประโยคนี้"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "not"
+    },
+    {
+      "id": "vocab-phrasal-p31",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Which sentence is NOT correct?",
+      "choices": [
+        "We handed in our homework on Friday.",
+        "We took off the meeting until Friday.",
+        "We found out the winner's name on Friday.",
+        "We picked up our new table on Friday."
+      ],
+      "answer": 1,
+      "steps": [
+        "แปลทีละประโยค ส่งการบ้าน รู้ชื่อผู้ชนะ ไปรับโต๊ะ เข้าเรื่องทั้งหมด",
+        "ประโยคที่มี until Friday ต้องการคำว่าเลื่อน คือ put off",
+        "took off แปลว่าถอดหรือบินขึ้น จึงผิด"
+      ],
+      "trap": "เห็น off แล้วคิดว่าใช้แทน put off ได้",
+      "why": [
+        "handed in แปลว่าส่งงาน ใช้ถูก โจทย์ถามหาประโยคที่ผิด",
+        "until Friday คือเลื่อนไปวันศุกร์ ต้องใช้ put off ส่วน took off คือถอดหรือบินขึ้น",
+        "found out แปลว่าได้รู้ ใช้ถูก โจทย์ถามหาประโยคที่ผิด",
+        "picked up แปลว่าไปรับของ ใช้ถูก โจทย์ถามหาประโยคที่ผิด"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "not"
+    },
+    {
+      "id": "vocab-phrasal-p32",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Read this, then look at the three statements.\n\n\"The May market was called off because of the rain. In June a young couple took over the market from Mr Somchai. They looked into why few people came, and they found out that there was nowhere to park.\"\n\n(1) There was no market in May.\n(2) The couple started the market from nothing.\n(3) The couple now know why few people came.\n\nWhich statements are true?",
+      "choices": [
+        "(1) and (2) only",
+        "(2) and (3) only",
+        "(1), (2) and (3)",
+        "(1) and (3) only"
+      ],
+      "answer": 3,
+      "steps": [
+        "called off แปลว่ายกเลิก ไม่มีคำว่าเลื่อนไปวันอื่น (1) จึงจริง",
+        "took over from Mr Somchai คือรับช่วงต่อจากคนเดิม ตลาดมีอยู่แล้ว (2) จึงไม่จริง",
+        "found out แปลว่าได้รู้ คือรู้ว่าไม่มีที่จอดรถ (3) จึงจริง"
+      ],
+      "trap": "คิดว่า took over กับ set up เหมือนกัน เพราะเป็นเรื่องเจ้าของใหม่",
+      "why": [
+        "(2) ไม่จริง took over คือรับต่อจากคุณสมชาย และ (3) ที่ตัดออกไปนั้นจริง",
+        "(2) ไม่จริง took over คือรับต่อจากคุณสมชาย และ (1) ที่ตัดออกไปนั้นจริง",
+        "(2) ไม่จริง ถ้าเริ่มจากศูนย์ต้องเป็น set up แต่ในเรื่องเป็น took over",
+        "called off คือยกเลิก จึงไม่มีตลาดในเดือนพฤษภาคม และ found out คือรู้สาเหตุแล้ว"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "statements"
+    },
+    {
+      "id": "vocab-phrasal-p33",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "Which of these lines are right?\n\n(1) fill in = complete\n(2) call off = delay\n(3) hand in = submit",
+      "choices": [
+        "(1) and (3) only",
+        "(1) and (2) only",
+        "(2) and (3) only",
+        "(1), (2) and (3)"
+      ],
+      "answer": 0,
+      "steps": [
+        "fill in คือกรอก complete the form ก็คือกรอกแบบฟอร์ม ถูก",
+        "call off คือยกเลิก (cancel) ส่วน delay คือเลื่อน ตรงกับ put off จึงผิด",
+        "hand in คือส่ง submit ก็คือส่ง ถูก"
+      ],
+      "trap": "สลับ call off กับ put off",
+      "why": [
+        "fill in คือกรอก (complete) hand in คือส่ง (submit) ส่วน call off คือ cancel",
+        "(2) ผิด delay ตรงกับ put off และ (3) ที่ตัดออกไปนั้นถูก",
+        "(2) ผิด delay ตรงกับ put off และ (1) ที่ตัดออกไปนั้นถูก",
+        "(2) ผิด call off แปลว่ายกเลิก (cancel) ไม่ใช่เลื่อน (delay)"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "statements"
+    },
+    {
+      "id": "vocab-phrasal-p34",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "I could not sleep because of the loud music next door. I went over and asked them to ______.",
+      "choices": [
+        "fill it in",
+        "take it over",
+        "hand it in",
+        "turn it down"
+      ],
+      "answer": 3,
+      "steps": [
+        "it แทน the loud music (เพลงดัง)",
+        "นอนไม่หลับเพราะเพลงดัง จึงไปขอให้ลดเสียง",
+        "ลดเสียงคือ turn down มี it คั่นกลางเป็น turn it down"
+      ],
+      "trap": "เห็น it คั่นกลางแล้วจำก้อนไม่ได้",
+      "why": [
+        "fill in แปลว่ากรอก ใช้กับแบบฟอร์ม ไม่ใช้กับเพลง",
+        "take over แปลว่ารับช่วงต่อ ฉันไม่ได้ขอให้เขามาเปิดเพลงแทน",
+        "hand in แปลว่าส่งงานหรือเอกสาร ไม่ทำให้เพลงเบาลง",
+        "it คือเพลง turn it down แปลว่าลดเสียงเพลงลง"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-phrasal-p35",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "The boss says, \"Our trip to Trat has been put off until May.\" Who understood the boss correctly?",
+      "choices": [
+        "Fah tells her family that there will be no trip.",
+        "Mew brings her bag because they leave today.",
+        "Ton puts his bag away and waits for May.",
+        "Jib asks for all her money back today."
+      ],
+      "answer": 2,
+      "steps": [
+        "put off แปลว่าเลื่อน until May บอกว่ามีเวลาใหม่แล้ว",
+        "คนที่เข้าใจถูกจึงต้องยังเตรียมไป แต่ไม่ใช่วันนี้"
+      ],
+      "trap": "จำ put off เป็นยกเลิก",
+      "why": [
+        "ไม่มีทริปเลยคือ called off แต่หัวหน้าพูดว่า put off until May",
+        "ทริปถูกเลื่อนไปเดือนพฤษภาคม วันนี้จึงยังไม่ได้ไป",
+        "put off คือเลื่อน ยังได้ไปในเดือนพฤษภาคม ต้นจึงเก็บกระเป๋าแล้วรอ",
+        "ขอเงินคืนเพราะคิดว่ายกเลิก แต่ทริปแค่เลื่อน"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "case"
+    },
+    {
+      "id": "vocab-phrasal-p36",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "A asks a question, and B answers, \"My mother will. She loves babies.\" What was A's question?",
+      "choices": [
+        "Who will look into your son's accident?",
+        "Who will look after your son tonight?",
+        "Who will turn down your son's music?",
+        "Who will take over your son's company?"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำตอบบอกว่าแม่จะทำ และแม่รักเด็กอ่อน (babies)",
+        "เรื่องที่คนรักเด็กอาสาทำคือดูแลเด็ก",
+        "ดูแลคือ look after"
+      ],
+      "trap": "เห็น look และ son แล้วเลือกตัวแรกที่เจอ ไม่ได้ดูคำสั้นที่ตามมา",
+      "why": [
+        "look into คือตรวจหาสาเหตุ การรักเด็กไม่ใช่เหตุผลของการตรวจสอบ",
+        "look after คือดูแล แม่รักเด็กจึงเป็นคนดูแลให้",
+        "turn down the music คือลดเสียงเพลง ไม่เกี่ยวกับการรักเด็กอ่อน",
+        "take over คือรับช่วงกิจการ เด็กอ่อนไม่มีบริษัท"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-phrasal-p37",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.phrasal-verb",
+      "stem": "At first we ______ the match for a week because of the rain. The rain did not stop, so in the end we ______ the match, and everyone got their money back.",
+      "choices": [
+        "put off / called off",
+        "called off / put off",
+        "put off / took over",
+        "turned off / called off"
+      ],
+      "answer": 0,
+      "steps": [
+        "for a week บอกว่าเลื่อนไปหนึ่งสัปดาห์ ยังจะแข่ง คือ put off",
+        "in the end และ got their money back บอกว่าไม่มีแข่งแล้ว คือ called off"
+      ],
+      "trap": "ได้คำถูกทั้งคู่แต่วางสลับลำดับ",
+      "why": [
+        "เลื่อนไปหนึ่งสัปดาห์ก่อน สุดท้ายยกเลิกและคืนเงิน",
+        "สลับกัน for a week คือเลื่อน ส่วนการคืนเงินให้ทุกคนคือยกเลิก",
+        "ช่องแรกถูก แต่ took over คือรับช่วงต่อ ไม่อธิบายว่าทำไมต้องคืนเงิน",
+        "ช่องหลังถูก แต่ turned off คือปิดไฟหรือปิดเครื่อง ไม่ใช้กับการแข่งขัน"
+      ],
+      "unit": "vocab-phrasal",
+      "form": "gap"
+    }
+  ]
+}

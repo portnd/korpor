@@ -1,0 +1,1434 @@
+{
+  "id": "grammar-connector",
+  "skill": "en-grammar",
+  "order": 1116,
+  "title": "because, although, so that: เลือกคำเชื่อมจากคำที่ตามหลังและความหมาย",
+  "minutes": 15,
+  "goal": "ดูว่าหลังช่องว่างเป็นประโยคหรือคำนาม แปลสองครึ่ง แล้วเลือกคำเชื่อมได้ถูก รวมทั้งคู่อย่าง neither ... nor",
+  "patterns": [
+    "en-grammar.conjunction"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "_____ the road was wet, the driver didn't slow down.",
+        "options": [
+          {
+            "text": "Because",
+            "why": "แปลว่า เพราะถนนเปียก คนขับจึงไม่ช้าลง ฟังไม่สมเหตุผล"
+          },
+          {
+            "text": "Despite",
+            "why": "Despite แปลว่า ถึงแม้ ก็จริง แต่ต้องตามด้วยคำนาม ตรงนี้มีกริยา was"
+          },
+          {
+            "text": "So",
+            "why": "So แปลว่า ดังนั้น ต้องอยู่หน้าผลที่ตามมา ไม่ใช่หน้าเรื่องแรก"
+          },
+          {
+            "text": "Although",
+            "why": "ถนนเปียกควรขับช้า แต่คนขับไม่ช้าลง สองเรื่องขัดกัน และหลังช่องว่างมีกริยา was ใช้ Although แปลว่า ถึงแม้"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "เพราะ: because ตามด้วยประโยค because of ตามด้วยคำนาม",
+      "paragraphs": [
+        "คำเชื่อม (connector) คือคำที่เชื่อมสองเรื่องเข้าด้วยกัน เช่น เพราะ แต่ ดังนั้น ไทยใช้ เพราะ คำเดียว แต่อังกฤษต้องดูว่าข้างหลังเป็นอะไร",
+        "มองหลังช่องว่าง แล้วหากริยาหลัก ถ้ามีทั้งประธานและกริยา ใช้ because ถ้ามีแต่คำนาม ใช้ because of"
+      ],
+      "examples": [
+        {
+          "show": "The baby woke up _____ the dog barked. (because / because of)\nทารกตื่นเพราะหมาเห่า",
+          "notes": [
+            "หลังช่องว่างมีประธาน the dog และกริยา barked (เห่า)",
+            "เป็นประโยค ใช้ because"
+          ],
+          "answer": "The baby woke up because the dog barked."
+        },
+        {
+          "show": "The baby woke up _____ the dog. (because / because of)\nทารกตื่นเพราะหมา",
+          "notes": [
+            "หลังช่องว่างมีแค่ the dog ไม่มีกริยา",
+            "เป็นคำนาม ใช้ because of"
+          ],
+          "answer": "The baby woke up because of the dog."
+        },
+        {
+          "show": "The baby woke up _____ the loud music from the house next door. (because / because of)\nทารกตื่นเพราะเสียงเพลงดังจากบ้านข้าง ๆ",
+          "notes": [
+            "ข้างหลังยาวมาก แต่ลองหากริยา ไม่มีเลยสักตัว",
+            "ยาวแค่ไหนก็ยังเป็นคำนาม ใช้ because of"
+          ],
+          "answer": "The baby woke up because of the loud music from the house next door."
+        }
+      ],
+      "list": [
+        "due to แปลว่า เนื่องจาก ใช้แบบเดียวกับ because of คือตามด้วยคำนาม"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ถึงแม้: although ตามด้วยประโยค despite ตามด้วยคำนาม",
+      "paragraphs": [
+        "ใช้เมื่อสองเรื่องขัดกัน เช่น อาหารเย็นแล้ว แต่กินอร่อย วิธีเลือกเหมือน because กับ because of คือดูว่าข้างหลังมีประธานกับกริยาไหม",
+        "V-ing หลัง despite นับเป็นคำนาม เช่น Despite being tired, she went out. (ถึงจะเหนื่อย เธอก็ออกไปข้างนอก)"
+      ],
+      "table": {
+        "head": [
+          "แปลว่า",
+          "ตามด้วยประธาน + กริยา",
+          "ตามด้วยคำนาม หรือ V-ing"
+        ],
+        "rows": [
+          [
+            "เพราะ",
+            "because",
+            "because of, due to"
+          ],
+          [
+            "ถึงแม้",
+            "although, though, even though",
+            "despite, in spite of"
+          ],
+          [
+            "ระหว่าง",
+            "while",
+            "during (ตามด้วยคำนาม)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "_____ the food was cold, we enjoyed it. (Although / Despite)\nถึงอาหารจะเย็นแล้ว เราก็กินกันอร่อย",
+          "notes": [
+            "หลังช่องว่างมี the food และกริยา was",
+            "เป็นประโยค ใช้ Although"
+          ],
+          "answer": "Although the food was cold, we enjoyed it."
+        },
+        {
+          "show": "_____ the cold food, we enjoyed the party. (Although / Despite)\nถึงอาหารจะเย็น เราก็สนุกกับงาน",
+          "notes": [
+            "หลังช่องว่างมีแค่ the cold food (อาหารเย็น ๆ) ไม่มีกริยา",
+            "เป็นคำนาม ใช้ Despite"
+          ],
+          "answer": "Despite the cold food, we enjoyed the party."
+        },
+        {
+          "show": "_____ the cold food, we enjoyed the party. (Despite / Despite of)\nถึงอาหารจะเย็น เราก็สนุกกับงาน",
+          "notes": [
+            "because of มี of แต่ despite ไม่มี",
+            "ถ้าอยากใช้ of ต้องเป็น in spite of the cold food"
+          ],
+          "answer": "Despite the cold food, we enjoyed the party."
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "ช่องว่างต้องใช้ because หรือ because of",
+        "groups": [
+          "because",
+          "because of"
+        ],
+        "items": [
+          {
+            "text": "We were late _____ the heavy traffic.",
+            "group": 1,
+            "why": "the heavy traffic (รถติดหนัก) เป็นคำนาม ไม่มีกริยา แปลว่า เรามาสายเพราะรถติด"
+          },
+          {
+            "text": "We were late _____ the car broke down.",
+            "group": 0,
+            "why": "มีประธาน the car และกริยา broke แปลว่า เรามาสายเพราะรถเสีย"
+          },
+          {
+            "text": "He can't sleep _____ his back hurts.",
+            "group": 0,
+            "why": "มีประธาน his back และกริยา hurts แปลว่า เขานอนไม่หลับเพราะปวดหลัง"
+          },
+          {
+            "text": "He can't sleep _____ his bad back.",
+            "group": 1,
+            "why": "his bad back (หลังที่ไม่ดี) เป็นคำนาม ไม่มีกริยา"
+          },
+          {
+            "text": "I came back _____ you.",
+            "group": 1,
+            "why": "you เป็นคน ไม่มีกริยาตามมา แปลว่า ฉันกลับมาเพราะคุณ"
+          },
+          {
+            "text": "The game stopped _____ there was no light.",
+            "group": 0,
+            "why": "มี there was เป็นประโยค แปลว่า เกมหยุดเพราะไม่มีแสง"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ดูความหมาย: so ดังนั้น but แต่ or ไม่อย่างนั้น unless ถ้าไม่",
+      "paragraphs": [
+        "ถ้าตัวเลือกตามด้วยประโยคได้ทุกตัว ให้แปลสองครึ่งก่อน แล้วถามว่า ครึ่งหลังเป็นผล เป็นเหตุ หรือขัดกับครึ่งแรก"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "ใช้เมื่อ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "so",
+            "ข้างหลังเป็นผล",
+            "It was cold, so I wore a coat. หนาว ฉันเลยใส่เสื้อโค้ต"
+          ],
+          [
+            "because",
+            "ข้างหลังเป็นเหตุ",
+            "I wore a coat because it was cold. ใส่เสื้อโค้ตเพราะหนาว"
+          ],
+          [
+            "but",
+            "สองเรื่องขัดกัน",
+            "It was cold, but he didn't wear a coat. หนาว แต่เขาไม่ใส่เสื้อโค้ต"
+          ],
+          [
+            "or",
+            "ให้เลือก หรือเตือนว่า ไม่อย่างนั้นจะ",
+            "Wear a coat, or you will be cold. ใส่เสื้อโค้ตสิ ไม่อย่างนั้นจะหนาว"
+          ],
+          [
+            "unless",
+            "ถ้าไม่",
+            "You will be cold unless you wear a coat. คุณจะหนาวถ้าไม่ใส่เสื้อโค้ต"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "I was hungry, _____ I made a sandwich. (so / because)\nฉันหิว ฉันเลยทำแซนด์วิช",
+          "notes": [
+            "หิวเกิดก่อน ทำแซนด์วิชเป็นผล",
+            "หน้าผลใช้ so"
+          ],
+          "answer": "I was hungry, so I made a sandwich."
+        },
+        {
+          "show": "I made a sandwich _____ I was hungry. (so / because)\nฉันทำแซนด์วิชเพราะหิว",
+          "notes": [
+            "สลับครึ่งกัน คราวนี้ข้างหลังเป็นเหตุ",
+            "หน้าเหตุใช้ because"
+          ],
+          "answer": "I made a sandwich because I was hungry."
+        },
+        {
+          "show": "I was hungry, _____ there was no food in the house. (so / but)\nฉันหิว แต่ในบ้านไม่มีอะไรกิน",
+          "notes": [
+            "ไม่มีอาหารไม่ได้เป็นผลของความหิว",
+            "อยากกินแต่ไม่มีให้กิน สองเรื่องขัดกัน ใช้ but"
+          ],
+          "answer": "I was hungry, but there was no food in the house."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ถึงแม้ ... แต่ และ เพราะ ... จึง: อังกฤษใช้คำเชื่อมตัวเดียว",
+      "paragraphs": [
+        "ไทยพูดว่า ถึงแม้กระเป๋าจะหนัก แต่เธอก็หิ้ว มีคำเชื่อมสองตัว อังกฤษใช้ตัวเดียวพอ มี Although แล้วไม่มี but มี Because แล้วไม่มี so"
+      ],
+      "table": {
+        "head": [
+          "ผิด",
+          "ถูก แบบแรก",
+          "ถูก แบบที่สอง"
+        ],
+        "rows": [
+          [
+            "Although it was late, but he worked.",
+            "Although it was late, he worked.",
+            "It was late, but he worked. ดึกแล้ว แต่เขาก็ทำงาน"
+          ],
+          [
+            "Because I was ill, so I went home.",
+            "Because I was ill, I went home.",
+            "I was ill, so I went home. ฉันป่วย เลยกลับบ้าน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Although the bag was heavy, _____ carried it. (she / but she)\nถึงแม้กระเป๋าจะหนัก แต่เธอก็หิ้ว",
+          "notes": [
+            "มี Although เชื่อมสองครึ่งแล้ว",
+            "ไม่ใส่ but อีก"
+          ],
+          "answer": "Although the bag was heavy, she carried it."
+        },
+        {
+          "show": "The bag was heavy, _____ carried it. (she / but she)\nกระเป๋าหนัก แต่เธอก็หิ้ว",
+          "notes": [
+            "คราวนี้ครึ่งแรกไม่มีคำเชื่อม",
+            "ต้องมี but มาเชื่อม ถ้ามีแค่ she จะเป็นสองประโยคที่ไม่มีอะไรเชื่อม"
+          ],
+          "answer": "The bag was heavy, but she carried it."
+        },
+        {
+          "show": "Because he was lost, _____ called me. (he / so he)\nเพราะเขาหลงทาง เขาจึงโทรหาฉัน",
+          "notes": [
+            "มี Because แล้ว",
+            "ไม่ใส่ so ถึงไทยจะพูดว่า จึง"
+          ],
+          "answer": "Because he was lost, he called me."
+        }
+      ],
+      "list": [
+        "คำว่า still (ก็ยัง) ไม่ใช่คำเชื่อม ใช้กับ Although ได้ เช่น Although the bag was heavy, she still carried it.",
+        "ถ้ามีสามเรื่อง ใช้คำเชื่อมสองตัวได้ เพราะแต่ละตัวเชื่อมคนละคู่ เช่น Because I was ill, I went home, but my sister stayed. (ฉันป่วยเลยกลับบ้าน แต่น้องสาวอยู่ต่อ)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "so that เพื่อที่ ตามด้วยประโยค to ตามด้วยกริยา",
+      "paragraphs": [
+        "so that บอกว่าทำไปเพื่ออะไร ข้างหลังเป็นสิ่งที่อยากให้เกิด มักมี can, could, will, would หรือ don't เช่น Go by bus so that you don't have to walk. (ไปรถเมล์สิ จะได้ไม่ต้องเดิน) ส่วน so เฉย ๆ บอกผลที่ตามมา",
+        "ถ้าหลังช่องว่างเป็นกริยาเลย ไม่มีประธาน ใช้ to"
+      ],
+      "examples": [
+        {
+          "show": "She speaks slowly _____ the children can understand. (so that / because)\nเธอพูดช้า ๆ เพื่อให้เด็กเข้าใจ",
+          "notes": [
+            "เด็กเข้าใจคือสิ่งที่อยากให้เกิด ไม่ใช่เหตุที่เกิดก่อน",
+            "ใช้ so that"
+          ],
+          "answer": "She speaks slowly so that the children can understand."
+        },
+        {
+          "show": "She speaks slowly _____ help the children. (so that / to)\nเธอพูดช้า ๆ เพื่อช่วยเด็ก",
+          "notes": [
+            "หลังช่องว่างเป็นกริยา help ไม่มีประธาน",
+            "ใช้ to"
+          ],
+          "answer": "She speaks slowly to help the children."
+        },
+        {
+          "show": "The children didn't understand, _____ she said it again. (so that / so)\nเด็ก ๆ ไม่เข้าใจ เธอเลยพูดอีกครั้ง",
+          "notes": [
+            "พูดอีกครั้งเป็นผลที่ตามมา ไม่ใช่สิ่งที่เด็กตั้งใจให้เกิด",
+            "ใช้ so"
+          ],
+          "answer": "The children didn't understand, so she said it again."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "However แต่อย่างไรก็ตาม, Therefore ดังนั้น: ขึ้นประโยคใหม่",
+      "paragraphs": [
+        "However แปลคล้าย but และ Therefore แปลคล้าย so ต่างกันที่ตำแหน่ง สองคำนี้มักอยู่ต้นประโยคใหม่หลังจุด และมีจุลภาค (,) ตามหลัง"
+      ],
+      "examples": [
+        {
+          "show": "The room is small. _____, it is very bright. (However / Therefore)\nห้องเล็ก แต่อย่างไรก็ตามสว่างมาก",
+          "notes": [
+            "ห้องเล็กเป็นข้อเสีย สว่างเป็นข้อดี สองเรื่องขัดกัน",
+            "ใช้ However"
+          ],
+          "answer": "However, it is very bright."
+        },
+        {
+          "show": "The room is small. _____, we can't put a big bed in it. (However / Therefore)\nห้องเล็ก ดังนั้นเราวางเตียงใหญ่ไม่ได้",
+          "notes": [
+            "วางเตียงใหญ่ไม่ได้เป็นผลของห้องเล็ก",
+            "ใช้ Therefore"
+          ],
+          "answer": "Therefore, we can't put a big bed in it."
+        },
+        {
+          "show": "The room is small, _____ it is very bright. (but / however)\nห้องเล็ก แต่สว่างมาก",
+          "notes": [
+            "คราวนี้หน้าช่องว่างเป็นจุลภาค ไม่ใช่จุด และหลังช่องว่างไม่มีจุลภาค",
+            "เชื่อมในประโยคเดียวกันใช้ but"
+          ],
+          "answer": "The room is small, but it is very bright."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำเชื่อมที่มาเป็นคู่: both ... and, either ... or, neither ... nor",
+      "paragraphs": [
+        "เห็นตัวแรก ให้หาตัวที่สองของคู่ทันที ถ้าให้เลือกตัวแรก ให้มองไปข้างหลังว่ามี and, or หรือ nor",
+        "neither มีคำว่าไม่อยู่ในตัวแล้ว จึงไม่ใส่ not อีก"
+      ],
+      "table": {
+        "head": [
+          "คู่",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "both ... and",
+            "ทั้งสองอย่าง",
+            "He sells both cars and boats. เขาขายทั้งรถและเรือ"
+          ],
+          [
+            "either ... or",
+            "อย่างใดอย่างหนึ่ง",
+            "Come either today or tomorrow. มาวันนี้หรือไม่ก็พรุ่งนี้"
+          ],
+          [
+            "neither ... nor",
+            "ไม่ทั้งสองอย่าง",
+            "He eats neither beef nor pork. เขาไม่กินทั้งเนื้อวัวและเนื้อหมู"
+          ],
+          [
+            "not only ... but also",
+            "ไม่ใช่แค่ ... แต่ยัง ... ด้วย",
+            "It is not only cheap but also good. ไม่ใช่แค่ถูก แต่ยังดีด้วย"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "_____ Ann nor Ben came to the party. (Either / Neither)\nทั้งแอนและเบนไม่ได้มางานเลี้ยง",
+          "notes": [
+            "ข้างหลังมี nor",
+            "คู่ของ nor คือ Neither"
+          ],
+          "answer": "Neither Ann nor Ben came to the party."
+        },
+        {
+          "show": "_____ Ann or Ben will open the door for you. (Either / Neither)\nแอนหรือไม่ก็เบนจะเปิดประตูให้คุณ",
+          "notes": [
+            "คราวนี้ข้างหลังเป็น or",
+            "คู่ของ or คือ Either"
+          ],
+          "answer": "Either Ann or Ben will open the door for you."
+        },
+        {
+          "show": "The soup is both hot _____ sour. (and / or)\nซุปทั้งเผ็ดทั้งเปรี้ยว",
+          "notes": [
+            "ตัวแรกคือ both",
+            "คู่ของมันคือ and"
+          ],
+          "answer": "The soup is both hot and sour."
+        }
+      ],
+      "list": [
+        "ถ้าคู่นี้เป็นประธาน หลัง both ... and ใช้กริยาแบบหลายคน ส่วน either ... or และ neither ... nor ดูตัวที่อยู่ใกล้กริยา เช่น Neither my sons nor my wife is here. (ทั้งลูกชายและภรรยาไม่อยู่ที่นี่)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "สองฝั่งของคำเชื่อม ต้องเป็นคำชนิดเดียวกัน",
+      "paragraphs": [
+        "ขีดเส้นใต้คำหลังตัวแรก แล้วดูว่าเป็นคำนาม คำคุณศัพท์ คำที่ลงท้าย ly, V-ing หรือ to + กริยา อีกฝั่งต้องเป็นแบบเดียวกัน"
+      ],
+      "examples": [
+        {
+          "show": "My job is both hard _____. (and boring / and bores me)\nงานฉันทั้งหนักทั้งน่าเบื่อ",
+          "notes": [
+            "หลัง both คือ hard เป็นคำคุณศัพท์",
+            "หลัง and ต้องเป็นคำคุณศัพท์ boring ไม่ใช่กริยา bores"
+          ],
+          "answer": "My job is both hard and boring."
+        },
+        {
+          "show": "He wants either to sing _____. (or to dance / or dancing)\nเขาอยากร้องเพลงหรือไม่ก็เต้น",
+          "notes": [
+            "หลัง either คือ to sing",
+            "หลัง or ต้องเป็น to dance"
+          ],
+          "answer": "He wants either to sing or to dance."
+        },
+        {
+          "show": "She answered politely and _____. (clear / clearly)\nเธอตอบอย่างสุภาพและชัดเจน",
+          "notes": [
+            "หน้า and คือ politely ลงท้ายด้วย ly บอกว่าตอบอย่างไร",
+            "อีกฝั่งก็ต้องบอกว่าตอบอย่างไร ใช้ clearly"
+          ],
+          "answer": "She answered politely and clearly."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "_____ the bad phone signal, we could hear each other, _____ we talked for an hour.\n(1) Although / so\n(2) Despite / so\n(3) Despite / but\n(4) Although / but",
+      "steps": [
+        "ช่องแรก หลังช่องว่างคือ the bad phone signal (สัญญาณโทรศัพท์ไม่ดี) ไม่มีกริยา เป็นคำนาม",
+        "Although ต้องตามด้วยประโยค ตัดข้อ 1 กับข้อ 4 เหลือ Despite",
+        "ช่องหลัง ได้ยินกัน แล้วคุยกันหนึ่งชั่วโมง การคุยเป็นผลของการได้ยิน ใช้ so"
+      ],
+      "answer": "ข้อ 2 Despite / so แปลว่า ถึงสัญญาณจะไม่ดี เราก็ได้ยินกัน เลยคุยกันหนึ่งชั่วโมง"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "The bridge looks old and weak, _____ it is very strong.\n(so / but / because / or)",
+      "given": [
+        "แปลสองครึ่ง สะพานดูเก่าและไม่แข็งแรง กับ มันแข็งแรงมาก",
+        "ครึ่งหลังไม่ใช่เหตุที่ทำให้ดูเก่า ตัด because และไม่ได้ให้เลือก ตัด or"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "but",
+            "why": "ดูไม่แข็งแรง แต่จริง ๆ แข็งแรงมาก สองเรื่องขัดกัน"
+          },
+          {
+            "text": "so",
+            "why": "so แปลว่า ดังนั้น จะกลายเป็นว่า ดูไม่แข็งแรง ดังนั้นจึงแข็งแรง"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "The lights went out _____ the storm hit the power line.",
+      "given": [
+        "หลังช่องว่างมีประธาน the storm (พายุ) และกริยา hit (พัดโดน)"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "because of",
+            "why": "because of ต้องตามด้วยคำนามเฉย ๆ เช่น because of the storm แต่ตรงนี้มีกริยา hit"
+          },
+          {
+            "text": "despite",
+            "why": "despite แปลว่า ถึงแม้ และต้องตามด้วยคำนาม"
+          },
+          {
+            "text": "because",
+            "why": "ข้างหลังเป็นประโยค และเป็นเหตุที่ไฟดับ แปลว่า ไฟดับเพราะพายุพัดโดนสายไฟ"
+          },
+          {
+            "text": "during",
+            "why": "during ต้องตามด้วยคำนาม เช่น during the storm"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "I'll leave the key under the mat _____ you can get in.",
+        "options": [
+          {
+            "text": "because",
+            "why": "ถ้าคุณเข้าได้อยู่แล้ว ก็ไม่ต้องวางกุญแจให้"
+          },
+          {
+            "text": "so that",
+            "why": "คุณเข้าบ้านได้คือสิ่งที่อยากให้เกิด แปลว่า ฉันจะวางกุญแจไว้ใต้พรมเช็ดเท้าเพื่อให้คุณเข้าบ้านได้"
+          },
+          {
+            "text": "because of",
+            "why": "because of ต้องตามด้วยคำนาม แต่ตรงนี้มี you can"
+          },
+          {
+            "text": "despite",
+            "why": "despite ต้องตามด้วยคำนาม และแปลว่า ถึงแม้"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Neither my wife _____ I can swim, so we never go out in a boat.",
+        "options": [
+          {
+            "text": "or",
+            "why": "or เป็นคู่ของ Either"
+          },
+          {
+            "text": "and",
+            "why": "and เป็นคู่ของ Both"
+          },
+          {
+            "text": "but",
+            "why": "but เป็นคู่ของ not only"
+          },
+          {
+            "text": "nor",
+            "why": "คู่ของ Neither คือ nor แปลว่า ทั้งภรรยาและฉันว่ายน้ำไม่เป็น เราเลยไม่เคยลงเรือ"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "In spite of _____, the farmer was smiling.",
+        "options": [
+          {
+            "text": "losing half of his rice",
+            "why": "หลัง In spite of ใช้คำนามหรือ V-ing แปลว่า ถึงจะเสียข้าวไปครึ่งหนึ่ง ชาวนาก็ยังยิ้ม"
+          },
+          {
+            "text": "he lost half of his rice",
+            "why": "มีประธาน he และกริยา lost ต้องใช้กับ Although"
+          },
+          {
+            "text": "lost half of his rice",
+            "why": "lost เป็นกริยา ต้องเปลี่ยนเป็น losing"
+          },
+          {
+            "text": "of losing half of his rice",
+            "why": "In spite of มี of อยู่แล้ว ไม่ใส่ซ้ำ"
+          }
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี ขีดเส้นใต้กริยาหลังช่องว่าง",
+    "question": "The hotel was full _____ a wedding, so we slept in the car.\n(1) because\n(2) although\n(3) despite\n(4) because of",
+    "steps": [
+      "เอานิ้วปิดตั้งแต่ต้นจนถึงช่องว่าง เหลือ a wedding แล้วอ่านถึงจุลภาค",
+      "หากริยาใน a wedding (งานแต่งงาน) ไม่มี จึงเป็นคำนาม ขีดฆ่า because กับ although ที่ต้องตามด้วยประโยค",
+      "เหลือ despite (ถึงแม้) กับ because of (เพราะ) แปลดู โรงแรมเต็ม ... งานแต่งงาน",
+      "งานแต่งงานทำให้โรงแรมเต็ม เป็นเหตุ ใช้ because of"
+    ],
+    "answer": "ข้อ 4 because of แปลว่า โรงแรมเต็มเพราะมีงานแต่งงาน เราเลยนอนในรถ"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gcn-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.conjunction",
+        "stem": "I was very tired, _____ I went to bed early.",
+        "choices": [
+          "because",
+          "so",
+          "but",
+          "or"
+        ],
+        "answer": 1,
+        "steps": [
+          "เหตุคือ I was very tired (ฉันเหนื่อยมาก)",
+          "ผลคือ I went to bed early (ฉันเข้านอนเร็ว) หน้าผลใช้ so",
+          "แปลว่า ฉันเหนื่อยมาก เลยเข้านอนเร็ว"
+        ],
+        "trap": "สลับเหตุกับผล แล้วเลือก because",
+        "why": [
+          "because ต้องอยู่หน้าเหตุ แต่เข้านอนเร็วเป็นผล",
+          "เข้านอนเร็วเป็นผลของความเหนื่อย ใช้ so",
+          "เหนื่อยแล้วเข้านอนเร็ว ไม่ขัดกัน",
+          "ไม่ได้ให้เลือก และไม่ได้เตือน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.conjunction",
+        "stem": "The shirt is nice, _____ it is too small for me.",
+        "choices": [
+          "so",
+          "because",
+          "or",
+          "but"
+        ],
+        "answer": 3,
+        "steps": [
+          "ครึ่งแรกชมว่าสวย ครึ่งหลังบอกว่าเล็กเกินไป",
+          "สองเรื่องขัดกัน ใช้ but",
+          "แปลว่า เสื้อสวย แต่เล็กไปสำหรับฉัน"
+        ],
+        "trap": "เห็นจุลภาคแล้วใส่ so โดยไม่แปลครึ่งหลัง",
+        "why": [
+          "เสื้อเล็กไปไม่ได้เป็นผลของความสวย",
+          "เสื้อไม่ได้สวยเพราะเล็กไป",
+          "ไม่ได้ให้เลือก",
+          "สวย แต่เล็กไป ข้อดีกับข้อเสียขัดกัน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.conjunction",
+        "stem": "We stayed at home _____ the rain.",
+        "choices": [
+          "because of",
+          "because",
+          "so",
+          "although"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลังช่องว่างมีแค่ the rain (ฝน)",
+          "ไม่มีกริยา ใช้ because of",
+          "แปลว่า เราอยู่บ้านเพราะฝนตก"
+        ],
+        "trap": "แปลว่า เพราะ แล้วเลือก because โดยไม่ดูคำข้างหลัง",
+        "why": [
+          "the rain เป็นคำนาม ไม่มีกริยา ใช้ because of",
+          "because ต้องตามด้วยประโยค เช่น because it was raining",
+          "so ตามด้วยผลที่เป็นประโยค แต่ the rain เป็นเหตุ",
+          "although แปลว่า ถึงแม้ และต้องตามด้วยประโยค"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conjunction",
+        "stem": "_____ he is only six, he can cook dinner for the whole family.",
+        "choices": [
+          "Because",
+          "Despite",
+          "Although",
+          "So"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลังช่องว่างมี he is เป็นประโยค ตัด Despite",
+          "หกขวบกับทำอาหารให้ทั้งบ้าน สองเรื่องขัดกัน ใช้ Although",
+          "แปลว่า ถึงเขาจะอายุแค่หกขวบ เขาก็ทำมื้อเย็นให้ทั้งบ้านได้"
+        ],
+        "trap": "รู้ว่าแปลว่า ถึงแม้ แต่เลือก Despite",
+        "why": [
+          "อายุน้อยไม่ใช่เหตุที่ทำให้ทำกับข้าวเป็น",
+          "Despite ต้องตามด้วยคำนาม แต่ตรงนี้มี he is",
+          "อายุแค่หกขวบแต่ทำกับข้าวได้ ขัดกัน และมีกริยา is ใช้ Although",
+          "So ต้องอยู่หน้าผล ไม่ใช่หน้าเรื่องแรก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conjunction",
+        "stem": "Take this map with you _____ you don't get lost.",
+        "choices": [
+          "because",
+          "unless",
+          "so that",
+          "but"
+        ],
+        "answer": 2,
+        "steps": [
+          "ให้แผนที่ไปเพื่ออะไร เพื่อไม่ให้หลง",
+          "จุดประสงค์ที่เป็นประโยค ใช้ so that",
+          "แปลว่า เอาแผนที่นี้ไปด้วย จะได้ไม่หลง"
+        ],
+        "trap": "แปลว่า เพราะจะได้ไม่หลง แล้วเลือก because",
+        "why": [
+          "ถ้าไม่หลงอยู่แล้ว ก็ไม่ต้องใช้แผนที่",
+          "unless แปลว่า ถ้าไม่ ใส่กับ don't แล้วจะเป็นไม่สองครั้ง",
+          "ไม่หลงคือสิ่งที่อยากให้เกิด ใช้ so that",
+          "สองเรื่องไม่ขัดกัน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conjunction",
+        "stem": "Both my father _____ my uncle are bus drivers.",
+        "choices": [
+          "or",
+          "nor",
+          "but",
+          "and"
+        ],
+        "answer": 3,
+        "steps": [
+          "ตัวแรกคือ Both (ทั้งสอง)",
+          "คู่ของมันคือ and และกริยา are ก็เป็นแบบหลายคน",
+          "แปลว่า ทั้งพ่อและลุงฉันเป็นคนขับรถเมล์"
+        ],
+        "trap": "จำคู่สลับกันระหว่าง both กับ either",
+        "why": [
+          "or เป็นคู่ของ either",
+          "nor เป็นคู่ของ neither",
+          "but เป็นคู่ของ not only",
+          "คู่ของ Both คือ and"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.conjunction",
+        "stem": "My little nephew can _____ read nor write yet.",
+        "choices": [
+          "either",
+          "both",
+          "also",
+          "neither"
+        ],
+        "answer": 3,
+        "steps": [
+          "มองไปข้างหลัง เจอ nor",
+          "คู่ของ nor คือ neither และ neither แปลว่า ไม่ อยู่แล้ว",
+          "แปลว่า หลานชายฉันยังอ่านและเขียนไม่เป็นทั้งสองอย่าง"
+        ],
+        "trap": "รู้ว่าเป็นคู่ที่ขึ้นต้นคล้ายกัน แล้วเลือก either",
+        "why": [
+          "either คู่กับ or ไม่ใช่ nor",
+          "both คู่กับ and",
+          "also แปลว่า ด้วย ไม่ใช่คู่ของ nor",
+          "ข้างหลังมี nor คู่ของมันคือ neither"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-008",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "_____ the high price, the tickets sold out in one hour.",
+        "choices": [
+          "Despite",
+          "Although",
+          "Because",
+          "So"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลังช่องว่างคือ the high price (ราคาสูง) ไม่มีกริยา",
+          "แพงแต่ขายหมดเร็ว ขัดกัน ใช้ Despite",
+          "แปลว่า ถึงราคาจะแพง ตั๋วก็ขายหมดในหนึ่งชั่วโมง"
+        ],
+        "trap": "แปลว่า ถึงแม้ แล้วเลือก Although โดยไม่หากริยา",
+        "why": [
+          "the high price เป็นคำนาม และราคาแพงกับขายหมดเร็วขัดกัน",
+          "Although ต้องตามด้วยประโยค เช่น Although the price was high",
+          "Because ต้องตามด้วยประโยค และราคาแพงไม่ใช่เหตุที่ขายหมด",
+          "So ต้องอยู่หน้าผล"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "You can pay either in cash _____ by card.",
+        "choices": [
+          "nor",
+          "or",
+          "and",
+          "but"
+        ],
+        "answer": 1,
+        "steps": [
+          "ตัวแรกคือ either (อย่างใดอย่างหนึ่ง)",
+          "คู่ของมันคือ or",
+          "แปลว่า คุณจะจ่ายเงินสดหรือจ่ายด้วยบัตรก็ได้"
+        ],
+        "trap": "แปลว่า จ่ายได้ทั้งสองแบบ แล้วเลือก and",
+        "why": [
+          "nor เป็นคู่ของ neither",
+          "คู่ของ either คือ or",
+          "and เป็นคู่ของ both",
+          "but เป็นคู่ของ not only"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "The road was closed because _____.",
+        "choices": [
+          "a tree had fallen on it",
+          "a fallen tree on it",
+          "of a tree had fallen on it",
+          "the fall of a big tree"
+        ],
+        "answer": 0,
+        "steps": [
+          "หน้าช่องว่างคือ because ไม่มี of",
+          "ต้องหาตัวเลือกที่มีทั้งประธานและกริยา",
+          "แปลว่า ถนนปิดเพราะมีต้นไม้ล้มทับ"
+        ],
+        "trap": "เห็น fallen แล้วคิดว่าเป็นกริยาหลัก",
+        "why": [
+          "หลัง because ต้องเป็นประโยค มีประธาน a tree และกริยา had fallen",
+          "a fallen tree (ต้นไม้ที่ล้ม) เป็นคำนาม ไม่มีกริยาหลัก",
+          "because of ต้องตามด้วยคำนาม แต่ข้างหลังมี had fallen",
+          "เป็นคำนาม ต้องใช้กับ because of"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "She not only sings well _____ plays the piano.",
+        "choices": [
+          "and",
+          "but also",
+          "or also",
+          "nor also"
+        ],
+        "answer": 1,
+        "steps": [
+          "ตัวแรกคือ not only (ไม่ใช่แค่)",
+          "คู่ของมันคือ but also (แต่ยัง ... ด้วย)",
+          "แปลว่า เธอไม่ได้แค่ร้องเพลงเก่ง แต่ยังเล่นเปียโนด้วย"
+        ],
+        "trap": "เห็นว่าทำได้สองอย่าง แล้วเลือก and",
+        "why": [
+          "and เป็นคู่ของ both ไม่ใช่ not only",
+          "คู่ของ not only คือ but also",
+          "or เป็นคู่ของ either",
+          "nor เป็นคู่ของ neither"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "Although the shop is small, _____.",
+        "choices": [
+          "but it sells almost everything",
+          "so it sells almost everything",
+          "it sells almost everything",
+          "sells almost everything"
+        ],
+        "answer": 2,
+        "steps": [
+          "ครึ่งแรกมี Although (ถึงแม้) แล้ว",
+          "ครึ่งหลังเป็นประโยคเต็ม ไม่มี but",
+          "แปลว่า ถึงร้านจะเล็ก แต่ขายแทบทุกอย่าง"
+        ],
+        "trap": "แปลจากไทย ถึงแม้ ... แต่ ...",
+        "why": [
+          "ไทยพูด ถึงแม้ ... แต่ อังกฤษใช้ตัวเดียว",
+          "มี Although แล้วไม่ใส่ so และขายทุกอย่างไม่ใช่ผลของร้านเล็ก",
+          "มี Although แล้ว ไม่ต้องมีคำเชื่อมอีก",
+          "ครึ่งหลังขาดประธาน it"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "Don't wake the baby _____ there is a fire.",
+        "choices": [
+          "unless",
+          "if",
+          "so",
+          "despite"
+        ],
+        "answer": 0,
+        "steps": [
+          "ลองใส่ ถ้า: อย่าปลุกเด็กถ้าไฟไหม้ ฟังกลับด้าน",
+          "ลองใส่ ถ้าไม่: อย่าปลุกเด็กถ้าไม่มีไฟไหม้ ถูกเรื่อง ใช้ unless"
+        ],
+        "trap": "แปลแค่ว่า ไฟไหม้ แล้วใส่ if",
+        "why": [
+          "แปลว่า ถ้าไม่ อย่าปลุกเด็กถ้าไม่มีไฟไหม้",
+          "จะแปลว่า อย่าปลุกเด็กถ้ามีไฟไหม้ ซึ่งกลับด้าน",
+          "so ต้องอยู่หน้าผล ไฟไหม้ไม่ใช่ผลของการไม่ปลุกเด็ก",
+          "despite ต้องตามด้วยคำนาม แต่ตรงนี้มี there is"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "She often forgets things. She wrote down the number _____ she would not forget it.",
+        "choices": [
+          "because",
+          "because of",
+          "so that",
+          "despite"
+        ],
+        "answer": 2,
+        "steps": [
+          "จดเบอร์ไว้เพื่ออะไร เพื่อจะได้ไม่ลืม",
+          "หลังช่องว่างมี she would เป็นประโยค ใช้ so that",
+          "แปลว่า เธอขี้ลืม เธอจดเบอร์ไว้จะได้ไม่ลืม"
+        ],
+        "trap": "คิดว่าเป็นเหตุผลของการจด แล้วเลือก because",
+        "why": [
+          "ประโยคแรกบอกว่าเธอขี้ลืม การไม่ลืมจึงไม่ใช่เหตุที่จด แต่เป็นสิ่งที่อยากให้เกิด",
+          "because of ต้องตามด้วยคำนาม แต่ตรงนี้มี she would",
+          "ไม่ลืมคือสิ่งที่อยากให้เกิด ใช้ so that",
+          "despite ต้องตามด้วยคำนาม และแปลว่า ถึงแม้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "The work was neither easy _____.",
+        "choices": [
+          "nor cheaply",
+          "or cheap",
+          "nor cheap",
+          "and cheap"
+        ],
+        "answer": 2,
+        "steps": [
+          "neither คู่กับ nor",
+          "หลัง neither คือ easy เป็นคำคุณศัพท์ อีกฝั่งต้องเป็น cheap",
+          "แปลว่า งานนี้ไม่ง่ายและไม่ถูกด้วย"
+        ],
+        "trap": "เลือก nor ถูกแล้ว แต่ไม่ได้ดูชนิดของคำ",
+        "why": [
+          "nor ถูก แต่อีกฝั่งคือ easy ต้องใช้ cheap ไม่ใช่คำที่เติม ly",
+          "or เป็นคู่ของ either",
+          "คู่ของ neither คือ nor และ cheap เป็นคำคุณศัพท์เหมือน easy",
+          "and เป็นคู่ของ both"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "The bus was full. _____, we had to wait for the next one.",
+        "choices": [
+          "However",
+          "Although",
+          "Because",
+          "Therefore"
+        ],
+        "answer": 3,
+        "steps": [
+          "หน้าช่องว่างเป็นจุด หลังช่องว่างมีจุลภาค ต้องเป็น Therefore หรือ However",
+          "รถเต็มเป็นเหตุ ต้องรอคันต่อไปเป็นผล ใช้ Therefore",
+          "แปลว่า รถเมล์เต็ม เราจึงต้องรอคันต่อไป"
+        ],
+        "trap": "จำว่าขึ้นประโยคใหม่ใช้ However โดยไม่ดูความหมาย",
+        "why": [
+          "However ใช้เมื่อสองเรื่องขัดกัน แต่รถเต็มกับต้องรอ เป็นเหตุกับผล",
+          "Although ต้องตามด้วยประโยคเลย ไม่มีจุลภาคคั่น",
+          "Because อยู่หน้าเหตุ และไม่มีจุลภาคตามหลังทันที",
+          "ต้องรอคันต่อไปเป็นผลของรถเต็ม และขึ้นประโยคใหม่"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conjunction",
+        "stem": "We can go _____ by boat _____ by train. We can't do both.",
+        "choices": [
+          "both / and",
+          "either / or",
+          "neither / nor",
+          "either / nor"
+        ],
+        "answer": 1,
+        "steps": [
+          "We can't do both แปลว่า เลือกได้แบบเดียว",
+          "อย่างใดอย่างหนึ่ง ใช้ either ... or",
+          "แปลว่า เราไปทางเรือหรือไม่ก็ทางรถไฟ ไปทั้งสองแบบไม่ได้"
+        ],
+        "trap": "เห็น can't แล้วเลือก neither ... nor",
+        "why": [
+          "ขัดกับ We can't do both (ทำทั้งสองไม่ได้)",
+          "เลือกได้อย่างเดียว ใช้ either ... or",
+          "แปลว่า ไปไม่ได้ทั้งสองแบบ แต่ประโยคบอกว่าไปได้",
+          "either คู่กับ or ไม่ใช่ nor"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conjunction",
+        "stem": "Which marked part is NOT correct?\nBecause [(A) the lift] was broken, [(B) so] we [(C) walked] up to the [(D) tenth] floor.",
+        "choices": [
+          "(A) the lift",
+          "(B) so",
+          "(C) walked",
+          "(D) tenth"
+        ],
+        "answer": 1,
+        "steps": [
+          "หาคำเชื่อม เจอสองตัว Because กับ so",
+          "อังกฤษใช้ตัวเดียวพอ ต้องตัด so ออก",
+          "แปลว่า ลิฟต์เสีย เราเลยเดินขึ้นชั้นสิบ"
+        ],
+        "trap": "ไทยพูด เพราะ ... จึง ... เลยมองว่าปกติ",
+        "why": [
+          "the lift (ลิฟต์) เป็นประธานของ was broken ถูกแล้ว",
+          "มี Because แล้วไม่ใส่ so อีก",
+          "เรื่องจบแล้วเหมือน was ใช้ walked ถูกแล้ว",
+          "ชั้นที่สิบ ใช้ tenth ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gcn-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conjunction",
+        "stem": "Despite _____, she lives in a small flat.",
+        "choices": [
+          "being very rich",
+          "she is very rich",
+          "of being very rich",
+          "is very rich"
+        ],
+        "answer": 0,
+        "steps": [
+          "Despite ตามด้วยคำนามหรือ V-ing",
+          "is เปลี่ยนเป็น V-ing ได้ being",
+          "แปลว่า ถึงจะรวยมาก เธอก็อยู่ห้องเล็ก ๆ"
+        ],
+        "trap": "แปลว่า ถึงแม้เธอรวยมาก แล้วใส่ทั้งประโยค",
+        "why": [
+          "หลัง Despite ใช้ V-ing ได้ being very rich แปลว่า การที่รวยมาก",
+          "มีประธานกับกริยา ต้องใช้กับ Although",
+          "Despite ไม่มี of",
+          "is เป็นกริยา ต้องเปลี่ยนเป็น being"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gcn-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conjunction",
+        "stem": "A: \"He left because she was angry.\"\nB: \"She was angry because he left.\"\n\nWhat happened first in each sentence?",
+        "choices": [
+          "A: he left; B: she was angry",
+          "A: he left; B: he left",
+          "A: she was angry; B: she was angry",
+          "A: she was angry; B: he left"
+        ],
+        "answer": 3,
+        "steps": [
+          "หลัง because คือเหตุ เหตุเกิดก่อนผล",
+          "A เหตุคือ she was angry (เธอโกรธ) แล้วเขาจึงออกไป",
+          "B เหตุคือ he left (เขาออกไป) แล้วเธอจึงโกรธ"
+        ],
+        "trap": "คิดว่าเรื่องที่เขียนก่อนเกิดก่อน",
+        "why": [
+          "สลับกัน ข้างหน้า because เป็นผล เกิดทีหลัง",
+          "ใน A เธอโกรธก่อน แล้วเขาจึงออกไป",
+          "ใน B เขาออกไปก่อน แล้วเธอจึงโกรธ",
+          "หลัง because คือเหตุ เหตุเกิดก่อนผล"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-connector-t01",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "Put these words in the right order.\n\nnor / the key / neither / worked / the card",
+        "choices": [
+          "Neither the key nor the card worked.",
+          "Nor the key neither the card worked.",
+          "Neither nor the key the card worked.",
+          "The key neither the card nor worked."
+        ],
+        "answer": 0,
+        "steps": [
+          "คู่คือ Neither ... nor วางของชิ้นละหนึ่งอย่างหลังแต่ละตัว",
+          "จบด้วยกริยา worked",
+          "แปลว่า ใช้ไม่ได้ทั้งกุญแจและบัตร"
+        ],
+        "trap": "วางคู่ติดกันโดยไม่มีของคั่น",
+        "why": [
+          "Neither ขึ้นต้น ตามด้วยสิ่งแรก nor แล้วสิ่งที่สอง",
+          "สลับคู่กัน Neither ต้องมาก่อน nor",
+          "ต้องมีของคั่นระหว่าง Neither กับ nor",
+          "Neither ต้องอยู่หน้าของชิ้นแรก"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-connector-t02",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "\"We stayed inside because of _____.\"\n\nWhich words fit the blank?\n\n(1) the heat\n(2) it was hot\n(3) the snake in the garden\n(4) the garden was wet",
+        "choices": [
+          "(1) and (3)",
+          "(2) and (4)",
+          "(1) only",
+          "(1), (3) and (4)"
+        ],
+        "answer": 0,
+        "steps": [
+          "because of ตามด้วยคำนาม หากริยาทีละข้อความ",
+          "(2) มี was (4) มี was ตัดทิ้ง",
+          "แปลว่า เราอยู่ข้างในเพราะ ความร้อน หรือ งูในสวน"
+        ],
+        "trap": "เห็นข้อความยาวแล้วคิดว่าเป็นประโยค",
+        "why": [
+          "the heat กับ the snake in the garden เป็นคำนาม ไม่มีกริยา",
+          "สองข้อความนี้มีกริยา was ต้องใช้กับ because",
+          "the snake in the garden ยาวกว่า แต่ก็ไม่มีกริยา จึงเป็นคำนาม",
+          "the garden was wet มีกริยา was"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-connector-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "Which two halves go together?",
+        "choices": [
+          "I took a taxi / because of I was late.",
+          "Although I was late, / but I walked.",
+          "I took a taxi / because I was late.",
+          "Because I was late, / so I took a taxi."
+        ],
+        "answer": 2,
+        "steps": [
+          "ตรวจสองอย่าง คำเชื่อมมีตัวเดียวไหม และข้างหลังเป็นประโยคหรือคำนาม",
+          "I took a taxi because I was late. ผ่านทั้งสองอย่าง แปลว่า ฉันนั่งแท็กซี่เพราะสาย"
+        ],
+        "trap": "แปลแล้วได้ความทุกคู่ เลยไม่ตรวจคำเชื่อม",
+        "why": [
+          "because of ต้องตามด้วยคำนาม",
+          "มี Although แล้วไม่ใส่ but",
+          "หลัง because เป็นประโยค และสายเป็นเหตุ",
+          "มี Because แล้วไม่ใส่ so"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-connector-t04",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "A café menu says: \"Lunch comes with one dessert. Choose ice cream, or choose fruit.\"\n\nWhat can the waiter say?",
+        "choices": [
+          "You can have both ice cream and fruit.",
+          "You can have neither ice cream nor fruit.",
+          "You can have not only ice cream but also fruit.",
+          "You can have either ice cream or fruit."
+        ],
+        "answer": 3,
+        "steps": [
+          "one dessert แปลว่า ของหวานหนึ่งอย่าง",
+          "ให้เลือกอย่างใดอย่างหนึ่ง ใช้ either ... or",
+          "แปลว่า เลือกไอศกรีมหรือผลไม้ได้หนึ่งอย่าง"
+        ],
+        "trap": "เห็นชื่อของหวานสองอย่าง แล้วคิดว่าได้ทั้งคู่",
+        "why": [
+          "both แปลว่า ได้ทั้งสอง แต่ได้แค่หนึ่งอย่าง",
+          "neither แปลว่า ไม่ได้ทั้งสองอย่าง",
+          "แปลว่า ได้ทั้งไอศกรีมและผลไม้",
+          "เลือกได้อย่างเดียว ใช้ either ... or"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-connector-t05",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "\"Despite it was very late, the shops were open.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Change \"Despite\" to \"Despite of.\"",
+          "Change \"Despite\" to \"Although.\"",
+          "Change \"Despite\" to \"Because of.\"",
+          "Change \"it was\" to \"it.\""
+        ],
+        "answer": 1,
+        "steps": [
+          "หลัง Despite มี it was เป็นประโยค จึงผิด",
+          "คำที่แปลว่า ถึงแม้ และตามด้วยประโยคคือ Although",
+          "แปลว่า ถึงจะดึกมาก ร้านก็ยังเปิด"
+        ],
+        "trap": "แปลแล้วได้ความ เลยไม่เห็นว่าผิดตรงไหน",
+        "why": [
+          "ไม่มี despite of และข้างหลังยังเป็นประโยค",
+          "it was very late เป็นประโยค ต้องใช้ Although",
+          "because of ตามด้วยคำนาม และความหมายก็ไม่ใช่ เพราะ",
+          "Despite it very late ยังไม่ถูก ต้องเป็นคำนามหรือ V-ing"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-connector-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "\"Although she was ill, she went to work.\"\n\nWhy is there no \"but\" in this sentence?",
+        "choices": [
+          "\"But\" cannot come after a comma.",
+          "The two parts agree with each other.",
+          "The sentence is about one person.",
+          "\"Although\" already joins the two parts."
+        ],
+        "answer": 3,
+        "steps": [
+          "ภาษาอังกฤษใช้คำเชื่อมตัวเดียวต่อสองครึ่ง",
+          "มี Although แล้วจึงไม่มี but",
+          "แปลว่า ถึงเธอจะป่วย เธอก็ไปทำงาน"
+        ],
+        "trap": "ตอบเรื่องเครื่องหมาย ทั้งที่เหตุคือคำเชื่อมซ้ำ",
+        "why": [
+          "but อยู่หลังจุลภาคได้ เช่น She was ill, but she went to work.",
+          "ป่วยกับไปทำงาน ขัดกัน ไม่ใช่ไปทางเดียวกัน",
+          "กี่คนก็ไม่เกี่ยวกับการใส่ but",
+          "Although เป็นคำเชื่อมแล้ว ใส่ but อีกจะซ้ำ"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-connector-t07",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "The hotel is beautiful. _____, it is a long way from the sea.",
+        "choices": [
+          "Therefore",
+          "However",
+          "So that",
+          "Despite"
+        ],
+        "answer": 1,
+        "steps": [
+          "หลังช่องว่างมีจุลภาค ต้องเป็นคำที่ขึ้นประโยคใหม่",
+          "ข้อดีกับข้อเสียขัดกัน ใช้ However",
+          "แปลว่า โรงแรมสวย แต่อย่างไรก็ตามอยู่ไกลทะเล"
+        ],
+        "trap": "เห็นว่าขึ้นประโยคใหม่ แล้วเลือก Therefore โดยไม่แปล",
+        "why": [
+          "Therefore แปลว่า ดังนั้น แต่ไกลทะเลไม่ใช่ผลของความสวย",
+          "สวยเป็นข้อดี ไกลทะเลเป็นข้อเสีย ขัดกัน ใช้ However",
+          "So that แปลว่า เพื่อที่ ไม่มีจุลภาคตามหลัง",
+          "Despite ต้องตามด้วยคำนาม ไม่ใช่ขึ้นประโยคใหม่แล้วใส่จุลภาค"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-connector-t08",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conjunction",
+        "stem": "A: \"Not only the cook but also the waiter was ill.\"\nB: \"Neither the cook nor the waiter was ill.\"\n\nHow many people were ill in each sentence?",
+        "choices": [
+          "A: two; B: none",
+          "A: one; B: none",
+          "A: none; B: two",
+          "A: two; B: one"
+        ],
+        "answer": 0,
+        "steps": [
+          "not only ... but also แปลว่า ไม่ใช่แค่คนแรก คนที่สองก็ด้วย รวมสองคน",
+          "neither ... nor แปลว่า ไม่ทั้งสองคน รวมศูนย์คน"
+        ],
+        "trap": "เห็น not ใน not only แล้วคิดว่าพ่อครัวไม่ป่วย",
+        "why": [
+          "A ป่วยทั้งสองคน B ไม่ป่วยทั้งสองคน",
+          "A not only ไม่ได้แปลว่า ไม่ แต่แปลว่า ไม่ใช่แค่พ่อครัว พนักงานก็ป่วยด้วย",
+          "สลับกัน B neither แปลว่า ไม่ทั้งคู่",
+          "B neither ... nor ไม่ป่วยเลยสักคน"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-connector-t09",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.conjunction",
+        "stem": "The missing words are \"because of.\"\n\nWhich sentence is it?",
+        "choices": [
+          "The match was stopped _____ the lights went out.",
+          "The lights went out, _____ the match was stopped.",
+          "The match was stopped _____ a power cut.",
+          "We can't play the match _____ the lights come on again."
+        ],
+        "answer": 2,
+        "steps": [
+          "because of ตามด้วยคำนามที่เป็นเหตุ",
+          "หาประโยคที่หลังช่องว่างไม่มีกริยา ได้ a power cut",
+          "แปลว่า การแข่งหยุดเพราะไฟดับ"
+        ],
+        "trap": "แปลว่า เพราะไฟดับ ได้ทั้งสองประโยค เลยไม่ดูกริยา went",
+        "why": [
+          "มีกริยา went ต้องเป็น because",
+          "ข้างหลังเป็นผล ต้องเป็น so",
+          "a power cut (ไฟดับ) เป็นคำนาม และเป็นเหตุ",
+          "แปลว่า ถ้าไฟไม่ติด ต้องเป็น unless"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-connector-t10",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.conjunction",
+        "stem": "(1) Although it was hot, but we walked.\n(2) It was hot, but we walked.\n(3) Despite the heat, we walked.\n(4) Despite of the heat, we walked.\n\nHow many of these sentences are correct?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": 1,
+        "steps": [
+          "(1) มีทั้ง Although และ but ผิด (2) มี but ตัวเดียว ถูก",
+          "(3) Despite + คำนาม ถูก (4) Despite of ผิด",
+          "แปลว่า ถึงจะร้อน เราก็เดิน"
+        ],
+        "trap": "แปลได้ความเหมือนกันหมด เลยนับทุกประโยค",
+        "why": [
+          "(2) กับ (3) ถูกทั้งคู่",
+          "ถูกที่ (2) และ (3)",
+          "(1) มีคำเชื่อมซ้ำ และ (4) despite ไม่มี of",
+          "ผิดสองประโยค คือ (1) กับ (4)"
+        ],
+        "form": "count"
+      }
+    ]
+  }
+}

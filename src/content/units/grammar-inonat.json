@@ -1,0 +1,1512 @@
+{
+  "id": "grammar-inonat",
+  "skill": "en-grammar",
+  "order": 1114,
+  "title": "in, on, at: อยู่ข้างใน อยู่บน อยู่ที่ และใช้บอกเวลาอย่างไร",
+  "minutes": 15,
+  "goal": "ดูคำที่ตามหลังช่องว่าง แล้วเลือก in, on, at ได้ทั้งบอกที่และบอกเวลา รู้ว่าเมื่อไรไม่ต้องใส่ และใช้คำบอกตำแหน่ง เช่น behind, below ได้",
+  "patterns": [
+    "en-grammar.preposition"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "The meeting is _____ Tuesday, not Wednesday.",
+        "options": [
+          {
+            "text": "in",
+            "why": "in ใช้กับเดือนหรือปี เช่น in May (ในเดือนพฤษภาคม) ไม่ใช้กับชื่อวัน"
+          },
+          {
+            "text": "on",
+            "why": "ชื่อวัน เช่น Tuesday (วันอังคาร) ใช้ on แปลว่า ประชุมวันอังคาร ไม่ใช่วันพุธ"
+          },
+          {
+            "text": "at",
+            "why": "at ใช้กับเวลาบนนาฬิกา เช่น at 9 a.m. (ตอนเก้าโมงเช้า) ไม่ใช้กับชื่อวัน"
+          },
+          {
+            "text": "to",
+            "why": "to แปลว่า ถึง ไปยัง ไม่ใช้บอกว่าเกิดขึ้นวันไหน"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "บอกที่: in อยู่ข้างใน on อยู่บนผิวหรือติดกับผิว",
+      "paragraphs": [
+        "in, on, at เป็นบุพบท (preposition) คือคำที่วางหน้าคำนามเพื่อบอกที่หรือเวลา ไทยพูดว่า อยู่เชียงใหม่ โดยไม่มีคำคั่นก็ได้ แต่อังกฤษต้องมี in",
+        "ถามตัวเองว่า อยู่ข้างใน หรืออยู่บนผิว ข้างในใช้ in ติดอยู่กับผิวใช้ on"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "ใช้กับ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "in",
+            "ในกล่อง ในห้อง ในสวน",
+            "in the kitchen ในครัว"
+          ],
+          [
+            "in",
+            "จังหวัด เมือง ประเทศ ทวีป",
+            "in Phuket ที่ภูเก็ต, in Europe ในทวีปยุโรป"
+          ],
+          [
+            "on",
+            "บนพื้น บนโต๊ะ ติดประตู ติดผนัง",
+            "on the floor บนพื้น, on the door ติดอยู่ที่ประตู"
+          ],
+          [
+            "on",
+            "ชั้นของตึก",
+            "on the second floor ที่ชั้นสอง"
+          ],
+          [
+            "on",
+            "ชื่อถนน",
+            "on Sukhumvit Road ที่ถนนสุขุมวิท"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The keys are _____ the box. Open it and look. (in / on)\nกุญแจอยู่ ... กล่อง เปิดดูสิ",
+          "notes": [
+            "Open it (เปิดมัน) บอกว่ากุญแจอยู่ข้างใน",
+            "ใช้ in"
+          ],
+          "answer": "The keys are in the box."
+        },
+        {
+          "show": "The keys are _____ the box. You don't need to open it. (in / on)\nกุญแจอยู่ ... กล่อง ไม่ต้องเปิด",
+          "notes": [
+            "ไม่ต้องเปิดก็หยิบได้ กุญแจวางอยู่บนฝากล่อง",
+            "ใช้ on"
+          ],
+          "answer": "The keys are on the box."
+        },
+        {
+          "show": "There is a spider _____ the ceiling. (in / on)\nมีแมงมุมอยู่ที่เพดาน",
+          "notes": [
+            "แมงมุมเกาะอยู่ใต้เพดาน ไม่ได้อยู่ข้างบน",
+            "on ไม่ได้แปลว่า ข้างบน เสมอ แค่ติดอยู่กับผิวก็ใช้ on"
+          ],
+          "answer": "There is a spider on the ceiling."
+        }
+      ],
+      "list": [
+        "กับคำว่า street (ถนน) คนอังกฤษใช้ in the street ด้วย บทนี้ไม่ให้เลือก in กับ on หน้าถนน"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "at บอกจุด: ที่ป้ายรถเมล์ ที่ประตู ที่บ้านเลขที่นี้",
+      "paragraphs": [
+        "ถ้ามองที่นั้นเป็นจุดเดียวบนแผนที่ ไม่ได้สนใจว่าอยู่ข้างในหรือบนผิว ใช้ at เช่น at the bus stop (ที่ป้ายรถเมล์)",
+        "ขั้นตอนของงานก็มองเป็นจุดได้ จึงใช้ at เช่น at this stage (ในขั้นนี้) at every stage (ทุกขั้น) คำว่า stage แปลว่า ขั้น ระยะ"
+      ],
+      "table": {
+        "head": [
+          "ใช้ at กับ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "จุดนัดพบ จุดที่ยืนอยู่",
+            "at the bus stop ที่ป้ายรถเมล์, at the door ที่ประตู"
+          ],
+          [
+            "บ้านเลขที่",
+            "at 25 Rama Road บ้านเลขที่ 25 ถนนพระราม"
+          ],
+          [
+            "คำที่จำคู่กับ at",
+            "at home ที่บ้าน, at work ที่ทำงาน, at school ที่โรงเรียน"
+          ],
+          [
+            "ส่วนบน ส่วนล่าง ตอนท้าย",
+            "at the top of the hill บนยอดเขา, at the bottom of the page ท้ายหน้า, at the end of the road สุดถนน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "I'll wait for you _____ the front gate. (at / in)\nฉันจะรอคุณที่ประตูหน้า",
+          "notes": [
+            "ประตูหน้าเป็นจุดนัดพบ",
+            "ใช้ at"
+          ],
+          "answer": "I'll wait for you at the front gate."
+        },
+        {
+          "show": "We had tea _____ the garden. (at / in)\nเราดื่มชากันในสวน",
+          "notes": [
+            "สวนเป็นพื้นที่ที่เราเข้าไปอยู่ข้างใน ไม่ใช่จุด",
+            "ใช้ in"
+          ],
+          "answer": "We had tea in the garden."
+        },
+        {
+          "show": "Mistakes can happen _____ every stage of the work. (at / on)\nความผิดพลาดเกิดได้ทุกขั้นของงาน",
+          "notes": [
+            "stage คือขั้นหนึ่งของงาน มองเป็นจุดหนึ่งบนทาง",
+            "ใช้ at"
+          ],
+          "answer": "Mistakes can happen at every stage of the work."
+        }
+      ],
+      "list": [
+        "ระวัง ถ้าบอกเลขที่บ้านด้วยใช้ at ถ้ามีแต่ชื่อถนนใช้ on เช่น on Rama Road"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "อยู่ที่แล้วใช้ at กำลังไปใช้ to และ arrive ไม่ใช้ to",
+      "paragraphs": [
+        "at บอกว่าอยู่ที่นั่นแล้ว ส่วน to บอกว่ากำลังไปทางนั้น ดูกริยาหน้าช่องว่าง ถ้าเป็น go, walk, drive ไปหาที่ใด ใช้ to",
+        "arrive แปลว่า มาถึง คนไทยมักเขียน arrive to แต่ที่ถูกคือ arrive in กับเมืองหรือประเทศ และ arrive at กับอาคารหรือจุด"
+      ],
+      "examples": [
+        {
+          "show": "Mum is _____ the bank. She is waiting in a long line. (at / to)\nแม่อยู่ที่ธนาคาร กำลังต่อแถวยาว",
+          "notes": [
+            "แม่ต่อแถวอยู่ แปลว่าไปถึงแล้ว",
+            "ใช้ at"
+          ],
+          "answer": "Mum is at the bank."
+        },
+        {
+          "show": "Mum is walking _____ the bank. She will be there soon. (at / to)\nแม่กำลังเดินไปธนาคาร เดี๋ยวก็ถึง",
+          "notes": [
+            "ยังไม่ถึง กำลังเดินไปหา",
+            "ใช้ to"
+          ],
+          "answer": "Mum is walking to the bank."
+        },
+        {
+          "show": "We arrived _____ Tokyo late at night. (to / in)\nเราถึงโตเกียวตอนดึก",
+          "notes": [
+            "arrive ไม่ใช้ to",
+            "Tokyo เป็นเมือง ใช้ in ถ้าเป็นสนามบินใช้ arrive at the airport"
+          ],
+          "answer": "We arrived in Tokyo late at night."
+        },
+        {
+          "show": "She went _____ at six. (home / to home)\nเธอกลับบ้านตอนหกโมง",
+          "notes": [
+            "หลัง go, come, get คำว่า home ไม่ต้องมี to",
+            "แต่ถ้าอยู่บ้านแล้วใช้ at home"
+          ],
+          "answer": "She went home at six."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "in a taxi แต่ on a bus และคำที่ต้องจำทั้งก้อน",
+      "paragraphs": [
+        "รถที่ต้องมุดเข้าไปนั่ง เช่น car (รถยนต์) taxi (แท็กซี่) ใช้ in ส่วนรถที่ยืนหรือเดินข้างในได้ เช่น bus (รถเมล์) train (รถไฟ) plane (เครื่องบิน) ใช้ on"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "จำทั้งก้อน"
+        ],
+        "rows": [
+          [
+            "on",
+            "on TV ทางทีวี, on the phone กำลังคุยโทรศัพท์, on the internet ในอินเทอร์เน็ต, on page 5 ที่หน้า 5"
+          ],
+          [
+            "in",
+            "in a photo ในรูป, in a book ในหนังสือ, in bed อยู่บนเตียง, in English เป็นภาษาอังกฤษ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "I left my phone _____ the taxi. (in / on)\nฉันลืมโทรศัพท์ไว้ในแท็กซี่",
+          "notes": [
+            "แท็กซี่ต้องก้มเข้าไปนั่ง",
+            "ใช้ in ถ้าใช้ on จะเหมือนวางไว้บนหลังคา"
+          ],
+          "answer": "I left my phone in the taxi."
+        },
+        {
+          "show": "I met an old friend _____ the plane. (at / on)\nฉันเจอเพื่อนเก่าบนเครื่องบิน",
+          "notes": [
+            "เครื่องบินลุกเดินได้",
+            "ใช้ on"
+          ],
+          "answer": "I met an old friend on the plane."
+        },
+        {
+          "show": "There is a good film _____ TV tonight. (on / in)\nคืนนี้มีหนังดีทางทีวี",
+          "notes": [
+            "ไทยพูดว่า ในทีวี เลยอยากใส่ in",
+            "อังกฤษใช้ on TV"
+          ],
+          "answer": "There is a good film on TV tonight."
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "แต่ละช่องว่างต้องใช้คำไหน",
+        "groups": [
+          "in",
+          "on",
+          "at"
+        ],
+        "items": [
+          {
+            "text": "They live in a small town _____ Japan.",
+            "group": 0,
+            "why": "Japan เป็นประเทศ ใช้ in แปลว่า พวกเขาอยู่เมืองเล็ก ๆ ในญี่ปุ่น"
+          },
+          {
+            "text": "There is some paint _____ your shirt.",
+            "group": 1,
+            "why": "สีเปื้อนติดอยู่กับผิวเสื้อ ใช้ on แปลว่า เสื้อคุณเปื้อนสี"
+          },
+          {
+            "text": "Her office is _____ the seventh floor.",
+            "group": 1,
+            "why": "ชั้นของตึกใช้ on แปลว่า ห้องทำงานเธออยู่ชั้นเจ็ด"
+          },
+          {
+            "text": "Turn left _____ the traffic lights.",
+            "group": 2,
+            "why": "ไฟจราจรเป็นจุดที่ต้องเลี้ยว ใช้ at แปลว่า เลี้ยวซ้ายตรงไฟจราจร"
+          },
+          {
+            "text": "There is no milk _____ the bottle.",
+            "group": 0,
+            "why": "นมอยู่ข้างในขวด ใช้ in แปลว่า ในขวดไม่มีนม"
+          },
+          {
+            "text": "My aunt lives _____ 9 Park Street.",
+            "group": 2,
+            "why": "มีเลขที่บ้านด้วย ใช้ at แปลว่า ป้าอยู่บ้านเลขที่ 9 ถนนพาร์ก"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "บอกเวลา: in เดือน ปี on วัน at นาฬิกา",
+      "paragraphs": [
+        "ช่วงยาวใช้ in วันหนึ่งวันใช้ on เวลาบนนาฬิกาใช้ at ยิ่งสั้นลงก็เปลี่ยนจาก in เป็น on เป็น at"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "ใช้กับ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "in",
+            "เดือน ฤดู ปี",
+            "in July ในเดือนกรกฎาคม, in winter ในฤดูหนาว, in 2020 ในปี 2020"
+          ],
+          [
+            "on",
+            "วัน วันที่ วันพิเศษ",
+            "on Friday วันศุกร์, on 4 July วันที่ 4 กรกฎาคม, on my birthday ในวันเกิดฉัน"
+          ],
+          [
+            "at",
+            "เวลาบนนาฬิกา",
+            "at 7.15 เจ็ดโมงสิบห้านาที"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The school was built _____ 1998. (in / on)\nโรงเรียนสร้างเมื่อปี 1998",
+          "notes": [
+            "1998 เป็นปี ช่วงยาว",
+            "ใช้ in"
+          ],
+          "answer": "The school was built in 1998."
+        },
+        {
+          "show": "The school opened _____ 3 March 1998. (in / on)\nโรงเรียนเปิดวันที่ 3 มีนาคม 1998",
+          "notes": [
+            "มีทั้งวัน เดือน และปี",
+            "เมื่อมีวันที่อยู่ด้วย นับเป็นวันหนึ่งวัน ใช้ on"
+          ],
+          "answer": "The school opened on 3 March 1998."
+        },
+        {
+          "show": "The last bus leaves _____ 10.30. (on / at)\nรถเมล์เที่ยวสุดท้ายออกสี่ทุ่มครึ่ง",
+          "notes": [
+            "10.30 เป็นเวลาบนนาฬิกา",
+            "ใช้ at"
+          ],
+          "answer": "The last bus leaves at 10.30."
+        }
+      ],
+      "list": [
+        "on Mondays ที่มี s แปลว่า ทุกวันจันทร์ ส่วน on Monday แปลว่า วันจันทร์นี้หรือวันจันทร์นั้น"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ช่วงของวัน: in the morning, at night, on Monday morning",
+      "paragraphs": [
+        "เช้า บ่าย เย็น ใช้ in the ส่วนกลางคืน เที่ยงวัน เที่ยงคืน ใช้ at",
+        "ถ้ามีชื่อวันนำหน้า เช่น Monday morning (เช้าวันจันทร์) ให้ดูชื่อวัน ใช้ on"
+      ],
+      "table": {
+        "head": [
+          "แบบ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "in the",
+            "in the morning ตอนเช้า, in the afternoon ตอนบ่าย, in the evening ตอนเย็น"
+          ],
+          [
+            "at",
+            "at night ตอนกลางคืน, at noon ตอนเที่ยง, at midnight ตอนเที่ยงคืน"
+          ],
+          [
+            "on + ชื่อวัน",
+            "on Tuesday afternoon บ่ายวันอังคาร, on Friday night คืนวันศุกร์"
+          ],
+          [
+            "at the end of",
+            "at the end of the month ตอนสิ้นเดือน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "I water the plants _____. (in the evening / on the evening)\nฉันรดน้ำต้นไม้ตอนเย็น",
+          "notes": [
+            "ตอนเย็นเฉย ๆ ไม่ได้บอกว่าวันไหน",
+            "ใช้ in the evening"
+          ],
+          "answer": "I water the plants in the evening."
+        },
+        {
+          "show": "I will water the plants _____ Sunday evening. (in / on)\nเย็นวันอาทิตย์ฉันจะรดน้ำต้นไม้",
+          "notes": [
+            "มี Sunday (วันอาทิตย์) อยู่หน้า evening",
+            "ใช้ on ตามชื่อวัน"
+          ],
+          "answer": "I will water the plants on Sunday evening."
+        },
+        {
+          "show": "Owls look for food _____ night. (in / at)\nนกฮูกหากินตอนกลางคืน",
+          "notes": [
+            "night ไม่ใช้แบบเดียวกับ morning",
+            "จำทั้งก้อนว่า at night"
+          ],
+          "answer": "Owls look for food at night."
+        }
+      ],
+      "list": [
+        "วันหยุดสุดสัปดาห์ คนอังกฤษพูด at the weekend คนอเมริกันพูด on the weekend ถูกทั้งคู่ บทนี้ไม่ให้เลือกระหว่างสองแบบนี้"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "next, last, this, every: ไม่ต้องใส่ in, on, at",
+      "paragraphs": [
+        "on Monday ถูก แต่ next Monday (วันจันทร์หน้า) ไม่มี on ถ้าหน้าคำบอกเวลามี next (หน้า) last (ที่แล้ว) this (นี้) every (ทุก) ไม่ต้องใส่บุพบท",
+        "today (วันนี้) tomorrow (พรุ่งนี้) yesterday (เมื่อวาน) tonight (คืนนี้) ก็ไม่ใส่เหมือนกัน"
+      ],
+      "examples": [
+        {
+          "show": "We went to the sea _____. (last weekend / at last weekend)\nสุดสัปดาห์ที่แล้วเราไปทะเล",
+          "notes": [
+            "มี last หน้าคำบอกเวลา",
+            "ไม่ใส่ at"
+          ],
+          "answer": "We went to the sea last weekend."
+        },
+        {
+          "show": "The driver checks the brakes _____. (every morning / in every morning)\nคนขับตรวจเบรกทุกเช้า",
+          "notes": [
+            "in the morning มี in แต่พอเปลี่ยนเป็น every morning ไม่ต้องมี",
+            "ใช้ every morning"
+          ],
+          "answer": "The driver checks the brakes every morning."
+        },
+        {
+          "show": "The driver checks the brakes _____. (every stop / at every stop)\nคนขับตรวจเบรกทุกป้ายที่จอด",
+          "notes": [
+            "มี every เหมือนกัน แต่ stop (ป้ายจอด) เป็นที่ ไม่ใช่เวลา",
+            "ที่ที่เป็นจุดยังต้องมี at กฎนี้ใช้กับคำบอกเวลาเท่านั้น"
+          ],
+          "answer": "The driver checks the brakes at every stop."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "between ระหว่างสองสิ่ง among อยู่ในกลุ่ม และคำบอกตำแหน่งอีก 6 คำ",
+      "paragraphs": [
+        "between แปลว่า ระหว่าง ใช้เมื่อมีสองฝั่ง มักเห็น between A and B ส่วน among แปลว่า ท่ามกลาง อยู่ในกลุ่มที่มีหลายคนหลายสิ่ง",
+        "คำบอกตำแหน่งที่เจอบ่อยยังมีอีก 6 คำ ใช้วางหน้าคำนามเหมือนกัน ระวัง in front of (ข้างหน้า) ต้องเขียนครบสามคำ"
+      ],
+      "examples": [
+        {
+          "show": "The river runs _____ the two villages. (between / among)\nแม่น้ำไหลผ่านระหว่างสองหมู่บ้าน",
+          "notes": [
+            "the two villages มีสองหมู่บ้าน คนละฝั่ง",
+            "ใช้ between"
+          ],
+          "answer": "The river runs between the two villages."
+        },
+        {
+          "show": "She found a gold ring _____ the old clothes. (between / among)\nเธอเจอแหวนทองอยู่ในกองเสื้อผ้าเก่า",
+          "notes": [
+            "เสื้อผ้ามีหลายตัว อยู่รวมกันเป็นกอง",
+            "ใช้ among"
+          ],
+          "answer": "She found a gold ring among the old clothes."
+        },
+        {
+          "show": "The doctor is free _____ ten and eleven. (between / among)\nหมอว่างระหว่างสิบโมงถึงสิบเอ็ดโมง",
+          "notes": [
+            "มี ten and eleven สองเวลา หัวกับท้าย",
+            "between ... and ใช้กับเวลาได้ด้วย"
+          ],
+          "answer": "The doctor is free between ten and eleven."
+        },
+        {
+          "show": "There is a clock _____ the door. Look up and you will see it. (above / below)\nมีนาฬิกาอยู่เหนือประตู เงยหน้าขึ้นแล้วจะเห็น",
+          "notes": [
+            "Look up (เงยหน้ามอง) บอกว่านาฬิกาอยู่สูงกว่าประตู",
+            "ใช้ above"
+          ],
+          "answer": "There is a clock above the door."
+        }
+      ],
+      "list": [
+        "ถ้ามีสามสิ่งขึ้นไปแต่บอกชื่อทีละสิ่ง คนอังกฤษก็ใช้ between ได้ บทนี้ไม่ถามกรณีนั้น"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "next to",
+            "ข้าง ๆ ติดกับ",
+            "next to the door ข้างประตู"
+          ],
+          [
+            "in front of",
+            "ข้างหน้า",
+            "in front of the house หน้าบ้าน"
+          ],
+          [
+            "behind",
+            "ข้างหลัง",
+            "behind the curtain หลังผ้าม่าน"
+          ],
+          [
+            "under",
+            "ใต้",
+            "under the table ใต้โต๊ะ"
+          ],
+          [
+            "above",
+            "อยู่สูงกว่า เหนือ",
+            "above the clouds เหนือเมฆ"
+          ],
+          [
+            "below",
+            "อยู่ต่ำกว่า",
+            "the words below the picture ข้อความใต้รูป"
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "The party is _____ the top floor of the hotel, and it starts _____ 8 p.m.\n(1) in / at\n(2) on / on\n(3) on / at\n(4) at / in",
+      "steps": [
+        "ทำทีละช่อง ช่องแรกตามด้วย the top floor (ชั้นบนสุด) ชั้นของตึกใช้ on",
+        "ตัดข้อ 1 ที่ขึ้นต้นด้วย in และข้อ 4 ที่ขึ้นต้นด้วย at เหลือข้อ 2 กับข้อ 3",
+        "ช่องหลังตามด้วย 8 p.m. (สองทุ่ม) เป็นเวลาบนนาฬิกา ใช้ at"
+      ],
+      "answer": "ข้อ 3 on / at แปลว่า งานเลี้ยงอยู่ชั้นบนสุดของโรงแรม เริ่มสองทุ่ม"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "My uncle came back from Canada _____.\n(last night / at last night / on last night / in last night)",
+      "given": [
+        "night (กลางคืน) เฉย ๆ ใช้ at จึงตัด on กับ in ได้ก่อน",
+        "แต่หน้า night มีคำว่า last (ที่แล้ว) อยู่ด้วย"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "at last night",
+            "why": "at night ถูก แต่พอมี last แล้วต้องเอา at ออก"
+          },
+          {
+            "text": "last night",
+            "why": "มี last หน้าคำบอกเวลา ไม่ใส่บุพบท แปลว่า ลุงกลับมาจากแคนาดาเมื่อคืน"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "The swimming pool is _____ the bottom of the hill.",
+      "given": [
+        "the bottom of the hill แปลว่า ตีนเขา เป็นจุดหนึ่งของเขา"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "in",
+            "why": "สระไม่ได้อยู่ข้างในตัวเขา"
+          },
+          {
+            "text": "to",
+            "why": "to ใช้กับการไปหา แต่สระอยู่ที่นั่นแล้ว"
+          },
+          {
+            "text": "between",
+            "why": "between ต้องมีสองฝั่ง แต่ที่นี่มีที่เดียว"
+          },
+          {
+            "text": "at",
+            "why": "the bottom of, the top of, the end of ใช้ at แปลว่า สระว่ายน้ำอยู่ตีนเขา"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "My parents got married _____ a rainy day in 1985.",
+        "options": [
+          {
+            "text": "in",
+            "why": "1985 ใช้ in ก็จริง แต่ in ตัวนั้นมีอยู่แล้ว ช่องว่างตามด้วย day"
+          },
+          {
+            "text": "at",
+            "why": "at ใช้กับเวลาบนนาฬิกา แต่ตรงนี้เป็นวัน"
+          },
+          {
+            "text": "on",
+            "why": "คำที่ตามมาคือ a rainy day (วันฝนตกวันหนึ่ง) เป็นวัน ใช้ on แปลว่า พ่อแม่แต่งงานกันในวันฝนตกวันหนึ่งเมื่อปี 1985"
+          },
+          {
+            "text": "between",
+            "why": "between ต้องมีสองวัน แต่มีวันเดียว"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Can you see the old man _____ this photo? That is my grandfather.",
+        "options": [
+          {
+            "text": "in",
+            "why": "คนอยู่ในรูป ใช้ in this photo แปลว่า เห็นคนแก่ในรูปนี้ไหม นั่นปู่ฉัน"
+          },
+          {
+            "text": "at",
+            "why": "at ใช้กับจุดหรือที่นัดพบ ไม่ใช้กับรูป"
+          },
+          {
+            "text": "to",
+            "why": "to ใช้กับการไปหาที่ใด"
+          },
+          {
+            "text": "among",
+            "why": "among ต้องตามด้วยหลายสิ่ง แต่รูปมีใบเดียว"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The hotel gives free coffee to its guests _____.",
+        "options": [
+          {
+            "text": "in every morning",
+            "why": "in the morning ถูก แต่มี every แล้วต้องเอา in ออก"
+          },
+          {
+            "text": "at the morning",
+            "why": "ตอนเช้าใช้ in the morning ไม่ใช้ at"
+          },
+          {
+            "text": "on every mornings",
+            "why": "มี every ไม่ใส่ on และหลัง every คำนามไม่เติม s"
+          },
+          {
+            "text": "every morning",
+            "why": "every อยู่หน้าคำบอกเวลา ไม่ใส่บุพบท แปลว่า โรงแรมแจกกาแฟฟรีให้แขกทุกเช้า"
+          }
+        ],
+        "answer": 3
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี แยกเป็นที่กับเวลาก่อน",
+    "question": "Our plane arrives _____ Seoul _____ Friday morning.\n(1) to / in\n(2) at / in\n(3) in / on\n(4) to / on",
+    "steps": [
+      "ช่องแรกตามด้วย Seoul (โซล) เป็นที่ ช่องหลังตามด้วย Friday morning (เช้าวันศุกร์) เป็นเวลา",
+      "กริยาคือ arrives (มาถึง) ไม่ใช้ to ตัดข้อ 1 กับข้อ 4",
+      "โซลเป็นเมือง ใช้ in ไม่ใช้ at เหลือข้อ 3",
+      "ตรวจช่องหลัง มีชื่อวัน Friday นำหน้า morning ใช้ on ตรงกับข้อ 3"
+    ],
+    "answer": "ข้อ 3 in / on แปลว่า เครื่องบินของเราถึงโซลเช้าวันศุกร์"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gin-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.preposition",
+        "stem": "My birthday is _____ August.",
+        "choices": [
+          "on",
+          "at",
+          "in",
+          "to"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำหลังช่องว่างคือ August เดือนสิงหาคม",
+          "เดือนใช้ in",
+          "แปลว่า วันเกิดฉันอยู่ในเดือนสิงหาคม"
+        ],
+        "trap": "เห็น birthday (วันเกิด) แล้วใส่ on เพราะคิดว่าเป็นวัน",
+        "why": [
+          "on ใช้เมื่อมีวันที่ด้วย เช่น on 5 August",
+          "at ใช้กับเวลาบนนาฬิกา",
+          "August (สิงหาคม) เป็นเดือน ใช้ in",
+          "to ไม่ใช้บอกว่าอยู่ในเดือนไหน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.preposition",
+        "stem": "There is a picture of my parents _____ the wall.",
+        "choices": [
+          "in",
+          "on",
+          "to",
+          "between"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำหลังช่องว่างคือ the wall (ผนัง)",
+          "รูปติดอยู่กับผิว ใช้ on",
+          "แปลว่า มีรูปพ่อแม่ฉันอยู่บนผนัง"
+        ],
+        "trap": "คิดว่า on ต้องวางอยู่ข้างบนเท่านั้น",
+        "why": [
+          "รูปไม่ได้อยู่ข้างในผนัง",
+          "รูปติดอยู่กับผิวผนัง ใช้ on",
+          "to ใช้กับการไปหาที่ใด",
+          "between ต้องมีสองฝั่ง แต่ผนังมีด้านเดียว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.preposition",
+        "stem": "The post office closes _____ 4.30 p.m.",
+        "choices": [
+          "on",
+          "in",
+          "among",
+          "at"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำหลังช่องว่างคือ 4.30 p.m. (สี่โมงครึ่งตอนเย็น)",
+          "เวลาบนนาฬิกาใช้ at",
+          "แปลว่า ไปรษณีย์ปิดสี่โมงครึ่ง"
+        ],
+        "trap": "ไทยพูดว่า ปิดสี่โมงครึ่ง ไม่มีคำคั่น จึงไม่รู้ว่าจะใส่อะไร",
+        "why": [
+          "on ใช้กับวัน ไม่ใช้กับเวลาบนนาฬิกา",
+          "in ใช้กับช่วงยาว เช่น เดือนหรือปี",
+          "among ใช้กับกลุ่มคนหรือสิ่งของ",
+          "4.30 p.m. เป็นเวลาบนนาฬิกา ใช้ at"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.preposition",
+        "stem": "We have two weeks' holiday, and we want to visit three cities _____.",
+        "choices": [
+          "in Vietnam",
+          "on Vietnam",
+          "at Vietnam",
+          "to Vietnam"
+        ],
+        "answer": 0,
+        "steps": [
+          "สามเมืองนี้อยู่ข้างในประเทศเวียดนาม",
+          "ประเทศใช้ in",
+          "แปลว่า เรามีวันหยุดสองสัปดาห์ และอยากเที่ยวสามเมืองในเวียดนาม"
+        ],
+        "trap": "เห็นว่าเป็นเรื่องเดินทาง เลยเลือก to",
+        "why": [
+          "เวียดนามเป็นประเทศ ใช้ in",
+          "on ใช้กับผิว ชั้นของตึก หรือถนน ไม่ใช้กับประเทศ",
+          "at ใช้กับจุด แต่ประเทศเป็นพื้นที่ใหญ่",
+          "visit three cities บอกว่าเมืองอยู่ที่ไหน ไม่ได้บอกว่าไปหาที่ใด"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.preposition",
+        "stem": "My flat is _____ the fifth floor, so I always use the lift.",
+        "choices": [
+          "in",
+          "on",
+          "at",
+          "among"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำหลังช่องว่างคือ the fifth floor (ชั้นห้า)",
+          "ชั้นของตึกใช้ on",
+          "แปลว่า ห้องฉันอยู่ชั้นห้า เลยใช้ลิฟต์ตลอด"
+        ],
+        "trap": "ห้องอยู่ในตึก เลยเลือก in โดยไม่ดูคำว่า floor",
+        "why": [
+          "ไทยพูดว่า ในชั้นห้า ได้ แต่อังกฤษใช้ on",
+          "ชั้นของตึกใช้ on",
+          "at ใช้กับจุดหรือเลขที่บ้าน ไม่ใช้กับชั้น",
+          "among ใช้กับกลุ่มคนหรือสิ่งของ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.preposition",
+        "stem": "We are going to paint the kitchen _____.",
+        "choices": [
+          "on next Sunday",
+          "at next Sunday",
+          "in next Sunday",
+          "next Sunday"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำบอกเวลาคือ next Sunday (วันอาทิตย์หน้า)",
+          "next ไม่ใช้คู่กับ in, on, at",
+          "แปลว่า วันอาทิตย์หน้าเราจะทาสีครัว"
+        ],
+        "trap": "จำว่าชื่อวันใช้ on แล้วใส่ on โดยไม่ดูคำว่า next",
+        "why": [
+          "on Sunday ถูก แต่พอมี next ต้องเอา on ออก",
+          "วันไม่ใช้ at และมี next แล้วไม่ต้องใส่อะไร",
+          "วันไม่ใช้ in และมี next แล้วไม่ต้องใส่อะไร",
+          "มี next หน้าคำบอกเวลา ไม่ใส่บุพบท"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.preposition",
+        "stem": "The baby was born _____ 3 a.m. _____ 9 July.",
+        "choices": [
+          "on / at",
+          "at / in",
+          "at / on",
+          "in / on"
+        ],
+        "answer": 2,
+        "steps": [
+          "ช่องแรกตามด้วย 3 a.m. (ตีสาม) ใช้ at",
+          "ช่องหลังตามด้วย 9 July (วันที่ 9 กรกฎาคม) มีวันที่ ใช้ on",
+          "แปลว่า ทารกเกิดตอนตีสาม วันที่ 9 กรกฎาคม"
+        ],
+        "trap": "เห็น July เป็นเดือน แล้วใส่ in โดยไม่ดูเลข 9",
+        "why": [
+          "สลับกัน เวลาบนนาฬิกาใช้ at วันที่ใช้ on",
+          "ช่องแรกถูก แต่ 9 July มีวันที่ด้วย ไม่ใช่แค่เดือน",
+          "3 a.m. เป็นเวลาบนนาฬิกา 9 July เป็นวันที่",
+          "ช่องหลังถูก แต่เวลาบนนาฬิกาไม่ใช้ in"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.preposition",
+        "stem": "Nobody answered the door. I think they are not _____.",
+        "choices": [
+          "at home",
+          "in home",
+          "to home",
+          "on home"
+        ],
+        "answer": 0,
+        "steps": [
+          "answered the door แปลว่า มาเปิดประตู ไม่มีใครมาเปิด แปลว่าไม่อยู่บ้าน",
+          "อยู่บ้าน ใช้ at home",
+          "แปลว่า ไม่มีใครมาเปิดประตู ฉันว่าพวกเขาไม่อยู่บ้าน"
+        ],
+        "trap": "คิดว่าอยู่ในบ้าน เลยเลือก in",
+        "why": [
+          "อยู่บ้าน ใช้ at home ทั้งก้อน",
+          "home ไม่ใช้กับ in ต้องเป็น at home",
+          "to ใช้กับการไปหา แต่ตรงนี้บอกว่าอยู่หรือไม่อยู่",
+          "on ใช้กับผิวหรือชั้นของตึก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "The teacher was ready to help us _____ step of the work.",
+        "choices": [
+          "to every",
+          "into every",
+          "among every",
+          "at every"
+        ],
+        "answer": 3,
+        "steps": [
+          "step of the work แปลว่า ขั้นของงาน ไม่ใช่คำบอกเวลา จึงยังต้องมีบุพบท",
+          "ขั้นหนึ่งของงานมองเป็นจุด ใช้ at เหมือน at every stage (ทุกขั้น)",
+          "แปลว่า ครูพร้อมช่วยเราทุกขั้นของงาน"
+        ],
+        "trap": "แปลคำว่า ทุกขั้น แล้วไม่รู้ว่าต้องมีคำนำหน้า",
+        "why": [
+          "to ใช้กับการไปหา ไม่ใช้บอกว่าอยู่ในขั้นไหน",
+          "into แปลว่า เข้าไปข้างใน แต่ครูไม่ได้เดินเข้าไปในขั้นของงาน",
+          "among ต้องตามด้วยกลุ่มหลายสิ่ง แต่ every step คิดทีละขั้น",
+          "step (ขั้น) มองเป็นจุดหนึ่งของงาน ใช้ at"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "The library is _____ the bank and the post office, so you can walk to both.",
+        "choices": [
+          "among",
+          "between",
+          "on",
+          "to"
+        ],
+        "answer": 1,
+        "steps": [
+          "หลังช่องว่างมี A and B คือธนาคารกับไปรษณีย์",
+          "อยู่ตรงกลางของสองที่ ใช้ between",
+          "แปลว่า ห้องสมุดอยู่ระหว่างธนาคารกับไปรษณีย์ เดินไปได้ทั้งสองที่"
+        ],
+        "trap": "แปล among กับ between ว่า ระหว่าง เหมือนกัน",
+        "why": [
+          "among ใช้กับกลุ่ม แต่ตรงนี้บอกสองที่ สองฝั่ง",
+          "มีสองที่คือ the bank กับ the post office ใช้ between",
+          "on ใช้กับผิวหรือถนน ไม่ใช้กับอาคารสองหลัง",
+          "to ใช้กับการไปหา แต่ห้องสมุดตั้งอยู่แล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "We arrived _____ the airport two hours before our flight.",
+        "choices": [
+          "to",
+          "at",
+          "for",
+          "on"
+        ],
+        "answer": 1,
+        "steps": [
+          "กริยาคือ arrived (มาถึง) ตัด to ทิ้ง",
+          "the airport (สนามบิน) เป็นอาคาร ใช้ at",
+          "แปลว่า เราถึงสนามบินสองชั่วโมงก่อนเครื่องออก"
+        ],
+        "trap": "แปลคำว่า ถึง เป็น to",
+        "why": [
+          "ไทยพูดว่า มาถึง เลยอยากใส่ to แต่ arrive ไม่ใช้ to",
+          "arrive กับอาคารหรือจุด ใช้ at",
+          "for แปลว่า สำหรับ arrive for ไม่ได้บอกว่าถึงที่ไหน",
+          "on ใช้กับผิวหรือวัน ไม่ใช้กับสนามบิน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "I like to drink coffee _____, but never at night.",
+        "choices": [
+          "at the morning",
+          "on the morning",
+          "in the morning",
+          "in morning"
+        ],
+        "answer": 2,
+        "steps": [
+          "morning (ตอนเช้า) เฉย ๆ ไม่มีชื่อวัน",
+          "เช้า บ่าย เย็น ใช้ in the",
+          "แปลว่า ฉันชอบดื่มกาแฟตอนเช้า แต่ไม่ดื่มตอนกลางคืนเลย"
+        ],
+        "trap": "เห็น at night แล้วใช้ at กับ morning ด้วย",
+        "why": [
+          "at ใช้กับ night, noon, midnight ไม่ใช้กับ morning",
+          "on ใช้เมื่อบอกด้วยว่าเช้าวันไหน",
+          "ตอนเช้า ใช้ in the morning",
+          "ต้องมี the เป็น in the morning"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "The clinic is always closed _____ Sunday afternoon.",
+        "choices": [
+          "on",
+          "in",
+          "at",
+          "to"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำหลังช่องว่างคือ Sunday afternoon (บ่ายวันอาทิตย์)",
+          "มีชื่อวันนำหน้า ให้ใช้ on ตามชื่อวัน",
+          "แปลว่า คลินิกปิดบ่ายวันอาทิตย์เสมอ"
+        ],
+        "trap": "ดูแต่ afternoon แล้วใช้ in",
+        "why": [
+          "มีชื่อวัน Sunday นำหน้า afternoon ใช้ on",
+          "in the afternoon ถูก แต่ตรงนี้มีชื่อวัน",
+          "at ใช้กับ noon หรือ night ไม่ใช้กับบ่ายวันอาทิตย์",
+          "to ไม่ใช้บอกว่าปิดวันไหน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "The course starts _____ June, and the first class is _____ a Tuesday.",
+        "choices": [
+          "on / in",
+          "in / on",
+          "in / in",
+          "on / on"
+        ],
+        "answer": 1,
+        "steps": [
+          "June (มิถุนายน) เป็นเดือน ใช้ in",
+          "a Tuesday (วันอังคารวันหนึ่ง) เป็นวัน ใช้ on",
+          "แปลว่า คอร์สเริ่มเดือนมิถุนายน ครั้งแรกเรียนวันอังคาร"
+        ],
+        "trap": "รู้ว่าใช้ in กับ on แต่ใส่สลับช่อง",
+        "why": [
+          "สลับกัน เดือนใช้ in วันใช้ on",
+          "June เป็นเดือน a Tuesday เป็นวัน",
+          "ช่องแรกถูก แต่วันอังคารต้องใช้ on",
+          "ช่องหลังถูก แต่ June เป็นเดือน ไม่มีวันที่ ใช้ in"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "There was only one woman _____ the twenty drivers.",
+        "choices": [
+          "between",
+          "on",
+          "to",
+          "among"
+        ],
+        "answer": 3,
+        "steps": [
+          "the twenty drivers (คนขับยี่สิบคน) เป็นกลุ่มหลายคน",
+          "อยู่ในกลุ่ม ใช้ among",
+          "แปลว่า ในคนขับยี่สิบคน มีผู้หญิงแค่คนเดียว"
+        ],
+        "trap": "แปลว่า ระหว่าง แล้วเลือก between โดยไม่นับคน",
+        "why": [
+          "between ใช้กับสองฝั่ง ไม่ใช่กลุ่มยี่สิบคน",
+          "on ใช้กับผิวหรือวัน ไม่ใช้กับกลุ่มคน",
+          "to ใช้กับการไปหา ไม่ได้บอกว่าอยู่ในกลุ่ม",
+          "คนขับยี่สิบคนเป็นกลุ่ม อยู่ในกลุ่มนั้นใช้ among"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "Sorry, I can't hear you well. I'm _____ the bus, and the children behind me are singing.",
+        "choices": [
+          "to",
+          "at",
+          "on",
+          "between"
+        ],
+        "answer": 2,
+        "steps": [
+          "คนพูดนั่งอยู่บนรถเมล์แล้ว",
+          "bus, train, plane ใช้ on",
+          "แปลว่า ขอโทษ ได้ยินไม่ค่อยชัด ฉันอยู่บนรถเมล์ เด็กข้างหลังกำลังร้องเพลง"
+        ],
+        "trap": "จำ at the bus stop ได้ แล้วใช้ at กับ bus",
+        "why": [
+          "to ใช้กับการไปหา แต่ตอนนี้อยู่บนรถแล้ว",
+          "at ใช้กับจุด เช่น at the bus stop (ที่ป้ายรถเมล์) ไม่ใช้กับตัวรถ",
+          "รถเมล์ลุกเดินได้ ใช้ on",
+          "between ต้องมีรถสองคัน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gin-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.preposition",
+        "stem": "Which marked part is NOT correct?\n[(A) On last Friday], we had lunch [(B) at] a restaurant [(C) on] the second floor [(D) of] a hotel.",
+        "choices": [
+          "(A) On last Friday",
+          "(B) at",
+          "(C) on",
+          "(D) of"
+        ],
+        "answer": 0,
+        "steps": [
+          "ตรวจคำบอกเวลาก่อน last Friday (วันศุกร์ที่แล้ว) ไม่ใช้ On",
+          "at a restaurant และ on the second floor ถูกทั้งคู่",
+          "แปลว่า วันศุกร์ที่แล้วเรากินมื้อเที่ยงที่ร้านอาหารชั้นสองของโรงแรม"
+        ],
+        "trap": "เห็น Friday แล้วคิดว่า On ถูกแน่",
+        "why": [
+          "มี last แล้วไม่ใส่ On ต้องเป็น Last Friday",
+          "ร้านอาหารเป็นจุดที่ไปกินข้าว ใช้ at ถูกแล้ว",
+          "ชั้นของตึกใช้ on ถูกแล้ว",
+          "the second floor of a hotel แปลว่า ชั้นสองของโรงแรม ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gin-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.preposition",
+        "stem": "A: \"I'll wait for you between the school and the market.\"\nB: \"I'll wait for you at the market.\"\n\nYour friend is at the school now. Which message tells him to walk all the way to the market?",
+        "choices": [
+          "Only B",
+          "Only A",
+          "Both A and B",
+          "Neither A nor B"
+        ],
+        "answer": 0,
+        "steps": [
+          "A between the school and the market แปลว่า ระหว่างโรงเรียนกับตลาด คนรออยู่กลางทาง",
+          "B at the market แปลว่า ที่ตลาด คนรออยู่ที่ตลาดเลย",
+          "all the way to the market แปลว่า ไปจนถึงตลาด จึงเป็น B เท่านั้น"
+        ],
+        "trap": "เห็น the market ในสองประโยค แล้วคิดว่าต้องไปถึงตลาดทั้งคู่",
+        "why": [
+          "at the market แปลว่า รออยู่ที่ตลาด เพื่อนต้องเดินไปจนถึงตลาด",
+          "between แปลว่า ระหว่าง จุดรออยู่กลางทาง ยังไม่ถึงตลาด",
+          "A รออยู่กลางทาง เพื่อนเดินไม่ต้องถึงตลาด",
+          "B บอกว่ารอที่ตลาด เพื่อนจึงต้องเดินไปถึงตลาด"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "gin-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.preposition",
+        "stem": "\"We can meet _____.\"\n\nWhich words fit the blank?\n\n(1) on Friday evening\n(2) this Friday\n(3) in Friday\n(4) at noon",
+        "choices": [
+          "(1) and (4)",
+          "(1), (2) and (3)",
+          "(1), (2) and (4)",
+          "(2) and (4)"
+        ],
+        "answer": 2,
+        "steps": [
+          "(1) เย็นวันศุกร์ มีชื่อวัน ใช้ on ถูก (2) มี this ไม่ใส่บุพบท ถูก",
+          "(3) วันไม่ใช้ in ผิด (4) ตอนเที่ยงใช้ at noon ถูก",
+          "แปลว่า เราเจอกันได้ตอน ..."
+        ],
+        "trap": "คิดว่า this Friday ขาด on",
+        "why": [
+          "this Friday ก็ถูก เพราะมี this ไม่ต้องใส่บุพบท",
+          "in Friday ผิด วันใช้ on และ at noon ก็ถูก",
+          "มีแค่ in Friday ที่ผิด",
+          "on Friday evening ก็ถูก มีชื่อวัน ใช้ on"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "gin-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.preposition",
+        "stem": "Which sentence has a mistake?",
+        "choices": [
+          "The rain stopped at midnight.",
+          "We had a picnic on New Year's Day.",
+          "The sun is very hot in April.",
+          "She goes to the gym in every evening."
+        ],
+        "answer": 3,
+        "steps": [
+          "ดูคำบอกเวลาทีละประโยค",
+          "every evening (ทุกเย็น) ไม่ใส่ in",
+          "แปลว่า เธอไปยิมทุกเย็น"
+        ],
+        "trap": "เห็น in กับ evening แล้วคิดว่าถูกเหมือน in the evening",
+        "why": [
+          "เที่ยงคืนใช้ at ถูกแล้ว แปลว่า ฝนหยุดตอนเที่ยงคืน",
+          "วันปีใหม่เป็นวันหนึ่งวัน ใช้ on ถูกแล้ว",
+          "เดือนใช้ in ถูกแล้ว แปลว่า แดดเดือนเมษายนร้อนมาก",
+          "มี every แล้วไม่ใส่ in ต้องเป็น every evening"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-inonat-t01",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "Which three time phrases are all correct?",
+        "choices": [
+          "on 2010 / on 5 May / at noon",
+          "in 2010 / on 5 May / at noon",
+          "in 2010 / in 5 May / at noon",
+          "in 2010 / on 5 May / in noon"
+        ],
+        "answer": 1,
+        "steps": [
+          "แยกทีละคำ 2010 เป็นปี 5 May เป็นวันที่ noon คือเที่ยงวัน",
+          "ปีใช้ in วันที่ใช้ on เที่ยงวันใช้ at"
+        ],
+        "trap": "ตรวจแค่สองคำแรกแล้วเลือก",
+        "why": [
+          "ปีต้องใช้ in 2010",
+          "ปีใช้ in วันที่ใช้ on เที่ยงวันใช้ at",
+          "มีวันที่ 5 ต้องใช้ on 5 May",
+          "เที่ยงวันใช้ at noon"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-inonat-t02",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "in the morning / at the evening / on Monday / at night / in Friday / at 9 o'clock\n\nHow many of these phrases are correct?",
+        "choices": [
+          "Four",
+          "Three",
+          "Five",
+          "Two"
+        ],
+        "answer": 0,
+        "steps": [
+          "เช้า เย็น ใช้ in the จึงเป็น in the evening ไม่ใช่ at the evening",
+          "ชื่อวันใช้ on จึงเป็น on Friday ไม่ใช่ in Friday",
+          "ที่เหลือสี่คำถูก"
+        ],
+        "trap": "คิดว่า at night ผิด เพราะ morning ใช้ in",
+        "why": [
+          "ถูก in the morning, on Monday, at night, at 9 o'clock",
+          "นับขาดไปหนึ่ง at night ก็ถูก",
+          "ผิดสองคำ at the evening ต้องใช้ in และ in Friday ต้องใช้ on",
+          "ที่ผิดมีสองคำ ที่ถูกมีสี่คำ"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-inonat-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "Put these words in the right order.\n\nat / on / the train / leaves / 5.20 / Monday mornings",
+        "choices": [
+          "The train leaves on 5.20 at Monday mornings.",
+          "The train at leaves 5.20 on Monday mornings.",
+          "The train leaves 5.20 at on Monday mornings.",
+          "The train leaves at 5.20 on Monday mornings."
+        ],
+        "answer": 3,
+        "steps": [
+          "ขึ้นต้นด้วยประธานและกริยา The train leaves",
+          "จับคู่ at 5.20 และ on Monday mornings",
+          "at กับ on อยู่หน้าคำบอกเวลาเสมอ"
+        ],
+        "trap": "เรียงประธานกับกริยาถูก แต่จับคู่ at กับ on ผิด",
+        "why": [
+          "สลับกัน 5.20 ใช้ at ส่วน Monday mornings ใช้ on",
+          "at ต้องติดหน้า 5.20 ไม่ใช่หน้ากริยา",
+          "at ต้องอยู่หน้า 5.20 ไม่ใช่ข้างหลัง",
+          "เวลาใช้ at วันใช้ on แปลว่า ทุกเช้าวันจันทร์รถไฟออกตีห้ายี่สิบ"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-inonat-t04",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.preposition",
+        "stem": "Your friend is waiting for you. He calls while you are sitting in the back of a taxi.\n\nWhat do you say?",
+        "choices": [
+          "I'm in a taxi. I'll be there soon.",
+          "I'm on a taxi. I'll be there soon.",
+          "I'm at a taxi. I'll be there soon.",
+          "I'm to a taxi. I'll be there soon."
+        ],
+        "answer": 0,
+        "steps": [
+          "sitting in the back of a taxi แปลว่า นั่งอยู่เบาะหลังแท็กซี่",
+          "รถยนต์และแท็กซี่ใช้ in"
+        ],
+        "trap": "ไทยพูดว่า อยู่บนรถ เลยใช้ on",
+        "why": [
+          "แท็กซี่ต้องเข้าไปนั่ง ใช้ in แปลว่า ฉันอยู่ในแท็กซี่ เดี๋ยวถึง",
+          "on a taxi เหมือนอยู่บนหลังคารถ",
+          "at ใช้กับจุด ไม่ใช้กับการนั่งอยู่ในรถ",
+          "to ใช้กับการไปหา แต่ตอนนี้นั่งอยู่แล้ว"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-inonat-t05",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "The missing word is \"among.\"\n\nWhich sentence is it?",
+        "choices": [
+          "I found your letter _____ the old newspapers.",
+          "The boat goes _____ Krabi and Phuket.",
+          "The car stopped _____ the red light.",
+          "The shop is _____ the second floor."
+        ],
+        "answer": 0,
+        "steps": [
+          "among แปลว่า ท่ามกลาง อยู่ในกลุ่มหลายสิ่ง",
+          "หากลุ่มหลายสิ่ง ได้ the old newspapers (หนังสือพิมพ์เก่าหลายฉบับ)",
+          "แปลว่า ฉันเจอจดหมายคุณอยู่ในกองหนังสือพิมพ์เก่า"
+        ],
+        "trap": "เห็น Krabi and Phuket แล้วคิดว่า among แปลว่า ระหว่าง",
+        "why": [
+          "หนังสือพิมพ์เก่าหลายฉบับเป็นกอง ใช้ among",
+          "สองที่ A and B ต้องเป็น between",
+          "ไฟแดงเป็นจุด ต้องเป็น at",
+          "ชั้นของตึก ต้องเป็น on"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-inonat-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "\"We met him last Friday.\"\n\nWhy is there no \"on\" before \"last Friday\"?",
+        "choices": [
+          "The meeting is over.",
+          "\"Last\" comes before the day.",
+          "\"Friday\" is at the end.",
+          "\"Him\" comes before it."
+        ],
+        "answer": 1,
+        "steps": [
+          "on Friday มี on แต่ last Friday ไม่มี สิ่งที่ต่างคือคำว่า last",
+          "last, next, this, every ทำให้ไม่ต้องใส่บุพบท",
+          "แปลว่า เราเจอเขาเมื่อวันศุกร์ที่แล้ว"
+        ],
+        "trap": "คิดว่าเกี่ยวกับเรื่องที่จบไปแล้ว",
+        "why": [
+          "เรื่องจบแล้วก็ใช้ on ได้ เช่น We met him on Friday.",
+          "มี last, next, this, every หน้าคำบอกเวลา ไม่ใส่บุพบท",
+          "on Friday อยู่ท้ายประโยคก็ได้ ตำแหน่งไม่เกี่ยว",
+          "คำว่า him ไม่มีผลกับการใส่ on"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-inonat-t07",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.preposition",
+        "stem": "\"The bus arrived to Chiang Mai at six in the morning.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Change \"to\" to \"on.\"",
+          "Change \"at\" to \"on.\"",
+          "Change \"to\" to \"in.\"",
+          "Change \"in\" to \"at.\""
+        ],
+        "answer": 2,
+        "steps": [
+          "ตรวจทีละคำ at six ถูก in the morning ถูก",
+          "arrived to ผิด arrive กับเมืองใช้ in",
+          "แปลว่า รถบัสถึงเชียงใหม่ตอนหกโมงเช้า"
+        ],
+        "trap": "แปลว่า มาถึง แล้วมองข้าม to",
+        "why": [
+          "on ไม่ใช้กับเมือง",
+          "six คือหกโมง เวลาบนนาฬิกาใช้ at ถูกแล้ว",
+          "arrive กับชื่อเมืองใช้ in",
+          "in the morning ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-inonat-t08",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.preposition",
+        "stem": "A: \"We clean the pool every week.\"\nB: \"We clean the pool at every stage of the repairs.\"\n\nWhy does B need \"at,\" but A does not?",
+        "choices": [
+          "\"Stage\" comes before \"of\"; \"week\" does not.",
+          "\"Week\" is a time; \"stage\" is a point in the work.",
+          "Sentence B is longer than sentence A.",
+          "The repairs are more important than the pool."
+        ],
+        "answer": 1,
+        "steps": [
+          "A every week (ทุกสัปดาห์) เป็นเวลา ไม่ใส่บุพบท",
+          "B every stage of the repairs (ทุกขั้นของงานซ่อม) เป็นจุดในงาน ใช้ at"
+        ],
+        "trap": "จำว่า every ไม่ใส่บุพบททุกกรณี",
+        "why": [
+          "of ไม่ได้ทำให้ต้องมี at ที่สำคัญคือคำว่า stage เป็นจุดหนึ่งของงาน",
+          "every หน้าคำบอกเวลาไม่ใส่บุพบท แต่ stage ไม่ใช่คำบอกเวลา",
+          "ความยาวไม่เกี่ยว",
+          "เรื่องไหนสำคัญกว่าไม่เกี่ยวกับการใส่ at"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-inonat-t09",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.preposition",
+        "stem": "The wedding is _____. We must leave home at six.",
+        "choices": [
+          "in Saturday morning",
+          "at Saturday morning",
+          "on Saturday in morning",
+          "on Saturday morning"
+        ],
+        "answer": 3,
+        "steps": [
+          "Saturday morning แปลว่า เช้าวันเสาร์ มีชื่อวัน ใช้ on",
+          "แปลว่า งานแต่งเช้าวันเสาร์ เราต้องออกจากบ้านหกโมง"
+        ],
+        "trap": "เห็น morning แล้วใส่ in",
+        "why": [
+          "in the morning ถูก แต่มีชื่อวัน ต้องใช้ on",
+          "at ใช้กับ night, noon หรือเวลาบนนาฬิกา",
+          "ใช้ก้อนเดียวว่า on Saturday morning ไม่ต้องมี in",
+          "มีชื่อวันนำหน้า ใช้ on"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-inonat-t10",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.preposition",
+        "stem": "A hotel sign says:\n\nBREAKFAST\n7.00 to 10.00, ground floor\n\nWhich sentences are true and correct?\n\n(1) Breakfast is on the ground floor.\n(2) Breakfast starts in seven o'clock.\n(3) The guests can eat breakfast at nine.",
+        "choices": [
+          "(1) and (2)",
+          "(2) and (3)",
+          "(1) and (3)",
+          "(1) only"
+        ],
+        "answer": 2,
+        "steps": [
+          "(1) ground floor (ชั้นล่าง) ใช้ on ถูก",
+          "(2) seven o'clock ต้องใช้ at จึงผิด",
+          "(3) at nine ถูก และตรงกับเวลาในป้าย"
+        ],
+        "trap": "ดูแค่ว่าตรงกับป้าย ไม่ได้ตรวจ in ในประโยค (2)",
+        "why": [
+          "(2) เวลาบนนาฬิกาต้องใช้ at seven o'clock",
+          "(2) ใช้ in ผิด และ (1) ก็ถูก",
+          "ชั้นใช้ on เก้าโมงใช้ at และอยู่ในเวลาที่ป้ายบอก",
+          "(3) ก็ถูก เก้าโมงอยู่ระหว่างเจ็ดโมงถึงสิบโมง"
+        ],
+        "form": "statements"
+      }
+    ]
+  }
+}

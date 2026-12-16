@@ -44,13 +44,13 @@ async function Result({ view, userId }: { view: SessionView; userId: string }): 
         )}
         {home !== null && <><ReadinessPanel r={home.readiness} /><div><Link href="/home" className="btn btn-main">ดูแผนวันนี้</Link><p className="mt-2 text-sm text-soft">25 ข้อยังบอกได้คร่าว ๆ ยิ่งฝึก ตัวเลขยิ่งแม่น</p></div></>}
         {!mock && home === null && (
-          <div className="flex flex-wrap gap-3"><Link href="/home" className="btn btn-main">กลับไปแผนวันนี้</Link>{view.kind === 'practice' && <StartButton kind="practice" plain count={10} skills={[...new Set(view.items.map((i) => i.skill))]}>ฝึกเรื่องนี้อีก 10 ข้อ</StartButton>}</div>
+          <div className="flex flex-wrap gap-3"><Link href="/home" className="btn btn-main">กลับไปแผนวันนี้</Link>{view.practised !== null ? <StartButton kind="unit-practice" plain unit={view.practised}>ฝึกบทนี้อีกชุด</StartButton> : view.kind === 'practice' && <StartButton kind="practice" plain taughtOnly count={10} skills={[...new Set(view.items.map((i) => i.skill))]}>ฝึกเรื่องนี้อีก 10 ข้อ</StartButton>}</div>
         )}
         {mock && weak.length > 0 && (
           <section className="sheet p-5 sm:p-7">
             <h2>แก้ตรงไหนก่อน</h2>
             <p className="mb-4 mt-1 text-soft">หัวข้อที่เสียคะแนนมากที่สุด</p>
-            <StartButton kind="practice" count={15} skills={weak.map((s) => s.skill)}>ฝึก 3 หัวข้อนี้</StartButton>
+            <ul className="divide-y divide-rule">{weak.map((s) => <li key={s.skill}><Link className="link flex min-h-12 items-center font-semibold" href={`/lesson/${s.skill}`}>เรียนเรื่อง{SKILLS[s.skill].nameTh}</Link></li>)}</ul>
           </section>
         )}
         {view.kind !== 'review' && r.skills.length > 1 && (

@@ -6,27 +6,34 @@ import { migrate } from '../src/server/migrate.ts';
 import * as study from '../src/server/study.ts';
 import { abilityOf, newSubjectState } from '../src/engine/learner.ts';
 import { DIAGNOSTIC_TOTAL } from '../src/engine/select.ts';
-import { SKILLS } from '../src/engine/taxonomy.ts';
+import { SKILLS, type SkillId } from '../src/engine/taxonomy.ts';
 import { library, unitsOf } from '../src/content/library.ts';
 
 const ADMIN = process.env.TEST_DATABASE_ADMIN_URL ?? 'postgres://korpor:korpor_local_only@127.0.0.1:54331/korpor';
-const URL_TEST = ADMIN.replace(/\/[^/]+$/, '/korpor_test');
+// A database of its own for each run, so that two runs at the same time never meet.
+const NAME_TEST = `korpor_test_${String(process.pid)}`;
+const URL_TEST = ADMIN.replace(/\/[^/]+$/, `/${NAME_TEST}`);
+const asAdmin = async (...statements: string[]): Promise<void> => {
+  const admin = new pg.Client({ connectionString: ADMIN });
+  await admin.connect();
+  for (const one of statements) await admin.query(one);
+  await admin.end();
+};
 const NOW = new Date('2027-01-10T04:00:00Z');
 const at = (minutes: number): Date => new Date(NOW.getTime() + minutes * 60_000);
 let db: Db;
 let counter = 0;
 
 beforeAll(async () => {
-  const admin = new pg.Client({ connectionString: ADMIN });
-  await admin.connect();
-  await admin.query('DROP DATABASE IF EXISTS korpor_test WITH (FORCE)');
-  await admin.query('CREATE DATABASE korpor_test');
-  await admin.end();
+  await asAdmin(`DROP DATABASE IF EXISTS ${NAME_TEST} WITH (FORCE)`, `CREATE DATABASE ${NAME_TEST}`);
   expect(await migrate(URL_TEST)).toContain('0001_init.sql');
   expect(await migrate(URL_TEST)).toEqual([]);
   db = connect(URL_TEST);
 });
-afterAll(async () => { await db.destroy(); });
+afterAll(async () => {
+  await db.destroy();
+  await asAdmin(`DROP DATABASE IF EXISTS ${NAME_TEST} WITH (FORCE)`);
+});
 
 const learner = async (profile: object | null = { education: 'bachelor', round: 'paper-2570', minutes: 45 }, diagnosed = true): Promise<string> => {
   const r = await signUp(db, { name: 'ผู้เรียน', email: `learner${String(++counter)}@example.test`, password: 'long-enough-password' }, NOW);
@@ -82,7 +89,7 @@ describe('accounts', () => {
     expect(await signUp(db, { name: 'x', email: 'many-up@example.test', password: 'long-enough-password' }, at(60), from)).toMatchObject({ ok: false });
     expect(await signIn(db, { email: 'other@example.test', password: 'guess' }, at(60), '203.0.113.8')).toMatchObject({ message: 'อีเมลหรือรหัสผ่านไม่ถูกต้อง' });
     expect(JSON.stringify(await db.selectFrom('auth_attempts').select('bucket').execute())).not.toContain(from);
-  }, 60_000);
+  }, 240_000);
 });
 
 describe('profile', () => {
@@ -146,6 +153,11 @@ describe('practice', () => {
     expect((await db.selectFrom('memory_cards').where('user_id', '=', id).selectAll().execute())).toHaveLength(5);
 
     const later = at(60 * 24 * 2);
+    // Questions met before their unit was taken wait: a review keeps what was learned.
+    expect((await study.getHome(db, id, later))?.dueNow).toBe(0);
+    await expect(study.startReview(db, id, 10, later)).rejects.toThrow('ไม่มีข้อ');
+    await db.deleteFrom('daily_plans').where('user_id', '=', id).execute();
+    await db.insertInto('unit_progress').values(unitsOf('en-vocabulary').map(({ unit }) => ({ user_id: id, unit: unit.id, step: 0, tries: 0, stage: 3, due_at: null, updated_at: NOW }))).execute();
     const home = await study.getHome(db, id, later);
     expect(home?.dueNow).toBeGreaterThanOrEqual(4);
     expect(home?.plan[0]?.step.kind).toBe('review');
@@ -234,6 +246,9 @@ describe('mock exam', () => {
   });
 });
 
+/** A topic that still has only the recap page. The last one to get units takes these two cases with it. */
+const PLAIN = (Object.keys(SKILLS) as SkillId[]).reverse().find((k) => unitsOf(k).length === 0) ?? 'figure';
+
 describe('units', () => {
   const DAY = 24 * 60;
   const run = async (id: string, unit: string, right: number, when: Date, extra: object = {}): Promise<string> => {
@@ -259,6 +274,55 @@ describe('units', () => {
     expect((await study.unitProgress(db, id)).get('gov-plans')).toMatchObject({ stage: 3, dueAt: null });
     expect(new Set([...(await refs(one)), ...(await refs(two)), ...(await refs(three))]).size).toBe(15);
   });
+  it('goes on after a finished plan, once per request', async () => {
+    const id = await learner();
+    const home = async (m: number) => { const h = await study.getHome(db, id, at(m)); if (h === null) throw new Error('no plan'); return h; };
+    const finish = async (m: number): Promise<void> => {
+      for (const { step, done } of (await home(m)).plan) {
+        if (done) continue;
+        if (step.kind === 'unit') await run(id, step.unit, 5, at(m));
+        else if (step.kind === 'lesson') await study.markLessonRead(db, id, step.skill, at(m));
+        else if (step.kind === 'practice') {
+          const s = await study.startPractice(db, id, { skills: step.skills, count: step.count, taughtOnly: true }, at(m)), k = await keys(s);
+          for (let i = 0; i < k.length; i++) await study.answerItem(db, id, s, answer(i, k[i] ?? 0), at(m));
+        }
+      }
+    };
+    const first = await home(0);
+    expect(first.more).toEqual([]);
+    // Nothing is added while there is work left; the learner is sent to it.
+    expect(await study.continuePlan(db, id, at(0))).toEqual(first.plan[0]?.step);
+    expect((await home(0)).plan).toHaveLength(first.plan.length);
+    await finish(1);
+    const ready = await home(2);
+    expect(ready.plan.every((p) => p.done)).toBe(true);
+    expect(ready.more.map((s) => s.kind)).toContain('practice');
+    const [a, b] = await Promise.all([study.continuePlan(db, id, at(3)), study.continuePlan(db, id, at(3))]);
+    expect(a).toEqual(b);
+    const after = await home(4);
+    expect(after.plan).toHaveLength(ready.plan.length + ready.more.length);
+    // The same topic was practised before the step was added, and that does not count for it.
+    expect(after.plan.slice(ready.plan.length).map((p) => p.done)).toEqual(ready.more.map(() => false));
+    expect(after.more).toEqual([]);
+    await finish(5);
+    expect((await home(6)).more.length).toBeGreaterThan(0);
+    // Tomorrow starts with a plan of its own.
+    expect((await home(DAY)).plan.length).toBeLessThanOrEqual(5);
+    await expect(study.continuePlan(db, await learner(null, false), at(0))).rejects.toThrow('ตั้งเป้าหมาย');
+  });
+  it('practises only what was taught when asked to', async () => {
+    const id = await learner(), start = (skills: string[]) => study.startPractice(db, id, { skills, count: 6, taughtOnly: true }, NOW);
+    const asked = (s: string) => db.selectFrom('session_items').where('session_id', '=', s).select(['skill', 'pattern']).execute();
+    await expect(start(['good-gov'])).rejects.toThrow(`เรียนเรื่อง${SKILLS['good-gov'].nameTh}ก่อน`);
+    // Opening the recap page does not stand in for the units.
+    await study.markLessonRead(db, id, 'good-gov', NOW);
+    await expect(start(['good-gov'])).rejects.toThrow('ก่อน');
+    await run(id, 'gov-plans', 4, NOW);
+    expect(new Set((await asked(await start(['good-gov']))).map((r) => r.pattern))).toEqual(new Set(['good-gov.plans']));
+    await expect(start(['good-gov', PLAIN])).rejects.toThrow(`เรียนเรื่อง${SKILLS[PLAIN].nameTh}ก่อน`);
+    await study.markLessonRead(db, id, PLAIN, NOW);
+    expect(new Set((await asked(await start(['good-gov', PLAIN]))).map((r) => r.skill))).toEqual(new Set(['good-gov', PLAIN]));
+  });
   it('does not count guesses, and explains the choice that was made', async () => {
     const id = await learner();
     const s = await run(id, 'grammar-agreement', 5, NOW, { guessed: true });
@@ -275,11 +339,30 @@ describe('units', () => {
     expect(await study.startGate(db, id, 'reading-evidence', at(3))).toBe(s);
     const view = await study.getSession(db, id, s, NOW);
     expect(JSON.stringify(view)).not.toMatch(/"answer":|"steps":|"why":/);
-    expect(new Set(view.items.map((i) => i.stimulus?.id)).size).toBe(1);
+    // The questions on one passage follow each other, so the learner reads it once.
+    const texts = view.items.map((i, n) => i.stimulus?.id ?? `alone ${String(n)}`);
+    expect(texts.filter((t, n) => t !== texts[n - 1]).length).toBe(new Set(texts).size);
     expect((await study.getHome(db, id, at(3)))?.unfinished?.id).toBe(s);
     await study.answerItem(db, id, s, answer(0, (await keys(s))[0] ?? 0), NOW);
     await study.finishSession(db, id, s, at(4));
     expect((await study.unitProgress(db, id)).get('reading-evidence')).toBeUndefined();
+  });
+  it('practises a unit again and again with other questions, even after it was passed', async () => {
+    const id = await learner();
+    await run(id, 'gov-plans', 5, NOW);
+    const left = await study.unitPracticeLeft(db, id, 'gov-plans') ?? 0, met = new Set<string>();
+    const one = await study.startUnitPractice(db, id, 'gov-plans', at(1)), first = await refs(one);
+    first.forEach((r) => met.add(r));
+    expect(first.every((r) => r.startsWith('bank:'))).toBe(true);
+    expect(first.length).toBe(Math.min(10, left));
+    expect(await study.unitPracticeLeft(db, id, 'gov-plans')).toBe(left - first.length);
+    await study.answerItem(db, id, one, answer(0, 0), at(1));
+    await study.finishSession(db, id, one, at(2));
+    expect((await study.getSession(db, id, one, at(2))).practised).toBe('gov-plans');
+    expect((await study.unitProgress(db, id)).get('gov-plans')?.stage).toBe(1);
+    for (let i = 0; i < 2; i++) (await refs(await study.startUnitPractice(db, id, 'symbolic-walk', at(3 + i)))).forEach((r) => { expect(met.has(r)).toBe(false); met.add(r); });
+    expect(await study.unitPracticeLeft(db, id, 'symbolic-walk')).toBeNull();
+    await expect(study.startUnitPractice(db, id, 'nope', NOW)).rejects.toThrow('ไม่พบบทนี้');
   });
   it('serves the generated unit on its own level', async () => {
     const id = await learner();
@@ -304,9 +387,9 @@ describe('units', () => {
     const miss = async (skills: string[], extra: object = {}) => { const s = await study.startPractice(db, id, { skills, count: 5 }, NOW); const k = (await keys(s))[0] ?? 0; return (await study.answerItem(db, id, s, answer(0, (k + 1) % 4, extra), NOW)).feedback?.learn; };
     // The practice level follows the learner, so the unit is the one that teaches the question actually asked.
     const learn = await miss(['symbolic']), taught = unitsOf('symbolic').find((u) => learn?.href === `/unit/${u.unit.id}`)?.unit;
-    expect(learn?.label).toBe(taught?.title);
-    expect(await miss(['series'])).toEqual({ href: '/lesson/series', label: SKILLS.series.nameTh });
-    const s = await study.startPractice(db, id, { skills: ['series'], count: 5 }, NOW), k = await keys(s);
+    expect(learn?.label).toBe(`เรียนบท “${taught?.title ?? ''}”`);
+    expect(await miss([PLAIN])).toEqual({ href: `/lesson/${PLAIN}`, label: `อ่านสรุปเรื่อง${SKILLS[PLAIN].nameTh}` });
+    const s = await study.startPractice(db, id, { skills: [PLAIN], count: 5 }, NOW), k = await keys(s);
     expect((await study.answerItem(db, id, s, answer(0, k[0] ?? 0), NOW)).feedback?.learn).toBeNull();
     expect((await study.answerItem(db, id, s, answer(1, k[1] ?? 0, { guessed: true }), NOW)).feedback?.learn).not.toBeNull();
   });

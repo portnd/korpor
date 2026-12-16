@@ -8,6 +8,7 @@ import { topicProgress } from './UnitList';
 import { thaiDate } from './format';
 import { ReviewList } from './ReviewList';
 import { Shell } from './Shell';
+import { StartButton } from './StartButton';
 
 /** What a finished unit test means, and the one thing to do next. */
 export function UnitResult({ view, unitId, progress: all, now }: { view: SessionView; unitId: string; progress: ReadonlyMap<string, UnitProgress>; now: Date }): ReactNode {
@@ -28,6 +29,7 @@ export function UnitResult({ view, unitId, progress: all, now }: { view: Session
       <div className="mb-8 mt-5 flex flex-wrap gap-3">
         {passed && next !== null && <Link href={`/unit/${next.id}`} className="btn btn-main">เรียนบทถัดไป</Link>}
         {passed || rest || !known ? <Link href="/home" className={`btn ${passed && next !== null ? 'btn-plain' : 'btn-main'}`}>กลับไปแผนวันนี้</Link> : <Link href={`/unit/${unitId}`} className="btn btn-main">ดูวิธีทำอีกแบบ</Link>}
+        {known && <StartButton kind="unit-practice" plain unit={unitId}>ฝึกบทนี้เพิ่ม</StartButton>}
         <Link href={`/lesson/${view.items[0]?.skill ?? 'series'}`} className="btn btn-plain">เรื่องอื่นในหัวข้อนี้</Link>
       </div>
       <ReviewList sessionId={view.id} items={view.items} />

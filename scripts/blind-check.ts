@@ -5,8 +5,11 @@
  *   compare <answers.json>        lists disagreements; answers = { "<id>": { "answer": 0-3, "also": [..], "note": "" } }
  */
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
-import { bankFileSchema, unitSchema, type Task } from '../src/content/schema.ts';
+import { bankFileSchema, unitSchema, type Task, type Unit } from '../src/content/schema.ts';
 
+/** A stimulus as the solver reads it. */
+const shown = (s: Unit['stimuli'][number] | undefined): string | undefined =>
+  s === undefined ? undefined : [s.text, s.table && [`${s.table.caption} (${s.table.unit})`, s.table.head.join(' | '), ...s.table.rows.map((r, i) => (s.table?.sub?.includes(i) === true ? '    ' : '') + r.join(' | '))].join('\n'), s.figures && JSON.stringify(s.figures)].filter((x) => x !== undefined).join('\n');
 const root = new URL('../src/content/', import.meta.url);
 const json = (n: string): unknown => JSON.parse(readFileSync(new URL(n, root), 'utf8'));
 interface Open { id: string; passage?: string | undefined; question: string; choices: string[]; answer: number }
@@ -21,12 +24,12 @@ function fromTask(id: string, passage: string | undefined, context: string, task
 function read(name: string): Open[] {
   if (!name.startsWith('units/')) {
     const f = bankFileSchema.parse(json(`bank/${name}`));
-    return f.items.map((i) => ({ id: i.id, passage: f.stimuli.find((s) => s.id === i.stimulusId)?.text, question: i.stem, choices: i.choices, answer: i.answer }));
+    return f.items.map((i) => ({ id: i.id, passage: shown(f.stimuli.find((s) => s.id === i.stimulusId)), question: i.stem, choices: i.choices, answer: i.answer }));
   }
-  const u = unitSchema.parse(json(name)), text = (id: string | undefined) => u.stimuli.find((s) => s.id === id)?.text;
+  const u = unitSchema.parse(json(name)), text = (id: string | undefined) => shown(u.stimuli.find((s) => s.id === id));
   const guided = u.steps.flatMap((s, i) => ('task' in s ? fromTask(`${u.id}:${String(i + 1)}`, text(s.passage), s.kind === 'finish' ? s.question : '', s.task) : []));
   const gate = u.gate;
-  return [...guided, ...('items' in gate ? gate.items.map((i) => ({ id: i.id, passage: gate.stimuli.find((s) => s.id === i.stimulusId)?.text, question: i.stem, choices: i.choices, answer: i.answer })) : [])];
+  return [...guided, ...('items' in gate ? gate.items.map((i) => ({ id: i.id, passage: shown(gate.stimuli.find((s) => s.id === i.stimulusId)), question: i.stem, choices: i.choices, answer: i.answer })) : [])];
 }
 const all = (): string[] => [...readdirSync(new URL('bank/', root)), ...readdirSync(new URL('units/', root)).map((n) => `units/${n}`)];
 const [mode, path = '', ...files] = process.argv.slice(2);

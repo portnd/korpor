@@ -1,0 +1,1034 @@
+{
+  "stimuli": [
+    {
+      "id": "ecm-x01",
+      "title": "Letter: Cancelling an order",
+      "text": "Dear Mr Sompong,\n\nOn 4 June we ordered 60 folding tables from your company. You promised to deliver them by 15 June, but they have still not arrived. Our fair opens tomorrow, so we have hired tables from a local school instead.\n\nWe are therefore cancelling our order. Please send us a full refund of the 12,000 baht that we paid in advance.\n\nYours sincerely,\nMalee T.\nEvent Manager"
+    },
+    {
+      "id": "ecm-x02",
+      "title": "Letter: The post of warehouse assistant",
+      "text": "Dear Sir or Madam,\n\nI am writing about the post of warehouse assistant that you advertised on 2 May. I have kept the records in a small furniture shop for four years, and my employer describes me as reliable. In all that time I have never missed a day or lost an order.\n\nI enclose two letters from people who know my work. I could start next month.\n\nYours faithfully,\nDecha R."
+    },
+    {
+      "id": "ecm-x03",
+      "title": "Notice: The water tank",
+      "text": "The water tank on the roof will be drained on Saturday morning. Once it is empty, workers will climb inside and wash the walls. They will fill it again before 3 p.m. There will be no water in the building until then, so please keep some in a bucket the night before."
+    },
+    {
+      "id": "ecm-x04",
+      "title": "E-mail: The plants by my window",
+      "text": "Hi Nok,\n\nI will be away for two weeks from Friday. Could you water the plants by my window? The big one needs some every day, but the small ones need it only twice a week. If their leaves start to droop, please give them a little more. They should stand up straight again by the evening.\n\nThanks,\nWit"
+    },
+    {
+      "id": "ecm-x05",
+      "title": "Article: The road to the waterfall",
+      "text": "The road to the waterfall is steep. Cars climb it slowly with their engines roaring, and cyclists get off and push. Coming back is another matter. Drivers use their brakes the whole way, and children on bicycles do not need to pedal at all."
+    },
+    {
+      "id": "ecm-x06",
+      "title": "Article: Aunt Jai's grocery",
+      "text": "When a supermarket opened near the station, sales at Aunt Jai's grocery fell sharply. In May she sold 90 bottles of fish sauce. In June she sold 30. Instead of closing the shop, she began to deliver food to people's homes. By August business had picked up, and she had to hire a helper."
+    },
+    {
+      "id": "ecm-x07",
+      "title": "Notice: Visitor cards",
+      "text": "Your visitor card is valid for one day only. After 6 p.m. it will not open any door in the building. If you need to come back tomorrow, please return this card to the front desk and ask for a new one in the morning."
+    },
+    {
+      "id": "ecm-x08",
+      "title": "E-mail: The call at two",
+      "text": "Dear Ms Orn,\n\nI am afraid I cannot join the call at two on Tuesday. It clashes with my visit to the dentist, which is also at two. Could we speak at four instead? If four does not suit you, any time on Wednesday is fine.\n\nBest regards,\nKrit"
+    },
+    {
+      "id": "ecm-x09",
+      "title": "Article: My grandfather",
+      "text": "My grandfather is thrifty. He keeps the string from old parcels, writes notes on the back of used envelopes and walks home to save the bus fare. He is not mean, however. Every New Year he buys new school bags for all the children in our street."
+    },
+    {
+      "id": "ecm-x10",
+      "title": "Notice: Old batteries",
+      "text": "Please dispose of old batteries in the red box beside the lift. Do not put them in the bin in your room, because they must not go out with the paper. A truck from the town hall comes to empty the red box every Friday."
+    },
+    {
+      "id": "ecm-x12",
+      "title": "E-mail: Khun Wilai",
+      "text": "Dear all,\n\nKhun Wilai will retire at the end of September. She has worked here since she was 23, and she is now 60. Her assistant, Pong, will take over her work on 1 October. He has helped her for five years and knows it well. Please visit Khun Wilai before she leaves to say goodbye.\n\nPersonnel Section"
+    },
+    {
+      "id": "ecm-x13",
+      "title": "Rules: Bags on the boat",
+      "text": "Bags on this boat must not exceed seven kilos. The guard will weigh each bag at the gate. If yours is heavier than that, you will have to leave it at the counter and collect it when you come back. The counter charges 40 baht for each bag."
+    },
+    {
+      "id": "ecm-x14",
+      "title": "Memo: Cables in Room 5",
+      "text": "To: All staff\nSubject: Cables in Room 5\n\nThe cables on the floor of Room 5 are a hazard. Two people have already fallen over them this month, and one of them hurt her wrist. An electrician will put the cables inside the wall next week. Until then, please walk behind the table, not in front of it."
+    },
+    {
+      "id": "ecm-x16",
+      "title": "Article: A sign on the gate",
+      "text": "Last month the guard at our school had to speak to about ten drivers a day, because they parked in front of the gate. Then the art teacher painted a large red sign. Since it went up, hardly anyone has parked there. This week the guard has spoken to one driver."
+    },
+    {
+      "id": "ecm-x17",
+      "title": "Advertisement: The Monsoon jacket",
+      "text": "THE MONSOON JACKET\n\nOur new jacket is completely waterproof. We held one under a running tap for an hour, and the shirt inside was still dry. It folds into a small bag, so you can carry it every day. It comes in blue, grey and yellow. Try one on at our shop this weekend."
+    },
+    {
+      "id": "ecm-x18",
+      "title": "Notice: Food in the shared fridge",
+      "text": "Perishable food, such as milk, fish and cut fruit, must go into the fridge as soon as you arrive. If it stays on the table, it will smell bad by the afternoon. Rice, sugar and salt can wait in the cupboard for months, so please do not fill the fridge with them."
+    }
+  ],
+  "items": [
+    {
+      "id": "en-context-p01",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x01",
+      "stem": "In the letter, the word \"refund\" is closest in meaning to ______.",
+      "choices": [
+        "a letter that says sorry",
+        "money that is given back",
+        "a new set of tables",
+        "a lower price next time"
+      ],
+      "answer": 1,
+      "steps": [
+        "ปิดคำว่า refund จะได้ กรุณาส่ง... เต็มจำนวนของเงิน 12,000 บาทที่เราจ่ายไป",
+        "ประโยคข้างหน้าบอกว่า \"We are therefore cancelling our order\" แปลว่าเราจึงยกเลิกคำสั่งซื้อ",
+        "ยกเลิกแล้ว แต่จ่ายเงินไปแล้ว สิ่งที่ขอจึงเป็นเงินคืน"
+      ],
+      "trap": "เห็นว่าบริษัทส่งของช้า แล้วคิดว่าเขาต้องการโต๊ะหรือคำขอโทษ",
+      "why": [
+        "บริษัทผิดนัดก็น่าจะขอโทษ แต่หลังคำว่า refund มี \"of the 12,000 baht\" จึงเป็นเรื่องเงิน ไม่ใช่คำขอโทษ",
+        "\"the 12,000 baht that we paid\" แปลว่าเงิน 12,000 บาทที่เราจ่ายไปแล้ว ของไม่มาและยกเลิกแล้ว จึงขอเงินก้อนนั้นคืน",
+        "เขายืมโต๊ะจากที่อื่นมาใช้แล้ว และยกเลิกของเดิม จึงไม่ได้ขอโต๊ะชุดใหม่",
+        "ในจดหมายไม่มีเรื่องซื้อครั้งหน้า มีแต่เงินที่จ่ายไปแล้ว"
+      ],
+      "form": "choose",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p02",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x01",
+      "stem": "\"The 12,000 baht that we paid in advance\" means that the money was paid ______.",
+      "choices": [
+        "before the tables came",
+        "in several small parts",
+        "to the local school",
+        "on the day of the fair"
+      ],
+      "answer": 0,
+      "steps": [
+        "หาว่าตอนเขียนจดหมายโต๊ะมาหรือยัง \"they have still not arrived\" แปลว่ายังมาไม่ถึง",
+        "แต่ในประโยคท้ายใช้ paid แปลว่าจ่ายไปแล้ว",
+        "จ่ายก่อนได้ของ ก็คือจ่ายล่วงหน้า"
+      ],
+      "trap": "รู้แค่ว่าจ่ายแล้ว แต่ไม่ได้เทียบว่าจ่ายก่อนหรือหลังได้ของ",
+      "why": [
+        "โต๊ะยังไม่มาถึง แต่เงินจ่ายไปแล้ว in advance จึงแปลว่าจ่ายล่วงหน้า",
+        "จดหมายพูดถึงเงินก้อนเดียวคือ 12,000 บาท ไม่มีคำไหนบอกว่าแบ่งจ่าย",
+        "โรงเรียนให้เช่าโต๊ะก็จริง แต่เงินก้อนที่ขอคืนเป็นเงินที่จ่ายให้บริษัทนี้",
+        "งานเปิดพรุ่งนี้ \"Our fair opens tomorrow\" แต่เงินจ่ายไปก่อนหน้านี้แล้ว"
+      ],
+      "form": "choose",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p03",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x02",
+      "stem": "In the first sentence of the letter, the word \"post\" means ______.",
+      "choices": [
+        "letter",
+        "shop",
+        "job",
+        "message"
+      ],
+      "answer": 2,
+      "steps": [
+        "อ่านคำที่ตามมา \"post of warehouse assistant\" ผู้ช่วยดูแลคลังสินค้าเป็นอาชีพ",
+        "ท้ายฉบับบอกว่า \"I could start next month\" แปลว่าเริ่มงานเดือนหน้าได้",
+        "วางแทน the job of warehouse assistant อ่านรู้เรื่อง"
+      ],
+      "trap": "จำได้แต่ post ที่แปลว่าไปรษณีย์หรือโพสต์ข้อความ",
+      "why": [
+        "post ที่แปลว่าไปรษณีย์ทำให้นึกถึงจดหมาย แต่ประโยคนี้พูดถึงตำแหน่งผู้ช่วยที่ลงประกาศไว้",
+        "ร้านเฟอร์นิเจอร์อยู่ในประโยคถัดไป เป็นที่ที่เขาเคยทำงาน",
+        "หลังคำว่า post คือ \"of warehouse assistant\" ผู้ช่วยดูแลคลังสินค้า post ตรงนี้จึงแปลว่าตำแหน่งงาน",
+        "post ที่แปลว่าโพสต์ในอินเทอร์เน็ตทำให้นึกถึงข้อความ แต่ข้อความเป็นผู้ช่วยดูแลคลังสินค้าไม่ได้"
+      ],
+      "form": "choose",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p04",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x02",
+      "stem": "Which detail best helps the reader to see what \"reliable\" means in this letter?",
+      "choices": [
+        "He has never missed a day or lost an order.",
+        "He would like to start work next month.",
+        "He read the advertisement on 2 May.",
+        "He works in a shop that sells furniture."
+      ],
+      "answer": 0,
+      "steps": [
+        "reliable เป็นคำที่นายจ้างใช้พูดถึงเขา \"my employer describes me as reliable\"",
+        "อ่านประโยคถัดไป เขาไม่เคยขาดงานสักวัน และไม่เคยทำใบสั่งซื้อหาย",
+        "คนแบบนี้คือคนที่พึ่งพาได้ ประโยคนั้นจึงเป็นตัวช่วยที่ดีที่สุด"
+      ],
+      "trap": "เลือกรายละเอียดที่จริงในจดหมาย แต่ไม่ได้อธิบายคำว่า reliable",
+      "why": [
+        "ประโยคนี้มาต่อจาก reliable ทันที ไม่เคยขาดงาน ไม่เคยทำใบสั่งซื้อหาย คือเป็นคนที่ไว้ใจให้ทำงานได้",
+        "เรื่องนี้บอกว่าเริ่มงานได้เมื่อไร ไม่ได้บอกนิสัยในการทำงาน",
+        "วันที่ลงประกาศไม่ได้บอกว่าเขาทำงานเป็นอย่างไร",
+        "บอกว่าเขาทำงานที่ไหน คนทำงานร้านเดียวกันอาจไว้ใจไม่ได้ก็มี"
+      ],
+      "form": "reason",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p05",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x03",
+      "stem": "On Saturday, workers finish \"draining\" the tank. What does the tank look like at that moment?",
+      "choices": [
+        "There is new paint on it.",
+        "It stands beside the road.",
+        "The water reaches the top.",
+        "There is no water in it."
+      ],
+      "answer": 3,
+      "steps": [
+        "ปิดคำว่า drained จะได้ ถังน้ำบนหลังคาจะถูก... เช้าวันเสาร์",
+        "ประโยคถัดไปบอกผล คือถังว่าง แล้วคนงานปีนเข้าไปข้างในได้",
+        "ถังที่ปล่อยน้ำออกหมดแล้ว จึงไม่มีน้ำเหลือ"
+      ],
+      "trap": "เห็นเรื่องน้ำกับถัง แล้วนึกถึงการเติมน้ำก่อน",
+      "why": [
+        "คนงานเข้าไปล้างผนังถัง ประกาศไม่ได้พูดถึงสีเลย",
+        "ถังยังอยู่บนหลังคาที่เดิม ไม่มีคำไหนบอกว่าย้าย",
+        "ตรงข้ามกัน การเติมน้ำเกิดขึ้นทีหลัง \"They will fill it again before 3 p.m.\"",
+        "ประโยคถัดไปพูดต่อว่า \"Once it is empty\" พอถังว่างแล้ว drain จึงแปลว่าปล่อยน้ำออกจนหมด"
+      ],
+      "form": "case",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p06",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x03",
+      "stem": "\"Once it is empty, workers will climb inside.\" In which sentence does \"once\" have the same meaning?",
+      "choices": [
+        "We clean the big windows once a month.",
+        "I have been to that island only once.",
+        "The office was once a school for girls.",
+        "Once you finish the form, give it to the guard."
+      ],
+      "answer": 3,
+      "steps": [
+        "ในประกาศ ถังว่างก่อน แล้วคนงานจึงเข้าไป once จึงแปลว่าพอ...แล้ว หรือทันทีที่",
+        "ลองแปลแต่ละประโยค หาประโยคที่มีสองเหตุการณ์ต่อกัน",
+        "\"Once you finish the form, give it to the guard\" กรอกเสร็จก่อน แล้วค่อยให้ยาม แบบเดียวกัน"
+      ],
+      "trap": "รู้จัก once แค่ความหมายว่าหนึ่งครั้ง",
+      "why": [
+        "once a month แปลว่าเดือนละครั้ง นับจำนวนครั้งเหมือนกัน",
+        "once ตรงนี้นับจำนวนครั้ง แปลว่าครั้งเดียว",
+        "once ตรงนี้แปลว่าเมื่อก่อน เคยเป็นโรงเรียน",
+        "กรอกเสร็จเมื่อไรก็เอาให้ยาม once แปลว่าทันทีที่ ตรงกับ พอถังว่างแล้ว"
+      ],
+      "form": "compare",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p07",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x04",
+      "stem": "\"Could you water the plants by my window?\" In which sentence is \"water\" used in the same way?",
+      "choices": [
+        "The water bill came in the post today.",
+        "The water in the pond is green today.",
+        "Nida waters her garden before breakfast.",
+        "Please bring me a glass of cold water."
+      ],
+      "answer": 2,
+      "steps": [
+        "ในอีเมล water อยู่หลัง Could you แปลว่าช่วย...ได้ไหม จึงเป็นสิ่งที่ขอให้ทำ คือรดน้ำ",
+        "หาประโยคที่มีคนทำกริยานี้กับต้นไม้",
+        "\"Nida waters her garden\" นิดารดน้ำสวน ใช้แบบเดียวกัน"
+      ],
+      "trap": "เห็นคำว่า water ก็แปลว่าน้ำทุกครั้ง",
+      "why": [
+        "water bill คือบิลค่าน้ำ ไม่มีใครรดน้ำอะไร",
+        "water ตรงนี้คือน้ำในบ่อ เป็นสิ่งของ ไม่ใช่การรดน้ำ",
+        "นิดารดน้ำสวน water เป็นสิ่งที่คนทำ เหมือนรดน้ำต้นไม้ในอีเมล",
+        "ขอน้ำเย็นหนึ่งแก้ว water คือน้ำที่ใช้ดื่ม"
+      ],
+      "form": "compare",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p08",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x04",
+      "stem": "What does \"droop\" in the e-mail mean?",
+      "choices": [
+        "Grow fast",
+        "Turn green",
+        "Smell sweet",
+        "Hang down"
+      ],
+      "answer": 3,
+      "steps": [
+        "ถ้าใบเริ่ม droop ให้รดน้ำเพิ่ม แปลว่าต้นไม้กำลังขาดน้ำ",
+        "ประโยคถัดไป \"They should stand up straight again by the evening\" ใบจะกลับมาตั้งตรงตอนเย็น",
+        "again บอกว่ากลับไปเหมือนเดิม ตอน droop จึงตรงข้ามกับตั้งตรง คือห้อยลง"
+      ],
+      "trap": "อ่านแค่ประโยคเดียว ไม่ได้อ่านต่อว่าใบจะกลับมาเป็นอย่างไร",
+      "why": [
+        "ถ้าใบโตเร็ว ก็ไม่ต้องรีบให้น้ำเพิ่ม",
+        "ใบไม้สีเขียวเป็นเรื่องปกติ ไม่ใช่สัญญาณว่าขาดน้ำ",
+        "เรื่องพูดถึงใบที่ตั้งตรงหรือไม่ตั้งตรง ไม่ได้พูดถึงกลิ่น",
+        "ให้น้ำเพิ่มแล้วใบจะ \"stand up straight again\" กลับมาตั้งตรง ก่อนหน้านั้นใบจึงห้อยลง"
+      ],
+      "form": "choose",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p09",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x05",
+      "stem": "Which pair of facts shows best that \"steep\" means \"going up sharply\"?",
+      "choices": [
+        "The road goes to a waterfall, and children visit it.",
+        "People push their bicycles up but do not pedal down.",
+        "Cars use the road, and cyclists use it too.",
+        "Cars go there, and later they come back."
+      ],
+      "answer": 1,
+      "steps": [
+        "หาเบาะแสขาไป คนปั่นจักรยาน \"get off and push\" ลงมาเข็น",
+        "หาเบาะแสขากลับ เด็ก ๆ \"do not need to pedal at all\" ไม่ต้องปั่นเลย",
+        "ไปยาก กลับง่าย มีคำตอบเดียวคือขาไปขึ้นเขา ขากลับลงเขา steep จึงแปลว่าชัน"
+      ],
+      "trap": "เลือกข้อที่จริงตามเรื่อง แต่เป็นจริงกับถนนแบบไหนก็ได้",
+      "why": [
+        "บอกว่าถนนไปไหนและใครไป ไม่ได้บอกว่าถนนขึ้นหรือลง",
+        "ขาไปต้องลงเข็น ขากลับไม่ต้องปั่นเลย สองอย่างนี้คู่กันได้เพราะถนนขึ้นเขาชัน",
+        "บอกว่าใครใช้ถนนบ้าง ถนนราบก็มีทั้งรถและจักรยานได้",
+        "ไปแล้วกลับเป็นเรื่องปกติของถนนทุกสาย ไม่ได้ช่วยเดาคำว่า steep"
+      ],
+      "form": "reason",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p10",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x06",
+      "stem": "A reader says that \"sharply\" in this article means \"with a knife\". Which fact from the article shows the real meaning?",
+      "choices": [
+        "A supermarket opened near the station.",
+        "Aunt Jai began to take food to people's homes.",
+        "Sales went from 90 bottles to 30 in one month.",
+        "Aunt Jai had a helper in the shop by August."
+      ],
+      "answer": 2,
+      "steps": [
+        "\"sales ... fell sharply\" คำว่า sharply บอกว่ายอดขายตกลงแบบไหน ยอดขายใช้มีดตัดไม่ได้",
+        "ประโยคถัดไปให้ตัวเลขไว้ พฤษภาคม 90 ขวด มิถุนายน 30 ขวด",
+        "ตกลงมากในเวลาสั้น sharply จึงแปลว่าอย่างรวดเร็วและมาก"
+      ],
+      "trap": "รู้ว่า sharp แปลว่าคม แล้วโยงไปถึงมีดโดยไม่ดูตัวเลข",
+      "why": [
+        "นี่คือสาเหตุที่ขายได้น้อยลง ยังไม่บอกว่าลดลงแบบไหน",
+        "นี่คือวิธีแก้ปัญหา เกิดขึ้นหลังจากยอดขายตกแล้ว",
+        "90 เหลือ 30 ในเดือนเดียว คือลดลงมากและเร็ว นี่คือความหมายของ fell sharply",
+        "เรื่องผู้ช่วยมาตอนที่ร้านดีขึ้นแล้ว ไม่ได้อธิบายการตก"
+      ],
+      "form": "error",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p11",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x06",
+      "stem": "\"By August business had picked up\" means that Aunt Jai's shop ______.",
+      "choices": [
+        "was doing better",
+        "had closed down",
+        "was still losing customers",
+        "had moved away"
+      ],
+      "answer": 0,
+      "steps": [
+        "เดือนมิถุนายนยอดขายตก เธอจึงเริ่มส่งอาหารถึงบ้าน",
+        "ประโยคเดียวกันบอกว่าต้องจ้างคนช่วย งานจึงมากขึ้น",
+        "business had picked up แปลว่ากิจการกลับมาดีขึ้น"
+      ],
+      "trap": "จำ pick up ว่าหยิบหรือรับ แล้วไม่ได้ลองอ่านต่อให้จบประโยค",
+      "why": [
+        "ถึงขั้นต้องจ้างคนช่วย \"she had to hire a helper\" แปลว่ามีงานมากขึ้น ร้านจึงขายดีขึ้น",
+        "เธอเลือกทำอย่างอื่น \"Instead of closing the shop\" แปลว่าแทนที่จะปิดร้าน",
+        "ถ้าลูกค้ายังหายไปเรื่อย ๆ คงไม่ต้องจ้างคนเพิ่ม",
+        "pick up ที่แปลว่าหยิบขึ้นมาทำให้นึกถึงการย้ายของ แต่ร้านยังอยู่ แค่เพิ่มการส่งถึงบ้าน"
+      ],
+      "form": "choose",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p12",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x07",
+      "stem": "Boon got a visitor card on Monday morning. At which time is his card still \"valid\"?",
+      "choices": [
+        "On Tuesday at 9 a.m.",
+        "On Monday at 7 p.m.",
+        "On Monday at 5 p.m.",
+        "On Tuesday at 5 p.m."
+      ],
+      "answer": 2,
+      "steps": [
+        "ปิดคำว่า valid จะได้ บัตรผู้มาติดต่อ... แค่วันเดียว",
+        "ประโยคถัดไปบอกว่าหลัง 18.00 น. เปิดประตูไม่ได้ valid จึงแปลว่ายังใช้ได้",
+        "ต้องผ่านสองเงื่อนไข เป็นวันจันทร์ และก่อน 18.00 น."
+      ],
+      "trap": "ดูแค่วันหรือดูแค่เวลาอย่างเดียว",
+      "why": [
+        "บัตรใช้ได้วันเดียว วันอังคารต้องขอใบใหม่",
+        "วันเดียวกันก็จริง แต่ \"After 6 p.m. it will not open any door\" หลังหกโมงเย็นใช้ไม่ได้แล้ว",
+        "ใช้ได้ถึงหกโมงเย็นของวันเดียวกัน ห้าโมงเย็นวันจันทร์จึงยังเปิดประตูได้",
+        "เวลายังไม่ถึงหกโมงเย็น แต่เป็นอีกวันหนึ่งแล้ว"
+      ],
+      "form": "case",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p13",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x08",
+      "stem": "The phrase \"clashes with\" in the e-mail is closest in meaning to ______.",
+      "choices": [
+        "comes a day before",
+        "is much longer than",
+        "is more important than",
+        "is at the same time as"
+      ],
+      "answer": 3,
+      "steps": [
+        "Krit เข้าประชุมทางโทรศัพท์ตอนบ่ายสองไม่ได้ แล้วบอกเหตุผล",
+        "\"which is also at two\" คำว่า also (ก็...ด้วย) บอกว่านัดหมอฟันก็บ่ายสอง",
+        "clashes with จึงแปลว่าตรงเวลากับ หรือเวลาชนกัน"
+      ],
+      "trap": "เติมเหตุผลเองว่าเรื่องไหนสำคัญกว่า",
+      "why": [
+        "ทั้งสองนัดอยู่วันอังคารเวลาเดียวกัน",
+        "ไม่มีเบาะแสว่านัดไหนใช้เวลานาน",
+        "หมอฟันอาจสำคัญกว่าก็ได้ แต่อีเมลบอกแค่เวลาที่ตรงกัน",
+        "หลังจากนั้นบอกว่า \"which is also at two\" นัดหมอฟันก็บ่ายสองเหมือนกัน สองนัดจึงชนกัน"
+      ],
+      "form": "choose",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p14",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x08",
+      "stem": "\"Any time on Wednesday is fine.\" In which sentence does \"fine\" have the same meaning?",
+      "choices": [
+        "The fine for a late book is five baht a day.",
+        "A seat near the door is fine for me.",
+        "She paid the fine at the police station.",
+        "He got a fine because he parked on the grass."
+      ],
+      "answer": 1,
+      "steps": [
+        "ในอีเมล Krit ให้เลือกเวลาวันพุธ fine จึงแปลว่าได้ทั้งนั้น",
+        "สามประโยคมีเรื่องเงินหรือความผิด คือ paid, five baht, parked on the grass จึงเป็นค่าปรับ",
+        "\"A seat near the door is fine for me\" ที่นั่งตรงนั้นก็ได้ ความหมายเดียวกัน"
+      ],
+      "trap": "จำได้ว่า fine มีสองความหมาย แต่ไม่ได้ดูคำรอบ ๆ ว่ามีเรื่องเงินไหม",
+      "why": [
+        "วันละห้าบาท คือค่าปรับหนังสือคืนช้า",
+        "ที่นั่งใกล้ประตูก็ได้ fine แปลว่าได้ ไม่มีปัญหา เหมือนวันพุธเวลาไหนก็ได้",
+        "paid the fine จ่ายค่าปรับ เป็นเงิน",
+        "จอดรถบนหญ้าแล้วโดนปรับ fine คือค่าปรับ"
+      ],
+      "form": "compare",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p15",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x09",
+      "stem": "Which other person could also be called \"thrifty\"?",
+      "choices": [
+        "Oat, who walks in the park every day to lose weight",
+        "Som, who mends her old bag and does not buy a new one",
+        "Gift, who writes long letters to her friends at school",
+        "Non, who buys a new school bag for himself every year"
+      ],
+      "answer": 1,
+      "steps": [
+        "ประโยคที่สองยกสิ่งที่คุณตาทำ เก็บเชือกเก่า เขียนหลังซองใช้แล้ว เดินกลับบ้าน",
+        "อย่างสุดท้ายบอกเหตุผลไว้ว่า \"to save the bus fare\" ประหยัดค่ารถเมล์ thrifty จึงแปลว่าประหยัด",
+        "หาคนที่ทำแบบเดียวกัน คือคนที่ซ่อมของเก่าแทนการซื้อใหม่"
+      ],
+      "trap": "จับคู่จากคำที่เหมือนกัน เช่น walk, write, bag แทนที่จะจับที่เหตุผล",
+      "why": [
+        "เดินเหมือนกัน แต่คุณตาเดิน \"to save the bus fare\" เพื่อประหยัดค่ารถ ไม่ใช่เพื่อสุขภาพ",
+        "ซ่อมของเก่าใช้ต่อแทนการซื้อใหม่ คือไม่ใช้เงินสิ้นเปลือง แบบเดียวกับคุณตา",
+        "คุณตาเขียนหลังซองเก่าเพื่อใช้ของซ้ำ การชอบเขียนจดหมายเป็นอีกเรื่อง",
+        "คุณตาซื้อกระเป๋าใหม่ให้เด็ก ๆ ก็จริง แต่นั่นคือใจดี ส่วน thrifty คือประหยัด"
+      ],
+      "form": "case",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p16",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x09",
+      "stem": "In \"He is not mean, however\", the word \"mean\" is closest in meaning to ______.",
+      "choices": [
+        "unwilling to give",
+        "always busy",
+        "able to explain",
+        "easily worried"
+      ],
+      "answer": 0,
+      "steps": [
+        "however แปลว่าแต่ ประโยคก่อนหน้าเล่าว่าเขาประหยัดมาก คนฟังอาจคิดว่าเขาขี้เหนียว",
+        "ประโยคถัดไปเล่าว่าเขาซื้อกระเป๋านักเรียนใหม่ให้เด็กทุกคนในซอย",
+        "He is not mean จึงแปลว่าเขาไม่ใช่คนขี้เหนียว"
+      ],
+      "trap": "แปล mean ว่าหมายความว่า ซึ่งเป็นความหมายที่เจอบ่อยกว่า",
+      "why": [
+        "ประโยคถัดไปบอกว่าเขาซื้อกระเป๋าให้เด็กทุกคน เขาจึงไม่ใช่คนขี้เหนียว mean ตรงนี้คือไม่ยอมให้ใคร",
+        "เรื่องไม่ได้พูดถึงเวลาว่างของเขา",
+        "mean ที่แปลว่าหมายความว่าทำให้นึกถึงการอธิบาย แต่ตรงนี้ใช้บอกนิสัยคน",
+        "ไม่มีคำไหนบอกว่าเขากังวลหรือไม่กังวล"
+      ],
+      "form": "choose",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p17",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x10",
+      "stem": "\"Dispose of old batteries\" means ______.",
+      "choices": [
+        "throw them away",
+        "buy some new ones",
+        "count them first",
+        "use them again"
+      ],
+      "answer": 0,
+      "steps": [
+        "ปิดคำว่า dispose of จะได้ กรุณา... ถ่านเก่าในกล่องแดงข้างลิฟต์",
+        "ประโยคถัดไปเทียบกับ bin (ถังขยะ) และประโยคท้ายมีรถมาเก็บไป",
+        "ถ่านเก่าที่มีรถมาเก็บ คือถ่านที่เราทิ้ง"
+      ],
+      "trap": "เห็นกล่องแล้วคิดว่าให้เก็บไว้ใช้ต่อ",
+      "why": [
+        "ให้ใส่กล่องแดงแทนถังขยะในห้อง แล้วมีรถมาเก็บไป คือเอาไปทิ้ง",
+        "ประกาศพูดถึงถ่านเก่า ไม่ได้พูดถึงการซื้อ",
+        "ไม่มีประโยคไหนให้นับจำนวน",
+        "ถ้าจะใช้ต่อ คงไม่ต้องใส่กล่องให้รถมาเก็บ"
+      ],
+      "form": "choose",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p18",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x12",
+      "stem": "Which words in the e-mail mean \"start doing a job that another person did before\"?",
+      "choices": [
+        "at the end",
+        "knows it well",
+        "take over",
+        "say goodbye"
+      ],
+      "answer": 2,
+      "steps": [
+        "โจทย์ให้ความหมายมา คือเริ่มทำงานที่คนอื่นเคยทำ ให้หาว่าตรงไหนในเรื่องมีการเปลี่ยนคนทำ",
+        "คุณวิไลออกสิ้นเดือนกันยายน และ \"Pong, will take over her work on 1 October\"",
+        "her work คืองานของคุณวิไล take over จึงแปลว่ารับช่วงทำต่อ"
+      ],
+      "trap": "เลือกวลีที่พูดถึง Pong เหมือนกัน แต่เป็นเรื่องที่เขารู้งาน",
+      "why": [
+        "แปลว่าตอนสิ้นสุด ใช้บอกเวลาคือสิ้นเดือนกันยายน",
+        "แปลว่ารู้งานดี เป็นเหตุผลที่เขาทำแทนได้ ไม่ใช่การเริ่มทำแทน",
+        "Pong จะ \"take over her work\" งานเดิมเป็นของคุณวิไล ต่อไปเขาทำแทน",
+        "แปลว่าบอกลา เป็นสิ่งที่ชวนทุกคนไปทำก่อนคุณวิไลออก"
+      ],
+      "form": "reverse",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p19",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x12",
+      "stem": "The word \"retire\" in the first sentence means ______.",
+      "choices": [
+        "move to another section",
+        "take a holiday for a month",
+        "teach a new assistant",
+        "stop working because of age"
+      ],
+      "answer": 3,
+      "steps": [
+        "ปิดคำว่า retire จะได้ คุณวิไลจะ... สิ้นเดือนกันยายน",
+        "เบาะแสคือ \"she is now 60\" ตอนนี้อายุ 60 มีคนรับงานต่อ และให้ไปบอกลา",
+        "ทั้งสามอย่างเข้ากับการเกษียณ stop working because of age"
+      ],
+      "trap": "เห็นว่ามีคนทำแทน แล้วคิดว่าเป็นการลาหรือย้ายแผนก",
+      "why": [
+        "ถ้าแค่ย้ายแผนก เพื่อนร่วมงานยังเจอกันได้ และเรื่องไม่ได้บอกชื่อแผนกใหม่",
+        "ถ้าลาแค่เดือนเดียว ก็ไม่ต้องมีคนรับงานต่อไปเลย",
+        "Pong ช่วยเธอมาห้าปีแล้ว ไม่ใช่คนใหม่ที่ต้องสอน",
+        "เธออายุ 60 และเพื่อนร่วมงานไปบอกลา มีคนมาทำงานแทน จึงเป็นการเกษียณ"
+      ],
+      "form": "choose",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p20",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x14",
+      "stem": "Another example of a \"hazard\" would be ______.",
+      "choices": [
+        "broken glass on the stairs",
+        "a quiet room on the ground floor",
+        "a clock that is two minutes slow",
+        "a new lamp on the manager's desk"
+      ],
+      "answer": 0,
+      "steps": [
+        "ประโยคถัดไปบอกว่ามีคนสะดุดสายไฟล้มแล้วสองคน และคนหนึ่ง \"hurt her wrist\" เจ็บข้อมือ",
+        "hazard จึงแปลว่าสิ่งที่เป็นอันตราย",
+        "เทียบตัวเลือกทีละข้อ ถามว่าทำให้คนเจ็บได้ไหม มีแค่เศษแก้วบนบันได"
+      ],
+      "trap": "สนใจคำว่า cables แล้วหาของที่ใช้ไฟฟ้าเหมือนกัน",
+      "why": [
+        "เศษแก้วบนบันไดทำให้คนบาดเจ็บได้ เหมือนสายไฟที่ทำให้คนล้ม",
+        "ห้องเงียบ ๆ ไม่ทำร้ายใคร",
+        "นาฬิกาช้าทำให้ไปสาย แต่ไม่ทำให้ใครเจ็บ",
+        "โคมไฟตั้งบนโต๊ะตามปกติ ไม่มีอะไรอันตราย"
+      ],
+      "form": "gap",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p21",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x13",
+      "stem": "Whose bag \"exceeds\" the limit in these rules?",
+      "choices": [
+        "Dao, whose bag weighs six kilos",
+        "Chai, whose bag weighs seven kilos",
+        "Krit, whose box weighs three kilos",
+        "Nok, whose bag weighs nine kilos"
+      ],
+      "answer": 3,
+      "steps": [
+        "ปิดคำว่า exceed จะได้ กระเป๋าต้องไม่... เจ็ดกิโล",
+        "ประโยคที่สามพูดถึงกระเป๋าที่ต้องฝาก \"If yours is heavier than that\" ถ้าหนักกว่านั้น",
+        "exceed จึงแปลว่าเกิน เจ็ดพอดียังไม่เกิน มีแค่เก้ากิโลที่เกิน"
+      ],
+      "trap": "คิดว่าเจ็ดกิโลพอดีก็นับว่าเกิน",
+      "why": [
+        "หกน้อยกว่าเจ็ด เอาขึ้นเรือได้",
+        "เจ็ดกิโลพอดียังไม่เกิน กฎให้ฝากเฉพาะใบที่ \"heavier than that\" คือหนักกว่าเจ็ด",
+        "สามกิโลยังห่างจากเจ็ดมาก",
+        "กฎบอกเจ็ดกิโล เก้ามากกว่าเจ็ด จึงเกินและต้องฝากไว้"
+      ],
+      "form": "case",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p22",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x16",
+      "stem": "\"Hardly anyone has parked there\" means that ______.",
+      "choices": [
+        "everyone finds it difficult to park",
+        "strong drivers park there now",
+        "almost nobody parks there now",
+        "nobody at all has parked there"
+      ],
+      "answer": 2,
+      "steps": [
+        "เดือนก่อนยามต้องพูดกับคนขับราววันละสิบคน",
+        "พอมีป้าย สัปดาห์นี้พูดแค่คนเดียว ลดลงจนเกือบไม่เหลือ",
+        "hardly anyone จึงแปลว่าแทบไม่มีใคร ยังเหลือได้บ้างเล็กน้อย"
+      ],
+      "trap": "เห็น hard อยู่ในคำ แล้วแปลว่ายากหรือแข็ง",
+      "why": [
+        "ที่จอดไม่ได้หายาก เรื่องคือคนเลิกจอดขวางประตู",
+        "hard ที่แปลว่าแข็งหรือหนักทำให้คิดไปแบบนั้น แต่ hardly เป็นอีกคำหนึ่ง",
+        "สัปดาห์นี้ยามพูดกับคนขับแค่คนเดียว จากเดิมวันละสิบคน จึงแปลว่าแทบไม่มีใคร",
+        "ยังมีหนึ่งคน \"has spoken to one driver\" จึงไม่ใช่ไม่มีเลย"
+      ],
+      "form": "choose",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p23",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x17",
+      "stem": "Why can a reader understand \"waterproof\" here without a dictionary?",
+      "choices": [
+        "The shop lets people try on the jacket.",
+        "The jacket can be folded into a small bag.",
+        "The jacket is sold in three different colours.",
+        "The shirt inside stayed dry under running water."
+      ],
+      "answer": 3,
+      "steps": [
+        "หาประโยคถัดจากคำว่า waterproof",
+        "\"We held one under a running tap for an hour, and the shirt inside was still dry\" เอาไว้ใต้ก๊อกหนึ่งชั่วโมง เสื้อข้างในยังแห้ง",
+        "ประโยคนี้อธิบายเองว่า waterproof คือน้ำเข้าไม่ได้"
+      ],
+      "trap": "เลือกข้อดีอย่างอื่นของเสื้อที่ไม่ได้อธิบายคำนี้",
+      "why": [
+        "ลองใส่ได้ที่ร้าน ไม่เกี่ยวกับความหมายของคำ",
+        "พับเก็บได้แปลว่าพกง่าย เป็นข้อดีอีกข้อหนึ่ง",
+        "สีของเสื้อไม่ได้ช่วยบอกว่า waterproof แปลว่าอะไร",
+        "เปิดน้ำใส่หนึ่งชั่วโมง เสื้อข้างในยังแห้ง แปลว่าน้ำผ่านเข้าไปไม่ได้ คือกันน้ำ"
+      ],
+      "form": "reason",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p24",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stimulusId": "ecm-x18",
+      "stem": "Which of these is NOT \"perishable\", according to the notice?",
+      "choices": [
+        "A bag of sugar",
+        "A carton of milk",
+        "A bowl of cut mango",
+        "A piece of fish"
+      ],
+      "answer": 0,
+      "steps": [
+        "such as ยกตัวอย่างของ perishable ไว้สามอย่าง คือนม ปลา ผลไม้หั่น",
+        "ประโยคถัดไป \"it will smell bad by the afternoon\" ถ้าวางไว้จะเหม็นตอนบ่าย perishable จึงแปลว่าเสียง่าย",
+        "ข้าว น้ำตาล เกลือ เก็บได้หลายเดือน จึงไม่ใช่ โจทย์มี NOT จึงเลือกน้ำตาล"
+      ],
+      "trap": "ไม่เห็นคำว่า cut mango ในประกาศ เลยคิดว่าไม่เข้าพวก",
+      "why": [
+        "น้ำตาลเก็บในตู้ได้หลายเดือน \"can wait in the cupboard for months\" จึงไม่ใช่ของเสียง่าย",
+        "นมอยู่ในตัวอย่างหลัง such as เป็นของที่ต้องเข้าตู้เย็นทันที",
+        "มะม่วงที่หั่นแล้วคือ cut fruit ผลไม้หั่น อยู่ในตัวอย่างเหมือนกัน",
+        "ปลาอยู่ในตัวอย่างเดียวกับนม"
+      ],
+      "form": "not",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p25",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stem": "Read the four sentences.\n(1) Here is your change, 20 baht.\n(2) Please change your shoes at the door.\n(3) The driver had no change for a 1,000-baht note.\n(4) The time of the class may change.\n\nIn how many of them does \"change\" mean money?",
+      "choices": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 1,
+      "steps": [
+        "(1) ให้ change 20 บาท เป็นเงินทอน",
+        "(2) change your shoes เปลี่ยนรองเท้า และ (4) may change อาจเปลี่ยน สองข้อนี้ไม่ใช่เงิน",
+        "(3) \"had no change for a 1,000-baht note\" ไม่มีเงินทอนแบงก์พัน เป็นเงิน รวมได้สองประโยค"
+      ],
+      "trap": "เห็นคำว่า baht แล้วนับเฉพาะประโยคที่บอกจำนวนเงินทอน",
+      "why": [
+        "น่าจะนับแค่ (1) เพราะมีคำว่า baht ชัด แต่ (3) ก็เป็นเงินทอน คนขับไม่มีให้",
+        "ประโยค (1) เงินทอน 20 บาท และ (3) คนขับไม่มีเงินทอน มีสองประโยคที่เป็นเงิน",
+        "เกินไปหนึ่ง ประโยค (2) คือเปลี่ยนรองเท้า และ (4) คือเวลาอาจเปลี่ยน ไม่ใช่เงินทั้งคู่",
+        "change ในประโยค (2) กับ (4) แปลว่าเปลี่ยน"
+      ],
+      "form": "count",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p26",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stem": "(1) If you do not hurry, you will miss the train.\n(2) Ploy misses her sister, who lives abroad.\n(3) We missed the first ten minutes of the film.\n(4) The children miss their old teacher.\n\nIn which sentences does \"miss\" mean \"be too late for\"?",
+      "choices": [
+        "(1) and (3) only",
+        "(2) and (4) only",
+        "(1) only",
+        "(1), (2) and (3) only"
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูคำหลัง miss ว่าเป็นคนหรือเป็นสิ่งที่มีเวลา",
+        "รถไฟกับหนังมีเวลาเริ่ม ไปช้าก็ไม่ทัน",
+        "พี่สาวกับครูเป็นคนที่ไม่ได้เจอกัน miss จึงแปลว่าคิดถึง เหลือ (1) กับ (3)"
+      ],
+      "trap": "จำว่า miss แปลว่าคิดถึงอย่างเดียว หรือคิดว่าต้องเป็นรถเท่านั้น",
+      "why": [
+        "(1) ไม่รีบจะขึ้นรถไฟไม่ทัน (3) ไปไม่ทันสิบนาทีแรกของหนัง สองข้อนี้คือไปไม่ทัน",
+        "สองข้อนี้คิดถึงคน คือคิดถึงพี่สาวกับคิดถึงครูคนเดิม เป็นอีกความหมาย",
+        "(3) ก็ใช่ ไปถึงหลังหนังเริ่มแล้ว จึงไม่ได้ดูสิบนาทีแรก",
+        "(2) พี่สาวอยู่ต่างประเทศ Ploy คิดถึงเธอ ไม่ได้ไปไม่ทันอะไร"
+      ],
+      "form": "statements",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p27",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stem": "In which pair does the meaning match the word in quotation marks?",
+      "choices": [
+        "The seats at the back are \"free\". = cheap",
+        "\"Hand\" this card to the guard. = give",
+        "There is no \"room\" for my bag. = place to sleep",
+        "The name is in large \"letters\". = messages"
+      ],
+      "answer": 1,
+      "steps": [
+        "วางความหมายลงแทนทีละข้อ",
+        "Give this card to the guard. เอาบัตรให้ยาม อ่านรู้เรื่อง",
+        "ข้ออื่นวางแล้วแปลก เช่น The name is in large messages ชื่ออยู่ในข้อความใหญ่ ๆ ไม่เข้ากัน"
+      ],
+      "trap": "เลือกความหมายที่คุ้นที่สุดของคำ โดยไม่ลองวางในประโยค",
+      "why": [
+        "free ตรงนี้แปลว่าว่าง ยังไม่มีคนนั่ง",
+        "ส่งบัตรนี้ให้ยาม hand ตรงนี้แปลว่ายื่นให้ ไม่ใช่มือ",
+        "room ตรงนี้แปลว่าที่ว่าง กระเป๋าไม่มีที่วาง ไม่ใช่ห้องนอน",
+        "letters ตรงนี้แปลว่าตัวอักษร ชื่อเขียนตัวใหญ่"
+      ],
+      "form": "match",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p28",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stem": "The soup was so spicy that Tom ______.\nWhich ending shows the meaning of \"spicy\" best?",
+      "choices": [
+        "ate it quickly in the kitchen",
+        "told us about his trip to the sea",
+        "drank three glasses of water",
+        "paid the bill in cash"
+      ],
+      "answer": 2,
+      "steps": [
+        "so ... that แปลว่ามากจน ข้างหลังต้องเป็นผลของ spicy",
+        "ถามว่า ซุปแบบไหนทำให้ต้องดื่มน้ำมาก ๆ",
+        "ดื่มน้ำสามแก้วเป็นผลของความเผ็ด จึงช่วยให้เดาได้ว่า spicy แปลว่าเผ็ด"
+      ],
+      "trap": "เลือกประโยคที่ต่อได้ตามไวยากรณ์ แต่ไม่ได้เป็นผลของ spicy",
+      "why": [
+        "กินที่ไหนไม่ได้บอกรสชาติของซุป",
+        "เล่าเรื่องเที่ยวไม่ใช่ผลของซุป",
+        "เผ็ดจนต้องดื่มน้ำสามแก้ว ผลแบบนี้บอกได้ว่าซุปเป็นอย่างไร",
+        "วิธีจ่ายเงินไม่เกี่ยวกับรสชาติ"
+      ],
+      "form": "gap",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p29",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stem": "The first guide was talkative, but the second one ______.",
+      "choices": [
+        "told us story after story",
+        "explained every picture",
+        "hardly said a word",
+        "also talked all the way"
+      ],
+      "answer": 2,
+      "steps": [
+        "but แปลว่าแต่ คนที่สองต้องต่างจากคนแรก",
+        "talkative มีคำว่า talk (พูด) อยู่ข้างใน คนแรกจึงพูดมาก",
+        "คนที่สองต้องพูดน้อย \"hardly said a word\" แทบไม่พูดสักคำ"
+      ],
+      "trap": "เลือกข้อที่พูดเรื่องการพูดเหมือนกัน แต่ลืมว่า but ต้องตรงข้าม",
+      "why": [
+        "เล่าเรื่องไม่หยุดก็คือช่างพูดเหมือนคนแรก ใช้ but ไม่ได้",
+        "อธิบายทุกภาพก็คือพูดมากเหมือนกัน ไม่ตรงข้าม",
+        "แทบไม่พูดสักคำ ตรงข้ามกับช่างพูด เข้ากับ but",
+        "also แปลว่าด้วยเหมือนกัน จึงไม่ต่างจากคนแรก ขัดกับ but"
+      ],
+      "form": "gap",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p30",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stem": "\"The tickets sold out in an hour, so we could not buy any.\"\nNat thinks that \"sold out\" means \"sold outside\". Which words show that he is wrong?",
+      "choices": [
+        "we could not buy any",
+        "in an hour",
+        "The tickets sold",
+        "out in an hour"
+      ],
+      "answer": 0,
+      "steps": [
+        "so แปลว่าดังนั้น ข้างหลังเป็นผลของ sold out",
+        "ผลคือ \"we could not buy any\" ซื้อไม่ได้เลย",
+        "ถ้าขายอยู่ข้างนอก เราก็เดินออกไปซื้อได้ sold out จึงแปลว่าขายหมด"
+      ],
+      "trap": "แปลทีละคำ sold (ขาย) กับ out (ข้างนอก) โดยไม่อ่านหลัง so",
+      "why": [
+        "ซื้อไม่ได้เลยสักใบ แปลว่าตั๋วหมดแล้ว ไม่เกี่ยวกับขายข้างนอกหรือข้างใน",
+        "บอกเวลาที่ใช้ ขายข้างนอกหนึ่งชั่วโมงก็ยังฟังได้ จึงยังจับผิดไม่ได้",
+        "ส่วนนี้บอกแค่ว่าขายตั๋ว ยังแปลแบบ Nat ได้อยู่",
+        "ก็ยังเป็นเรื่องเวลา ต้องอ่านถึงผลหลัง so"
+      ],
+      "form": "error",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p31",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stem": "In which sentence does \"light\" NOT mean \"easy to carry\"?",
+      "choices": [
+        "A light laptop is better for long trips.",
+        "Her new school bag is light blue.",
+        "This chair is light enough for a child to lift.",
+        "The box was light, so I carried it alone."
+      ],
+      "answer": 1,
+      "steps": [
+        "โจทย์มี NOT จึงหาประโยคที่ light ไม่ได้แปลว่าเบา",
+        "สามประโยคมีเรื่องยกหรือพกพา คือ carried, lift และ long trips",
+        "light blue อยู่หน้าชื่อสี แปลว่าฟ้าอ่อน"
+      ],
+      "trap": "เห็นคำว่า bag แล้วคิดถึงน้ำหนักทันที ไม่ได้มองคำว่า blue ที่อยู่ติดกัน",
+      "why": [
+        "เดินทางไกลควรใช้คอมพิวเตอร์ที่เบา",
+        "light blue แปลว่าสีฟ้าอ่อน บอกสี ไม่ได้บอกน้ำหนัก",
+        "เบาพอที่เด็กจะยกได้",
+        "ยกคนเดียวได้ เพราะกล่องเบา"
+      ],
+      "form": "not",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p32",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stem": "An inspector wrote, \"The kitchen was spotless, and I gave it full marks for cleanliness.\" Which of these sentences could also be in his report?\n(1) There was not a crumb on the floor.\n(2) Old oil was running down the wall.\n(3) I could see my face in the pans.",
+      "choices": [
+        "(1) only",
+        "(2) only",
+        "(1), (2) and (3)",
+        "(1) and (3) only"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"full marks for cleanliness\" แปลว่าคะแนนความสะอาดเต็ม spotless จึงแปลว่าสะอาดหมดจด",
+        "(1) ไม่มีเศษอาหารสักนิด สะอาด (2) น้ำมันไหล สกปรก",
+        "(3) กระทะเงาจนเห็นหน้า สะอาด จึงได้ (1) กับ (3)"
+      ],
+      "trap": "อ่าน (3) แล้วคิดว่าเป็นเรื่องหน้าตัวเอง ไม่ได้โยงกับความเงา",
+      "why": [
+        "(3) ก็เข้ากัน กระทะที่เห็นหน้าตัวเองได้คือกระทะที่ขัดจนเงา",
+        "น้ำมันเก่าไหลตามผนังคือสกปรก ขัดกับคะแนนความสะอาดเต็ม",
+        "(2) ขัดกับเรื่อง ครัวที่มีคราบน้ำมันไหลคงไม่ได้คะแนนเต็ม",
+        "ไม่มีเศษอาหารบนพื้น และกระทะเงาจนเห็นหน้า สองข้อนี้เข้ากับครัวที่สะอาดมาก"
+      ],
+      "form": "statements",
+      "unit": "en-context"
+    },
+    {
+      "id": "en-context-p33",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.vocabulary-in-context",
+      "stem": "Read the four sentences.\n(1) Children under six travel free on this bus.\n(2) Are you free after lunch on Monday?\n(3) You will get a free pen with every notebook.\n(4) The museum is free on the first Sunday of the month.\n\nIn how many of them does \"free\" mean \"without paying\"?",
+      "choices": [
+        "Four",
+        "Three",
+        "One",
+        "Two"
+      ],
+      "answer": 1,
+      "steps": [
+        "ถามทุกประโยคว่า ถ้าใส่คำว่าไม่ต้องจ่ายเงินแล้วรู้เรื่องไหม",
+        "(1) (3) (4) รู้เรื่องทั้งหมด",
+        "(2) \"Are you free after lunch\" ถามคนว่าว่างไหม จึงเหลือสามประโยค"
+      ],
+      "trap": "คิดว่า free แปลว่าฟรีเสมอ แล้วนับครบทั้งสี่",
+      "why": [
+        "(2) ถามว่าหลังมื้อเที่ยงว่างไหม free ตรงนี้แปลว่าว่าง ไม่เกี่ยวกับเงิน",
+        "(1) เด็กขึ้นรถไม่ต้องจ่าย (3) ปากกาแถม (4) เข้าพิพิธภัณฑ์ไม่เสียเงิน รวมสามประโยค",
+        "น่าจะนับแค่ปากกาแถม แต่ขึ้นรถและเข้าชมโดยไม่ต้องจ่ายก็ความหมายเดียวกัน",
+        "ขาดไปหนึ่ง ลองดู (4) อีกครั้ง พิพิธภัณฑ์ไม่เก็บเงินวันอาทิตย์แรกของเดือน"
+      ],
+      "form": "count",
+      "unit": "en-context"
+    }
+  ]
+}

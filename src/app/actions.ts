@@ -66,7 +66,8 @@ export async function startAction(_: FormState, form: FormData): Promise<FormSta
     if (kind === 'review') return study.startReview(db(), id, count, new Date());
     if (kind === 'mock') return study.startMock(db(), id, new Date());
     if (kind === 'unit') return study.startGate(db(), id, text(form, 'unit'), new Date());
-    return study.startPractice(db(), id, { skills: form.getAll('skill'), count, pattern: text(form, 'pattern') || undefined }, new Date());
+    if (kind === 'unit-practice') return study.startUnitPractice(db(), id, text(form, 'unit'), new Date());
+    return study.startPractice(db(), id, { skills: form.getAll('skill'), count, pattern: text(form, 'pattern') || undefined, taughtOnly: text(form, 'taughtOnly') !== '' }, new Date());
   });
 }
 
@@ -91,8 +92,16 @@ export async function finishAction(sessionId: string): Promise<Result<null>> {
 export async function readLessonAction(form: FormData): Promise<void> {
   const user = await requireUser(), skill = text(form, 'skill');
   await study.markLessonRead(db(), user.id, skill, new Date());
+  form.set('taughtOnly', '1');
   const r = await startAction({ error: null }, form);
   if (r.error !== null) redirect('/learn');
+}
+/** Goes on past today's plan, straight into the next lesson. */
+export async function continueAction(): Promise<FormState> {
+  const user = await requireUser(), r = await attempt(() => study.continuePlan(db(), user.id, new Date()));
+  if (!r.ok) return { error: r.error };
+  revalidatePath('/home');
+  redirect(r.value.kind === 'unit' && r.value.why === 'learn' ? `/unit/${r.value.unit}` : r.value.kind === 'lesson' ? `/lesson/${r.value.skill}` : '/home');
 }
 /** Remembers how far a learner got in a unit. */
 export async function reachUnitAction(unitId: string, step: number): Promise<Result<null>> {

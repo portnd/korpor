@@ -1,0 +1,1619 @@
+{
+  "id": "grammar-pronoun",
+  "skill": "en-grammar",
+  "order": 1113,
+  "title": "he, him, his, himself: เลือกคำแทนชื่อให้ตรงกับช่องว่าง",
+  "minutes": 15,
+  "goal": "ดูตำแหน่งของช่องว่างและคำที่มันแทน แล้วเลือก he, him, his, himself, another หรือ someone ได้ถูก",
+  "patterns": [
+    "en-grammar.pronoun"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "Please give this letter to Mr. Ito when you see _____.",
+        "options": [
+          {
+            "text": "he",
+            "why": "he แปลว่า เขา ก็จริง แต่ใช้ตอนเป็นคนทำ อยู่หน้ากริยา ตรงนี้คนที่เห็นคือ you"
+          },
+          {
+            "text": "his",
+            "why": "his แปลว่า ของเขา ยังไม่รู้ว่าเห็นอะไรของเขา"
+          },
+          {
+            "text": "him",
+            "why": "อยู่หลังกริยา see คนที่ถูกเห็นคือคุณอิโตะ ใช้ him แปลว่า ช่วยเอาจดหมายนี้ให้คุณอิโตะตอนที่คุณเจอเขา"
+          },
+          {
+            "text": "himself",
+            "why": "himself แปลว่า ตัวเขาเอง ใช้เมื่อเขาเป็นคนทำด้วย แต่คนที่เห็นคือ you"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "he อยู่หน้ากริยา him อยู่หลังกริยาหรือหลังบุพบท",
+      "paragraphs": [
+        "Dan is my friend. He likes football. (แดนเป็นเพื่อนฉัน เขาชอบฟุตบอล) ประโยคหลังใช้ He แทน Dan คำที่ใช้แทนชื่อคนหรือของแบบนี้ เรียกว่าคำสรรพนาม (pronoun)",
+        "ไทยพูดว่า เขารักฉัน ฉันรักเขา ใช้ เขา คำเดิม แต่อังกฤษเปลี่ยนรูป คนทำอยู่หน้ากริยา ใช้ he คนที่ถูกทำอยู่หลังกริยา ใช้ him",
+        "หลังบุพบทก็ใช้ him บุพบทคือคำที่วางหน้าคำนาม เช่น to (ให้ ถึง) for (สำหรับ) with (กับ) by (โดย)"
+      ],
+      "table": {
+        "head": [
+          "แปลว่า",
+          "คนทำ อยู่หน้ากริยา",
+          "อยู่หลังกริยา หรือหลังบุพบท"
+        ],
+        "rows": [
+          [
+            "ฉัน",
+            "I",
+            "me"
+          ],
+          [
+            "คุณ",
+            "you",
+            "you"
+          ],
+          [
+            "เขา (ผู้ชาย)",
+            "he",
+            "him"
+          ],
+          [
+            "เธอ",
+            "she",
+            "her"
+          ],
+          [
+            "มัน",
+            "it",
+            "it"
+          ],
+          [
+            "เรา",
+            "we",
+            "us"
+          ],
+          [
+            "พวกเขา หรือของหลายสิ่ง",
+            "they",
+            "them"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "_____ loves music. (He / Him)\nเขารักเสียงเพลง",
+          "notes": [
+            "ช่องว่างอยู่หน้ากริยา loves",
+            "เขาเป็นคนรัก ใช้ He"
+          ],
+          "answer": "He loves music."
+        },
+        {
+          "show": "Music makes _____ happy. (he / him)\nเสียงเพลงทำให้เขามีความสุข",
+          "notes": [
+            "ช่องว่างอยู่หลังกริยา makes",
+            "ตัวที่ทำคือ Music ส่วนเขาเป็นคนที่ถูกทำให้มีความสุข ใช้ him"
+          ],
+          "answer": "Music makes him happy."
+        },
+        {
+          "show": "This letter is for Jim and _____. (I / me)\nจดหมายนี้เขียนถึงจิมกับฉัน",
+          "notes": [
+            "มีสองคน ให้ปิดคำว่า Jim and ไว้ก่อน เหลือ This letter is for _____.",
+            "ช่องว่างอยู่หลังบุพบท for จึงเป็น for me",
+            "เปิด Jim and กลับมา คำตอบยังเป็น me เหมือนเดิม"
+          ],
+          "answer": "This letter is for Jim and me."
+        },
+        {
+          "show": "Jim and _____ work together. (I / me)\nจิมกับฉันทำงานด้วยกัน",
+          "notes": [
+            "ปิดคำว่า Jim and ไว้ เหลือ _____ work together.",
+            "คราวนี้ช่องว่างอยู่หน้ากริยา work ใช้ I"
+          ],
+          "answer": "Jim and I work together. เวลาคุยเล่นบางคนพูด Jim and me แต่ภาษาเขียนใช้ I"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "my ต้องมีคำนามตามหลัง ส่วน mine อยู่คนเดียวได้",
+      "paragraphs": [
+        "my book แปลว่า หนังสือของฉัน หลัง my ต้องบอกว่าของอะไร ถ้าไม่บอก ใช้ mine แปลว่า ของฉัน",
+        "วิธีเลือก: ดูคำที่อยู่หลังช่องว่าง ถ้ามีคำนามตามมา ใช้แบบ my ถ้าไม่มี ใช้แบบ mine"
+      ],
+      "table": {
+        "head": [
+          "แปลว่า",
+          "มีคำนามตามหลัง",
+          "ไม่มีคำนามตามหลัง"
+        ],
+        "rows": [
+          [
+            "ของฉัน",
+            "my",
+            "mine"
+          ],
+          [
+            "ของคุณ",
+            "your",
+            "yours"
+          ],
+          [
+            "ของเขา (ผู้ชาย)",
+            "his",
+            "his"
+          ],
+          [
+            "ของเธอ",
+            "her",
+            "hers"
+          ],
+          [
+            "ของเรา",
+            "our",
+            "ours"
+          ],
+          [
+            "ของพวกเขา",
+            "their",
+            "theirs"
+          ],
+          [
+            "ของมัน",
+            "its",
+            "ไม่ใช้อยู่คนเดียว"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Those are _____ shoes. (her / hers)\nนั่นรองเท้าของเธอ",
+          "notes": [
+            "หลังช่องว่างมีคำนาม shoes (รองเท้า)",
+            "ใช้ her"
+          ],
+          "answer": "Those are her shoes."
+        },
+        {
+          "show": "Those shoes are _____. (her / hers)\nรองเท้าคู่นั้นเป็นของเธอ",
+          "notes": [
+            "หลังช่องว่างเป็นจุดจบประโยค ไม่มีคำนาม",
+            "ใช้ hers"
+          ],
+          "answer": "Those shoes are hers. แปลแทบเหมือนกัน แต่ตำแหน่งต่างกัน คำตอบจึงต่าง"
+        },
+        {
+          "show": "Jane is a friend of _____. (me / mine)\nเจนเป็นเพื่อนคนหนึ่งของฉัน",
+          "notes": [
+            "แบบ a friend of (เพื่อนคนหนึ่งของ) ต้องตามด้วยคำที่แปลว่า ของใคร",
+            "of บอกว่า ของ แล้วก็จริง แต่อังกฤษยังใช้ mine ไม่ใช้ me"
+          ],
+          "answer": "Jane is a friend of mine."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "its แปลว่า ของมัน ส่วน it's ย่อมาจาก it is",
+      "paragraphs": [
+        "เครื่องหมาย ' เรียกว่า apostrophe (อะพอสทรอฟี) ใน it's ใช้แทนตัวอักษรที่หายไป it's มาจาก it is (มันเป็น มันอยู่) หรือ it has",
+        "คนพลาดเพราะ Tom's แปลว่า ของทอม เลยคิดว่า it's แปลว่า ของมัน แต่คำว่า ของมัน เขียน its ไม่มี '",
+        "วิธีเช็ก: อ่านช่องว่างเต็ม ๆ ว่า it is หรือ it has ถ้าได้ความ ใช้ it's ถ้าไม่ได้ความ ใช้ its คู่ your กับ you're และ their กับ they're ก็เช็กแบบเดียวกัน"
+      ],
+      "table": {
+        "head": [
+          "ของใคร",
+          "คำย่อ"
+        ],
+        "rows": [
+          [
+            "its ของมัน: The cat ate its fish. แมวกินปลาของมัน",
+            "it's = it is: It's hungry. มันหิว"
+          ],
+          [
+            "your ของคุณ: Your tea is hot. ชาของคุณร้อน",
+            "you're = you are: You're kind. คุณใจดี"
+          ],
+          [
+            "their ของพวกเขา: Their son is ill. ลูกชายของพวกเขาป่วย",
+            "they're = they are: They're busy. พวกเขายุ่ง"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The bus is slow. _____ always late on Mondays. (Its / It's)\nรถเมล์ช้า วันจันทร์สายตลอด",
+          "notes": [
+            "อ่านเต็มว่า It is always late ได้ความ",
+            "ใช้ It's"
+          ],
+          "answer": "It's always late on Mondays."
+        },
+        {
+          "show": "The bird broke _____ wing. (its / it's)\nนกปีกหัก",
+          "notes": [
+            "อ่านเต็มว่า The bird broke it is wing ไม่ได้ความ",
+            "หลังช่องว่างเป็นคำนาม wing (ปีก) ต้องการคำว่า ของมัน ใช้ its"
+          ],
+          "answer": "The bird broke its wing."
+        },
+        {
+          "show": "Are the boys at home? _____ shoes are still here. (Their / They're)\nเด็ก ๆ อยู่บ้านไหม รองเท้าของพวกเขายังอยู่ตรงนี้",
+          "notes": [
+            "อ่านเต็มว่า They are shoes are still here ไม่ได้ความ",
+            "หลังช่องว่างเป็นคำนาม shoes ใช้ Their"
+          ],
+          "answer": "Their shoes are still here."
+        }
+      ],
+      "list": [
+        "there เสียงเหมือน their แต่แปลว่า ที่นั่น หรือใช้ใน There is (มี) ไม่ได้แปลว่าของใคร"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "แต่ละช่องว่างต้องใช้คำไหน",
+        "groups": [
+          "they",
+          "them",
+          "their",
+          "theirs"
+        ],
+        "items": [
+          {
+            "text": "I often see _____ at the market.",
+            "group": 1,
+            "why": "อยู่หลังกริยา see พวกเขาเป็นคนที่ถูกเห็น แปลว่า ฉันเจอพวกเขาที่ตลาดบ่อย ๆ"
+          },
+          {
+            "text": "The white car is _____ car.",
+            "group": 2,
+            "why": "มีคำนาม car ตามหลัง แปลว่า รถสีขาวเป็นรถของพวกเขา"
+          },
+          {
+            "text": "Our garden is small, but _____ is big.",
+            "group": 3,
+            "why": "หลังช่องว่างเป็น is ไม่มีคำนาม และต้องแปลว่า ของพวกเขา แปลว่า สวนของเราเล็ก แต่ของพวกเขาใหญ่"
+          },
+          {
+            "text": "Do _____ live near here?",
+            "group": 0,
+            "why": "เป็นคนที่อยู่อาศัย อยู่หน้ากริยา live แปลว่า พวกเขาอยู่แถวนี้ไหม"
+          },
+          {
+            "text": "I went to the beach with _____.",
+            "group": 1,
+            "why": "อยู่หลังบุพบท with แปลว่า ฉันไปทะเลกับพวกเขา"
+          },
+          {
+            "text": "Is this dog yours or _____?",
+            "group": 3,
+            "why": "ไม่มีคำนามตามหลัง และคู่กับ yours (ของคุณ) แปลว่า หมาตัวนี้ของคุณหรือของพวกเขา"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "himself: คนทำกับคนที่ถูกทำเป็นคนเดียวกัน",
+      "paragraphs": [
+        "Dan cut him. แปลว่า แดนทำมีดบาดผู้ชายอีกคน ส่วน Dan cut himself. แปลว่า แดนทำมีดบาดตัวเอง",
+        "ยังใช้บอกว่าทำเองโดยไม่มีใครทำให้ได้ด้วย เช่น I made it myself. (ฉันทำเอง) ส่วน by himself แปลว่า คนเดียว หรือ ด้วยตัวเอง"
+      ],
+      "table": {
+        "head": [
+          "คนทำ",
+          "ตัวเอง"
+        ],
+        "rows": [
+          [
+            "I",
+            "myself"
+          ],
+          [
+            "you คนเดียว",
+            "yourself"
+          ],
+          [
+            "you หลายคน",
+            "yourselves"
+          ],
+          [
+            "he",
+            "himself"
+          ],
+          [
+            "she",
+            "herself"
+          ],
+          [
+            "it",
+            "itself"
+          ],
+          [
+            "we",
+            "ourselves"
+          ],
+          [
+            "they",
+            "themselves"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The old man was talking to _____. Nobody else was there. (him / himself)\nชายแก่กำลังพูดกับ ... ไม่มีใครอื่นอยู่ตรงนั้น",
+          "notes": [
+            "คนพูดคือชายแก่",
+            "ไม่มีคนอื่นอยู่ คนที่ถูกพูดด้วยก็คือตัวเขาเอง ใช้ himself"
+          ],
+          "answer": "The old man was talking to himself. พูดคนเดียว"
+        },
+        {
+          "show": "The old man's wife was ill, so he looked after _____. (her / herself)\nภรรยาของชายแก่ป่วย เขาจึงดูแลเธอ",
+          "notes": [
+            "คนดูแลคือ he คนที่ได้รับการดูแลคือภรรยา",
+            "เป็นคนละคน ใช้ her ไม่ใช้ herself"
+          ],
+          "answer": "he looked after her"
+        },
+        {
+          "show": "We painted the room _____. (us / ourselves)\nเราทาสีห้องกันเอง",
+          "notes": [
+            "ประโยค We painted the room. ครบแล้ว คำที่เติมท้ายใช้เน้นว่าทำเอง",
+            "We คู่กับ ourselves"
+          ],
+          "answer": "We painted the room ourselves."
+        }
+      ],
+      "list": [
+        "คนเดียวลงท้าย self หลายคนลงท้าย selves",
+        "ภาษาอังกฤษมาตรฐานไม่มีคำว่า hisself และ theirselves ต้องเป็น himself และ themselves",
+        "หลัง with ที่แปลว่า ไปด้วยกัน และหลังคำบอกที่ เช่น next to (ข้าง ๆ) ใช้ him ตามปกติ เช่น He took his dog with him. (เขาพาหมาไปด้วย)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ของสิ่งเดียวใช้ it ของหลายสิ่งใช้ they, them",
+      "paragraphs": [
+        "ก่อนเลือก ให้ย้อนไปหาคำที่มันแทน แล้วถามสองข้อ คนหรือของ หนึ่งหรือหลาย",
+        "ของที่อังกฤษไม่นับเป็นชิ้น เช่น advice (คำแนะนำ) furniture (เฟอร์นิเจอร์) ใช้ it ส่วนของที่มีสองขาหรือสองข้าง เช่น scissors (กรรไกร) trousers (กางเกง) ใช้ they, them"
+      ],
+      "examples": [
+        {
+          "show": "These mangoes are sweet. I bought _____ this morning. (it / them)\nมะม่วงพวกนี้หวาน ฉันซื้อมาเมื่อเช้า",
+          "notes": [
+            "ย้อนไปหาของที่ซื้อ ได้ These mangoes (มะม่วงหลายลูก)",
+            "อยู่หลังกริยา bought ใช้ them"
+          ],
+          "answer": "I bought them this morning."
+        },
+        {
+          "show": "The furniture is old, but _____ still strong. (it is / they are)\nเฟอร์นิเจอร์เก่าแล้ว แต่ยังแข็งแรง",
+          "notes": [
+            "furniture แปลว่า เฟอร์นิเจอร์ มีหลายชิ้นในใจ แต่อังกฤษไม่นับเป็นชิ้น",
+            "ใช้ it"
+          ],
+          "answer": "it is still strong"
+        },
+        {
+          "show": "My scissors are not on the desk. Have you seen _____? (it / them)\nกรรไกรฉันไม่อยู่บนโต๊ะ คุณเห็นไหม",
+          "notes": [
+            "กรรไกรมีเล่มเดียว แต่คำว่า scissors ใช้กับ are",
+            "จึงแทนด้วย them"
+          ],
+          "answer": "Have you seen them?"
+        },
+        {
+          "show": "Ann and I are going out. Do you want to come with _____? (us / them)\nแอนกับฉันกำลังจะออกไปข้างนอก คุณอยากไปกับเราไหม",
+          "notes": [
+            "คนที่จะออกไปคือ Ann and I มีฉันอยู่ด้วย",
+            "มีฉันด้วยแปลว่า เรา หลัง with ใช้ us"
+          ],
+          "answer": "Do you want to come with us?"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "another อีกอันหนึ่ง, the other อันที่เหลือ, others อันอื่น ๆ",
+      "paragraphs": [
+        "ถามสองข้อ ข้อแรก หลังช่องว่างมีคำนามไหม others กับ the others ไม่มีคำนามตามหลัง",
+        "ข้อสอง เป็นส่วนที่เหลือทั้งหมดที่รู้กันแล้วไหม ถ้าใช่ ต้องมี the"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "ใช้กับ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "another",
+            "ของหนึ่งสิ่ง เพิ่มอีกอัน หรือเปลี่ยนเป็นอันอื่น",
+            "Bring another chair. เอาเก้าอี้มาอีกตัว"
+          ],
+          [
+            "the other",
+            "อันเดียวที่เหลือจากสองอัน",
+            "I can't find the other shoe. หารองเท้าอีกข้างไม่เจอ"
+          ],
+          [
+            "other + คำนาม",
+            "หลายคน หลายสิ่งอื่น",
+            "Other shops are cheaper. ร้านอื่นถูกกว่า"
+          ],
+          [
+            "others",
+            "คนอื่น อันอื่น ไม่มีคำนามตาม",
+            "Others came later. คนอื่นมาทีหลัง"
+          ],
+          [
+            "the others",
+            "ที่เหลือทั้งหมด ไม่มีคำนามตาม",
+            "Two shops are open. The others are closed. เปิดสองร้าน ที่เหลือปิดหมด"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "He had a cup in one hand and a book in _____. (another / the other)\nมือข้างหนึ่งถือถ้วย อีกข้างถือหนังสือ",
+          "notes": [
+            "คนมีสองมือ ใช้ไปข้างหนึ่งแล้ว",
+            "เหลือข้างเดียว รู้ว่าข้างไหน ใช้ the other"
+          ],
+          "answer": "a book in the other"
+        },
+        {
+          "show": "This hotel is full. Let's try _____ hotel. (another / the other)\nโรงแรมนี้เต็ม ลองไปอีกแห่งกันเถอะ",
+          "notes": [
+            "ในเมืองมีโรงแรมอีกหลายแห่ง ยังไม่รู้ว่าจะไปแห่งไหน",
+            "ขออีกหนึ่งแห่ง แห่งไหนก็ได้ ใช้ another"
+          ],
+          "answer": "Let's try another hotel."
+        },
+        {
+          "show": "Do _____ people know about this? (other / others)\nคนอื่นรู้เรื่องนี้ไหม",
+          "notes": [
+            "หลังช่องว่างมีคำนาม people",
+            "ใช้ other ไม่เติม s"
+          ],
+          "answer": "Do other people know about this?"
+        },
+        {
+          "show": "Do _____ know about this? (other / others)\nคนอื่นรู้เรื่องนี้ไหม",
+          "notes": [
+            "หลังช่องว่างเป็นกริยา know ไม่มีคำนาม",
+            "ใช้ others เติม s"
+          ],
+          "answer": "Do others know about this? ความหมายเดิม ต่างแค่ไม่มี people"
+        }
+      ],
+      "list": [
+        "ถ้ามีคำนามหลายสิ่งตามหลัง และหมายถึงที่เหลือทั้งหมด ใช้ the other เช่น the other shops (ร้านที่เหลือทั้งหมด)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "someone, nobody, everything: แปลแล้วเหมือนหลาย แต่กริยาใช้แบบคนเดียว",
+      "paragraphs": [
+        "คำที่ลงท้ายด้วย one, body, thing ใช้กริยาแบบคนเดียวหรือสิ่งเดียว เช่น is, has, works คำท้าย one กับ body แปลเหมือนกัน someone กับ somebody แปลว่า ใครบางคน ทั้งคู่",
+        "any ใช้ในประโยคที่มี not และในคำถาม ส่วน no มีคำว่าไม่อยู่ในตัวแล้ว จึงไม่ใส่ not ซ้ำ"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ใช้ในประโยคแบบไหน"
+        ],
+        "rows": [
+          [
+            "someone, something",
+            "ใครบางคน บางอย่าง",
+            "บอกเล่า"
+          ],
+          [
+            "anyone, anything",
+            "ใคร อะไร",
+            "มี not หรือเป็นคำถาม"
+          ],
+          [
+            "no one, nobody, nothing",
+            "ไม่มีใคร ไม่มีอะไร",
+            "ไม่ใส่ not อีก"
+          ],
+          [
+            "everyone, everything",
+            "ทุกคน ทุกอย่าง",
+            "ใช้ได้ทั้งบอกเล่าและคำถาม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Everyone in my family _____ early. (gets up / get up)\nทุกคนในบ้านฉันตื่นเช้า",
+          "notes": [
+            "ทุกคนฟังดูหลายคน แต่ Everyone ลงท้ายด้วย one",
+            "ใช้กริยาแบบคนเดียว gets up"
+          ],
+          "answer": "Everyone in my family gets up early."
+        },
+        {
+          "show": "My parents _____ early. (gets up / get up)\nพ่อแม่ฉันตื่นเช้า",
+          "notes": [
+            "คราวนี้ประธานคือ My parents พ่อกับแม่ สองคน",
+            "ใช้กริยาแบบหลายคน get up"
+          ],
+          "answer": "My parents get up early."
+        },
+        {
+          "show": "There was _____ in the box. It was empty. (nothing / anything)\nในกล่องไม่มีอะไรเลย มันว่างเปล่า",
+          "notes": [
+            "กล่องว่าง ต้องการความหมายว่า ไม่มีอะไร",
+            "ในประโยคยังไม่มี not จึงใช้ nothing ที่มีคำว่าไม่อยู่ในตัว"
+          ],
+          "answer": "There was nothing in the box."
+        },
+        {
+          "show": "There wasn't _____ in the box. It was empty. (nothing / anything)\nในกล่องไม่มีอะไรเลย มันว่างเปล่า",
+          "notes": [
+            "มี wasn't (was not) แล้ว มีคำว่าไม่หนึ่งครั้งพอ",
+            "ใช้ anything"
+          ],
+          "answer": "There wasn't anything in the box."
+        }
+      ],
+      "list": [
+        "ถ้าไม่รู้ว่าเป็นชายหรือหญิง แทน someone ด้วย they, their ได้ เช่น Someone left their bag here. (มีคนลืมกระเป๋าไว้ที่นี่) แต่กริยาที่อยู่กับ someone ยังเป็นแบบคนเดียว"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "both ทั้งสอง, all ทั้งหมด, neither ไม่ทั้งสอง, none ไม่เลยสักอัน",
+      "paragraphs": [
+        "นับก่อนว่าพูดถึงกี่คนกี่สิ่ง ถ้าสอง ใช้ both หรือ neither ถ้าสามขึ้นไป ใช้ all หรือ none",
+        "หลัง of ถ้าใช้คำแทนชื่อ ต้องเป็นแบบหลังบุพบท คือ us, you, them เช่น both of them (พวกเขาทั้งสองคน)"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "จำนวน",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "both",
+            "สอง ใช่ทั้งคู่ กริยาแบบหลายคน",
+            "Both doors are open. ประตูเปิดทั้งสองบาน"
+          ],
+          [
+            "neither of",
+            "สอง ไม่ทั้งคู่ กริยาแบบคนเดียว",
+            "Neither of the doors is open. ประตูไม่เปิดทั้งสองบาน"
+          ],
+          [
+            "all",
+            "สามขึ้นไป ใช่ทั้งหมด",
+            "All the doors are open. ประตูเปิดทุกบาน"
+          ],
+          [
+            "none of",
+            "สามขึ้นไป หรือของที่นับไม่ได้ ไม่เลย",
+            "None of the food is hot. อาหารไม่ร้อนเลย"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "My two sisters live here. Both of them _____ married. (is / are)\nพี่สาวสองคนของฉันอยู่ที่นี่ ทั้งสองแต่งงานแล้ว",
+          "notes": [
+            "Both แปลว่า ทั้งสอง นับเป็นสองคน",
+            "ใช้ are"
+          ],
+          "answer": "Both of them are married."
+        },
+        {
+          "show": "I have five aunts. _____ of them live in Nan. (Both / All)\nฉันมีป้าห้าคน ทุกคนอยู่น่าน",
+          "notes": [
+            "ป้าห้าคน เกินสอง",
+            "ใช้ All ไม่ใช้ Both"
+          ],
+          "answer": "All of them live in Nan."
+        },
+        {
+          "show": "None of the water _____ clean. (is / are)\nน้ำไม่สะอาดเลย",
+          "notes": [
+            "water (น้ำ) นับเป็นชิ้นไม่ได้",
+            "none of + ของที่นับไม่ได้ ใช้ is"
+          ],
+          "answer": "None of the water is clean."
+        }
+      ],
+      "list": [
+        "none of + ของหลายสิ่ง เช่น None of the doors คนอังกฤษใช้ทั้ง is และ are บทนี้ไม่ให้เลือกระหว่างสองคำนี้",
+        "neither of the doors ก็คล้ายกัน เวลาพูดมีคนใช้ are แต่ภาษาเขียนใช้ is ในข้อสอบให้ใช้ is"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "The cook was alone in the kitchen when he cut _____ with a new knife.\n(1) him\n(2) his\n(3) he\n(4) himself",
+      "steps": [
+        "ช่องว่างอยู่หลังกริยา cut (ทำมีดบาด) ตัดข้อ 3 he เพราะ he อยู่หน้ากริยา",
+        "ข้อ 2 his แปลว่า ของเขา หลังช่องว่างไม่มีคำนามว่าบาดอะไร ตัดทิ้ง",
+        "เหลือ him กับ himself ถามว่าคนที่โดนบาดเป็นใคร alone แปลว่า อยู่คนเดียว ไม่มีผู้ชายคนอื่น",
+        "คนทำกับคนที่โดนเป็นคนเดียวกัน ใช้ himself"
+      ],
+      "answer": "ข้อ 4 himself แปลว่า พ่อครัวอยู่ในครัวคนเดียว ตอนที่เขาทำมีดเล่มใหม่บาดตัวเอง"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "There are six people in the photo. Two are my sons, and _____ are their friends.\n(the others / the other / others / another)",
+      "given": [
+        "หกคน เป็นลูกชายสองคน เหลือสี่คน หลังช่องว่างเป็น are ไม่มีคำนาม",
+        "another กับ the other ที่อยู่คนเดียวหมายถึงคนเดียว ไม่เข้ากับ are ตัดทิ้ง"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "others",
+            "why": "others แปลว่า คนอื่น ๆ บางคน แต่ในรูปมีหกคนแน่นอน หมายถึงทุกคนที่เหลือ ต้องมี the"
+          },
+          {
+            "text": "the others",
+            "why": "สี่คนนี้คือทุกคนที่เหลือในรูป รู้ว่าคนไหนบ้าง จึงมี the แปลว่า ที่เหลือเป็นเพื่อนของลูก"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "Nothing in the two rooms _____ broken.",
+      "given": [
+        "Nothing แปลว่า ไม่มีอะไรเลย ลงท้ายด้วย thing"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "were",
+            "why": "คำที่ติดช่องว่างคือ rooms มีหลายห้อง แต่ประธานคือ Nothing"
+          },
+          {
+            "text": "have",
+            "why": "have ใช้กับประธานหลายสิ่ง และ have broken แปลว่า ทำแตก"
+          },
+          {
+            "text": "was",
+            "why": "Nothing ใช้กริยาแบบสิ่งเดียว แปลว่า ในสองห้องนั้นไม่มีอะไรแตกหัก"
+          },
+          {
+            "text": "are",
+            "why": "are ใช้กับหลายสิ่ง แต่ประธานคือ Nothing นับเป็นสิ่งเดียว"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "My neighbours have two dogs. I feed _____ when the family is away.",
+        "options": [
+          {
+            "text": "them",
+            "why": "แทน two dogs (หมาสองตัว) และอยู่หลังกริยา feed (ให้อาหาร) ใช้ them"
+          },
+          {
+            "text": "they",
+            "why": "they อยู่หน้ากริยา แต่ช่องว่างอยู่หลัง feed"
+          },
+          {
+            "text": "it",
+            "why": "หมามีสองตัว it ใช้กับตัวเดียว"
+          },
+          {
+            "text": "their",
+            "why": "their ต้องมีคำนามตามหลัง เช่น feed their dogs"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "This is not Ben's phone. _____ is in his bag, and this one is _____.",
+        "options": [
+          {
+            "text": "Him / mine",
+            "why": "ช่องหลังถูกแล้ว แต่ Him แปลว่า เขา ช่องแรกต้องแปลว่า ของเขา"
+          },
+          {
+            "text": "His / my",
+            "why": "ช่องแรกถูกแล้ว แต่ my ต้องมีคำนามตามหลัง เช่น my phone"
+          },
+          {
+            "text": "He / me",
+            "why": "ทั้งสองช่องพูดถึงโทรศัพท์ของใคร ไม่ได้พูดถึงตัวคน"
+          },
+          {
+            "text": "His / mine",
+            "why": "สองช่องไม่มีคำนามตามหลัง His แปลว่า ของเขา mine แปลว่า ของฉัน แปลว่า ของเขาอยู่ในกระเป๋า ส่วนเครื่องนี้ของฉัน"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The manager wants to talk to my boss and _____ about the new plan.",
+        "options": [
+          {
+            "text": "I",
+            "why": "ฟังสุภาพจนหลายคนเลือก แต่พอปิด my boss and จะเหลือ talk to I ซึ่งผิด"
+          },
+          {
+            "text": "me",
+            "why": "ปิด my boss and ไว้ เหลือ talk to _____ หลังบุพบท to ใช้ me แปลว่า ผู้จัดการอยากคุยกับหัวหน้าและฉันเรื่องแผนใหม่"
+          },
+          {
+            "text": "my",
+            "why": "my ต้องมีคำนามตามหลัง แต่หลังช่องว่างเป็น about"
+          },
+          {
+            "text": "mine",
+            "why": "mine แปลว่า ของฉัน แต่ผู้จัดการอยากคุยกับตัวคน"
+          }
+        ],
+        "answer": 1
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี วาดรูปแล้วนับ",
+    "question": "There were two cakes in the fridge. I ate one, and my brother ate _____.\n(1) the others\n(2) the other\n(3) other\n(4) others",
+    "steps": [
+      "วาดเค้กสองชิ้น ขีดฆ่าชิ้นที่ฉันกิน เหลือชิ้นเดียว",
+      "ข้อ 1 the others และข้อ 4 others ใช้กับหลายชิ้น แต่เหลือแค่ชิ้นเดียว ตัดทิ้ง",
+      "ข้อ 3 other ต้องมีคำนามตามหลัง แต่หลังช่องว่างจบประโยคแล้ว",
+      "ชิ้นที่เหลือมีชิ้นเดียว รู้ว่าชิ้นไหน ใช้ the other"
+    ],
+    "answer": "ข้อ 2 the other แปลว่า ในตู้เย็นมีเค้กสองชิ้น ฉันกินชิ้นหนึ่ง น้องชายกินอีกชิ้น"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gpn-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.pronoun",
+        "stem": "We don't know the way to the station. Can you help _____?",
+        "choices": [
+          "we",
+          "our",
+          "ours",
+          "us"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องว่างอยู่หลังกริยา help (ช่วย)",
+          "คนช่วยคือ you คนที่ได้รับการช่วยคือเรา ใช้ us",
+          "แปลว่า เราไม่รู้ทางไปสถานี คุณช่วยเราหน่อยได้ไหม"
+        ],
+        "trap": "แปลว่า เรา แล้วเลือก we ทันที ไม่ดูว่าอยู่หลังกริยา",
+        "why": [
+          "we อยู่หน้ากริยา แต่ช่องว่างอยู่หลัง help",
+          "our ต้องมีคำนามตามหลัง แต่ประโยคจบแล้ว",
+          "ours แปลว่า ของเรา แต่ที่อยากให้ช่วยคือตัวเรา",
+          "อยู่หลังกริยา help เราเป็นคนที่ได้รับการช่วย ใช้ us"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Mrs. Chan is our new neighbour. _____ moved here last week.",
+        "choices": [
+          "She",
+          "Her",
+          "Hers",
+          "Herself"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลังช่องว่างคือกริยา moved (ย้าย) ยังไม่มีคนทำ",
+          "คนทำคือ Mrs. Chan ผู้หญิงคนเดียว ใช้ She",
+          "แปลว่า คุณชานเป็นเพื่อนบ้านใหม่ของเรา เธอย้ายมาเมื่อสัปดาห์ก่อน"
+        ],
+        "trap": "รู้ว่าแทนผู้หญิง แต่ไม่ดูว่าอยู่หน้ากริยา",
+        "why": [
+          "อยู่หน้ากริยา moved เธอเป็นคนย้ายมา ใช้ She",
+          "Her อยู่หลังกริยา หรืออยู่หน้าคำนาม แต่หลังช่องว่างเป็นกริยา",
+          "Hers แปลว่า ของเธอ แต่คนที่ย้ายมาคือตัวเธอ",
+          "Herself เป็นประธานคนเดียวไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Please don't sit here. This is my seat. That one is _____.",
+        "choices": [
+          "yours",
+          "your",
+          "you",
+          "yourself"
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคเทียบที่นั่งของฉันกับของคุณ",
+          "หลังช่องว่างจบประโยค ไม่มีคำนาม จึงใช้ yours",
+          "แปลว่า อย่านั่งตรงนี้ ที่นี่ที่ของฉัน ที่นั่นของคุณ"
+        ],
+        "trap": "แปลว่า ของคุณ แล้วเลือก your โดยไม่ดูว่ามีคำนามตามหลังไหม",
+        "why": [
+          "ไม่มีคำนามตามหลัง แปลว่า ของคุณ ใช้ yours",
+          "your ต้องมีคำนามตามหลัง เช่น your seat",
+          "you แปลว่า คุณ แต่ที่นั่งไม่ใช่ตัวคน",
+          "yourself แปลว่า ตัวคุณเอง ไม่ได้แปลว่า ของคุณ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.pronoun",
+        "stem": "The dog hurt _____ leg, so we took it to the vet.",
+        "choices": [
+          "it's",
+          "its",
+          "it",
+          "itself"
+        ],
+        "answer": 1,
+        "steps": [
+          "หลังช่องว่างคือ leg (ขา) ต้องบอกว่าขาของใคร",
+          "ของมัน เขียน its ไม่มีเครื่องหมาย '",
+          "แปลว่า หมาเจ็บขา เราเลยพาไปหาสัตวแพทย์"
+        ],
+        "trap": "เห็น Tom's แปลว่า ของทอม เลยคิดว่า it's แปลว่า ของมัน",
+        "why": [
+          "it's คือ it is อ่านเต็มว่า hurt it is leg ไม่ได้ความ",
+          "หลังช่องว่างมีคำนาม leg แปลว่า ขาของมัน ใช้ its",
+          "it แปลว่า มัน ไม่ได้แปลว่า ของมัน",
+          "itself แปลว่า ตัวมันเอง ไม่มีคำนามตามหลัง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Grandma lives alone, and she does all the cooking _____.",
+        "choices": [
+          "her",
+          "hers",
+          "herself",
+          "she"
+        ],
+        "answer": 2,
+        "steps": [
+          "alone แปลว่า คนเดียว ไม่มีคนทำให้",
+          "she does all the cooking ครบประโยคแล้ว คำท้ายใช้เน้นว่าทำเอง",
+          "แปลว่า ยายอยู่คนเดียว และทำกับข้าวเองทั้งหมด"
+        ],
+        "trap": "เห็นช่องว่างท้ายประโยคแล้วเลือก her เพราะอยู่หลังกริยา",
+        "why": [
+          "her ต่อท้ายตรงนี้ไม่ได้ เพราะมีกรรม all the cooking แล้ว",
+          "hers แปลว่า ของเธอ แต่ประโยคบอกว่าใครเป็นคนทำ",
+          "เน้นว่าทำเอง she คู่กับ herself",
+          "มี she อยู่หน้ากริยา does แล้ว ใส่อีกตัวไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.pronoun",
+        "stem": "I have two sisters. One is a nurse. _____ sister is a dentist.",
+        "choices": [
+          "Another",
+          "Others",
+          "Other",
+          "The other"
+        ],
+        "answer": 3,
+        "steps": [
+          "two sisters (สองคน) พูดถึงพยาบาลไปแล้วหนึ่งคน",
+          "เหลือคนเดียว รู้แน่ว่าคนไหน ต้องมี the",
+          "แปลว่า ฉันมีพี่สาวสองคน คนหนึ่งเป็นพยาบาล อีกคนเป็นหมอฟัน"
+        ],
+        "trap": "แปลว่า อีกคน แล้วเลือก Another โดยไม่นับว่ามีสองคน",
+        "why": [
+          "Another แปลว่า อีกคนหนึ่งจากหลายคน แต่มีพี่น้องสองคนเท่านั้น",
+          "Others ไม่มีคำนามตามหลัง และใช้กับหลายคน",
+          "Other ใช้กับคำนามหลายคน แต่ sister มีคนเดียว",
+          "มีสองคน พูดไปคนหนึ่ง เหลือคนเดียว ใช้ The other"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Everything in these boxes _____ very old.",
+        "choices": [
+          "is",
+          "are",
+          "has",
+          "have"
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีด in these boxes (ในกล่องพวกนี้) ทิ้ง เหลือ Everything _____ very old.",
+          "Everything ใช้กริยาแบบสิ่งเดียว",
+          "แปลว่า ทุกอย่างในกล่องพวกนี้เก่ามาก"
+        ],
+        "trap": "เห็น boxes ติดช่องว่างแล้วเลือก are",
+        "why": [
+          "Everything นับเป็นสิ่งเดียว และ old เป็นคำบอกลักษณะ ใช้ is",
+          "คำที่ติดช่องว่างคือ boxes แต่ประธานคือ Everything",
+          "has แปลว่า มี แต่ old (เก่า) เป็นลักษณะ ต้องใช้ is",
+          "have ใช้กับหลายสิ่ง และ old ต้องใช้คู่กับ is"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.pronoun",
+        "stem": "I tore my trousers on a nail. Can you mend _____ by Friday?",
+        "choices": [
+          "it",
+          "they",
+          "them",
+          "its"
+        ],
+        "answer": 2,
+        "steps": [
+          "ย้อนไปดูของที่ขาด ได้ my trousers (กางเกง)",
+          "อังกฤษใช้ trousers แบบหลายสิ่ง และช่องว่างอยู่หลังกริยา mend (ซ่อม)",
+          "แปลว่า กางเกงฉันเกี่ยวตะปูขาด ช่วยซ่อมให้เสร็จภายในวันศุกร์ได้ไหม"
+        ],
+        "trap": "คิดตามไทยว่ากางเกงตัวเดียว แล้วเลือก it",
+        "why": [
+          "กางเกงตัวเดียวก็จริง แต่คำว่า trousers อังกฤษใช้แบบหลายสิ่ง",
+          "they อยู่หน้ากริยา แต่ช่องว่างอยู่หลัง mend",
+          "trousers (กางเกง) ใช้กับ are แบบหลายสิ่ง จึงแทนด้วย them",
+          "its ต้องมีคำนามตามหลัง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "This photo of Grandpa and _____ was taken at the beach in 1975.",
+        "choices": [
+          "she",
+          "hers",
+          "her",
+          "he"
+        ],
+        "answer": 2,
+        "steps": [
+          "ปิดคำว่า Grandpa and เหลือ This photo of _____",
+          "of เป็นบุพบท หลังบุพบทใช้ her",
+          "แปลว่า รูปปู่กับเธอใบนี้ถ่ายที่ทะเลเมื่อปี 1975"
+        ],
+        "trap": "เห็น was ตามหลังช่องว่าง เลยคิดว่าเป็นประธานแล้วเลือก she หรือ he",
+        "why": [
+          "ติดกริยา was ก็จริง แต่ประธานคือ This photo ไม่ใช่ช่องว่าง",
+          "hers แปลว่า ของเธอ แต่คนในรูปคือตัวเธอ",
+          "ปิด Grandpa and ไว้ เหลือ photo of _____ หลังบุพบท of ใช้ her",
+          "he ก็เป็นคำที่อยู่หน้ากริยาเหมือน she หลังบุพบท of ต้องเป็น him หรือ her"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "_____ of my parents are teachers, so we often talk about school at dinner.",
+        "choices": [
+          "Each",
+          "Both",
+          "One",
+          "Every"
+        ],
+        "answer": 1,
+        "steps": [
+          "my parents คือพ่อกับแม่ มีสองคน",
+          "กริยาคือ are จึงต้องเป็นคำที่นับเป็นหลายคน",
+          "แปลว่า พ่อแม่ฉันเป็นครูทั้งคู่ เราเลยคุยเรื่องโรงเรียนตอนมื้อเย็นบ่อย ๆ"
+        ],
+        "trap": "แปลว่า แต่ละคน แล้วเลือก Each โดยไม่ดู are",
+        "why": [
+          "Each แปลว่า แต่ละคน ใช้กับ is ไม่ใช่ are",
+          "พ่อกับแม่สองคน และกริยาเป็น are ใช้ Both",
+          "One of แปลว่า คนหนึ่งใน ใช้กับ is",
+          "ไม่มี every of ในภาษาอังกฤษ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "I don't like this shirt. Could you show me _____ one?",
+        "choices": [
+          "other",
+          "another",
+          "others",
+          "the others"
+        ],
+        "answer": 1,
+        "steps": [
+          "one ตรงนี้แทน shirt (เสื้อ) หนึ่งตัว",
+          "ขออีกตัวหนึ่งที่ยังไม่รู้ว่าตัวไหน ใช้ another",
+          "แปลว่า ฉันไม่ชอบเสื้อตัวนี้ ขอดูตัวอื่นได้ไหม"
+        ],
+        "trap": "แปลว่า อื่น แล้วเลือก other",
+        "why": [
+          "other ใช้กับของหลายสิ่ง ถ้าเป็นหนึ่งตัวต้องเป็น another",
+          "ขอดูตัวอื่นอีกหนึ่งตัว ตัวไหนก็ได้ และมี one ตามหลัง ใช้ another",
+          "others ไม่มีคำตามหลัง แต่ตรงนี้มี one",
+          "the others แปลว่า ที่เหลือทั้งหมด และไม่มีคำตามหลัง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Nobody in these three villages _____ a car, so they all walk to the market.",
+        "choices": [
+          "have",
+          "is",
+          "has",
+          "are"
+        ],
+        "answer": 2,
+        "steps": [
+          "ขีด in these three villages (ในสามหมู่บ้านนี้) ทิ้ง เหลือ Nobody _____ a car",
+          "Nobody แปลว่า ไม่มีใคร ใช้กริยาแบบคนเดียว",
+          "แปลว่า สามหมู่บ้านนี้ไม่มีใครมีรถ ทุกคนเลยเดินไปตลาด"
+        ],
+        "trap": "เห็น three villages แล้วเลือก have",
+        "why": [
+          "คำที่ติดช่องว่างคือ villages แต่ประธานคือ Nobody",
+          "is แปลว่า เป็น แต่ประโยคนี้บอกว่า มีรถ",
+          "Nobody ใช้กริยาแบบคนเดียว แปลว่า มี ใช้ has",
+          "are ใช้กับหลายคน และแปลว่า เป็น ไม่ใช่ มี"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "The shop has changed _____ name, but _____ still in the same building.",
+        "choices": [
+          "it's / its",
+          "its / its",
+          "it's / it's",
+          "its / it's"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องแรกตามด้วย name (ชื่อ) แปลว่า ชื่อของมัน ใช้ its",
+          "ช่องหลังลองอ่านว่า it is still in the same building ได้ความ ใช้ it's",
+          "แปลว่า ร้านเปลี่ยนชื่อแล้ว แต่ยังอยู่ตึกเดิม"
+        ],
+        "trap": "จำว่ามี ' แปลว่า ของ แล้วใส่สลับกัน",
+        "why": [
+          "สลับกัน อ่านช่องแรกเต็ม ๆ ว่า it is name ไม่ได้ความ",
+          "ช่องแรกถูก แต่ช่องหลังยังไม่มีกริยา ต้องเป็น it is",
+          "ช่องหลังถูก แต่ช่องแรกต้องแปลว่า ของมัน",
+          "ช่องแรกมีคำนาม name ใช้ its ช่องหลังอ่านว่า it is still ได้ความ ใช้ it's"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Be careful with that knife, Tim! You will cut _____.",
+        "choices": [
+          "yourself",
+          "you",
+          "your",
+          "yourselves"
+        ],
+        "answer": 0,
+        "steps": [
+          "คนทำคือ You คือทิม",
+          "คนที่จะโดนบาดก็คือทิม เป็นคนเดียวกัน และมีคนเดียว",
+          "แปลว่า ระวังมีดนะทิม เดี๋ยวบาดตัวเอง"
+        ],
+        "trap": "รู้ว่าต้องใช้ตัวเอง แต่ไม่นับว่าพูดกับคนเดียว",
+        "why": [
+          "คนทำคือ You คนที่จะโดนบาดก็คือ you ใช้ yourself",
+          "คนทำกับคนโดนเป็นคนเดียวกัน ต้องเติม self",
+          "your ต้องมีคำนามตามหลัง เช่น your hand",
+          "yourselves ใช้กับหลายคน แต่พูดกับทิมคนเดียว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "She gave me a lot of advice about the job, and _____ very useful.",
+        "choices": [
+          "they were",
+          "it was",
+          "it were",
+          "them were"
+        ],
+        "answer": 1,
+        "steps": [
+          "ของที่มีประโยชน์คือ advice (คำแนะนำ)",
+          "advice ไม่เติม s และนับเป็นชิ้นไม่ได้ ใช้ it",
+          "แปลว่า เธอแนะนำฉันเรื่องงานหลายอย่าง และมีประโยชน์มาก"
+        ],
+        "trap": "เห็น a lot of แล้วคิดว่าหลายสิ่ง จึงใช้ they",
+        "why": [
+          "a lot of ฟังดูมากมาย แต่ advice นับไม่ได้ ใช้ they ไม่ได้",
+          "advice (คำแนะนำ) นับเป็นชิ้นไม่ได้ ใช้ it และ was",
+          "it ถูกแล้ว แต่ต้องใช้กับ was",
+          "them เป็นประธานไม่ได้ และ advice ใช้ it"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Some people in my office drink coffee. _____ drink only water.",
+        "choices": [
+          "Other",
+          "Others",
+          "Another",
+          "The other"
+        ],
+        "answer": 1,
+        "steps": [
+          "Some people (บางคน) คู่กับคนอื่น ๆ อีกกลุ่ม",
+          "หลังช่องว่างเป็นกริยา drink แบบหลายคน และไม่มีคำนาม",
+          "แปลว่า บางคนในที่ทำงานดื่มกาแฟ บางคนดื่มแต่น้ำเปล่า"
+        ],
+        "trap": "แปลว่า อื่น แล้วเลือก Other โดยไม่ดูว่ามีคำนามตามหลังไหม",
+        "why": [
+          "Other ต้องมีคำนามตามหลัง เช่น Other people",
+          "หลังช่องว่างเป็นกริยา drink ไม่มีคำนาม หลายคน ใช้ Others",
+          "Another หมายถึงคนเดียว แต่กริยาเป็น drink ไม่ใช่ drinks",
+          "The other อยู่คนเดียวหมายถึงคนเดียว ต้องใช้กับ drinks"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Mr. Dee is an old friend of _____. We went to school with him.",
+        "choices": [
+          "us",
+          "our",
+          "we",
+          "ours"
+        ],
+        "answer": 3,
+        "steps": [
+          "an old friend of แปลว่า เพื่อนเก่าคนหนึ่งของ",
+          "หลัง of แบบนี้ใช้ mine, yours, ours",
+          "แปลว่า คุณดีเป็นเพื่อนเก่าของเรา เราเรียนโรงเรียนเดียวกับเขา"
+        ],
+        "trap": "จำว่าหลังบุพบทใช้ us แล้วลืมว่าแบบ a friend of เป็นกรณีพิเศษ",
+        "why": [
+          "of แปลว่า ของ ก็จริง แต่แบบ a friend of ยังต้องใช้ ours",
+          "our ต้องมีคำนามตามหลัง แต่ประโยคจบแล้ว",
+          "we อยู่หน้ากริยา ไม่อยู่หลัง of",
+          "แบบ a friend of ตามด้วยคำที่แปลว่า ของใคร ใช้ ours"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpn-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Which marked part is NOT correct?\n[(A) Ken and his sister] cooked [(B) this meal] [(C) theirselves] for [(D) their] parents.",
+        "choices": [
+          "(A) Ken and his sister",
+          "(B) this meal",
+          "(C) theirselves",
+          "(D) their"
+        ],
+        "answer": 2,
+        "steps": [
+          "ดูคำแทนชื่อทีละคำ his sister กับ their parents มีคำนามตามหลัง ถูกทั้งคู่",
+          "คำที่แปลว่า พวกเขาทำเอง คือ themselves",
+          "แปลว่า เคนกับน้องสาวทำอาหารมื้อนี้ให้พ่อแม่ด้วยตัวเอง"
+        ],
+        "trap": "เห็น myself มาจาก my จึงคิดว่าพวกเขาเองต้องมาจาก their",
+        "why": [
+          "Ken เป็นคนทำ และ his sister แปลว่า น้องสาวของเขา ใช้ถูก",
+          "meal (มื้ออาหาร) มีหนึ่งมื้อ ใช้กับ this ถูกแล้ว",
+          "ภาษาอังกฤษมาตรฐานไม่มีคำนี้ ต้องเป็น themselves",
+          "มีคำนาม parents ตามหลัง their ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gpn-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.pronoun",
+        "stem": "A: \"Ann bought her a cake.\"\nB: \"Ann bought herself a cake.\"\n\nIn which sentence is the cake for Ann?",
+        "choices": [
+          "Only A",
+          "Both A and B",
+          "Neither A nor B",
+          "Only B"
+        ],
+        "answer": 3,
+        "steps": [
+          "A ใช้ her คนที่ได้เค้กเป็นผู้หญิงอีกคน",
+          "B ใช้ herself คนซื้อกับคนที่ได้เค้กเป็นคนเดียวกัน",
+          "เค้กของแอนอยู่ใน B เท่านั้น"
+        ],
+        "trap": "แปล her กับ herself ว่า เธอ เหมือนกัน",
+        "why": [
+          "her ในประโยค A คือผู้หญิงอีกคน ไม่ใช่แอน",
+          "A ใช้ her หมายถึงคนอื่น ได้แค่ B",
+          "B มี herself แปลว่า ให้ตัวเอง",
+          "herself คือตัวแอนเอง แอนซื้อเค้กให้ตัวเอง"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "gpn-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Which sentence has a mistake?",
+        "choices": [
+          "The hotel has it's own garden.",
+          "She and I work in the same shop.",
+          "Someone has taken my umbrella.",
+          "Their house is bigger than ours."
+        ],
+        "answer": 0,
+        "steps": [
+          "หาคำที่มี ' แล้วอ่านเต็ม",
+          "it's own อ่านเต็มว่า it is own ไม่ได้ความ ต้องเป็น its own (ของมันเอง)",
+          "แปลว่า โรงแรมมีสวนของตัวเอง"
+        ],
+        "trap": "เห็น She and I แปลกหู เลยเลือกเป็นข้อผิด",
+        "why": [
+          "อ่านเต็มว่า The hotel has it is own garden ไม่ได้ความ ต้องเป็น its own",
+          "ปิด She and ไว้ เหลือ I work ถูกแล้ว แปลว่า เธอกับฉันทำงานร้านเดียวกัน",
+          "Someone ใช้กับ has ถูกแล้ว แปลว่า มีคนเอาร่มฉันไป",
+          "Their มี house ตามหลัง ours อยู่คนเดียว ถูกทั้งคู่"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-pronoun-t01",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Put these words in the right order.\n\nof / doctors / both / are / them",
+        "choices": [
+          "Them both of are doctors.",
+          "Both of them are doctors.",
+          "Both them of are doctors.",
+          "Are doctors both of them."
+        ],
+        "answer": 1,
+        "steps": [
+          "จับกลุ่มคำว่า ทั้งสองคน ได้ both of them",
+          "วางเป็นประธาน ตามด้วย are แล้วจบด้วย doctors (หมอ)"
+        ],
+        "trap": "รู้ว่าต้องมี both กับ them แต่วาง of ผิดที่",
+        "why": [
+          "of ต้องอยู่หน้า them และ them ขึ้นต้นเป็นประธานไม่ได้",
+          "Both of them เป็นประธาน ตามด้วย are แปลว่า พวกเขาเป็นหมอทั้งคู่",
+          "of ต้องคั่นระหว่าง both กับ them",
+          "กริยาอยู่หน้าประธาน และไม่ใช่ประโยคคำถาม"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-pronoun-t02",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "\"This coat is not _____.\"\n\nWhich words fit the blank?\n\n(1) mine\n(2) their\n(3) theirs\n(4) my",
+        "choices": [
+          "(2) and (4)",
+          "(1) and (3)",
+          "(1) and (4)",
+          "(2) and (3)"
+        ],
+        "answer": 1,
+        "steps": [
+          "หลังช่องว่างจบประโยค ไม่มีคำนาม",
+          "แบบที่อยู่คนเดียวได้คือ mine กับ theirs",
+          "แปลว่า เสื้อโค้ตตัวนี้ไม่ใช่ของฉัน หรือ ไม่ใช่ของพวกเขา"
+        ],
+        "trap": "เห็นว่าแปลว่า ของ เหมือนกันหมด เลยไม่ดูว่ามีคำนามไหม",
+        "why": [
+          "their กับ my ต้องมีคำนามตามหลัง เช่น their coat",
+          "mine (ของฉัน) กับ theirs (ของพวกเขา) อยู่คนเดียวได้",
+          "mine ได้ แต่ my ต้องมีคำนามตามหลัง",
+          "theirs ได้ แต่ their ต้องมีคำนามตามหลัง"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-pronoun-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "(1) It's raining again.\n(2) The bird is feeding it's babies.\n(3) Its very hot today.\n(4) This town has its own airport.\n\nHow many of these sentences are correct?",
+        "choices": [
+          "One",
+          "Three",
+          "Two",
+          "Four"
+        ],
+        "answer": 2,
+        "steps": [
+          "อ่านทุกที่ที่มี it's เป็น it is: (1) It is raining ได้ความ (2) feeding it is babies ไม่ได้ความ",
+          "ดูที่เขียน its: (3) Its very hot ไม่มีกริยา ต้องเป็น It's (4) its own airport แปลว่า สนามบินของตัวเอง ถูก",
+          "ถูกสองประโยค"
+        ],
+        "trap": "ดูแค่ว่ามี ' หรือไม่มี โดยไม่อ่านเต็ม",
+        "why": [
+          "ถูกทั้ง (1) It is raining และ (4) its own airport",
+          "มีที่ผิดสองประโยค (2) ต้องเป็น its babies และ (3) ต้องเป็น It's very hot",
+          "ประโยค (1) กับ (4) ถูก",
+          "(2) อ่านเต็มว่า feeding it is babies ไม่ได้ความ และ (3) ยังไม่มีกริยา"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-pronoun-t04",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Tom took a photo of his garden. Nobody helped him.\n\nWhat can we say?",
+        "choices": [
+          "Tom took the photo him.",
+          "Tom took a photo of himself.",
+          "Tom took the photo himself.",
+          "Tom took the photo hisself."
+        ],
+        "answer": 2,
+        "steps": [
+          "Nobody helped him แปลว่า ไม่มีใครช่วยเขา คือเขาทำเอง",
+          "คำที่เน้นว่าทำเองของ he คือ himself วางท้ายประโยค",
+          "ระวัง a photo of himself แปลว่า รูปของตัวเขาเอง"
+        ],
+        "trap": "เห็น himself แล้วเลือกเลย ไม่ได้ดูว่า of himself หมายถึงคนในรูป",
+        "why": [
+          "มีกรรม the photo แล้ว ต่อด้วย him ไม่ได้",
+          "แปลว่า ทอมถ่ายรูปตัวเอง แต่ในรูปเป็นสวน",
+          "himself เน้นว่าทอมทำเอง ไม่มีใครช่วย",
+          "ไม่มีคำว่า hisself ต้องเป็น himself"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-pronoun-t05",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "The missing word is \"their.\"\n\nWhich sentence is it?",
+        "choices": [
+          "They love _____ new house.",
+          "They say the new house is _____.",
+          "_____ are going to buy a new house.",
+          "The new house belongs to _____."
+        ],
+        "answer": 0,
+        "steps": [
+          "their แปลว่า ของพวกเขา ต้องมีคำนามตามหลัง",
+          "ดูคำหลังช่องว่างทีละประโยค มีประโยคเดียวที่ตามด้วย new house"
+        ],
+        "trap": "ดูแต่คำแปลว่า ของพวกเขา ซึ่งเข้าได้กับ theirs ด้วย",
+        "why": [
+          "มี new house ตามหลัง แปลว่า บ้านใหม่ของพวกเขา ใช้ their",
+          "ไม่มีคำนามตามหลัง ต้องเป็น theirs",
+          "อยู่หน้ากริยา are ต้องเป็น They",
+          "อยู่หลังบุพบท to ต้องเป็น them"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-pronoun-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Which two halves go together?",
+        "choices": [
+          "Both of the girls / is tired.",
+          "Everything in the shop / are cheap.",
+          "Someone at the door / want to see you.",
+          "None of the milk / is fresh."
+        ],
+        "answer": 3,
+        "steps": [
+          "หาประธานของแต่ละคู่ None of the milk, Both of the girls, Everything, Someone",
+          "มีแค่ Both ที่ใช้กริยาแบบหลายคน อีกสามตัวใช้แบบคนเดียวหรือสิ่งเดียว",
+          "คู่ที่กริยาตรงคือ None of the milk is fresh."
+        ],
+        "trap": "ดูคำที่ติดกริยา เช่น girls, shop แทนที่จะดูประธาน",
+        "why": [
+          "Both แปลว่า ทั้งสอง ต้องใช้ are",
+          "Everything ใช้กริยาแบบสิ่งเดียว ต้องเป็น is",
+          "Someone ใช้กริยาแบบคนเดียว ต้องเป็น wants",
+          "milk (นม) นับเป็นชิ้นไม่ได้ ใช้ is แปลว่า นมไม่สดเลย"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-pronoun-t07",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "\"Nobody was at home when we called.\"\n\nWhy do we say \"was,\" not \"were\"?",
+        "choices": [
+          "\"Nobody\" takes a verb for one person.",
+          "There is only one home.",
+          "The sentence is about the past.",
+          "\"We\" made only one call."
+        ],
+        "answer": 0,
+        "steps": [
+          "was กับ were เป็นอดีตทั้งคู่ ต่างกันที่ประธานหนึ่งหรือหลาย",
+          "ประธานคือ Nobody (ไม่มีใคร) ใช้กริยาแบบคนเดียว",
+          "แปลว่า ตอนที่เราโทรไป ไม่มีใครอยู่บ้าน"
+        ],
+        "trap": "ตอบเรื่องอดีต ซึ่งจริง แต่ไม่ได้อธิบายว่าทำไมไม่ใช้ were",
+        "why": [
+          "คำที่ลงท้ายด้วย body ใช้กริยาแบบคนเดียว จึงเป็น was",
+          "home ไม่ใช่ประธาน กริยาไม่ได้ดูคำนี้",
+          "เรื่องอดีตก็จริง แต่ was กับ were เป็นอดีตทั้งคู่",
+          "we เป็นประธานของ called คนละส่วนกับ was"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-pronoun-t08",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.pronoun",
+        "stem": "A: \"Pass me the other cup.\"\nB: \"Pass me another cup.\"\n\nThere are ten cups on the table. The speaker doesn't mind which one he gets. Which sentence does he say?",
+        "choices": [
+          "Only B",
+          "Only A",
+          "Both A and B",
+          "Neither A nor B"
+        ],
+        "answer": 0,
+        "steps": [
+          "doesn't mind which one แปลว่า ใบไหนก็ได้",
+          "the other ใช้กับอันเดียวที่เหลือ ซึ่งคนฟังรู้ว่าอันไหน",
+          "another ใช้กับอีกอันหนึ่ง อันไหนก็ได้ จึงเป็น B"
+        ],
+        "trap": "แปลสองประโยคว่า ส่งถ้วยอีกใบ เหมือนกัน",
+        "why": [
+          "another แปลว่า อีกใบหนึ่ง ใบไหนก็ได้",
+          "the other หมายถึงใบเดียวที่เหลือ แต่มีสิบใบ และเขาไม่ได้เจาะจง",
+          "A เจาะจงใบที่รู้กันแล้ว ไม่ตรงกับเรื่อง",
+          "B ตรงกับเรื่อง เพราะ another ใช้กับใบไหนก็ได้"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-pronoun-t09",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.pronoun",
+        "stem": "Mr. and Mrs. Wong want to sell _____ car because _____ too small for four people.",
+        "choices": [
+          "there / its",
+          "theirs / it's",
+          "their / its",
+          "their / it's"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องแรกตามด้วย car ใช้ their",
+          "ช่องหลังอ่านเต็มว่า it is too small ได้ความ ใช้ it's",
+          "แปลว่า คุณหว่องกับภรรยาอยากขายรถ เพราะคันเล็กเกินไปสำหรับสี่คน"
+        ],
+        "trap": "อ่านออกเสียงแล้ว its กับ it's เหมือนกัน เลยไม่ตรวจช่องหลัง",
+        "why": [
+          "there แปลว่า ที่นั่น และ its ไม่มีกริยาอยู่ในตัว",
+          "ช่องหลังถูก แต่ theirs มีคำนาม car ตามหลังไม่ได้",
+          "ช่องแรกถูก แต่ช่องหลังยังไม่มีกริยา ต้องเป็น it's",
+          "their car (รถของพวกเขา) และ it is too small (มันเล็กเกินไป)"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-pronoun-t10",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.pronoun",
+        "stem": "\"We bought this cake for Nok and he. They are our best friends.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Change \"We\" to \"Us.\"",
+          "Change \"he\" to \"him.\"",
+          "Change \"our\" to \"ours.\"",
+          "Change \"They\" to \"Them.\""
+        ],
+        "answer": 1,
+        "steps": [
+          "ตรวจคำแทนชื่อทีละคำ We, he, They, our",
+          "ปิด Nok and เหลือ for he ฟังผิดทันที หลังบุพบทใช้ him",
+          "แปลว่า เราซื้อเค้กก้อนนี้ให้นกกับเขา"
+        ],
+        "trap": "มีชื่อ Nok คั่นอยู่ เลยไม่ทันเห็นว่า he อยู่หลัง for",
+        "why": [
+          "We เป็นคนซื้อ อยู่หน้ากริยา bought ถูกแล้ว",
+          "ปิด Nok and ไว้ เหลือ for he ผิด หลัง for ต้องเป็น him",
+          "มี best friends ตามหลัง our ถูกแล้ว",
+          "They อยู่หน้ากริยา are ถูกแล้ว"
+        ],
+        "form": "error"
+      }
+    ]
+  }
+}

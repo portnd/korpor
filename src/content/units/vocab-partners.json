@@ -2,7 +2,7 @@
   "id": "vocab-partners",
   "order": 405,
   "title": "คำที่ใช้คู่กันประจำ: make หรือ do, take หรือ reach",
-  "minutes": 14,
+  "minutes": 15,
   "goal": "หาคำนามที่เป็นคู่ของช่องว่างเจอ แล้วเลือกคำที่คนใช้ภาษาอังกฤษใช้คู่กันจริงได้",
   "patterns": [
     "en-vocabulary.collocation"
@@ -262,7 +262,7 @@
       "list": [
         "รูปอดีต: take เป็น took, meet เป็น met, reach เป็น reached, keep เป็น kept",
         "คำนามบางคำมีคู่ได้มากกว่าหนึ่งคำ เช่น take a break กับ have a break ความหมายเหมือนกัน ส่วน reach an agreement คือคุยจนตกลงกันได้ แต่ keep an agreement คือทำตามข้อตกลง",
-        "บทนี้มีคำคู่ 20 คู่ เป็นชุดแรก ยังมีคู่อื่นอีกมากที่ข้อสอบใช้ได้"
+        "บทนี้มีคำคู่ทั้งหมด 28 คู่ แบ่งเรียนทีละชุด ข้อสอบจริงใช้คู่อื่นนอกจากนี้ด้วย"
       ],
       "examples": [
         {
@@ -339,9 +339,141 @@
     },
     {
       "kind": "rule",
+      "heading": "อีกหกคู่ที่แปลจากไทยทีละคำแล้วผิด",
+      "paragraphs": [
+        "หกคู่นี้ใช้บ่อยมาก แต่ถ้าคิดคำไทยก่อนแล้วแปลทีละคำ จะได้คำผิด เช่น ตกรถ ไม่ใช่ fall และ ใส่ใจ ไม่ใช่ put ให้จำทั้งก้อนไปเลย"
+      ],
+      "table": {
+        "head": [
+          "คำคู่",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "make a decision",
+            "ตัดสินใจ",
+            "She made a decision yesterday. (เมื่อวานเธอตัดสินใจแล้ว)"
+          ],
+          [
+            "do someone a favour",
+            "ช่วยทำอะไรให้หน่อย",
+            "Can you do me a favour? (ช่วยอะไรฉันหน่อยได้ไหม)"
+          ],
+          [
+            "pay attention to",
+            "ตั้งใจฟัง ตั้งใจดู ใส่ใจ",
+            "Pay attention to the teacher. (ตั้งใจฟังครู)"
+          ],
+          [
+            "miss the bus, miss the train",
+            "ตกรถ ขึ้นรถไม่ทัน",
+            "Hurry, or we will miss the train. (เร็วเข้า ไม่งั้นเราจะตกรถไฟ)"
+          ],
+          [
+            "take responsibility for",
+            "รับผิดชอบ",
+            "I take responsibility for the keys. (ฉันรับผิดชอบเรื่องกุญแจ)"
+          ],
+          [
+            "come into effect",
+            "เริ่มมีผล เริ่มใช้ (กฎ ราคา)",
+            "The new law comes into effect in June. (กฎหมายใหม่เริ่มใช้เดือนมิถุนายน)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "1) I got up late and ______ the bus. (ฉันตื่นสาย เลยตกรถเมล์)\n2) I ______ my bag on the bus. (ฉันทำกระเป๋าหายบนรถเมล์)\n(lost / missed)",
+          "notes": [
+            "ข้อ 1 รถเมล์ไม่ได้หายไปไหน เราแค่ไปขึ้นไม่ทัน ใช้ missed",
+            "ข้อ 2 กระเป๋าเป็นของเรา แล้วเราทำหาย ใช้ lost ซึ่งเป็นรูปอดีตของ lose (ทำหาย)",
+            "ใช้ miss กับสิ่งที่มีเวลาของมันได้อีก เช่น miss the start of the film (มาไม่ทันตอนต้นของหนัง)"
+          ],
+          "answer": "ข้อ 1 missed ข้อ 2 lost"
+        },
+        {
+          "show": "Drivers must ______ attention to the traffic lights. (put / pay)\nคนขับต้องใส่ใจดูสัญญาณไฟ",
+          "notes": [
+            "คำนามคือ attention (ความสนใจ ความใส่ใจ)",
+            "ไทยพูดว่า ใส่ใจ จึงอยากเลือก put ที่แปลว่าใส่ แต่คู่ของ attention คือ pay ที่ปกติแปลว่าจ่าย",
+            "หลัง attention ใช้ to แล้วตามด้วยสิ่งที่ต้องดูหรือฟัง"
+          ],
+          "answer": "pay attention to (ใส่ใจ ตั้งใจดู)"
+        },
+        {
+          "show": "1) They ______ a decision to sell the house. (เขาตัดสินใจขายบ้าน)\n2) My sister ______ me a favour and fed my cat. (พี่สาวช่วยให้อาหารแมวแทนฉัน)\n(did / made)",
+          "notes": [
+            "ข้อ 1 คำนามคือ decision (การตัดสินใจ) พอคิดเสร็จจึงเกิดคำตัดสินขึ้นมา คู่ของมันคือ make รูปอดีตคือ made",
+            "ข้อ 2 คำนามคือ favour (เรื่องที่ช่วยทำให้) คู่ของมันคือ do รูปอดีตคือ did",
+            "me อยู่คั่นกลางได้ ให้อ่านข้ามไปหา favour"
+          ],
+          "answer": "ข้อ 1 made ข้อ 2 did"
+        },
+        {
+          "show": "The new bus fares come into ______ in May. (result / effect)\nค่ารถเมล์ใหม่เริ่มใช้เดือนพฤษภาคม",
+          "notes": [
+            "ไทยพูดว่า มีผล และทั้ง result กับ effect แปลว่าผลได้ จึงสับสน",
+            "result คือผลที่ออกมา เช่น ผลสอบ ส่วนวลีที่แปลว่าเริ่มใช้ come into คู่กับ effect ไม่คู่กับ result"
+          ],
+          "answer": "come into effect (เริ่มมีผล เริ่มใช้)"
+        }
+      ],
+      "list": [
+        "รูปอดีต: pay เป็น paid, miss เป็น missed, come เป็น came",
+        "เริ่มมีผล พูดว่า take effect ก็ได้ แปลเหมือน come into effect แต่หลัง take ไม่มี into"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำเหล่านี้คู่กับคำไหน ความหมายของทั้งคู่อยู่ในวงเล็บ",
+        "groups": [
+          "pay",
+          "miss",
+          "take",
+          "come"
+        ],
+        "items": [
+          {
+            "text": "attention to the sound of the engine (ตั้งใจฟังเสียงเครื่องยนต์)",
+            "group": 0,
+            "why": "pay attention to แปลว่าตั้งใจฟัง ตั้งใจดู คู่ของ attention คือ pay"
+          },
+          {
+            "text": "the boat to the island (ขึ้นเรือไม่ทัน)",
+            "group": 1,
+            "why": "miss ใช้กับรถหรือเรือที่ขึ้นไม่ทัน เหมือน miss the bus ถ้าใช้ take the boat จะแปลว่านั่งเรือไป ไม่ตรงกับในวงเล็บ"
+          },
+          {
+            "text": "responsibility for the broken window (รับผิดชอบเรื่องหน้าต่างแตก)",
+            "group": 2,
+            "why": "take responsibility for แปลว่ารับผิดชอบ คู่ของ responsibility คือ take"
+          },
+          {
+            "text": "into effect next year (เริ่มใช้ปีหน้า)",
+            "group": 3,
+            "why": "come into effect แปลว่าเริ่มมีผล เริ่มใช้ มี into อยู่แล้วจึงใช้ come ถ้าจะใช้ take ต้องเป็น take effect ไม่มี into"
+          },
+          {
+            "text": "part in a singing contest (เข้าร่วมประกวดร้องเพลง)",
+            "group": 2,
+            "why": "take part in แปลว่าเข้าร่วม หลัง part ใช้ in ส่วนหลัง responsibility ใช้ for"
+          },
+          {
+            "text": "the first ten minutes of the meeting (มาไม่ทันสิบนาทีแรก)",
+            "group": 1,
+            "why": "miss ใช้กับเรื่องที่มาไม่ทันได้ด้วย ในที่นี้คือมาถึงตอนประชุมเริ่มไปแล้วสิบนาที"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
       "heading": "heavy, strong, high: ตัวไหนคู่กับคำนามไหน",
       "paragraphs": [
-        "คำที่บอกว่าของนั้นเป็นอย่างไร เช่น หนัก เข้ม สูง ก็มีคู่ประจำเหมือนกัน สามคู่นี้ถ้าแปลจากไทยตรง ๆ มักจะผิด"
+        "คำที่บอกว่าของนั้นเป็นอย่างไร เช่น หนัก เข้ม สูง ก็มีคู่ประจำเหมือนกัน ห้าคู่นี้ถ้าแปลจากไทยตรง ๆ มักจะผิด"
       ],
       "table": {
         "head": [
@@ -354,6 +486,16 @@
             "heavy traffic",
             "รถติด รถเยอะมาก",
             "We were late because of heavy traffic. (เรามาสายเพราะรถติด)"
+          ],
+          [
+            "heavy rain",
+            "ฝนตกหนัก",
+            "Heavy rain is coming. (ฝนกำลังจะตกหนัก)"
+          ],
+          [
+            "a strong wind",
+            "ลมแรง",
+            "A strong wind broke the branch. (ลมแรงพัดกิ่งไม้หัก)"
           ],
           [
             "strong coffee",
@@ -392,6 +534,15 @@
             "กาแฟเข้มใช้ strong ที่ปกติแปลว่าแข็งแรง"
           ],
           "answer": "strong coffee (กาแฟเข้ม)"
+        },
+        {
+          "show": "1) We stayed in because of the ______ rain. (เราไม่ออกไปไหนเพราะฝนตกหนัก)\n2) The ______ wind took my hat. (ลมแรงพัดหมวกฉันปลิวไป)\n(heavy / strong)",
+          "notes": [
+            "ข้อ 1 คำนามคือ rain (ฝน) ไทยพูดว่าฝนหนัก อังกฤษก็ใช้ heavy ที่แปลว่าหนัก",
+            "ข้อ 2 คำนามเปลี่ยนเป็น wind (ลม) คู่ของมันคือ strong",
+            "ฝนกับลมมาด้วยกันบ่อย แต่ใช้คนละคำ"
+          ],
+          "answer": "ข้อ 1 heavy ข้อ 2 strong"
         }
       ]
     },
@@ -1110,6 +1261,353 @@
           "take ไม่คู่กับ promise",
           "reach คู่กับ agreement ไม่ใช่ promise"
         ]
+      },
+      {
+        "id": "vocab-partners-t01",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "Your friend is nervous before a swimming race. What can you say to her?",
+        "choices": [
+          "Just do your best.",
+          "Just make your best.",
+          "Just do your promise.",
+          "Just make some progress."
+        ],
+        "answer": 0,
+        "steps": [
+          "เพื่อนตื่นเต้นก่อนแข่ง คำที่ใช้ให้กำลังใจคือทำให้เต็มที่",
+          "best คู่กับ do จึงพูดว่า Just do your best."
+        ],
+        "trap": "รู้ความหมายแล้ว แต่หยิบ make มาแทน do",
+        "why": [
+          "do your best แปลว่าทำให้เต็มที่ ใช้ให้กำลังใจได้พอดี",
+          "ตั้งใจพูดถูกเรื่อง แต่ best คู่กับ do ไม่ใช่ make",
+          "promise คู่กับ make หรือ keep และเพื่อนไม่ได้สัญญาอะไรไว้",
+          "make progress แปลว่าก้าวหน้าขึ้น ใช้คู่กันถูก แต่ไม่ใช่คำให้กำลังใจก่อนลงแข่ง"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "vocab-partners-t02",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "There is no bus here after eight o'clock, so the service does not ______ the needs of people who work late.",
+        "choices": [
+          "reach",
+          "meet",
+          "do",
+          "take"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำนามหลังช่องว่างคือ needs (ความต้องการ)",
+          "คู่ของ needs คือ meet แปลว่าตอบสนองได้"
+        ],
+        "trap": "แปล meet ว่าพบอย่างเดียว จึงตัดทิ้งเร็วเกินไป",
+        "why": [
+          "reach แปลว่าไปถึง คู่กับ agreement ไม่คู่กับ needs",
+          "meet the needs of แปลว่าตอบสนองความต้องการของ รถหมดสองทุ่มจึงไม่ตรงกับคนเลิกงานดึก",
+          "do ไม่คู่กับ needs",
+          "take คู่กับ photo, break, medicine ไม่คู่กับ needs"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-partners-t03",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "Aoy sent this message to her sister. Which part is wrong?\n\n\"I did the shopping this morning, and Mum took her medicine. I also did an appointment with the dentist for Friday. Now I am going to take a break.\"",
+        "choices": [
+          "did the shopping",
+          "took her medicine",
+          "take a break",
+          "did an appointment"
+        ],
+        "answer": 3,
+        "steps": [
+          "did ปรากฏสองที่ the shopping คู่กับ do จึงถูก",
+          "appointment (การนัด) คู่กับ make เพราะนัดแล้วจึงมีนัดเกิดขึ้น",
+          "ต้องแก้เป็น made an appointment"
+        ],
+        "trap": "เห็น did the shopping ถูก แล้วปล่อย did อีกที่ผ่านไป",
+        "why": [
+          "did the shopping แปลว่าซื้อของเข้าบ้าน ใช้ถูกแล้ว",
+          "took her medicine แปลว่ากินยา ใช้ถูกแล้ว",
+          "take a break แปลว่าหยุดพัก ใช้ถูกแล้ว",
+          "appointment คู่กับ make ต้องเป็น made an appointment (นัดหมาย)"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "vocab-partners-t04",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "\"You can ______ medicine, ______ a photo or ______ a break.\" The same word goes in all three places. Which word is it?",
+        "choices": [
+          "keep",
+          "take",
+          "make",
+          "do"
+        ],
+        "answer": 1,
+        "steps": [
+          "ต้องหาคำที่ใช้ได้ทั้งสามที่ ไม่ใช่แค่ที่เดียว",
+          "กินยา ถ่ายรูป พัก ไทยใช้สามคำ แต่ภาษาอังกฤษใช้ take ทั้งหมด"
+        ],
+        "trap": "ลองแค่สองคำแรกแล้วตอบ keep ไม่ได้ลองกับ a break",
+        "why": [
+          "keep medicine คือเก็บยาไว้ keep a photo คือเก็บรูปไว้ สองคำนี้พูดได้ แต่ไม่พูดว่า keep a break",
+          "take medicine (กินยา) take a photo (ถ่ายรูป) take a break (พัก) ใช้ได้ครบ",
+          "make ไม่คู่กับ break ในความหมายว่าพัก และถ่ายรูปก็ไม่ใช้ make",
+          "do ไม่คู่กับสามคำนี้เลย"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "vocab-partners-t05",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "\"This watch is too expensive for me.\" Which sentence has the same meaning?",
+        "choices": [
+          "The price of this watch is too high for me.",
+          "The price of this watch is too tall for me.",
+          "This watch is too high for me to buy.",
+          "The price of this watch is too heavy for me."
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคเดิมพูดถึงตัวนาฬิกา ใช้ expensive (แพง)",
+          "ถ้าเปลี่ยนมาพูดถึง price (ราคา) คู่ของมันคือ high"
+        ],
+        "trap": "ใช้ high ถูกคำ แต่วางกับตัวของแทนราคา",
+        "why": [
+          "ย้ายมาพูดถึง price จึงใช้ high ความหมายยังคือแพงเกินไป",
+          "tall ใช้กับคนหรือตึก ราคาใช้ high",
+          "พูดถึงนาฬิกาแล้วใช้ high จะแปลว่าอยู่สูง ไม่ใช่แพง",
+          "heavy ใช้กับ traffic ที่แปลว่ารถติด ราคาสูงใช้ high"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "vocab-partners-t06",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "\"After an hour, the buyer and the seller reached an agreement.\" Which ending belongs to this story?",
+        "choices": [
+          "The buyer said no and walked out of the shop.",
+          "The seller wanted to talk again the next day.",
+          "Both of them were happy with 600 baht.",
+          "The buyer arrived at the shop one hour late."
+        ],
+        "answer": 2,
+        "steps": [
+          "reach an agreement แปลว่าคุยจนตกลงกันได้",
+          "ต้องหาตอนจบที่ทั้งสองฝ่ายรับข้อเสนอเดียวกัน",
+          "Both of them were happy with 600 baht. ตรงที่สุด"
+        ],
+        "trap": "แปล reach ว่าไปถึงร้าน",
+        "why": [
+          "ฝ่ายหนึ่งไม่ยอมและเดินออกไป แปลว่าตกลงกันไม่ได้",
+          "ยังต้องคุยต่อ แปลว่ายังไม่ได้ข้อตกลง",
+          "ทั้งสองฝ่ายยอมรับราคา 600 บาท คือตกลงกันได้",
+          "แปล reached ว่าไปถึงสถานที่ แต่ประโยคนี้คือไปถึงข้อตกลง"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "vocab-partners-t07",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "Nobody in my family likes the housework, but somebody has to ______ it before the guests come.",
+        "choices": [
+          "make",
+          "meet",
+          "do",
+          "reach"
+        ],
+        "answer": 2,
+        "steps": [
+          "it แทนคำนามที่พูดไปแล้ว คือ the housework (งานบ้าน)",
+          "วางกลับไป somebody has to ______ the housework",
+          "คู่ของมันคือ do"
+        ],
+        "trap": "เห็น guests ท้ายประโยค จึงเลือก meet",
+        "why": [
+          "make ไม่คู่กับ housework งานบ้านเป็นงานที่มีรออยู่แล้ว เราแค่ลงมือทำ",
+          "เห็น guests (แขก) แล้วนึกถึงการพบ แต่ it แทนงานบ้าน ไม่ใช่แขก",
+          "it แทน the housework จับคู่ได้ do the housework (ทำงานบ้าน)",
+          "reach คู่กับ agreement ไม่คู่กับ housework"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-partners-t08",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "Look at these three sentences.\n\n(1) My uncle does business with a hotel in Rayong.\n(2) The students did good progress in maths this week.\n(3) I have to make two phone calls before lunch.\n\nWhich of them are correct?",
+        "choices": [
+          "(1) and (2) only",
+          "(1) and (3) only",
+          "(2) and (3) only",
+          "(1), (2) and (3)"
+        ],
+        "answer": 1,
+        "steps": [
+          "(1) business คู่กับ do ถูก",
+          "(2) progress คู่กับ make จึงต้องเป็น made good progress",
+          "(3) phone call คู่กับ make ถูก"
+        ],
+        "trap": "อ่าน (2) เป็นไทยว่าทำได้ดีขึ้น จึงไม่สะดุดกับ did",
+        "why": [
+          "(2) ผิด progress คู่กับ make และ (3) ที่ตัดออกไปนั้นถูก",
+          "does business และ make two phone calls ถูก ส่วน (2) ต้องเป็น made good progress",
+          "(2) ผิด progress คู่กับ make และ (1) ที่ตัดออกไปนั้นถูก",
+          "(2) ใช้ did กับ progress ไม่ได้ ต้องเป็น made"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "vocab-partners-t09",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "How many mistakes with \"make\" and \"do\" are there in this note?\n\n\"Dear Aunt Nee, I made the shopping and did the housework for you. I could not do the phone call to the bank because it was closed. I made you a promise, and I will keep it.\"",
+        "choices": [
+          "Two",
+          "One",
+          "Three",
+          "Four"
+        ],
+        "answer": 0,
+        "steps": [
+          "made the shopping ผิด ต้องเป็น did the shopping",
+          "do the phone call ผิด ต้องเป็น make the phone call",
+          "did the housework ถูก และ made you a promise ก็ถูก จึงผิดสองที่"
+        ],
+        "trap": "เห็น made กับ promise มี you คั่น จึงนับว่าผิด",
+        "why": [
+          "ผิดที่ made the shopping (ต้อง did) และ do the phone call (ต้อง make) อีกที่ใช้ได้",
+          "เจอแล้วหนึ่งที่ แต่ยังมีอีกที่ ทั้ง shopping และ phone call ใช้ผิดคู่",
+          "made you a promise และ did the housework ถูกอยู่แล้ว ที่ผิดจริงมีแค่ shopping กับ phone call",
+          "นับที่ถูกเข้าไปด้วย did the housework และ made you a promise ใช้ถูกคู่แล้ว"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "vocab-partners-t10",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "The agreement was easy to ______ but hard to ______. Everyone said yes in ten minutes, and two people broke it the next day.",
+        "choices": [
+          "keep / reach",
+          "meet / keep",
+          "reach / do",
+          "reach / keep"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคหลังอธิบายประโยคแรก said yes in ten minutes คือตกลงกันได้เร็ว ตรงกับ reach",
+          "broke it คือไม่ทำตามข้อตกลง ตรงข้ามกับ keep",
+          "จึงเป็น easy to reach but hard to keep"
+        ],
+        "trap": "ไม่ได้ใช้ประโยคหลังช่วย จึงสลับลำดับ",
+        "why": [
+          "สลับกัน วันรุ่งขึ้นมีคนไม่ทำตาม แปลว่า keep คือเรื่องที่ยาก",
+          "ช่องหลังถูก แต่ตกลงกันได้ใช้ reach ไม่ใช่ meet",
+          "ช่องแรกถูก แต่ทำตามข้อตกลงใช้ keep ไม่ใช่ do",
+          "ตกลงกันได้ในสิบนาที คือ reach ง่าย แต่มีคนไม่ทำตาม คือ keep ยาก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-partners-t11",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "It is only a small favour, but my grandfather is always happy when somebody ______ it for him.",
+        "choices": [
+          "makes",
+          "does",
+          "pays",
+          "keeps"
+        ],
+        "answer": 1,
+        "steps": [
+          "ถามว่า it แทนอะไร คำตอบคือ a small favour (เรื่องเล็ก ๆ ที่ช่วยทำให้)",
+          "วางกลับไปเป็น somebody ______ a favour for him",
+          "คู่ของ favour คือ do คนทำคือ somebody จึงเป็น does"
+        ],
+        "trap": "ไม่ได้ย้อนไปหา favour จึงเลือก makes ตามคำแปล",
+        "why": [
+          "ไทยแปลว่าทำได้ แต่ favour ไม่คู่กับ make",
+          "it แทน favour จับคู่ได้ do a favour แปลว่าช่วยทำอะไรให้",
+          "pay คู่กับ attention ไม่คู่กับ favour",
+          "keep คู่กับ promise แต่ it ในประโยคนี้แทน favour"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-partners-t12",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "\"No parking in front of the school.\" This rule came into effect on Monday. Dao parked there on Sunday, and Nat parked there on Tuesday. Who broke the rule?",
+        "choices": [
+          "Only Dao",
+          "Both Dao and Nat",
+          "Neither Dao nor Nat",
+          "Only Nat"
+        ],
+        "answer": 3,
+        "steps": [
+          "come into effect แปลว่าเริ่มมีผล เริ่มใช้ กฎนี้เริ่มวันจันทร์",
+          "Dao จอดวันอาทิตย์ ก่อนกฎเริ่ม ส่วน Nat จอดวันอังคาร หลังกฎเริ่ม",
+          "คนที่ผิดกฎจึงมีแค่ Nat"
+        ],
+        "trap": "เห็นว่าจอดที่เดียวกัน จึงตอบว่าผิดทั้งคู่ ไม่ได้เทียบกับวันเริ่มใช้",
+        "why": [
+          "Dao จอดวันอาทิตย์ ตอนนั้นกฎยังไม่เริ่มใช้",
+          "Nat ผิดจริง แต่ Dao จอดก่อนวันที่กฎเริ่มใช้หนึ่งวัน",
+          "Dao ไม่ผิดจริง แต่ Nat จอดวันอังคาร ตอนนั้นกฎเริ่มใช้แล้ว",
+          "came into effect on Monday คือเริ่มใช้วันจันทร์ Nat จอดวันอังคารจึงผิดกฎ"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "vocab-partners-t13",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.collocation",
+        "stem": "Mek told his boss why he was late. Which part is wrong?\n\n\"I am sorry. I lost the bus at seven because I was looking for my shoes. Then heavy rain started, and a strong wind took my umbrella. I could not make a phone call because my phone was wet.\"",
+        "choices": [
+          "lost the bus",
+          "heavy rain",
+          "a strong wind",
+          "make a phone call"
+        ],
+        "answer": 0,
+        "steps": [
+          "ดูทีละคู่ heavy rain, a strong wind, make a phone call ถูกทั้งหมด",
+          "ตกรถคือ miss the bus ส่วน lose ใช้กับของที่ทำหาย เช่น lose a bag",
+          "จึงต้องแก้เป็น I missed the bus at seven"
+        ],
+        "trap": "แปล lost ว่าพลาด จึงเห็นว่าใช้กับรถเมล์ได้",
+        "why": [
+          "รถเมล์ไม่ได้หาย เขาขึ้นไม่ทัน ต้องเป็น missed the bus (ตกรถ)",
+          "heavy rain แปลว่าฝนตกหนัก ใช้ถูกแล้ว",
+          "a strong wind แปลว่าลมแรง ใช้ถูกแล้ว",
+          "make a phone call แปลว่าโทรศัพท์ ใช้ถูกแล้ว"
+        ],
+        "form": "error"
       }
     ]
   },

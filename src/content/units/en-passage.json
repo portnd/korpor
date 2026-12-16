@@ -596,6 +596,21 @@
         "id": "epa-text-04",
         "title": "Article: The notebook beside the till",
         "text": "Most of us type everything now: messages, lists and even birthday wishes. Typing is fast, and nobody has to struggle with our handwriting. So why do some people still carry a notebook?\n\nWichuda, who runs a busy flower shop, has a simple answer. Her phone is full of messages, and each new one pushes the old ones out of sight. Her notebook lies open beside the till, and nothing in it moves. \"When I write an order down, I see it until I cross it out,\" she says.\n\nWriting on paper also makes her choose. She cannot write as fast as her customers talk, so she listens for the things that matter: the colour, the date and the name on the card.\n\nShe does not tell other people to throw away their phones. She uses hers to photograph flowers and to send bills. But she has kept every notebook since the shop opened. When a customer says, \"The same as last year, please,\" she knows exactly where to look."
+      },
+      {
+        "id": "epa-y1",
+        "title": "Letter: Paper cups",
+        "text": "Dear Ms Darin,\n\nFor six years your company has sent us 4,000 paper cups on the first day of every month. I am writing to tell you that we will not need any more after September.\n\nThis is not because of your cups, which have always been good, or your prices. From October, our coffee shops will use glass cups, and customers who want to take their coffee away will bring their own. We wash everything ourselves.\n\nOur agreement says that we must tell you two months before we stop. I am therefore writing today, 25 July. The delivery on 1 September will be the last one.\n\nWe will still need napkins and sugar. Could you let us know your prices for these? We would be glad to keep working with you.\n\nYours sincerely,\nMethi\nRain Tree Coffee"
+      },
+      {
+        "id": "epa-y2",
+        "title": "Letter: The post of tour guide",
+        "text": "Dear Sir or Madam,\n\nI would like to apply for the post of tour guide on your river boats.\n\nI was born beside the river, and my father was a boatman. As a child I learned the names of all the temples and the old houses on both banks. I studied English at college, and for two summers I showed visitors round the silk museum. My groups had between five and fifty people.\n\nI should tell you that I cannot work on Tuesday evenings, because I teach a class at the community centre. I have never missed one, and I do not want to let my students down. At all other times I am free, including holidays.\n\nI enclose a letter from the director of the silk museum. I hope that I may come and see you.\n\nYours faithfully,\nNara W."
+      },
+      {
+        "id": "epa-y3",
+        "title": "Article: The bell that nobody rings",
+        "text": "Last year Hill School stopped ringing its bell. Teachers now look at the clock and end the lesson themselves.\n\nThe idea came from a pupil. She had noticed that when the bell rang, everyone jumped up, even if the teacher was in the middle of a sentence. She wrote a short letter about it to the head teacher, who decided to try a week without the bell.\n\nThe first two days were a mess. Some classes ended ten minutes late, and the lunch room was empty and then suddenly full. By Friday, however, people had begun to leave their rooms calmly, in small groups.\n\nThe week became a month, and then a year. The bell still hangs above the door. It is rung once a year, on the last day of school, by the girl who wrote the letter."
       }
     ],
     "items": [
@@ -1138,6 +1153,282 @@
           "ถ้าจำได้คงไม่ต้องเปิดดู \"knows exactly where to look\" คือรู้ว่าต้องหาตรงไหน",
           "เธอถ่ายรูปดอกไม้จริง แต่ประโยคก่อนหน้าพูดถึงสมุดที่เก็บไว้ ไม่ใช่รูป"
         ]
+      },
+      {
+        "id": "en-passage-t01",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.purpose",
+        "stimulusId": "epa-y1",
+        "stem": "Why did Methi write this letter?",
+        "choices": [
+          "To ask the company to deliver cups in October",
+          "To order some glass cups for his coffee shops",
+          "To complain about the quality of the cups",
+          "To say that his company will stop buying cups"
+        ],
+        "answer": 3,
+        "steps": [
+          "หาประโยค \"I am writing to tell you that\" เขียนมาเพื่อบอกว่า",
+          "ที่ตามมาคือจะไม่ต้องการแก้วอีกหลังเดือนกันยายน",
+          "จดหมายจึงเขียนมาแจ้งเลิกสั่งแก้ว"
+        ],
+        "trap": "คิดว่าจดหมายเลิกสั่งของต้องเป็นจดหมายร้องเรียน",
+        "why": [
+          "ตั้งแต่ตุลาคมใช้แก้วใส จึงไม่ต้องส่งแล้ว",
+          "แก้วใสเป็นเหตุผลที่เลิกสั่ง เขาไม่ได้สั่งจากบริษัทนี้",
+          "\"which have always been good\" แก้วดีมาตลอด ไม่ได้บ่น",
+          "\"we will not need any more after September\" หลังกันยายนจะไม่สั่งแก้วกระดาษอีก"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-passage-t02",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.inference",
+        "stimulusId": "epa-y1",
+        "stem": "The agreement says that Rain Tree Coffee must give notice two months before it stops. If Methi had written on 25 August instead, what would probably have happened?",
+        "choices": [
+          "Rain Tree Coffee would have had to take cups in October too.",
+          "Rain Tree Coffee would have lost its glass cups as well.",
+          "Rain Tree Coffee could still have stopped after the September delivery.",
+          "Rain Tree Coffee would have had to buy cups for another six years."
+        ],
+        "answer": 0,
+        "steps": [
+          "กฎคือแจ้งล่วงหน้าสองเดือน \"two months before we stop\"",
+          "25 สิงหาคม บวกสองเดือน คือ 25 ตุลาคม",
+          "วันส่งของ 1 ตุลาคมอยู่ก่อนวันนั้น จึงยังต้องรับแก้วอีกงวด"
+        ],
+        "trap": "จำวันที่ได้ แต่ไม่ได้บวกสองเดือนเข้าไป",
+        "why": [
+          "แจ้ง 25 สิงหาคม ครบสองเดือนวันที่ 25 ตุลาคม ของที่ส่งวันที่ 1 ตุลาคมจึงยังต้องรับ",
+          "แก้วใสไม่เกี่ยวกับข้อตกลงเรื่องแจ้งล่วงหน้า",
+          "จาก 25 สิงหาคมถึงต้นกันยายนมีแค่ไม่กี่วัน ไม่ถึงสองเดือน",
+          "หกปีคือเวลาที่สั่งกันมา ไม่ใช่ข้อตกลง"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "en-passage-t03",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "epa-y2",
+        "stem": "Which words in the letter show that Nara takes a promise seriously?",
+        "choices": [
+          "\"I have never missed one, and I do not want to let my students down\"",
+          "\"At all other times I am free, including holidays\"",
+          "\"My groups had between five and fifty people\"",
+          "\"I learned the names of all the temples and the old houses on both banks\""
+        ],
+        "answer": 0,
+        "steps": [
+          "takes a promise seriously แปลว่าถือคำสัญญาเป็นเรื่องสำคัญ ให้หาเบาะแสว่าทำตามที่ตกลงไว้",
+          "\"I have never missed one\" ไม่เคยขาดสักครั้ง one คือคลาสที่สอน",
+          "let my students down แปลว่าทำให้นักเรียนผิดหวัง เขาไม่อยากทำแบบนั้น"
+        ],
+        "trap": "เลือกประโยคที่เป็นข้อดีของผู้สมัคร แต่เป็นข้อดีคนละเรื่อง",
+        "why": [
+          "ไม่เคยขาดสอนเลย และไม่อยากทำให้นักเรียนผิดหวัง",
+          "แสดงว่ามีเวลาทำงาน ไม่ได้บอกเรื่องรักษาคำพูด",
+          "แสดงว่าเคยนำคนหลายขนาดกลุ่ม",
+          "แสดงว่ารู้จักแม่น้ำดี ไม่ใช่เรื่องรักษาคำพูด"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "en-passage-t04",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "epa-y2",
+        "stem": "Which paragraph gives the reason why Nara cannot work at one time of the week?",
+        "choices": [
+          "The fourth",
+          "The first",
+          "The second",
+          "The third"
+        ],
+        "answer": 3,
+        "steps": [
+          "จดข้างย่อหน้า หนึ่ง สมัครอะไร สอง ประสบการณ์ สาม เวลาที่ไม่ว่าง สี่ จดหมายแนบ",
+          "คำสำคัญคือ cannot work ตรงกับย่อหน้าสาม",
+          "หลัง because คือเหตุผล เขาสอนหนังสือเย็นวันอังคาร"
+        ],
+        "trap": "หาตัวเลขหรือวันในย่อหน้าสองที่มีข้อมูลเยอะ",
+        "why": [
+          "ย่อหน้าท้ายพูดถึงจดหมายที่แนบมา และอยากมาพบ",
+          "ย่อหน้าแรกบอกแค่ว่าสมัครตำแหน่งอะไร",
+          "ย่อหน้าสองเล่าประวัติและประสบการณ์",
+          "\"I cannot work on Tuesday evenings, because I teach a class\" อยู่ย่อหน้าสาม"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "en-passage-t05",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "epa-y3",
+        "stem": "Which statement about Hill School is NOT true?",
+        "choices": [
+          "The bell has not been taken away from the school.",
+          "The plan at first was to try it for only one week.",
+          "The head teacher was the first to suggest the change.",
+          "The new way did not work well on the first two days."
+        ],
+        "answer": 2,
+        "steps": [
+          "โจทย์ NOT true หาข้อที่ขัดกับเรื่อง",
+          "ใครเสนอ ไปย่อหน้าสอง \"The idea came from a pupil\" นักเรียนเป็นคนเสนอ",
+          "ข้อที่บอกว่าครูใหญ่เสนอก่อนจึงไม่จริง เป็นคนจริงในเรื่องที่ถูกวางผิดที่"
+        ],
+        "trap": "จำได้ว่ามีครูใหญ่อยู่ในย่อหน้าเดียวกัน แล้วผ่านข้อนี้ไป",
+        "why": [
+          "\"The bell still hangs above the door\" ระฆังยังแขวนอยู่เหนือประตู",
+          "ครูใหญ่ให้ลอง \"a week without the bell\" หนึ่งสัปดาห์ก่อน",
+          "\"The idea came from a pupil\" ความคิดมาจากนักเรียน ครูใหญ่เป็นคนตกลงลองทำ",
+          "\"The first two days were a mess\" สองวันแรกวุ่นวาย"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "en-passage-t06",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "epa-y3",
+        "stem": "What is the article mainly about?",
+        "choices": [
+          "A girl who always left her lessons too early",
+          "A small change that began with one pupil's letter",
+          "A bell that is too old to be used any more",
+          "A school that often has trouble with its lunch room"
+        ],
+        "answer": 1,
+        "steps": [
+          "จดข้างย่อหน้า หนึ่ง เลิกตีระฆัง สอง ใครเสนอ สาม สัปดาห์แรก สี่ ใช้ต่อมาจนถึงตอนนี้",
+          "เรื่องที่ทุกย่อหน้าพูดร่วมกันคือการเลิกตีระฆัง",
+          "ข้ออื่นคลุมแค่จุดเดียวหรือขัดกับเรื่อง"
+        ],
+        "trap": "เลือกเรื่องที่จำภาพได้ชัด อย่างโรงอาหาร",
+        "why": [
+          "เธอเป็นคนสังเกตเห็นปัญหา ไม่ได้ออกก่อนเวลา",
+          "ทุกย่อหน้าเล่าการเลิกตีระฆัง มาจากจดหมายของนักเรียน ลองแล้วใช้ต่อมาทั้งปี",
+          "ระฆังยังใช้ได้ ปีละครั้งยังตีอยู่",
+          "โรงอาหารเป็นแค่ตัวอย่างในย่อหน้าสาม"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-passage-t07",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.detail",
+        "stem": "Which question is matched with the best place to look?",
+        "choices": [
+          "\"What can be inferred about Ann?\" : a sentence that says the answer directly",
+          "\"Who paid for the new bridge?\" : one sentence about the bridge and money",
+          "\"What is the best title?\" : the sentence with the longest word",
+          "\"The word 'narrow' means ...\" : the last paragraph of the passage"
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูคำในโจทย์ก่อนว่าเป็นคำถามแบบไหน",
+          "Who เป็นรายละเอียด มีคำสำคัญให้กวาดตาหา",
+          "ข้อชื่อเรื่องดูทั้งเรื่อง ข้อคำดูประโยคที่มีคำนั้น ข้ออนุมานดูเบาะแส"
+        ],
+        "trap": "คิดว่าทุกข้อหาคำตอบได้จากประโยคเดียว",
+        "why": [
+          "อนุมานต้องหาเบาะแสแล้วไปหนึ่งก้าว เรื่องไม่ได้บอกตรง ๆ",
+          "Who ถามรายละเอียด หาคำว่า bridge กับ paid จุดเดียวก็ตอบได้",
+          "ชื่อเรื่องต้องคลุมทุกย่อหน้า ดูประโยคเดียวไม่พอ",
+          "ต้องไปประโยคที่มีคำว่า narrow และประโยคข้าง ๆ"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "en-passage-t08",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stem": "A letter says, \"Thank you for your call on 3 May. Please send the form by 20 May.\"\nThe question is, \"When must the form be sent?\" Ploy answers, \"By 3 May.\" What has she done?",
+        "choices": [
+          "She has chosen a date that comes later than the right one.",
+          "She has read the question but not the letter.",
+          "She has used a real date that belongs to something else.",
+          "She has used a date that is nowhere in the letter."
+        ],
+        "answer": 2,
+        "steps": [
+          "ชี้ประโยคที่ 3 May มา \"Thank you for your call on 3 May\" เป็นวันที่โทรมา",
+          "ถามว่าประโยคนี้พูดเรื่องแบบฟอร์มหรือเปล่า ไม่ใช่",
+          "วันส่งแบบฟอร์มอยู่ประโยคถัดไป 20 May"
+        ],
+        "trap": "เห็นว่าวันที่มีในเรื่องจริง ก็คิดว่าถูก",
+        "why": [
+          "3 May มาก่อน 20 May ไม่ได้ช้ากว่า",
+          "เธออ่านจดหมาย จึงหยิบวันที่ในนั้นมา แต่หยิบผิดประโยค",
+          "3 May มีในจดหมายจริง แต่เป็นวันที่โทรศัพท์ ไม่ใช่วันส่งแบบฟอร์ม",
+          "3 May อยู่ในประโยคแรกของจดหมาย"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "en-passage-t09",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.detail",
+        "stem": "You are reading a long passage with five questions.\n(1) It helps to read all the choices before you read the passage.\n(2) A short note beside each paragraph helps you to find answers again.\n(3) Question 1 may be better left until the end.\nWhich of these are good advice?",
+        "choices": [
+          "(2) and (3) only",
+          "(1), (2) and (3)",
+          "(1) and (3) only",
+          "(1) and (2) only"
+        ],
+        "answer": 0,
+        "steps": [
+          "(1) ตัวเลือกส่วนใหญ่ผิด อ่านก่อนเสียเวลาและทำให้จำผิด",
+          "(2) จดคำสั้น ๆ ข้างย่อหน้า ช่วยหาคำตอบเร็วขึ้น",
+          "(3) ถ้าข้อแรกถามใจความหรือจุดประสงค์ ให้ทำท้ายสุด"
+        ],
+        "trap": "คิดว่าอ่านอะไรมากขึ้นก่อนเริ่มจะดีเสมอ",
+        "why": [
+          "คำจดช่วยให้กลับไปถูกย่อหน้า และข้อ 1 ถ้าถามทั้งเรื่องก็ควรเก็บไว้ท้าย",
+          "(1) ควรอ่านแค่ตัวคำถาม ไม่ต้องอ่านตัวเลือก",
+          "(1) ไม่ควรทำ ส่วน (2) ที่ตัดออกเป็นคำแนะนำที่ดี",
+          "(1) สามในสี่ตัวเลือกผิด อ่านก่อนจะจำเรื่องผิดติดหัว ให้อ่านแค่ตัวคำถาม"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "en-passage-t10",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.main-idea",
+        "stem": "\"The old bus stop had no roof and no seats. In the rainy season, people waited in the shops across the road and often missed their bus.\"\nThe best short note to write beside this paragraph is \"______\".",
+        "choices": [
+          "shops across the road",
+          "problems with the old stop",
+          "rain in the rainy season",
+          "how to catch the bus"
+        ],
+        "answer": 1,
+        "steps": [
+          "ถามว่าทั้งสองประโยคพูดเรื่องอะไรร่วมกัน",
+          "\"no roof and no seats\" ไม่มีหลังคาและที่นั่ง \"often missed their bus\" พลาดรถบ่อย ๆ เป็นข้อเสียทั้งหมด",
+          "จดสั้น ๆ ว่า ปัญหาของป้ายเก่า รายละเอียดกลับมาดูทีหลังได้"
+        ],
+        "trap": "จดคำที่เห็นชัดที่สุดคำเดียว แทนเรื่องของทั้งย่อหน้า",
+        "why": [
+          "ร้านค้าเป็นแค่ที่ที่คนไปหลบฝน ไม่ใช่เรื่องของย่อหน้า",
+          "ทุกประโยคบอกข้อเสียของป้ายรถเมล์เก่า ไม่มีหลังคา ไม่มีที่นั่ง คนเลยพลาดรถ",
+          "ฝนเป็นสาเหตุหนึ่ง แต่ไม่คลุมเรื่องไม่มีที่นั่ง",
+          "ไม่ได้สอนวิธีขึ้นรถ เล่าว่าคนพลาดรถเพราะอะไร"
+        ],
+        "form": "gap"
       }
     ]
   }

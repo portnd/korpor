@@ -57,4 +57,4 @@ function draw(rng: Rng, level: Level): Draft | null {
   };
 }
 
-export const figureTemplates: Template[] = [{ id: 'figure', skill: 'figure', levels: [1, 2, 3, 4], draw }];
+export const figureTemplates: Template[] = [{ id: 'figure', skill: 'figure', levels: [1, 2, 3, 4], draw, retired: true }];

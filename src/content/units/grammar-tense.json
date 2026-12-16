@@ -1,0 +1,1525 @@
+{
+  "id": "grammar-tense",
+  "skill": "en-grammar",
+  "order": 1104,
+  "title": "เลือกกริยาตามเวลา: ทำประจำ กำลังทำ ทำไปแล้ว หรือจะทำ",
+  "minutes": 15,
+  "goal": "หาคำที่บอกเวลาในประโยคเจอ แล้วเลือกกริยาได้ถูกรูป เช่น goes, is going, went หรือ will go",
+  "patterns": [
+    "en-grammar.tense"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "Yesterday my boss _____ the office at four o'clock.",
+        "options": [
+          {
+            "text": "leaves",
+            "why": "leaves (ออกจาก) ใช้กับเรื่องที่ทำเป็นประจำ แต่ประโยคนี้มี Yesterday (เมื่อวาน)"
+          },
+          {
+            "text": "will leave",
+            "why": "will แปลว่าจะ ใช้กับเรื่องที่ยังไม่เกิด เมื่อวานเกิดไปแล้ว"
+          },
+          {
+            "text": "is leaving",
+            "why": "is leaving แปลว่ากำลังออก ใช้กับตอนนี้ ไม่ใช่เมื่อวาน"
+          },
+          {
+            "text": "left",
+            "why": "left เป็นรูปอดีตของ leave เข้ากับ Yesterday แปลว่า เมื่อวานหัวหน้าฉันออกจากสำนักงานตอนสี่โมง"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "กริยาหนึ่งตัวมีหลายรูป แต่ละรูปบอกเวลาไม่เหมือนกัน",
+      "paragraphs": [
+        "ภาษาไทยใช้คำว่า ไป คำเดียว ไม่ว่าจะไปเมื่อวาน ไปทุกวัน หรือกำลังไป แต่ภาษาอังกฤษเปลี่ยนรูปกริยาตามเวลา",
+        "รูปปกติเรียกว่า V1 เช่น go รูปอดีตเรียกว่า V2 เช่น went และรูปที่เติม ing เรียกว่า V-ing เช่น going",
+        "V2 ของกริยาส่วนใหญ่แค่เติม ed เช่น work เป็น worked ถ้าลงท้ายด้วย e เติมแค่ d เช่น close เป็น closed บางคำสะกดเปลี่ยนเล็กน้อย เช่น stop (หยุด) เป็น stopped และ study (เรียน) เป็น studied"
+      ],
+      "table": {
+        "head": [
+          "รูป",
+          "ใช้กับ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "V1 (go, goes)",
+            "เรื่องที่ทำประจำ หรือจริงเสมอ",
+            "He goes to work by bus. เขาไปทำงานด้วยรถเมล์"
+          ],
+          [
+            "is, am, are + V-ing",
+            "กำลังทำอยู่ตอนนี้",
+            "He is going home now. ตอนนี้เขากำลังกลับบ้าน"
+          ],
+          [
+            "V2 (went)",
+            "เกิดขึ้นและจบไปแล้ว",
+            "He went home early yesterday. เมื่อวานเขากลับบ้านเร็ว"
+          ],
+          [
+            "will + V1",
+            "ยังไม่เกิด",
+            "He will go home tomorrow. พรุ่งนี้เขาจะกลับบ้าน"
+          ]
+        ]
+      },
+      "list": [
+        "V2 ของ is และ am คือ was ส่วน V2 ของ are คือ were"
+      ],
+      "examples": [
+        {
+          "show": "We _____ the kitchen last night. (clean / cleaned)\nเมื่อคืนเราทำความสะอาดครัว",
+          "notes": [
+            "last night (เมื่อคืน) ผ่านไปแล้ว ใช้ V2",
+            "clean เติม ed เป็น cleaned"
+          ],
+          "answer": "We cleaned the kitchen last night."
+        },
+        {
+          "show": "We _____ the kitchen every night. (clean / cleaning)\nเราทำความสะอาดครัวทุกคืน",
+          "notes": [
+            "every night (ทุกคืน) เป็นเรื่องที่ทำประจำ ใช้ V1",
+            "cleaning วางเดี่ยว ๆ ไม่ได้ ต้องมี are อยู่ข้างหน้า"
+          ],
+          "answer": "We clean the kitchen every night."
+        },
+        {
+          "show": "We didn't _____ the kitchen last night. (clean / cleaned)\nเมื่อคืนเราไม่ได้ทำความสะอาดครัว",
+          "notes": [
+            "ยังเป็นเรื่องเมื่อคืน แต่คราวนี้มี didn't",
+            "didn't บอกอดีตแทนแล้ว กริยาจึงกลับเป็น V1"
+          ],
+          "answer": "We didn't clean the kitchen last night. หลัง did และ didn't ใช้ V1 เสมอ"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "V2 ที่ไม่เติม ed: เริ่มจาก 20 คำที่เจอบ่อย",
+      "paragraphs": [
+        "กริยาบางคำไม่เติม ed แต่เปลี่ยนหน้าตาไปเลย ต้องจำ ให้อ่านเป็นคู่จนติดปาก เช่น go went, see saw",
+        "คำอย่าง goed หรือ buyed ไม่มีอยู่จริง ถ้าเจอในตัวเลือก ตัดทิ้งได้เลย"
+      ],
+      "table": {
+        "head": [
+          "V1",
+          "V2",
+          "V1",
+          "V2"
+        ],
+        "rows": [
+          [
+            "go ไป",
+            "went",
+            "come มา",
+            "came"
+          ],
+          [
+            "see เห็น",
+            "saw",
+            "eat กิน",
+            "ate"
+          ],
+          [
+            "buy ซื้อ",
+            "bought",
+            "take เอาไป ใช้เวลา",
+            "took"
+          ],
+          [
+            "give ให้",
+            "gave",
+            "get ได้ ถึง",
+            "got"
+          ],
+          [
+            "make ทำ",
+            "made",
+            "leave ออกจาก",
+            "left"
+          ],
+          [
+            "find หาเจอ",
+            "found",
+            "lose ทำหาย",
+            "lost"
+          ],
+          [
+            "say พูด",
+            "said",
+            "tell บอก",
+            "told"
+          ],
+          [
+            "send ส่ง",
+            "sent",
+            "write เขียน",
+            "wrote"
+          ],
+          [
+            "begin เริ่ม",
+            "began",
+            "meet พบ",
+            "met"
+          ],
+          [
+            "break ทำแตก หัก",
+            "broke",
+            "have มี",
+            "had"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Last week my aunt _____ a new bicycle. (buyed / bought)\nสัปดาห์ที่แล้วป้าซื้อจักรยานใหม่",
+          "notes": [
+            "Last week ผ่านไปแล้ว ใช้ V2",
+            "V2 ของ buy (ซื้อ) คือ bought ไม่ใช่ buyed"
+          ],
+          "answer": "Last week my aunt bought a new bicycle."
+        },
+        {
+          "show": "She _____ the film last night. (seen / saw)\nเธอดูหนังเมื่อคืน",
+          "notes": [
+            "seen เป็น V3 เป็นกริยาหลักเองไม่ได้ ต้องมีตัวช่วยอย่าง have หรือ has นำหน้า",
+            "V2 ของ see (เห็น ดู) คือ saw"
+          ],
+          "answer": "She saw the film last night."
+        },
+        {
+          "show": "He _____ his finger yesterday. (cut / cutted)\nเมื่อวานเขาทำมีดบาดนิ้ว",
+          "notes": [
+            "cut (ตัด บาด) เป็นคำพิเศษ V1 กับ V2 หน้าตาเหมือนกัน",
+            "คำแบบเดียวกันที่เจอบ่อยคือ put (วาง) hit (ชน ตี) และ read (อ่าน) ซึ่งเขียนเหมือนเดิม แต่ V2 ออกเสียงว่า เร้ด"
+          ],
+          "answer": "He cut his finger yesterday. ไม่เติมอะไรก็เป็น V2 แล้ว"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ทำเป็นประจำ หรือกำลังทำอยู่ตอนนี้",
+      "paragraphs": [
+        "He works at night. แปลว่าเขาทำงานกลางคืน เป็นแบบนี้ทุกวัน ส่วน He is working now. แปลว่าตอนนี้เขากำลังทำงานอยู่",
+        "ก่อนเลือก ให้ขีดเส้นใต้คำบอกเวลาในประโยคก่อน คำนั้นบอกว่าต้องใช้แบบไหน"
+      ],
+      "table": {
+        "head": [
+          "คำบอกเวลา",
+          "ใช้",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "every day, usually (ปกติ), often (บ่อย ๆ), always (เสมอ), on Mondays",
+            "V1",
+            "She often cooks fish. เธอทำปลาบ่อย ๆ"
+          ],
+          [
+            "now, right now, at the moment (ตอนนี้), Look!, Listen!",
+            "is, am, are + V-ing",
+            "She is cooking at the moment. ตอนนี้เธอกำลังทำอาหาร"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Listen! Someone _____ a song in the next room. (is singing / sang)\nฟังสิ มีคนกำลังร้องเพลงอยู่ห้องข้าง ๆ",
+          "notes": [
+            "Listen! (ฟังสิ) ชวนให้ฟังเสียงที่ดังอยู่ตอนนี้",
+            "เรื่องที่กำลังเกิด ใช้ is + V-ing"
+          ],
+          "answer": "Listen! Someone is singing a song in the next room."
+        },
+        {
+          "show": "The sun _____ in the east. (rises / is rising)\nพระอาทิตย์ขึ้นทางทิศตะวันออก",
+          "notes": [
+            "เรื่องนี้จริงเสมอ ไม่ได้พูดถึงแค่ตอนนี้",
+            "เรื่องที่จริงเสมอ ใช้ V1 เหมือนเรื่องประจำ"
+          ],
+          "answer": "The sun rises in the east."
+        },
+        {
+          "show": "Dad usually drives to work, but right now he _____ a taxi. (takes / is taking)\nปกติพ่อขับรถไปทำงาน แต่ตอนนี้พ่อกำลังนั่งแท็กซี่",
+          "notes": [
+            "ประโยคนี้มีคำบอกเวลาสองคำ usually (ปกติ) เป็นของครึ่งแรก",
+            "ช่องว่างอยู่ครึ่งหลัง คำที่อยู่ด้วยคือ right now (ตอนนี้)"
+          ],
+          "answer": "he is taking a taxi ให้ใช้คำบอกเวลาที่อยู่ครึ่งเดียวกับช่องว่าง"
+        },
+        {
+          "show": "I _____ some water now. (need / am needing)\nตอนนี้ฉันต้องการน้ำ",
+          "notes": [
+            "มี now ก็จริง แต่ need (ต้องการ) เป็นเรื่องในใจ ไม่ใช่สิ่งที่กำลังลงมือทำ",
+            "คำแบบนี้ปกติไม่ใช้ V-ing ได้แก่ need, want (อยากได้), know (รู้), like (ชอบ)"
+          ],
+          "answer": "I need some water now."
+        }
+      ],
+      "list": [
+        "always, often, usually บอกแค่ว่าทำบ่อยแค่ไหน ถ้าประโยคมีคำอื่นที่บอกว่าเป็นอดีต ก็ต้องใช้ V2 เช่น Last year he often cooked fish. (ปีที่แล้วเขาทำปลาบ่อย ๆ)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ผ่านไปแล้ว หรือยังไม่เกิด",
+      "paragraphs": [
+        "เรื่องที่จบไปแล้วใช้ V2 เรื่องที่ยังไม่เกิดใช้ will + V1 หรือ is, am, are + going to + V1 ทั้ง will และ going to แปลว่า จะ",
+        "หลายประโยคใช้ will หรือ going to ก็ได้ บทนี้จึงไม่ให้เลือกระหว่างสองแบบนี้ ให้ดูแค่ว่าเป็นอนาคตหรือไม่"
+      ],
+      "table": {
+        "head": [
+          "คำบอกเวลา",
+          "ใช้",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "yesterday, last week, two days ago, in 2015",
+            "V2",
+            "I met him two days ago. ฉันเจอเขาเมื่อสองวันก่อน"
+          ],
+          [
+            "tomorrow, next week, soon (เร็ว ๆ นี้), in two days (อีกสองวัน)",
+            "will + V1 หรือ be going to + V1",
+            "I will meet him next week. ฉันจะเจอเขาสัปดาห์หน้า"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The train _____ ten minutes ago. (left / will leave)\nรถไฟออกไปเมื่อสิบนาทีก่อน",
+          "notes": [
+            "ago แปลว่า ที่แล้ว ก่อนหน้านี้ ten minutes ago คือสิบนาทีก่อน",
+            "ผ่านไปแล้ว ใช้ V2 ของ leave คือ left"
+          ],
+          "answer": "The train left ten minutes ago."
+        },
+        {
+          "show": "The train _____ in ten minutes. (left / will leave)\nอีกสิบนาทีรถไฟจะออก",
+          "notes": [
+            "in ten minutes แปลว่า อีกสิบนาที ยังมาไม่ถึง",
+            "เปลี่ยนจาก ago เป็น in แค่นี้ เวลาก็กลับข้างเลย"
+          ],
+          "answer": "The train will leave in ten minutes. แต่ถ้า in ตามด้วยปีที่ผ่านไปแล้ว เช่น in 2015 จะเป็นอดีต"
+        },
+        {
+          "show": "Look at those clouds. It _____. (is going to rain / rained)\nดูเมฆพวกนั้นสิ ฝนจะตกแล้ว",
+          "notes": [
+            "เห็นเมฆ แต่ฝนยังไม่ตก เป็นเรื่องที่กำลังจะเกิด",
+            "going to + rain แปลว่า ฝนจะตก"
+          ],
+          "answer": "It is going to rain."
+        },
+        {
+          "show": "A: We are going to the market now.\nB: We are going to buy some fish.\ngoing to สองประโยคนี้เหมือนกันไหม",
+          "notes": [
+            "A หลัง going to คือ the market (ตลาด) เป็นสถานที่ แปลว่ากำลังไปตลาด",
+            "B หลัง going to คือ buy (ซื้อ) เป็นกริยา แปลว่าจะซื้อ"
+          ],
+          "answer": "ไม่เหมือน ถ้าหลัง going to เป็นสถานที่ แปลว่ากำลังไป ถ้าเป็นกริยา แปลว่าจะ"
+        }
+      ],
+      "list": [
+        "เรื่องที่นัดหรือวางแผนไว้แล้ว ใช้ is, am, are + V-ing ก็ได้ เช่น We are leaving tomorrow. (พรุ่งนี้เราจะออกเดินทาง)",
+        "ตารางเวลาที่กำหนดไว้แล้ว ใช้ V1 ก็ได้ เช่น The bus leaves at six tomorrow. (พรุ่งนี้รถเมล์ออกหกโมง) บทนี้ไม่ให้เลือกระหว่างสองแบบนี้กับ will"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "แต่ละคำบอกเวลาพูดถึงเรื่องแบบไหน",
+        "groups": [
+          "ทำประจำ ใช้ V1",
+          "กำลังเกิดตอนนี้ ใช้ is, am, are + V-ing",
+          "จบไปแล้ว ใช้ V2",
+          "ยังไม่เกิด ใช้ will + V1"
+        ],
+        "items": [
+          {
+            "text": "three years ago",
+            "group": 2,
+            "why": "ago แปลว่า ที่แล้ว สามปีที่แล้วผ่านไปแล้ว"
+          },
+          {
+            "text": "three days from now",
+            "group": 3,
+            "why": "แปลว่า อีกสามวันนับจากนี้ ยังมาไม่ถึง"
+          },
+          {
+            "text": "at the moment",
+            "group": 1,
+            "why": "แปลว่า ตอนนี้ พูดถึงสิ่งที่กำลังเกิดอยู่"
+          },
+          {
+            "text": "on Sundays",
+            "group": 0,
+            "why": "Sundays มี s แปลว่า ทุกวันอาทิตย์ เป็นเรื่องประจำ"
+          },
+          {
+            "text": "last Sunday",
+            "group": 2,
+            "why": "last แปลว่า ที่แล้ว วันอาทิตย์ที่แล้วจบไปแล้ว"
+          },
+          {
+            "text": "next Sunday",
+            "group": 3,
+            "why": "next แปลว่า หน้า วันอาทิตย์หน้ายังมาไม่ถึง"
+          },
+          {
+            "text": "usually",
+            "group": 0,
+            "why": "แปลว่า ปกติ ใช้กับเรื่องที่ทำประจำ"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "กำลังทำอยู่ แล้วมีอีกเรื่องแทรกเข้ามา",
+      "paragraphs": [
+        "I was cooking when the phone rang. แปลว่า ฉันกำลังทำอาหารอยู่ตอนที่โทรศัพท์ดัง มีสองเหตุการณ์ ทำอาหารเริ่มก่อนและกินเวลานาน ส่วนโทรศัพท์ดังแทรกเข้ามาแป๊บเดียว",
+        "เรื่องที่กำลังทำอยู่ใช้ was หรือ were + V-ing เรื่องที่แทรกเข้ามาใช้ V2",
+        "ถ้าเห็น when (ตอนที่) ตามด้วย V2 ให้ถามว่า ตอนนั้นอีกเรื่องกำลังเกิดอยู่แล้วหรือยัง"
+      ],
+      "table": {
+        "head": [
+          "เรื่อง",
+          "ใช้",
+          "ในประโยค I was cooking when the phone rang."
+        ],
+        "rows": [
+          [
+            "เริ่มก่อน กินเวลานาน",
+            "was, were + V-ing",
+            "was cooking กำลังทำอาหาร"
+          ],
+          [
+            "แทรกเข้ามา แป๊บเดียว",
+            "V2",
+            "rang ดังขึ้น"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "I _____ home when it began to rain. (am walking / was walking)\nฉันกำลังเดินกลับบ้านตอนที่ฝนเริ่มตก",
+          "notes": [
+            "began เป็น V2 ของ begin (เริ่ม) ทั้งเรื่องจึงเป็นอดีต",
+            "การเดินเริ่มก่อน แล้วฝนตกแทรกเข้ามา ใช้ was + V-ing"
+          ],
+          "answer": "I was walking home when it began to rain."
+        },
+        {
+          "show": "While we were waiting for the bus, we _____ an old friend. (met / meet)\nระหว่างที่เรารอรถเมล์ เราเจอเพื่อนเก่า",
+          "notes": [
+            "While แปลว่า ระหว่างที่ ใช้นำหน้าเรื่องที่กินเวลานาน",
+            "เจอเพื่อนเป็นเรื่องที่แทรกเข้ามา ใช้ V2 ของ meet คือ met"
+          ],
+          "answer": "we met an old friend"
+        },
+        {
+          "show": "When the bell rang, we _____ the classroom. (left / are leaving)\nพอระฆังดัง เราก็ออกจากห้องเรียน",
+          "notes": [
+            "rang เป็น V2 ของ ring (ดัง)",
+            "คราวนี้ไม่ได้ออกอยู่ก่อน แต่ออกหลังจากระฆังดัง เป็นสองเรื่องต่อกัน"
+          ],
+          "answer": "When the bell rang, we left the classroom. เรื่องที่เกิดต่อกันใช้ V2 ทั้งคู่"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "หลัง when, before, until พูดถึงอนาคต แต่ห้ามใส่ will",
+      "paragraphs": [
+        "I will call you when I get home. แปลว่า ฉันจะโทรหาคุณตอนที่ฉันถึงบ้าน ยังไม่ถึงบ้าน แต่หลัง when ใช้ get ไม่ใช่ will get",
+        "ประโยคแบบนี้มีสองครึ่ง ครึ่งหลักใส่ will ได้ ส่วนครึ่งที่ขึ้นต้นด้วย when, before, after, until, as soon as ใช้ V1",
+        "คนไทยพลาดบ่อย เพราะทั้งสองครึ่งเป็นเรื่องที่ยังไม่เกิด จึงใส่ will ทั้งคู่"
+      ],
+      "table": {
+        "head": [
+          "คำเชื่อม",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "when",
+            "ตอนที่ เมื่อ",
+            "I will tell him when he comes. ฉันจะบอกเขาตอนที่เขามา"
+          ],
+          [
+            "before / after",
+            "ก่อนที่ / หลังจากที่",
+            "Wash your hands before you eat. ล้างมือก่อนกิน"
+          ],
+          [
+            "until",
+            "จนกว่า",
+            "Stay here until I come back. อยู่ตรงนี้จนกว่าฉันจะกลับมา"
+          ],
+          [
+            "as soon as",
+            "ทันทีที่",
+            "We will start as soon as she is ready. เราจะเริ่มทันทีที่เธอพร้อม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "We will wait until the rain _____. (stops / will stop)\nเราจะรอจนกว่าฝนจะหยุด",
+          "notes": [
+            "ไทยมีคำว่าจะ แต่หลัง until ไม่ใส่ will",
+            "the rain เป็นสิ่งเดียว V1 จึงมี s"
+          ],
+          "answer": "We will wait until the rain stops."
+        },
+        {
+          "show": "Please call me as soon as you _____ the letter. (get / will get)\nได้จดหมายแล้วโทรหาฉันทันทีนะ",
+          "notes": [
+            "as soon as แปลว่า ทันทีที่",
+            "ครึ่งหลังยังไม่เกิด แต่ใช้ V1"
+          ],
+          "answer": "Please call me as soon as you get the letter."
+        },
+        {
+          "show": "She called me when she _____ home. (gets / got)\nเธอโทรหาฉันตอนที่ถึงบ้าน",
+          "notes": [
+            "มี when เหมือนกัน แต่ดูอีกครึ่ง called เป็น V2 เรื่องนี้จึงจบไปแล้ว",
+            "หลัง when ก็ต้องเป็นอดีตตาม ใช้ got"
+          ],
+          "answer": "She called me when she got home. V1 หลัง when ใช้กับอนาคตหรือเรื่องประจำ ไม่ใช้กับเรื่องที่จบไปแล้ว"
+        },
+        {
+          "show": "When _____ you come back tomorrow? (did / will)\nพรุ่งนี้คุณจะกลับมาเมื่อไร",
+          "notes": [
+            "when ตัวนี้เป็นคำถาม แปลว่าเมื่อไร ไม่ได้แปลว่าตอนที่",
+            "ถามเรื่องพรุ่งนี้ จึงใช้ will ได้ตามปกติ"
+          ],
+          "answer": "When will you come back tomorrow? ห้ามใส่ will เฉพาะ when ที่แปลว่าตอนที่"
+        }
+      ],
+      "list": [
+        "หลังคำเชื่อมพวกนี้บางทีจะเห็น have + V3 เช่น after you have eaten (หลังจากที่คุณกินแล้ว) บทหน้าจะสอน บทนี้ใช้ V1 อย่างเดียว"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ไม่มีคำบอกเวลา ให้ดูกริยาอีกตัวในประโยค",
+      "paragraphs": [
+        "He opened the door and went in. (เขาเปิดประตูแล้วเข้าไป) ไม่มีคำอย่าง yesterday เลย แต่ opened เป็น V2 จึงรู้ว่าเป็นเรื่องที่ผ่านไปแล้ว",
+        "ให้วงกริยาที่โจทย์ให้มา ถามว่าเป็นรูปไหน แล้วเลือกกริยาในช่องว่างให้เป็นเวลาเดียวกัน ถ้าไม่มีคำไหนบอกว่าเวลาเปลี่ยน"
+      ],
+      "examples": [
+        {
+          "show": "She was very tired, so she _____ to bed early. (goes / went)\nเธอเหนื่อยมาก จึงเข้านอนเร็ว",
+          "notes": [
+            "กริยาที่ให้มาคือ was เป็นอดีต",
+            "so (จึง) บอกว่าเรื่องต่อเนื่องกัน ใช้ V2 ของ go คือ went"
+          ],
+          "answer": "She was very tired, so she went to bed early."
+        },
+        {
+          "show": "He sits by the window and _____ the birds every afternoon. (watches / watched)\nเขานั่งริมหน้าต่างดูนกทุกบ่าย",
+          "notes": [
+            "กริยาที่ให้มาคือ sits เป็น V1 และมี every afternoon",
+            "กริยาสองข้างของ and ใช้แบบเดียวกัน"
+          ],
+          "answer": "He sits by the window and watches the birds every afternoon."
+        },
+        {
+          "show": "He was a soldier, but now he _____ a small shop. (has / had)\nเขาเคยเป็นทหาร แต่ตอนนี้เขามีร้านเล็ก ๆ",
+          "notes": [
+            "was เป็นอดีต แต่ครึ่งหลังมี now (ตอนนี้) บอกว่าเวลาเปลี่ยนแล้ว",
+            "ช่องว่างอยู่ครึ่งเดียวกับ now จึงใช้เวลาตอนนี้"
+          ],
+          "answer": "He was a soldier, but now he has a small shop. คำบอกเวลาในครึ่งของช่องว่างสำคัญกว่ากริยาอีกครึ่ง"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำข้อที่มีสองช่องว่าง",
+      "question": "The children _____ in the garden when the dog _____ over the wall.\n(1) play / jumped\n(2) were playing / jumped\n(3) are playing / jumped\n(4) were playing / jumps",
+      "steps": [
+        "ไม่มีคำบอกเวลา มีแต่ when แปลว่า ตอนที่ จึงต้องดูว่าคู่ไหนเป็นเวลาเดียวกัน",
+        "ข้อ 3 are playing เป็นตอนนี้ แต่ jumped เป็นอดีต เวลาขัดกัน ตัดทิ้ง",
+        "ข้อ 4 were playing เป็นอดีต แต่ jumps เป็น V1 ขัดกันเหมือนกัน ตัดทิ้ง",
+        "ข้อ 1 play เป็น V1 ใช้กับเรื่องประจำ แต่ jumped เป็นอดีต เวลาขัดกันอีก ตัดทิ้ง",
+        "ข้อ 2 เด็ก ๆ กำลังเล่นอยู่ก่อน แล้วหมากระโดดแทรกเข้ามา ใช้ were playing กับ jumped ตรงพอดี"
+      ],
+      "answer": "ข้อ 2 were playing / jumped แปลว่า เด็ก ๆ กำลังเล่นอยู่ในสวน ตอนที่หมากระโดดข้ามกำแพงมา"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "I usually _____ lunch at home, but today I am eating at the office.\n(have / am having / had / will have)",
+      "given": [
+        "ประโยคมีสองครึ่ง ช่องว่างอยู่ครึ่งแรก คำบอกเวลาที่อยู่ด้วยคือ usually (ปกติ) ส่วน today (วันนี้) เป็นของครึ่งหลัง",
+        "usually พูดถึงเรื่องประจำในตอนนี้ ไม่ใช่อดีตหรืออนาคต ตัด had กับ will have ทิ้ง"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "have",
+            "why": "เรื่องที่ทำเป็นปกติใช้ V1 แปลว่า ปกติฉันกินข้าวเที่ยงที่บ้าน"
+          },
+          {
+            "text": "am having",
+            "why": "am having แปลว่ากำลังกิน ใช้กับตอนนี้ แต่ตอนนี้เขากินอยู่ที่สำนักงาน ไม่ใช่ที่บ้าน"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "Please turn off the fan before you _____ the room tonight.",
+      "given": [
+        "ดูคำเชื่อม เจอ before (ก่อนที่) และ tonight (คืนนี้) ยังมาไม่ถึง"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "will leave",
+            "why": "คืนนี้ยังไม่ถึงก็จริง แต่หลัง before ไม่ใส่ will"
+          },
+          {
+            "text": "left",
+            "why": "left เป็นอดีต แต่คืนนี้ยังมาไม่ถึง"
+          },
+          {
+            "text": "leave",
+            "why": "หลัง before ที่พูดถึงอนาคต ใช้ V1 แปลว่า คืนนี้ช่วยปิดพัดลมก่อนออกจากห้องด้วย"
+          },
+          {
+            "text": "were leaving",
+            "why": "were leaving แปลว่ากำลังออกในอดีต ไม่เข้ากับ tonight"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Please call again later. Ms. Orawan _____ to a customer at the moment.",
+        "options": [
+          {
+            "text": "talks",
+            "why": "talks ใช้กับเรื่องที่ทำประจำ แต่ at the moment แปลว่าตอนนี้"
+          },
+          {
+            "text": "is talking",
+            "why": "at the moment พูดถึงสิ่งที่กำลังเกิด แปลว่า ตอนนี้คุณอรวรรณกำลังคุยกับลูกค้า"
+          },
+          {
+            "text": "talked",
+            "why": "talked เป็นอดีต ถ้าคุยจบไปแล้วก็ไม่ต้องให้โทรมาใหม่"
+          },
+          {
+            "text": "was talking",
+            "why": "มี V-ing ถูกแล้ว แต่ was เป็นอดีต ตอนนี้ต้องใช้ is"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "While I _____ the dishes, the glass _____.",
+        "options": [
+          {
+            "text": "am washing / broke",
+            "why": "broke เป็นอดีตแล้ว แต่ am washing เป็นตอนนี้ เวลาขัดกัน"
+          },
+          {
+            "text": "was washing / breaks",
+            "why": "was washing เป็นอดีต แต่ breaks เป็น V1 เวลาขัดกัน"
+          },
+          {
+            "text": "wash / broke",
+            "why": "wash ใช้กับเรื่องประจำ แต่แก้วแตกไปแล้วครั้งเดียว"
+          },
+          {
+            "text": "was washing / broke",
+            "why": "ล้างจานอยู่ก่อน แล้วแก้วแตกแทรกเข้ามา แปลว่า ระหว่างที่ฉันล้างจาน แก้วก็แตก"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Ploy could not find her key, so she _____ on the stairs and waited for her husband.",
+        "options": [
+          {
+            "text": "sat",
+            "why": "กริยาที่ให้มาคือ waited (รอ) เป็น V2 เรื่องต่อกันใช้ V2 เหมือนกัน sat คือ V2 ของ sit (นั่ง)"
+          },
+          {
+            "text": "sits",
+            "why": "sits เป็น V1 แต่ waited หลัง and เป็น V2 กริยาสองข้างของ and ต้องเป็นเวลาเดียวกัน"
+          },
+          {
+            "text": "is sitting",
+            "why": "is sitting เป็นตอนนี้ แต่ waited บอกว่าเรื่องจบไปแล้ว"
+          },
+          {
+            "text": "will sit",
+            "why": "will sit ยังไม่เกิด แต่เธอรอสามีไปแล้ว"
+          }
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี ขีดเส้นเวลา",
+    "question": "When I opened the door, the cat _____ on my bed.\n(1) is sleeping\n(2) was sleeping\n(3) sleeps\n(4) will sleep",
+    "steps": [
+      "ขีดเส้นยาวหนึ่งเส้น ด้านซ้ายคืออดีต ตรงกลางคือตอนนี้ ด้านขวาคืออนาคต",
+      "จุดที่ฉันเปิดประตู opened เป็น V2 จึงอยู่ด้านซ้าย",
+      "แมวหลับตอนไหน ก็ตอนที่ประตูเปิด ต้องอยู่ด้านซ้ายด้วย ตัด is sleeping กับ sleeps ที่อยู่ตรงกลาง และ will sleep ที่อยู่ด้านขวา",
+      "แมวหลับมาก่อนแล้ว จึงเป็นเส้นยาวคร่อมจุดที่เปิดประตู เส้นยาวในอดีตใช้ was + V-ing"
+    ],
+    "answer": "ข้อ 2 was sleeping แปลว่า ตอนที่ฉันเปิดประตู แมวกำลังนอนอยู่บนเตียงฉัน"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gtn-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.tense",
+        "stem": "The shop near my house always _____ at nine and closes at six.",
+        "choices": [
+          "opened",
+          "will open",
+          "opening",
+          "opens"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำบอกเวลาคือ always (เสมอ) และกริยาอีกตัวคือ closes (ปิด) เป็น V1",
+          "เรื่องประจำใช้ V1 ร้านเดียวมี s เป็น opens",
+          "แปลว่า ร้านใกล้บ้านฉันเปิดเก้าโมงและปิดหกโมงเย็นเสมอ"
+        ],
+        "trap": "ไม่ได้ดู closes ที่อยู่หลัง and",
+        "why": [
+          "opened เป็นอดีต แต่หลัง and คือ closes เป็น V1 กริยาสองข้างของ and ต้องเป็นเวลาเดียวกัน",
+          "will open ยังไม่เกิด แต่ร้านเปิดแบบนี้อยู่แล้วทุกวัน",
+          "opening เป็น V-ing ไม่มี is นำหน้า เป็นกริยาหลักไม่ได้",
+          "always (เสมอ) และ closes ที่เป็น V1 บอกว่าเป็นเรื่องประจำ จึงใช้ opens"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.tense",
+        "stem": "Please speak quietly. The students _____ an exam right now.",
+        "choices": [
+          "are taking",
+          "take",
+          "took",
+          "were taking"
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีดเส้นใต้ right now",
+          "กำลังทำอยู่ตอนนี้ ใช้ is, am, are + V-ing",
+          "แปลว่า ช่วยพูดเบา ๆ ตอนนี้นักเรียนกำลังสอบอยู่"
+        ],
+        "trap": "แปลว่า นักเรียนสอบ แล้วเลือก take โดยไม่ดู right now",
+        "why": [
+          "right now (ตอนนี้) พูดถึงสิ่งที่กำลังเกิด ใช้ are + V-ing",
+          "take เป็น V1 ใช้กับเรื่องประจำ ไม่ใช่สิ่งที่กำลังทำอยู่ตอนนี้",
+          "took เป็น V2 ของ take ถ้าสอบจบไปแล้วก็ไม่ต้องพูดเบา ๆ",
+          "มี V-ing ถูกแล้ว แต่ were เป็นอดีต"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.tense",
+        "stem": "We _____ a new fridge two weeks ago.",
+        "choices": [
+          "buy",
+          "bought",
+          "are buying",
+          "will buy"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำบอกเวลาคือ two weeks ago",
+          "ago แปลว่า ที่แล้ว ใช้ V2",
+          "แปลว่า เราซื้อตู้เย็นใหม่เมื่อสองสัปดาห์ก่อน"
+        ],
+        "trap": "เห็น two weeks แล้วคิดว่าเป็นอนาคต ไม่ได้ดู ago",
+        "why": [
+          "buy เป็น V1 ใช้กับเรื่องประจำ แต่ ago บอกว่าผ่านไปแล้ว",
+          "two weeks ago (สองสัปดาห์ก่อน) ผ่านไปแล้ว ใช้ V2 ของ buy คือ bought",
+          "are buying แปลว่ากำลังซื้อ ขัดกับ ago",
+          "will buy ยังไม่เกิด ถ้าเป็น in two weeks (อีกสองสัปดาห์) จึงจะใช้ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.tense",
+        "stem": "My cousin _____ to Canada next month.",
+        "choices": [
+          "moved",
+          "was moving",
+          "will move",
+          "will moving"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำบอกเวลาคือ next month",
+          "ยังไม่เกิด ใช้ will แล้วตามด้วย V1",
+          "แปลว่า เดือนหน้าลูกพี่ลูกน้องฉันจะย้ายไปแคนาดา"
+        ],
+        "trap": "เลือก will แล้วเติม ing ต่อ",
+        "why": [
+          "moved เป็นอดีต แต่เดือนหน้ายังมาไม่ถึง",
+          "was moving แปลว่ากำลังย้ายในอดีต ขัดกับ next month",
+          "next month (เดือนหน้า) ยังมาไม่ถึง ใช้ will + V1",
+          "will ถูกแล้ว แต่หลัง will ต้องเป็น V1 คือ move"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.tense",
+        "stem": "She _____ her purse on the train last night.",
+        "choices": [
+          "losed",
+          "loses",
+          "will lose",
+          "lost"
+        ],
+        "answer": 3,
+        "steps": [
+          "last night เป็นอดีต เหลือ lost กับ losed",
+          "lose เปลี่ยนเป็น lost ไม่เติม ed",
+          "แปลว่า เมื่อคืนเธอทำกระเป๋าสตางค์หายบนรถไฟ"
+        ],
+        "trap": "เติม ed กับกริยาทุกตัว",
+        "why": [
+          "เวลาถูกแล้ว แต่ lose ไม่เติม ed รูปอดีตคือ lost",
+          "loses เป็น V1 ใช้กับเรื่องที่เกิดเป็นประจำ ไม่ใช่เมื่อคืน",
+          "will lose ยังไม่เกิด แต่เมื่อคืนผ่านไปแล้ว",
+          "last night (เมื่อคืน) เป็นอดีต V2 ของ lose (ทำหาย) คือ lost"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.tense",
+        "stem": "Mr. Arun _____ in Nan in 2015, but now he lives in Bangkok.",
+        "choices": [
+          "worked",
+          "works",
+          "is working",
+          "will work"
+        ],
+        "answer": 0,
+        "steps": [
+          "ช่องว่างอยู่ครึ่งแรก คำบอกเวลาที่อยู่ด้วยคือ in 2015",
+          "now เป็นของครึ่งหลัง ไม่เกี่ยวกับช่องว่าง",
+          "แปลว่า ปี 2015 คุณอรุณทำงานที่น่าน แต่ตอนนี้เขาอยู่กรุงเทพฯ"
+        ],
+        "trap": "เอา now กับ lives ของอีกครึ่งมาใช้เลือกช่องว่าง",
+        "why": [
+          "in 2015 (ปี 2015) ผ่านไปแล้ว ใช้ V2",
+          "ครึ่งหลังมี lives เป็น V1 ชวนให้เลือกตาม แต่ครึ่งนี้มี in 2015",
+          "is working เป็นตอนนี้ แต่ตอนนี้เขาอยู่กรุงเทพฯ แล้ว",
+          "in ใช้กับอนาคตได้ เช่น in two days แต่ปี 2015 ผ่านไปแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.tense",
+        "stem": "The teacher _____ angry when she saw the broken window.",
+        "choices": [
+          "is",
+          "will be",
+          "was",
+          "were"
+        ],
+        "answer": 2,
+        "steps": [
+          "ไม่มีคำบอกเวลา ให้ดูกริยาอีกตัว เจอ saw",
+          "saw เป็น V2 ช่องว่างจึงเป็นอดีตด้วย ครูคนเดียวใช้ was",
+          "แปลว่า ครูโกรธตอนที่เห็นหน้าต่างแตก"
+        ],
+        "trap": "ไม่รู้ว่า saw เป็นรูปอดีตของ see",
+        "why": [
+          "saw หลัง when เป็นอดีต แต่ is เป็นตอนนี้ เวลาขัดกัน",
+          "saw บอกว่าเห็นไปแล้ว ความโกรธก็เกิดไปแล้ว ไม่ใช่จะโกรธ",
+          "saw เป็น V2 ของ see (เห็น) เรื่องจึงเป็นอดีต ใช้ was",
+          "เป็นอดีตถูกแล้ว แต่ The teacher มีคนเดียว ต้องใช้ was"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.tense",
+        "stem": "At the moment, the engineers _____ the bridge, so all cars must go another way.",
+        "choices": [
+          "check",
+          "are checking",
+          "checked",
+          "were checking"
+        ],
+        "answer": 1,
+        "steps": [
+          "At the moment แปลว่า ตอนนี้",
+          "วิศวกรหลายคนใช้ are + V-ing",
+          "แปลว่า ตอนนี้วิศวกรกำลังตรวจสะพานอยู่ รถทุกคันต้องไปทางอื่น"
+        ],
+        "trap": "ไม่รู้ว่า at the moment แปลว่าตอนนี้",
+        "why": [
+          "check ใช้กับเรื่องประจำ เช่น ตรวจทุกปี แต่ตรงนี้กำลังตรวจอยู่",
+          "At the moment (ตอนนี้) พูดถึงสิ่งที่กำลังเกิด ใช้ are + V-ing",
+          "ถ้าตรวจเสร็จไปแล้ว รถก็ไม่ต้องไปทางอื่น และ At the moment ไม่ใช่อดีต",
+          "were เป็นอดีต ขัดกับ At the moment"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "The boys _____ football when it started to rain.",
+        "choices": [
+          "are playing",
+          "will play",
+          "play",
+          "were playing"
+        ],
+        "answer": 3,
+        "steps": [
+          "started (เริ่ม) เป็น V2 เรื่องจึงเป็นอดีต",
+          "การเล่นเริ่มก่อนและกินเวลานาน ใช้ were + V-ing",
+          "แปลว่า เด็กผู้ชายกำลังเล่นฟุตบอลอยู่ตอนที่ฝนเริ่มตก"
+        ],
+        "trap": "แปลว่า กำลังเล่น แล้วเลือก are playing โดยไม่ดู started",
+        "why": [
+          "started เป็นอดีต แต่ are playing เป็นตอนนี้ เวลาขัดกัน",
+          "will play ยังไม่เกิด แต่ฝนเริ่มตกไปแล้ว",
+          "play เป็น V1 ใช้กับเรื่องประจำ ไม่เข้ากับ started",
+          "เล่นอยู่ก่อนแล้ว ฝนแทรกเข้ามา ใช้ were + V-ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "I will show you the photos when you _____ to my house.",
+        "choices": [
+          "come",
+          "will come",
+          "came",
+          "coming"
+        ],
+        "answer": 0,
+        "steps": [
+          "ครึ่งแรกมี will show (จะให้ดู) เรื่องนี้เป็นอนาคต",
+          "when แปลว่า ตอนที่ หลังจากนั้นใช้ V1 ไม่ใส่ will",
+          "แปลว่า ฉันจะให้คุณดูรูปตอนที่คุณมาบ้านฉัน"
+        ],
+        "trap": "ใส่ will ทั้งสองครึ่ง เพราะเป็นเรื่องที่ยังไม่เกิดทั้งคู่",
+        "why": [
+          "หลัง when ที่พูดถึงอนาคต ใช้ V1 คือ come (มา)",
+          "ครึ่งแรกมี will แล้ว ครึ่งที่ขึ้นต้นด้วย when ไม่ใส่ will อีก",
+          "came เป็นอดีต แต่ will show บอกว่ายังไม่เกิด",
+          "coming วางเดี่ยว ๆ หลังประธาน you ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "Somchai opened the letter, read it and _____ it to his wife.",
+        "choices": [
+          "gives",
+          "will give",
+          "gave",
+          "is giving"
+        ],
+        "answer": 2,
+        "steps": [
+          "ไม่มีคำบอกเวลา ให้ดูกริยาตัวแรก opened (เปิด) เป็น V2",
+          "read V1 กับ V2 เขียนเหมือนกัน จึงใช้บอกเวลาไม่ได้ ให้ยึด opened",
+          "สามเรื่องต่อกัน ใช้ V2 ทั้งหมด แปลว่า สมชายเปิดจดหมาย อ่าน แล้วส่งให้ภรรยา"
+        ],
+        "trap": "ดู read แล้วคิดว่าเป็น V1",
+        "why": [
+          "gives เป็น V1 ไม่เข้ากับ opened ที่เป็นอดีต",
+          "will give ยังไม่เกิด แต่เป็นเรื่องที่ทำต่อกันจบไปแล้ว",
+          "opened เป็น V2 เรื่องเกิดต่อกัน ใช้ V2 ของ give (ให้) คือ gave",
+          "is giving เป็นตอนนี้ ส่วน opened เป็นอดีต"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "While my mother _____ in the garden, she _____ a gold ring.",
+        "choices": [
+          "is working / found",
+          "was working / found",
+          "was working / finds",
+          "works / found"
+        ],
+        "answer": 1,
+        "steps": [
+          "While แปลว่า ระหว่างที่ นำหน้าเรื่องที่กินเวลานาน",
+          "สองช่องต้องเป็นเวลาเดียวกัน คู่ที่เป็นอดีตทั้งคู่คือ was working กับ found",
+          "แปลว่า ระหว่างที่แม่ฉันทำสวน แม่เจอแหวนทองวงหนึ่ง"
+        ],
+        "trap": "ตรวจแค่ช่องเดียวแล้วเลือกเลย",
+        "why": [
+          "found เป็นอดีต แต่ is working เป็นตอนนี้ เวลาขัดกัน",
+          "ทำสวนอยู่นาน ใช้ was + V-ing ส่วนเจอแหวนแทรกเข้ามา ใช้ V2 found",
+          "was working เป็นอดีต แต่ finds เป็น V1 เวลาขัดกัน",
+          "works ใช้กับเรื่องประจำ ไม่เข้ากับ found ที่เกิดครั้งเดียวในอดีต"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "The guests _____ at the hotel at about ten o'clock tomorrow morning.",
+        "choices": [
+          "arrived",
+          "were arriving",
+          "will arrived",
+          "will arrive"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำบอกเวลาอยู่ท้ายประโยค คือ tomorrow morning",
+          "อนาคตใช้ will แล้วตามด้วย V1",
+          "แปลว่า แขกจะมาถึงโรงแรมพรุ่งนี้เช้าประมาณสิบโมง"
+        ],
+        "trap": "อ่านไม่ถึงคำว่า tomorrow ที่ท้ายประโยค",
+        "why": [
+          "มีเวลาบอกชัดว่า ten o'clock ชวนให้คิดว่าเกิดแล้ว แต่ tomorrow ยังมาไม่ถึง",
+          "were เป็นอดีต ขัดกับ tomorrow",
+          "will ถูกแล้ว แต่หลัง will ต้องเป็น V1 คือ arrive",
+          "tomorrow morning (พรุ่งนี้เช้า) ยังมาไม่ถึง ใช้ will + V1"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "Nid usually wears glasses, but she _____ them at the moment.",
+        "choices": [
+          "doesn't wear",
+          "didn't wear",
+          "isn't wearing",
+          "wasn't wearing"
+        ],
+        "answer": 2,
+        "steps": [
+          "usually (ปกติ) เป็นของครึ่งแรก at the moment เป็นของครึ่งหลัง",
+          "ช่องว่างอยู่ครึ่งหลัง จึงใช้ is + not + V-ing",
+          "แปลว่า ปกตินิดใส่แว่น แต่ตอนนี้ไม่ได้ใส่"
+        ],
+        "trap": "เห็น usually แล้วเลือกแบบเรื่องประจำให้ทั้งประโยค",
+        "why": [
+          "doesn't wear แปลว่าปกติไม่ใส่ ขัดกับครึ่งแรกที่บอกว่าปกติใส่",
+          "didn't เป็นอดีต แต่ at the moment คือตอนนี้",
+          "at the moment (ตอนนี้) ใช้ is + not + V-ing แปลว่า ตอนนี้ไม่ได้ใส่อยู่",
+          "wasn't เป็นอดีต แต่ at the moment คือตอนนี้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "Don't open the oven until the bell _____.",
+        "choices": [
+          "rings",
+          "will ring",
+          "rang",
+          "was ringing"
+        ],
+        "answer": 0,
+        "steps": [
+          "Don't open (อย่าเปิด) เป็นคำเตือน กระดิ่งจึงยังไม่ดัง",
+          "หลัง until ใช้ V1 ไม่ใส่ will",
+          "แปลว่า อย่าเปิดเตาอบจนกว่ากระดิ่งจะดัง"
+        ],
+        "trap": "แปลคำว่า จะดัง เป็น will ring",
+        "why": [
+          "until (จนกว่า) พูดถึงอนาคต ใช้ V1 และ the bell อันเดียว มี s",
+          "ไทยแปลว่า จนกว่ากระดิ่งจะดัง แต่หลัง until ไม่ใส่ will",
+          "rang เป็นอดีต แต่กระดิ่งยังไม่ดัง เพราะเตือนว่าอย่าเพิ่งเปิด",
+          "was ringing เป็นอดีต ไม่เข้ากับคำเตือนเรื่องที่ยังไม่ถึง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "When the teacher came in, the students _____ talking and sat down.",
+        "choices": [
+          "stop",
+          "stopped",
+          "are stopping",
+          "will stop"
+        ],
+        "answer": 1,
+        "steps": [
+          "วงกริยาที่โจทย์ให้มา came (มา) และ sat (นั่ง) เป็น V2 ทั้งคู่",
+          "นักเรียนหยุดคุยหลังจากครูเข้ามา เป็นเรื่องต่อกัน ใช้ V2",
+          "แปลว่า พอครูเข้ามา นักเรียนก็หยุดคุยแล้วนั่งลง"
+        ],
+        "trap": "เห็น students หลายคนแล้วเลือก stop โดยไม่ดูเวลา",
+        "why": [
+          "stop เป็น V1 แต่กริยาอีกสองตัว came กับ sat เป็นอดีต",
+          "came กับ sat เป็น V2 เรื่องเกิดต่อกัน จึงใช้ stopped (หยุด)",
+          "are stopping เป็นตอนนี้ ไม่เข้ากับ came",
+          "will stop ยังไม่เกิด แต่นักเรียนนั่งลงไปแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.tense",
+        "stem": "Every Friday he _____ fish for dinner, but last Friday he _____ chicken.",
+        "choices": [
+          "cooked / cooks",
+          "cooks / cooks",
+          "is cooking / cooked",
+          "cooks / cooked"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประโยคมีสองครึ่ง คำบอกเวลาคนละตัว",
+          "Every Friday คู่กับ cooks และ last Friday คู่กับ cooked",
+          "แปลว่า ทุกวันศุกร์เขาทำปลาเป็นอาหารเย็น แต่ศุกร์ที่แล้วเขาทำไก่"
+        ],
+        "trap": "เห็นคำว่า Friday เหมือนกัน แล้วใช้เวลาเดียวกันทั้งสองช่อง",
+        "why": [
+          "สลับกัน last Friday ผ่านไปแล้ว ใช้ cooks ไม่ได้",
+          "ช่องแรกถูก แต่ last Friday ต้องใช้ V2",
+          "ช่องหลังถูก แต่ทุกวันศุกร์เป็นเรื่องประจำ ไม่ใช่กำลังทำอยู่",
+          "Every Friday (ทุกวันศุกร์) ใช้ V1 ส่วน last Friday (วันศุกร์ที่แล้ว) ใช้ V2"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.tense",
+        "stem": "I _____ you as soon as the doctor _____ me the result.",
+        "choices": [
+          "will call / will tell",
+          "will call / tells",
+          "called / tells",
+          "will call / told"
+        ],
+        "answer": 1,
+        "steps": [
+          "as soon as แปลว่า ทันทีที่ นำหน้าครึ่งที่สอง",
+          "เรื่องยังไม่เกิด ครึ่งหลักใช้ will ครึ่งหลัง as soon as ใช้ V1",
+          "แปลว่า ฉันจะโทรหาคุณทันทีที่หมอบอกผลฉัน"
+        ],
+        "trap": "ใส่ will ทั้งสองช่องให้เหมือนกัน",
+        "why": [
+          "ช่องแรกถูก แต่หลัง as soon as ไม่ใส่ will",
+          "ครึ่งหลักใช้ will call ส่วนหลัง as soon as ใช้ V1 tells",
+          "called เป็นอดีต แต่ tells เป็น V1 เวลาขัดกัน",
+          "told เป็นอดีต แต่ will call ยังไม่เกิด ผลยังไม่ออก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.tense",
+        "stem": "He _____ down the stairs when he _____ his leg.",
+        "choices": [
+          "was running / broke",
+          "is running / broke",
+          "was running / breaks",
+          "runs / broke"
+        ],
+        "answer": 0,
+        "steps": [
+          "ไม่มีคำบอกเวลา จึงหาคู่ที่เวลาตรงกัน",
+          "วิ่งเริ่มก่อน ขาหักแทรกเข้ามา ใช้ was running กับ broke",
+          "แปลว่า เขากำลังวิ่งลงบันไดตอนที่ขาหัก"
+        ],
+        "trap": "เลือกจากช่องเดียว แล้วไม่ได้ตรวจว่าอีกช่องเป็นเวลาเดียวกันไหม",
+        "why": [
+          "วิ่งอยู่ก่อน ใช้ was + V-ing แล้วขาหักแทรกเข้ามา ใช้ V2 broke",
+          "broke เป็นอดีต แต่ is running เป็นตอนนี้",
+          "was running เป็นอดีต แต่ breaks เป็น V1 เวลาขัดกัน",
+          "runs ใช้กับเรื่องประจำ ไม่เข้ากับ broke ที่เกิดครั้งเดียว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gtn-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.tense",
+        "stem": "My grandfather grew up in Trat, worked in Rayong for years, and now he _____ here with us.",
+        "choices": [
+          "lived",
+          "was living",
+          "lives",
+          "living"
+        ],
+        "answer": 2,
+        "steps": [
+          "สองเรื่องแรก grew up (เติบโต) และ worked เป็นอดีต",
+          "ครึ่งสุดท้ายมี now บอกว่าเวลาเปลี่ยนเป็นตอนนี้",
+          "แปลว่า ปู่ฉันโตที่ตราด ทำงานที่ระยองหลายปี และตอนนี้อยู่ที่นี่กับเรา"
+        ],
+        "trap": "ทำตามกริยาสองตัวแรกโดยไม่ดูคำว่า now",
+        "why": [
+          "grew up กับ worked เป็นอดีต ชวนให้เลือกตาม แต่ครึ่งนี้มี now",
+          "was เป็นอดีต ขัดกับ now",
+          "now (ตอนนี้) อยู่ครึ่งเดียวกับช่องว่าง ใช้ V1 lives",
+          "living ไม่มี is นำหน้า เป็นกริยาหลักไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-tense-t01",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "Be careful! That ladder is broken, and you _____.",
+        "choices": [
+          "fell",
+          "are going to fall",
+          "were falling",
+          "are going to falling"
+        ],
+        "answer": 1,
+        "steps": [
+          "Be careful! (ระวัง) เป็นคำเตือน เรื่องจึงยังไม่เกิด",
+          "ใช้ are going to + V1",
+          "แปลว่า ระวัง บันไดอันนั้นหัก คุณจะตก"
+        ],
+        "trap": "เห็น going แล้วคิดว่ากริยาที่ตามมาต้องเติม ing",
+        "why": [
+          "fell เป็นอดีตของ fall ถ้าตกไปแล้วก็ไม่ต้องเตือนให้ระวัง",
+          "เตือนเรื่องที่กำลังจะเกิด going to ตามด้วย V1 fall (ตก) แปลว่า จะตก",
+          "were falling เป็นอดีต ขัดกับคำเตือนตอนนี้",
+          "หลัง going to ต้องเป็น V1 คือ fall"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-tense-t02",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.tense",
+        "stem": "\"We goed to the beach last weekend.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Change \"goed\" to \"going.\"",
+          "Change \"goed\" to \"go.\"",
+          "Change \"goed\" to \"went.\"",
+          "Change \"last\" to \"next.\""
+        ],
+        "answer": 2,
+        "steps": [
+          "last weekend เป็นอดีต ต้องใช้ V2",
+          "go ไม่เติม ed รูปอดีตคือ went",
+          "แปลว่า สุดสัปดาห์ที่แล้วเราไปทะเล"
+        ],
+        "trap": "เติม ed กับ go เหมือนกริยาทั่วไป",
+        "why": [
+          "going วางเดี่ยว ๆ ไม่ได้ และไม่ใช่รูปอดีต",
+          "go เป็น V1 ไม่เข้ากับ last weekend",
+          "last weekend (สุดสัปดาห์ที่แล้ว) ใช้ V2 และ V2 ของ go คือ went",
+          "next weekend ต้องใช้ will go และ goed ก็ยังผิดอยู่ดี"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-tense-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "\"When I got home, my son was doing his homework. After that, we ate dinner.\"\n\nWhat happened first, second and third?",
+        "choices": [
+          "The homework began, I got home, we ate.",
+          "I got home, the homework began, we ate.",
+          "I got home, we ate, the homework began.",
+          "The homework began, we ate, I got home."
+        ],
+        "answer": 0,
+        "steps": [
+          "got home (ถึงบ้าน) เป็นเรื่องที่แทรกเข้ามา was doing เป็นเรื่องที่ทำอยู่ก่อน",
+          "After that แปลว่า หลังจากนั้น กินข้าวจึงอยู่ท้ายสุด",
+          "ลำดับคือ ลูกเริ่มทำการบ้าน ฉันถึงบ้าน แล้วเรากินข้าวเย็น"
+        ],
+        "trap": "คิดว่าเรื่องที่พูดก่อนในประโยคเกิดก่อนเสมอ",
+        "why": [
+          "was doing แปลว่าทำอยู่ก่อนแล้วตอนที่ฉันถึงบ้าน แล้วจึงกินข้าว",
+          "ถ้าเริ่มทำหลังฉันถึงบ้าน ต้องเป็น did his homework ไม่ใช่ was doing",
+          "After that (หลังจากนั้น) บอกว่ากินข้าวทีหลังการบ้าน",
+          "we ate มี we แปลว่าฉันอยู่ด้วยแล้ว จึงต้องถึงบ้านก่อนกิน"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-tense-t04",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.tense",
+        "stem": "A: \"When Ann arrived, we ate.\"\nB: \"When Ann arrived, we were eating.\"\n\nWhen did we start to eat?",
+        "choices": [
+          "A: before Ann came; B: after Ann came",
+          "A: after Ann came; B: after Ann came",
+          "A: before Ann came; B: before Ann came",
+          "A: after Ann came; B: before Ann came"
+        ],
+        "answer": 3,
+        "steps": [
+          "A arrived กับ ate เป็น V2 ทั้งคู่ สองเรื่องเกิดต่อกัน",
+          "B were eating เป็นเรื่องยาวที่เริ่มก่อน แล้วแอนมาแทรก",
+          "A คือรอแอนก่อนค่อยกิน B คือแอนมาตอนเรากำลังกินอยู่"
+        ],
+        "trap": "ไทยแปลว่า ตอนแอนมาถึง เรากิน คล้ายกันทั้งสองประโยค",
+        "why": [
+          "สลับกัน were eating คือกำลังกินอยู่ตอนที่แอนมาถึง จึงเริ่มก่อน",
+          "A ถูก แต่ B were eating บอกว่ากินอยู่ก่อนแอนมา",
+          "B ถูก แต่ A ใช้ V2 ทั้งคู่ แปลว่าแอนมาแล้วเราจึงกิน",
+          "ate เป็นเรื่องที่เกิดต่อจากแอนมาถึง ส่วน were eating แปลว่ากินอยู่ก่อนแล้ว"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-tense-t05",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.tense",
+        "stem": "Which time words and verb go together?",
+        "choices": [
+          "two days ago / saw",
+          "right now / saw",
+          "next year / worked",
+          "last night / will go"
+        ],
+        "answer": 0,
+        "steps": [
+          "แปลคำบอกเวลาทีละคู่ แล้วดูว่าเป็นอดีต ตอนนี้ หรืออนาคต",
+          "ดูว่ากริยาเป็นเวลาเดียวกันไหม",
+          "ago เป็นอดีต saw เป็น V2 จึงเข้าคู่กัน"
+        ],
+        "trap": "จำ saw ไม่ได้ว่าเป็นอดีตของ see",
+        "why": [
+          "two days ago (สองวันก่อน) เป็นอดีต คู่กับ V2 saw (เห็น)",
+          "right now (ตอนนี้) คู่กับ is, am, are + V-ing ไม่ใช่ V2",
+          "next year (ปีหน้า) คู่กับ will work ไม่ใช่ worked",
+          "last night (เมื่อคืน) คู่กับ went ไม่ใช่ will go"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-tense-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "(1) She is going to sell her car.\n(2) She is going to the shop right now.\n(3) Are you going to wait for me?\n(4) It is going to rain.\n\nIn how many of these sentences does a verb follow \"going to\"?",
+        "choices": [
+          "One",
+          "Three",
+          "Two",
+          "Four"
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูคำหลัง going to ทีละประโยค",
+          "(1) sell (3) wait (4) rain เป็นกริยา แปลว่า จะขาย จะรอ ฝนจะตก",
+          "(2) the shop เป็นสถานที่ จึงมี 3 ประโยค"
+        ],
+        "trap": "เห็น going to แล้วแปลว่า จะ ทุกครั้ง",
+        "why": [
+          "มีมากกว่านั้น sell (ขาย) wait (รอ) และ rain (ฝนตก) เป็นกริยาทั้งหมด",
+          "(1) sell (3) wait (4) rain เป็นกริยา แปลว่า จะ ส่วน (2) ตามด้วยสถานที่ the shop",
+          "อาจข้าม (4) ไป เพราะ rain เป็นคำนามได้ด้วย แต่ It is going to rain ใช้เป็นกริยา",
+          "(2) หลัง going to คือ the shop (ร้าน) เป็นสถานที่ แปลว่ากำลังไปร้าน"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-tense-t07",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.tense",
+        "stem": "\"I will tell her when she comes.\"\n\nWhy do we say \"comes,\" not \"will come\"?",
+        "choices": [
+          "She comes here every day of the week.",
+          "She came before I said these words.",
+          "Here \"when\" is a question word.",
+          "Here \"when\" means \"at the time that.\""
+        ],
+        "answer": 3,
+        "steps": [
+          "แปลว่า ฉันจะบอกเธอตอนที่เธอมา",
+          "when ที่แปลว่า ตอนที่ นำหน้าครึ่งประโยค ไม่ใส่ will",
+          "ต่างจาก When will she come? (เธอจะมาเมื่อไร) ที่เป็นคำถาม"
+        ],
+        "trap": "คิดว่า comes ต้องแปลว่ามาเป็นประจำ",
+        "why": [
+          "ไม่มีคำบอกว่ามาทุกวัน will tell บอกว่าเธอยังไม่มา",
+          "ถ้ามาแล้วต้องเป็น came แต่ will tell บอกว่ายังไม่เกิด",
+          "ถ้าเป็นคำถามแปลว่าเมื่อไร ใช้ will ได้ เช่น When will she come?",
+          "when ตัวนี้แปลว่า ตอนที่ ไม่ใช่คำถาม หลังจากนั้นใช้ V1 แม้พูดถึงอนาคต"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-tense-t08",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "The missing word is \"found.\"\n\nWhich sentence is it?",
+        "choices": [
+          "He loses his keys every day and _____ them again.",
+          "He did not _____ his keys this morning.",
+          "Last week he _____ a wallet in the street.",
+          "I hope he will _____ a good job soon."
+        ],
+        "answer": 2,
+        "steps": [
+          "found เป็น V2 ของ find (หาเจอ)",
+          "ใช้ได้เมื่อเป็นอดีต และไม่ได้อยู่หลัง did หรือ will",
+          "แปลว่า สัปดาห์ที่แล้วเขาเจอกระเป๋าสตางค์บนถนน"
+        ],
+        "trap": "เห็นเรื่องเมื่อเช้าแล้วเลือก found โดยไม่ดู did not",
+        "why": [
+          "loses เป็น V1 หลัง and ต้องเป็นเวลาเดียวกัน ใช้ finds",
+          "หลัง did not ใช้ V1 คือ find",
+          "Last week (สัปดาห์ที่แล้ว) เป็นอดีต ใช้ V2 ของ find คือ found",
+          "หลัง will ใช้ V1 คือ find"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-tense-t09",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.tense",
+        "stem": "Which of these can complete the sentence?\n\n\"My parents _____ yesterday.\"\n\n(1) came here\n(2) come here\n(3) were here\n(4) will be here",
+        "choices": [
+          "(1) and (3)",
+          "(1) and (2)",
+          "(3) and (4)",
+          "(1), (2) and (3)"
+        ],
+        "answer": 0,
+        "steps": [
+          "yesterday (เมื่อวาน) เป็นอดีต",
+          "came และ were เป็นรูปอดีต",
+          "แปลว่า เมื่อวานพ่อแม่ฉันมาที่นี่ หรือ เมื่อวานพ่อแม่ฉันอยู่ที่นี่"
+        ],
+        "trap": "ไม่รู้ว่า come กับ came ต่างกันที่เวลา",
+        "why": [
+          "came เป็น V2 ของ come และ were เป็นอดีตของ are ใช้กับ yesterday ได้ทั้งคู่",
+          "(1) ใช้ได้ แต่ come เป็น V1 ไม่เข้ากับ yesterday",
+          "(3) ใช้ได้ แต่ will be ยังไม่เกิด",
+          "(1) กับ (3) ใช้ได้ แต่ come เป็น V1"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-tense-t10",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.tense",
+        "stem": "You are in the kitchen with a hot pan in your hand. A friend calls and asks, \"What are you doing?\"\n\nWhat do you say?",
+        "choices": [
+          "I cook lunch.",
+          "I am cooking lunch.",
+          "I cooked lunch.",
+          "I was cooking lunch."
+        ],
+        "answer": 1,
+        "steps": [
+          "เพื่อนถามว่า กำลังทำอะไรอยู่ มี are + doing",
+          "ตอบด้วยแบบเดียวกัน คือ am + V-ing",
+          "แปลว่า ฉันกำลังทำข้าวเที่ยง"
+        ],
+        "trap": "ไทยตอบว่า ทำข้าวเที่ยง จึงเลือก cook เฉย ๆ",
+        "why": [
+          "แปลว่าปกติฉันเป็นคนทำข้าวเที่ยง ไม่ได้บอกว่ากำลังทำอยู่",
+          "กำลังทำอยู่ตอนนี้ ใช้ am + V-ing",
+          "แปลว่าทำเสร็จไปแล้ว แต่กระทะยังอยู่ในมือ",
+          "was เป็นอดีต แต่เพื่อนถามถึงตอนนี้"
+        ],
+        "form": "case"
+      }
+    ]
+  }
+}

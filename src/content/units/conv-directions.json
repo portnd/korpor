@@ -1,0 +1,1536 @@
+{
+  "id": "conv-directions",
+  "skill": "en-conversation",
+  "order": 1008,
+  "title": "ถามทาง บอกทาง ขึ้นรถ ซื้อตั๋ว: เลี้ยวไหน ลงไหน ไกลแค่ไหน",
+  "minutes": 15,
+  "goal": "ตามคำบอกทางภาษาอังกฤษได้ แยก next to กับ opposite ได้ เลือกประโยคเรื่องรถและตั๋วได้ และใช้บรรทัดที่เขาทวนทางหาคำตอบ",
+  "patterns": [
+    "en-conversation.directions"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "On the street.\nA: Excuse me. Is there a pharmacy near here?\nB: ______\nA: Opposite the bank? Oh, yes. I can see it from here.",
+        "options": [
+          {
+            "text": "Yes, it's next to the bank.",
+            "why": "next to แปลว่าอยู่ติดกัน ข้างกัน แต่ A ทวนว่า Opposite (ตรงข้าม)"
+          },
+          {
+            "text": "Yes, it's open until nine.",
+            "why": "แปลว่าเปิดถึงสามทุ่ม บอกเวลา ไม่ได้บอกว่าอยู่ตรงไหน"
+          },
+          {
+            "text": "No, the bank is closed today.",
+            "why": "แปลว่าไม่มี วันนี้ธนาคารปิด แต่ A มองเห็นร้านขายยาแล้ว"
+          },
+          {
+            "text": "Yes, it's across the road from the bank.",
+            "why": "across the road from แปลว่าอยู่คนละฝั่งถนนกับธนาคาร ความหมายเดียวกับ opposite ที่ A ทวน"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ถามทางได้ 3 แบบ คำตอบไม่เหมือนกัน",
+      "paragraphs": [
+        "คนแปลกหน้าถามทาง มักขึ้นต้นว่า Excuse me. (ขอโทษนะคะ) แล้วถามแบบใดแบบหนึ่งในตาราง ให้ขีดเส้นใต้คำขึ้นต้นก่อน จะรู้ว่าเขาอยากได้ วิธีไป ที่ตั้ง หรือคำว่ามีไหม"
+      ],
+      "table": {
+        "head": [
+          "ถามว่า",
+          "อยากรู้",
+          "ตอบแบบนี้"
+        ],
+        "rows": [
+          [
+            "How do I get to the zoo?\nHow can I get to the zoo?",
+            "ไปยังไง",
+            "Go straight and turn left.\nตรงไปแล้วเลี้ยวซ้าย"
+          ],
+          [
+            "Where is the zoo?",
+            "อยู่ตรงไหน",
+            "It's next to the park.\nอยู่ข้างสวนสาธารณะ"
+          ],
+          [
+            "Is there a café near here?",
+            "แถวนี้มีไหม",
+            "Yes, there's one on the corner.\nมีค่ะ อยู่ตรงหัวมุม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: How do I get to the bus station? (ไปสถานีขนส่งยังไง)\nB: ______\n(Go straight and turn right. / It opens at five.)",
+          "notes": [
+            "How do I get to แปลว่าไปยังไง get to ตรงนี้แปลว่าไปถึง ไม่ได้แปลว่าได้รับ",
+            "Go straight and turn right. แปลว่าตรงไปแล้วเลี้ยวขวา เป็นวิธีไป",
+            "It opens at five. แปลว่าเปิดตีห้า เป็นเวลา"
+          ],
+          "answer": "Go straight and turn right."
+        },
+        {
+          "show": "A: ______\nB: Yes, there's one behind the school. (มีค่ะ อยู่หลังโรงเรียน)\n(Is there a bank near here? / Where is the bank?)",
+          "notes": [
+            "B ตอบ Yes คำถามต้องตอบด้วย Yes หรือ No ได้",
+            "Where แปลว่าที่ไหน ตอบ Yes ไม่ได้"
+          ],
+          "answer": "Is there a bank near here? (แถวนี้มีธนาคารไหม)"
+        },
+        {
+          "show": "A: How do I get to the old market? (ไปตลาดเก่ายังไง)\nB: ______\nA: Oh, that's all right. I'll ask someone else. (ไม่เป็นไร เดี๋ยวถามคนอื่น)\n(I'm sorry, I'm not from here. / I'm sorry, the market is closed.)",
+          "notes": [
+            "A จะไปถามคนอื่น แสดงว่า B บอกทางไม่ได้",
+            "I'm not from here. แปลว่าฉันไม่ใช่คนแถวนี้ ใช้บอกว่าไม่รู้ทาง"
+          ],
+          "answer": "I'm sorry, I'm not from here."
+        }
+      ],
+      "list": [
+        "ใครหลงทางจะพูดว่า I'm lost. (ฉันหลงทาง) หรือ I'm looking for the zoo. (กำลังหาสวนสัตว์)",
+        "Could you tell me the way to the zoo? แปลว่าช่วยบอกทางไปสวนสัตว์หน่อยได้ไหม the way คือทาง"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำสั่งให้เดิน: ตรงไป เลี้ยว ข้าม ผ่าน",
+      "paragraphs": [
+        "คำบอกทางขึ้นต้นด้วยคำกริยาเลย เช่น Go, Turn, Cross ให้วาดแผนที่เล็ก ๆ แล้วลากเส้นตามทีละคำ"
+      ],
+      "table": {
+        "head": [
+          "พูดว่า",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "Go straight. / Go straight on.",
+            "ตรงไป"
+          ],
+          [
+            "Turn left. / Turn right.",
+            "เลี้ยวซ้าย / เลี้ยวขวา"
+          ],
+          [
+            "Turn left at the traffic lights.",
+            "เลี้ยวซ้ายตรงไฟแดง (the lights ก็คือไฟแดง)"
+          ],
+          [
+            "Cross the road.",
+            "ข้ามถนน"
+          ],
+          [
+            "Go past the school.",
+            "เดินเลยโรงเรียนไป ไม่หยุดที่โรงเรียน"
+          ],
+          [
+            "Take the second street on the left.",
+            "เข้าถนนซ้ายมือเส้นที่สอง ผ่านเส้นแรกไปก่อน"
+          ],
+          [
+            "Go back. You've gone too far.",
+            "เดินย้อนกลับไป คุณเดินเลยมาแล้ว"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ประโยค 1: Go past the temple. (เดินเลยวัดไป)\nประโยค 2: Cross the road to the temple. (ข้ามถนนไปที่วัด)\nคำถาม: ประโยคไหนที่วัดยังไม่ใช่จุดหมาย",
+          "notes": [
+            "past แปลว่าเลยไป เห็นวัดแล้วยังต้องเดินต่อ",
+            "ประโยค 2 ข้ามถนนแล้วถึงวัดเลย วัดคือจุดหมาย"
+          ],
+          "answer": "ประโยค 1"
+        },
+        {
+          "show": "Take the second street on the left. (เข้าถนนซ้ายมือเส้นที่สอง)\nคำถาม: เจอถนนซ้ายมือเส้นแรก ต้องเลี้ยวไหม",
+          "notes": [
+            "second แปลว่าที่สอง เส้นแรกจึงต้องเดินผ่านไปก่อน",
+            "นับเฉพาะถนนที่อยู่ซ้ายมือ ถนนทางขวาไม่นับ"
+          ],
+          "answer": "ไม่เลี้ยว เดินผ่านไปก่อน แล้วเลี้ยวเส้นถัดไป"
+        },
+        {
+          "show": "A: I'm looking for the dentist's. (กำลังหาร้านหมอฟัน)\nB: ______ It's back there, by the bank. (อยู่ข้างหลังโน่น ตรงธนาคาร)\n(You've gone too far. / Go straight on.)",
+          "notes": [
+            "back there แปลว่าข้างหลังโน่น แสดงว่า A เดินเลยมาแล้ว",
+            "Go straight on. คือให้เดินต่อไปข้างหน้า จะยิ่งไกล"
+          ],
+          "answer": "You've gone too far."
+        }
+      ],
+      "list": [
+        "first (ที่หนึ่ง) second (ที่สอง) third (ที่สาม) fourth (ที่สี่) คำพวกนี้ใช้นับถนน นับป้าย และนับชั้น",
+        "a one-way street คือถนนที่ให้รถวิ่งทางเดียว"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำบอกที่ตั้ง: next to กับ opposite ต่างกันที่ต้องข้ามถนน",
+      "paragraphs": [
+        "วาดถนนหนึ่งเส้น แล้ววางตึกลงไป ตึกที่อยู่ข้างกันฝั่งเดียวกันคือ next to ตึกที่อยู่คนละฝั่งหันหน้าเข้าหากันคือ opposite"
+      ],
+      "table": {
+        "head": [
+          "พูดว่า",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "next to / beside / next door to",
+            "ข้าง ๆ อยู่ติดกัน"
+          ],
+          [
+            "opposite / across the road from",
+            "ตรงข้าม คนละฝั่งถนน"
+          ],
+          [
+            "between A and B",
+            "อยู่ระหว่าง A กับ B"
+          ],
+          [
+            "on the corner / at the corner",
+            "ตรงหัวมุม"
+          ],
+          [
+            "in front of / behind",
+            "ข้างหน้า / ข้างหลัง"
+          ],
+          [
+            "on your left / on the right",
+            "ทางซ้ายมือของคุณ / ทางขวา"
+          ],
+          [
+            "at the end of the road",
+            "สุดถนน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The café is opposite the cinema. (ร้านกาแฟอยู่ตรงข้ามโรงหนัง)\nคำถาม: ยืนอยู่หน้าโรงหนัง ต้องข้ามถนนไหม",
+          "notes": [
+            "opposite แปลว่าตรงข้าม อยู่คนละฝั่งถนน",
+            "ต้องข้ามไปอีกฝั่งจึงจะถึงร้านกาแฟ"
+          ],
+          "answer": "ต้องข้าม"
+        },
+        {
+          "show": "The café is next to the cinema. (ร้านกาแฟอยู่ข้างโรงหนัง)\nคำถาม: ยืนอยู่หน้าโรงหนัง ต้องข้ามถนนไหม",
+          "notes": [
+            "next to แปลว่าอยู่ติดกัน ฝั่งเดียวกัน",
+            "เดินไปข้าง ๆ ก็ถึง"
+          ],
+          "answer": "ไม่ต้องข้าม"
+        },
+        {
+          "show": "The shoe shop is between the bank and the hotel. (ร้านรองเท้าอยู่ระหว่างธนาคารกับโรงแรม)\nคำถาม: ธนาคารอยู่ติดกับโรงแรมไหม",
+          "notes": [
+            "between แปลว่าอยู่ตรงกลาง วาดได้ว่า ธนาคาร ร้านรองเท้า โรงแรม",
+            "ตรงกลางมีร้านรองเท้าคั่นอยู่"
+          ],
+          "answer": "ไม่ติดกัน ร้านรองเท้าต่างหากที่ติดกับทั้งสองที่"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คุณยืนอยู่หน้าโรงแรม ถามหาร้านอาหาร คนแถวนั้นตอบแบบนี้ ต้องข้ามถนนไหม",
+        "groups": [
+          "ต้องข้าม",
+          "ไม่ต้องข้าม"
+        ],
+        "items": [
+          {
+            "text": "It's opposite this hotel.",
+            "group": 0,
+            "why": "opposite แปลว่าตรงข้าม อยู่อีกฝั่งของถนน"
+          },
+          {
+            "text": "It's right beside this hotel.",
+            "group": 1,
+            "why": "beside แปลว่าข้าง ๆ right ตรงนี้แปลว่าติดกันเลย ไม่ได้แปลว่าขวา"
+          },
+          {
+            "text": "It's on the other side of the road.",
+            "group": 0,
+            "why": "the other side แปลว่าอีกฝั่งหนึ่ง"
+          },
+          {
+            "text": "Go straight on. It's on this side.",
+            "group": 1,
+            "why": "on this side แปลว่าฝั่งนี้ เดินตรงไปอย่างเดียว"
+          },
+          {
+            "text": "It's behind this hotel.",
+            "group": 1,
+            "why": "behind แปลว่าข้างหลัง เดินอ้อมไปหลังโรงแรม ไม่ต้องข้ามไปอีกฝั่ง"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ในอาคาร: ชั้นไหน ไปลิฟต์หรือบันได",
+      "paragraphs": [
+        "floor แปลว่าชั้นของตึก on the third floor คืออยู่ชั้นสาม lift กับ elevator แปลว่าลิฟต์ทั้งคู่ คนอังกฤษใช้ lift คนอเมริกันใช้ elevator ส่วน stairs แปลว่าบันได"
+      ],
+      "table": {
+        "head": [
+          "พูดว่า",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "Take the lift to the third floor.",
+            "ขึ้นลิฟต์ไปชั้นสาม"
+          ],
+          [
+            "Go upstairs. / Go downstairs.",
+            "ขึ้นไปชั้นบน / ลงไปชั้นล่าง"
+          ],
+          [
+            "It's one floor up. / one floor above.",
+            "อยู่ขึ้นไปอีกหนึ่งชั้น"
+          ],
+          [
+            "It's one floor down. / one floor below.",
+            "อยู่ลงไปหนึ่งชั้น"
+          ],
+          [
+            "It's at the end of the hall.",
+            "อยู่สุดทางเดิน"
+          ],
+          [
+            "It's the second door on the right.",
+            "ประตูที่สองทางขวามือ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Visitor: Which floor is the library on? (ห้องสมุดอยู่ชั้นไหน)\nGuard: The sixth. ______\nVisitor: Good. I'm glad I don't have to walk up. (ดีจัง ไม่ต้องเดินขึ้น)\n(The lift is over there. / The stairs are over there.)",
+          "notes": [
+            "I don't have to walk up แปลว่าไม่ต้องเดินขึ้น",
+            "ขึ้นชั้นหกโดยไม่ต้องเดิน ต้องไปด้วยลิฟต์ (lift)"
+          ],
+          "answer": "The lift is over there. (ลิฟต์อยู่ทางโน้น)"
+        },
+        {
+          "show": "คุณอยู่ชั้น 3\nGuard: The canteen is one floor down. (โรงอาหารอยู่ลงไปหนึ่งชั้น)\nคำถาม: โรงอาหารอยู่ชั้นไหน",
+          "notes": [
+            "down แปลว่าลง ให้เอา 3 ลบ 1",
+            "ถ้าเป็น one floor up ต้องบวก จะได้ชั้น 4"
+          ],
+          "answer": "ชั้น 2"
+        },
+        {
+          "show": "A: Is the toilet on this floor? (ห้องน้ำอยู่ชั้นนี้ไหม)\nB: ______ It's the last door on the left. (ประตูสุดท้ายทางซ้าย)\n(Yes, it's down the hall. / No, it's upstairs.)",
+          "notes": [
+            "บอกแค่ประตูสุดท้ายทางซ้าย ไม่ได้ให้ขึ้นหรือลง จึงอยู่ชั้นนี้",
+            "down the hall แปลว่าเดินไปตามทางเดิน down ตรงนี้ไม่ได้แปลว่าลงไปชั้นล่าง"
+          ],
+          "answer": "Yes, it's down the hall."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ไกลไหม: ตอบเป็นระยะทางหรือเวลาก็ได้",
+      "paragraphs": [
+        "How far is it? กับ Is it far? ถามว่าไกลไหม ตอบเป็นกิโลเมตรก็ได้ ตอบเป็นนาทีก็ได้ถ้าบอกวิธีไปด้วย เช่น on foot (เดิน) by car (รถยนต์) สิบนาทีเหมือนกัน แต่เดินกับนั่งรถไกลไม่เท่ากัน",
+        "บรรทัดหลังมักบอกว่าใกล้หรือไกล ถ้าเขาว่าจะเดินไป แปลว่าใกล้ ถ้าเขาจะนั่งแท็กซี่ แปลว่าไกล"
+      ],
+      "table": {
+        "head": [
+          "ใกล้",
+          "ไกล"
+        ],
+        "rows": [
+          [
+            "It's five minutes on foot.\nเดินห้านาที",
+            "It's an hour on foot.\nเดินหนึ่งชั่วโมง"
+          ],
+          [
+            "It's a five-minute walk.\nเดินห้านาที",
+            "It's a long way.\nไกลมาก"
+          ],
+          [
+            "It's just around the corner.\nเลี้ยวตรงหัวมุมก็ถึง อยู่ใกล้ ๆ นี่เอง",
+            "It's too far to walk.\nไกลเกินกว่าจะเดิน"
+          ],
+          [
+            "It isn't far.\nไม่ไกล",
+            "You'd better take a taxi.\nนั่งแท็กซี่ไปดีกว่า"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: How far is the beach? (ชายหาดไกลไหม)\nB: ______\nA: Then I won't need the car. (งั้นไม่ต้องใช้รถ)\n(Five minutes on foot. / Forty minutes by car.)",
+          "notes": [
+            "ไม่ต้องใช้รถ แสดงว่าใกล้พอจะเดิน",
+            "Five minutes on foot. แปลว่าเดินห้านาที"
+          ],
+          "answer": "Five minutes on foot."
+        },
+        {
+          "show": "A: How far is the beach? (ชายหาดไกลไหม)\nB: ______\nA: Then we should leave early. (งั้นเราควรออกแต่เช้า)\n(It's just around the corner. / It's a long way.)",
+          "notes": [
+            "ต้องออกแต่เช้า แสดงว่าใช้เวลาเดินทางนาน",
+            "a long way แปลว่าไกล ส่วน just around the corner แปลว่าใกล้ ๆ นี่เอง"
+          ],
+          "answer": "It's a long way."
+        },
+        {
+          "show": "A: How long does it take to get to the airport? (ไปสนามบินใช้เวลานานไหม)\nB: ______\n(About half an hour by taxi. / About thirty kilometres.)",
+          "notes": [
+            "How long ถามเวลา ต้องตอบเป็นเวลาเท่านั้น",
+            "ถ้าเปลี่ยนเป็น How far จะตอบได้ทั้งสองแบบ"
+          ],
+          "answer": "About half an hour by taxi. (แท็กซี่ราวครึ่งชั่วโมง)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ขึ้นรถสายไหน ลงป้ายไหน ต้องต่อรถไหม",
+      "paragraphs": [
+        "stop แปลว่าป้ายหรือจอด คำว่า change ในเรื่องรถแปลว่าต่อรถ คือลงคันหนึ่งไปขึ้นอีกคัน"
+      ],
+      "table": {
+        "head": [
+          "พูดว่า",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "Which bus goes to the zoo?\nTake the Number 8.",
+            "สายไหนไปสวนสัตว์\nขึ้นสาย 8"
+          ],
+          [
+            "Does this bus go to the zoo?\nNo, you're on the wrong bus.",
+            "คันนี้ไปสวนสัตว์ไหม\nไม่ไป คุณขึ้นผิดคัน"
+          ],
+          [
+            "Where do I get off?\nGet off at the third stop.",
+            "ต้องลงตรงไหน\nลงป้ายที่สาม"
+          ],
+          [
+            "Change to the Number 5 at the market.",
+            "ไปต่อสาย 5 ที่ตลาด"
+          ],
+          [
+            "How often do the buses run?\nEvery ten minutes.",
+            "รถมาบ่อยแค่ไหน\nทุกสิบนาที"
+          ],
+          [
+            "You've just missed it.",
+            "เพิ่งออกไปเมื่อกี้เอง คุณมาไม่ทัน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: Does this bus go to the hospital? (คันนี้ไปโรงพยาบาลไหม)\nDriver: ______\nA: Thanks. Is it far from there? (ขอบคุณค่ะ จากตรงนั้นไกลไหม)\n(No, but I stop near it. / Yes, it goes right to the door.)",
+          "notes": [
+            "A ถามว่าจากตรงนั้นไกลไหม แสดงว่ารถไม่ได้ไปถึงโรงพยาบาล",
+            "I stop near it แปลว่าจอดใกล้ ๆ ส่วน right to the door แปลว่าถึงหน้าประตูเลย ไม่ต้องเดินต่อ"
+          ],
+          "answer": "No, but I stop near it."
+        },
+        {
+          "show": "Take the Number 2 and change at City Hall. (ขึ้นสาย 2 แล้วไปต่อรถที่ศาลากลาง)\nคำถาม: ต้องขึ้นรถกี่คัน",
+          "notes": [
+            "change แปลว่าต่อรถ ลงจากสาย 2 แล้วขึ้นอีกคัน",
+            "ไม่ได้แปลว่าเงินทอน คำนี้ในร้านค้าแปลว่าเงินทอน แต่ในเรื่องรถแปลว่าต่อรถ"
+          ],
+          "answer": "2 คัน"
+        },
+        {
+          "show": "A: Where do I get off for the museum? (จะไปพิพิธภัณฑ์ต้องลงตรงไหน)\nB: ______\n(At the fourth stop. / At four o'clock.)",
+          "notes": [
+            "get off แปลว่าลงรถ Where ถามที่",
+            "At the fourth stop. แปลว่าป้ายที่สี่ เป็นที่ ส่วน At four o'clock. แปลว่าตอนสี่โมง เป็นเวลา"
+          ],
+          "answer": "At the fourth stop."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ซื้อตั๋ว: fare, one-way กับ return",
+      "paragraphs": [
+        "fare แปลว่าค่าโดยสาร ก่อนขายตั๋ว พนักงานมักถามว่าไปอย่างเดียวหรือไปกลับ ดูว่าผู้โดยสารจะกลับมาไหม"
+      ],
+      "table": {
+        "head": [
+          "พูดว่า",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "How much is the fare?",
+            "ค่าโดยสารเท่าไร"
+          ],
+          [
+            "a one-way ticket / a single",
+            "ตั๋วไปอย่างเดียว"
+          ],
+          [
+            "a return ticket / a round-trip ticket",
+            "ตั๋วไปกลับ"
+          ],
+          [
+            "Which platform does it leave from?",
+            "ออกจากชานชาลาไหน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Clerk: One way or return? (ไปอย่างเดียวหรือไปกลับคะ)\nPassenger: ______ I'm moving to Nan. (ฉันกำลังจะย้ายไปอยู่น่าน)\n(One way, please. / Return, please.)",
+          "notes": [
+            "ย้ายไปอยู่ คือไปแล้วไม่กลับ",
+            "one way แปลว่าทางเดียว คือไปอย่างเดียว"
+          ],
+          "answer": "One way, please."
+        },
+        {
+          "show": "Clerk: One way or return? (ไปอย่างเดียวหรือไปกลับคะ)\nPassenger: ______ I have to work here tomorrow. (พรุ่งนี้ต้องทำงานที่นี่)\n(One way, please. / Return, please.)",
+          "notes": [
+            "พรุ่งนี้ต้องทำงานที่นี่ แสดงว่าต้องกลับมา",
+            "return แปลว่ากลับ ตั๋ว return คือไปกลับ"
+          ],
+          "answer": "Return, please."
+        },
+        {
+          "show": "ป้ายราคา\nOne way: 70 baht (ไปอย่างเดียว 70 บาท)\nReturn: 120 baht (ไปกลับ 120 บาท)\nคำถาม: ไปแล้วกลับ ซื้อแบบไหนถูกกว่า ถูกกว่าเท่าไร",
+          "notes": [
+            "ซื้อ one way สองใบ คือ 70 บวก 70 เท่ากับ 140 บาท",
+            "return 120 บาท 140 ลบ 120 ได้ 20"
+          ],
+          "answer": "ซื้อ return ถูกกว่า 20 บาท"
+        }
+      ],
+      "list": [
+        "single ใช้ได้หลายที่ ที่โรงแรม a single คือห้องเดี่ยว ที่สถานีรถไฟ a single คือตั๋วไปอย่างเดียว เป็นคำที่คนอังกฤษใช้"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "บรรทัดที่เขาทวนทาง บอกคำตอบทีละคำ",
+      "paragraphs": [
+        "คนถามทางมักทวนสิ่งที่เพิ่งได้ยิน ให้เอามาเทียบทีละจุด ซ้ายหรือขวา เส้นที่เท่าไร เลขอะไร ที่ไหน ตัวเลือกที่ต่างไปแค่จุดเดียวก็ตัดทิ้ง",
+        "ถ้าบรรทัดต่อไปขึ้นต้นด้วย No แสดงว่าคนทวนทวนผิด ต้องหาข้อที่ผิดตรงจุดที่เขาแก้ให้"
+      ],
+      "table": {
+        "head": [
+          "อีกคนตอบ",
+          "แปลว่าคนทวน"
+        ],
+        "rows": [
+          [
+            "That's right. / Yes, exactly.\nถูกแล้ว",
+            "ทวนถูกทุกจุด"
+          ],
+          [
+            "No, the second one.\nไม่ใช่ เส้นที่สอง",
+            "ทวนผิดเรื่องลำดับ"
+          ],
+          [
+            "No, the left.\nไม่ใช่ ทางซ้าย",
+            "ทวนผิดเรื่องซ้ายขวา"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: ______\nB: Left at the bank, then straight on. Thank you! (ซ้ายตรงธนาคาร แล้วตรงไป ขอบคุณค่ะ)\n(Turn left at the bank and go straight. / Go straight and turn left at the bank.)",
+          "notes": [
+            "B ทวนว่า ซ้ายก่อน แล้วค่อยตรงไป",
+            "ทั้งสองข้อใช้คำเหมือนกัน ต่างกันที่ลำดับ ข้อหลังตรงไปก่อนแล้วค่อยเลี้ยว"
+          ],
+          "answer": "Turn left at the bank and go straight."
+        },
+        {
+          "show": "A: It's the third house on the left. (บ้านหลังที่สามทางซ้าย)\nB: ______\nA: No, the third. (ไม่ใช่ หลังที่สาม)\n(The third house on the right? / The second house on the left?)",
+          "notes": [
+            "A แก้คำเดียวคือ third แสดงว่า B ผิดเรื่องลำดับ",
+            "ถ้า B ทวนเป็น right A ต้องแก้ว่า No, the left."
+          ],
+          "answer": "The second house on the left? (หลังที่สองทางซ้ายเหรอ)"
+        },
+        {
+          "show": "A: It's the third house on the left. (บ้านหลังที่สามทางซ้าย)\nB: ______\nA: No, the left. (ไม่ใช่ ทางซ้าย)\n(The third house on the right? / The second house on the left?)",
+          "notes": [
+            "ประโยคแรกเหมือนเดิม แต่คราวนี้ A แก้คำว่า left",
+            "B จึงทวนผิดเป็น right"
+          ],
+          "answer": "The third house on the right? (หลังที่สามทางขวาเหรอ)"
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ทำให้ดูทั้งข้อ",
+      "question": "On the street.\nA: Excuse me. How do I get to the art school?\nB: ______\nA: So I turn at the second street, not the first?\nB: That's right. You'll see it on your left.\n\n1) It's a ten-minute walk from here.\n2) Go past the cinema and take the first right.\n3) Go straight and take the second right.\n4) Cross the road. It's the second building.",
+      "steps": [
+        "How do I get to แปลว่าไปยังไง ต้องตอบเป็นวิธีไป ข้อ 1 แปลว่าเดินสิบนาที บอกว่าไกลแค่ไหน ไม่ได้บอกทาง ตัดทิ้ง",
+        "อ่านบรรทัดทวน I turn at the second street, not the first แปลว่าเลี้ยวถนนเส้นที่สอง ไม่ใช่เส้นแรก",
+        "ข้อ 2 the first right คือเลี้ยวขวาเส้นแรก ผิดจุดเดียวก็ตัดทิ้ง",
+        "ข้อ 4 มีคำว่า second ก็จริง แต่เป็นตึกที่สอง ไม่ใช่ถนน และไม่ได้ให้เลี้ยว ตัดทิ้ง",
+        "ข้อ 3 แปลว่าตรงไป แล้วเข้าถนนขวามือเส้นที่สอง ตรงกับที่ A ทวน และ B ยืนยันว่า That's right"
+      ],
+      "answer": "ข้อ 3 Go straight and take the second right."
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "At a bus stop.\nA: Excuse me. Which bus goes to the stadium?\nB: ______\nA: So I need two buses?\nB: Yes, but it doesn't take long.",
+      "given": [
+        "A ถามว่าสายไหนไปสนามกีฬา (stadium) คำตอบต้องเป็นสายรถ",
+        "บรรทัดหลัง So I need two buses? แปลว่างั้นต้องขึ้นสองคันเหรอ",
+        "B ตอบ Yes แสดงว่าต้องต่อรถ คำที่แปลว่าต่อรถคือ change"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ข้อไหนบอกให้ขึ้นรถสองคัน",
+        "options": [
+          {
+            "text": "Take the Number 2. It stops there.",
+            "why": "แปลว่าขึ้นสาย 2 จอดที่นั่นเลย ขึ้นคันเดียวถึง เลข 2 คือชื่อสาย ไม่ใช่จำนวนคัน"
+          },
+          {
+            "text": "Take the Number 6, then change to the 11.",
+            "why": "แปลว่าขึ้นสาย 6 แล้วไปต่อสาย 11 รวมเป็นสองคัน"
+          },
+          {
+            "text": "Any bus from this stop goes there.",
+            "why": "แปลว่ารถทุกคันจากป้ายนี้ไปถึง ขึ้นคันไหนก็ได้คันเดียว"
+          },
+          {
+            "text": "There are two buses every hour.",
+            "why": "แปลว่ามีรถชั่วโมงละสองคัน บอกว่ารถมาบ่อยแค่ไหน ไม่ได้บอกให้ขึ้นสองคัน"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "ให้ขั้นแรกไว้ คุณทำต่อจนจบ",
+      "question": "In an office building.\nVisitor: Excuse me. Is the tax office on this floor?\nGuard: ______\nVisitor: Thanks. I'll just walk down, then.",
+      "given": [
+        "walk down แปลว่าเดินลง ผู้มาติดต่อจึงต้องลงไปชั้นล่าง และไม่ไกลเกินเดิน"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ยามตอบว่าอะไร",
+        "options": [
+          {
+            "text": "Yes, it's the door behind you.",
+            "why": "แปลว่าใช่ ประตูข้างหลังคุณ อยู่ชั้นนี้แล้ว ไม่ต้องลงไปไหน"
+          },
+          {
+            "text": "No, it's one floor above us.",
+            "why": "above แปลว่าข้างบน ต้องเดินขึ้น ไม่ใช่ลง"
+          },
+          {
+            "text": "No, it's one floor below us.",
+            "why": "below แปลว่าข้างล่าง ลงไปชั้นเดียว เดินลงได้สบาย"
+          },
+          {
+            "text": "No, it has moved across town.",
+            "why": "แปลว่าย้ายไปอีกฟากของเมืองแล้ว เดินลงไปชั้นล่างก็ไม่เจอ"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "On the phone.\nA: I'm at the petrol station now. Is your house near here?\nB: ______\nA: Oh, I see. I'll turn the car around, then.",
+        "options": [
+          {
+            "text": "Yes, keep going for a kilometre.",
+            "why": "keep going แปลว่าไปต่อ ถ้าต้องไปต่อก็ไม่ต้องกลับรถ"
+          },
+          {
+            "text": "You've gone too far. Come back a little.",
+            "why": "แปลว่าเลยมาแล้ว ย้อนกลับมาหน่อย A จึงบอกว่าจะกลับรถ (turn the car around)"
+          },
+          {
+            "text": "Yes, it's just past the petrol station.",
+            "why": "just past แปลว่าเลยปั๊มไปนิดเดียว ต้องไปต่อข้างหน้า ไม่ใช่กลับรถ"
+          },
+          {
+            "text": "It's the house with the green roof.",
+            "why": "แปลว่าบ้านหลังคาสีเขียว บอกหน้าตาบ้าน ยังไม่รู้ว่าต้องไปทางไหน"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "At a train station.\nA: Two tickets to Hua Hin, please.\nB: One way or return?\nA: ______\nB: Then that's 88 baht for the two of you.\nThe sign says: One way 44 baht. Return 80 baht.",
+        "options": [
+          {
+            "text": "Return, please. It's only a day trip.",
+            "why": "ไปกลับใบละ 80 สองใบต้องเป็น 160 บาท"
+          },
+          {
+            "text": "Return, please, but just for me.",
+            "why": "ไปกลับใบเดียวราคา 80 บาท ไม่ใช่ 88 และ B พูดว่า the two of you (คุณทั้งสองคน)"
+          },
+          {
+            "text": "One way. My sister will drive us home.",
+            "why": "ขากลับพี่สาวขับรถมาส่ง จึงไปอย่างเดียว ใบละ 44 สองใบ 88 บาทพอดี"
+          },
+          {
+            "text": "One way, please. I'm going alone.",
+            "why": "ไปคนเดียวต้องจ่าย 44 บาท แต่ A ขอสองใบ"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "On the street.\nA: Go along this road and turn right after the bridge.\nB: ______\nA: No, after it. If you turn before it, you'll end up at the river.",
+        "options": [
+          {
+            "text": "So I turn right after the bridge?",
+            "why": "ทวนถูกแล้ว A ต้องตอบ Yes ไม่ใช่ No"
+          },
+          {
+            "text": "So I turn left after the bridge?",
+            "why": "ผิดเรื่องซ้ายขวา A ต้องแก้ว่า No, right แต่ A แก้คำว่า after"
+          },
+          {
+            "text": "Is it a very long bridge?",
+            "why": "ถามว่าสะพานยาวไหม A คงไม่ตอบเรื่องก่อนหรือหลังสะพาน"
+          },
+          {
+            "text": "So I turn right before the bridge?",
+            "why": "ทวนผิดจาก after (หลัง) เป็น before (ก่อน) A จึงแก้ว่า No, after it."
+          }
+        ],
+        "answer": 3
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกแบบ ลากนิ้วไปบนแผนที่",
+    "question": "On the street.\nA: Where is the clinic?\nB: ______\nA: So it's on the same side as the school?\nB: Yes, right beside it.\n\n1) It's opposite the school.\n2) It's next to the school.\n3) It's two streets behind the school.\n4) It closes when the school closes.",
+    "steps": [
+      "วาดถนนหนึ่งเส้น แล้ววางโรงเรียนไว้ฝั่งหนึ่ง",
+      "อ่านบรรทัดหลังก่อน the same side แปลว่าฝั่งเดียวกัน beside แปลว่าข้าง ๆ วางคลินิกติดกับโรงเรียนฝั่งเดียวกัน",
+      "ข้อ 1 opposite ต้องวางไว้อีกฝั่งของถนน ข้อ 3 อยู่ห่างไปข้างหลังสองถนน ไม่ตรงกับรูปที่วาด ตัดทิ้ง",
+      "ข้อ 4 แปลว่าปิดพร้อมโรงเรียน เป็นเวลา วางบนแผนที่ไม่ได้ ตัดทิ้ง",
+      "ข้อ 2 next to แปลว่าอยู่ติดกัน ตรงกับรูป"
+    ],
+    "answer": "ข้อ 2 It's next to the school."
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "cdr-001",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.directions",
+        "stem": "A: Excuse me. Where is the post office?\nB: ______",
+        "choices": [
+          "It's next to the bank.",
+          "It's open until four.",
+          "It's quite busy today.",
+          "It's for my letters."
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีดเส้นใต้ Where แปลว่าที่ไหน",
+          "หาคำบอกที่ตั้ง คือ next to (ข้าง)"
+        ],
+        "trap": "ทุกข้อพูดเรื่องไปรษณีย์ได้หมด แต่มีข้อเดียวที่บอกที่",
+        "why": [
+          "Where ถามที่ next to the bank แปลว่าอยู่ข้างธนาคาร เป็นที่ตั้ง",
+          "แปลว่าเปิดถึงสี่โมง บอกเวลา ใช้ตอบว่าปิดกี่โมง",
+          "แปลว่าวันนี้คนค่อนข้างเยอะ ไม่ได้บอกว่าอยู่ตรงไหน",
+          "แปลว่าเอาไว้ส่งจดหมายของฉัน ไม่ใช่ที่ตั้ง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-002",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.directions",
+        "stem": "On the street.\nA: ______\nB: I'm sorry, I don't know. I'm not from here.",
+        "choices": [
+          "Where are you from?",
+          "Would you like a map?",
+          "How do I get to the night market?",
+          "What do you do for a living?"
+        ],
+        "answer": 2,
+        "steps": [
+          "I'm not from here แปลว่าไม่ใช่คนแถวนี้ ใช้บอกว่าไม่รู้ทาง",
+          "สิ่งที่ B ไม่รู้ต้องเป็นเรื่องทาง"
+        ],
+        "trap": "เห็น not from here แล้วจับคู่กับ Where are you from?",
+        "why": [
+          "ถามว่ามาจากไหน B รู้แน่ว่าตัวเองมาจากไหน จึงไม่ตอบว่าไม่รู้",
+          "เสนอแผนที่ให้ ต้องตอบว่าเอาหรือไม่เอา",
+          "ถามทางไปตลาดกลางคืน B ไม่รู้ทางเพราะไม่ใช่คนแถวนี้",
+          "ถามอาชีพ B ต้องรู้อยู่แล้ว"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "cdr-003",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "On the street.\nA: Excuse me. How do I get to the temple?\nB: ______\nA: So I don't need to cross the road?\nB: No, it's on this side.",
+        "choices": [
+          "Cross at the lights and go straight.",
+          "Go straight on. It's just after the school.",
+          "It's across the road, next to the school.",
+          "It's a big one with a gold roof."
+        ],
+        "answer": 1,
+        "steps": [
+          "A สรุปว่าไม่ต้องข้ามถนน B บอกว่าถูก อยู่ฝั่งนี้",
+          "ตัดข้อที่ให้ข้ามหรือพูดถึงฝั่งตรงข้าม"
+        ],
+        "trap": "คำว่า No ของ B ไม่ได้แก้ A แต่แปลว่า ใช่ ไม่ต้องข้าม",
+        "why": [
+          "Cross แปลว่าข้าม ขัดกับที่ B บอกว่าไม่ต้องข้าม",
+          "เดินตรงไป อยู่ถัดจากโรงเรียนไปนิดเดียว ไม่มีคำว่าข้ามถนน ตรงกับ on this side (ฝั่งนี้)",
+          "across the road แปลว่าอีกฝั่งถนน ถ้าอยู่ตรงนั้นก็ต้องข้าม",
+          "บอกหน้าตาวัด ไม่ได้บอกว่าไปยังไง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-004",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "On the street.\nA: Where is the bus stop?\nB: Do you see the big bank over there? ______\nA: Ah, yes. The bank is between me and the stop, so I couldn't see it.",
+        "choices": [
+          "The stop is in front of it.",
+          "The stop is beside it.",
+          "The stop is inside it.",
+          "The stop is behind it."
+        ],
+        "answer": 3,
+        "steps": [
+          "The bank is between me and the stop แปลว่าธนาคารอยู่ตรงกลางระหว่างฉันกับป้าย",
+          "ป้ายจึงอยู่ข้างหลังธนาคาร"
+        ],
+        "trap": "เห็นคำว่า between แล้วไม่ได้วาดรูปว่าอะไรบังอะไร",
+        "why": [
+          "in front of แปลว่าข้างหน้า ถ้าอยู่หน้าธนาคาร A ต้องมองเห็น",
+          "beside แปลว่าข้าง ๆ ธนาคารไม่ได้บังป้าย",
+          "inside แปลว่าข้างใน ป้ายรถเมล์ไม่อยู่ในธนาคาร",
+          "behind แปลว่าข้างหลัง ธนาคารบังอยู่ A จึงมองไม่เห็นป้าย"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-005",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.directions",
+        "stem": "In an office building.\nGuard: I'm afraid the lift isn't working today.\nVisitor: ______\nGuard: At the end of the hall, on your right.",
+        "choices": [
+          "Then where is the lift?",
+          "Then where are the stairs?",
+          "Then when will it be fixed?",
+          "Then which floor are we on?"
+        ],
+        "answer": 1,
+        "steps": [
+          "At the end of the hall เป็นที่ คำถามต้องขึ้นต้นด้วย where",
+          "ลิฟต์ใช้ไม่ได้ สิ่งที่ต้องหาคือบันได"
+        ],
+        "trap": "เห็น where แล้วเลือกเลย ไม่ดูว่าถามหาลิฟต์หรือบันได",
+        "why": [
+          "ยามเพิ่งบอกว่าลิฟต์ใช้ไม่ได้ จะถามหาลิฟต์อีกทำไม",
+          "ลิฟต์เสีย จึงถามหาบันได (stairs) ยามบอกว่าอยู่สุดทางเดิน ทางขวามือ",
+          "ถามว่าจะซ่อมเสร็จเมื่อไร ต้องตอบเป็นเวลา",
+          "ถามว่าเราอยู่ชั้นไหน ต้องตอบเป็นเลขชั้น"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-006",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "A: Is it far to the hospital?\nB: ______\nA: Then I'd better take a taxi.",
+        "choices": [
+          "It's about two minutes on foot.",
+          "It's just around the corner.",
+          "It's about an hour on foot.",
+          "It's the tall white building there."
+        ],
+        "answer": 2,
+        "steps": [
+          "I'd better take a taxi แปลว่านั่งแท็กซี่ไปดีกว่า แสดงว่าไกล",
+          "หาข้อที่แปลว่าไกล"
+        ],
+        "trap": "แปล just around the corner ตามตัวว่าตรงหัวมุม ไม่รู้ว่าหมายถึงใกล้มาก",
+        "why": [
+          "เดินแค่สองนาที ไม่ต้องนั่งแท็กซี่",
+          "แปลว่าอยู่ใกล้ ๆ นี่เอง เดินไปได้เลย",
+          "on foot แปลว่าเดิน เดินเป็นชั่วโมงคือไกล A จึงจะนั่งแท็กซี่",
+          "ชี้ตึกให้ดู แสดงว่ามองเห็นแล้ว อยู่ไม่ไกล"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-007",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.directions",
+        "stem": "At a bus stop.\nA: ______\nB: Every twenty minutes.",
+        "choices": [
+          "How often does the Number 3 come?",
+          "How long does the Number 3 take?",
+          "How far does the Number 3 go?",
+          "When does the last Number 3 leave?"
+        ],
+        "answer": 0,
+        "steps": [
+          "Every แปลว่าทุก ๆ บอกความถี่",
+          "ถามความถี่ใช้ How often"
+        ],
+        "trap": "เห็น twenty minutes แล้วเลือก How long",
+        "why": [
+          "How often ถามว่าบ่อยแค่ไหน คำตอบคือทุกยี่สิบนาที",
+          "ถามว่าใช้เวลานานเท่าไร ต้องตอบว่า Twenty minutes. ไม่มี Every",
+          "ถามว่าไปไกลแค่ไหน ต้องตอบเป็นที่หรือระยะทาง",
+          "ถามเวลาของคันสุดท้าย ต้องตอบเป็นเวลาเดียว เช่น At ten."
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "cdr-008",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "On a bus.\nPassenger: Does this bus go to the zoo?\nDriver: ______\nPassenger: Oh, thank you. Where can I catch that one?",
+        "choices": [
+          "Yes, it's the last stop.",
+          "No, the zoo is closed today.",
+          "Yes, but it takes an hour.",
+          "No, you need the Number 8."
+        ],
+        "answer": 3,
+        "steps": [
+          "catch แปลว่าขึ้นให้ทัน that one แปลว่าคันนั้น",
+          "คนขับต้องเพิ่งพูดถึงรถอีกสาย"
+        ],
+        "trap": "ไม่ได้ดูว่า that one หมายถึงรถคันไหน",
+        "why": [
+          "แปลว่าไป เป็นป้ายสุดท้าย ถ้าคันนี้ไปถึง ก็ไม่ต้องไปหาคันอื่น",
+          "แปลว่าวันนี้สวนสัตว์ปิด ไม่มีรถคันอื่นให้ถามหา",
+          "แปลว่าไป แต่ใช้เวลาหนึ่งชั่วโมง ก็ยังนั่งคันนี้ได้",
+          "แปลว่าไม่ไป ต้องขึ้นสาย 8 ผู้โดยสารจึงถามว่าคันนั้น (that one) ขึ้นได้ที่ไหน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-009",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "At a train station.\nClerk: Single or return?\nPassenger: ______\nClerk: That's 240 baht. The last train back leaves at nine.",
+        "choices": [
+          "Single, please. I'll be staying there.",
+          "Two, please. One is for my son.",
+          "Return, please. I'll be home tonight.",
+          "Double, please. My wife is with me."
+        ],
+        "answer": 2,
+        "steps": [
+          "single ที่สถานีรถไฟคือตั๋วไปอย่างเดียว return คือไปกลับ",
+          "The last train back แปลว่ารถกลับเที่ยวสุดท้าย ผู้โดยสารจึงซื้อไปกลับ"
+        ],
+        "trap": "คิดว่า single แปลว่าคนเดียวหรือห้องเดี่ยว จึงตอบเป็นจำนวนคน",
+        "why": [
+          "single คือไปอย่างเดียว จะอยู่ที่โน่น ไม่ต้องรู้เวลารถกลับ",
+          "บอกจำนวนตั๋ว ไม่ได้ตอบว่าไปอย่างเดียวหรือไปกลับ",
+          "return แปลว่าไปกลับ จะกลับบ้านคืนนี้ พนักงานจึงบอกเวลารถเที่ยวกลับเที่ยวสุดท้าย",
+          "double คือห้องคู่ที่โรงแรม ไม่ใช่ชนิดของตั๋วรถไฟ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-010",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.directions",
+        "stem": "On a bus.\nPassenger: ______\nDriver: To the market? Fifteen baht.",
+        "choices": [
+          "How much is the fare?",
+          "How far is the market?",
+          "How old is this bus?",
+          "How is the market today?"
+        ],
+        "answer": 0,
+        "steps": [
+          "Fifteen baht เป็นราคา ใช้ How much ถาม",
+          "fare แปลว่าค่าโดยสาร"
+        ],
+        "trap": "ไม่รู้จักคำว่า fare เลยเลือกข้อที่มีคำว่า market",
+        "why": [
+          "fare แปลว่าค่าโดยสาร ตอบเป็นราคา 15 บาท",
+          "ถามว่าไกลแค่ไหน ต้องตอบเป็นระยะทางหรือเวลา",
+          "ถามว่ารถเก่าแค่ไหน ต้องตอบเป็นจำนวนปี",
+          "ถามว่าวันนี้ตลาดเป็นยังไง ไม่ได้ถามราคา"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "cdr-011",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "On the street.\nA: Go past the school and take the second street on the right.\nB: ______\nA: No, the right. The left one goes down to the river.",
+        "choices": [
+          "The second street on the right?",
+          "The first street on the right?",
+          "Is the school on this street?",
+          "The second street on the left?"
+        ],
+        "answer": 3,
+        "steps": [
+          "A แก้คำเดียวคือ right แสดงว่า B พูดว่า left",
+          "ส่วนลำดับที่สอง B พูดถูกแล้ว"
+        ],
+        "trap": "เลือกข้อที่เหมือนบรรทัดแรก ทั้งที่ A ตอบ No",
+        "why": [
+          "ทวนถูกทุกจุด A ต้องตอบ Yes",
+          "ผิดที่ลำดับ A ต้องแก้ว่า No, the second",
+          "ถามว่าโรงเรียนอยู่ถนนนี้ไหม A คงไม่แก้คำว่า right",
+          "B ทวนผิดจากขวาเป็นซ้าย A จึงแก้ว่า No, the right."
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-012",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "A: Take the Number 14 bus and get off at the third stop.\nB: So it's the Number 40, third stop?\nA: ______",
+        "choices": [
+          "Yes, that's right. Have a good trip.",
+          "No, one-four. The stop is right.",
+          "No, four-zero. The stop is right.",
+          "No, it's the fourth stop from here."
+        ],
+        "answer": 1,
+        "steps": [
+          "เทียบทีละจุด สาย 14 กับ 40 ไม่ตรง ป้ายที่สามตรงกัน",
+          "แก้เฉพาะเลขสาย one-four คือ 14"
+        ],
+        "trap": "เห็นว่าป้ายตรงกันแล้วรีบตอบ Yes",
+        "why": [
+          "B พูดเลขสายผิดเป็น 40 ตอบว่าถูกแล้วไม่ได้",
+          "B ฟัง 14 เป็น 40 จึงแก้เลขสาย ส่วนป้ายที่สามถูกแล้ว",
+          "four-zero คือ 40 แต่สายที่ต้องขึ้นคือ 14",
+          "ป้ายที่สามถูกอยู่แล้ว เลขที่ผิดคือสายรถ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-013",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.directions",
+        "stem": "On the phone.\nA: I'm in front of the town hall, but I can't see your shop.\nB: Turn around. ______\nA: Oh! It was behind me all the time.",
+        "choices": [
+          "Can you see a blue sign now?",
+          "Can you go into the town hall?",
+          "Can you walk for a kilometre?",
+          "Can you come back tomorrow?"
+        ],
+        "answer": 0,
+        "steps": [
+          "Turn around แปลว่าหันหลังกลับ",
+          "It was behind me แปลว่าอยู่ข้างหลังฉัน A เพิ่งมองเห็นร้าน"
+        ],
+        "trap": "แปล turn around ว่าเลี้ยว แล้วเลือกข้อที่ให้เดินต่อ",
+        "why": [
+          "หันหลังแล้วเห็นป้ายสีฟ้าไหม ป้ายคือป้ายร้าน A จึงร้องว่าอยู่ข้างหลังฉันตลอดเลย",
+          "ให้เข้าไปในศาลากลาง แต่ B บอกให้หันหลัง และร้านก็ไม่ได้อยู่ในนั้น",
+          "ให้เดินอีกหนึ่งกิโล ถ้าร้านไกลขนาดนั้น คงไม่ได้อยู่ข้างหลัง A",
+          "ให้กลับมาพรุ่งนี้ A ก็ยังไม่เห็นร้านอยู่ดี"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-014",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.directions",
+        "stem": "You are moving to Trang for a new job, and you are going there by train. You will not come back. What do you say at the ticket window?",
+        "choices": [
+          "One way from Trang, please.",
+          "Return to Trang, please.",
+          "A window to Trang, please.",
+          "One way to Trang, please."
+        ],
+        "answer": 3,
+        "steps": [
+          "ไปแล้วไม่กลับ ใช้ one way",
+          "ไปที่ไหนใช้ to + ชื่อที่"
+        ],
+        "trap": "แปล return to ว่ากลับไปที่ จึงคิดว่าใช้กับการย้ายบ้านได้",
+        "why": [
+          "from Trang แปลว่าจากตรัง กลับทางกัน",
+          "return คือตั๋วไปกลับ ไม่ได้แปลว่ากลับไปตรัง",
+          "window คือริมหน้าต่าง ยังไม่ได้บอกว่าไปอย่างเดียวหรือไปกลับ",
+          "one way คือไปอย่างเดียว ตรงกับที่จะไม่กลับ"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "cdr-015",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "The bank is between the school and the café. The clinic is opposite the bank. Which is true?",
+        "choices": [
+          "The café is next to the school.",
+          "The café is next to the bank.",
+          "The clinic is next to the bank.",
+          "The clinic is behind the café."
+        ],
+        "answer": 1,
+        "steps": [
+          "วาดฝั่งหนึ่งเป็น โรงเรียน ธนาคาร ร้านกาแฟ เรียงกัน",
+          "วาดคลินิกไว้อีกฝั่ง ตรงกับธนาคาร"
+        ],
+        "trap": "ไม่วาดรูป แล้วจำว่าทุกที่อยู่ติดกันหมด",
+        "why": [
+          "มีธนาคารคั่นอยู่ตรงกลาง สองที่นี้จึงไม่ติดกัน",
+          "ธนาคารอยู่ตรงกลาง จึงติดทั้งโรงเรียนและร้านกาแฟ",
+          "opposite แปลว่าตรงข้าม อยู่คนละฝั่งถนน ไม่ใช่ข้างกัน",
+          "โจทย์บอกแค่ว่าคลินิกอยู่ตรงข้ามธนาคาร ไม่ได้อยู่หลังร้านกาแฟ"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "cdr-016",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.directions",
+        "stem": "On the phone.\nA: I'm at the station now. How do I get to your house?\nB: ______\nA: Right at the temple, then the third house. Got it.",
+        "choices": [
+          "Turn right at the third house after the temple.",
+          "Go past the temple. It's the third house.",
+          "Turn right at the temple. It's the third house.",
+          "Turn left at the temple. It's the third house."
+        ],
+        "answer": 2,
+        "steps": [
+          "เทียบทีละจุด ขวา ตรงวัด บ้านหลังที่สาม",
+          "ข้อที่ผิดแค่จุดเดียวก็ตัดทิ้ง"
+        ],
+        "trap": "เห็นคำว่า temple กับ third house ครบแล้วเลือกเลย ไม่ดูคำว่าเลี้ยวไหน ตรงไหน",
+        "why": [
+          "ให้เลี้ยวตรงบ้านหลังที่สาม ไม่ใช่เลี้ยวตรงวัด",
+          "ให้เดินเลยวัดไป ไม่มีเลี้ยวขวาเลย",
+          "เลี้ยวขวาตรงวัด บ้านหลังที่สาม ตรงกับที่ A ทวนทุกจุด (Got it แปลว่าเข้าใจแล้ว)",
+          "เลี้ยวซ้าย แต่ A ทวนว่าขวา"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-017",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.directions",
+        "stem": "A: My train leaves at ten. How long does it take to get to the station?\nB: ______\nA: It's half past nine now, so I still have time for a coffee.",
+        "choices": [
+          "Only ten minutes by taxi.",
+          "Half an hour by taxi.",
+          "Nearly an hour by bus.",
+          "It's eight kilometres away."
+        ],
+        "answer": 0,
+        "steps": [
+          "รถไฟออก 10 โมง ตอนนี้ 9 โมงครึ่ง มีเวลา 30 นาที",
+          "ยังมีเวลาดื่มกาแฟ แปลว่าเดินทางต้องใช้น้อยกว่า 30 นาที"
+        ],
+        "trap": "เลือก half an hour เพราะดูเหมือนทันพอดี แต่ลืมเวลาดื่มกาแฟ",
+        "why": [
+          "เก้าโมงครึ่งบวกสิบนาที ถึงสถานีเก้าโมงสี่สิบ เหลือเวลาดื่มกาแฟ",
+          "เก้าโมงครึ่งบวกครึ่งชั่วโมงคือสิบโมงพอดี ไม่มีเวลาดื่มกาแฟ",
+          "ไปถึงเกือบสิบโมงครึ่ง ตกรถไฟแน่",
+          "บอกระยะทาง แต่ How long does it take ถามเวลา"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-018",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "On a bus.\nA: Could you tell me when we get to City Hall?\nB: ______\nA: Oh, thanks. I'll get my bags ready, then.",
+        "choices": [
+          "Yes, it's thirty stops away.",
+          "I'm sorry, I'm new here, too.",
+          "It was built ten years ago.",
+          "Yes, it's the next stop."
+        ],
+        "answer": 3,
+        "steps": [
+          "I'll get my bags ready แปลว่าจะเตรียมกระเป๋า แสดงว่าใกล้ถึงแล้ว",
+          "the next stop แปลว่าป้ายหน้า"
+        ],
+        "trap": "อ่านแค่ว่า B ตอบ Yes ไม่ดูว่าใกล้หรือไกล",
+        "why": [
+          "อีกสามสิบป้าย ยังอีกนาน ไม่ต้องรีบเตรียมกระเป๋า",
+          "แปลว่าฉันก็เพิ่งมาที่นี่เหมือนกัน คือไม่รู้ A จะเตรียมกระเป๋าทำไม",
+          "บอกว่าสร้างเมื่อสิบปีก่อน when ในโจทย์ถามว่าจะถึงเมื่อไร ไม่ได้ถามว่าสร้างเมื่อไร",
+          "แปลว่าค่ะ ป้ายหน้านี่เอง A จึงรีบเตรียมกระเป๋า"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cdr-019",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.directions",
+        "stem": "A friend tells Som, \"Go past the bank and turn left at the corner.\" Som walks to the bank, turns left just before it, and gets lost. What should Som do?",
+        "choices": [
+          "Go into the bank, then turn left.",
+          "Walk to the bank, then turn right.",
+          "Walk beyond the bank, then turn left.",
+          "Cross the road, then turn left."
+        ],
+        "answer": 2,
+        "steps": [
+          "Go past the bank แปลว่าเดินเลยธนาคารไป",
+          "ส้มเลี้ยวก่อนถึงธนาคาร คือเลี้ยวเร็วไป"
+        ],
+        "trap": "แปล past ว่าไปที่ จึงเลี้ยวตั้งแต่เห็นธนาคาร",
+        "why": [
+          "past ไม่ได้ให้เข้าไปข้างใน แค่เดินผ่านไป",
+          "ทิศเลี้ยวถูกแล้วว่าซ้าย ที่ผิดคือเลี้ยวเร็วไป",
+          "past แปลว่าเลยไป ต้องเดินเลยธนาคารก่อน (beyond แปลว่าเลยไป) ค่อยเลี้ยวซ้ายตรงหัวมุม",
+          "เพื่อนไม่ได้บอกให้ข้ามถนน"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "cdr-020",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.directions",
+        "stem": "In a hospital.\nVisitor: Excuse me. Where is Dr. Wan's room?\nNurse: ______\nVisitor: So it's on the fifth floor?\nNurse: That's right.",
+        "choices": [
+          "This is the fourth floor. It's one floor down.",
+          "This is the fourth floor. It's one floor up.",
+          "This is the sixth floor. It's one floor up.",
+          "This is the fifth floor. It's two floors up."
+        ],
+        "answer": 1,
+        "steps": [
+          "up คือบวก down คือลบ",
+          "หาข้อที่คิดแล้วได้ชั้น 5 คือ 4 บวก 1"
+        ],
+        "trap": "เห็น fifth floor ตรงกับคำตอบแล้วเลือกเลย ไม่ได้คิดต่อว่าต้องขึ้นอีก",
+        "why": [
+          "down แปลว่าลง 4 ลบ 1 เป็นชั้น 3",
+          "ตอนนี้อยู่ชั้น 4 ขึ้นไปอีก 1 ชั้นคือชั้น 5 ตรงกับที่ผู้มาเยี่ยมสรุป",
+          "6 บวก 1 เป็นชั้น 7 ถ้าจะเป็นชั้น 5 ต้องลง",
+          "5 บวก 2 เป็นชั้น 7 ไม่ใช่ชั้น 5"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "conv-directions-t01",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "Put these lines in the right order.\n(1) Thank you. Is it far?\n(2) Excuse me. I'm looking for the library.\n(3) No, about five minutes on foot.\n(4) Go straight and turn right at the lights.",
+        "choices": [
+          "(2) (4) (1) (3)",
+          "(2) (1) (4) (3)",
+          "(2) (3) (4) (1)",
+          "(4) (2) (1) (3)"
+        ],
+        "answer": 0,
+        "steps": [
+          "(2) Excuse me ขึ้นต้นการถามทาง",
+          "(4) บอกทาง แล้ว (1) ขอบคุณ",
+          "(3) No ตอบคำถาม Is it far? ใน (1)"
+        ],
+        "trap": "วาง (3) ไว้ผิดที่ เพราะไม่จับคู่กับ Is it far?",
+        "why": [
+          "บอกว่าหาห้องสมุด อีกคนบอกทาง ขอบคุณแล้วถามว่าไกลไหม ตอบว่าเดินห้านาที",
+          "(1) ขอบคุณก่อนที่อีกคนจะบอกทาง",
+          "(3) ตอบ No แต่ยังไม่มีใครถามว่าไกลไหม",
+          "(4) บอกทางก่อนที่จะรู้ว่าเขาหาอะไร"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "conv-directions-t02",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.directions",
+        "stem": "Someone asks, \"How far is the beach?\" Which is NOT a good answer?",
+        "choices": [
+          "Ten minutes by car.",
+          "About ten kilometres.",
+          "At about ten o'clock.",
+          "It's a long way."
+        ],
+        "answer": 2,
+        "steps": [
+          "How far ตอบเป็นระยะทาง หรือเป็นเวลาเดินทางก็ได้",
+          "At ten o'clock คือเวลานาฬิกา ไม่ใช่เวลาเดินทาง"
+        ],
+        "trap": "คิดว่าคำตอบที่เป็นนาทีใช้ไม่ได้ จึงเลือก Ten minutes by car",
+        "why": [
+          "นั่งรถสิบนาที บอกความไกลเป็นเวลาเดินทางได้",
+          "ราวสิบกิโลเมตร บอกระยะทาง ใช้ได้",
+          "แปลว่าราวสิบโมง เป็นเวลาบนนาฬิกา ใช้ตอบ When ไม่ได้บอกว่าไกลแค่ไหน",
+          "แปลว่าไกลมาก ใช้ตอบได้"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "conv-directions-t03",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "One way to the island costs 120 baht. A return ticket costs 200 baht. Pim is going there and coming back on the same day. Which are true?\n(1) A return ticket takes her there and back.\n(2) Two one-way tickets are cheaper for her.\n(3) She saves 40 baht with a return ticket.",
+        "choices": [
+          "(1) and (2) only",
+          "(2) and (3) only",
+          "(1) only",
+          "(1) and (3) only"
+        ],
+        "answer": 3,
+        "steps": [
+          "one way คือไปอย่างเดียว ไปกลับต้องซื้อสองใบ 120 บวก 120 เป็น 240",
+          "return 200 บาท ถูกกว่า 40 บาท"
+        ],
+        "trap": "เห็น 120 น้อยกว่า 200 แล้วคิดว่า one way ถูกกว่า",
+        "why": [
+          "(2) ไม่จริง one way สองใบราคา 240 บาท แพงกว่า 200",
+          "(2) กับ (3) ขัดกันเอง ถ้า return ถูกกว่า one way สองใบก็ต้องแพงกว่า",
+          "(3) ก็จริง 240 ลบ 200 ได้ 40",
+          "return คือไปกลับ 200 บาท ส่วน one way สองใบคือ 240 บาท ไปกลับจึงถูกกว่า 40 บาท"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "conv-directions-t04",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "What is the difference between these two lines?\n(1) Go past the school.\n(2) Go to the school.",
+        "choices": [
+          "(1) means stop there, (2) means walk on.",
+          "(1) means walk on, (2) means stop there.",
+          "(1) is about yesterday, (2) is about today.",
+          "(1) means go inside, (2) means wait outside."
+        ],
+        "answer": 1,
+        "steps": [
+          "past ในการบอกทางแปลว่าเลยไป",
+          "to แปลว่าไปที่"
+        ],
+        "trap": "จำ past ว่าอดีตอย่างเดียว",
+        "why": [
+          "สลับกัน past แปลว่าเลยไป",
+          "past คือเดินเลยไป to คือไปถึงที่นั่น โรงเรียนเป็นจุดหมาย",
+          "past แปลว่าอดีตได้ในเรื่องอื่น แต่ในการบอกทางแปลว่าเลยไป",
+          "ทั้งสองประโยคไม่ได้พูดเรื่องข้างในหรือข้างนอก"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "conv-directions-t05",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.directions",
+        "stem": "Which two lines mean the same thing?",
+        "choices": [
+          "It's behind the park. / It's in front of the park.",
+          "It's next to the park. / It's at the end of the park road.",
+          "It's opposite the park. / It's across the road from the park.",
+          "It's one floor up. / It's one floor below this one."
+        ],
+        "answer": 2,
+        "steps": [
+          "แปลทีละข้างแล้วเทียบกัน",
+          "opposite แปลว่าตรงข้ามกับที่นั้น คืออยู่อีกฝั่งถนน"
+        ],
+        "trap": "คำว่า opposite แปลว่าตรงข้าม เลยนึกว่าต้องเลือกคู่ที่ความหมายตรงข้ามกัน",
+        "why": [
+          "behind คือข้างหลัง in front of คือข้างหน้า ตรงข้ามกัน",
+          "next to คือติดกัน ส่วน at the end of the road คือสุดถนน อาจอยู่ไกลกันมาก",
+          "opposite กับ across the road from แปลว่าอยู่คนละฝั่งถนน",
+          "up คือขึ้น below คือข้างล่าง ตรงข้ามกัน"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "conv-directions-t06",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "A: Is this where I wait for the airport bus?\nB: No, the buses on this side go into town.\nA: Oh, I see. I'll cross over, then.\nWhy does A cross the road?",
+        "choices": [
+          "The airport is just across the road.",
+          "A wants to take a bus into town.",
+          "A has just missed the airport bus.",
+          "The airport bus stops on the other side."
+        ],
+        "answer": 3,
+        "steps": [
+          "on this side แปลว่าฝั่งนี้ รถฝั่งนี้เข้าเมือง",
+          "จะไปสนามบินต้องไปรออีกฝั่ง จึงข้ามถนน (cross over)"
+        ],
+        "trap": "เห็น cross กับ airport แล้วคิดว่าสนามบินอยู่ฝั่งตรงข้าม",
+        "why": [
+          "ถ้าสนามบินอยู่แค่อีกฝั่งถนน ก็เดินไปได้ ไม่ต้องรอรถ",
+          "A จะไปสนามบิน ไม่ได้จะเข้าเมือง",
+          "ไม่มีใครบอกว่ารถเพิ่งออกไป B บอกแค่ว่ารอผิดฝั่ง",
+          "ฝั่งนี้มีแต่รถเข้าเมือง รถไปสนามบินจึงจอดอีกฝั่ง"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "conv-directions-t07",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "A: How do I get to the lake?\nB: You can't walk there. It's twenty kilometres from here.\nA: ______\nB: Yes, the blue one. It leaves from the market.",
+        "choices": [
+          "Is there a bus?",
+          "How long does it take?",
+          "Is the lake very blue?",
+          "Where does it leave from?"
+        ],
+        "answer": 0,
+        "steps": [
+          "B ตอบ Yes คำถามต้องตอบใช่หรือไม่ใช่ได้",
+          "It leaves from the market สิ่งที่ออกจากตลาดคือรถ"
+        ],
+        "trap": "จับคู่คำว่า blue หรือ leave from ที่ซ้ำกัน โดยไม่ดูว่าตอบ Yes",
+        "why": [
+          "ถามว่ามีรถเมล์ไหม ตอบ Yes ได้ และ the blue one คือคันสีฟ้า",
+          "ถามว่านานเท่าไร ตอบ Yes ไม่ได้",
+          "ถามว่าทะเลสาบสีฟ้ามากไหม แต่ the blue one ออกจากตลาด (leaves from the market) จึงไม่ใช่ทะเลสาบ",
+          "ถามว่าออกจากที่ไหน ตอบ Yes ไม่ได้ และยังไม่ได้พูดถึงรถเลย"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "conv-directions-t08",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.directions",
+        "stem": "On a train.\nA: ______\nB: No, you have to change at the next station.",
+        "choices": [
+          "Is this seat free?",
+          "Does this train go to the airport?",
+          "Do you have change for 100 baht?",
+          "Where do I have to change trains?"
+        ],
+        "answer": 1,
+        "steps": [
+          "change ในเรื่องรถแปลว่าลงไปต่ออีกคัน",
+          "B ตอบ No คำถามต้องเป็นใช่หรือไม่ใช่ และเกี่ยวกับรถขบวนนี้"
+        ],
+        "trap": "แปล change ว่าเงินทอน ทั้งที่กำลังคุยเรื่องรถไฟ",
+        "why": [
+          "ถามว่าที่นั่งนี้ว่างไหม ถ้าไม่ว่างก็ต้องหาที่อื่น ไม่ต้องลงไปต่อรถ",
+          "change ตรงนี้แปลว่าต่อรถ ขบวนนี้ไปไม่ถึงสนามบิน ต้องลงไปต่อที่สถานีหน้า",
+          "change ในข้อนี้คือเงินแตก ต้องตอบว่ามีหรือไม่มีเงิน",
+          "Where ถามที่ ตอบขึ้นต้นด้วย No ไม่ได้"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "conv-directions-t09",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.directions",
+        "stem": "Kla wants one ticket that takes him to Rayong and back. He says, \"One way to Rayong, please.\" What should he say?",
+        "choices": [
+          "A single to Rayong, please.",
+          "A return from Rayong, please.",
+          "A return to Rayong, please.",
+          "Two ways to Rayong, please."
+        ],
+        "answer": 2,
+        "steps": [
+          "there and back แปลว่าไปและกลับ",
+          "ตั๋วไปกลับคือ a return"
+        ],
+        "trap": "แปลไทยว่าสองทางแล้วใช้ two ways",
+        "why": [
+          "single คือไปอย่างเดียว ความหมายเหมือน one way",
+          "from Rayong คือเริ่มจากระยอง แต่กล้าจะไประยอง",
+          "return คือตั๋วไปกลับ ใบเดียวได้ทั้งไปและกลับ",
+          "ตรงข้ามกับ one way ไม่ใช่ two ways ตั๋วไปกลับใช้ return"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "conv-directions-t10",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.directions",
+        "stem": "How many of these lines tell you that the place is close?\n(1) It's just around the corner.\n(2) It's too far to walk.\n(3) It's a two-minute walk.\n(4) You'd better take a taxi.",
+        "choices": [
+          "One",
+          "Three",
+          "None",
+          "Two"
+        ],
+        "answer": 3,
+        "steps": [
+          "close แปลว่าใกล้",
+          "(1) กับ (3) ใกล้ (2) กับ (4) ไกล"
+        ],
+        "trap": "แปล just around the corner ตามตัว",
+        "why": [
+          "มีสองประโยค (1) กับ (3) แปลว่าใกล้ทั้งคู่",
+          "(2) แปลว่าไกลเกินจะเดิน ส่วน (4) แปลว่านั่งแท็กซี่ดีกว่า คือไกลทั้งคู่",
+          "just around the corner แปลว่าใกล้มาก ไม่ได้แปลว่าต้องเลี้ยวอีกไกล",
+          "(1) อยู่ใกล้ ๆ นี่เอง (3) เดินสองนาที ใกล้ทั้งคู่"
+        ],
+        "form": "count"
+      }
+    ]
+  }
+}

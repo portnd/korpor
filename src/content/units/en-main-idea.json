@@ -588,6 +588,26 @@
         "id": "emi-text-20",
         "title": "Article",
         "text": "Nobody likes to get a complaint. We often want to explain at once why we are right. Yet a customer who complains is still talking to us and gives us time to put things right. The customers to worry about are the ones who say nothing and never come back."
+      },
+      {
+        "id": "emi-y1",
+        "title": "Article: Saying \"later\"",
+        "text": "When a colleague asks for help, most of us say yes at once. Then our own work is late, and we help badly because we are in a hurry. It is kinder to say, \"I can help you after three.\" Your colleague can plan the afternoon, and you can do both jobs well. An honest \"later\" is worth more than a quick \"yes\"."
+      },
+      {
+        "id": "emi-y2",
+        "title": "Notice: The fish in the pond",
+        "text": "The fish in this pond are not hungry, even if they swim to you with open mouths. Our gardener feeds them every morning. Bread makes the water dirty, and some of the fish became ill last month after a busy weekend. Please enjoy watching them, and keep your lunch for yourself."
+      },
+      {
+        "id": "emi-y3",
+        "title": "Article: My mango tree",
+        "text": "On the day I was born, my grandfather planted a mango tree beside his house. When I started school, I could just reach its lowest branch. At twelve, I climbed to the top and broke my arm. Now I work in the city, and every April a box of its fruit arrives at my door."
+      },
+      {
+        "id": "emi-y4",
+        "title": "Letter: Our old bakery",
+        "text": "Dear neighbours,\n\nAfter 22 years, we are closing our bakery at the end of May. It is not because business is bad. My husband and I are simply too old to get up at three in the morning. A young couple, Pim and Dech, will open a new bakery here in July. They have asked for our recipes, so your favourite bread will not disappear.\n\nWith love,\nSomsri"
       }
     ],
     "items": [
@@ -1128,6 +1148,282 @@
           "เป็นสิ่งที่เรามักอยากทำ แต่หลัง Yet ผู้เขียนชวนให้คิดอีกแบบ",
           "เรื่องไม่ได้บอกว่าลูกค้ากลัวหรือไม่กลัว"
         ]
+      },
+      {
+        "id": "en-main-idea-t01",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-y1",
+        "stem": "What is the main idea of this article?",
+        "choices": [
+          "It is better to help at a good time than to say yes too fast.",
+          "It is better to finish your own work and not help anyone.",
+          "Colleagues should plan their afternoons before they come to work.",
+          "Most people say yes at once when a colleague asks for help."
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคแรกกับที่สองบอกสิ่งที่คนมักทำ และผลเสีย",
+          "\"It is kinder to say\" แปลว่าใจดีกว่าถ้าพูดว่า จากตรงนี้คือสิ่งที่ผู้เขียนแนะนำ",
+          "ประโยคสุดท้ายสรุป คำว่าทีหลังที่จริงใจ มีค่ากว่าคำว่าได้ที่รีบตอบ"
+        ],
+        "trap": "เลือกประโยคแรก เพราะคิดว่าใจความต้องมาก่อน",
+        "why": [
+          "ตอบรับทันทีทำให้งานช้าและช่วยได้ไม่ดี บอกว่าช่วยได้หลังบ่ายสามทำให้ดีทั้งสองฝ่าย",
+          "ผู้เขียนยังให้ช่วย \"I can help you after three\" แค่เลือกเวลา",
+          "เพื่อนร่วมงานวางแผนช่วงบ่ายได้เพราะรู้เวลา ไม่ได้บอกว่าต้องวางแผนก่อนมาทำงาน",
+          "จริงจากประโยคแรก แต่เป็นแค่สิ่งที่คนทั่วไปทำ ผู้เขียนอยากบอกวิธีที่ดีกว่า"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-main-idea-t02",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-y1",
+        "stem": "Which of these would NOT be a suitable title for this article?",
+        "choices": [
+          "Why \"Later\" Can Be Kinder",
+          "Never Say Yes to a Colleague",
+          "The Right Time to Help",
+          "A Much Better Answer Than \"Yes\""
+        ],
+        "answer": 1,
+        "steps": [
+          "โจทย์มี NOT หาชื่อที่ขัดหรือไม่คลุมเรื่อง",
+          "ใจความคือช่วยได้ แต่บอกเวลาตามจริง",
+          "Never Say Yes แปลว่าอย่าตอบตกลงเลย เกินและขัดกับเรื่อง"
+        ],
+        "trap": "เห็นคำว่า yes กับ colleague ครบ แล้วคิดว่าใช้ได้",
+        "why": [
+          "ตรงกับ \"It is kinder to say\" และประโยคสุดท้าย ใช้ได้",
+          "Never แปลว่าไม่เคยหรืออย่าเลย แต่ผู้เขียนให้ช่วย แค่ช่วยทีหลัง ชื่อนี้ขัดกับเรื่อง",
+          "เรื่องพูดถึงการเลือกเวลาช่วย ใช้ได้",
+          "ประโยคท้ายบอกว่า later มีค่ากว่า yes ที่รีบตอบ ใช้ได้"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "en-main-idea-t03",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-y2",
+        "stem": "What is this notice mainly about?",
+        "choices": [
+          "When the gardener feeds the fish",
+          "Where the visitors can eat their lunch",
+          "Why visitors should not feed the fish",
+          "How to keep fish in a garden pond"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคแรกบอกว่าปลาไม่หิว ประโยคที่สองมีคนให้อาหารแล้ว",
+          "ประโยคที่สามบอกผลเสียของขนมปัง ประโยคท้ายขอให้ดูเฉย ๆ",
+          "รวมเป็นเหตุผลที่ไม่ควรให้อาหารปลา ทั้งที่ไม่มีประโยคห้ามตรง ๆ"
+        ],
+        "trap": "หาประโยคที่เขียนว่าห้ามให้อาหารไม่เจอ แล้วไปเลือกรายละเอียดอื่น",
+        "why": [
+          "มีคำว่า every morning จริง แต่เป็นเหตุผลข้อเดียวในประโยคที่สอง",
+          "keep your lunch for yourself แปลว่าเก็บมื้อเที่ยงไว้กินเอง ไม่ได้บอกที่นั่งกิน",
+          "ปลาไม่หิว คนสวนให้อาหารแล้ว ขนมปังทำให้น้ำสกปรกและปลาป่วย ทุกประโยคเป็นเหตุผล",
+          "ประกาศพูดกับคนที่มาดูปลา ไม่ได้สอนเลี้ยงปลา"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-main-idea-t04",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-y3",
+        "stem": "What is the best title for this story?",
+        "choices": [
+          "Life in a Big City",
+          "The Day I Broke My Arm",
+          "How to Plant a Good Mango Tree",
+          "The Tree That Grew Up with Me"
+        ],
+        "answer": 3,
+        "steps": [
+          "ไล่ดูเวลา วันเกิด เข้าโรงเรียน อายุสิบสอง ตอนทำงาน",
+          "ทุกช่วงมีต้นมะม่วงต้นเดิมอยู่ด้วย",
+          "ใจความคือต้นไม้ที่โตมาพร้อมกับผู้เขียน"
+        ],
+        "trap": "เลือกเหตุการณ์ที่ตื่นเต้นที่สุดในเรื่อง",
+        "why": [
+          "ผู้เขียนทำงานในเมืองจริง แต่เรื่องไม่ได้เล่าชีวิตในเมือง",
+          "เกิดตอนอายุสิบสอง เป็นแค่เหตุการณ์เดียว แคบไป",
+          "คุณปู่ปลูกต้นไม้จริง แต่เรื่องไม่ได้บอกวิธีปลูก",
+          "ปลูกวันที่ผู้เขียนเกิด แล้วเล่าทีละช่วงอายุจนถึงตอนทำงาน ต้นไม้อยู่ในทุกช่วง"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-main-idea-t05",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-y4",
+        "stem": "A neighbour says, \"The letter is about a shop that is losing money.\" Which words show that this is wrong?",
+        "choices": [
+          "We are closing our bakery at the end of May.",
+          "A young couple will open a new bakery.",
+          "It is not because business is bad.",
+          "They have asked for our recipes."
+        ],
+        "answer": 2,
+        "steps": [
+          "เพื่อนบ้านคิดว่าร้านปิดเพราะเสียเงิน",
+          "หาประโยคที่พูดถึงเหตุผลที่ปิด ประโยคที่สองบอกว่าไม่ใช่เพราะขายไม่ดี",
+          "ประโยคถัดไปบอกเหตุผลจริง คือแก่เกินจะตื่นตีสาม"
+        ],
+        "trap": "เติมเหตุผลเองว่าร้านที่ปิดต้องขาดทุน",
+        "why": [
+          "ประโยคนี้ยิ่งทำให้คิดว่าร้านขาดทุนได้ ยังไม่ได้ค้าน",
+          "ร้านใหม่เปิดต่อ แต่ไม่ได้บอกเหตุผลที่ร้านเดิมปิด",
+          "แปลว่าไม่ใช่เพราะขายไม่ดี ขัดกับคำพูดของเพื่อนบ้านตรง ๆ",
+          "คู่หนุ่มสาวขอสูตร ไม่ได้บอกว่าร้านเดิมขายดีหรือไม่"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "en-main-idea-t06",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.main-idea",
+        "stimulusId": "emi-y4",
+        "stem": "The main idea of this letter is: \"The bakery is closing, but ______.\"",
+        "choices": [
+          "the owners have to get up at three",
+          "another couple will go on making its bread",
+          "the owners have worked there for 22 years",
+          "the owners will open it again in May"
+        ],
+        "answer": 1,
+        "steps": [
+          "but แปลว่าแต่ ข้างหน้าเป็นข่าวร้าย ข้างหลังควรเป็นข่าวดีอีกด้านของเรื่อง",
+          "ครึ่งหลังของจดหมายบอกว่า \"A young couple, Pim and Dech, will open a new bakery here in July\" คู่หนุ่มสาวจะเปิดร้านใหม่",
+          "เขาขอสูตรไปด้วย \"your favourite bread will not disappear\" ร้านเดิมปิด แต่ยังมีคนทำขนมปังแบบเดิมต่อ"
+        ],
+        "trap": "เติมรายละเอียดที่จริง โดยไม่ดูว่า but ต้องพาไปอีกทาง",
+        "why": [
+          "ตื่นตีสามคือเหตุผลที่ปิดร้าน ไม่ใช่สิ่งที่ตรงข้ามกับการปิด",
+          "Pim กับ Dech จะเปิดร้านใหม่และขอสูตรเดิมไป \"your favourite bread will not disappear\" ขนมปังที่ชอบจึงไม่หายไป",
+          "เป็นเรื่องจริงจากประโยคแรก แต่ไม่ได้บอกว่าต่อไปจะเป็นอย่างไร",
+          "คนที่เปิดร้านใหม่คือ Pim กับ Dech และเปิดเดือนกรกฎาคม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "en-main-idea-t07",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stem": "A: \"Oranges are sweet. They are easy to carry. You can eat them without a plate.\"\nB: \"Oranges are sweet. They cost 60 baht a kilo. Last year they cost 35.\"\nWhat is each text mainly about?",
+        "choices": [
+          "A: good points of oranges; B: the rising price of oranges",
+          "A: how to carry oranges; B: where to buy oranges",
+          "A: the rising price of oranges; B: good points of oranges",
+          "A: sweet oranges; B: sweet oranges"
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคแรกของทั้งคู่เหมือนกัน ต้องดูประโยคที่สองและสาม",
+          "A พกง่าย กินง่าย ล้วนเป็นข้อดี",
+          "B ปีที่แล้ว 35 ตอนนี้ 60 ราคาขึ้นเกือบเท่าตัว"
+        ],
+        "trap": "อ่านแค่ประโยคแรกแล้วตอบว่าเหมือนกัน",
+        "why": [
+          "A หวาน พกง่าย ไม่ต้องใช้จาน เป็นข้อดี B ราคา 60 จากเดิม 35 คือราคาขึ้น",
+          "พกง่ายเป็นข้อดีข้อหนึ่งของ A ส่วน B ไม่ได้บอกที่ซื้อ",
+          "สลับกัน ตัวเลขราคาอยู่ในข้อความ B",
+          "ประโยคแรกเหมือนกัน แต่อีกสองประโยคพาไปคนละเรื่อง"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "en-main-idea-t08",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.main-idea",
+        "stem": "\"My aunt never throws food away. Yesterday's rice becomes today's fried rice. Old bread becomes pudding. Even the skin of a pumpkin goes into her soup.\"\nHow many sentences in this text support the idea in the first sentence?",
+        "choices": [
+          "Two",
+          "Three",
+          "None",
+          "One"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคแรกคือใจความ ป้าไม่เคยทิ้งอาหาร",
+          "ประโยคที่เหลือมีสาม ข้าวทำเป็นข้าวผัด ขนมปังทำเป็นพุดดิ้ง เปลือกฟักทองใส่ซุป",
+          "ทุกประโยคเป็นการใช้ของที่คนอื่นอาจทิ้ง จึงสนับสนุนครบสามประโยค"
+        ],
+        "trap": "คิดว่าแต่ละประโยคพูดถึงอาหารคนละอย่าง จึงเป็นคนละเรื่อง",
+        "why": [
+          "อาจไม่แน่ใจประโยคสุดท้าย แต่ Even (แม้แต่) บอกว่าขนาดเปลือกก็ยังใช้",
+          "ข้าวเมื่อวาน ขนมปังเก่า และเปลือกฟักทอง ทุกอย่างถูกเอามาใช้ต่อ สนับสนุนว่าไม่ทิ้งอาหาร",
+          "ทั้งสามประโยคเป็นตัวอย่างของการไม่ทิ้งอาหาร จึงสนับสนุนทั้งหมด",
+          "ไม่ใช่แค่ข้าว ขนมปังกับเปลือกฟักทองก็เป็นเรื่องเดียวกัน"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "en-main-idea-t09",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.main-idea",
+        "stem": "\"Some towns have no cinema. Ours has one, and it has only 40 seats. Every Friday, the owner lets children in for free. Old people get a cushion. Nobody there looks at a phone.\"\nWhy is \"Towns Without a Cinema\" a poor title for this text?",
+        "choices": [
+          "The text says that every town has its own cinema.",
+          "A title must always be a full sentence.",
+          "The title does not name the owner.",
+          "Only the first sentence is about such towns."
+        ],
+        "answer": 3,
+        "steps": [
+          "ชี้ประโยคที่พูดถึงเมืองที่ไม่มีโรงหนัง มีแค่ประโยคแรก",
+          "ประโยคที่สองเริ่มด้วย Ours (ของเรา) แล้วเล่าถึงโรงหนังนั้นไปจนจบ",
+          "ชื่อนี้จึงแคบไป และเป็นคนละเรื่องกับใจความ"
+        ],
+        "trap": "ดูแค่ว่าประโยคแรกตรงกับชื่อเรื่อง",
+        "why": [
+          "ประโยคแรกบอกว่าบางเมืองไม่มี \"Some towns have no cinema\"",
+          "ชื่อเรื่องมักเป็นคำสั้น ๆ ไม่ต้องเป็นประโยคเต็ม",
+          "ชื่อเรื่องไม่จำเป็นต้องมีชื่อเจ้าของ ปัญหาคือคลุมไม่ครบ",
+          "เมืองที่ไม่มีโรงหนังอยู่แค่ประโยคแรก ที่เหลือเล่าเรื่องโรงหนังเล็กในเมืองของผู้เขียน"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "en-main-idea-t10",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.main-idea",
+        "stem": "Which text could have the title \"A Quiet Place to Read\"?",
+        "choices": [
+          "There is a bench under a big tree behind the library. No cars pass, and the light is good.",
+          "The old school bell is very loud. People can hear it from the market.",
+          "Reading aloud helps children learn new words. Let them choose the story.",
+          "The new bookshop is next to a busy bus station. You can hear the buses there from morning to night."
+        ],
+        "answer": 0,
+        "steps": [
+          "แยกชื่อเรื่องเป็นสามส่วน Place ที่ Quiet เงียบ Read อ่าน",
+          "หาข้อความที่มีครบทั้งสามส่วน",
+          "\"No cars pass, and the light is good\" ไม่มีรถผ่านและแสงดี คือเงียบและอ่านหนังสือได้"
+        ],
+        "trap": "จับแค่คำว่าหนังสือหรือการอ่านคำเดียว",
+        "why": [
+          "ที่นั่งใต้ต้นไม้ ไม่มีรถผ่าน แสงดี ครบทั้งที่ เงียบ และอ่านหนังสือได้",
+          "ระฆังเสียงดัง ตรงข้ามกับ quiet",
+          "พูดถึงการอ่านออกเสียง ไม่ได้พูดถึงสถานที่",
+          "มีหนังสือ แต่เสียงรถทั้งวัน จึงไม่เงียบ"
+        ],
+        "form": "reverse"
       }
     ]
   }

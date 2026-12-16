@@ -1,0 +1,1013 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "grammar-sentence-p01",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.sentence",
+      "stem": "_____ Monday today, so the museum is closed.",
+      "choices": [
+        "Is",
+        "It is",
+        "It",
+        "It has"
+      ],
+      "answer": 1,
+      "steps": [
+        "พูดเรื่องวัน ใช้ It เป็นประธาน",
+        "Monday เป็นคำนามที่บอกว่าเป็นวันอะไร ใช้ is",
+        "แปลว่า วันนี้วันจันทร์ พิพิธภัณฑ์เลยปิด"
+      ],
+      "trap": "แปลจากไทยแล้วลืมประธานหรือกริยา",
+      "why": [
+        "ขาดประธาน ไทยพูดว่า วันนี้วันจันทร์ ได้เลย แต่อังกฤษต้องขึ้นต้นด้วย It",
+        "พูดเรื่องวัน ใช้ It เป็นประธาน และต้องมี is เป็นกริยา",
+        "มีประธาน แต่ยังไม่มีกริยา Monday (วันจันทร์) เป็นคำนาม",
+        "has แปลว่ามี ไม่ใช้บอกว่าวันนี้เป็นวันอะไร"
+      ],
+      "unit": "grammar-sentence",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-sentence-p02",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.sentence",
+      "stem": "Dinner _____ on the table. Please come and eat.",
+      "choices": [
+        "be",
+        "being",
+        "to be",
+        "is"
+      ],
+      "answer": 3,
+      "steps": [
+        "Dinner (อาหารเย็น) เป็นประธาน ยังไม่มีกริยา",
+        "หลังช่องว่างเป็นสถานที่ ใช้ is",
+        "แปลว่า อาหารเย็นอยู่บนโต๊ะแล้ว มากินได้เลย"
+      ],
+      "trap": "เห็นว่า be แปลว่าอยู่ จึงใส่ be โดยไม่เปลี่ยนรูป",
+      "why": [
+        "be เฉย ๆ ต้องเปลี่ยนรูปตามประธานก่อน ประธานสิ่งเดียวใช้ is",
+        "being เป็น V-ing วางเดี่ยว ๆ หลังประธานไม่ได้",
+        "to be เป็น to + กริยา เป็นกริยาหลักไม่ได้",
+        "on the table (บนโต๊ะ) เป็นสถานที่ ใช้ be และต้องเป็นรูปที่ใช้ได้เลย คือ is"
+      ],
+      "unit": "grammar-sentence",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-sentence-p03",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.sentence",
+      "stem": "I cannot sleep because the dogs next door _____ very noisy.",
+      "choices": [
+        "do",
+        "being",
+        "are",
+        "have"
+      ],
+      "answer": 2,
+      "steps": [
+        "because (เพราะ) เป็นคำเชื่อม ครึ่งหลังต้องมีประธานและกริยาของตัวเอง",
+        "ขีด next door (ข้างบ้าน) ทิ้ง เหลือ the dogs _____ very noisy",
+        "ใช้ are แปลว่า ฉันนอนไม่หลับเพราะหมาข้างบ้านเสียงดังมาก"
+      ],
+      "trap": "ครึ่งแรกมีกริยาแล้ว จึงคิดว่าครึ่งหลังไม่ต้องมี",
+      "why": [
+        "do แปลว่าทำ หลัง do ไม่ตามด้วยคำคุณศัพท์อย่าง noisy",
+        "being ขาด are จึงเป็นกริยาหลักของครึ่งหลังไม่ได้",
+        "noisy (เสียงดัง) เป็นคำคุณศัพท์ ต้องใช้ be ประธานหมาหลายตัวใช้ are",
+        "have แปลว่ามี ต้องตามด้วยของที่มี ส่วน very noisy บอกว่าเป็นอย่างไร"
+      ],
+      "unit": "grammar-sentence",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-sentence-p04",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.sentence",
+      "stem": "Our cat _____ under the car every afternoon.",
+      "choices": [
+        "sleeps",
+        "sleeping",
+        "is sleep",
+        "to sleep"
+      ],
+      "answer": 0,
+      "steps": [
+        "ประธานคือ Our cat (แมวของเรา) ข้างหลังเป็นช่องว่างเลย ไม่มี is",
+        "ต้องใช้กริยาที่เป็นกริยาหลักได้ด้วยตัวเอง คือ sleeps",
+        "แปลว่า แมวของเรานอนใต้รถทุกบ่าย"
+      ],
+      "trap": "เลือกตามความหมายว่านอน โดยไม่ดูว่ามี is หรือไม่",
+      "why": [
+        "ยังไม่มีกริยาหลัก sleeps (นอน) ใช้ตัวเดียวได้เลย",
+        "sleeping ใช้ได้ถ้ามี is อยู่ข้างหน้า แต่หลัง Our cat ไม่มี",
+        "is กับ sleep วางติดกันไม่ได้ ตัดเหลือ sleeps หรือเติม ing",
+        "to sleep เป็นกริยาหลักไม่ได้"
+      ],
+      "unit": "grammar-sentence",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-sentence-p05",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.sentence",
+      "stem": "Our cat is _____ under the car right now.",
+      "choices": [
+        "sleeps",
+        "sleep",
+        "to sleep",
+        "sleeping"
+      ],
+      "answer": 3,
+      "steps": [
+        "หน้าช่องว่างมี is แล้ว",
+        "หลัง is จะเป็นกริยาเฉย ๆ ไม่ได้ ต้องเป็น V-ing",
+        "แปลว่า แมวของเรากำลังนอนอยู่ใต้รถตอนนี้"
+      ],
+      "trap": "ไม่ได้ดูว่ามี is อยู่หน้าช่องว่างแล้ว",
+      "why": [
+        "มี is เป็นกริยาแล้ว เติม sleeps อีกจะเป็นกริยาสองตัวติดกัน",
+        "หลัง is ใช้ sleep เฉย ๆ ไม่ได้ ต้องเติม ing",
+        "now บอกว่ากำลังทำอยู่ตอนนี้ หลัง is จึงต้องเป็น V-ing ไม่ใช่ to + กริยา",
+        "มี is อยู่หน้าช่องว่างแล้ว เติม sleeping รวมเป็น is sleeping (กำลังนอน)"
+      ],
+      "unit": "grammar-sentence",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-sentence-p06",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "She drove all night _____ her sister in Trat.",
+      "choices": [
+        "to visit",
+        "visited",
+        "visits",
+        "is visiting"
+      ],
+      "answer": 0,
+      "steps": [
+        "หากริยาหลัก เจอ drove และไม่มีคำเชื่อมหน้าช่องว่าง",
+        "ช่องว่างจึงเป็น to + กริยา",
+        "แปลว่า เธอขับรถทั้งคืนเพื่อไปเยี่ยมพี่สาวที่ตราด"
+      ],
+      "trap": "เลือก visited เพราะเห็นว่าเป็นอดีตเหมือน drove",
+      "why": [
+        "กริยาหลักคือ drove (ขับรถ) ช่องว่างบอกว่าขับไปเพื่ออะไร ใช้ to visit (เพื่อไปเยี่ยม)",
+        "visited เป็นกริยาหลักอีกตัว ถ้าจะใช้ต้องมี and คั่น แต่ประโยคนี้ไม่มี",
+        "ประโยคมี drove เป็นกริยาหลักแล้ว วาง visits ต่อเลยไม่ได้",
+        "is visiting เป็นกริยาหลักอีกชุด ถ้าไม่มีคำเชื่อม หนึ่งประโยคมีได้ชุดเดียว"
+      ],
+      "unit": "grammar-sentence",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-sentence-p07",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "She drove all night and _____ her sister in Trat the next morning.",
+      "choices": [
+        "to visit",
+        "visited",
+        "visiting",
+        "was visit"
+      ],
+      "answer": 1,
+      "steps": [
+        "มี and (แล้วก็) ประธาน She ทำสองอย่าง",
+        "หน้า and คือ drove เป็นกริยาหลัก หลัง and ต้องเป็นแบบเดียวกัน",
+        "แปลว่า เธอขับรถทั้งคืน แล้วไปเยี่ยมพี่สาวที่ตราดในเช้าวันต่อมา"
+      ],
+      "trap": "แปลว่าขับรถไปเยี่ยม แล้วเลือก to visit โดยไม่ดูคำว่า and",
+      "why": [
+        "จะถูกถ้าไม่มี and แต่ตรงนี้ and ต่อการกระทำที่สองของเธอ ต้องเป็นแบบเดียวกับ drove",
+        "มี and คั่นแล้ว กริยาหลัง and ต้องเป็นแบบเดียวกับ drove จึงใช้ visited",
+        "หน้า and คือ drove ไม่ใช่ V-ing หลัง and จึงใช้ visiting ไม่ได้",
+        "was กับ visit วางติดกันไม่ได้"
+      ],
+      "unit": "grammar-sentence",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-sentence-p08",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "The man with two small dogs _____ in the flat above mine.",
+      "choices": [
+        "living",
+        "he lives",
+        "lives",
+        "to live"
+      ],
+      "answer": 2,
+      "steps": [
+        "ขีด with two small dogs (ที่มีหมาตัวเล็กสองตัว) ทิ้ง",
+        "เหลือ The man _____ in the flat above mine.",
+        "แปลว่า ผู้ชายที่มีหมาตัวเล็กสองตัวอยู่ห้องเหนือห้องฉัน"
+      ],
+      "trap": "ประธานอยู่ไกลช่องว่าง เลยเติม he เข้าไปอีก",
+      "why": [
+        "living ไม่มี is จึงเป็นได้แค่ส่วนขยาย ประโยคยังไม่มีกริยาหลัก",
+        "The man เป็นประธานแล้ว เติม he จะซ้ำ",
+        "ขีด with two small dogs ทิ้งแล้วไม่มีกริยา ใช้ lives (อาศัยอยู่)",
+        "to live เป็นกริยาหลักไม่ได้ และประโยคนี้ยังไม่มีกริยาหลักตัวอื่น"
+      ],
+      "unit": "grammar-sentence",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-sentence-p09",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.sentence",
+      "stem": "My grandmother _____ over eighty, but she still _____ in her garden every day.",
+      "choices": [
+        "is / works",
+        "is / working",
+        "has / works",
+        "is / is work"
+      ],
+      "answer": 0,
+      "steps": [
+        "ช่องแรกบอกอายุ อังกฤษใช้ be จึงเป็น is ตัด has ทิ้ง",
+        "ช่องหลังประธานคือ she ต้องมีกริยาหลัก ใช้ works ตัวเดียว",
+        "แปลว่า ยายฉันอายุเกิน 80 แล้ว แต่ยังทำสวนทุกวัน"
+      ],
+      "trap": "พอช่องแรกใช้ is ก็ใส่ is ในช่องหลังตามไปด้วย",
+      "why": [
+        "over eighty (อายุเกิน 80) บอกว่าเป็นอย่างไร ใช้ is ส่วนช่องหลังเป็นกริยาธรรมดา works",
+        "ช่องแรกถูก แต่ครึ่งหลัง but ต้องมีกริยาหลัก working ขาด is",
+        "ช่องหลังถูก แต่บอกอายุใช้ is ไม่ใช้ has ถึงไทยจะพูดว่ามีอายุ",
+        "ช่องแรกถูก แต่ is กับ work วางติดกันไม่ได้"
+      ],
+      "unit": "grammar-sentence",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-sentence-p10",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.sentence",
+      "stem": "The dog that bit the postman _____ to the family at the corner house.",
+      "choices": [
+        "belonging",
+        "belongs",
+        "is belong",
+        "which belongs"
+      ],
+      "answer": 1,
+      "steps": [
+        "ขีด that bit the postman (ที่กัดบุรุษไปรษณีย์) ทิ้ง",
+        "เหลือ The dog _____ to the family at the corner house.",
+        "belongs to แปลว่าเป็นของ ทั้งประโยคแปลว่า หมาที่กัดบุรุษไปรษณีย์เป็นของครอบครัวบ้านหัวมุม"
+      ],
+      "trap": "แปลว่า เป็นของ แล้วใส่ is เพิ่ม",
+      "why": [
+        "belonging เป็น V-ing วางแล้วประโยคยังไม่มีกริยาหลัก",
+        "bit อยู่ในส่วนขยายหลัง that ประโยคยังไม่มีกริยาหลัก belongs to แปลว่าเป็นของ",
+        "is กับ belong วางติดกันไม่ได้ แม้ไทยจะแปลว่าเป็นของ",
+        "which belongs เป็นส่วนขยายชิ้นที่สอง ทั้งประโยคจึงไม่มีกริยาหลัก"
+      ],
+      "unit": "grammar-sentence",
+      "form": "gap"
+    },
+    {
+      "id": "grammar-sentence-p11",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.sentence",
+      "stem": "Which of these is a complete sentence?",
+      "choices": [
+        "The new wide road.",
+        "The new road very wide.",
+        "The new road is wide.",
+        "The new road being wide."
+      ],
+      "answer": 2,
+      "steps": [
+        "โจทย์ถามว่าข้อไหนเป็นประโยคที่ครบ ให้หากริยาหลัก",
+        "wide (กว้าง) เป็นคำคุณศัพท์ ไม่ใช่กริยา",
+        "ประโยคเดียวที่มีกริยาหลักคือ The new road is wide. (ถนนใหม่กว้าง)"
+      ],
+      "trap": "คิดว่า wide เป็นกริยา เพราะไทยพูดว่า ถนนกว้าง",
+      "why": [
+        "แปลว่าถนนใหม่ที่กว้าง มีแต่คำนามกับคำคุณศัพท์ ยังไม่มีกริยา",
+        "ไทยพูดว่า ถนนใหม่กว้างมาก ได้ แต่ wide เป็นคำคุณศัพท์ ต้องมี is",
+        "มีประธาน The new road และกริยา is ครบ",
+        "being เป็น V-ing เป็นกริยาหลักเองไม่ได้"
+      ],
+      "unit": "grammar-sentence",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-sentence-p12",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "People come here fish.",
+        "People to come here fish.",
+        "People are come here to fish.",
+        "People come here to fish."
+      ],
+      "answer": 3,
+      "steps": [
+        "กริยาหลักคือ come ใช้ตัวเดียว ไม่มี are",
+        "กริยาตัวที่สองคือ fish (ตกปลา) ต้องมี to นำหน้า",
+        "แปลว่า ผู้คนมาที่นี่เพื่อตกปลา"
+      ],
+      "trap": "แปลว่า มาตกปลา แล้ววางกริยาติดกัน",
+      "why": [
+        "come กับ fish เป็นกริยาสองตัว ไม่มี to หรือ and คั่น",
+        "to come เป็นกริยาหลักไม่ได้ to อยู่ผิดตัว",
+        "are กับ come วางติดกันไม่ได้",
+        "come (มา) เป็นกริยาหลัก และ to fish บอกว่ามาเพื่อตกปลา"
+      ],
+      "unit": "grammar-sentence",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-sentence-p13",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.sentence",
+      "stem": "\"The owner of the two restaurants near the beach lives in Krabi.\"\n\nWho or what lives in Krabi?",
+      "choices": [
+        "The owner",
+        "The beach",
+        "The two restaurants",
+        "The owner's beach"
+      ],
+      "answer": 0,
+      "steps": [
+        "ขีด near the beach (ใกล้ชายหาด) และ of the two restaurants (ของร้านอาหารสองร้าน) ทิ้ง",
+        "เหลือ The owner lives in Krabi. ประธานจึงเป็น The owner",
+        "แปลว่า เจ้าของร้านอาหารสองร้านใกล้ชายหาดอยู่ที่กระบี่"
+      ],
+      "trap": "เอาคำที่อยู่ติดกริยามาเป็นประธาน",
+      "why": [
+        "lives (อาศัยอยู่) เป็นกริยาหลัก ขีดส่วนขยายทิ้งแล้วเหลือ The owner (เจ้าของ)",
+        "beach (ชายหาด) อยู่ติด lives ก็จริง แต่อยู่ในส่วนขยาย near the beach",
+        "the two restaurants (ร้านอาหารสองร้าน) อยู่หลัง of เป็นส่วนขยายของ owner",
+        "ประโยคไม่ได้บอกว่าชายหาดเป็นของใคร บอกแค่ว่าร้านอยู่ใกล้ชายหาด"
+      ],
+      "unit": "grammar-sentence",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-sentence-p14",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "\"The girl who won the race trains at my school.\"\n\nWhich word is the main verb?",
+      "choices": [
+        "won",
+        "trains",
+        "race",
+        "who"
+      ],
+      "answer": 1,
+      "steps": [
+        "ขีดส่วนขยาย who won the race (ที่ชนะการแข่ง) ทิ้ง",
+        "เหลือ The girl trains at my school. trains ในประโยคนี้แปลว่าฝึกซ้อม ไม่ใช่รถไฟ",
+        "กริยาหลักจึงเป็น trains"
+      ],
+      "trap": "หยิบกริยาตัวแรกที่เจอ โดยไม่ดูว่าอยู่หลัง who",
+      "why": [
+        "won (ชนะ) เป็นกริยาของส่วนขยายหลัง who ไม่ใช่กริยาหลัก",
+        "ขีด who won the race ทิ้ง เหลือ The girl trains at my school. กริยาหลักคือ trains (ฝึกซ้อม)",
+        "race (การแข่งขัน) เป็นคำนาม เป็นกรรมของ won",
+        "who (ที่) ใช้ขึ้นต้นส่วนขยาย ไม่ใช่กริยา"
+      ],
+      "unit": "grammar-sentence",
+      "form": "choose"
+    },
+    {
+      "id": "grammar-sentence-p15",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.sentence",
+      "stem": "Which of these is NOT a complete sentence?",
+      "choices": [
+        "We laughed.",
+        "It was late.",
+        "All the people in my village.",
+        "Nobody in my family smokes."
+      ],
+      "answer": 2,
+      "steps": [
+        "โจทย์ถามว่าข้อไหนไม่ใช่ประโยคที่ครบ",
+        "หากริยาทีละข้อ เจอ laughed, was และ smokes",
+        "All the people in my village. ไม่มีกริยา ไม่รู้ว่าคนทั้งหมดนั้นทำอะไร"
+      ],
+      "trap": "คิดว่าประโยคสั้นไม่ครบ และประโยคยาวครบ",
+      "why": [
+        "สั้นแค่สองคำ แต่มีประธาน We และกริยา laughed (หัวเราะ) ครบแล้ว",
+        "มีประธาน It และกริยา was ครบ แปลว่าดึกแล้ว",
+        "แปลว่าคนทั้งหมดในหมู่บ้านฉัน มีแค่ประธานกับส่วนขยาย ไม่มีกริยา",
+        "มีประธาน Nobody และกริยา smokes (สูบบุหรี่) ครบ"
+      ],
+      "unit": "grammar-sentence",
+      "form": "not"
+    },
+    {
+      "id": "grammar-sentence-p16",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "Which sentence is NOT correct?",
+      "choices": [
+        "My father is very strong.",
+        "My father is a very good cook.",
+        "My father likes fish very much.",
+        "My father very likes fish."
+      ],
+      "answer": 3,
+      "steps": [
+        "โจทย์ถามหาประโยคที่ผิด ให้ดูว่า very อยู่หน้าคำอะไร",
+        "very วางหน้าคำคุณศัพท์ได้ คือ strong และ good",
+        "แต่ likes (ชอบ) เป็นกริยา วาง very ไว้ข้างหน้าไม่ได้"
+      ],
+      "trap": "แปลว่า ชอบมาก แล้ววาง very ติดกับ likes",
+      "why": [
+        "strong (แข็งแรง) เป็นคำคุณศัพท์ มี very นำหน้าได้ ประโยคนี้ถูก",
+        "very อยู่หน้า good (ดี) ซึ่งเป็นคำคุณศัพท์ ประโยคนี้ถูก",
+        "likes เป็นกริยา และ very much อยู่หลังกรรม ประโยคนี้ถูก",
+        "very วางหน้ากริยา likes ไม่ได้ ต้องเป็น My father likes fish very much."
+      ],
+      "unit": "grammar-sentence",
+      "form": "not"
+    },
+    {
+      "id": "grammar-sentence-p17",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "Which of these can complete the sentence?\n\n\"My sister _____.\"\n\n(1) is a nurse\n(2) a nurse\n(3) works as a nurse\n(4) is work as a nurse",
+      "choices": [
+        "(1) and (2)",
+        "(1) and (3)",
+        "(3) and (4)",
+        "(1), (3) and (4)"
+      ],
+      "answer": 1,
+      "steps": [
+        "ต้องมีกริยาหลักหนึ่งชุด",
+        "(2) ไม่มีกริยา และ (4) มีกริยาสองตัวติดกัน ตัดทิ้ง",
+        "(1) พี่สาวฉันเป็นพยาบาล (3) พี่สาวฉันทำงานเป็นพยาบาล ใช้ได้ทั้งคู่"
+      ],
+      "trap": "คิดว่า is ใส่หน้ากริยาอะไรก็ได้",
+      "why": [
+        "(1) ใช้ได้ แต่ (2) มีแค่คำนาม a nurse ไม่มีกริยา",
+        "(1) มี is ตามด้วยคำนาม (3) มี works ตัวเดียว ทั้งสองแบบมีกริยาหลักชุดเดียวพอดี",
+        "(3) ใช้ได้ แต่ (4) มี is กับ work ติดกัน",
+        "(1) กับ (3) ใช้ได้ แต่ (4) is work มีกริยาสองตัวติดกัน"
+      ],
+      "unit": "grammar-sentence",
+      "form": "statements"
+    },
+    {
+      "id": "grammar-sentence-p18",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "Which of these sentences are correct?\n\n(1) I was tired, I went to bed early.\n(2) I was tired, so I went to bed early.\n(3) I went to bed early because I was tired.",
+      "choices": [
+        "(1) and (2)",
+        "(1) and (3)",
+        "(2) and (3)",
+        "(2) only"
+      ],
+      "answer": 2,
+      "steps": [
+        "แต่ละข้อมีสองประโยค คือฉันเหนื่อย กับฉันเข้านอนเร็ว",
+        "ต่อกันต้องมีคำเชื่อม (1) มีแค่ , จึงผิด",
+        "(2) มี so (เลย) และ (3) มี because (เพราะ) จึงถูก"
+      ],
+      "trap": "คิดว่า , แทนคำเชื่อมได้",
+      "why": [
+        "(2) ถูก แต่ (1) ใช้แค่ , ต่อสองประโยค ไม่มีคำเชื่อม",
+        "(3) ถูก แต่ (1) ขาดคำเชื่อมระหว่าง I was tired กับ I went to bed early",
+        "(2) มี so และ (3) มี because เชื่อมสองประโยค ใช้ได้ทั้งคู่",
+        "(2) ถูก แต่ (3) ก็ถูกด้วย because เชื่อมได้เหมือนกัน แค่ย้ายเหตุผลมาไว้ข้างหลัง"
+      ],
+      "unit": "grammar-sentence",
+      "form": "statements"
+    },
+    {
+      "id": "grammar-sentence-p19",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "(1) He is a driver.\n(2) He is drive a bus.\n(3) He drives a bus.\n(4) He driving a bus.\n\nHow many of these sentences are correct?",
+      "choices": [
+        "Two",
+        "One",
+        "Three",
+        "Four"
+      ],
+      "answer": 0,
+      "steps": [
+        "(1) is + คำนาม ถูก และ (3) drives ตัวเดียว ถูก",
+        "(2) is กับ drive ติดกัน ผิด",
+        "(4) driving ไม่มี is ผิด จึงถูก 2 ประโยค"
+      ],
+      "trap": "แปลไทยได้ความหมายเดียวกันหมด จึงคิดว่าถูกหลายข้อ",
+      "why": [
+        "ถูกสองประโยค คือ (1) ใช้ is กับคำนาม และ (3) ใช้ drives ตัวเดียว",
+        "อาจคิดว่า (1) หรือ (3) ผิด แต่ (1) เขาเป็นคนขับรถ และ (3) เขาขับรถเมล์ มีกริยาครบทั้งคู่",
+        "อาจนับ (2) หรือ (4) ไปด้วย แต่ is drive เป็นกริยาติดกัน ส่วน driving ขาด is",
+        "(2) กับ (4) ผิด ถ้ารวมกันถูกวิธีจะได้ He is driving a bus."
+      ],
+      "unit": "grammar-sentence",
+      "form": "count"
+    },
+    {
+      "id": "grammar-sentence-p20",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.sentence",
+      "stem": "\"The old man bought a small red boat.\"\n\nHow many adjectives are in this sentence?",
+      "choices": [
+        "One",
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "answer": 3,
+      "steps": [
+        "adjective คือคำคุณศัพท์ บอกลักษณะของคำนาม",
+        "คำนามคือ man กับ boat หน้า man มี old หน้า boat มี small และ red",
+        "รวม 3 คำ ทั้งประโยคแปลว่า ชายชราซื้อเรือเล็กสีแดง"
+      ],
+      "trap": "ดูแค่คำนามตัวท้าย ลืมดูหน้าประธาน",
+      "why": [
+        "มีมากกว่านั้น old, small และ red ต่างก็บอกลักษณะของคำนาม",
+        "อาจนับแค่ small กับ red ที่อยู่หน้า boat แต่ old ที่อยู่หน้า man ก็เป็นคำคุณศัพท์",
+        "อาจนับ bought ไปด้วย แต่ bought แปลว่าซื้อ เป็นกริยา",
+        "มี old (แก่) บอกลักษณะของ man กับ small (เล็ก) และ red (แดง) บอกลักษณะของ boat"
+      ],
+      "unit": "grammar-sentence",
+      "form": "count"
+    },
+    {
+      "id": "grammar-sentence-p21",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "\"Every morning my father feeds the chickens behind the house.\"\n\nWhich words are the object of \"feeds\"?",
+      "choices": [
+        "my father",
+        "the house",
+        "the chickens",
+        "Every morning"
+      ],
+      "answer": 2,
+      "steps": [
+        "object คือกรรม คนหรือสิ่งที่ถูกทำ",
+        "กริยาคือ feeds ถามว่าให้อาหารใคร ตอบว่า the chickens",
+        "แปลว่า ทุกเช้าพ่อให้อาหารไก่หลังบ้าน"
+      ],
+      "trap": "เลือกคำนามตัวสุดท้ายของประโยคเป็นกรรม",
+      "why": [
+        "my father (พ่อฉัน) เป็นคนให้อาหาร อยู่หน้ากริยา จึงเป็นประธาน",
+        "the house (บ้าน) อยู่หลัง behind บอกแค่ว่าไก่อยู่ตรงไหน ไม่ได้ถูกให้อาหาร",
+        "feeds (ให้อาหาร) ทำกับใคร ตอบว่า the chickens (ไก่) อยู่ติดหลังกริยา จึงเป็นกรรม",
+        "Every morning (ทุกเช้า) บอกเวลา ไม่ใช่สิ่งที่ถูกทำ"
+      ],
+      "unit": "grammar-sentence",
+      "form": "match"
+    },
+    {
+      "id": "grammar-sentence-p22",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "Which blank is filled correctly?",
+      "choices": [
+        "We _____ in a small town. → are live",
+        "They _____ to go home. → wanting",
+        "Mali _____ afraid of dogs. → has",
+        "The weather _____ lovely. → is"
+      ],
+      "answer": 3,
+      "steps": [
+        "เอาคำหลังลูกศรไปใส่ในช่องว่างทีละข้อ",
+        "มีคำคุณศัพท์ใช้ be มีกริยาธรรมดาห้ามมี be นำหน้า",
+        "The weather is lovely. แปลว่า อากาศดี ใช้ได้ข้อเดียว"
+      ],
+      "trap": "อ่านแล้วแปลไทยได้ จึงไม่ได้นับกริยา",
+      "why": [
+        "are กับ live วางติดกันไม่ได้ ต้องใช้ live ตัวเดียว",
+        "wanting เป็น V-ing วางเดี่ยว ๆ ไม่ได้ ต้องใช้ want",
+        "afraid (กลัว) เป็นคำคุณศัพท์ ต้องใช้ is ไม่ใช่ has",
+        "lovely (ดี น่าพอใจ) เป็นคำคุณศัพท์ ใช้ is ได้ประโยค The weather is lovely."
+      ],
+      "unit": "grammar-sentence",
+      "form": "match"
+    },
+    {
+      "id": "grammar-sentence-p23",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.sentence",
+      "stem": "\"My father he drives a school bus.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Take out \"drives.\"",
+        "Take out \"he.\"",
+        "Change \"drives\" to \"driving.\"",
+        "Put \"is\" before \"drives.\""
+      ],
+      "answer": 1,
+      "steps": [
+        "My father กับ he คือคนเดียวกัน",
+        "ไทยพูดว่า พ่อฉันเขาขับรถโรงเรียน ได้ แต่อังกฤษมีประธานซ้ำไม่ได้",
+        "ตัด he ทิ้ง ที่เหลือถูกอยู่แล้ว"
+      ],
+      "trap": "ไปแก้ที่กริยา ทั้งที่กริยาถูกแล้ว",
+      "why": [
+        "drives (ขับ) เป็นกริยาหลัก ตัดออกประโยคจะไม่มีกริยา",
+        "My father เป็นประธานแล้ว he ซ้ำ ตัดออกเหลือ My father drives a school bus.",
+        "driving เป็น V-ing วางเดี่ยว ๆ ไม่ได้ และยังมีประธานซ้ำอยู่",
+        "is กับ drives จะเป็นกริยาสองตัวติดกัน ผิดเพิ่มอีกจุด"
+      ],
+      "unit": "grammar-sentence",
+      "form": "error"
+    },
+    {
+      "id": "grammar-sentence-p24",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "Which sentence has a mistake?",
+      "choices": [
+        "The water is come from the hills.",
+        "The water is too cold.",
+        "The water comes from the hills.",
+        "The water is coming this way."
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูว่าหลัง is เป็นอะไร",
+        "หลัง is เป็นคำคุณศัพท์ cold ได้ เป็น V-ing coming ได้",
+        "แต่เป็น come เฉย ๆ ไม่ได้"
+      ],
+      "trap": "เห็น is ทุกข้อ แล้วคิดว่าถูกเหมือนกัน",
+      "why": [
+        "is กับ come เป็นกริยาติดกันสองตัว ต้องเป็น The water comes from the hills.",
+        "cold (เย็น) เป็นคำคุณศัพท์ อยู่หลัง is ถูกแล้ว",
+        "comes (มา) เป็นกริยาหลักตัวเดียว ถูกแล้ว แปลว่าน้ำมาจากเนินเขา",
+        "is coming มี is กับ V-ing รวมเป็นกริยาชุดเดียว ถูกแล้ว"
+      ],
+      "unit": "grammar-sentence",
+      "form": "error"
+    },
+    {
+      "id": "grammar-sentence-p25",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "Pim writes to a friend: \"We went to the beach. The sea was calm. My children swam all day. We very happy.\"\n\nWhich sentence must she correct?",
+      "choices": [
+        "The sea was calm.",
+        "We very happy.",
+        "We went to the beach.",
+        "My children swam all day."
+      ],
+      "answer": 1,
+      "steps": [
+        "หากริยาทีละประโยค เจอ went, was และ swam",
+        "We very happy. ไม่มีกริยา",
+        "เติม were เป็น We were very happy. (พวกเรามีความสุขมาก)"
+      ],
+      "trap": "อ่านผ่าน เพราะไทยพูดว่า เรามีความสุขมาก ได้ความครบ",
+      "why": [
+        "calm (สงบ) เป็นคำคุณศัพท์ และมี was แล้ว ประโยคนี้ครบ",
+        "happy (มีความสุข) เป็นคำคุณศัพท์ ประโยคขาดกริยา ต้องเป็น We were very happy.",
+        "went (ไป) เป็นกริยาหลัก ประโยคนี้ครบ",
+        "swam (ว่ายน้ำ) เป็นกริยาหลัก ไม่ต้องมีกรรมก็ครบ"
+      ],
+      "unit": "grammar-sentence",
+      "form": "error"
+    },
+    {
+      "id": "grammar-sentence-p26",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.sentence",
+      "stem": "\"The shop which sells used phones opposite the station.\"\n\nWhat is wrong with this sentence?",
+      "choices": [
+        "It has no main verb.",
+        "It has no subject.",
+        "It has two main verbs.",
+        "It has the wrong word order."
+      ],
+      "answer": 0,
+      "steps": [
+        "ขีด which sells used phones (ที่ขายโทรศัพท์มือสอง) และ opposite the station (ตรงข้ามสถานี) ทิ้ง",
+        "เหลือแค่ The shop ไม่มีกริยาหลัก",
+        "แก้ได้เป็น The shop which sells used phones is opposite the station."
+      ],
+      "trap": "เห็น sells แล้วคิดว่าประโยคมีกริยาหลักแล้ว",
+      "why": [
+        "sells อยู่หลัง which เป็นกริยาของส่วนขยาย ขีดทิ้งแล้วไม่เหลือกริยาหลัก",
+        "มีประธานแล้ว คือ The shop (ร้าน)",
+        "มีกริยาตัวเดียวคือ sells และอยู่ในส่วนขยาย ส่วน used แปลว่ามือสอง บอกลักษณะของโทรศัพท์",
+        "ลำดับคำถูกแล้ว ปัญหาคือยังไม่บอกว่าร้านนั้นเป็นอย่างไรหรือทำอะไร"
+      ],
+      "unit": "grammar-sentence",
+      "form": "error"
+    },
+    {
+      "id": "grammar-sentence-p27",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.sentence",
+      "stem": "\"The man selling balloons is my uncle.\"\n\nWhy does this sentence need \"is\"?",
+      "choices": [
+        "\"Selling\" is already the main verb.",
+        "\"Balloons\" needs an adjective after it.",
+        "\"My uncle\" is the subject of \"selling.\"",
+        "\"Selling\" only tells us which man."
+      ],
+      "answer": 3,
+      "steps": [
+        "แปลว่า ผู้ชายที่ขายลูกโป่งเป็นลุงของฉัน",
+        "ขีด selling balloons ทิ้ง เหลือ The man is my uncle.",
+        "ถ้าไม่มี is ประโยคจะไม่มีกริยาหลัก"
+      ],
+      "trap": "คิดว่า selling เป็นกริยาหลัก แล้วมองว่า is เกินมา",
+      "why": [
+        "ถ้า selling เป็นกริยาหลักแล้ว ก็ไม่ต้องมี is อีก และ V-ing ที่ไม่มี be นำหน้าเป็นกริยาหลักไม่ได้",
+        "หลัง is คือ my uncle (ลุงของฉัน) เป็นคำนาม ไม่ใช่คำคุณศัพท์",
+        "ประธานคือ The man อยู่ต้นประโยค ส่วน my uncle อยู่หลัง is บอกว่าเขาเป็นใคร",
+        "selling balloons (ที่ขายลูกโป่ง) เป็นส่วนขยาย บอกว่าคนไหน ประโยคจึงยังต้องมีกริยาหลัก"
+      ],
+      "unit": "grammar-sentence",
+      "form": "reason"
+    },
+    {
+      "id": "grammar-sentence-p28",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.sentence",
+      "stem": "Why do we say \"It is late,\" and not \"Is late\"?",
+      "choices": [
+        "This sentence needs an object.",
+        "The word \"late\" is a verb here.",
+        "This sentence needs a subject.",
+        "The word \"is\" needs two subjects."
+      ],
+      "answer": 2,
+      "steps": [
+        "late เป็นคำคุณศัพท์ is เป็นกริยา ยังขาดประธาน",
+        "ไทยพูดว่า สายแล้ว ได้ แต่อังกฤษต้องใส่ It",
+        "It is late. จึงมีครบทั้งประธานและกริยา"
+      ],
+      "trap": "แปลจากไทยที่ไม่มีประธาน",
+      "why": [
+        "It อยู่หน้ากริยา จึงเป็นประธาน ไม่ใช่กรรม และหลายประโยคไม่มีกรรมก็ได้",
+        "late (สาย ดึก) เป็นคำคุณศัพท์ กริยาคือ is",
+        "Is late ยังไม่มีประธาน ประโยคบอกเล่าต้องมี ถ้าพูดเรื่องเวลา ใช้ It",
+        "กริยาหนึ่งชุดมีประธานเดียวก็พอ มีซ้ำไม่ได้"
+      ],
+      "unit": "grammar-sentence",
+      "form": "reason"
+    },
+    {
+      "id": "grammar-sentence-p29",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "A: \"She is cooking.\"\nB: \"She cooking.\"\n\nWhich is true?",
+      "choices": [
+        "A has a main verb; B does not.",
+        "B has a main verb; A does not.",
+        "Both A and B have a main verb.",
+        "A and B do not have a main verb."
+      ],
+      "answer": 0,
+      "steps": [
+        "A แปลว่า เธอกำลังทำอาหาร มี is กับ cooking ครบชุด",
+        "B มีแค่ V-ing จึงไม่มีกริยาหลัก",
+        "ไทยแปลเหมือนกัน แต่มีแค่ A ที่เป็นประโยค"
+      ],
+      "trap": "แปลแล้วความหมายเหมือนกัน จึงคิดว่าใช้ได้ทั้งคู่",
+      "why": [
+        "is cooking เป็นกริยาหลักหนึ่งชุด แต่ cooking เดี่ยว ๆ เป็นกริยาหลักไม่ได้",
+        "สลับกัน V-ing ต้องมี be นำหน้า ซึ่งมีอยู่ใน A",
+        "A มี แต่ B มีแค่ cooking ไม่มี is",
+        "A มี is cooking (กำลังทำอาหาร) เป็นกริยาหลักแล้ว"
+      ],
+      "unit": "grammar-sentence",
+      "form": "compare"
+    },
+    {
+      "id": "grammar-sentence-p30",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.sentence",
+      "stem": "A: \"The driver stopped the bus.\"\nB: \"The bus stopped.\"\n\nWhat is \"the bus\" in each sentence?",
+      "choices": [
+        "A: subject; B: object",
+        "A: object; B: object",
+        "A: subject; B: subject",
+        "A: object; B: subject"
+      ],
+      "answer": 3,
+      "steps": [
+        "A แปลว่า คนขับหยุดรถ ประธานคือ The driver กรรมคือ the bus",
+        "B แปลว่า รถเมล์หยุด ประธานคือ The bus ไม่มีกรรม",
+        "อยู่หน้ากริยาเป็นประธาน อยู่หลังกริยาเป็นกรรม"
+      ],
+      "trap": "จำว่า bus เป็นสิ่งของ จึงเป็นกรรมเสมอ",
+      "why": [
+        "สลับกัน ประธานของ A คือ The driver (คนขับ) และ B ไม่มีกรรม",
+        "A ถูก แต่ B The bus อยู่หน้ากริยา และเป็นสิ่งที่ประโยคพูดถึง",
+        "B ถูก แต่ A คนที่ทำให้รถหยุดคือ The driver",
+        "ใน A the bus อยู่หลัง stopped และถูกทำให้หยุด เป็นกรรม ใน B อยู่หน้า stopped เป็นประธาน"
+      ],
+      "unit": "grammar-sentence",
+      "form": "compare"
+    },
+    {
+      "id": "grammar-sentence-p31",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.sentence",
+      "stem": "Put these words in the right order.\n\nhouse / a / beautiful / they / have",
+      "choices": [
+        "They have a house beautiful.",
+        "They a beautiful house have.",
+        "They have a beautiful house.",
+        "They have beautiful a house."
+      ],
+      "answer": 2,
+      "steps": [
+        "ขึ้นต้นด้วยประธานกับกริยา They have",
+        "กรรมคือบ้านสวย เรียงเป็น a + คำคุณศัพท์ + คำนาม",
+        "แปลว่า พวกเขามีบ้านสวย"
+      ],
+      "trap": "เรียงคำคุณศัพท์ไว้หลังคำนามแบบไทย",
+      "why": [
+        "เรียงแบบไทยว่า บ้านสวย แต่อังกฤษเอา beautiful (สวย) ไว้หน้า house",
+        "กรรมมาอยู่หน้ากริยา have อังกฤษเอากริยาไว้ก่อนกรรม",
+        "ประธาน They กริยา have แล้วเป็นกรรม โดย beautiful อยู่หน้า house",
+        "a ต้องอยู่หน้าคำคุณศัพท์ เป็น a beautiful house"
+      ],
+      "unit": "grammar-sentence",
+      "form": "order"
+    },
+    {
+      "id": "grammar-sentence-p32",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "Put these words in the right order.\n\nafter lunch / my sister / the dog / walks",
+      "choices": [
+        "My sister the dog walks after lunch.",
+        "My sister walks the dog after lunch.",
+        "Walks my sister the dog after lunch.",
+        "My sister walks after lunch the dog."
+      ],
+      "answer": 1,
+      "steps": [
+        "walks ในประโยคนี้แปลว่าพาเดิน คนพาคือ my sister สิ่งที่ถูกพาคือ the dog",
+        "เรียงเป็นประธาน กริยา กรรม",
+        "เวลา after lunch (หลังอาหารเที่ยง) อยู่ท้าย แปลว่า พี่สาวฉันพาหมาไปเดินหลังอาหารเที่ยง"
+      ],
+      "trap": "วางคำบอกเวลาคั่นระหว่างกริยากับกรรม",
+      "why": [
+        "กรรม the dog มาอยู่หน้ากริยา walks ซึ่งไม่ได้",
+        "ประธาน My sister กริยา walks กรรม the dog แล้วจึงเป็นเวลา after lunch",
+        "ประโยคบอกเล่าต้องขึ้นต้นด้วยประธาน ไม่ใช่กริยา",
+        "กรรมต้องอยู่ติดหลังกริยา คำบอกเวลาค่อยตามหลังกรรม"
+      ],
+      "unit": "grammar-sentence",
+      "form": "order"
+    },
+    {
+      "id": "grammar-sentence-p33",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.sentence",
+      "stem": "Lek is describing his home to a visitor. He wants to say that his house is close to a lake.\n\nWhat should he say?",
+      "choices": [
+        "My house near a lake.",
+        "My house has near a lake.",
+        "My house is live near a lake.",
+        "My house is near a lake."
+      ],
+      "answer": 3,
+      "steps": [
+        "ประธานคือ My house (บ้านของฉัน)",
+        "บอกว่าอยู่ตรงไหน ใช้ be",
+        "แปลว่า บ้านของฉันอยู่ใกล้ทะเลสาบ"
+      ],
+      "trap": "คิดว่า near เป็นกริยา เพราะไทยพูดว่า บ้านใกล้ทะเลสาบ",
+      "why": [
+        "near แปลว่าใกล้ ไม่ใช่กริยา ประโยคจึงขาด is",
+        "has แปลว่ามี ตามด้วย near ไม่ได้",
+        "is กับ live วางติดกันไม่ได้ และบ้านไม่ใช่คนที่อาศัยอยู่",
+        "near a lake (ใกล้ทะเลสาบ) เป็นสถานที่ ใช้ is"
+      ],
+      "unit": "grammar-sentence",
+      "form": "case"
+    },
+    {
+      "id": "grammar-sentence-p34",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "A hotel wants to put up a notice. The pool is not open today, and the notice must be a complete sentence.\n\nWhich notice is right?",
+      "choices": [
+        "The pool closing today.",
+        "The pool to close today.",
+        "The pool is closed today.",
+        "The closed pool today."
+      ],
+      "answer": 2,
+      "steps": [
+        "ต้องบอกว่าสระปิดอยู่ closed เป็นคำคุณศัพท์",
+        "หน้าคำคุณศัพท์ต้องมี is",
+        "แปลว่า วันนี้สระว่ายน้ำปิด"
+      ],
+      "trap": "แปลว่า สระปิดวันนี้ แล้วลืมกริยา is",
+      "why": [
+        "closing เป็น V-ing ไม่มี is ประโยคจึงไม่มีกริยาหลัก",
+        "to close เป็นกริยาหลักไม่ได้",
+        "closed (ปิดอยู่) เป็นคำคุณศัพท์ มี is นำหน้า ประโยคครบ",
+        "closed ไปอยู่หน้า pool บอกลักษณะของสระ ทั้งข้อความจึงไม่มีกริยา"
+      ],
+      "unit": "grammar-sentence",
+      "form": "case"
+    },
+    {
+      "id": "grammar-sentence-p35",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "The right words for a blank are \"to call.\"\n\nWhich sentence has that blank?",
+      "choices": [
+        "I _____ my mother every Sunday.",
+        "I went outside _____ my mother.",
+        "I went outside and _____ my mother.",
+        "I will _____ my mother tonight."
+      ],
+      "answer": 1,
+      "steps": [
+        "to + กริยา ใช้เมื่อมีกริยาหลักแล้ว และไม่ได้อยู่หลัง will หรือ and",
+        "หาประโยคที่มีกริยาหลักครบก่อนถึงช่องว่าง",
+        "I went outside to call my mother. แปลว่า ฉันออกไปข้างนอกเพื่อโทรหาแม่"
+      ],
+      "trap": "คิดว่า to ใส่หน้ากริยาตัวไหนก็ได้",
+      "why": [
+        "หลัง I ยังไม่มีกริยา ต้องใช้กริยาหลัก คือ call",
+        "went (ไป) เป็นกริยาหลักแล้ว ช่องว่างบอกว่าออกไปเพื่ออะไร ใช้ to call (เพื่อโทรหา)",
+        "มี and คั่นแล้ว หลัง and ใช้รูปแบบเดียวกับ went คือ called",
+        "หลัง will ใช้กริยาเฉย ๆ คือ call ไม่มี to"
+      ],
+      "unit": "grammar-sentence",
+      "form": "reverse"
+    },
+    {
+      "id": "grammar-sentence-p36",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.sentence",
+      "stem": "The word \"very\" fits only one of these blanks.\n\nWhich sentence has that blank?",
+      "choices": [
+        "This road is _____ long.",
+        "I _____ like this road.",
+        "This road _____ goes to the sea.",
+        "I like this road _____."
+      ],
+      "answer": 0,
+      "steps": [
+        "very วางหน้าคำคุณศัพท์",
+        "ดูคำหลังช่องว่าง เจอ like กับ goes เป็นกริยา ส่วน long เป็นคำคุณศัพท์",
+        "This road is very long. แปลว่า ถนนสายนี้ยาวมาก"
+      ],
+      "trap": "แปล very ว่ามาก แล้วคิดว่าใส่ตรงไหนก็ได้",
+      "why": [
+        "long (ยาว) เป็นคำคุณศัพท์ very วางข้างหน้าได้",
+        "like (ชอบ) เป็นกริยา วาง very ข้างหน้าไม่ได้",
+        "goes (ไป) เป็นกริยา ไม่ใช่คำคุณศัพท์",
+        "หลังกรรมใช้ very much ไม่ใช่ very คำเดียว"
+      ],
+      "unit": "grammar-sentence",
+      "form": "reverse"
+    }
+  ]
+}

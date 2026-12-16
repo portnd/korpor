@@ -1,0 +1,1494 @@
+{
+  "id": "grammar-participle",
+  "skill": "en-grammar",
+  "order": 1118,
+  "title": "standing หรือ signed, boring หรือ bored: ใช้ V-ing หรือ V3 มาบอกเพิ่ม",
+  "minutes": 15,
+  "goal": "มองออกว่าประโยคมีกริยาหลักแล้ว จากนั้นเลือก V-ing เมื่อคำนามทำเอง และ V3 เมื่อคำนามโดนทำ รวมทั้งคู่อย่าง boring กับ bored และ have my hair cut",
+  "patterns": [
+    "en-grammar.participle"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "The children _____ in the river are my neighbours.",
+        "options": [
+          {
+            "text": "are swimming",
+            "why": "ข้างหลังมี are เป็นกริยาหลักอยู่แล้ว ใส่ are swimming อีกจะมีสองตัว"
+          },
+          {
+            "text": "swim",
+            "why": "swim เป็นกริยาหลักอีกตัว ชนกับ are"
+          },
+          {
+            "text": "who swimming",
+            "why": "หลัง who ต้องมีกริยาที่ครบ คือ who are swimming"
+          },
+          {
+            "text": "swimming",
+            "why": "แค่บอกว่าเด็กคนไหน แปลว่า เด็ก ๆ ที่กำลังว่ายน้ำอยู่ในแม่น้ำเป็นเพื่อนบ้านฉัน"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "มีกริยาหลักแล้ว ช่องว่างแค่บอกว่าคนไหน อันไหน",
+      "paragraphs": [
+        "The man standing there is my boss. (ผู้ชายที่ยืนอยู่ตรงนั้นคือหัวหน้าฉัน) กริยาหลักคือ is ส่วน standing ไม่มี is ของตัวเอง แค่บอกว่าผู้ชายคนไหน",
+        "V-ing กับ V3 ที่ใช้บอกเพิ่มแบบนี้ เรียกว่า participle (พาร์ทิซิเพิล) ก่อนเลือก ให้หากริยาหลักนอกช่องว่าง ถ้ามีแล้ว ช่องว่างเป็น participle ได้ ถ้ายังไม่มี ช่องว่างต้องเป็นกริยาหลัก"
+      ],
+      "examples": [
+        {
+          "show": "The man _____ at the door is my uncle. (waiting / is waiting)\nผู้ชายที่รออยู่หน้าประตูเป็นลุงฉัน",
+          "notes": [
+            "นอกช่องว่างมี is (is my uncle) เป็นกริยาหลักแล้ว",
+            "ช่องว่างแค่บอกว่าผู้ชายคนไหน ใช้ waiting"
+          ],
+          "answer": "The man waiting at the door is my uncle."
+        },
+        {
+          "show": "The man _____ at the door now. (waiting / is waiting)\nตอนนี้ผู้ชายคนนั้นรออยู่หน้าประตู",
+          "notes": [
+            "คราวนี้นอกช่องว่างไม่มีกริยาเลย",
+            "ช่องว่างต้องเป็นกริยาหลัก ใช้ is waiting"
+          ],
+          "answer": "The man is waiting at the door now."
+        },
+        {
+          "show": "The woman _____ a red hat waved at me. (wearing / wore)\nผู้หญิงที่ใส่หมวกแดงโบกมือให้ฉัน",
+          "notes": [
+            "กริยาหลักคือ waved (โบกมือ) เป็น V2",
+            "wore ก็เป็น V2 จะชนกันสองตัว ใช้ wearing"
+          ],
+          "answer": "The woman wearing a red hat waved at me."
+        },
+        {
+          "show": "There is a man _____ at the door. (waiting / waits)\nมีผู้ชายคนหนึ่งรออยู่หน้าประตู",
+          "notes": [
+            "กริยาหลักคือ is ที่อยู่หลัง There",
+            "ช่องว่างบอกว่าเขาทำอะไรอยู่ ใช้ waiting"
+          ],
+          "answer": "There is a man waiting at the door."
+        }
+      ],
+      "list": [
+        "ถ้าหน้าช่องว่างมี who, which, because หรือ and ช่องว่างยังต้องเป็นกริยาที่ครบ ถึงจะมีกริยาหลักอยู่แล้ว เช่น The man who is waiting at the door is my uncle."
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำนามทำเอง ใช้ V-ing คำนามโดนทำ ใช้ V3",
+      "paragraphs": [
+        "มองคำนามที่อยู่หน้าช่องว่าง แล้วถามว่า มันทำเองหรือโดนทำ ทำเองใช้ V-ing โดนทำใช้ V3 ไม่ต้องดูว่าเป็นอดีตหรือปัจจุบัน",
+        "สิ่งของก็ทำเองได้ เช่น a shop selling fish (ร้านที่ขายปลา) ร้านเป็นฝ่ายขาย"
+      ],
+      "table": {
+        "head": [
+          "คำนามทำเอง ใช้ V-ing",
+          "คำนามโดนทำ ใช้ V3"
+        ],
+        "rows": [
+          [
+            "the woman selling fruit ผู้หญิงที่ขายผลไม้",
+            "the fruit sold here ผลไม้ที่ขายที่นี่"
+          ],
+          [
+            "the man building a boat ผู้ชายที่กำลังต่อเรือ",
+            "a boat built in 1990 เรือที่ต่อเมื่อปี 1990"
+          ],
+          [
+            "a dog biting a shoe หมาที่กำลังกัดรองเท้า",
+            "a boy bitten by a dog เด็กที่โดนหมากัด"
+          ],
+          [
+            "the people making cakes คนที่กำลังทำเค้ก",
+            "a chair made of wood เก้าอี้ที่ทำจากไม้"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The boy _____ the ball is my son. (kicking / kicked)\nเด็กที่กำลังเตะบอลเป็นลูกชายฉัน",
+          "notes": [
+            "The boy เตะเอง",
+            "ใช้ kicking"
+          ],
+          "answer": "The boy kicking the ball is my son."
+        },
+        {
+          "show": "The ball _____ by the boy hit a car. (kicking / kicked)\nบอลที่เด็กเตะไปโดนรถ",
+          "notes": [
+            "บอลเตะเองไม่ได้ มันโดนเตะ และมี by the boy บอกคนเตะ",
+            "ใช้ kicked"
+          ],
+          "answer": "The ball kicked by the boy hit a car."
+        },
+        {
+          "show": "The man _____ by the window is my boss. (working / worked)\nผู้ชายที่ทำงานอยู่ข้างหน้าต่างคือหัวหน้าฉัน",
+          "notes": [
+            "มี by เหมือนกัน แต่ by the window แปลว่า ข้างหน้าต่าง หน้าต่างไม่ได้ทำอะไรเขา",
+            "เขาทำงานเอง ใช้ working"
+          ],
+          "answer": "The man working by the window is my boss."
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำนามทำเองหรือโดนทำ ต้องเปลี่ยนกริยาในวงเล็บเป็นรูปไหน",
+        "groups": [
+          "V-ing",
+          "V3"
+        ],
+        "items": [
+          {
+            "text": "a girl (sing) _____ in the street",
+            "group": 0,
+            "why": "เด็กผู้หญิงร้องเพลงเอง ใช้ singing"
+          },
+          {
+            "text": "a song (sing) _____ by two girls",
+            "group": 1,
+            "why": "เพลงโดนร้อง ใช้ sung ซึ่งเป็น V3 ของ sing"
+          },
+          {
+            "text": "a road (go) _____ to the sea",
+            "group": 0,
+            "why": "ถนนทอดไปทะเลเอง ไม่มีใครจับมันไป ใช้ going"
+          },
+          {
+            "text": "a car (steal) _____ last night",
+            "group": 1,
+            "why": "รถโดนขโมย ใช้ stolen ซึ่งเป็น V3 ของ steal"
+          },
+          {
+            "text": "the family (live) _____ next door",
+            "group": 0,
+            "why": "ครอบครัวนั้นอยู่เอง ใช้ living"
+          },
+          {
+            "text": "a bag (make) _____ in Chiang Mai",
+            "group": 1,
+            "why": "กระเป๋าโดนทำขึ้นมา ใช้ made"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "who is, which was: ตัดก็ตัดทั้งคู่ เก็บก็เก็บทั้งคู่",
+      "paragraphs": [
+        "the man who is standing there ตัด who is ออกเหลือ the man standing there ความหมายเท่าเดิม ส่วน the letter which was signed ตัด which was ออกเหลือ the letter signed",
+        "ตัดครึ่งเดียวไม่ได้ who standing กับ which signed ในความหมายว่าโดนเซ็น จึงผิดทั้งคู่"
+      ],
+      "examples": [
+        {
+          "show": "The boy _____ over there is Ton. (who standing / standing)\nเด็กที่ยืนอยู่ตรงโน้นคือต้น",
+          "notes": [
+            "who standing ตัดแต่ is จึงขาดกริยาหลัง who",
+            "ใช้ standing หรือ who is standing"
+          ],
+          "answer": "The boy standing over there is Ton."
+        },
+        {
+          "show": "The letters _____ by Ms. Lee are ready. (which signed / signed)\nจดหมายที่คุณลีเซ็นพร้อมแล้ว",
+          "notes": [
+            "จดหมายโดนเซ็น พูดเต็มว่า which were signed",
+            "ตัดทั้งคู่เหลือ signed"
+          ],
+          "answer": "The letters signed by Ms. Lee are ready."
+        },
+        {
+          "show": "The woman _____ the letters is Ms. Lee. (signed / who signed)\nผู้หญิงที่เซ็นจดหมายคือคุณลี",
+          "notes": [
+            "คราวนี้ผู้หญิงเป็นคนเซ็นเอง signed ตัวนี้เป็น V2 ไม่ใช่ V3",
+            "ต้องมี who อยู่ข้างหน้า ใช้ who signed"
+          ],
+          "answer": "The woman who signed the letters is Ms. Lee."
+        }
+      ],
+      "list": [
+        "เรื่องที่ทำครั้งเดียวแล้วจบไป ใช้ who + V2 ชัดกว่า เช่น the man who broke the window (ผู้ชายที่ทำหน้าต่างแตก) ส่วน V-ing เหมาะกับเรื่องที่กำลังทำหรือเป็นอยู่ เช่น the man sitting there"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "มีคำเดียว วางหน้าคำนามได้เลย: a broken cup, a crying baby",
+      "paragraphs": [
+        "ถ้า V-ing หรือ V3 มาคำเดียว ไม่มีอะไรต่อท้าย ให้วางหน้าคำนามเหมือนคำคุณศัพท์ วิธีเลือกเหมือนเดิม ทำเองใช้ V-ing โดนทำใช้ V3"
+      ],
+      "examples": [
+        {
+          "show": "He drank from a _____ cup. (breaking / broken)\nเขาดื่มจากถ้วยที่แตก",
+          "notes": [
+            "ถ้วยโดนทำแตกไปแล้ว",
+            "ใช้ broken"
+          ],
+          "answer": "He drank from a broken cup."
+        },
+        {
+          "show": "The _____ baby wants milk. (crying / cried)\nทารกที่กำลังร้องไห้อยากกินนม",
+          "notes": [
+            "ทารกร้องเอง",
+            "ใช้ crying"
+          ],
+          "answer": "The crying baby wants milk."
+        },
+        {
+          "show": "Put the eggs in _____ water. (boiling / boiled)\nใส่ไข่ลงในน้ำเดือด",
+          "notes": [
+            "น้ำกำลังเดือดเอง",
+            "ใช้ boiling"
+          ],
+          "answer": "Put the eggs in boiling water."
+        },
+        {
+          "show": "I had a _____ egg for breakfast. (boiling / boiled)\nเช้านี้ฉันกินไข่ต้ม",
+          "notes": [
+            "คำเดียวกัน แต่ไข่โดนต้ม ไม่ได้เดือดเอง",
+            "ใช้ boiled"
+          ],
+          "answer": "I had a boiled egg for breakfast."
+        }
+      ],
+      "list": [
+        "มี V3 ไม่กี่คำที่ไม่ได้โดนใครทำ แต่แปลว่า เรื่องนั้นจบไปแล้ว เช่น fallen leaves (ใบไม้ที่ร่วงแล้ว) a retired teacher (ครูที่เกษียณแล้ว)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "boring น่าเบื่อ bored รู้สึกเบื่อ",
+      "paragraphs": [
+        "คำบอกความรู้สึกก็ใช้หลักเดียวกัน ตัวที่ทำให้คนอื่นรู้สึก ลงท้าย ing คนที่รู้สึกเอง ลงท้าย ed",
+        "ลองแปลเป็นไทย ถ้าใส่คำว่า น่า ได้ เช่น น่าเบื่อ น่าตกใจ ใช้ ing ถ้าใส่คำว่า รู้สึก ได้ เช่น รู้สึกเบื่อ ใช้ ed"
+      ],
+      "table": {
+        "head": [
+          "ทำให้รู้สึก ใช้ ing",
+          "คนที่รู้สึก ใช้ ed"
+        ],
+        "rows": [
+          [
+            "interesting น่าสนใจ",
+            "interested in สนใจ"
+          ],
+          [
+            "exciting น่าตื่นเต้น",
+            "excited ตื่นเต้น"
+          ],
+          [
+            "surprising น่าประหลาดใจ",
+            "surprised ประหลาดใจ"
+          ],
+          [
+            "tiring ทำให้เหนื่อย",
+            "tired เหนื่อย"
+          ],
+          [
+            "frightening น่ากลัว",
+            "frightened กลัว"
+          ],
+          [
+            "worrying น่าเป็นห่วง",
+            "worried เป็นห่วง"
+          ],
+          [
+            "shocking น่าตกใจ",
+            "shocked ตกใจ"
+          ],
+          [
+            "confusing ชวนให้งง",
+            "confused งง"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The film was _____. (boring / bored)\nหนังน่าเบื่อ",
+          "notes": [
+            "หนังทำให้คนดูเบื่อ",
+            "ใช้ boring"
+          ],
+          "answer": "The film was boring."
+        },
+        {
+          "show": "We were _____ after two hours. (boring / bored)\nผ่านไปสองชั่วโมง เราเริ่มเบื่อ",
+          "notes": [
+            "เราเป็นฝ่ายรู้สึกเบื่อ",
+            "ใช้ bored"
+          ],
+          "answer": "We were bored after two hours."
+        },
+        {
+          "show": "Our teacher is so _____ that the whole class falls asleep. (boring / bored)\nครูเราน่าเบื่อจนทั้งห้องหลับ",
+          "notes": [
+            "เป็นคนก็จริง แต่ครูเป็นตัวที่ทำให้นักเรียนเบื่อ",
+            "ใช้ boring จึงอย่าจำว่าคนใช้ ed เสมอ"
+          ],
+          "answer": "Our teacher is so boring that the whole class falls asleep."
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "ตัวที่ทำให้รู้สึก หรือคนที่รู้สึก เลือกคำลงท้าย",
+        "groups": [
+          "ลงท้าย ing",
+          "ลงท้าย ed"
+        ],
+        "items": [
+          {
+            "text": "The news was very (surprise) _____.",
+            "group": 0,
+            "why": "ข่าวทำให้คนประหลาดใจ ใช้ surprising"
+          },
+          {
+            "text": "We were (surprise) _____ by the news.",
+            "group": 1,
+            "why": "เราเป็นฝ่ายประหลาดใจ ใช้ surprised"
+          },
+          {
+            "text": "This map is (confuse) _____. We got lost twice.",
+            "group": 0,
+            "why": "แผนที่ชวนให้งง ใช้ confusing"
+          },
+          {
+            "text": "The (tire) _____ children fell asleep on the bus.",
+            "group": 1,
+            "why": "เด็กเป็นฝ่ายเหนื่อย ใช้ tired"
+          },
+          {
+            "text": "It was a long and (tire) _____ day.",
+            "group": 0,
+            "why": "วันนั้นทำให้เหนื่อย ใช้ tiring"
+          },
+          {
+            "text": "Are you (interest) _____ in music?",
+            "group": 1,
+            "why": "ถามว่าคุณสนใจไหม คุณเป็นฝ่ายรู้สึก ใช้ interested"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "V-ing หรือ V3 ขึ้นต้นประโยค: ดูประธานหลังจุลภาค",
+      "paragraphs": [
+        "Walking home, I saw a snake. (ตอนเดินกลับบ้าน ฉันเจองู) ครึ่งแรกไม่บอกว่าใครเดิน ให้ดูคำแรกหลังจุลภาค (,) คือ I ฉันจึงเป็นคนเดิน",
+        "ดูประธานตัวนั้นแล้วถามแบบเดิม มันทำเองใช้ V-ing มันโดนทำใช้ V3"
+      ],
+      "examples": [
+        {
+          "show": "_____ a noise, the dog woke up. (Hearing / Heard)\nพอได้ยินเสียง หมาก็ตื่น",
+          "notes": [
+            "หลังจุลภาคคือ the dog หมาได้ยินเอง",
+            "ใช้ Hearing"
+          ],
+          "answer": "Hearing a noise, the dog woke up."
+        },
+        {
+          "show": "_____ in hot water, this shirt gets smaller. (Washing / Washed)\nเสื้อตัวนี้ถ้าซักน้ำร้อนจะหด",
+          "notes": [
+            "หลังจุลภาคคือ this shirt เสื้อโดนซัก",
+            "ใช้ Washed"
+          ],
+          "answer": "Washed in hot water, this shirt gets smaller."
+        },
+        {
+          "show": "_____ is good for you. (Walking / Walked)\nการเดินดีต่อตัวคุณ",
+          "notes": [
+            "คราวนี้ไม่มีจุลภาค ช่องว่างเป็นประธานของ is",
+            "การเดินใช้ V-ing เป็นประธาน ใช้ Walking"
+          ],
+          "answer": "Walking is good for you."
+        }
+      ],
+      "list": [
+        "ถ้าจะบอกว่าไม่ ให้วาง not ไว้หน้า V-ing เช่น Not feeling well, he went home. (เขารู้สึกไม่สบาย เลยกลับบ้าน)",
+        "ระวังประธานหลังจุลภาคเป็นคนละตัว Walking home, the rain started. จะกลายเป็นฝนเดินกลับบ้าน ควรเขียนว่า When I was walking home, the rain started. (ตอนฉันเดินกลับบ้าน ฝนเริ่มตก)",
+        "ถ้าครึ่งแรกแปลว่า เพื่อจะ ใช้ to + V1 เช่น To save money, she walks to work. (เพื่อประหยัดเงิน เธอเดินไปทำงาน)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "Having + V3: ทำเรื่องแรกเสร็จ แล้วจึงทำอีกเรื่อง",
+      "paragraphs": [
+        "Having finished lunch, we went out. แปลว่า กินมื้อเที่ยงเสร็จแล้ว เราก็ออกไปข้างนอก ความหมายเท่ากับ After we had finished lunch, we went out.",
+        "ใช้เมื่อประธานหลังจุลภาคเป็นคนทำเรื่องแรกเอง"
+      ],
+      "examples": [
+        {
+          "show": "_____ the door, she went to bed. (Having locked / Locked)\nล็อกประตูเสร็จแล้วเธอก็เข้านอน",
+          "notes": [
+            "หลังจุลภาคคือ she เธอเป็นคนล็อก และล็อกก่อนเข้านอน",
+            "ใช้ Having locked ส่วน Locked เฉย ๆ แปลว่า เธอโดนล็อก"
+          ],
+          "answer": "Having locked the door, she went to bed."
+        },
+        {
+          "show": "_____ in the car, the dog barked. (Having locked / Locked)\nหมาโดนขังไว้ในรถ มันเลยเห่า",
+          "notes": [
+            "หลังจุลภาคคือ the dog หมาโดนล็อกไว้ ไม่ได้ล็อกเอง",
+            "ใช้ Locked"
+          ],
+          "answer": "Locked in the car, the dog barked."
+        },
+        {
+          "show": "She _____ the door and went to bed. (having locked / locked)\nเธอล็อกประตูแล้วเข้านอน",
+          "notes": [
+            "มี She อยู่หน้าช่องว่าง และมี and เชื่อมกับ went",
+            "ต้องเป็นกริยาหลักแบบเดียวกับ went ใช้ locked"
+          ],
+          "answer": "She locked the door and went to bed."
+        }
+      ],
+      "list": [
+        "Having been + V3 แปลว่า โดนทำไปแล้ว เช่น Having been washed, the car looked new. (รถล้างแล้วดูเหมือนใหม่) ถ้าคนทำเองไม่ใส่ been"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "have my hair cut: ให้คนอื่นทำให้ ใช้ have + ของ + V3",
+      "paragraphs": [
+        "I cut my hair. แปลว่า ฉันลงมือตัดผมเอง ส่วน I had my hair cut. แปลว่า ฉันไปให้ช่างตัดผม ไทยพูดว่า ไปตัดผม เหมือนกัน แต่อังกฤษต้องแยก (cut เขียนเหมือนกันทั้ง V1 V2 V3)",
+        "ดูคำที่อยู่ระหว่าง have กับช่องว่าง แล้วถามแบบเดิม มันโดนทำไหม ผมโดนตัด รถโดนล้าง จึงใช้ V3 จะใช้ get แทน have ก็ได้ เป็นภาษาพูดกว่า"
+      ],
+      "examples": [
+        {
+          "show": "We had the roof _____ last month. (repair / repaired)\nเดือนที่แล้วเราให้ช่างมาซ่อมหลังคา",
+          "notes": [
+            "หลัง had คือ the roof (หลังคา) หลังคาโดนซ่อม",
+            "ใช้ V3 คือ repaired"
+          ],
+          "answer": "We had the roof repaired last month."
+        },
+        {
+          "show": "She gets her car _____ every week. (washing / washed)\nเธอเอารถไปให้ร้านล้างทุกสัปดาห์",
+          "notes": [
+            "หลัง gets คือ her car รถโดนล้าง",
+            "ใช้ washed"
+          ],
+          "answer": "She gets her car washed every week."
+        },
+        {
+          "show": "I had my brother _____ the car. (wash / washed)\nฉันให้น้องชายล้างรถ",
+          "notes": [
+            "คราวนี้หลัง had เป็นคน และน้องชายเป็นคนล้างเอง",
+            "have + คน ตามด้วย V1 เหมือน make ใช้ wash"
+          ],
+          "answer": "I had my brother wash the car."
+        }
+      ],
+      "list": [
+        "ถ้าใช้ get กับคน ต้องมี to เช่น I got my brother to wash the car. (ฉันให้น้องชายล้างรถ)",
+        "ใช้กับเรื่องร้ายที่โดนทำก็ได้ ไม่ได้แปลว่าเราสั่ง เช่น We had our roof blown off in the storm. (พายุพัดหลังคาบ้านเราหลุดไป)"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "The old man _____ outside the bank sells toys _____ by his wife.\n(1) sits / made\n(2) sitting / making\n(3) sitting / made\n(4) is sitting / made",
+      "steps": [
+        "หากริยาหลักนอกช่องว่าง เจอ sells (ขาย) ช่องแรกจึงแค่บอกว่าชายแก่คนไหน",
+        "ตัดข้อ 1 sits กับข้อ 4 is sitting เพราะเป็นกริยาหลักอีกตัว เหลือ sitting",
+        "ช่องหลังอยู่หลัง toys (ของเล่น) ถามว่าของเล่นทำเองหรือโดนทำ มี by his wife (โดยภรรยา) มันโดนทำ ใช้ made"
+      ],
+      "answer": "ข้อ 3 sitting / made แปลว่า ชายแก่ที่นั่งอยู่หน้าธนาคารขายของเล่นที่ภรรยาทำ"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "The photos _____ by our guide were beautiful.\n(took / were taken / taking / taken)",
+      "given": [
+        "นอกช่องว่างมี were เป็นกริยาหลักแล้ว (were beautiful)",
+        "took กับ were taken เป็นกริยาหลัก ใส่ไปจะมีสองตัว ตัดทิ้ง เหลือ taking กับ taken"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "รูปถ่ายทำเองหรือโดนทำ",
+        "options": [
+          {
+            "text": "taken",
+            "why": "รูปโดนถ่าย และมี by our guide บอกคนถ่าย แปลว่า รูปที่ไกด์ของเราถ่ายสวยมาก"
+          },
+          {
+            "text": "taking",
+            "why": "taking แปลว่ารูปเป็นฝ่ายถ่ายเอง"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "The job sounded _____, so I called the number.",
+      "given": [
+        "sounded (ฟังดู) ตามด้วยคำคุณศัพท์ และประธานคือ The job (งาน)"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "interested",
+            "why": "interested แปลว่ารู้สึกสนใจ งานรู้สึกเองไม่ได้"
+          },
+          {
+            "text": "interest",
+            "why": "interest เป็นคำนามหรือกริยา แปลว่า ความสนใจ ทำให้สนใจ"
+          },
+          {
+            "text": "interesting",
+            "why": "งานทำให้คนสนใจ แปลว่า งานฟังดูน่าสนใจ ฉันเลยโทรไป"
+          },
+          {
+            "text": "interestingly",
+            "why": "หลัง sound ใช้คำคุณศัพท์ ไม่ใช้คำ ly"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The path _____ to the temple is very narrow.",
+        "options": [
+          {
+            "text": "goes",
+            "why": "goes เป็นกริยาหลักอีกตัว ชนกับ is"
+          },
+          {
+            "text": "going",
+            "why": "ทางทอดไปเอง ใช้ V-ing แปลว่า ทางที่ไปวัดแคบมาก"
+          },
+          {
+            "text": "gone",
+            "why": "ทางไม่ได้โดนพาไป"
+          },
+          {
+            "text": "which going",
+            "why": "ตัดแต่ is ไม่ได้ ต้องเป็น which is going หรือ which goes"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "_____ all her money, the tourist had to walk back to the hotel.",
+        "options": [
+          {
+            "text": "Lost",
+            "why": "Lost แปลว่า โดนทำหาย หรือหลงทาง และตามด้วย all her money ไม่ได้"
+          },
+          {
+            "text": "Having been lost",
+            "why": "Having been + V3 แปลว่าตัวนักท่องเที่ยวโดนทำหาย"
+          },
+          {
+            "text": "She lost",
+            "why": "มีประธานใหม่ She แต่ไม่มีคำเชื่อมกับครึ่งหลัง"
+          },
+          {
+            "text": "Having lost",
+            "why": "นักท่องเที่ยวทำเงินหายก่อน แล้วจึงต้องเดิน แปลว่า ทำเงินหายหมดแล้ว นักท่องเที่ยวเลยต้องเดินกลับโรงแรม"
+          }
+        ],
+        "answer": 3
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี เติม who is หรือ which was กลับเข้าไป",
+    "question": "The students _____ for the bus are from Laos.\n(1) wait\n(2) waiting\n(3) are waiting\n(4) waited",
+    "steps": [
+      "หากริยาหลักนอกช่องว่าง เจอ are (are from Laos) ตัด wait กับ are waiting ที่จะเป็นกริยาหลักซ้ำ เหลือ waiting กับ waited",
+      "ลองเติมคำที่ตัดไปกลับเข้ามา the students who are waiting (นักเรียนที่กำลังรอ) ได้ความ",
+      "ลองอีกตัว the students who are waited แปลว่า นักเรียนที่โดนรอ ไม่ได้ความ",
+      "เหลือ waiting"
+    ],
+    "answer": "ข้อ 2 waiting แปลว่า นักเรียนที่รอรถเมล์อยู่มาจากลาว"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gpt-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.participle",
+        "stem": "The girl _____ the piano is my niece.",
+        "choices": [
+          "plays",
+          "played",
+          "playing",
+          "is playing"
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาหลักคือ is (is my niece) ช่องว่างบอกว่าเด็กคนไหน",
+          "เด็กเล่นเปียโนเอง ใช้ V-ing",
+          "แปลว่า เด็กผู้หญิงที่เล่นเปียโนอยู่เป็นหลานสาวฉัน"
+        ],
+        "trap": "อ่านแค่ครึ่งแรก แล้วตอบ is playing",
+        "why": [
+          "plays เป็นกริยาหลักอีกตัว ชนกับ is",
+          "เด็กไม่ได้โดนเล่น และถ้าเป็น V2 ก็ชนกับ is",
+          "มีกริยาหลัก is แล้ว และเด็กเล่นเอง ใช้ playing",
+          "มี is สองตัวในประโยคเดียว ไม่มีคำเชื่อม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.participle",
+        "stem": "It was a very _____ film. I fell asleep.",
+        "choices": [
+          "bored",
+          "bore",
+          "bores",
+          "boring"
+        ],
+        "answer": 3,
+        "steps": [
+          "หนังเป็นตัวที่ทำให้หลับ",
+          "ตัวที่ทำให้รู้สึก ลงท้าย ing ใช้ boring",
+          "แปลว่า หนังน่าเบื่อมาก ฉันหลับไปเลย"
+        ],
+        "trap": "คนพูดรู้สึกเบื่อ จึงเลือก bored",
+        "why": [
+          "bored ใช้กับคนที่รู้สึกเบื่อ หนังรู้สึกไม่ได้",
+          "หน้า film ต้องเป็นคำบอกลักษณะ ไม่ใช่กริยา",
+          "bores เป็นกริยา วางหน้าคำนามไม่ได้",
+          "หนังทำให้คนดูเบื่อ ใช้ boring"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.participle",
+        "stem": "We live in a house _____ by my grandfather.",
+        "choices": [
+          "built",
+          "building",
+          "builds",
+          "was built"
+        ],
+        "answer": 0,
+        "steps": [
+          "กริยาหลักคือ live ช่องว่างบอกว่าบ้านหลังไหน",
+          "บ้านโดนสร้างโดยปู่ ใช้ V3 คือ built",
+          "แปลว่า เราอยู่ในบ้านที่ปู่สร้าง"
+        ],
+        "trap": "รู้ว่าโดนทำ แล้วใส่ was built ทั้งที่มีกริยาหลักแล้ว",
+        "why": [
+          "บ้านโดนสร้าง และมี by บอกคนสร้าง ใช้ V3",
+          "building แปลว่าบ้านเป็นฝ่ายสร้าง",
+          "builds เป็นกริยาหลักอีกตัว ชนกับ live",
+          "มีกริยาหลัก live แล้ว was built จะเป็นตัวที่สองที่ไม่มีคำเชื่อม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.participle",
+        "stem": "Don't sit on that _____ chair. One of its legs is missing.",
+        "choices": [
+          "breaking",
+          "broken",
+          "broke",
+          "break"
+        ],
+        "answer": 1,
+        "steps": [
+          "ช่องว่างอยู่หน้า chair คำเดียว บอกว่าเก้าอี้แบบไหน",
+          "ขาหายไปข้างหนึ่งแล้ว คือพังไปแล้ว ใช้ V3 คือ broken",
+          "แปลว่า อย่านั่งเก้าอี้พังตัวนั้น ขาหายไปข้างหนึ่ง"
+        ],
+        "trap": "จำ V2 กับ V3 ของ break สลับกัน",
+        "why": [
+          "breaking แปลว่า กำลังพังหรือกำลังทำให้พัง แต่ขามันหายไปแล้ว",
+          "เก้าอี้โดนทำพังไปแล้ว ใช้ V3",
+          "broke เป็น V2 วางหน้าคำนามไม่ได้",
+          "break เป็น V1 วางหน้าคำนามไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.participle",
+        "stem": "My brother is very _____ in old coins.",
+        "choices": [
+          "interested",
+          "interesting",
+          "interest",
+          "interests"
+        ],
+        "answer": 0,
+        "steps": [
+          "พี่ชายเป็นคนที่รู้สึก ลงท้าย ed",
+          "ข้างหลังมี in คู่ของมันคือ interested in (สนใจ)",
+          "แปลว่า พี่ชายฉันสนใจเหรียญเก่ามาก"
+        ],
+        "trap": "แปลว่า สนใจ แล้วเลือก interesting",
+        "why": [
+          "พี่ชายเป็นฝ่ายสนใจ และ interested คู่กับ in",
+          "interesting แปลว่า น่าสนใจ และไม่ใช้คู่กับ in",
+          "หลัง is very ต้องเป็นคำคุณศัพท์",
+          "interests เป็นกริยาหรือคำนาม ใช้หลัง is very ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.participle",
+        "stem": "There are two police officers _____ outside your house.",
+        "choices": [
+          "stand",
+          "are standing",
+          "who standing",
+          "standing"
+        ],
+        "answer": 3,
+        "steps": [
+          "กริยาหลักคือ are ที่อยู่หลัง There",
+          "ตำรวจยืนเอง ใช้ standing",
+          "แปลว่า มีตำรวจสองคนยืนอยู่หน้าบ้านคุณ"
+        ],
+        "trap": "ไม่นับ are หลัง There เป็นกริยาหลัก",
+        "why": [
+          "stand เป็นกริยาหลักอีกตัว ชนกับ are",
+          "มี are แล้วหลัง There จะซ้ำกัน",
+          "หลัง who ต้องมี are ด้วย คือ who are standing",
+          "กริยาหลักคือ are หลัง There และตำรวจยืนเอง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.participle",
+        "stem": "The books _____ by the children yesterday are on the floor.",
+        "choices": [
+          "reading",
+          "were read",
+          "read",
+          "which read"
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาหลักคือ are (are on the floor)",
+          "หนังสือโดนอ่าน ใช้ V3 ซึ่ง read เขียนเหมือนกันทั้งสามรูป",
+          "แปลว่า หนังสือที่เด็ก ๆ อ่านเมื่อวานอยู่บนพื้น"
+        ],
+        "trap": "เห็น read แล้วคิดว่าเป็น V1 จึงตัดทิ้ง",
+        "why": [
+          "reading แปลว่าหนังสือเป็นฝ่ายอ่าน",
+          "ข้างหลังมี are เป็นกริยาหลักแล้ว were read จะซ้ำ",
+          "read ตัวนี้เป็น V3 หนังสือโดนอ่าน",
+          "ตัดแต่ were ไม่ได้ ต้องเป็น which were read"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.participle",
+        "stem": "Which marked part is NOT correct?\n\nThe [(A) woman] [(B) carried] two heavy bags [(C) is] my [(D) aunt].",
+        "choices": [
+          "(A) woman",
+          "(B) carried",
+          "(C) is",
+          "(D) aunt"
+        ],
+        "answer": 1,
+        "steps": [
+          "กริยาหลักคือ is ส่วน carried (ถือ) เป็นกริยาหลักอีกตัวที่ไม่มีคำเชื่อม",
+          "ผู้หญิงถือเอง แก้เป็น carrying หรือ who carried",
+          "แปลว่า ผู้หญิงที่ถือกระเป๋าหนักสองใบเป็นป้าฉัน"
+        ],
+        "trap": "เห็น carried แล้วคิดว่าเป็นกริยาหลัก จึงไปแก้ is",
+        "why": [
+          "ผู้หญิงคนเดียว เข้ากับ is",
+          "ต้องเป็น carrying ผู้หญิงถือเอง และมี is เป็นกริยาหลักแล้ว",
+          "is เป็นกริยาหลักของ The woman ถูกแล้ว",
+          "my aunt (ป้าฉัน) ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gpt-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "_____ down the stairs, she dropped her phone.",
+        "choices": [
+          "Ran",
+          "She ran",
+          "To running",
+          "Running"
+        ],
+        "answer": 3,
+        "steps": [
+          "ครึ่งแรกไม่มีประธานของตัวเอง ดูหลังจุลภาค คือ she",
+          "เธอวิ่งเอง ใช้ Running",
+          "แปลว่า ตอนวิ่งลงบันได เธอทำโทรศัพท์ตก"
+        ],
+        "trap": "เห็น dropped เป็นอดีต แล้วเลือก Ran ให้เข้ากัน",
+        "why": [
+          "V2 ขึ้นต้นโดยไม่มีประธานไม่ได้",
+          "มีสองประโยคเต็ม แต่ไม่มีคำเชื่อม",
+          "to + V1 ใช้ run ไม่เติม ing",
+          "หลังจุลภาคคือ she เธอวิ่งเอง ใช้ V-ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "_____ in three languages, the sign is easy for tourists to read.",
+        "choices": [
+          "Writing",
+          "Written",
+          "Wrote",
+          "Having written"
+        ],
+        "answer": 1,
+        "steps": [
+          "หลังจุลภาคคือ the sign (ป้าย)",
+          "ป้ายเขียนเองไม่ได้ มันโดนเขียน ใช้ Written",
+          "แปลว่า ป้ายเขียนไว้สามภาษา นักท่องเที่ยวจึงอ่านง่าย"
+        ],
+        "trap": "เห็นว่าอยู่ต้นประโยคแล้วเลือก V-ing ทันที",
+        "why": [
+          "Writing แปลว่าป้ายเป็นฝ่ายเขียน",
+          "หลังจุลภาคคือ the sign ป้ายโดนเขียน ใช้ V3",
+          "V2 ขึ้นต้นโดยไม่มีประธานไม่ได้",
+          "Having written แปลว่าป้ายเขียนเองเสร็จแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "_____ the dishes, he sat down and turned on the TV.",
+        "choices": [
+          "Having washed",
+          "Washed",
+          "Having been washed",
+          "He washed"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลังจุลภาคคือ he เขาเป็นคนล้างเอง",
+          "ล้างเสร็จก่อนแล้วจึงนั่ง ใช้ Having + V3",
+          "แปลว่า ล้างจานเสร็จแล้ว เขาก็นั่งลงเปิดทีวี"
+        ],
+        "trap": "เห็นว่าเป็นอดีต แล้วเลือก Washed",
+        "why": [
+          "เขาล้างจานเสร็จก่อน แล้วจึงนั่ง",
+          "Washed แปลว่าตัวเขาโดนล้าง",
+          "Having been washed แปลว่าตัวเขาโดนล้างไปแล้ว",
+          "เป็นประโยคเต็ม แต่ไม่มีคำเชื่อมกับครึ่งหลัง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "Anyone _____ this door without a key will set off the alarm.",
+        "choices": [
+          "opens",
+          "opened",
+          "opening",
+          "is opening"
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาหลักคือ will set off (จะทำให้สัญญาณดัง)",
+          "Anyone (ใครก็ตาม) เป็นคนเปิดเอง ใช้ opening",
+          "แปลว่า ใครเปิดประตูนี้โดยไม่มีกุญแจ สัญญาณเตือนภัยจะดัง"
+        ],
+        "trap": "อ่าน Anyone opens แล้วลื่นหู จึงไม่ดู will ข้างหลัง",
+        "why": [
+          "opens เป็นกริยาหลักอีกตัว ชนกับ will set off",
+          "ถ้าเป็น V3 จะแปลว่าคนโดนเปิด",
+          "กริยาหลักคือ will set off และคนเปิดเอง ใช้ V-ing",
+          "is opening เป็นกริยาหลักอีกตัว ไม่มีคำเชื่อม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "The bus ride was so _____ that we went straight to bed.",
+        "choices": [
+          "tired",
+          "tiring",
+          "tire",
+          "tires"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประธานคือ The bus ride (การนั่งรถเมล์)",
+          "มันทำให้เราเหนื่อย ใช้ tiring",
+          "แปลว่า นั่งรถเมล์มาเหนื่อยมากจนเราตรงไปนอนเลย"
+        ],
+        "trap": "เห็น we แล้วคิดว่าพูดถึงความรู้สึกของเรา",
+        "why": [
+          "tired ใช้กับคนที่รู้สึกเหนื่อย แต่ประธานคือ The bus ride",
+          "การนั่งรถทำให้เราเหนื่อย ใช้ tiring",
+          "หลัง was so ต้องเป็นคำคุณศัพท์",
+          "tires เป็นกริยาหรือยางรถ ใช้หลัง was so ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "The boxes _____ to our office this morning are still at the door.",
+        "choices": [
+          "sending",
+          "were sent",
+          "sent",
+          "which sent"
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาหลักคือ are (are still at the door)",
+          "กล่องโดนส่งมา ใช้ sent",
+          "แปลว่า กล่องที่ส่งมาที่สำนักงานเราเมื่อเช้ายังอยู่หน้าประตู"
+        ],
+        "trap": "เห็น this morning แล้วคิดว่าต้องมี were",
+        "why": [
+          "sending แปลว่ากล่องเป็นฝ่ายส่ง",
+          "ข้างหลังมี are เป็นกริยาหลักแล้ว",
+          "กล่องโดนส่งมา ใช้ V3",
+          "ตัดแต่ were ไม่ได้ ต้องเป็น which were sent"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "The man _____ our wall uses paint _____ in Japan.",
+        "choices": [
+          "painting / making",
+          "paints / made",
+          "painted / making",
+          "painting / made"
+        ],
+        "answer": 3,
+        "steps": [
+          "กริยาหลักคือ uses (ใช้) ช่องแรกผู้ชายทาสีเอง ใช้ painting",
+          "ช่องหลังอยู่หลัง paint (สี) สีโดนผลิต ใช้ made",
+          "แปลว่า ผู้ชายที่ทาสีกำแพงให้เราใช้สีที่ผลิตในญี่ปุ่น"
+        ],
+        "trap": "ทำช่องแรกถูก แล้วใส่ V-ing ซ้ำในช่องหลัง",
+        "why": [
+          "ช่องหลัง สีผลิตเองไม่ได้",
+          "ช่องแรก paints เป็นกริยาหลักอีกตัว ชนกับ uses",
+          "ช่องแรกแปลว่าผู้ชายโดนทาสี ช่องหลังแปลว่าสีผลิตเอง",
+          "ผู้ชายทาสีเอง ส่วนสีโดนผลิต"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "Which sentence has a mistake?",
+        "choices": [
+          "The boy who sitting next to me is from Nan.",
+          "The bread sold in this shop is fresh.",
+          "There is a cat sleeping on your car.",
+          "The man who sold me this phone was honest."
+        ],
+        "answer": 0,
+        "steps": [
+          "who sitting มี who แต่ไม่มี is",
+          "ที่ถูกคือ The boy sitting next to me หรือ The boy who is sitting next to me",
+          "แปลว่า เด็กผู้ชายที่นั่งข้างฉันมาจากน่าน"
+        ],
+        "trap": "เห็น sold สองประโยค แล้วคิดว่าต้องผิดสักอัน",
+        "why": [
+          "หลัง who ต้องมี is ด้วย หรือตัด who ออกไปเลย",
+          "ขนมปังโดนขาย ใช้ sold ถูกแล้ว",
+          "แมวนอนเอง ใช้ sleeping ถูกแล้ว",
+          "ผู้ชายขายเอง มี who กับ V2 ครบแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gpt-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.participle",
+        "stem": "A: \"The man was frightening.\"\nB: \"The man was frightened.\"\n\nWho felt afraid?",
+        "choices": [
+          "A: the man; B: other people",
+          "A: the man; B: the man",
+          "A: other people; B: other people",
+          "A: other people; B: the man"
+        ],
+        "answer": 3,
+        "steps": [
+          "A frightening แปลว่า น่ากลัว คนอื่นจึงเป็นฝ่ายกลัว",
+          "B frightened แปลว่า รู้สึกกลัว ตัวผู้ชายกลัวเอง"
+        ],
+        "trap": "คิดว่าประธานเป็นคน จึงเป็นคนที่รู้สึกเสมอ",
+        "why": [
+          "สลับกัน ing คือตัวที่ทำให้คนอื่นรู้สึก",
+          "ใน A ผู้ชายน่ากลัว คนที่กลัวคือคนอื่น",
+          "ใน B ผู้ชายเป็นคนกลัวเอง",
+          "frightening ทำให้คนอื่นกลัว frightened คือตัวเขากลัว"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "gpt-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.participle",
+        "stem": "Not _____ what to say, I just smiled.",
+        "choices": [
+          "knowing",
+          "knew",
+          "known",
+          "know"
+        ],
+        "answer": 0,
+        "steps": [
+          "ครึ่งแรกไม่มีประธาน ดูหลังจุลภาคคือ I",
+          "ฉันเป็นฝ่ายไม่รู้ ใช้ Not knowing",
+          "แปลว่า ฉันไม่รู้จะพูดอะไร เลยได้แต่ยิ้ม"
+        ],
+        "trap": "เห็น smiled เป็นอดีต แล้วเลือก knew",
+        "why": [
+          "หลังจุลภาคคือ I ฉันไม่รู้เอง ใช้ not + V-ing",
+          "V2 ขึ้นต้นโดยไม่มีประธานไม่ได้",
+          "Not known แปลว่าไม่มีใครรู้จักฉัน และตามด้วย what to say ไม่ได้",
+          "หลัง not ตรงนี้ต้องเป็น V-ing เพราะครึ่งแรกไม่มีประธาน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.participle",
+        "stem": "The food _____ on the plane _____ cold.",
+        "choices": [
+          "was served / was",
+          "served / was",
+          "serving / was",
+          "served / being"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคต้องมีกริยาหลักหนึ่งตัว ช่องหลังหน้า cold ใช้ was",
+          "ช่องแรกบอกว่าอาหารไหน อาหารโดนเสิร์ฟ ใช้ served",
+          "แปลว่า อาหารที่เสิร์ฟบนเครื่องบินเย็นชืด"
+        ],
+        "trap": "ใส่ was ทั้งสองช่องเพราะแปลได้ความทั้งคู่",
+        "why": [
+          "มี was สองตัว ไม่มีคำเชื่อม",
+          "อาหารโดนเสิร์ฟ ใช้ served แล้วกริยาหลักคือ was",
+          "serving แปลว่าอาหารเป็นฝ่ายเสิร์ฟ",
+          "being เดี่ยว ๆ เป็นกริยาหลักไม่ได้ ประโยคจึงไม่มีกริยาหลัก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gpt-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.participle",
+        "stem": "_____ from the top of the hill, our house looks like a toy.",
+        "choices": [
+          "Seeing",
+          "Saw",
+          "Seen",
+          "Having seen"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลังจุลภาคคือ our house (บ้านเรา) ไม่ใช่คนมอง",
+          "บ้านโดนมองจากบนเขา ใช้ Seen",
+          "แปลว่า มองจากยอดเขา บ้านเราดูเหมือนของเล่น"
+        ],
+        "trap": "คิดว่าคนเป็นคนมอง จึงเลือก Seeing ไม่ได้ดูประธานหลังจุลภาค",
+        "why": [
+          "Seeing แปลว่าบ้านเป็นฝ่ายมอง",
+          "V2 ขึ้นต้นโดยไม่มีประธานไม่ได้",
+          "หลังจุลภาคคือ our house บ้านโดนมอง ใช้ V3",
+          "Having seen แปลว่าบ้านมองเห็นเสร็จแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-participle-t01",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "Put these words in the right order.\n\nis / my neighbour / washing / the man / the car",
+        "choices": [
+          "The man is washing the car my neighbour.",
+          "The man washing is the car my neighbour.",
+          "The man washing the car is my neighbour.",
+          "The man the car washing is my neighbour."
+        ],
+        "answer": 2,
+        "steps": [
+          "มี is ตัวเดียว ใช้กับ my neighbour (เพื่อนบ้านฉัน)",
+          "ที่เหลือ washing the car (ที่ล้างรถ) วางติดหลัง The man",
+          "แปลว่า ผู้ชายที่ล้างรถอยู่เป็นเพื่อนบ้านฉัน"
+        ],
+        "trap": "เอา is ไปติดกับ washing แล้ว my neighbour ไม่มีที่อยู่",
+        "why": [
+          "my neighbour ลอยอยู่ท้ายประโยค ไม่มีกริยา",
+          "the car ต้องติดกับ washing เพราะเป็นของที่ล้าง",
+          "washing the car บอกว่าผู้ชายคนไหน แล้วต่อด้วย is",
+          "washing ต้องมาก่อนของที่ล้าง"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-participle-t02",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "\"The bridge _____ is very old.\"\n\nWhich words fit the blank?\n\n(1) made of wood\n(2) making of wood\n(3) which is made of wood\n(4) which made of wood",
+        "choices": [
+          "(1) and (3)",
+          "(1) and (4)",
+          "(3) only",
+          "(2) and (3)"
+        ],
+        "answer": 0,
+        "steps": [
+          "สะพานโดนทำจากไม้ ต้องเป็น V3 คือ made",
+          "which is made ตัดทั้ง which is ได้เป็น made แต่ตัดครึ่งเดียวไม่ได้",
+          "แปลว่า สะพานที่ทำจากไม้เก่ามาก"
+        ],
+        "trap": "เห็น which made แล้วคิดว่าตัด is ได้",
+        "why": [
+          "ตัด which is ทั้งคู่ หรือเก็บไว้ทั้งคู่ ใช้ได้ทั้งสองแบบ",
+          "(4) ตัดแต่ is จึงขาดกริยาที่บอกว่าโดนทำ",
+          "(1) ก็ใช้ได้ คือ (3) ที่ตัด which is ออก",
+          "(2) สะพานไม่ได้เป็นฝ่ายทำ"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-participle-t03",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.participle",
+        "stem": "the trip / my grandmother / the news / the little girl / the game\n\nHow many of these can come before \"was very excited\"?",
+        "choices": [
+          "Three",
+          "Two",
+          "Five",
+          "One"
+        ],
+        "answer": 1,
+        "steps": [
+          "excited แปลว่า รู้สึกตื่นเต้น ต้องเป็นคน",
+          "คนคือ my grandmother กับ the little girl",
+          "the trip, the news, the game ใช้ was exciting (น่าตื่นเต้น)"
+        ],
+        "trap": "นับของที่ทำให้ตื่นเต้นแทนคนที่ตื่นเต้น",
+        "why": [
+          "การเดินทาง ข่าว และเกม ทำให้ตื่นเต้นได้ แต่ต้องใช้ exciting",
+          "my grandmother กับ the little girl เป็นคน รู้สึกตื่นเต้นได้",
+          "ของสามอย่างรู้สึกเองไม่ได้",
+          "คนมีสองคน คือยายกับเด็กผู้หญิง"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-participle-t04",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.participle",
+        "stem": "You are watching football with a friend. The score is 4:4, and there is one minute left.\n\nWhat do you say about the game?",
+        "choices": [
+          "This game is so excited!",
+          "This game is so excitement!",
+          "This game excited so!",
+          "This game is so exciting!"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประธานคือ This game เกมทำให้เราตื่นเต้น",
+          "ใช้ exciting",
+          "แปลว่า เกมนี้ตื่นเต้นมาก"
+        ],
+        "trap": "รู้สึกตื่นเต้นเอง จึงพูดว่าเกม excited",
+        "why": [
+          "เกมรู้สึกตื่นเต้นเองไม่ได้",
+          "excitement แปลว่า ความตื่นเต้น เป็นคำนาม ใช้หลัง so ไม่ได้",
+          "so วางท้ายแบบนี้ไม่ได้ และเกมยังไม่จบ",
+          "เกมทำให้คนดูตื่นเต้น"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-participle-t05",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "The missing word is \"stolen.\"\n\nWhich sentence is it?",
+        "choices": [
+          "The police caught a man _____ a bike.",
+          "Somebody _____ my bike last night.",
+          "The police found a bike _____ from my school.",
+          "He tried to _____ my bike."
+        ],
+        "answer": 2,
+        "steps": [
+          "stolen เป็น V3 ใช้เมื่อคำนามข้างหน้าโดนทำ",
+          "a bike โดนขโมยจากโรงเรียน",
+          "แปลว่า ตำรวจเจอจักรยานที่โดนขโมยไปจากโรงเรียนฉัน"
+        ],
+        "trap": "เห็น last night เป็นอดีต แล้วเลือกประโยคนั้น",
+        "why": [
+          "ผู้ชายขโมยเอง ต้องใช้ stealing",
+          "ยังไม่มีกริยาหลัก ต้องใช้ V2 คือ stole",
+          "จักรยานโดนขโมย ใช้ V3",
+          "หลัง tried to ใช้ V1 คือ steal"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-participle-t06",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.participle",
+        "stem": "Which sentence goes with the right fact?",
+        "choices": [
+          "The dog following the man was brown. / The man was behind the dog.",
+          "The letter written to Ann was long. / Ann wrote a letter.",
+          "Having paid, Dan left. / Dan left before he paid.",
+          "The man bitten by the dog is my uncle. / The dog bit my uncle."
+        ],
+        "answer": 3,
+        "steps": [
+          "ดูทีละประโยคว่าคำนามทำเองหรือโดนทำ",
+          "The man bitten by the dog ผู้ชายโดนกัด คนกัดคือหมา",
+          "ผู้ชายคนนั้นคือลุง จึงแปลว่า หมากัดลุงฉัน"
+        ],
+        "trap": "อ่าน written to เป็น written by",
+        "why": [
+          "หมาเป็นฝ่ายตาม หมาจึงอยู่ข้างหลัง",
+          "written to Ann คือเขียนถึงแอน คนอื่นเขียน",
+          "Having paid คือจ่ายเสร็จก่อน แล้วจึงไป",
+          "bitten by the dog คือผู้ชายโดนหมากัด"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-participle-t07",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "\"The man painting the gate is my uncle.\"\n\nWhy do we not say \"is painting\" here?",
+        "choices": [
+          "The gate is finished.",
+          "The sentence already has a main verb.",
+          "A gate cannot paint.",
+          "My uncle is not at home."
+        ],
+        "answer": 1,
+        "steps": [
+          "หากริยาหลัก เจอ is ใน is my uncle",
+          "painting the gate แค่บอกว่าผู้ชายคนไหน จึงไม่มี is ของตัวเอง",
+          "แปลว่า ผู้ชายที่ทาสีประตูรั้วอยู่เป็นลุงฉัน"
+        ],
+        "trap": "คิดว่า V-ing ต้องมี is ทุกครั้ง",
+        "why": [
+          "ประโยคไม่ได้บอกว่าทาเสร็จแล้ว",
+          "กริยาหลักคือ is หน้า my uncle มีอีกตัวไม่ได้",
+          "คนทาคือ The man ไม่ใช่ประตูรั้ว",
+          "อยู่บ้านหรือไม่ ไม่เกี่ยวกับรูปกริยา"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-participle-t08",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "A: \"I know the woman photographed by Dan.\"\nB: \"I know the woman photographing Dan.\"\n\nWho has the camera?",
+        "choices": [
+          "A: Dan; B: the woman",
+          "A: the woman; B: Dan",
+          "A: Dan; B: Dan",
+          "A: the woman; B: the woman"
+        ],
+        "answer": 0,
+        "steps": [
+          "A photographed by Dan โดนแดนถ่ายรูป คนถือกล้องคือแดน",
+          "B photographing Dan กำลังถ่ายรูปแดน คนถือกล้องคือผู้หญิง"
+        ],
+        "trap": "เห็น Dan อยู่ท้ายทั้งสองประโยค แล้วตอบเหมือนกัน",
+        "why": [
+          "A ผู้หญิงโดนแดนถ่าย B ผู้หญิงถ่ายแดน",
+          "สลับกัน V3 คือโดนทำ V-ing คือทำเอง",
+          "ใน B ผู้หญิงเป็นคนถ่ายเอง เพราะใช้ V-ing",
+          "ใน A มี by Dan คนถ่ายคือแดน"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-participle-t09",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "People _____ near the airport often complain about the noise.",
+        "choices": [
+          "live",
+          "lived",
+          "who living",
+          "living"
+        ],
+        "answer": 3,
+        "steps": [
+          "กริยาหลักคือ complain (บ่น)",
+          "คนอาศัยอยู่เอง ใช้ living",
+          "แปลว่า คนที่อยู่ใกล้สนามบินมักบ่นเรื่องเสียงดัง"
+        ],
+        "trap": "อ่าน People live near the airport แล้วคิดว่าจบประโยค",
+        "why": [
+          "live เป็นกริยาหลักอีกตัว ชนกับ complain",
+          "ถ้าเป็น V3 คนไม่ได้โดนอยู่ ถ้าเป็น V2 ก็ชนกับ complain",
+          "ต้องเป็น who live หรือ who are living",
+          "กริยาหลักคือ complain และคนอยู่เอง ใช้ living"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-participle-t10",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.participle",
+        "stem": "\"The cakes making by my aunt sell very fast.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Change \"making\" to \"made.\"",
+          "Change \"sell\" to \"sold by.\"",
+          "Change \"making\" to \"are made.\"",
+          "Change \"by\" to \"with.\""
+        ],
+        "answer": 0,
+        "steps": [
+          "The cakes ทำตัวเองไม่ได้ มันโดนทำ",
+          "ใช้ V3 คือ made",
+          "แปลว่า เค้กที่ป้าฉันทำขายดีมาก"
+        ],
+        "trap": "รู้ว่าโดนทำ แล้วใส่ are made ทั้งที่มี sell แล้ว",
+        "why": [
+          "เค้กโดนทำ มี by my aunt บอกคนทำ",
+          "กริยาหลักจะหายไป และ making ยังผิดอยู่",
+          "จะชนกับ sell ที่เป็นกริยาหลักแล้ว",
+          "my aunt เป็นคนทำ ใช้ by ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-participle-t11",
+        "skill": "en-grammar",
+        "pattern": "en-grammar.participle",
+        "level": 3,
+        "stem": "My watch has stopped. I need to have it _____.",
+        "choices": [
+          "repair",
+          "repaired",
+          "repairing",
+          "to repair"
+        ],
+        "answer": 1,
+        "steps": [
+          "หลัง have คือ it หมายถึงนาฬิกา (my watch)",
+          "นาฬิกาโดนซ่อม ใช้ V3 คือ repaired",
+          "แปลว่า นาฬิกาฉันหยุดเดิน ต้องเอาไปให้ช่างซ่อม"
+        ],
+        "trap": "เห็น need to แล้วคิดว่าช่องว่างต้องเป็น V1",
+        "why": [
+          "repair ใช้เมื่อหลัง have เป็นคนซ่อม แต่ it คือนาฬิกา",
+          "it คือนาฬิกา มันโดนซ่อม ใช้ have + ของ + V3",
+          "repairing แปลว่านาฬิกาเป็นฝ่ายซ่อม",
+          "have + ของ ไม่ตามด้วย to"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-participle-t12",
+        "skill": "en-grammar",
+        "pattern": "en-grammar.participle",
+        "level": 4,
+        "stem": "Sentence A = \"Nid painted her house.\"\nSentence B = \"Nid had her house painted.\"\n\nIn which sentence did somebody else do the work?",
+        "choices": [
+          "Only B",
+          "Only A",
+          "Both A and B",
+          "Neither A nor B"
+        ],
+        "answer": 0,
+        "steps": [
+          "A หลัง Nid เป็น painted เลย แปลว่า นิดทาสีบ้านเอง",
+          "B เป็น had + her house + V3 แปลว่า นิดให้ช่างมาทาสีบ้าน",
+          "คนอื่นทำคือ B"
+        ],
+        "trap": "ไทยพูดว่า นิดทาสีบ้าน ได้ทั้งสองแบบ จึงคิดว่าแปลเหมือนกัน",
+        "why": [
+          "had her house painted คือนิดให้คนอื่นมาทาสีให้",
+          "ใน A นิดทาสีเอง",
+          "ใน A ไม่มีคนอื่น Nid เป็นคนทำ painted",
+          "ใน B บ้านอยู่ระหว่าง had กับ painted คือบ้านโดนทาสีโดยคนอื่น"
+        ],
+        "form": "compare"
+      }
+    ]
+  }
+}

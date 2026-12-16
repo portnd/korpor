@@ -334,4 +334,5 @@ const equation: Template[] = [
   }),
 ];
 
-export const mathTemplates: Template[] = [...percent, ...ratio, ...rate, ...numberSense, ...equation];
+/** Replaced by the templates in math-classic.ts. They stay as they are, so that questions already answered still open. */
+export const mathTemplates: Template[] = [...percent, ...ratio, ...rate, ...numberSense, ...equation].map((t): Template => ({ ...t, retired: true }));

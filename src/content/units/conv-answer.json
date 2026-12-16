@@ -1,0 +1,1546 @@
+{
+  "id": "conv-answer",
+  "skill": "en-conversation",
+  "order": 1001,
+  "title": "บทสนทนา 2 บรรทัด: เขาถามอะไร ต้องตอบแบบไหน",
+  "minutes": 15,
+  "goal": "เห็นคำถามแล้วรู้ว่าต้องตอบเป็นราคา เวลา ที่ คน หรือเหตุผล และเห็นคำตอบแล้วย้อนหาคำถามที่หายไปได้",
+  "patterns": [
+    "en-conversation.question-answer"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "A: How long does the bus to Nan take?\nB: ______",
+        "options": [
+          {
+            "text": "At ten o'clock.",
+            "why": "At ten o'clock แปลว่าตอนสิบโมง บอกว่ารถออกกี่โมง แต่เขาถามว่าใช้เวลานานเท่าไร"
+          },
+          {
+            "text": "Ten kilometres.",
+            "why": "Ten kilometres แปลว่าสิบกิโลเมตร เป็นระยะทาง ใช้ตอบคำถามว่าไกลแค่ไหน"
+          },
+          {
+            "text": "About ten hours.",
+            "why": "How long ถามว่านานเท่าไร ส่วน About ten hours แปลว่าประมาณสิบชั่วโมง บอกความนานพอดี"
+          },
+          {
+            "text": "Ten times a week.",
+            "why": "Ten times a week แปลว่าสัปดาห์ละสิบครั้ง บอกว่าบ่อยแค่ไหน ไม่ได้บอกว่านานเท่าไร"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "คำแรกของคำถาม บอกว่าเขาอยากรู้อะไร",
+      "paragraphs": [
+        "ข้อสอบบางชุดให้บทสนทนามาแค่ 2 บรรทัด A คือคนที่พูดก่อน B คือคนที่พูดต่อ บรรทัดหนึ่งหายไป เราต้องหามาเติม",
+        "อย่าเพิ่งแปลทั้งประโยค ขีดเส้นใต้คำขึ้นต้นของคำถามก่อน แล้วถามตัวเองว่า คำนี้อยากได้คำตอบแบบไหน"
+      ],
+      "table": {
+        "head": [
+          "คำขึ้นต้น",
+          "อยากรู้อะไร",
+          "ถามและตอบ"
+        ],
+        "rows": [
+          [
+            "What",
+            "อะไร",
+            "What is this? นี่คืออะไร\nA bus card. บัตรรถเมล์"
+          ],
+          [
+            "Who",
+            "ใคร",
+            "Who is she? เธอเป็นใคร\nMy aunt. ป้าของฉัน"
+          ],
+          [
+            "Where",
+            "ที่ไหน",
+            "Where is Nid? นิดอยู่ไหน\nIn the kitchen. ในครัว"
+          ],
+          [
+            "When",
+            "เมื่อไร",
+            "When is the party? งานเลี้ยงวันไหน\nOn Friday. วันศุกร์"
+          ],
+          [
+            "What time",
+            "กี่โมง",
+            "What time is lunch? กินข้าวเที่ยงกี่โมง\nAt noon. ตอนเที่ยง"
+          ],
+          [
+            "Why",
+            "ทำไม",
+            "Why are you tired? ทำไมเหนื่อย\nI worked all night. ฉันทำงานทั้งคืน"
+          ],
+          [
+            "How",
+            "อย่างไร ด้วยวิธีไหน",
+            "How do you go to work? ไปทำงานยังไง\nBy bus. นั่งรถเมล์"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: Where is my umbrella? (ร่มของฉันอยู่ไหน)\nB: ______\n(Behind the door. / It's raining.)",
+          "notes": [
+            "ขีดเส้นใต้ Where แปลว่าที่ไหน คำตอบต้องเป็นที่",
+            "Behind the door. แปลว่าหลังประตู เป็นที่",
+            "It's raining. แปลว่าฝนกำลังตก เกี่ยวกับร่มก็จริง แต่ไม่ได้บอกว่าร่มอยู่ไหน"
+          ],
+          "answer": "Behind the door."
+        },
+        {
+          "show": "A: Why is this road closed? (ทำไมถนนนี้ปิด)\nB: ______\n(A tree fell on it. / At the market.)",
+          "notes": [
+            "ขีดเส้นใต้ Why แปลว่าทำไม คำตอบต้องเป็นเหตุผล",
+            "A tree fell on it. แปลว่ามีต้นไม้ล้มทับ เป็นเหตุผล",
+            "คำตอบของ Why ไม่ต้องมี Because (เพราะ) ก็ได้ ภาษาไทยก็ตอบว่า ต้นไม้ล้ม เฉย ๆ เหมือนกัน",
+            "At the market. แปลว่าที่ตลาด เป็นที่ ไม่ใช่เหตุผล"
+          ],
+          "answer": "A tree fell on it."
+        },
+        {
+          "show": "A: Who has the key? (กุญแจอยู่ที่ใคร)\nB: ______\n(Yes, I do. / Wit does.)",
+          "notes": [
+            "ขีดเส้นใต้ Who แปลว่าใคร คำตอบต้องเป็นคน",
+            "Wit does. แปลว่าวิทย์ไง คำว่า does ใช้แทน has the key จะได้ไม่ต้องพูดซ้ำ",
+            "Yes, I do. แปลว่าใช่ อยู่ที่ฉัน มีคนอยู่ในประโยคก็จริง แต่ขึ้นต้นด้วย Yes (ใช่) คำถามว่าใคร ตอบว่า ใช่ ไม่ได้"
+          ],
+          "answer": "Wit does."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "How เหมือนกัน แต่คำที่ตามหลังเปลี่ยนเรื่องที่ถาม",
+      "paragraphs": [
+        "เจอ How ให้ขีดเส้นใต้ 2 คำเสมอ คือ How กับคำที่อยู่ติดกัน How long กับ How far ถามคนละเรื่องกันเลย"
+      ],
+      "table": {
+        "head": [
+          "คำขึ้นต้น",
+          "อยากรู้อะไร",
+          "ถามและตอบ"
+        ],
+        "rows": [
+          [
+            "How much",
+            "ราคาเท่าไร",
+            "How much is this bag? กระเป๋าใบนี้เท่าไร\n300 baht. 300 บาท"
+          ],
+          [
+            "How many",
+            "กี่คน กี่อัน",
+            "How many eggs do we have? เรามีไข่กี่ฟอง\nSix. หกฟอง"
+          ],
+          [
+            "How long",
+            "นานเท่าไร",
+            "How long is the film? หนังยาวเท่าไร\nTwo hours. สองชั่วโมง"
+          ],
+          [
+            "How far",
+            "ไกลแค่ไหน",
+            "How far is the bank? ธนาคารไกลไหม\nTwo kilometres. สองกิโลเมตร"
+          ],
+          [
+            "How often",
+            "บ่อยแค่ไหน",
+            "How often do you run? วิ่งบ่อยแค่ไหน\nOnce a week. สัปดาห์ละครั้ง"
+          ],
+          [
+            "How old",
+            "อายุเท่าไร",
+            "How old is he? เขาอายุเท่าไร\nHe's ten. สิบขวบ"
+          ],
+          [
+            "How was",
+            "เป็นอย่างไรบ้าง ดีไหม",
+            "How was the film? หนังเป็นยังไงบ้าง\nIt was fun. สนุกดี"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: How often do you see the dentist? (คุณไปหาหมอฟันบ่อยแค่ไหน)\nB: ______\n(Twice a year. / For an hour.)",
+          "notes": [
+            "ขีดเส้นใต้ How often แปลว่าบ่อยแค่ไหน คำตอบต้องบอกจำนวนครั้งในช่วงหนึ่ง",
+            "Twice a year. แปลว่าปีละ 2 ครั้ง คำว่า twice คือ 2 ครั้ง",
+            "For an hour. แปลว่าเป็นเวลาหนึ่งชั่วโมง บอกว่านาน ไม่ได้บอกว่าบ่อย"
+          ],
+          "answer": "Twice a year."
+        },
+        {
+          "show": "A: How was the wedding? (งานแต่งเป็นอย่างไรบ้าง)\nB: ______\n(It was lovely. / It was in Nan.)",
+          "notes": [
+            "How was ถามความรู้สึกถึงเรื่องที่ผ่านมาแล้วว่า ดีไหม สนุกไหม",
+            "It was lovely. แปลว่างานน่ารักมาก บอกความรู้สึก",
+            "It was in Nan. แปลว่างานจัดที่น่าน เป็นที่ ต้องเป็นคำถาม Where จึงจะตอบแบบนี้"
+          ],
+          "answer": "It was lovely."
+        },
+        {
+          "show": "A: How is your mother? (แม่คุณสบายดีไหม)\nB: ______\n(She's fine, thanks. / She's sixty.)",
+          "notes": [
+            "หน้าตาคล้าย How old แต่ไม่มี old อยู่ข้างหลัง",
+            "How is ตามด้วยคน ใช้ถามว่าสบายดีไหม",
+            "She's fine, thanks. แปลว่าแม่สบายดี ขอบคุณนะ ส่วน She's sixty. แปลว่าแม่อายุหกสิบ ใช้ตอบ How old"
+          ],
+          "answer": "She's fine, thanks."
+        }
+      ],
+      "list": [
+        "คำตอบของ How often ที่เจอบ่อย: every day (ทุกวัน) three times a week (สัปดาห์ละ 3 ครั้ง) every other Sunday (วันอาทิตย์เว้นอาทิตย์)",
+        "How much ถามปริมาณของที่ไม่นับเป็นชิ้นได้ด้วย เช่น How much rice do we have? (เรามีข้าวเท่าไร) ดูคำที่ตามหลังว่าถามราคาหรือปริมาณ",
+        "How far ตอบเป็นเวลาได้ ถ้าบอกวิธีเดินทางด้วย เช่น Ten minutes on foot. (เดินสิบนาที)"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "แต่ละข้อเป็นคำตอบ คำถามของมันขึ้นต้นด้วยอะไร",
+        "groups": [
+          "How much",
+          "How long",
+          "How often",
+          "How far"
+        ],
+        "items": [
+          {
+            "text": "Every evening.",
+            "group": 2,
+            "why": "Every evening แปลว่าทุกเย็น บอกว่าบ่อยแค่ไหน"
+          },
+          {
+            "text": "Nearly three months.",
+            "group": 1,
+            "why": "Nearly three months แปลว่าเกือบสามเดือน เป็นความนาน"
+          },
+          {
+            "text": "Forty baht each.",
+            "group": 0,
+            "why": "Forty baht each แปลว่าอันละสี่สิบบาท เป็นราคา"
+          },
+          {
+            "text": "Just two streets away.",
+            "group": 3,
+            "why": "Just two streets away แปลว่าห่างไปแค่สองถนน บอกระยะ ถึงจะไม่มีคำว่ากิโลเมตรก็ตาม"
+          },
+          {
+            "text": "Once a year.",
+            "group": 2,
+            "why": "Once a year แปลว่าปีละครั้ง มีคำว่า year (ปี) แต่บอกจำนวนครั้ง ไม่ได้บอกว่านานหนึ่งปี"
+          },
+          {
+            "text": "All weekend.",
+            "group": 1,
+            "why": "All weekend แปลว่าตลอดเสาร์อาทิตย์ บอกว่ากินเวลาไปเท่าไร"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "When คือจุดเดียว How long คือยาวเท่าไร",
+      "paragraphs": [
+        "นึกถึงปฏิทิน When ให้เอานิ้วจิ้มลงไปที่วันเดียวหรือเวลาเดียว ส่วน How long ให้ลากนิ้วจากวันแรกไปถึงวันสุดท้าย",
+        "ตัวลวงชอบใช้เลขเดียวกันทั้งสี่ข้อ เลขจึงไม่ช่วยอะไร ให้ดูคำเล็ก ๆ ที่อยู่ข้างเลขแทน"
+      ],
+      "table": {
+        "head": [
+          "คำเล็ก ๆ",
+          "ตัวอย่าง",
+          "ใช้ตอบ"
+        ],
+        "rows": [
+          [
+            "at, on",
+            "at six (หกโมง), on Monday (วันจันทร์)",
+            "When"
+          ],
+          [
+            "in + เดือน หรือปี",
+            "in March (ในเดือนมีนาคม), in 2019 (ในปี 2019)",
+            "When"
+          ],
+          [
+            "in + ช่วงเวลา",
+            "in ten minutes (อีกสิบนาที)",
+            "When ที่ยังไม่ถึง"
+          ],
+          [
+            "ช่วงเวลา + ago",
+            "ten minutes ago (เมื่อสิบนาทีที่แล้ว)",
+            "When ที่ผ่านไปแล้ว"
+          ],
+          [
+            "for + ช่วงเวลา",
+            "for ten minutes (เป็นเวลาสิบนาที)",
+            "How long"
+          ],
+          [
+            "until",
+            "until six (จนถึงหกโมง)",
+            "How long"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: When is the training? (อบรมวันไหน)\nB: ______\n(On the fifth of May. / Five days.)",
+          "notes": [
+            "When ให้จิ้มที่จุดเดียว",
+            "On the fifth of May. แปลว่าวันที่ 5 พฤษภาคม จิ้มได้",
+            "Five days. แปลว่าห้าวัน เป็นความยาว จิ้มที่วันเดียวไม่ได้"
+          ],
+          "answer": "On the fifth of May."
+        },
+        {
+          "show": "A: How long is the training? (อบรมกี่วัน)\nB: ______\n(On the fifth of May. / Five days.)",
+          "notes": [
+            "เปลี่ยนแค่คำขึ้นต้น จาก When (เมื่อไร) เป็น How long (นานเท่าไร)",
+            "คราวนี้เขาอยากรู้ความยาว จึงต้องตอบว่าห้าวัน"
+          ],
+          "answer": "Five days."
+        },
+        {
+          "show": "A: How long are you staying in Trat? (คุณจะอยู่ตราดนานแค่ไหน)\nB: ______\n(Until Sunday. / On Sunday.)",
+          "notes": [
+            "สองคำตอบมี Sunday (วันอาทิตย์) เหมือนกัน ดูคำเล็ก ๆ ข้างหน้า",
+            "Until Sunday. แปลว่าอยู่จนถึงวันอาทิตย์ บอกว่าลากยาวไปถึงไหน จึงตอบ How long ได้",
+            "On Sunday. แปลว่าในวันอาทิตย์ เป็นจุดเดียว ใช้ตอบ When"
+          ],
+          "answer": "Until Sunday."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำถามพูดถึงอดีต คำตอบต้องเป็นอดีตด้วย",
+      "paragraphs": [
+        "หลัง When ให้ขีดเส้นใต้อีกหนึ่งคำ คือ did, will, do หรือ does คำนี้บอกว่าเรื่องเกิดไปแล้ว ยังไม่เกิด หรือทำเป็นประจำ",
+        "ถ้าเป็น was แปลว่าผ่านไปแล้วเหมือน did เช่น When was the party? (งานเลี้ยงจัดไปเมื่อไร)"
+      ],
+      "table": {
+        "head": [
+          "คำถาม",
+          "เรื่องนี้",
+          "คำตอบที่เข้ากัน"
+        ],
+        "rows": [
+          [
+            "When did ...?",
+            "เกิดไปแล้ว",
+            "yesterday (เมื่อวาน), last week (สัปดาห์ก่อน), two days ago (เมื่อสองวันก่อน), in 2019 (ในปี 2019)"
+          ],
+          [
+            "When will ...?",
+            "ยังไม่เกิด",
+            "tomorrow (พรุ่งนี้), next week (สัปดาห์หน้า), in two days (อีกสองวัน)"
+          ],
+          [
+            "When do ...?\nWhen does ...?",
+            "ทำเป็นประจำ หรือเป็นตารางเวลา",
+            "every Monday (ทุกวันจันทร์), at six (หกโมง), after work (หลังเลิกงาน)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: When did the new bridge open? (สะพานใหม่เปิดไปเมื่อไร)\nB: ______\n(Last year. / Next year.)",
+          "notes": [
+            "หลัง When คือ did แสดงว่าสะพานเปิดไปแล้ว",
+            "Last year. แปลว่าปีที่แล้ว เป็นอดีต เข้ากัน",
+            "Next year. แปลว่าปีหน้า ยังมาไม่ถึง ขัดกับ did"
+          ],
+          "answer": "Last year."
+        },
+        {
+          "show": "A: When will the new bridge open? (สะพานใหม่จะเปิดเมื่อไร)\nB: ______\n(Last year. / Next year.)",
+          "notes": [
+            "เปลี่ยนคำเดียว จาก did เป็น will",
+            "will แปลว่าจะ สะพานยังไม่เปิด จึงต้องตอบว่าปีหน้า"
+          ],
+          "answer": "Next year."
+        },
+        {
+          "show": "A: When did Ploy call? (พลอยโทรมาเมื่อไร)\nB: ______\n(In two days. / Two days ago.)",
+          "notes": [
+            "did บอกว่าโทรมาแล้ว",
+            "Two days ago. แปลว่าเมื่อสองวันก่อน เป็นอดีต",
+            "In two days. แปลว่าอีกสองวัน ยังไม่ถึง คนมักเห็น in แล้วนึกว่าภายใน จึงเลือกผิด"
+          ],
+          "answer": "Two days ago."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "What do you do? คือถามว่าทำอาชีพอะไร",
+      "paragraphs": [
+        "ประโยคนี้แปลทีละคำแล้วเหมือนถามว่า คุณทำอะไร แต่คนพูดอังกฤษใช้ถามอาชีพ เวลาเพิ่งรู้จักกันจะเจอบ่อย"
+      ],
+      "table": {
+        "head": [
+          "คำถาม",
+          "ถามถึง",
+          "คำตอบ"
+        ],
+        "rows": [
+          [
+            "What do you do?",
+            "อาชีพ",
+            "I'm a cook. ฉันเป็นคนทำอาหาร"
+          ],
+          [
+            "What are you doing?",
+            "ตอนนี้กำลังทำอะไร",
+            "I'm making soup. กำลังทำซุป"
+          ],
+          [
+            "What did you do?",
+            "ทำอะไรไปแล้ว",
+            "I washed the car. ฉันล้างรถ"
+          ],
+          [
+            "What do you do in your free time?",
+            "เวลาว่างชอบทำอะไร",
+            "I play football. ฉันเตะฟุตบอล"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: What does your sister do? (พี่สาวคุณทำอาชีพอะไร)\nB: ______\n(She sells flowers. / She's having lunch.)",
+          "notes": [
+            "does ... do ถามถึงสิ่งที่ทำเป็นอาชีพ",
+            "She sells flowers. แปลว่าเธอขายดอกไม้ เป็นงานของเธอ",
+            "She's having lunch. แปลว่าเธอกำลังกินข้าวเที่ยง เป็นเรื่องตอนนี้"
+          ],
+          "answer": "She sells flowers."
+        },
+        {
+          "show": "A: What is your sister doing? (พี่สาวคุณกำลังทำอะไรอยู่)\nB: ______\n(She sells flowers. / She's having lunch.)",
+          "notes": [
+            "is ... doing ถามว่าตอนนี้กำลังทำอะไร",
+            "คำตอบต้องเป็นเรื่องที่กำลังทำอยู่ รูปคำก็บอก คือลงท้าย ing เหมือนกัน doing กับ having"
+          ],
+          "answer": "She's having lunch."
+        },
+        {
+          "show": "A: What do you do on Sundays? (วันอาทิตย์คุณทำอะไร)\nB: ______\n(I'm a cook. / I clean the house.)",
+          "notes": [
+            "ขึ้นต้นเหมือน What do you do? แต่มี on Sundays (ทุกวันอาทิตย์) ต่อท้าย",
+            "พอมีเวลาต่อท้าย จะไม่ได้ถามอาชีพแล้ว แต่ถามว่าช่วงนั้นทำอะไรเป็นประจำ",
+            "I clean the house. แปลว่าฉันทำความสะอาดบ้าน เข้ากัน ส่วน I'm a cook. แปลว่าฉันเป็นคนทำอาหาร เป็นอาชีพ"
+          ],
+          "answer": "I clean the house."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ขึ้นต้นด้วย Is, Do, Did, Can ตอบ Yes หรือ No ได้",
+      "paragraphs": [
+        "คำถามที่ขึ้นต้นด้วย Is, Are, Do, Does, Did หรือ Can โดยไม่มีคำอย่าง What, When, Why หรือ How นำหน้า คือถามว่า ใช่ไหม หรือ ได้ไหม",
+        "หลัง Yes หรือ No ให้หยิบคำแรกของคำถามมาใช้ซ้ำ ถามด้วย Did ก็ตอบด้วย did ถ้าตอบ No ให้เติม n't ต่อท้าย เช่น No, I didn't. (ยังไม่ได้ทำ)",
+        "ระวังคู่ที่เปลี่ยนรูป คือถามว่า Are you เราตอบเรื่องตัวเอง จึงใช้ I am หรือ I'm not"
+      ],
+      "table": {
+        "head": [
+          "คำถาม",
+          "ใช่",
+          "ไม่ใช่"
+        ],
+        "rows": [
+          [
+            "Are you ...?",
+            "Yes, I am.",
+            "No, I'm not."
+          ],
+          [
+            "Is he ...?",
+            "Yes, he is.",
+            "No, he isn't."
+          ],
+          [
+            "Do you ...?",
+            "Yes, I do.",
+            "No, I don't."
+          ],
+          [
+            "Does she ...?",
+            "Yes, she does.",
+            "No, she doesn't."
+          ],
+          [
+            "Did they ...?",
+            "Yes, they did.",
+            "No, they didn't."
+          ],
+          [
+            "Can you ...?",
+            "Yes, I can.",
+            "No, I can't."
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: Did you turn off the fan? (คุณปิดพัดลมหรือยัง)\nB: ______\n(Yes, I did. / Yes, I am.)",
+          "notes": [
+            "คำแรกของคำถามคือ Did",
+            "หยิบ did มาใช้ซ้ำ ได้ Yes, I did. แปลว่าปิดแล้ว",
+            "Yes, I am. ใช้ตอบคำถามที่ขึ้นต้นด้วย Are you"
+          ],
+          "answer": "Yes, I did."
+        },
+        {
+          "show": "A: Can your brother drive? (พี่ชายคุณขับรถเป็นไหม)\nB: No, but my sister ______. (ไม่เป็น แต่พี่สาวฉันขับเป็น)\n(can / is)",
+          "notes": [
+            "คำแรกของคำถามคือ Can",
+            "หลัง but (แต่) ก็ยังใช้คำเดิมซ้ำ my sister can คือพี่สาวฉันขับเป็น",
+            "ถ้าคำถามเป็น Is your brother a driver? (พี่ชายคุณเป็นคนขับรถไหม) จึงจะตอบว่า my sister is"
+          ],
+          "answer": "can"
+        },
+        {
+          "show": "A: Is the bank open today? (วันนี้ธนาคารเปิดไหม)\nB: ______\n(It's a holiday. / It's next to the school.)",
+          "notes": [
+            "ไม่มีคำตอบไหนขึ้นต้นด้วย Yes หรือ No ให้ดูว่าข้อไหนทำให้รู้ว่าเปิดหรือไม่เปิด",
+            "It's a holiday. แปลว่าวันนี้วันหยุด ฟังแล้วรู้ว่าไม่เปิด",
+            "It's next to the school. แปลว่าอยู่ข้างโรงเรียน ฟังแล้วยังไม่รู้ว่าเปิดไหม"
+          ],
+          "answer": "It's a holiday."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำถามหายไป ให้ย้อนจากคำตอบ",
+      "paragraphs": [
+        "ข้อสอบบางข้อเว้นบรรทัดของ A แล้วให้คำตอบของ B มา ให้ทำ 4 ขั้นข้างล่างนี้",
+        "การเรียงคำคือ คำขึ้นต้น + do, does, did, will หรือ can + คน + คำกริยาแบบเดิม คำกริยาคือคำบอกว่าทำอะไร แบบเดิมคือไม่เติม s ไม่เติม ed เช่น Where do you live? (คุณอยู่ที่ไหน)",
+        "ถ้าเป็นแค่ is, are, was ให้วางไว้หน้าคนหรือของได้เลย เช่น Where is he? (เขาอยู่ไหน) อีกแบบคือ Who ที่ถามว่าใครเป็นคนทำ ตามด้วยคำกริยาได้เลย ไม่ต้องมี did เช่น Who called? (ใครโทรมา) ตอบว่า Anan did. (อนันต์โทรมา)"
+      ],
+      "examples": [
+        {
+          "show": "A: ______\nB: 900 baht a night. (คืนละ 900 บาท)\n(How much does the room cost? / How can I pay for the room?)",
+          "notes": [
+            "900 baht a night. เป็นราคา",
+            "How much does the room cost? แปลว่าห้องราคาเท่าไร ถามราคา",
+            "How can I pay for the room? แปลว่าจ่ายค่าห้องด้วยวิธีไหนได้บ้าง เป็นเรื่องเงินเหมือนกัน แต่ถามวิธีจ่าย คำตอบต้องเป็น In cash. (จ่ายเงินสด)"
+          ],
+          "answer": "How much does the room cost?"
+        },
+        {
+          "show": "สามประโยคนี้อยากถามว่าห้องราคาเท่าไร\n1) How much does the room cost?\n2) How much the room cost?\n3) What price for this room?",
+          "notes": [
+            "ข้อ 1 เรียงครบ How much + does + the room + cost",
+            "ข้อ 2 ขาด does เรียงแบบภาษาไทย",
+            "ข้อ 3 แปลจากไทยทีละคำ อะไร ราคา ห้องนี้ ไม่มีคำกริยาเลย ในข้อสอบถือว่าผิด"
+          ],
+          "answer": "ข้อ 1 ส่วนแบบสั้นที่ถูกเหมือนกันคือ How much is the room?"
+        },
+        {
+          "show": "A: ______\nB: She went to Nan. (เธอไปน่านมา)\n(Where did she go? / Where does she go? / Where did she went?)",
+          "notes": [
+            "went แปลว่าไปมาแล้ว เป็นอดีต คำถามต้องใช้ did ตัด Where does she go? ทิ้ง",
+            "หลัง did ใช้คำกริยาแบบเดิม คือ go ไม่ใช่ went",
+            "She ในคำตอบ ตรงกับ she ในคำถาม"
+          ],
+          "answer": "Where did she go? (เธอไปไหนมา)"
+        },
+        {
+          "show": "A: ______\nB: I live near the station. (ฉันอยู่ใกล้สถานี)\n(Where do you live? / Where do I live?)",
+          "notes": [
+            "คนตอบพูดถึงตัวเองว่า I (ฉัน) คนถามจึงต้องเรียกเขาว่า you (คุณ)",
+            "Where do I live? แปลว่าฉันอยู่ที่ไหน คนถามคงไม่ถามที่อยู่ของตัวเอง"
+          ],
+          "answer": "Where do you live? (คุณอยู่ที่ไหน)"
+        }
+      ],
+      "list": [
+        "ขั้นที่ 1 คำตอบเป็นเรื่องอะไร ราคา ที่ เวลา คน หรือเหตุผล",
+        "ขั้นที่ 2 หาคำขึ้นต้นที่ถามเรื่องนั้น",
+        "ขั้นที่ 3 ดูว่าเป็นอดีตหรืออนาคต และพูดถึงใคร ตอบว่า I ต้องถามว่า you",
+        "ขั้นที่ 4 ถ้ายังเหลือหลายข้อ ดูการเรียงคำ",
+        "คำที่เจอในโจทย์ฝึก: question (คำถาม) answer หรือ reply (คำตอบ) Which question fits? (คำถามไหนเข้ากัน) ถ้ามี NOT ตัวใหญ่ คือให้หาข้อที่ไม่เข้ากัน",
+        "โจทย์อาจถามว่าคำถามนี้ถามหาอะไร ศัพท์ที่ใช้คือ price (ราคา) place (ที่) reason (เหตุผล) a point in time (จุดเวลา) a length of time (ความนาน) the past (อดีต) the future (อนาคต)"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ทำให้ดูทั้งข้อ",
+      "question": "A: ______\nB: For about two years.\n\n1) When did you live in Khon Kaen?\n2) How long did you live in Khon Kaen?\n3) How long you lived in Khon Kaen?\n4) How far is Khon Kaen from here?",
+      "steps": [
+        "คำถามหายไป เริ่มจากคำตอบ For about two years. แปลว่าเป็นเวลาประมาณสองปี มี for นำหน้า จึงเป็นความยาว",
+        "ความยาวของเวลาใช้ How long ถาม ตัดข้อ 1 เพราะ When ถามว่าเมื่อไร ตัดข้อ 4 เพราะ How far ถามระยะทาง",
+        "เหลือข้อ 2 กับข้อ 3 สองข้อนี้แปลว่า คุณอยู่ขอนแก่นนานเท่าไร เหมือนกัน ต้องดูการเรียงคำ",
+        "ข้อ 2 เรียง How long + did + you + live ครบ ส่วนข้อ 3 ไม่มี did และใช้ lived คนไทยเผลอเลือกข้อนี้เพราะเรียงเหมือนภาษาไทย",
+        "อ่านทวนทั้งคู่ คุณอยู่ขอนแก่นนานเท่าไร ประมาณสองปี เข้ากัน"
+      ],
+      "answer": "ข้อ 2 How long did you live in Khon Kaen?"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "A: When will your son finish school?\nB: ______",
+      "given": [
+        "ขีดเส้นใต้ When แปลว่าเมื่อไร ต้องตอบเป็นจุดเดียว",
+        "หลัง When คือ will แสดงว่าลูกชายยังเรียนไม่จบ คำตอบต้องเป็นเวลาที่ยังไม่ถึง"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ข้อไหนเป็นจุดเวลาที่ยังไม่ถึง",
+        "options": [
+          {
+            "text": "Two years ago.",
+            "why": "Two years ago แปลว่าเมื่อสองปีก่อน เป็นอดีต ต้องถามว่า When did ถึงจะตอบแบบนี้"
+          },
+          {
+            "text": "For two years.",
+            "why": "For two years แปลว่าเป็นเวลาสองปี เป็นความยาว ใช้ตอบ How long"
+          },
+          {
+            "text": "Twice a year.",
+            "why": "Twice a year แปลว่าปีละสองครั้ง บอกว่าบ่อยแค่ไหน ไม่มีใครเรียนจบปีละสองครั้ง"
+          },
+          {
+            "text": "In two years.",
+            "why": "In two years แปลว่าอีกสองปี ยังไม่ถึง เข้ากับ will"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "ให้ขั้นแรกไว้ คุณทำต่อจนจบ",
+      "question": "A: ______\nB: By motorbike, usually.",
+      "given": [
+        "คำตอบคือ By motorbike, usually. แปลว่าปกติขี่มอเตอร์ไซค์ บอกวิธีเดินทาง"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "คำถามไหนถามหาวิธี",
+        "options": [
+          {
+            "text": "How do you get to work?",
+            "why": "How ถามว่าด้วยวิธีไหน ทั้งประโยคแปลว่าคุณไปทำงานยังไง เข้ากับมอเตอร์ไซค์"
+          },
+          {
+            "text": "How far is your office?",
+            "why": "How far แปลว่าไกลแค่ไหน คำตอบต้องเป็นระยะทางหรือเวลาเดินทาง แค่บอกว่ามอเตอร์ไซค์ยังไม่รู้ว่าไกลไหม"
+          },
+          {
+            "text": "What time do you start work?",
+            "why": "What time ถามว่ากี่โมง คำตอบต้องเป็นเวลา เช่น At eight. (แปดโมง)"
+          },
+          {
+            "text": "Where do you park?",
+            "why": "Where ถามที่ ทั้งประโยคแปลว่าคุณจอดรถที่ไหน ฟังเกี่ยวกับรถ แต่คำตอบไม่ใช่ที่"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "A: Where did you buy that shirt?\nB: ______",
+        "options": [
+          {
+            "text": "It was very cheap.",
+            "why": "It was very cheap แปลว่าถูกมาก เรื่องเสื้อเหมือนกัน แต่เขาถามว่าซื้อที่ไหน"
+          },
+          {
+            "text": "At the night market.",
+            "why": "Where ถามที่ At the night market แปลว่าที่ตลาดกลางคืน เป็นที่พอดี"
+          },
+          {
+            "text": "Yesterday afternoon.",
+            "why": "Yesterday afternoon แปลว่าเมื่อวานตอนบ่าย เป็นอดีตตรงกับ did แต่เป็นเวลา ไม่ใช่ที่"
+          },
+          {
+            "text": "For my brother.",
+            "why": "For my brother แปลว่าซื้อให้น้องชาย บอกว่าซื้อให้ใคร ไม่ได้บอกที่"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "A: ______\nB: Once or twice a month.",
+        "options": [
+          {
+            "text": "When did you last eat out?",
+            "why": "ทั้งประโยคแปลว่ากินข้าวนอกบ้านครั้งล่าสุดเมื่อไร ต้องตอบเป็นจุดเวลาในอดีต เช่น Last Friday. (ศุกร์ที่แล้ว)"
+          },
+          {
+            "text": "How long did dinner take?",
+            "why": "How long ถามความนาน ทั้งประโยคแปลว่ามื้อเย็นใช้เวลานานเท่าไร ตอบเป็นจำนวนครั้งไม่ได้"
+          },
+          {
+            "text": "How often do you eat out?",
+            "why": "Once or twice a month แปลว่าเดือนละครั้งสองครั้ง บอกความบ่อย จึงต้องถามด้วย How often ประโยคนี้แปลว่าคุณกินข้าวนอกบ้านบ่อยแค่ไหน"
+          },
+          {
+            "text": "How many people ate with you?",
+            "why": "How many people ถามว่ากี่คน คำตอบต้องเป็นจำนวนคน ไม่ใช่จำนวนครั้ง"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "A: ______\nB: He fixes computers.",
+        "options": [
+          {
+            "text": "What is your son doing?",
+            "why": "is doing ถามว่าตอนนี้กำลังทำอะไร คำตอบต้องเป็น He's fixing a computer. (กำลังซ่อมอยู่)"
+          },
+          {
+            "text": "What your son does?",
+            "why": "ความหมายเกือบถูก แต่เรียงแบบไทยและขาด does ตัวหน้า ต้องเป็น What does your son do?"
+          },
+          {
+            "text": "What did your son do?",
+            "why": "did ถามเรื่องที่ทำไปแล้ว คำตอบต้องเป็น He fixed (ซ่อมไปแล้ว)"
+          },
+          {
+            "text": "What does your son do?",
+            "why": "He fixes computers แปลว่าเขาซ่อมคอมพิวเตอร์ เป็นงานที่ทำประจำ คำถามนี้ถามอาชีพ และเรียงคำถูก"
+          }
+        ],
+        "answer": 3
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกแบบ คิดว่าเราเป็นคนตอบ",
+    "question": "A: ______\nB: On the second floor, next to the lift.\n\n1) When is the meeting?\n2) How was the meeting?\n3) Where the meeting is?\n4) Where is the meeting?",
+    "steps": [
+      "ปิดตัวเลือกไว้ก่อน สมมติเราเป็นคนพูดว่า On the second floor, next to the lift. แปลว่าชั้นสอง ข้างลิฟต์",
+      "ถามตัวเองเป็นภาษาไทยว่า เมื่อกี้เพื่อนถามอะไรมา เราถึงตอบแบบนี้ ก็คงถามว่า ประชุมที่ไหน",
+      "ที่ไหน คือ Where เปิดตัวเลือก ตัดข้อ 1 When (เมื่อไร) และข้อ 2 How was (เป็นอย่างไรบ้าง)",
+      "ข้อ 3 กับข้อ 4 ใช้คำชุดเดียวกัน ต่างกันที่ is เวลาถาม is ต้องมาอยู่หน้าสิ่งที่ถามถึง คือ Where is the meeting?",
+      "ลองอ่านคู่กัน Where is the meeting? On the second floor, next to the lift. ประชุมที่ไหน ชั้นสองข้างลิฟต์ เข้ากัน"
+    ],
+    "answer": "ข้อ 4 Where is the meeting?"
+  },
+  "gate": {
+    "items": [
+      {
+        "id": "can-001",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: How much is a ticket to the museum?\nB: ______",
+        "choices": [
+          "Fifty baht for adults.",
+          "Fifty metres from here.",
+          "It's open until five.",
+          "It's in the old town."
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีดเส้นใต้ How much แปลว่าราคาเท่าไร",
+          "หาคำตอบที่เป็นเงิน baht แปลว่าบาท มีอยู่ข้อเดียว"
+        ],
+        "trap": "เห็นเลขห้าสิบแล้วเลือกเลย ทั้งที่ metres คือเมตร ไม่ใช่บาท",
+        "why": [
+          "How much ถามราคา Fifty baht for adults แปลว่าผู้ใหญ่ห้าสิบบาท เป็นราคา",
+          "Fifty metres from here แปลว่าห่างไปห้าสิบเมตร เลขเดียวกัน แต่ต้องถามด้วย How far (ไกลแค่ไหน)",
+          "It's open until five แปลว่าเปิดถึงห้าโมง เรื่องพิพิธภัณฑ์ก็จริง แต่ไม่ได้บอกราคาตั๋ว",
+          "It's in the old town แปลว่าอยู่ในเมืองเก่า เป็นที่ ใช้ตอบ Where (ที่ไหน)"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "can-002",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: Where do you keep the clean towels?\nB: ______",
+        "choices": [
+          "Every Saturday morning.",
+          "In the cupboard by the door.",
+          "My sister washes them.",
+          "Because they are still wet."
+        ],
+        "answer": 1,
+        "steps": [
+          "ขีดเส้นใต้ Where แปลว่าที่ไหน",
+          "ทั้งประโยคแปลว่า เก็บผ้าเช็ดตัวที่ซักแล้วไว้ที่ไหน ต้องตอบเป็นที่"
+        ],
+        "trap": "ทุกข้อพูดเรื่องผ้าเช็ดตัวได้หมด ถ้าไม่ดูคำขึ้นต้นจะเลือกไม่ถูก",
+        "why": [
+          "Every Saturday morning แปลว่าทุกเช้าวันเสาร์ บอกว่าบ่อยแค่ไหน ใช้ตอบ How often",
+          "Where ถามที่ ประโยคนี้แปลว่าในตู้ข้างประตู เป็นที่เก็บพอดี",
+          "My sister washes them แปลว่าน้องสาวฉันเป็นคนซัก บอกว่าใครทำ ไม่ได้บอกว่าเก็บที่ไหน",
+          "Because they are still wet แปลว่าเพราะยังเปียกอยู่ เป็นเหตุผล ใช้ตอบ Why (ทำไม)"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "can-003",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A parent is talking to a neighbour.\nA: Why was the school closed on Monday?\nB: ______",
+        "choices": [
+          "It closed at four o'clock.",
+          "For the whole day.",
+          "There was no electricity.",
+          "The head teacher closed it."
+        ],
+        "answer": 2,
+        "steps": [
+          "ขีดเส้นใต้ Why แปลว่าทำไม ต้องหาสาเหตุ",
+          "เอาคำตอบไปต่อท้าย โรงเรียนปิดเพราะ... ไฟดับ ฟังแล้วเข้ากัน",
+          "ข้ออื่นบอกแค่ว่าปิดกี่โมง ปิดนานเท่าไร และใครสั่งปิด"
+        ],
+        "trap": "หาคำว่า Because แล้วไม่เจอ เลยไปเลือกข้อที่มีคำว่า closed (ปิด) ซ้ำกับคำถาม",
+        "why": [
+          "It closed at four o'clock แปลว่าปิดตอนสี่โมง บอกเวลาปิด ไม่ได้บอกว่าทำไมปิด",
+          "For the whole day แปลว่าตลอดทั้งวัน บอกความนาน ใช้ตอบ How long",
+          "Why ถามเหตุผล ประโยคนี้แปลว่าไฟฟ้าดับ เป็นเหตุผลได้ ถึงจะไม่มีคำว่า Because",
+          "แปลว่าครูใหญ่เป็นคนสั่งปิด บอกว่าใครปิด ใช้ตอบ Who (ใคร) ยังไม่รู้ว่าปิดเพราะอะไร"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "can-004",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: How often does your team meet?\nB: ______",
+        "choices": [
+          "For two hours.",
+          "In two weeks.",
+          "At two o'clock.",
+          "Twice a month."
+        ],
+        "answer": 3,
+        "steps": [
+          "ขีดเส้นใต้ How often แปลว่าบ่อยแค่ไหน",
+          "คำตอบต้องมีจำนวนครั้งกับช่วงเวลา เช่น twice (สองครั้ง) a month (ต่อเดือน)"
+        ],
+        "trap": "ทุกข้อมีเลขสอง ถ้าดูแต่เลขจะแยกไม่ออก",
+        "why": [
+          "For two hours แปลว่าเป็นเวลาสองชั่วโมง เป็นความนานของประชุมหนึ่งครั้ง ใช้ตอบ How long",
+          "In two weeks แปลว่าอีกสองสัปดาห์ เป็นจุดเวลาข้างหน้า ใช้ตอบ When will",
+          "At two o'clock แปลว่าตอนบ่ายสอง เป็นเวลานัด ใช้ตอบ What time",
+          "How often ถามว่าบ่อยแค่ไหน Twice a month แปลว่าเดือนละสองครั้ง ตอบตรงคำถาม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "can-005",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: When did the rain stop?\nB: ______",
+        "choices": [
+          "In about an hour.",
+          "About an hour ago.",
+          "For about an hour.",
+          "About once an hour."
+        ],
+        "answer": 1,
+        "steps": [
+          "When ถามว่าเมื่อไร ต้องเป็นจุดเดียว ตัดความนานกับความบ่อยทิ้ง",
+          "did บอกว่าผ่านไปแล้ว เหลือข้อที่มี ago (ที่แล้ว)"
+        ],
+        "trap": "in กับ ago ใช้กับ an hour ได้ทั้งคู่ แต่ in คืออีกหนึ่งชั่วโมง ส่วน ago คือหนึ่งชั่วโมงที่แล้ว",
+        "why": [
+          "In about an hour แปลว่าอีกประมาณหนึ่งชั่วโมง ยังไม่ถึง แต่ did บอกว่าฝนหยุดแล้ว",
+          "did บอกว่าฝนหยุดไปแล้ว About an hour ago แปลว่าเมื่อประมาณหนึ่งชั่วโมงก่อน เป็นจุดในอดีต",
+          "For about an hour แปลว่าตกอยู่ประมาณหนึ่งชั่วโมง เป็นความนาน ใช้ตอบ How long did it rain? (ฝนตกนานเท่าไร)",
+          "About once an hour แปลว่าประมาณชั่วโมงละครั้ง บอกความบ่อย ใช้ตอบ How often"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "can-006",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.question-answer",
+        "stem": "At a repair shop.\nCustomer: How long will the repairs take?\nMechanic: ______",
+        "choices": [
+          "Three or four days.",
+          "Three or four times.",
+          "Three days ago.",
+          "Three of us."
+        ],
+        "answer": 0,
+        "steps": [
+          "ลูกค้าถามช่างว่า จะซ่อมนานแค่ไหน",
+          "How long ต้องตอบเป็นช่วงเวลา days แปลว่าวัน ส่วน times แปลว่าครั้ง"
+        ],
+        "trap": "times ไม่ได้แปลว่าเวลาเสมอไป three times คือสามครั้ง",
+        "why": [
+          "How long ถามความนาน Three or four days แปลว่าสามสี่วัน เป็นความนานของงานซ่อม",
+          "Three or four times แปลว่าสามสี่ครั้ง เป็นจำนวนครั้ง ไม่ใช่ความนาน",
+          "Three days ago แปลว่าเมื่อสามวันก่อน เป็นอดีต แต่ will บอกว่ายังไม่ได้ซ่อม",
+          "Three of us แปลว่าพวกเราสามคน ใช้ตอบ How many people (กี่คน)"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "can-007",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "Two people meet at a wedding.\nA: What does your father do?\nB: ______",
+        "choices": [
+          "He's talking to the cook.",
+          "He's very well, thanks.",
+          "He drives a taxi.",
+          "He did it last night."
+        ],
+        "answer": 2,
+        "steps": [
+          "What does your father do? ไม่ได้ถามว่าตอนนี้ทำอะไร แต่ถามว่าพ่อทำอาชีพอะไร",
+          "หาข้อที่บอกงานประจำ คือขับแท็กซี่"
+        ],
+        "trap": "แปลทีละคำว่า พ่อทำอะไร แล้วตอบเรื่องที่พ่อกำลังทำอยู่ในงานแต่ง",
+        "why": [
+          "He's talking to the cook แปลว่าพ่อกำลังคุยกับคนทำอาหาร เป็นเรื่องตอนนี้ ต้องถามว่า What is your father doing? (พ่อคุณกำลังทำอะไร)",
+          "He's very well, thanks แปลว่าพ่อสบายดี ขอบคุณ ใช้ตอบ How is your father? (พ่อคุณสบายดีไหม)",
+          "What does ... do? ถามอาชีพ He drives a taxi แปลว่าพ่อขับแท็กซี่ เป็นงานของเขา",
+          "He did it last night แปลว่าเขาทำไปแล้วเมื่อคืน คำถามใช้ does ไม่ได้ถามเรื่องเมื่อคืน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "can-008",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: How was your first day at work?\nB: ______",
+        "choices": [
+          "At the district office.",
+          "It was last Monday.",
+          "I went there by bus.",
+          "Tiring, but I enjoyed it."
+        ],
+        "answer": 3,
+        "steps": [
+          "How was ถามความรู้สึก ดีไหม เป็นยังไงบ้าง",
+          "Tiring แปลว่าเหนื่อย enjoyed แปลว่าสนุกกับ สองคำนี้บอกความรู้สึก"
+        ],
+        "trap": "เห็น How แล้วนึกถึงวิธีเดินทาง ทั้งที่ How was ถามว่าวันนั้นเป็นอย่างไรบ้าง",
+        "why": [
+          "At the district office แปลว่าที่ว่าการอำเภอ บอกว่าทำงานที่ไหน ใช้ตอบ Where",
+          "It was last Monday แปลว่าเมื่อวันจันทร์ที่แล้ว มี was ซ้ำกับคำถามก็จริง แต่ใช้ตอบ When was",
+          "I went there by bus แปลว่าฉันนั่งรถเมล์ไป บอกวิธีเดินทาง ต้องถามว่า How did you get there? (ไปที่นั่นยังไง)",
+          "How was ถามว่าเป็นอย่างไรบ้าง ข้อนี้แปลว่าเหนื่อย แต่ก็สนุกดี บอกความรู้สึกตรงคำถาม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "can-009",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: Did Somchai lock the front door last night?\nB: ______",
+        "choices": [
+          "No, he forgot.",
+          "No, he doesn't.",
+          "Yes, he will.",
+          "Yes, he was."
+        ],
+        "answer": 0,
+        "steps": [
+          "คำแรกของคำถามคือ Did ต้องตอบเรื่องที่ผ่านไปแล้ว",
+          "ถ้าตอบสั้นต้องเป็น Yes, he did หรือ No, he didn't",
+          "ไม่มีสองข้อนี้ ก็หาข้อที่บอกได้ว่าล็อกหรือไม่ล็อก คือ No, he forgot แปลว่าไม่ได้ล็อก เขาลืม"
+        ],
+        "trap": "ดูแค่ Yes กับ No ไม่ได้ดูคำที่ตามหลัง",
+        "why": [
+          "forgot แปลว่าลืมไปแล้ว เป็นอดีต ตรงกับ Did และ last night (เมื่อคืน)",
+          "No, he doesn't ใช้ตอบคำถามที่ขึ้นต้นด้วย Does คือถามว่าปกติล็อกไหม แต่ข้อนี้ขึ้นต้นด้วย Did",
+          "Yes, he will แปลว่าเขาจะล็อก ยังไม่เกิด แต่โจทย์ถามเรื่องเมื่อคืน",
+          "Yes, he was ใช้ตอบคำถามที่ขึ้นต้นด้วย Was เป็นอดีตเหมือนกัน แต่คำถามนี้ขึ้นต้นด้วย Did ต้องเป็น Yes, he did"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "can-010",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: Who took the car to the garage?\nB: ______",
+        "choices": [
+          "Yes, Preecha took it.",
+          "To have it repaired.",
+          "The one near the bank.",
+          "Nobody. It's still outside."
+        ],
+        "answer": 3,
+        "steps": [
+          "ขีดเส้นใต้ Who แปลว่าใคร คำตอบต้องเป็นคน หรือบอกว่าไม่มีใคร",
+          "ข้อที่มีชื่อปรีชาขึ้นต้นด้วย Yes จึงใช้กับ Who ไม่ได้",
+          "เหลือ Nobody (ไม่มีใคร)"
+        ],
+        "trap": "เห็นชื่อคนแล้วเลือกทันที ไม่ได้ดูว่ามี Yes นำหน้า",
+        "why": [
+          "Yes, Preecha took it แปลว่าใช่ ปรีชาเอาไป มีชื่อคนก็จริง แต่ถามว่าใคร จะตอบว่า ใช่ ไม่ได้",
+          "To have it repaired แปลว่าเพื่อเอาไปซ่อม เป็นเหตุผล ใช้ตอบ Why",
+          "The one near the bank แปลว่าอู่ที่อยู่ใกล้ธนาคาร บอกว่าอู่ไหน ไม่ได้บอกว่าใครเอาไป",
+          "Who ถามว่าใคร Nobody แปลว่าไม่มีใคร ตอบเรื่องคนตรงคำถาม แล้วบอกต่อว่ารถยังจอดอยู่ข้างนอก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "can-011",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: ______\nB: She's my new neighbour.",
+        "choices": [
+          "Where is that woman?",
+          "How is that woman?",
+          "Who is that woman?",
+          "When did that woman come?"
+        ],
+        "answer": 2,
+        "steps": [
+          "เริ่มจากคำตอบ neighbour แปลว่าเพื่อนบ้าน บอกว่าเป็นใคร",
+          "คำที่ใช้ถามว่าใครคือ Who"
+        ],
+        "trap": "ทุกข้อถามถึงผู้หญิงคนเดียวกัน ต้องดูว่าคำตอบบอกเรื่องอะไรของเธอ",
+        "why": [
+          "Where is that woman? แปลว่าผู้หญิงคนนั้นอยู่ไหน คำตอบต้องเป็นที่ เช่น In the garden. (ในสวน)",
+          "How is that woman? แปลว่าผู้หญิงคนนั้นสบายดีไหม คำตอบต้องบอกอาการ เช่น She's fine. (สบายดี)",
+          "คำตอบแปลว่าเธอเป็นเพื่อนบ้านใหม่ของฉัน บอกว่าเธอคือใคร จึงต้องถามด้วย Who",
+          "When did ... come? แปลว่ามาเมื่อไร คำตอบต้องเป็นเวลา เช่น Last week. (สัปดาห์ก่อน)"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "can-012",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: ______\nB: Because I missed the last bus.",
+        "choices": [
+          "How did you get home?",
+          "Why did you walk home?",
+          "What time did you get home?",
+          "Who did you walk home with?"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำตอบขึ้นต้นด้วย Because แปลว่าเพราะ เป็นเหตุผล",
+          "คำที่ถามหาเหตุผลคือ Why มีอยู่ข้อเดียว"
+        ],
+        "trap": "เห็น bus ในคำตอบแล้วนึกว่าถามวิธีเดินทาง แต่ missed แปลว่าขึ้นไม่ทัน",
+        "why": [
+          "How did you get home? แปลว่ากลับบ้านยังไง ต้องตอบวิธี เช่น I walked. (เดินมา)",
+          "Because ขึ้นต้นคำตอบของ Why ประโยคนี้แปลว่าทำไมเดินกลับบ้าน เพราะตกรถเมล์คันสุดท้าย เข้ากัน",
+          "What time ถามว่ากี่โมง ต้องตอบเป็นเวลา เช่น At midnight. (เที่ยงคืน)",
+          "Who ... with? ถามว่าเดินกลับกับใคร ต้องตอบเป็นคน"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "can-013",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: ______\nB: About six hundred kilometres.",
+        "choices": [
+          "How long does the drive take?",
+          "How much is the train fare?",
+          "How far is it to Chiang Mai?",
+          "How often do you go there?"
+        ],
+        "answer": 2,
+        "steps": [
+          "kilometres แปลว่ากิโลเมตร ใช้วัดระยะทาง",
+          "คำที่ถามระยะทางคือ How far"
+        ],
+        "trap": "long แปลว่ายาวได้ด้วย จึงเผลอใช้ How long ถามระยะทาง แต่ How long does it take ถามเวลา",
+        "why": [
+          "How long ถามว่าขับนานเท่าไร คำตอบต้องเป็นชั่วโมง ไม่ใช่กิโลเมตร",
+          "How much is the train fare? แปลว่าค่ารถไฟเท่าไร คำตอบต้องเป็นบาท",
+          "หกร้อยกิโลเมตรเป็นระยะทาง How far ถามว่าไกลแค่ไหน จึงเข้ากัน",
+          "How often ถามว่าไปบ่อยแค่ไหน คำตอบต้องเป็นจำนวนครั้ง เช่น Twice a year. (ปีละสองครั้ง)"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "can-014",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: ______\nB: It starts at half past eight.",
+        "choices": [
+          "What time the class starts?",
+          "What time did the class start?",
+          "How long does the class last?",
+          "What time does the class start?"
+        ],
+        "answer": 3,
+        "steps": [
+          "at half past eight แปลว่าตอนแปดโมงครึ่ง ต้องถามว่ากี่โมง",
+          "It starts เป็นเรื่องตามตาราง ไม่ใช่อดีต จึงใช้ does",
+          "หลัง does ใช้ start ไม่เติม s"
+        ],
+        "trap": "เห็น starts ในคำตอบแล้วคิดว่าคำถามต้องมี starts ด้วย",
+        "why": [
+          "อยากถามว่าเรียนเริ่มกี่โมงเหมือนกัน แต่เรียงแบบภาษาไทย ขาด does ที่ต้องอยู่หน้า the class",
+          "did ถามว่าเริ่มไปเมื่อกี่โมง คำตอบต้องเป็น It started (เริ่มไปแล้ว) ไม่ใช่ It starts",
+          "How long ... last? ถามว่าเรียนนานเท่าไร คำตอบต้องเป็นความนาน เช่น Two hours. (สองชั่วโมง)",
+          "คำตอบแปลว่าเริ่มแปดโมงครึ่ง เป็นเวลาตามตาราง คำถามนี้เรียงครบ What time + does + the class + start"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "can-015",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: ______\nB: Every other Sunday.",
+        "choices": [
+          "How often do you visit your parents?",
+          "How long did you stay with your parents?",
+          "When did you last see your parents?",
+          "What will you do this Sunday?"
+        ],
+        "answer": 0,
+        "steps": [
+          "every แปลว่าทุก every other Sunday คืออาทิตย์นี้ทำ อาทิตย์หน้าเว้น",
+          "เป็นเรื่องที่ทำซ้ำ จึงถามด้วย How often (บ่อยแค่ไหน)"
+        ],
+        "trap": "เห็น Sunday แล้วรีบเลือก When หรือข้อที่มี Sunday ซ้ำ ทั้งที่ every บอกว่าทำซ้ำ",
+        "why": [
+          "Every other Sunday แปลว่าวันอาทิตย์เว้นอาทิตย์ บอกว่าทำบ่อยแค่ไหน ตรงกับ How often",
+          "How long did you stay ถามว่าอยู่นานเท่าไร คำตอบต้องเป็นความนาน เช่น Three days. (สามวัน)",
+          "When did you last see ถามว่าเจอครั้งล่าสุดเมื่อไร คำตอบต้องเป็นครั้งเดียวในอดีต เช่น Last Sunday. (อาทิตย์ที่แล้ว)",
+          "What will you do ถามว่าจะทำอะไร คำตอบต้องเป็นสิ่งที่ทำ ไม่ใช่วัน"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "can-016",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "Two people are talking on a train.\nA: ______\nB: I'm a nurse at the city hospital.",
+        "choices": [
+          "What are you doing?",
+          "What do you do?",
+          "How are you doing?",
+          "What did you do?"
+        ],
+        "answer": 1,
+        "steps": [
+          "I'm a nurse แปลว่าฉันเป็นพยาบาล บอกอาชีพ",
+          "คำถามอาชีพคือ What do you do? ไม่มี ing และไม่มี did"
+        ],
+        "trap": "สี่ข้อหน้าตาคล้ายกันมาก คนมักเลือก What are you doing? เพราะแปลไทยว่าทำอะไร",
+        "why": [
+          "What are you doing? ถามว่าตอนนี้กำลังทำอะไร คนที่นั่งอยู่บนรถไฟต้องตอบเรื่องตอนนี้ เช่น I'm reading. (กำลังอ่านหนังสือ)",
+          "คำตอบแปลว่าฉันเป็นพยาบาลที่โรงพยาบาลในเมือง เป็นอาชีพ What do you do? คือคำถามอาชีพ",
+          "How are you doing? แปลว่าเป็นยังไงบ้าง สบายดีไหม ต้องตอบว่า Fine, thanks. (สบายดี ขอบคุณ)",
+          "What did you do? ถามว่าคุณทำอะไรไป เป็นเรื่องที่จบแล้ว แต่คำตอบใช้ I'm ซึ่งเป็นเรื่องปัจจุบัน"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "can-017",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: ______\nB: No, but my wife does.",
+        "choices": [
+          "Did you cook this soup?",
+          "Are you a good cook?",
+          "Can you cook Thai food?",
+          "Do you like spicy food?"
+        ],
+        "answer": 3,
+        "steps": [
+          "ดูคำท้ายของคำตอบ คือ does",
+          "does เป็นคู่ของ do ใช้กับคนอื่นคนเดียว เช่น my wife",
+          "หาคำถามที่ขึ้นต้นด้วย Do"
+        ],
+        "trap": "ทั้งสี่ข้อถามเรื่องอาหารและตอบ No ได้หมด ตัวตัดสินคือ does คำเดียว",
+        "why": [
+          "คำถามขึ้นต้นด้วย Did คำตอบต้องเป็น my wife did (ภรรยาฉันเป็นคนทำ) ไม่ใช่ does",
+          "คำถามขึ้นต้นด้วย Are คำตอบต้องเป็น my wife is (ภรรยาฉันทำอาหารเก่ง)",
+          "คำถามขึ้นต้นด้วย Can คำตอบต้องเป็น my wife can (ภรรยาฉันทำเป็น)",
+          "คำถามขึ้นต้นด้วย Do คำตอบจึงหยิบ does มาใช้กับภรรยา แปลว่าฉันไม่ชอบ แต่ภรรยาฉันชอบ"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "can-018",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "At a market.\nA: ______\nB: Eighty baht a kilo.",
+        "choices": [
+          "How much cost these mangoes?",
+          "How much are these mangoes?",
+          "What price for these mangoes?",
+          "How many mangoes are there?"
+        ],
+        "answer": 1,
+        "steps": [
+          "Eighty baht a kilo เป็นราคา ต้องถามด้วย How much",
+          "เหลือหลายข้อที่ถามราคา ให้ดูการเรียงคำ ข้อที่ใช้ are ต้องวาง are หน้าของ"
+        ],
+        "trap": "เลือกข้อที่แปลไทยแล้วรู้เรื่อง แต่ไม่ได้ดูว่าเรียงคำถูกไหม",
+        "why": [
+          "อยากถามราคาเหมือนกัน แต่ขาด do และเอา cost มาไว้ผิดที่ ต้องเป็น How much do these mangoes cost? (มะม่วงพวกนี้ราคาเท่าไร)",
+          "คำตอบแปลว่ากิโลละแปดสิบบาท เป็นราคา คำถามนี้เรียงถูก How much + are + these mangoes",
+          "แปลจากไทยทีละคำ ไม่มีคำกริยาเลย ที่ถูกคือ How much are these mangoes? (มะม่วงพวกนี้เท่าไร)",
+          "ประโยคเรียงถูก แต่ How many ถามว่ามีกี่ลูก คำตอบต้องเป็นจำนวน เช่น Ten. (สิบลูก)"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "can-019",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.question-answer",
+        "stem": "At a library.\nA: ______\nB: Until the end of the month.",
+        "choices": [
+          "How often can I borrow books?",
+          "When did you borrow these books?",
+          "How long can I keep these books?",
+          "How many books can I borrow?"
+        ],
+        "answer": 2,
+        "steps": [
+          "Until แปลว่าจนถึง บอกว่าลากยาวไปถึงไหน",
+          "คำถามที่ถามความยาวของเวลาคือ How long ทั้งประโยคแปลว่า เก็บหนังสือพวกนี้ไว้ได้นานแค่ไหน"
+        ],
+        "trap": "เห็นคำว่า month (เดือน) แล้วนึกถึง When หรือ How often แต่คำตัดสินคือ until",
+        "why": [
+          "How often ถามว่ายืมได้บ่อยแค่ไหน คำตอบต้องเป็นจำนวนครั้ง เช่น Once a week. (สัปดาห์ละครั้ง)",
+          "When did ถามว่ายืมไปเมื่อไร คำตอบต้องเป็นอดีต เช่น Last week. (สัปดาห์ก่อน)",
+          "Until the end of the month แปลว่าจนถึงสิ้นเดือน บอกว่าเก็บไว้ได้ยาวถึงไหน เข้ากับ How long",
+          "How many ถามว่ายืมได้กี่เล่ม คำตอบต้องเป็นจำนวนเล่ม"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "can-020",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.question-answer",
+        "stem": "At a bus stop.\nA: ______\nB: In about ten minutes.",
+        "choices": [
+          "When will the next bus come?",
+          "How long did the bus take?",
+          "When did the last bus leave?",
+          "How often does the bus come?"
+        ],
+        "answer": 0,
+        "steps": [
+          "In + ช่วงเวลา แปลว่าอีกนานเท่านั้นจะถึง เป็นจุดในอนาคต",
+          "จุดเวลาใช้ When อนาคตใช้ will"
+        ],
+        "trap": "ทุกคำถามตอบด้วยสิบนาทีได้ แต่คำเล็ก ๆ หน้าเลขต่างกัน in, ago, every",
+        "why": [
+          "In about ten minutes แปลว่าอีกประมาณสิบนาที ยังไม่ถึง เข้ากับ When will",
+          "How long did ถามว่ารถใช้เวลานานเท่าไร ต้องตอบเป็นความนานและเป็นอดีต เช่น About ten minutes. ไม่มี In นำหน้า",
+          "When did ถามเรื่องที่ผ่านไปแล้ว ต้องตอบว่า About ten minutes ago. (เมื่อสิบนาทีที่แล้ว)",
+          "How often ถามว่ารถมาบ่อยแค่ไหน ต้องตอบว่า Every ten minutes. (ทุกสิบนาที)"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "conv-answer-t01",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "Which question and answer go together?",
+        "choices": [
+          "When did you start this job? / In March.",
+          "How long is the break? / At eleven.",
+          "How far is the beach? / On foot.",
+          "Who is your dentist? / Near my house."
+        ],
+        "answer": 0,
+        "steps": [
+          "โจทย์ให้หาคำถามกับคำตอบที่เข้าคู่กัน",
+          "ทำทีละคู่ ขีดเส้นใต้คำขึ้นต้น แล้วดูว่าคำตอบเป็นเรื่องเดียวกันไหม",
+          "When (เมื่อไร) คู่กับ In March (เดือนมีนาคม) คู่อื่นคนละเรื่อง"
+        ],
+        "trap": "On foot ฟังเหมือนตอบเรื่องระยะทาง แต่ต้องมีเวลาด้วย เช่น Ten minutes on foot (เดินสิบนาที)",
+        "why": [
+          "did ถามเรื่องที่เริ่มไปแล้ว In March แปลว่าในเดือนมีนาคม เป็นจุดเวลา เข้ากัน",
+          "How long ถามว่าพักนานเท่าไร แต่ At eleven แปลว่าตอนสิบเอ็ดโมง เป็นจุดเวลา",
+          "How far ถามว่าไกลแค่ไหน แต่ On foot แปลว่าเดินไป บอกวิธี ยังไม่รู้ว่าไกลเท่าไร",
+          "Who ถามว่าใคร แต่ Near my house แปลว่าใกล้บ้านฉัน เป็นที่"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "conv-answer-t02",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A visitor says, \"How much it costs to park here?\" What should the visitor say?",
+        "choices": [
+          "How much does it costs to park here?",
+          "How much is it cost to park here?",
+          "How much does it cost to park here?",
+          "How much cost it to park here?"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคเดิมอยากถามว่า จอดรถที่นี่ราคาเท่าไร แต่เรียงแบบภาษาไทย",
+          "คำถามต้องมี does อยู่หน้า it",
+          "พอมี does แล้ว costs ต้องตัด s เหลือ cost"
+        ],
+        "trap": "ใส่ does แล้วลืมตัด s ออกจาก costs",
+        "why": [
+          "ใส่ does แล้ว แต่ยังเหลือ s ที่ cost หลัง does ต้องใช้ cost เฉย ๆ",
+          "ใช้ is คู่กับ cost ไม่ได้ cost เป็นคำกริยาธรรมดา ต้องใช้ does ช่วย",
+          "เรียงครบ How much + does + it + cost หลัง does คำกริยากลับเป็นแบบเดิม ไม่มี s",
+          "ขาด does และเอา cost ไปไว้หน้า it คำกริยาต้องอยู่หลังสิ่งที่ถามถึง"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "conv-answer-t03",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "Your friend came back from Phuket yesterday. You want to know if she had a good time. What do you ask?",
+        "choices": [
+          "How far is Phuket?",
+          "How was Phuket?",
+          "How did you go to Phuket?",
+          "How long is the trip to Phuket?"
+        ],
+        "answer": 1,
+        "steps": [
+          "สถานการณ์คือ เพื่อนเพิ่งกลับจากภูเก็ต เราอยากรู้ว่า had a good time (เที่ยวสนุก) ไหม",
+          "ทุกข้อขึ้นต้นด้วย How ต้องดูคำถัดไป",
+          "was ถามว่าที่ผ่านมาเป็นอย่างไรบ้าง"
+        ],
+        "trap": "แปล How ว่าอย่างไร แล้วเลือก How did you go ทั้งที่ประโยคนั้นถามวิธีเดินทาง",
+        "why": [
+          "How far is Phuket? แปลว่าภูเก็ตไกลแค่ไหน ได้คำตอบเป็นกิโลเมตร ไม่รู้ว่าเที่ยวสนุกไหม",
+          "How was ถามว่าเป็นอย่างไรบ้าง ใช้ถามความรู้สึกหลังกลับจากเที่ยว",
+          "How did you go แปลว่าไปยังไง ได้คำตอบว่านั่งเครื่องบินหรือรถ",
+          "How long ถามว่าเดินทางนานเท่าไร ได้คำตอบเป็นชั่วโมง"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "conv-answer-t04",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.question-answer",
+        "stem": "How are these two questions different?\n(1) When will you be back?\n(2) How long will you be away?",
+        "choices": [
+          "(1) asks about the past, (2) asks about the future.",
+          "(1) asks for a place, (2) asks for a reason.",
+          "(1) asks how often, (2) asks how far.",
+          "(1) asks for a point in time, (2) asks for a length of time."
+        ],
+        "answer": 3,
+        "steps": [
+          "(1) แปลว่าคุณจะกลับเมื่อไร (2) แปลว่าคุณจะไม่อยู่นานเท่าไร",
+          "a point in time คือจุดเวลา a length of time คือความยาวของเวลา",
+          "When คู่กับจุดเวลา How long คู่กับความยาว"
+        ],
+        "trap": "สองคำถามคุยเรื่องเดียวกัน จึงนึกว่าตอบเหมือนกันได้",
+        "why": [
+          "สองประโยคมี will เหมือนกัน will แปลว่าจะ จึงเป็นเรื่องข้างหน้าทั้งคู่",
+          "ถามที่ต้องใช้ Where ถามเหตุผลต้องใช้ Why ไม่มีทั้งสองคำในโจทย์",
+          "away แปลว่าไม่อยู่ ฟังเหมือนไกล แต่ How long ถามเวลา ไม่ได้ถามระยะทาง",
+          "When ถามจุดเวลา เช่น On Friday. (วันศุกร์) ส่วน How long ถามความนาน เช่น Three days. (สามวัน)"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "conv-answer-t05",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.question-answer",
+        "stem": "How many of these can answer the question \"When does the pool open?\"\n(1) At nine o'clock.\n(2) For eight hours.\n(3) Behind the gym.\n(4) At six on weekdays.",
+        "choices": [
+          "One",
+          "Three",
+          "Two",
+          "Four"
+        ],
+        "answer": 2,
+        "steps": [
+          "โจทย์ถามว่ากี่ข้อใช้ตอบ When does the pool open? (สระเปิดกี่โมง) ได้",
+          "When ต้องได้จุดเวลา",
+          "(1) และ (4) มี at + เวลา ใช้ได้ (2) เป็นความนาน (3) เป็นที่"
+        ],
+        "trap": "เห็นเลขชั่วโมงใน For eight hours แล้วนับรวมไปด้วย",
+        "why": [
+          "ข้อ (4) ก็ใช้ได้ด้วย At six on weekdays แปลว่าหกโมงในวันธรรมดา ยังเป็นเวลาเปิด",
+          "น่าจะนับ (2) เข้าไปด้วย For eight hours แปลว่าเป็นเวลาแปดชั่วโมง บอกความนาน ต้องถามด้วย How long",
+          "(1) At nine o'clock (เก้าโมง) และ (4) At six on weekdays (วันธรรมดาหกโมง) เป็นจุดเวลา จึงได้สองข้อ",
+          "(2) เป็นความนาน ส่วน (3) Behind the gym แปลว่าหลังโรงยิม เป็นที่ สองข้อนี้ไม่ได้ตอบ When"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "conv-answer-t06",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "Someone answers, \"Twice a week.\" Which questions can this answer?\n(1) How often do you swim?\n(2) How long do you swim?\n(3) How many times a week do you swim?",
+        "choices": [
+          "(1) and (3) only",
+          "(1) only",
+          "(1) and (2) only",
+          "(2) and (3) only"
+        ],
+        "answer": 0,
+        "steps": [
+          "Twice a week แปลว่าสัปดาห์ละสองครั้ง เป็นจำนวนครั้ง",
+          "(1) ถามความบ่อย ได้ (2) ถามความนาน ไม่ได้ (3) times แปลว่าครั้ง ถามจำนวนครั้ง ได้"
+        ],
+        "trap": "times ใน How many times แปลว่าครั้ง ไม่ได้แปลว่าเวลา",
+        "why": [
+          "How often คือบ่อยแค่ไหน How many times a week คือสัปดาห์ละกี่ครั้ง ถามเรื่องเดียวกัน ตอบว่า Twice a week (สัปดาห์ละสองครั้ง) ได้ทั้งคู่",
+          "ลืม (3) ไป How many times a week แปลว่าสัปดาห์ละกี่ครั้ง ตอบว่าสองครั้งได้เหมือนกัน",
+          "(2) How long ถามว่าว่ายนานเท่าไร ต้องตอบเป็นเวลา เช่น An hour. (หนึ่งชั่วโมง)",
+          "(1) ใช้ได้แน่นอน เพราะ How often ถามความบ่อย ส่วน (2) ถามความนาน ใช้ไม่ได้"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "conv-answer-t07",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "Put these lines in the right order.\n(1) Ten years.\n(2) Where do you work?\n(3) At the post office.\n(4) How long have you worked there?",
+        "choices": [
+          "(4) (1) (2) (3)",
+          "(2) (1) (4) (3)",
+          "(2) (3) (1) (4)",
+          "(2) (3) (4) (1)"
+        ],
+        "answer": 3,
+        "steps": [
+          "จับคู่ก่อน Where (ที่ไหน) คู่กับ At the post office (ที่ทำการไปรษณีย์) How long (นานเท่าไร) คู่กับ Ten years (สิบปี)",
+          "คู่ไหนมาก่อน ดู there ใน (4) แปลว่าที่นั่น ต้องรู้ที่ทำงานก่อน",
+          "จึงได้ (2) (3) แล้ว (4) (1)"
+        ],
+        "trap": "จับคู่ถูกแล้วแต่เอาคู่ How long ขึ้นก่อน โดยไม่ได้ดูคำว่า there",
+        "why": [
+          "ถ้าขึ้นต้นด้วย (4) คำว่า there (ที่นั่น) จะไม่รู้ว่าที่ไหน เพราะยังไม่มีใครพูดถึงที่ทำงาน",
+          "Where ถามที่ แต่ Ten years แปลว่าสิบปี ตอบคนละเรื่อง",
+          "Ten years มาก่อนคำถาม How long ไม่ได้ ต้องมีคนถามก่อนจึงจะตอบว่าสิบปี",
+          "ถามที่ทำงาน ได้ที่ทำการไปรษณีย์ แล้วถามต่อว่าทำที่นั่นมานานเท่าไร ได้สิบปี คำว่า there (ที่นั่น) จึงมีที่ให้หมายถึง"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "conv-answer-t08",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: When did you pay the water bill?\nB: Tomorrow.\nWhy is B's answer wrong?",
+        "choices": [
+          "The question is about the price.",
+          "The question is about the past.",
+          "The question needs Yes or No.",
+          "The question needs a length of time."
+        ],
+        "answer": 1,
+        "steps": [
+          "คำถามแปลว่า คุณจ่ายค่าน้ำไปเมื่อไร",
+          "did บอกว่าเรื่องผ่านไปแล้ว (past คืออดีต)",
+          "Tomorrow คือพรุ่งนี้ จึงขัดกัน ควรตอบ เช่น Yesterday (เมื่อวาน)"
+        ],
+        "trap": "Tomorrow เป็นเวลาเหมือนกัน จึงดูเหมือนตอบถูก แต่เวลาอยู่คนละฝั่งกับ did",
+        "why": [
+          "ถามราคาต้องใช้ How much แม้จะมีคำว่า bill (ใบแจ้งหนี้) แต่ When ถามเวลา",
+          "did ถามว่าจ่ายไปเมื่อไร เป็นอดีต แต่ Tomorrow แปลว่าพรุ่งนี้ ยังไม่ถึง",
+          "คำถามที่ขึ้นต้นด้วย When ไม่ตอบ Yes หรือ No ต้องตอบเป็นเวลา",
+          "ความยาวของเวลาใช้กับ How long ส่วน When ต้องการจุดเวลา ซึ่ง Tomorrow ก็เป็นจุดเวลา แต่อยู่ผิดช่วง"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "conv-answer-t09",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.question-answer",
+        "stem": "Which of these does NOT answer the question \"Why are you late?\"",
+        "choices": [
+          "I got here at ten.",
+          "The bus broke down.",
+          "I got up late.",
+          "Because of the rain."
+        ],
+        "answer": 0,
+        "steps": [
+          "โจทย์มี NOT ให้หาข้อที่ไม่ได้ตอบคำถาม",
+          "Why are you late? แปลว่าทำไมมาสาย ต้องตอบเป็นเหตุผล",
+          "รถเสีย ตื่นสาย ฝนตก เป็นเหตุผลหมด เหลือมาถึงสิบโมงที่เป็นแค่เวลา"
+        ],
+        "trap": "ลืมดูคำว่า NOT แล้วเลือกข้อที่ตอบคำถามได้",
+        "why": [
+          "I got here at ten แปลว่าฉันมาถึงตอนสิบโมง บอกเวลาที่มาถึง ไม่ได้บอกว่าทำไมสาย จึงเป็นข้อที่ต้องการ",
+          "The bus broke down แปลว่ารถเมล์เสีย เป็นเหตุผลที่มาสายได้",
+          "I got up late แปลว่าฉันตื่นสาย เป็นเหตุผลได้ ถึงไม่มี Because",
+          "Because of the rain แปลว่าเพราะฝนตก เป็นเหตุผลชัดเจน"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "conv-answer-t10",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.question-answer",
+        "stem": "A: ______ did the power cut last?\nB: ______ two hours.",
+        "choices": [
+          "When / For",
+          "How long / At",
+          "How often / In",
+          "How long / For"
+        ],
+        "answer": 3,
+        "steps": [
+          "power cut แปลว่าไฟดับ last ตรงนี้เป็นคำกริยา แปลว่ากินเวลา",
+          "two hours แปลว่าสองชั่วโมง เป็นความนาน จึงถามด้วย How long",
+          "หน้าความนานใช้ for"
+        ],
+        "trap": "เห็นช่องแรกใส่ได้แล้วเลือกเลย ไม่ได้ลองช่องที่สอง",
+        "why": [
+          "For two hours ใช้ได้ แต่ When ถามว่าเมื่อไร ไม่เข้ากับ last ที่แปลว่ากินเวลา",
+          "How long ใช้ได้ แต่ At ต้องตามด้วยเวลาบนนาฬิกา เช่น at two (บ่ายสอง) ไม่ใช้กับ two hours",
+          "How often ถามความบ่อย ส่วน In two hours แปลว่าอีกสองชั่วโมง ทั้งคู่ไม่เข้ากับไฟที่ดับไปแล้ว",
+          "How long did ... last? ถามว่าไฟดับนานเท่าไร For two hours แปลว่าเป็นเวลาสองชั่วโมง เข้ากันทั้งสองช่อง"
+        ],
+        "form": "gap"
+      }
+    ],
+    "stimuli": []
+  }
+}

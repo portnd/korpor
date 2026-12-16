@@ -2,11 +2,13 @@ import { randomInt, randomUUID } from 'node:crypto';
 import type { Transaction } from 'kysely';
 import { z } from 'zod';
 import { CLAIMS } from '../content/claims.ts';
-import { itemByRef, library, unitById, unitFor, type LoadedUnit } from '../content/library.ts';
+import { drawsOf, itemByRef, library, practiceOf, printedIn, unitById, unitFor, unitsOf, type LoadedUnit } from '../content/library.ts';
 import { METHODS } from '../content/methods.ts';
+import { COMPLETE_TOPICS } from '../content/complete.ts';
 import { roundById, ROUNDS, UNDECIDED } from '../content/rounds.ts';
+import { drawTaught, isTaught, itemTaught, taughtBy, taughtSupply, type Taught } from '../content/taught.ts';
 import { EXAM_MINUTES, QUESTIONS, toBlueprint, type Blueprint, type EducationLevel, type Forecast } from '../engine/blueprint.ts';
-import { planDay, type PlanStep } from '../engine/daily.ts';
+import { planDay, planMore, type PlanInput, type PlanStep } from '../engine/daily.ts';
 import { scoreExam, type ExamResult } from '../engine/exam.ts';
 import { forecast } from '../engine/forecast.ts';
 import { levelToDifficulty, type Figure, type Item, type Stimulus } from '../engine/item.ts';
@@ -15,9 +17,10 @@ import { gradeAnswer, schedule, type MemoryCard } from '../engine/memory.ts';
 import { rankSkills, type SkillValue } from '../engine/planner.ts';
 import { readiness, type LearnerState, type Readiness } from '../engine/readiness.ts';
 import { createRng } from '../engine/rng.ts';
-import { buildMock, buildPractice, DIAGNOSTIC_TOTAL, nextDiagnostic } from '../engine/select.ts';
-import { isSkillId, SKILLS, SUBJECT_IDS, type SkillId } from '../engine/taxonomy.ts';
-import { drawGenerated, GATE_SIZE, NEW_UNIT, pickFromPool, unitOpen, type UnitProgress } from '../engine/units.ts';
+import { buildMock, buildPractice, DIAGNOSTIC_TOTAL, interleave, nextDiagnostic, type Seen } from '../engine/select.ts';
+import { isSkillId, SKILL_IDS, SKILLS, SUBJECT_IDS, type SkillId } from '../engine/taxonomy.ts';
+import { drawGenerated, drawRound, GATE_SIZE, NEW_UNIT, pickFresh, ROUND_SIZE, unitOpen, type UnitProgress } from '../engine/units.ts';
+import { shuffleChoices, variantOf } from '../content/variants.ts';
 import type { Database, Db, SessionKind, StoredCard } from './db.ts';
 import { loadUnitProgress, recordGate, saveUnitStep } from './unit-progress.ts';
 
@@ -129,7 +132,7 @@ async function seenRefs(db: Db | Tx, userId: string): Promise<Map<string, number
   return seen;
 }
 const itemRow = (sessionId: string, position: number, item: Item) => ({
-  session_id: sessionId, position, ref: item.ref, skill: item.skill, pattern: item.pattern, difficulty: levelToDifficulty(item.level), item: JSON.stringify(item),
+  session_id: sessionId, position, ref: item.ref, skill: item.skill, pattern: item.pattern, difficulty: levelToDifficulty(item.level), item: JSON.stringify(shuffleChoices(item, newRng())),
 });
 async function createSession(db: Db, userId: string, kind: SessionKind, title: string, education: EducationLevel, items: Item[], now: Date, unit: string | null = null): Promise<string> {
   if (items.length === 0) throw new StudyError('ยังไม่มีข้อสอบสำหรับหัวข้อนี้');
@@ -154,21 +157,30 @@ export async function startDiagnostic(db: Db, userId: string, now: Date): Promis
   return createSession(db, userId, 'diagnostic', 'วัดระดับเริ่มต้น', profile.education, first === null ? [] : [first], now);
 }
 
-const practiceSchema = z.object({ skills: z.array(z.string().refine(isSkillId)).min(1).max(4), count: z.number().int().min(5).max(40), pattern: z.string().optional() });
+const practiceSchema = z.object({ skills: z.array(z.string().refine(isSkillId)).min(1).max(4), count: z.number().int().min(3).max(40), pattern: z.string().optional(), taughtOnly: z.boolean().default(false) });
+export const loadTaught = async (db: Db | Tx, userId: string): Promise<Taught> => taughtBy([...await lessonsRead(db, userId)], await loadUnitProgress(db, userId));
 export async function startPractice(db: Db, userId: string, input: unknown, now: Date): Promise<string> {
   const parsed = practiceSchema.safeParse(input);
   if (!parsed.success) throw new StudyError('เลือกหัวข้อที่จะฝึกก่อน');
   const skills = [...new Set(parsed.data.skills)] as SkillId[];
   const [profile, learner, seen] = await Promise.all([needProfile(db, userId), loadLearner(db, userId), seenRefs(db, userId)]);
-  const { count, pattern } = parsed.data, [only] = skills;
+  const { count, pattern, taughtOnly } = parsed.data, [only] = skills;
   if (pattern !== undefined) {
     const method = Object.hasOwn(METHODS, pattern) ? METHODS[pattern] : undefined;
     if (method === undefined || only === undefined || skills.length > 1 || method.skill !== only) throw new StudyError('ไม่พบวิธีที่จะฝึก');
     const drawn = drawGenerated({ skill: only, pattern, count, difficulty: difficultyFor(abilityOf(learner[SKILLS[only].subject], only)), seen, rng: newRng() });
     return createSession(db, userId, 'practice', `${SKILLS[only].nameTh}: ${method.nameTh}`, profile.education, drawn, now);
   }
+  const title = skills.map((s) => SKILLS[s].nameTh).join(' + ');
+  if (taughtOnly) {
+    const taught = await loadTaught(db, userId), missing = skills.find((s) => !isTaught(s, taught));
+    if (missing !== undefined) throw new StudyError(`เรียนเรื่อง${SKILLS[missing].nameTh}ก่อน แล้วค่อยฝึก ข้อฝึกจะถามเฉพาะที่เรียนแล้ว`);
+    const rng = newRng(), share = Math.ceil(count / skills.length);
+    const sets = skills.map((skill) => drawTaught({ skill, count: share, difficulty: difficultyFor(abilityOf(learner[SKILLS[skill].subject], skill)), taught, seen, rng }));
+    return createSession(db, userId, 'practice', title, profile.education, interleave(sets).slice(0, count), now);
+  }
   const items = buildPractice({ skills, count, learner, seen, rng: newRng(), catalog: library().catalog });
-  return createSession(db, userId, 'practice', skills.map((s) => SKILLS[s].nameTh).join(' + '), profile.education, items, now);
+  return createSession(db, userId, 'practice', title, profile.education, items, now);
 }
 
 function needUnit(id: string): LoadedUnit {
@@ -182,9 +194,25 @@ export async function startGate(db: Db, userId: string, unitId: string, now: Dat
   const open = await db.selectFrom('study_sessions').where('user_id', '=', userId).where('unit', '=', unit.id).where('finished_at', 'is', null).select('id').executeTakeFirst();
   if (open !== undefined) return open.id;
   const seen = await seenRefs(db, userId), rng = newRng();
-  const items = pool !== null ? pickFromPool(pool, GATE_SIZE, seen, rng)
-    : drawGenerated({ skill: unit.skill, count: GATE_SIZE, ...('levels' in unit.gate ? unit.gate : {}), seen, rng });
+  // A learner who has used up the test questions gets practice questions not met yet before any question a second time.
+  const items = pool !== null ? pickFresh([pool, practiceOf(unit)], GATE_SIZE, seen, rng)
+    : drawRound({ skill: unit.skill, count: GATE_SIZE, draws: drawsOf(unit), seen, rng, printed: printedIn(unit) });
   return createSession(db, userId, 'unit', unit.title, profile.education, items, now, unit.id);
+}
+/** Practice questions of a unit this learner has not met; null when a generator makes them without end. */
+export async function unitPracticeLeft(db: Db, userId: string, unitId: string): Promise<number | null> {
+  const { unit, pool } = needUnit(unitId);
+  if (pool === null) return null;
+  const seen = await seenRefs(db, userId);
+  return practiceOf(unit).filter((i) => !seen.has(i.ref)).length;
+}
+/** A short round on one unit, before its test or long after it was passed. Every round asks questions not met yet while there are any. */
+export async function startUnitPractice(db: Db, userId: string, unitId: string, now: Date): Promise<string> {
+  const { unit, pool } = needUnit(unitId), profile = await needProfile(db, userId), seen = await seenRefs(db, userId), rng = newRng();
+  const items = pool !== null ? pickFresh([practiceOf(unit)], ROUND_SIZE, seen, rng)
+    : drawRound({ skill: unit.skill, count: ROUND_SIZE, draws: drawsOf(unit), seen, rng, printed: printedIn(unit) });
+  if (items.length === 0) throw new StudyError('บทนี้ยังไม่มีข้อฝึก ทำแบบทดสอบท้ายบทได้เลย');
+  return createSession(db, userId, 'practice', `ฝึก: ${unit.title}`, profile.education, items, now);
 }
 export async function reachUnitStep(db: Db, userId: string, unitId: string, step: number, now: Date): Promise<void> {
   const { unit } = needUnit(unitId);
@@ -195,12 +223,23 @@ export const unitProgress = (db: Db, userId: string): Promise<Map<string, UnitPr
 
 /** The end of today in Bangkok: everything due today can be cleared in one go. */
 export const endOfDay = (now: Date): Date => new Date(Date.parse(`${bangkokDate(now)}T23:59:59+07:00`));
+/** Questions due for review, oldest first. One met before its topic was taught waits until it has been: there is nothing to keep yet. */
+async function dueItems(db: Db | Tx, userId: string, taught: Taught, now: Date): Promise<Item[]> {
+  const rows = await db.selectFrom('memory_cards').where('user_id', '=', userId).where('due_at', '<=', endOfDay(now)).orderBy('due_at').select('ref').execute();
+  return rows.map((d) => itemByRef(d.ref)).filter((i) => i !== null).filter((i) => itemTaught(i, taught));
+}
 export async function startReview(db: Db, userId: string, count: number, now: Date): Promise<string> {
   const profile = await needProfile(db, userId);
-  const due = await db.selectFrom('memory_cards').where('user_id', '=', userId).where('due_at', '<=', endOfDay(now)).orderBy('due_at').limit(Math.max(1, Math.min(60, count))).select('ref').execute();
-  const items = due.map((d) => itemByRef(d.ref)).filter((i) => i !== null);
+  const [taught, seen] = await Promise.all([loadTaught(db, userId), seenRefs(db, userId)]), rng = newRng();
+  // Each comes back as another question on the same thing, so the answer cannot be recalled from last time. No question is used twice in one round.
+  const due = (await dueItems(db, userId, taught, now)).slice(0, Math.max(1, Math.min(60, count))), used = new Map(due.map((i) => [i.ref, 0]));
+  const items = due.map((item) => {
+    const next = variantOf(item, taught, new Map([...seen, ...used]), rng);
+    used.set(next.ref, 0);
+    return { ...next, card: item.ref };
+  });
   if (items.length === 0) throw new StudyError('วันนี้ไม่มีข้อที่ถึงเวลาทบทวน');
-  return createSession(db, userId, 'review', 'ทบทวนตามรอบความจำ', profile.education, createRng(randomInt(2 ** 31)).shuffle(items), now);
+  return createSession(db, userId, 'review', 'ทบทวนตามรอบความจำ', profile.education, rng.shuffle(items), now);
 }
 
 export async function startMock(db: Db, userId: string, now: Date): Promise<string> {
@@ -225,17 +264,19 @@ export interface Feedback {
   correct: boolean; answer: number; steps: string[]; trap: string | null; source: string | null;
   /** Why the choice the learner made is wrong, when the author wrote a reason for it. */
   why: string | null;
-  /** Where the method is taught, after a miss or a guess. */
+  /** Where the method is taught, after a miss or a guess; the label says whether it is a lesson or a summary page. */
   learn: { href: string; label: string } | null;
 }
 export interface SessionView {
   id: string; kind: SessionKind; title: string; total: number; finished: boolean; startedAt: string; secondsLeft: number | null;
   items: PublicItem[]; result: ExamResult | null; education: EducationLevel; unit: string | null;
+  /** The unit a finished practice was all about, so another round can be offered. */
+  practised: string | null;
 }
 /** The unit that teaches a question's method, or else the lesson on its topic. */
 function teaches(item: Item, units: readonly LoadedUnit[]): Feedback['learn'] {
   const unit = unitFor(item, units);
-  return unit === undefined ? { href: `/lesson/${item.skill}`, label: SKILLS[item.skill].nameTh } : { href: `/unit/${unit.id}`, label: unit.title };
+  return unit === undefined ? { href: `/lesson/${item.skill}`, label: `อ่านสรุปเรื่อง${SKILLS[item.skill].nameTh}` } : { href: `/unit/${unit.id}`, label: `เรียนบท “${unit.title}”` };
 }
 /** `units` is null inside a unit's own gate, where a link to the same unit would lead out of the questions. */
 function feedbackOf(item: Item, choice: number | null, guessed: boolean, units: readonly LoadedUnit[] | null): Feedback {
@@ -262,8 +303,9 @@ export async function getSession(db: Db, userId: string, sessionId: string, now:
   }
   const rows = await db.selectFrom('session_items').where('session_id', '=', sessionId).orderBy('position').selectAll().execute();
   const finished = s.finished_at !== null, units = unitsFor(s.kind);
+  const about = finished && s.kind === 'practice' ? new Set(rows.map((r) => unitFor(r.item, unitsOf(r.skill))?.id ?? null)) : new Set<string | null>();
   return {
-    id: s.id, kind: s.kind, title: s.title, finished, startedAt: s.started_at.toISOString(), result: s.result, education: s.education, unit: s.unit,
+    id: s.id, kind: s.kind, title: s.title, finished, startedAt: s.started_at.toISOString(), result: s.result, education: s.education, unit: s.unit, practised: about.size === 1 ? [...about][0] ?? null : null,
     total: s.kind === 'diagnostic' && !finished ? DIAGNOSTIC_TOTAL : rows.length,
     secondsLeft: s.deadline_at === null || finished ? null : Math.max(0, Math.round((s.deadline_at.getTime() - now.getTime()) / 1000)),
     items: rows.map((r) => ({
@@ -292,7 +334,7 @@ export async function answerItem(db: Db, userId: string, sessionId: string, inpu
     const correct = choice === row.item.answer;
     await tx.updateTable('session_items').set({ choice, guessed, seconds, correct, answered_at: now }).where('session_id', '=', sessionId).where('position', '=', position).execute();
     const profile = await needProfile(tx, userId);
-    await learnFrom(tx, userId, [{ ref: row.ref, skill: row.skill, difficulty: row.difficulty, correct, guessed, seconds }], profile.examDate, now);
+    await learnFrom(tx, userId, [{ ref: row.item.card ?? row.ref, skill: row.skill, difficulty: row.difficulty, correct, guessed, seconds }], profile.examDate, now);
 
     let finished = false;
     if (hide) {
@@ -363,17 +405,18 @@ export async function finishSession(db: Db, userId: string, sessionId: string, n
 export interface PlanView { step: PlanStep; done: boolean }
 export interface HomeView {
   profile: Profile; daysToExam: number | null; readiness: Readiness; ranked: SkillValue[]; learner: LearnerState;
-  plan: PlanView[]; dueNow: number; answered: number; openMock: string | null; unfinished: { id: string; title: string } | null; recent: { id: string; kind: SessionKind; title: string; finishedAt: string; correct: number; total: number }[];
+  plan: PlanView[];
+  /** What "keep going" would add; empty until today's plan is done. */
+  more: PlanStep[]; dueNow: number; answered: number; openMock: string | null; unfinished: { id: string; title: string } | null; recent: { id: string; kind: SessionKind; title: string; finishedAt: string; correct: number; total: number }[];
 }
 
 export async function getHome(db: Db, userId: string, now: Date): Promise<HomeView | null> {
   const profile = await getProfile(db, userId);
   if (profile === null) return null;
   const today = bangkokDate(now), dayStart = new Date(`${today}T00:00:00+07:00`);
-  const [learner, read, due, sessions, saved, progress] = await Promise.all([
+  const [learner, read, sessions, saved, progress] = await Promise.all([
     loadLearner(db, userId),
     db.selectFrom('lessons_read').where('user_id', '=', userId).select(['skill', 'read_at']).execute(),
-    db.selectFrom('memory_cards').where('user_id', '=', userId).where('due_at', '<=', endOfDay(now)).select((e) => e.fn.countAll<string>().as('n')).executeTakeFirstOrThrow(),
     db.selectFrom('study_sessions').where('user_id', '=', userId).orderBy('started_at', 'desc').limit(60).select(['id', 'kind', 'title', 'started_at', 'finished_at', 'result']).execute(),
     db.selectFrom('daily_plans').where('user_id', '=', userId).where('plan_date', '=', today).select('steps').executeTakeFirst(),
     loadUnitProgress(db, userId),
@@ -384,28 +427,38 @@ export async function getHome(db: Db, userId: string, now: Date): Promise<HomeVi
   const daysToExam = daysUntil(profile.examDate, now);
   const lastMock = sessions.find((s) => s.kind === 'mock' && s.finished_at !== null)?.finished_at ?? null;
   const unitToday = (id: string): boolean => unitOpen(progress.get(id) ?? NEW_UNIT, endOfDay(now));
+  const pagesRead = read.map((r) => r.skill), taught = taughtBy(pagesRead, progress), due = (await dueItems(db, userId, taught, now)).length;
+  const input = (seen: Seen): PlanInput => ({
+    minutes: profile.minutes, diagnosed: profile.diagnosed, due, ranked, lessonsRead: new Set([...pagesRead, ...COMPLETE_TOPICS]),
+    lessonMinutes: (k) => library().lessons.get(k)?.minutes ?? 6, daysToExam, answered,
+    taught: new Set(SKILL_IDS.filter((k) => isTaught(k, taught))),
+    supply: (k, today) => taughtSupply(k, { pages: new Set([...taught.pages, ...today.filter(isSkillId)]), units: new Set([...taught.units, ...today]) }, seen),
+    units: library().units.filter((u) => unitToday(u.unit.id)).map(({ unit }) => ({ id: unit.id, skill: unit.skill, minutes: unit.minutes, why: (progress.get(unit.id)?.stage ?? 0) > 0 ? 'return' : 'learn' })),
+    daysSinceMock: lastMock === null ? null : Math.floor((now.getTime() - lastMock.getTime()) / DAY),
+  });
   let steps = saved?.steps;
   if (steps === undefined) {
-    steps = planDay({
-      minutes: profile.minutes, diagnosed: profile.diagnosed, due: Number(due.n), ranked, lessonsRead: new Set(read.map((r) => r.skill)),
-      lessonMinutes: (k) => library().lessons.get(k)?.minutes ?? 6, daysToExam, answered,
-      units: library().units.filter((u) => unitToday(u.unit.id)).map(({ unit }) => ({ id: unit.id, skill: unit.skill, minutes: unit.minutes, why: (progress.get(unit.id)?.stage ?? 0) > 0 ? 'return' : 'learn' })),
-      daysSinceMock: lastMock === null ? null : Math.floor((now.getTime() - lastMock.getTime()) / DAY),
-    });
+    steps = planDay(input(await seenRefs(db, userId)));
     await db.insertInto('daily_plans').values({ user_id: userId, plan_date: today, steps: JSON.stringify(steps) }).onConflict((c) => c.columns(['user_id', 'plan_date']).doNothing()).execute();
   }
   const doneToday = sessions.filter((s) => s.finished_at !== null && s.finished_at >= dayStart);
+  // A step added later counts only work started after it was added.
+  const fits = (s: { since?: string }, d: { started_at: Date }): boolean => s.since === undefined || d.started_at >= new Date(s.since);
   const isDone = (s: PlanStep): boolean =>
     s.kind === 'diagnostic' ? profile.diagnosed
       : s.kind === 'lesson' ? read.some((r) => r.skill === s.skill)
         : s.kind === 'unit' ? !unitToday(s.unit)
-        : s.kind === 'practice' ? doneToday.some((d) => d.kind === 'practice' && d.title === s.skills.map((k) => SKILLS[k].nameTh).join(' + '))
-          : doneToday.some((d) => d.kind === s.kind);
+        : s.kind === 'practice' ? doneToday.some((d) => d.kind === 'practice' && fits(s, d) && d.title === s.skills.map((k) => SKILLS[k].nameTh).join(' + '))
+          : doneToday.some((d) => d.kind === s.kind && (s.kind !== 'review' || fits(s, d)));
   const openMock = sessions.find((s) => s.kind === 'mock' && s.finished_at === null);
+  const plan = steps.map((step) => ({ step, done: isDone(step) }));
+  // A mock takes three hours, so one that is still waiting does not stop a learner who wants another lesson.
+  const finished = openMock === undefined && plan.every((x) => x.done || x.step.kind === 'mock');
+  const resting = new Set(library().units.filter(({ unit }) => { const u = progress.get(unit.id); return u !== undefined && u.stage === 0 && u.tries > 0 && !unitToday(unit.id); }).map(({ unit }) => unit.skill));
   // Yesterday's leftovers are dropped quietly: every answer in them already counted.
   const left = sessions.find((s) => (s.kind === 'practice' || s.kind === 'review' || s.kind === 'unit') && s.finished_at === null && s.started_at >= dayStart);
   return {
-    profile, daysToExam, readiness: readiness(learner, blueprint), ranked, learner, plan: steps.map((step) => ({ step, done: isDone(step) })), dueNow: Number(due.n), answered,
+    profile, daysToExam, readiness: readiness(learner, blueprint), ranked, learner, plan, more: finished ? planMore(input(await seenRefs(db, userId)), resting) : [], dueNow: due, answered,
     openMock: openMock?.id ?? null,
     unfinished: left === undefined ? null : { id: left.id, title: left.title },
     recent: sessions.flatMap((s) => (s.finished_at === null || s.result === null ? [] : [{ id: s.id, kind: s.kind, title: s.title, finishedAt: s.finished_at.toISOString(),
@@ -413,11 +466,26 @@ export async function getHome(db: Db, userId: string, now: Date): Promise<HomeVi
   };
 }
 
+/** Adds the next lesson to today's finished plan and returns the step to open. Pressing twice adds it once. */
+export async function continuePlan(db: Db, userId: string, now: Date): Promise<PlanStep> {
+  const home = await getHome(db, userId, now);
+  if (home === null) throw new StudyError('ตั้งเป้าหมายก่อนเริ่มเรียน');
+  const waiting = home.plan.find((p) => !p.done && p.step.kind !== 'mock')?.step;
+  if (waiting !== undefined) return waiting;
+  const added = home.more.map((s) => (s.kind === 'review' || s.kind === 'practice' ? { ...s, since: now.toISOString() } : s)), [first] = added;
+  if (first === undefined) throw new StudyError('ส่งข้อสอบเสมือนจริงที่ทำค้างไว้ก่อน แล้วค่อยเรียนต่อ');
+  const before = home.plan.map((p) => p.step), isMock = (s: PlanStep): boolean => s.kind === 'mock';
+  const steps = [...before.filter((s) => !isMock(s)), ...added, ...before.filter(isMock)];
+  await db.updateTable('daily_plans').set({ steps: JSON.stringify(steps) }).where('user_id', '=', userId).where('plan_date', '=', bangkokDate(now))
+    .where((e) => e(e.fn<number>('jsonb_array_length', ['steps']), '=', before.length)).execute();
+  return first;
+}
+
 export async function markLessonRead(db: Db, userId: string, skill: string, now: Date): Promise<void> {
   if (!isSkillId(skill)) throw new StudyError('ไม่พบบทเรียนนี้');
   await db.insertInto('lessons_read').values({ user_id: userId, skill, read_at: now }).onConflict((c) => c.columns(['user_id', 'skill']).doNothing()).execute();
 }
-export const lessonsRead = async (db: Db, userId: string): Promise<Set<SkillId>> =>
+export const lessonsRead = async (db: Db | Tx, userId: string): Promise<Set<SkillId>> =>
   new Set((await db.selectFrom('lessons_read').where('user_id', '=', userId).select('skill').execute()).map((r) => r.skill));
 
 const reportSchema = z.object({ reason: z.enum(['wrong-key', 'two-answers', 'unclear', 'typo', 'other']), note: z.string().trim().max(1000).default('') });

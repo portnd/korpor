@@ -115,6 +115,8 @@ const build = (first: number[], length: number, next: (t: number[], i: number) =
   return t;
 };
 const signed = (n: number): string => (n >= 0 ? `+${formatNumber(n)}` : `−${formatNumber(-n)}`);
+/** The same inside a sum: 50 + 6, 50 − 6. */
+const plus = (n: number): string => `${n >= 0 ? '+' : '−'} ${formatNumber(Math.abs(n))}`;
 const diffLine = (t: number[]): string => diffs(t).map(signed).join(', ');
 
 const makers: Record<Level, Maker[]> = {
@@ -123,13 +125,13 @@ const makers: Record<Level, Maker[]> = {
       const d = r.int(3, 14) * (r.chance(0.25) ? -1 : 1);
       const terms = build([d < 0 ? r.int(90, 140) : r.int(2, 30)], 6, (t) => at(t, -1) + d);
       return { pattern: 'series.arithmetic', terms, trap: 'ดูผลต่างแค่คู่แรกแล้วรีบตอบ ให้เช็กอย่างน้อย 3 ช่วง',
-        steps: [`หาผลต่างของพจน์ที่ติดกัน: ${diffLine(terms.slice(0, -1))}`, `ผลต่างคงที่ ${signed(d)} จึงได้ ${formatNumber(at(terms, -2))} ${signed(d)} = ${formatNumber(at(terms, -1))}`] };
+        steps: [`หาผลต่างของตัวที่ติดกัน: ${diffLine(terms.slice(0, -1))}`, `ผลต่างคงที่ ${signed(d)} จึงได้ ${formatNumber(at(terms, -2))} ${plus(d)} = ${formatNumber(at(terms, -1))}`] };
     },
     (r) => {
       const k = r.int(2, 3);
       const terms = build([r.int(2, 6)], 6, (t) => at(t, -1) * k);
-      return { pattern: 'series.geometric', terms, trap: 'เมื่อตัวเลขโตเร็ว ให้ลองหารพจน์ที่ติดกันก่อนหาผลต่าง',
-        steps: [`ตัวเลขโตเร็ว ลองหารพจน์ที่ติดกัน ได้ ${String(k)} เท่าทุกช่วง`, `${formatNumber(at(terms, -2))} × ${String(k)} = ${formatNumber(at(terms, -1))}`] };
+      return { pattern: 'series.geometric', terms, trap: 'เมื่อตัวเลขโตเร็ว ให้ลองหารตัวที่ติดกันก่อนหาผลต่าง',
+        steps: [`ตัวเลขโตเร็ว ลองหารตัวที่ติดกัน ได้ ${String(k)} เท่าทุกช่วง`, `${formatNumber(at(terms, -2))} × ${String(k)} = ${formatNumber(at(terms, -1))}`] };
     },
   ],
   2: [
@@ -143,22 +145,22 @@ const makers: Record<Level, Maker[]> = {
       const k = r.int(2, 3), c = r.pick([-3, -2, -1, 1, 2, 3, 4, 5]);
       const terms = build([r.int(3, 7)], 6, (t) => at(t, -1) * k + c);
       return { pattern: 'series.multiply-add', terms, trap: 'หารแล้วเกือบลงตัว แปลว่าคูณแล้วบวกหรือลบอีกนิด',
-        steps: [`พจน์ถัดไปมากกว่า ${String(k)} เท่าของพจน์เดิมอยู่คงที่`, `กฎคือ × ${String(k)} แล้ว ${signed(c)}`, `${formatNumber(at(terms, -2))} × ${String(k)} ${signed(c)} = ${formatNumber(at(terms, -1))}`] };
+        steps: [`ตัวถัดไป${c > 0 ? 'มากกว่า' : 'น้อยกว่า'} ${String(k)} เท่าของตัวเดิมอยู่ ${String(Math.abs(c))} ทุกครั้ง`, `กฎคือ × ${String(k)} แล้ว ${signed(c)}`, `${formatNumber(at(terms, -2))} × ${String(k)} ${plus(c)} = ${formatNumber(at(terms, -1))}`] };
     },
     (r) => {
       const d1 = r.int(2, 9), d2 = r.int(2, 9) * (r.chance(0.4) ? -1 : 1);
       const a = r.int(1, 15), b = r.int(40, 70);
       const terms = Array.from({ length: 8 }, (_, i) => (i % 2 === 0 ? a + d1 * (i / 2) : b + d2 * ((i - 1) / 2)));
       return { pattern: 'series.interleaved', terms, trap: 'ตัวเลขขึ้นลงสลับกัน มักเป็นอนุกรมซ้อน 2 ชุด',
-        steps: ['ตัวเลขสลับมากน้อย ให้แยกเป็น 2 ชุด ตำแหน่งคี่กับตำแหน่งคู่', `ชุดคี่: ${terms.filter((_, i) => i % 2 === 0).join(', ')} (${signed(d1)})`, `ชุดคู่: ${terms.filter((_, i) => i % 2 === 1).slice(0, -1).join(', ')} (${signed(d2)})`, `พจน์ที่ถามอยู่ชุดคู่ จึงได้ ${formatNumber(at(terms, -1))}`] };
+        steps: ['ตัวเลขสลับมากน้อย ให้แยกเป็น 2 ชุด ตำแหน่งคี่กับตำแหน่งคู่', `ชุดคี่: ${terms.filter((_, i) => i % 2 === 0).join(', ')} (${signed(d1)})`, `ชุดคู่: ${terms.filter((_, i) => i % 2 === 1).slice(0, -1).join(', ')} (${signed(d2)})`, `ตัวที่ถามอยู่ชุดคู่ จึงได้ ${formatNumber(at(terms, -1))}`] };
     },
   ],
   3: [
     (r) => {
       const c = r.int(-2, 3);
       const terms = build([r.int(1, 6), r.int(3, 9)], 7, (t) => at(t, -1) + at(t, -2) + c);
-      return { pattern: 'series.additive', terms, trap: 'ถ้าผลต่างหน้าตาคล้ายอนุกรมเดิม ให้ลองบวกสองพจน์ก่อนหน้า',
-        steps: ['ลองบวกสองพจน์ที่อยู่ก่อนหน้า', c === 0 ? 'ผลบวกเท่ากับพจน์ถัดไปพอดี' : `ผลบวกต่างจากพจน์ถัดไป ${signed(c)} ทุกครั้ง`, `${formatNumber(at(terms, -3))} + ${formatNumber(at(terms, -2))}${c === 0 ? '' : ` ${signed(c)}`} = ${formatNumber(at(terms, -1))}`] };
+      return { pattern: 'series.additive', terms, trap: 'ถ้าผลต่างหน้าตาคล้ายอนุกรมเดิม ให้ลองบวกสองตัวก่อนหน้า',
+        steps: ['ลองบวกสองตัวที่อยู่ก่อนหน้า', c === 0 ? 'ผลบวกเท่ากับตัวถัดไปพอดี' : `ผลบวกต่างจากตัวถัดไป ${signed(c)} ทุกครั้ง`, `${formatNumber(at(terms, -3))} + ${formatNumber(at(terms, -2))}${c === 0 ? '' : ` ${plus(c)}`} = ${formatNumber(at(terms, -1))}`] };
     },
     (r) => {
       const a = r.int(2, 9), k = r.int(2, 3);
@@ -170,7 +172,7 @@ const makers: Record<Level, Maker[]> = {
       const k = r.int(2, 3), d = r.int(1, 5);
       const terms = build([r.int(1, 15)], 6, (t, i) => at(t, -1) + d * k ** (i - 1));
       return { pattern: 'series.difference-geometric', terms, trap: 'ผลต่างอาจโตแบบคูณ ไม่ใช่แบบบวก',
-        steps: [`ผลต่าง: ${diffLine(terms.slice(0, -1))}`, `ผลต่างเพิ่มทีละ ${String(k)} เท่า ช่วงถัดไปคือ ${signed(at(diffs(terms), -1))}`, `${formatNumber(at(terms, -2))} ${signed(at(diffs(terms), -1))} = ${formatNumber(at(terms, -1))}`] };
+        steps: [`ผลต่าง: ${diffLine(terms.slice(0, -1))}`, `ผลต่างแต่ละช่วงเป็น ${String(k)} เท่าของช่วงก่อนหน้า ช่วงถัดไปคือ ${signed(at(diffs(terms), -1))}`, `${formatNumber(at(terms, -2))} ${plus(at(diffs(terms), -1))} = ${formatNumber(at(terms, -1))}`] };
     },
   ],
   4: [
@@ -178,13 +180,13 @@ const makers: Record<Level, Maker[]> = {
       const c = r.int(-3, 6), s = r.int(1, 3);
       const terms = Array.from({ length: 6 }, (_, i) => (i + s) ** 3 + c);
       return { pattern: 'series.cubes', terms, trap: 'จำกำลังสามของ 1 ถึง 10 ไว้ จะเห็นรูปแบบเร็วกว่าหาผลต่างหลายชั้น',
-        steps: [`เทียบกับกำลังสาม: ${terms.slice(0, -1).map((_, i) => `${String(i + s)}³=${formatNumber((i + s) ** 3)}`).join(', ')}`, c === 0 ? 'ทุกพจน์เป็นกำลังสามพอดี' : `ทุกพจน์ต่างจากกำลังสาม ${signed(c)}`, `พจน์ถัดไปคือ ${String(s + 5)}³${c === 0 ? '' : ` ${signed(c)}`} = ${formatNumber(at(terms, -1))}`] };
+        steps: [`เทียบกับกำลังสาม: ${terms.slice(0, -1).map((_, i) => `${String(i + s)}³=${formatNumber((i + s) ** 3)}`).join(', ')}`, c === 0 ? 'ทุกตัวเป็นกำลังสามพอดี' : `ทุกตัวต่างจากกำลังสาม ${signed(c)}`, `ตัวถัดไปคือ ${String(s + 5)}³${c === 0 ? '' : ` ${plus(c)}`} = ${formatNumber(at(terms, -1))}`] };
     },
     (r) => {
       const c = r.pick([-1, 1, 2, 3]), k = r.int(1, 2);
       const terms = build([r.int(2, 5)], 6, (t, i) => at(t, -1) * (k + i - 1) + c);
       return { pattern: 'series.rising-multiplier', terms, trap: 'ตัวคูณเองก็เปลี่ยนได้ ลองคูณ 2, 3, 4 ไล่ไป',
-        steps: ['อัตราส่วนระหว่างพจน์โตขึ้นทีละประมาณ 1', `กฎคือ × ${String(k)}, × ${String(k + 1)}, × ${String(k + 2)} … แล้ว ${signed(c)} ทุกครั้ง`, `${formatNumber(at(terms, -2))} × ${String(k + 4)} ${signed(c)} = ${formatNumber(at(terms, -1))}`] };
+        steps: ['หารตัวที่ติดกันดู ได้มากขึ้นทีละประมาณ 1', `กฎคือ × ${String(k)}, × ${String(k + 1)}, × ${String(k + 2)} … แล้ว ${signed(c)} ทุกครั้ง`, `${formatNumber(at(terms, -2))} × ${String(k + 4)} ${plus(c)} = ${formatNumber(at(terms, -1))}`] };
     },
   ],
   5: [
@@ -201,7 +203,7 @@ const makers: Record<Level, Maker[]> = {
       const a = r.int(2, 5), b = r.int(20, 60);
       const terms = Array.from({ length: 9 }, (_, i) => (i % 2 === 0 ? a * k ** (i / 2) : b - d * ((i - 1) / 2)));
       return { pattern: 'series.interleaved-mixed', terms, trap: 'อนุกรมซ้อนสองชุดไม่จำเป็นต้องใช้กฎชนิดเดียวกัน',
-        steps: ['แยกเป็น 2 ชุด ตำแหน่งคี่กับตำแหน่งคู่', `ชุดคี่คูณ ${String(k)}: ${terms.filter((_, i) => i % 2 === 0).slice(0, -1).join(', ')}`, `ชุดคู่ลดทีละ ${String(d)}: ${terms.filter((_, i) => i % 2 === 1).join(', ')}`, `พจน์ที่ถามอยู่ชุดคี่ จึงได้ ${formatNumber(at(terms, -3))} × ${String(k)} = ${formatNumber(at(terms, -1))}`] };
+        steps: ['แยกเป็น 2 ชุด ตำแหน่งคี่กับตำแหน่งคู่', `ชุดคี่คูณ ${String(k)}: ${terms.filter((_, i) => i % 2 === 0).slice(0, -1).join(', ')}`, `ชุดคู่ลดทีละ ${String(d)}: ${terms.filter((_, i) => i % 2 === 1).join(', ')}`, `ตัวที่ถามอยู่ชุดคี่ จึงได้ ${formatNumber(at(terms, -3))} × ${String(k)} = ${formatNumber(at(terms, -1))}`] };
     },
   ],
 };
@@ -231,4 +233,4 @@ function draw(rng: Rng, level: Level): Draft | null {
   };
 }
 
-export const seriesTemplates: Template[] = [{ id: 'series', skill: 'series', levels: [1, 2, 3, 4, 5], draw }];
+export const seriesTemplates: Template[] = [{ id: 'series', skill: 'series', levels: [1, 2, 3, 4, 5], draw, retired: true }];

@@ -575,6 +575,26 @@
         "id": "eru-text-04",
         "title": "Instructions: How to borrow a projector",
         "text": "1. Look at the calendar on the door of Room 5 to see if a projector is free on your day.\n2. Write your name and the time in the calendar. A booking without a name will be crossed out.\n3. Collect the projector from Room 5. Come no earlier than 30 minutes before your meeting. Show your staff card. The officer will not keep it, but she will write down the number.\n4. Test the projector before you leave the room. If it does not work, the officer will give you another one.\n5. Bring the projector back by 4.30 p.m. on the same day. If your meeting ends later, leave it with the guard at the front desk, not outside Room 5.\n\nYou may borrow one projector at a time. To use it outside the building, you need a letter signed by your head of section. Cables can be kept for up to three days."
+      },
+      {
+        "id": "evm-g1",
+        "title": "Notice: Vegetable seeds",
+        "text": "The district office is giving away vegetable seeds. Each home can have up to three packets. Come to the tent behind the office between 8.30 a.m. and noon, from Monday to Friday, all through June. Please bring something that shows your address, such as a water bill.\n\nThe seeds are free, but the small pots on the same table cost five baht each. We do not have chilli seeds any more."
+      },
+      {
+        "id": "evm-g2",
+        "title": "E-mail: The cake",
+        "text": "Dear Golden Oven,\n\nI ordered a cake for my father's birthday. When your driver came this morning, the box was closed, and I did not look inside until he had left. The cake is beautiful, but the words on it are \"Happy Wedding, Ploy and Art.\"\n\nThe party starts at six this evening. Please bring the right cake by five, or give me my money back. I have not cut this one, so you can still use it.\n\nYours,\nWipa"
+      },
+      {
+        "id": "evm-g3",
+        "title": "Article: A letter in a bottle",
+        "text": "In 1998 a boy called Arthit wrote a letter. He gave his name and address, drew a picture of his dog, and asked the finder to write back. Then he put the letter in a bottle and threw it into the sea.\n\nFor years nothing came. In 2019 Arthit was working on a ferry when a passenger showed him an old bottle. She had found it on a beach ten kilometres from his home. The letter was inside. Sea water had washed away his address, but the rest was still clear."
+      },
+      {
+        "id": "evm-g4",
+        "title": "Instructions: Hanging a picture",
+        "text": "1. Hold the picture against the wall and mark its top edge with a pencil.\n2. Knock on the wall. If it sounds empty, choose another place, because a nail will not stay there.\n3. Put in the nail five centimetres below the pencil mark.\n4. Before you hang the picture, pull the nail gently. It should not move.\n5. Hang the picture. After that, clean off the pencil mark."
       }
     ],
     "items": [
@@ -1114,6 +1134,283 @@
           "สายเก็บไว้ได้ไม่เกิน 3 วันอยู่แล้ว ไม่ต้องขอหนังสือ",
           "ถ้าเครื่องเสีย เจ้าหน้าที่จะเปลี่ยนเครื่องให้"
         ]
+      },
+      {
+        "id": "reading-evidence-t01",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "evm-g1",
+        "stem": "Malee takes three packets of seeds and four pots. How much does she pay?",
+        "choices": [
+          "20 baht",
+          "5 baht",
+          "15 baht",
+          "35 baht"
+        ],
+        "answer": 0,
+        "steps": [
+          "เมล็ด \"The seeds are free\" ฟรี และสามซองไม่เกินที่ให้",
+          "กระถาง \"cost five baht each\" แปลว่าใบละ 5 บาท",
+          "4 x 5 = 20 บาท"
+        ],
+        "trap": "คิดเงินทุกอย่างที่หยิบ ไม่ดูว่าอะไรฟรี",
+        "why": [
+          "เมล็ดฟรี จ่ายแค่กระถาง 4 ใบ ใบละ 5 บาท เป็น 20",
+          "5 บาทเป็นราคากระถางใบเดียว ดูคำว่า each (ใบละ) มาลีหยิบสี่ใบ",
+          "15 คือคิด 5 บาทกับเมล็ดสามซอง แต่ \"The seeds are free\" เมล็ดไม่เสียเงิน",
+          "35 คือคิดเงินทั้งเมล็ดและกระถาง 7 ชิ้น แต่เมล็ดฟรี"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "reading-evidence-t02",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "evm-g1",
+        "stem": "Somjit comes to the tent at 9 a.m. on a Saturday in June. She has her water bill and wants two packets of bean seeds. Why will she go home with nothing?",
+        "choices": [
+          "She has brought the wrong paper.",
+          "She wants too many packets.",
+          "She has come at the wrong hour.",
+          "She has come on the wrong day."
+        ],
+        "answer": 3,
+        "steps": [
+          "ตรวจทีละเรื่อง เวลา 9 โมง ใบแจ้งค่าน้ำ และสองซอง ผ่านทั้งหมด",
+          "เหลือเรื่องวัน \"from Monday to Friday, all through June\" แปลว่าวันจันทร์ถึงวันศุกร์ ตลอดเดือนมิถุนายน",
+          "สมจิตมาวันเสาร์ จึงผิดวัน"
+        ],
+        "trap": "เห็นว่าอยู่ในเดือนมิถุนายนแล้ว ไม่ดูว่าแจกวันไหนบ้าง",
+        "why": [
+          "ใบแจ้งค่าน้ำใช้ได้ \"such as a water bill\"",
+          "\"up to three packets\" ได้ไม่เกินสามซอง เธอขอสองซอง",
+          "แจก 8.30 ถึงเที่ยง เก้าโมงอยู่ในเวลา",
+          "\"from Monday to Friday\" แปลว่าแจกวันจันทร์ถึงวันศุกร์ เธอมาวันเสาร์ จึงไม่แจก"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "reading-evidence-t03",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "evm-g2",
+        "stem": "What is the right order?",
+        "choices": [
+          "Wipa opened the box, the driver left, she wrote the e-mail.",
+          "The driver left, Wipa opened the box, she wrote the e-mail.",
+          "Wipa wrote the e-mail, the driver left, she opened the box.",
+          "The driver left, Wipa wrote the e-mail, she opened the box."
+        ],
+        "answer": 1,
+        "steps": [
+          "\"I did not look inside until he had left\" เลข 1 คือคนขับไป เลข 2 คือเปิดดู",
+          "อีเมลเล่าว่าเห็นอะไรบนเค้ก จึงเขียนหลังจากเปิดกล่อง เป็นเลข 3"
+        ],
+        "trap": "เห็น look inside เขียนก่อน he had left แล้วเรียงตามนั้น",
+        "why": [
+          "until he had left แปลว่าจนคนขับไปแล้ว เธอจึงเปิดดูทีหลัง",
+          "\"I did not look inside until he had left\" ดูข้างในหลังคนขับไปแล้ว พอเห็นว่าผิดจึงเขียนอีเมล",
+          "อีเมลบอกว่าตัวหนังสือบนเค้กผิด เธอต้องเปิดกล่องก่อนเขียน",
+          "คนขับไปก่อนถูกแล้ว แต่ถ้ายังไม่เปิดกล่อง จะรู้ไม่ได้ว่าเค้กผิด"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "reading-evidence-t04",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.detail",
+        "stimulusId": "evm-g2",
+        "stem": "Why can the shop still use the cake?",
+        "choices": [
+          "It can be sold for less money.",
+          "It is for a wedding tomorrow.",
+          "It is still in one piece.",
+          "It has no words on it yet."
+        ],
+        "answer": 2,
+        "steps": [
+          "คำสำคัญคือ still use",
+          "\"I have not cut this one, so you can still use it\" มี so ให้อ่านข้างหน้า",
+          "เหตุคือยังไม่ได้ตัด in one piece แปลว่ายังเต็มก้อน"
+        ],
+        "trap": "ตอบจากสิ่งที่คิดเองว่าน่าจะเป็น ไม่ได้อ่านหน้า so",
+        "why": [
+          "เรื่องเงินในอีเมลคือวิภาขอเงินคืน ไม่ได้พูดถึงการลดราคา",
+          "ตัวหนังสือเป็นเรื่องแต่งงานจริง แต่ไม่ได้บอกว่างานวันไหน เหตุที่เขียนไว้คือยังไม่ได้ตัด",
+          "\"I have not cut this one\" แปลว่ายังไม่ได้ตัด เค้กจึงยังเต็มก้อน",
+          "บนเค้กมีคำว่า \"Happy Wedding, Ploy and Art\" แล้ว"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "reading-evidence-t05",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.detail",
+        "stimulusId": "evm-g3",
+        "stem": "Where did the passenger find the bottle?",
+        "choices": [
+          "On a beach",
+          "In the sea",
+          "Near Arthit's dog",
+          "On a ferry"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำสำคัญคือ passenger กับ find เจอ showed him an old bottle ก่อน แต่นั่นคือตอนให้ดู",
+          "อ่านประโยคถัดไป \"She had found it on a beach ten kilometres from his home\"",
+          "ที่ที่เจอคือชายหาด"
+        ],
+        "trap": "ตอบที่ที่เธอเอาขวดให้ดู ไม่ใช่ที่ที่เธอเจอ",
+        "why": [
+          "\"She had found it on a beach ten kilometres from his home\" เธอเจอบนชายหาด",
+          "ทะเลเป็นที่ที่อาทิตย์โยนขวดลงไปในปี 1998",
+          "หมาเป็นรูปวาดในจดหมาย ไม่ใช่สถานที่",
+          "บนเรือเป็นที่ที่เธอเอาขวดให้อาทิตย์ดู had found บอกว่าเจอมาก่อนหน้านั้นแล้ว"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "reading-evidence-t06",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.detail",
+        "stimulusId": "evm-g3",
+        "stem": "When Arthit saw the letter again, it did not show ______ any more.",
+        "choices": [
+          "what he was called",
+          "what his dog looked like",
+          "what the finder should do",
+          "where he lived"
+        ],
+        "answer": 3,
+        "steps": [
+          "not ... any more แปลว่าไม่มีแล้ว ให้หาว่าอะไรในจดหมายหายไป",
+          "\"Sea water had washed away his address\" แปลว่าน้ำทะเลลบที่อยู่ของเขาไปแล้ว ส่วนอื่นยังอ่านได้",
+          "where he lived แปลว่าเขาอยู่ที่ไหน ก็คือที่อยู่"
+        ],
+        "trap": "ไม่เห็นคำว่า address ในตัวเลือก แล้วเลือกเรื่องอื่นที่เคยอยู่ในจดหมาย",
+        "why": [
+          "\"the rest was still clear\" แปลว่าส่วนอื่นยังอ่านได้ทุกส่วน ชื่อจึงยังอยู่",
+          "รูปหมายังอยู่ น้ำลบไปแค่ที่อยู่อย่างเดียว",
+          "คำขอให้เขียนตอบยังอยู่ เพราะส่วนอื่นยังอ่านได้ทุกส่วน",
+          "\"Sea water had washed away his address\" ที่อยู่หายไป address บอกว่าเขาอยู่ที่ไหน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "reading-evidence-t07",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stimulusId": "evm-g4",
+        "stem": "(1) Pull the nail.\n(2) Make a pencil mark.\n(3) Clean the wall.\n\nWhich of these should you do before the picture is on the nail?",
+        "choices": [
+          "(2) only",
+          "(1) and (2)",
+          "(1) and (3)",
+          "(2) and (3)"
+        ],
+        "answer": 1,
+        "steps": [
+          "ขั้นที่ 1 ขีดดินสอ ทำก่อนแขวนรูป",
+          "ขั้นที่ 4 \"Before you hang the picture, pull the nail gently\" ดึงตะปูก่อนแขวน",
+          "ขั้นที่ 5 \"Hang the picture. After that, clean off the pencil mark\" ลบรอยหลังแขวน"
+        ],
+        "trap": "เห็น hang กับ pull อยู่ในขั้นเดียวกัน แล้วไม่ดูคำว่า Before",
+        "why": [
+          "(2) ถูก แต่ (1) ก็ต้องทำก่อนแขวนด้วย ดูคำว่า Before ในขั้นที่ 4",
+          "ดึงตะปู \"Before you hang the picture\" และขีดดินสออยู่ขั้นแรก ทั้งสองอย่างมาก่อนแขวน",
+          "(1) ถูกแล้ว แต่ (3) ลบรอยดินสอทำ After that คือหลังแขวนรูป",
+          "(2) ถูกแล้ว แต่ (3) ทำหลังแขวนรูป และข้อนี้ขาด (1)"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "reading-evidence-t08",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.detail",
+        "stimulusId": "evm-g4",
+        "stem": "Jo knocked on the wall, and it did not sound empty. She put in the nail and hung her picture, but it fell at once because the nail was loose. Which step did she forget?",
+        "choices": [
+          "Step 3",
+          "Step 5",
+          "Step 4",
+          "Step 2"
+        ],
+        "answer": 2,
+        "steps": [
+          "ไล่ดูสิ่งที่โจทำแล้ว เคาะผนังคือขั้นที่ 2 ใส่ตะปูคือขั้นที่ 3 แขวนรูปคือขั้นที่ 5",
+          "ขั้นที่หายไปคือขั้นที่ 4 \"Before you hang the picture, pull the nail gently. It should not move\" แปลว่าก่อนแขวนรูปให้ดึงตะปูเบา ๆ ตะปูต้องไม่ขยับ",
+          "the nail was loose แปลว่าตะปูหลวม ถ้าลองดึงก่อนก็จะรู้"
+        ],
+        "trap": "เลือกขั้นที่มีคำว่า nail ขั้นแรกที่เจอ ทั้งที่โจทำขั้นนั้นแล้ว",
+        "why": [
+          "ขั้นที่ 3 คือใส่ตะปู โจใส่แล้ว \"She put in the nail\" แต่ไม่ได้ลองดึง",
+          "ขั้นที่ 5 คือแขวนรูปแล้วลบรอยดินสอ มาช้าเกินไป รูปตกเพราะตะปูหลวมตั้งแต่ก่อนแขวน",
+          "ขั้นที่ 4 ให้ดึงตะปูก่อนแขวน \"It should not move\" ถ้าโจทำ จะรู้ก่อนว่าตะปูหลวม",
+          "ขั้นที่ 2 คือเคาะผนัง โจทำแล้ว \"Jo knocked on the wall\" และผนังไม่กลวง"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "reading-evidence-t09",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.detail",
+        "stem": "Which sentence agrees with \"The new bridge will not open until 5 May\"?",
+        "choices": [
+          "Nobody can use the bridge on 4 May.",
+          "Nobody can use the bridge on 6 May.",
+          "The bridge will close on 5 May.",
+          "The bridge is open now, but only until 5 May."
+        ],
+        "answer": 0,
+        "steps": [
+          "until แปลว่าจนกว่า",
+          "will not open until 5 May แปลว่าจะยังไม่เปิดจนกว่าจะถึงวันที่ 5 พฤษภาคม",
+          "วันที่ 4 ยังปิดอยู่ จึงยังไม่มีใครใช้ได้"
+        ],
+        "trap": "เห็น until 5 May แล้วคิดว่าเปิดถึงวันที่ 5",
+        "why": [
+          "not ... until 5 May แปลว่ายังไม่เปิดจนกว่าจะวันที่ 5 วันที่ 4 จึงยังใช้ไม่ได้",
+          "วันที่ 6 เปิดแล้ว เพราะเริ่มเปิดวันที่ 5",
+          "วันที่ 5 คือวันที่เริ่มเปิด ไม่ใช่วันปิด",
+          "ประโยคเดิมมี will not open ตอนนี้จึงยังไม่เปิด"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "reading-evidence-t10",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.detail",
+        "stem": "\"The office sent the parcel on Monday. It arrived on Thursday.\"\n\nThe question is \"When did the parcel arrive?\" Wit answers, \"On Monday.\" What did he do wrong?",
+        "choices": [
+          "He gave the day when he read the text.",
+          "He gave the place, not the day.",
+          "He gave a day that is not in the text.",
+          "He gave the day when it was sent."
+        ],
+        "answer": 3,
+        "steps": [
+          "คำสำคัญคือ arrive (มาถึง)",
+          "\"It arrived on Thursday\" วันที่ถึงคือวันพฤหัส",
+          "วิทย์หยุดที่ประโยคแรก ซึ่งบอกวันส่ง (sent)"
+        ],
+        "trap": "ตอบวันแรกที่เจอในเรื่อง",
+        "why": [
+          "ในเรื่องไม่ได้พูดถึงวันที่วิทย์อ่าน Monday มาจากประโยคแรก",
+          "Monday เป็นวัน ไม่ใช่สถานที่ ชนิดของคำตอบถูกแล้ว แต่ผิดวัน",
+          "วันจันทร์มีอยู่ในเรื่อง แต่เป็นวันของอีกเหตุการณ์",
+          "\"sent the parcel on Monday\" วันจันทร์เป็นวันส่ง วันที่ถึงคือ \"It arrived on Thursday\""
+        ],
+        "form": "error"
       }
     ]
   }

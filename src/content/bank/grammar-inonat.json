@@ -1,0 +1,1033 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "grammar-inonat-p01",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.preposition",
+      "stem": "In my country, schools open again _____.",
+      "choices": [
+        "on May",
+        "in May",
+        "at May",
+        "to May"
+      ],
+      "answer": 1,
+      "steps": [
+        "May (พฤษภาคม) เป็นเดือน",
+        "เดือนใช้ in",
+        "แปลว่า ที่ประเทศฉัน โรงเรียนเปิดอีกครั้งเดือนพฤษภาคม"
+      ],
+      "trap": "จำ on กับวันที่ แล้วใช้กับเดือนด้วย",
+      "why": [
+        "on ใช้เมื่อมีวันที่ เช่น on 16 May",
+        "May เป็นเดือน ใช้ in",
+        "at ใช้กับเวลาบนนาฬิกา",
+        "to ไม่ใช้บอกว่าเปิดเดือนไหน"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p02",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.preposition",
+      "stem": "Please take your shoes off my bed and put them _____.",
+      "choices": [
+        "on the floor",
+        "in the floor",
+        "among the floor",
+        "between the floor"
+      ],
+      "answer": 0,
+      "steps": [
+        "the floor (พื้น) เป็นผิวเรียบ",
+        "วางอยู่บนผิว ใช้ on",
+        "แปลว่า เอารองเท้าออกจากเตียงฉัน แล้ววางบนพื้น"
+      ],
+      "trap": "เห็น floor แล้วนึกถึงชั้นของตึก เลยลังเล",
+      "why": [
+        "พื้นเป็นผิว วางบนพื้นใช้ on",
+        "in แปลว่า ข้างใน รองเท้าไม่ได้ฝังอยู่ในพื้น",
+        "among ต้องตามด้วยกลุ่มหลายสิ่ง",
+        "between ต้องมีสองฝั่ง"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p03",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "This temple is very old. People started to build it _____ 1780.",
+      "choices": [
+        "on",
+        "in",
+        "at",
+        "among"
+      ],
+      "answer": 1,
+      "steps": [
+        "1780 คือปี ช่วงยาว",
+        "ปีใช้ in",
+        "แปลว่า วัดนี้เก่ามาก เริ่มสร้างเมื่อปี 1780"
+      ],
+      "trap": "เห็นเป็นตัวเลขเหมือนวันที่ แล้วเลือก on",
+      "why": [
+        "on ใช้กับวันหรือวันที่ ไม่ใช้กับปี",
+        "1780 เป็นปี ใช้ in",
+        "at ใช้กับเวลาบนนาฬิกา",
+        "among ใช้กับกลุ่มคนหรือสิ่งของ"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p04",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "The nurse is _____ the phone now. She will talk to you in a minute.",
+      "choices": [
+        "on",
+        "in",
+        "to",
+        "among"
+      ],
+      "answer": 0,
+      "steps": [
+        "กำลังคุยโทรศัพท์ จำทั้งก้อนว่า on the phone",
+        "แปลว่า ตอนนี้พยาบาลคุยโทรศัพท์อยู่ อีกเดี๋ยวจะมาคุยกับคุณ"
+      ],
+      "trap": "ไทยพูดว่า คุยในโทรศัพท์ เลยใช้ in",
+      "why": [
+        "กำลังคุยโทรศัพท์ ใช้ on the phone ทั้งก้อน",
+        "ไม่มีใครอยู่ข้างในโทรศัพท์",
+        "to ใช้กับการไปหาที่ใด",
+        "among ใช้กับกลุ่มหลายสิ่ง"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p05",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "Write your name and the date _____ of the page, above the first line.",
+      "choices": [
+        "in the top",
+        "to the top",
+        "at the top",
+        "at the bottom"
+      ],
+      "answer": 2,
+      "steps": [
+        "above the first line แปลว่า เหนือบรรทัดแรก คือส่วนบนของหน้า",
+        "ส่วนบนใช้ at the top of",
+        "แปลว่า เขียนชื่อและวันที่ไว้บนหัวกระดาษ"
+      ],
+      "trap": "เลือก at ถูก แต่ไม่อ่าน above the first line จึงได้ bottom",
+      "why": [
+        "the top ของหน้ากระดาษใช้ at ไม่ใช้ in",
+        "to ใช้กับการไปหา แต่ตรงนี้บอกว่าเขียนไว้ที่ไหน",
+        "ส่วนบนของหน้า ใช้ at the top of",
+        "แปลว่า ท้ายหน้า แต่โจทย์บอกว่าอยู่เหนือบรรทัดแรก"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p06",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "Your father sings when he drives you to school.\n\nWhat can you tell your friend?",
+      "choices": [
+        "My father sings on the car.",
+        "My father sings in the car.",
+        "My father sings to the car.",
+        "My father sings among the car."
+      ],
+      "answer": 1,
+      "steps": [
+        "พ่อขับรถอยู่ (drives) จึงอยู่ในรถยนต์",
+        "car กับ taxi ใช้ in",
+        "on ใช้กับ bus, train, plane"
+      ],
+      "trap": "ไทยพูดว่า บนรถ เลยเลือก on",
+      "why": [
+        "on the car แปลว่า อยู่บนหลังคารถ",
+        "รถยนต์ใช้ in แปลว่า พ่อฉันร้องเพลงในรถ",
+        "แปลว่า ร้องเพลงให้รถฟัง",
+        "among ต้องตามด้วยกลุ่มหลายสิ่ง แต่รถมีคันเดียว"
+      ],
+      "form": "case",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p07",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "She reads _____ every day. The ride takes an hour, but she always gets a seat.",
+      "choices": [
+        "at the train",
+        "to the train",
+        "on the train",
+        "between the train"
+      ],
+      "answer": 2,
+      "steps": [
+        "The ride takes an hour แปลว่า นั่งรถหนึ่งชั่วโมง เธออ่านบนรถไฟ",
+        "bus, train, plane ใช้ on",
+        "แปลว่า เธออ่านหนังสือบนรถไฟทุกวัน"
+      ],
+      "trap": "จำว่าอยู่ที่สถานีใช้ at แล้วใช้กับรถไฟด้วย",
+      "why": [
+        "at ใช้กับจุด เช่น at the station ไม่ใช้กับตัวรถไฟ",
+        "to ใช้กับการไปหา แต่เธอนั่งอยู่บนรถแล้ว",
+        "รถไฟลุกเดินได้ ใช้ on",
+        "between ต้องมีสองฝั่ง"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p08",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "The children are _____ now. Their lessons finish at three.",
+      "choices": [
+        "to school",
+        "on school",
+        "at the schools",
+        "at school"
+      ],
+      "answer": 3,
+      "steps": [
+        "are บอกว่าอยู่ ไม่ได้กำลังไป",
+        "อยู่ที่โรงเรียน ใช้ at school",
+        "แปลว่า ตอนนี้เด็ก ๆ อยู่โรงเรียน เลิกเรียนบ่ายสาม"
+      ],
+      "trap": "ไทยใช้ ที่ กับ ไป ต่างกัน แต่พอเห็น school ก็เติม to",
+      "why": [
+        "to ใช้กับการไป แต่ตอนนี้เด็ก ๆ อยู่ที่นั่นแล้ว",
+        "on ไม่ใช้กับโรงเรียน",
+        "เด็กกลุ่มนี้เรียนอยู่ ใช้ at school ไม่มี the และไม่เติม s",
+        "อยู่ที่โรงเรียน ใช้ at school"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p09",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "The missing word is \"to.\"\n\nWhich sentence is it?",
+      "choices": [
+        "The boys walk _____ school with their uncle.",
+        "The boys are _____ school until four.",
+        "The boys arrived _____ the bus stop late.",
+        "The boys played football _____ the garden."
+      ],
+      "answer": 0,
+      "steps": [
+        "to ใช้กับการไปหา ดูกริยาหน้าช่องว่าง",
+        "walk (เดิน) ไปหาโรงเรียน ใช้ to ส่วน are และ arrived ไม่ใช้ to",
+        "แปลว่า เด็ก ๆ เดินไปโรงเรียนกับลุง"
+      ],
+      "trap": "แปล arrived ว่า มาถึง แล้วคิดว่าต้องมี to",
+      "why": [
+        "walk ไปหาที่ใด ใช้ to",
+        "อยู่ที่โรงเรียนแล้ว ต้องเป็น at",
+        "arrive ไม่ใช้ to ป้ายรถเมล์เป็นจุด ต้องเป็น at",
+        "เล่นอยู่ในสวน ต้องเป็น in"
+      ],
+      "form": "reverse",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p10",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "Can you please say that again _____? I don't understand Chinese.",
+      "choices": [
+        "by English",
+        "on English",
+        "in English",
+        "at English"
+      ],
+      "answer": 2,
+      "steps": [
+        "พูดเป็นภาษาอังกฤษ จำทั้งก้อนว่า in English",
+        "แปลว่า ช่วยพูดอีกครั้งเป็นภาษาอังกฤษได้ไหม ฉันไม่เข้าใจภาษาจีน"
+      ],
+      "trap": "แปลคำว่า เป็น หรือ ด้วย แล้วเลือก by",
+      "why": [
+        "by ไม่ใช้กับภาษา",
+        "on ไม่ใช้กับภาษา",
+        "พูดเป็นภาษาไหน ใช้ in",
+        "at ไม่ใช้กับการพูดเป็นภาษาไหน"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p11",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "I saw her at the market _____, but I haven't seen her today.",
+      "choices": [
+        "on yesterday morning",
+        "in yesterday morning",
+        "yesterday at morning",
+        "yesterday morning"
+      ],
+      "answer": 3,
+      "steps": [
+        "yesterday morning แปลว่า เมื่อวานตอนเช้า",
+        "yesterday, today, tomorrow, tonight ไม่ใส่ in, on, at",
+        "แปลว่า เมื่อวานตอนเช้าฉันเจอเธอที่ตลาด แต่วันนี้ยังไม่เจอ"
+      ],
+      "trap": "จำ on Monday morning แล้วใช้แบบเดียวกันกับ yesterday",
+      "why": [
+        "on ใช้กับชื่อวัน เช่น on Monday morning แต่ yesterday ไม่ใส่",
+        "in the morning ถูก แต่มี yesterday แล้วไม่ใส่ in",
+        "ใช้ก้อนเดียวว่า yesterday morning",
+        "มี yesterday ไม่ใส่บุพบท"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p12",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "The night market is open _____ Fridays, and it closes _____ midnight.",
+      "choices": [
+        "in / at",
+        "on / in",
+        "on / at",
+        "at / on"
+      ],
+      "answer": 2,
+      "steps": [
+        "Fridays (ทุกวันศุกร์) ใช้ on",
+        "midnight (เที่ยงคืน) ใช้ at",
+        "แปลว่า ตลาดกลางคืนเปิดทุกวันศุกร์ ปิดเที่ยงคืน"
+      ],
+      "trap": "midnight มีคำว่า night อยู่ เลยคิดว่าเป็นช่วงยาว ใช้ in",
+      "why": [
+        "ช่องหลังถูก แต่วันใช้ on",
+        "ช่องแรกถูก แต่เที่ยงคืนใช้ at",
+        "Fridays เป็นวัน midnight คือเที่ยงคืน",
+        "สลับกัน"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p13",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition",
+      "stem": "He lives _____ Khon Kaen, but this week he is _____ home with his parents in Loei.",
+      "choices": [
+        "at / in",
+        "in / to",
+        "on / at",
+        "in / at"
+      ],
+      "answer": 3,
+      "steps": [
+        "Khon Kaen เป็นจังหวัด ใช้ in",
+        "อยู่บ้าน ใช้ at home",
+        "แปลว่า เขาอยู่ขอนแก่น แต่สัปดาห์นี้อยู่บ้านกับพ่อแม่ที่เลย"
+      ],
+      "trap": "คิดว่ากลับบ้านต้องมี to",
+      "why": [
+        "สลับกัน จังหวัดใช้ in ส่วน home ใช้ at",
+        "ช่องแรกถูก แต่ is บอกว่าอยู่ ไม่ได้กำลังไป",
+        "ช่องหลังถูก แต่จังหวัดไม่ใช้ on",
+        "ขอนแก่นเป็นจังหวัด ใช้ in อยู่บ้านใช้ at home"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p14",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition",
+      "stem": "The ferry runs _____ the two islands, and it arrives _____ the second pier at noon.",
+      "choices": [
+        "among / at",
+        "between / at",
+        "between / to",
+        "among / to"
+      ],
+      "answer": 1,
+      "steps": [
+        "the two islands (สองเกาะ) ใช้ between",
+        "arrives (มาถึง) กับ pier (ท่าเรือ) ใช้ at",
+        "แปลว่า เรือข้ามฟากวิ่งระหว่างสองเกาะ และถึงท่าที่สองตอนเที่ยง"
+      ],
+      "trap": "ช่องแรกถูกแล้ว แต่แปลคำว่า ถึง เป็น to",
+      "why": [
+        "ช่องหลังถูก แต่มีสองเกาะ ใช้ between",
+        "สองเกาะใช้ between มาถึงท่าเรือใช้ arrive at",
+        "ช่องแรกถูก แต่ arrive ไม่ใช้ to",
+        "มีแค่สองเกาะ และ arrive ไม่ใช้ to"
+      ],
+      "form": "gap",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p15",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "Our office is on the third floor.",
+        "Our office is in third floor.",
+        "Our office is at third floor.",
+        "Our office is on third floor."
+      ],
+      "answer": 0,
+      "steps": [
+        "the third floor แปลว่า ชั้นสาม มีชั้นเดียว ต้องมี the",
+        "ชั้นของตึกใช้ on",
+        "แปลว่า ห้องทำงานเราอยู่ชั้นสาม"
+      ],
+      "trap": "เลือก on ถูก แต่ไม่เห็นว่าขาด the",
+      "why": [
+        "ชั้นของตึกใช้ on the",
+        "ใช้ in ไม่ได้ และขาด the",
+        "at ไม่ใช้กับชั้น และขาด the",
+        "on ถูกแล้ว แต่ขาด the"
+      ],
+      "form": "choose",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p16",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "\"The shop will close at the end of May.\"\n\nOn which day could the shop close?",
+      "choices": [
+        "On 1 May",
+        "On 31 May",
+        "On 15 May",
+        "On 10 June"
+      ],
+      "answer": 1,
+      "steps": [
+        "at the end of May แปลว่า ปลายเดือนพฤษภาคม",
+        "วันที่เข้ากันคือ 31 May"
+      ],
+      "trap": "เห็น end (จบ) แล้วคิดว่าหลังเดือนพฤษภาคม",
+      "why": [
+        "วันที่ 1 คือต้นเดือน",
+        "วันที่ 31 คือปลายเดือนพฤษภาคม",
+        "วันที่ 15 คือกลางเดือน",
+        "เดือนมิถุนายนเลยเดือนพฤษภาคมไปแล้ว"
+      ],
+      "form": "choose",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p17",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "\"The museum is closed _____.\"\n\nWhich words do NOT fit the blank?",
+      "choices": [
+        "at night",
+        "in January",
+        "in Mondays",
+        "this afternoon"
+      ],
+      "answer": 2,
+      "steps": [
+        "at night, in January, this afternoon ถูกทั้งหมด",
+        "ชื่อวันใช้ on ไม่ใช้ in",
+        "แปลว่า พิพิธภัณฑ์ปิด ..."
+      ],
+      "trap": "คิดว่า this afternoon ขาด in",
+      "why": [
+        "กลางคืนใช้ at ถูกแล้ว",
+        "เดือนใช้ in ถูกแล้ว",
+        "วันใช้ on ต้องเป็น on Mondays",
+        "มี this ไม่ใส่บุพบท ถูกแล้ว"
+      ],
+      "form": "not",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p18",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "Which sentence is NOT correct?",
+      "choices": [
+        "Someone is at the door.",
+        "The map is at the wall.",
+        "There is some milk in the fridge.",
+        "My coat is on the chair."
+      ],
+      "answer": 1,
+      "steps": [
+        "ของที่ติดกับผิวผนังใช้ on",
+        "ประโยคที่ถูกคือ The map is on the wall. (แผนที่ติดอยู่บนผนัง)"
+      ],
+      "trap": "คิดว่า at the door ผิด เพราะเคยเห็น on the door",
+      "why": [
+        "ประตูเป็นจุดที่มีคนยืน ใช้ at ถูกแล้ว แปลว่า มีคนอยู่ที่ประตู",
+        "แผนที่ติดอยู่กับผิวผนัง ต้องใช้ on",
+        "นมอยู่ข้างในตู้เย็น ใช้ in ถูกแล้ว",
+        "เสื้อพาดอยู่บนเก้าอี้ ใช้ on ถูกแล้ว"
+      ],
+      "form": "not",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p19",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "\"Can you come and see us _____?\"\n\nWhich words fit the blank?\n\n(1) at 4 o'clock\n(2) at Tuesday\n(3) tomorrow\n(4) on 8 May",
+      "choices": [
+        "(1) and (4)",
+        "(1), (2) and (3)",
+        "(3) and (4)",
+        "(1), (3) and (4)"
+      ],
+      "answer": 3,
+      "steps": [
+        "(1) เวลาบนนาฬิกาใช้ at ถูก (2) ชื่อวันต้องใช้ on ผิด",
+        "(3) tomorrow ไม่ใส่บุพบท ถูก (4) วันที่ใช้ on ถูก",
+        "แปลว่า คุณมาหาเราได้ไหม ..."
+      ],
+      "trap": "คิดว่า tomorrow ต้องมีคำนำหน้า",
+      "why": [
+        "tomorrow ก็ถูก ไม่ต้องใส่บุพบท",
+        "วันอังคารต้องใช้ on และ on 8 May ก็ถูก",
+        "at 4 o'clock ก็ถูก เวลาบนนาฬิกาใช้ at",
+        "มีแค่ at Tuesday ที่ผิด"
+      ],
+      "form": "statements",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p20",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition",
+      "stem": "Dr. Kim\nTuesday and Thursday\n9.00 to 12.00\nRoom 4, second floor\n\nWhich sentences are true and correct?\n\n(1) Dr. Kim works in the morning.\n(2) Dr. Kim's room is at the second floor.\n(3) Dr. Kim is here on Thursdays.\n(4) Dr. Kim works in Tuesday.",
+      "choices": [
+        "(1) and (3)",
+        "(1), (2) and (3)",
+        "(3) and (4)",
+        "(2) and (4)"
+      ],
+      "answer": 0,
+      "steps": [
+        "(1) in the morning ถูก และตรงกับเวลา",
+        "(2) ต้องเป็น on the second floor (4) ต้องเป็น on Tuesday",
+        "(3) on Thursdays (ทุกวันพฤหัสบดี) ถูก"
+      ],
+      "trap": "ข้อมูลตรงกับป้ายทั้งสี่ประโยค เลยไม่ตรวจ in, on, at",
+      "why": [
+        "9.00 ถึง 12.00 คือตอนเช้า และวันใช้ on",
+        "(2) ชั้นของตึกต้องใช้ on",
+        "(4) วันต้องใช้ on และ (1) ก็ถูก",
+        "สองประโยคนี้ใช้ at กับ in ผิดทั้งคู่"
+      ],
+      "form": "statements",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p21",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "next week / on last Monday / every year / in this morning / tomorrow / at tonight\n\nHow many of these phrases are correct?",
+      "choices": [
+        "Three",
+        "Four",
+        "Two",
+        "Five"
+      ],
+      "answer": 0,
+      "steps": [
+        "last, this, next, every ไม่ใส่บุพบท tonight กับ tomorrow ก็ไม่ใส่",
+        "ต้องแก้เป็น last Monday, this morning, tonight",
+        "ที่ถูกแล้วมีสามคำ"
+      ],
+      "trap": "คุ้นกับ on Monday และ in the morning เลยคิดว่าถูก",
+      "why": [
+        "ถูก next week, every year, tomorrow",
+        "ผิดสามคำ last, this, tonight ไม่ใส่บุพบท",
+        "tomorrow ก็ถูก ไม่ต้องใส่อะไร",
+        "on last Monday, in this morning, at tonight ผิดทั้งสามคำ"
+      ],
+      "form": "count",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p22",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "Asia / December / Monday / 2022 / a box / 6 o'clock\n\nHow many of these words can come after \"in\"?",
+      "choices": [
+        "Five",
+        "Three",
+        "Six",
+        "Four"
+      ],
+      "answer": 3,
+      "steps": [
+        "ทวีปใช้ in เดือนใช้ in ปีใช้ in ในกล่องใช้ in",
+        "Monday (วันจันทร์) ใช้ on ส่วน 6 o'clock ใช้ at"
+      ],
+      "trap": "คิดถึงแต่เวลา แล้วลืมว่า in ใช้กับที่ด้วย",
+      "why": [
+        "Monday ใช้ on และ 6 o'clock ใช้ at",
+        "นับขาดไปหนึ่ง ทั้งทวีป เดือน ปี และกล่อง ใช้ in ได้",
+        "Monday ใช้ on และ 6 o'clock ใช้ at จึงไม่ครบหก",
+        "in Asia, in December, in 2022, in a box"
+      ],
+      "form": "count",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p23",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "Which two halves go together?",
+      "choices": [
+        "The moon comes out / at the evening.",
+        "My cousin works / at Canada.",
+        "The office is closed / on this week.",
+        "There is a fly / in my soup."
+      ],
+      "answer": 3,
+      "steps": [
+        "ตรวจบุพบทของครึ่งหลังทีละคู่",
+        "in my soup (ในซุปของฉัน) ถูก",
+        "อีกสามคู่ต้องเป็น in the evening, in Canada, this week"
+      ],
+      "trap": "ดูแค่ความหมายเข้ากัน ไม่ดูบุพบท",
+      "why": [
+        "ตอนเย็นใช้ in the evening",
+        "ประเทศใช้ in Canada",
+        "มี this ไม่ใส่ on",
+        "แมลงวันอยู่ในซุป ใช้ in"
+      ],
+      "form": "match",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p24",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "Which word goes with all three things beside it?",
+      "choices": [
+        "at: noon / night / the bus stop",
+        "on: Sunday / June / 1 May",
+        "in: 2020 / winter / Friday",
+        "at: 7.30 / the morning / home"
+      ],
+      "answer": 0,
+      "steps": [
+        "ตรวจทีละคำ ถ้ามีตัวหนึ่งผิด ตัดทั้งกลุ่ม",
+        "on June ผิด in Friday ผิด at the morning ผิด",
+        "กลุ่มที่ถูกหมดคือ at noon, at night, at the bus stop"
+      ],
+      "trap": "ตรวจแค่คำแรกของแต่ละกลุ่ม",
+      "why": [
+        "at noon, at night, at the bus stop ถูกทั้งสาม",
+        "June เป็นเดือน ใช้ in",
+        "Friday เป็นวัน ใช้ on",
+        "the morning ใช้ in"
+      ],
+      "form": "match",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p25",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "\"The baby wakes up in 5 a.m. every day.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"in\" to \"on.\"",
+        "Change \"in\" to \"at.\"",
+        "Change \"every day\" to \"in every day.\"",
+        "Change \"wakes\" to \"wake.\""
+      ],
+      "answer": 1,
+      "steps": [
+        "5 a.m. (ตีห้า) ใช้ at",
+        "every day (ทุกวัน) ถูกแล้ว",
+        "แปลว่า ทารกตื่นตีห้าทุกวัน"
+      ],
+      "trap": "ตีห้าเป็นตอนเช้า เลยคิดว่าใช้ in ได้",
+      "why": [
+        "on ใช้กับวัน ไม่ใช้กับเวลาบนนาฬิกา",
+        "5 a.m. เป็นเวลาบนนาฬิกา ใช้ at",
+        "every day ไม่ใส่บุพบท ถูกแล้ว",
+        "The baby คนเดียว ใช้ wakes ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p26",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "An invitation says: \"Please come to our party on Saturday. It is at 14 Hill Road. We will eat in the garden. Call us on this Thursday.\"\n\nWhich words are wrong?",
+      "choices": [
+        "on Saturday",
+        "at 14 Hill Road",
+        "on this Thursday",
+        "in the garden"
+      ],
+      "answer": 2,
+      "steps": [
+        "ดูคำหลัง on, at, in ทีละที่",
+        "this Thursday (วันพฤหัสบดีนี้) ไม่ใส่ on",
+        "ประโยคที่ถูกคือ Call us this Thursday."
+      ],
+      "trap": "เห็น on Saturday ถูก เลยคิดว่า on this Thursday ถูกด้วย",
+      "why": [
+        "ชื่อวันใช้ on ถูกแล้ว",
+        "มีเลขที่บ้าน ใช้ at ถูกแล้ว",
+        "มี this แล้วไม่ใส่ on ต้องเป็น this Thursday",
+        "อยู่ในสวน ใช้ in ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p27",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition",
+      "stem": "Which marked part is NOT correct?\n[(A) Between] the thirty houses in our village, only four [(B) have] a garden, and mine is not one [(C) of] [(D) them].",
+      "choices": [
+        "(A) Between",
+        "(B) have",
+        "(C) of",
+        "(D) them"
+      ],
+      "answer": 0,
+      "steps": [
+        "the thirty houses (บ้านสามสิบหลัง) เป็นกลุ่มใหญ่ ไม่ใช่สองฝั่ง",
+        "อยู่ในกลุ่ม ใช้ Among",
+        "แปลว่า ในบ้านสามสิบหลังของหมู่บ้านเรา มีสวนแค่สี่หลัง บ้านฉันไม่มี"
+      ],
+      "trap": "คำแรกของประโยคมักถูกมองข้าม",
+      "why": [
+        "บ้านสามสิบหลังเป็นกลุ่ม ต้องใช้ Among",
+        "four houses หลายหลัง ใช้ have ถูกแล้ว",
+        "one of them แปลว่า หนึ่งในนั้น ถูกแล้ว",
+        "แทนบ้านสี่หลัง และอยู่หลัง of ใช้ them ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p28",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "\"Come and see me on Friday evening.\"\n\nWhy do we say \"on,\" not \"in\"?",
+      "choices": [
+        "\"Evening\" always goes with \"on.\"",
+        "The visit is in the future.",
+        "Friday is the last working day.",
+        "The name of the day comes first."
+      ],
+      "answer": 3,
+      "steps": [
+        "in the evening ใช้ in แต่ตรงนี้มี Friday อยู่หน้า evening",
+        "ชื่อวันใช้ on",
+        "แปลว่า มาหาฉันเย็นวันศุกร์นะ"
+      ],
+      "trap": "คิดว่า evening ใช้ on ได้ทุกครั้ง",
+      "why": [
+        "ตอนเย็นเฉย ๆ ใช้ in the evening",
+        "อนาคตหรืออดีตไม่เกี่ยว เมื่อวันศุกร์ที่ผ่านมาก็ใช้ on ได้",
+        "วันไหนของสัปดาห์ก็ใช้ on",
+        "มีชื่อวัน Friday นำหน้า evening ใช้ on ตามชื่อวัน"
+      ],
+      "form": "reason",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p29",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "\"The plane arrived in Bangkok at noon.\"\n\nWhy do we say \"in Bangkok,\" not \"at Bangkok\"?",
+      "choices": [
+        "The plane came from another country.",
+        "It was noon.",
+        "The plane was late.",
+        "Bangkok is a city."
+      ],
+      "answer": 3,
+      "steps": [
+        "Bangkok เป็นเมือง เป็นพื้นที่ใหญ่ ใช้ in",
+        "ถ้าเป็นสนามบินใช้ at the airport",
+        "แปลว่า เครื่องบินถึงกรุงเทพฯ ตอนเที่ยง"
+      ],
+      "trap": "สลับเหตุผลของ at noon กับ in Bangkok",
+      "why": [
+        "มาจากไหนไม่เกี่ยว เมืองก็ใช้ in",
+        "เที่ยงวันอธิบาย at noon ไม่ได้อธิบาย in Bangkok",
+        "ประโยคไม่ได้บอกว่าเครื่องช้า และไม่เกี่ยวกับ in",
+        "เมือง จังหวัด ประเทศ ใช้ in"
+      ],
+      "form": "reason",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p30",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "A: \"Nok is at the airport.\"\nB: \"Nok is driving to the airport.\"\n\nYou are at the airport. In which sentence can you meet Nok there now?",
+      "choices": [
+        "Only B",
+        "Only A",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answer": 1,
+      "steps": [
+        "at the airport แปลว่า อยู่ที่สนามบินแล้ว",
+        "driving to แปลว่า กำลังขับไป ยังไม่ถึง"
+      ],
+      "trap": "เห็นคำว่า airport ทั้งสองประโยค แล้วไม่ดู at กับ to",
+      "why": [
+        "driving to บอกว่ายังขับรถอยู่ ยังไม่ถึง",
+        "at บอกว่านกอยู่ที่นั่นแล้ว",
+        "B ยังเดินทางอยู่ เจอตอนนี้ไม่ได้",
+        "A บอกว่านกอยู่ที่สนามบินแล้ว"
+      ],
+      "form": "compare",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p31",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition",
+      "stem": "A: \"I can help you on Monday.\"\nB: \"I can help you on Mondays.\"\n\nWhich sentence promises help every week?",
+      "choices": [
+        "Only A",
+        "Both A and B",
+        "Only B",
+        "Neither A nor B"
+      ],
+      "answer": 2,
+      "steps": [
+        "on Monday คือวันจันทร์ที่จะถึง วันเดียว",
+        "on Mondays เติม s แปลว่า ทุกวันจันทร์"
+      ],
+      "trap": "มองไม่เห็น s ตัวเดียวที่ทำให้ความหมายเปลี่ยน",
+      "why": [
+        "on Monday ไม่มี s แปลว่า วันจันทร์วันเดียว",
+        "A ช่วยแค่วันจันทร์นี้วันเดียว",
+        "on Mondays มี s แปลว่า ทุกวันจันทร์",
+        "B มี s บอกว่าช่วยทุกสัปดาห์"
+      ],
+      "form": "compare",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p32",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.preposition",
+      "stem": "Put these words in the right order.\n\nnext / we / Japan / to / year / are going",
+      "choices": [
+        "We are going Japan to next year.",
+        "We are going to next year Japan.",
+        "We are going to Japan next year.",
+        "We to Japan are going next year."
+      ],
+      "answer": 2,
+      "steps": [
+        "ประธานและกริยา We are going",
+        "ไปไหน ต่อด้วย to Japan เมื่อไร ต่อด้วย next year",
+        "แปลว่า ปีหน้าเราจะไปญี่ปุ่น"
+      ],
+      "trap": "วาง to ไว้ข้างหลังชื่อที่",
+      "why": [
+        "to ต้องอยู่หน้า Japan",
+        "หลัง to ต้องเป็นที่ คือ Japan",
+        "to อยู่หน้าที่ที่จะไป next year อยู่ท้าย ไม่มีบุพบท",
+        "to Japan ต้องอยู่หลัง are going"
+      ],
+      "form": "order",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p33",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "Dan swims on Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday.\n\nWhat can he say?",
+      "choices": [
+        "I swim every day.",
+        "I swim in every day.",
+        "I swim on every days.",
+        "I swim this day."
+      ],
+      "answer": 0,
+      "steps": [
+        "ครบเจ็ดวัน คือ every day (ทุกวัน)",
+        "every ไม่ใช้คู่กับ in, on, at"
+      ],
+      "trap": "แต่ละวันใช้ on เลยใส่ on หน้า every ด้วย",
+      "why": [
+        "ว่ายครบเจ็ดวัน และ every day ไม่ใส่บุพบท",
+        "มี every แล้วไม่ใส่ in",
+        "ไม่ใส่ on และหลัง every ไม่เติม s",
+        "this day แปลว่า วันนี้ ไม่ได้แปลว่า ทุกวัน"
+      ],
+      "form": "case",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p34",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "The missing word is \"at.\"\n\nWhich sentence is it?",
+      "choices": [
+        "There are six eggs _____ the fridge.",
+        "We never work _____ Sundays.",
+        "Two children are waiting _____ the school gate.",
+        "My brother studies _____ Germany."
+      ],
+      "answer": 2,
+      "steps": [
+        "หาที่ที่เป็นจุด หรือเวลาบนนาฬิกา",
+        "the school gate (ประตูโรงเรียน) เป็นจุดที่ยืนรอ",
+        "แปลว่า เด็กสองคนรออยู่ที่ประตูโรงเรียน"
+      ],
+      "trap": "ไทยพูดว่า เรียนที่เยอรมนี เลยเลือกประโยคนั้น",
+      "why": [
+        "ไข่อยู่ข้างในตู้เย็น ต้องเป็น in",
+        "ชื่อวัน ต้องเป็น on",
+        "ประตูโรงเรียนเป็นจุด ใช้ at",
+        "ประเทศ ต้องเป็น in"
+      ],
+      "form": "reverse",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p35",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.preposition",
+      "stem": "In one of these sentences, the blank needs no word.\n\nWhich sentence is it?",
+      "choices": [
+        "The shop is quiet _____ the afternoon.",
+        "The doctor visits our village _____ every month.",
+        "I can't sleep _____ night.",
+        "Our boat leaves _____ 4 p.m."
+      ],
+      "answer": 1,
+      "steps": [
+        "หาคำ next, last, this, every หน้าคำบอกเวลา",
+        "every month (ทุกเดือน) ไม่ใส่บุพบท",
+        "แปลว่า หมอมาที่หมู่บ้านเราทุกเดือน"
+      ],
+      "trap": "ไทยพูดว่า นอนไม่หลับตอนกลางคืน ไม่มีคำเหมือน at เลยคิดว่าไม่ต้องใส่",
+      "why": [
+        "ต้องเป็น in the afternoon",
+        "มี every หน้าคำบอกเวลา ไม่ใส่อะไร",
+        "ต้องเป็น at night",
+        "เวลาบนนาฬิกา ต้องเป็น at 4 p.m."
+      ],
+      "form": "reverse",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p36",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.preposition",
+      "stem": "The missing word is \"below.\"\n\nWhich sentence is it?",
+      "choices": [
+        "The moon is high _____ the sea tonight.",
+        "Look _____ you! A dog is following us.",
+        "We live on the fourth floor. The Lims live _____ us, on the third floor.",
+        "The shop is right _____ the bank. They share a wall."
+      ],
+      "answer": 2,
+      "steps": [
+        "below แปลว่า อยู่ต่ำกว่า ให้หาประโยคที่สองสิ่งอยู่สูงต่ำต่างกัน",
+        "เราอยู่ชั้นสี่ บ้านลิมอยู่ชั้นสาม ชั้นสามต่ำกว่า ใช้ below",
+        "พระจันทร์ก็สูงต่ำต่างกับทะเล แต่พระจันทร์อยู่สูงกว่า จึงเป็น above"
+      ],
+      "trap": "จำ above กับ below สลับกัน",
+      "why": [
+        "high (สูง) บอกว่าพระจันทร์อยู่สูงกว่าทะเล ต้องเป็น above",
+        "หมาเดินตามมา จึงอยู่ข้างหลัง ต้องเป็น behind",
+        "ชั้นสามอยู่ต่ำกว่าชั้นสี่ ใช้ below",
+        "share a wall แปลว่า ใช้ผนังร่วมกัน คืออยู่ติดกัน ต้องเป็น next to"
+      ],
+      "form": "reverse",
+      "unit": "grammar-inonat"
+    },
+    {
+      "id": "grammar-inonat-p37",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.preposition",
+      "stem": "You are at the cinema. You can't see the film because a very tall man is in the way.\n\nWhat do you say to your friend?",
+      "choices": [
+        "The man behind me is too tall.",
+        "The man in front of me is too tall.",
+        "The man under me is too tall.",
+        "The man next to me is too tall."
+      ],
+      "answer": 1,
+      "steps": [
+        "in the way แปลว่า ขวางอยู่ คนนี้บังจอหนัง",
+        "คนที่บังต้องอยู่ข้างหน้าเรา ใช้ in front of",
+        "แปลว่า ผู้ชายข้างหน้าฉันตัวสูงเกินไป"
+      ],
+      "trap": "จำ in front of กับ behind สลับกัน",
+      "why": [
+        "behind แปลว่า ข้างหลัง คนข้างหลังไม่ได้บังเรา",
+        "คนที่บังจอต้องนั่งอยู่ข้างหน้า ใช้ in front of",
+        "under แปลว่า ใต้ ไม่มีใครนั่งอยู่ใต้เรา",
+        "next to แปลว่า ข้าง ๆ คนข้าง ๆ ไม่ได้บังจอ"
+      ],
+      "form": "case",
+      "unit": "grammar-inonat"
+    }
+  ]
+}

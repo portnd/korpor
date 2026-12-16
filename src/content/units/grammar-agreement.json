@@ -1,7 +1,7 @@
 {
   "id": "grammar-agreement",
   "skill": "en-grammar",
-  "order": 601,
+  "order": 1102,
   "title": "is หรือ are: หาประธานให้เจอ แล้วเลือกกริยา",
   "minutes": 15,
   "goal": "บอกได้ว่าประโยคพูดถึงสิ่งเดียวหรือหลายสิ่ง แล้วเลือก is หรือ are, has หรือ have, works หรือ work ได้ถูก",
@@ -1207,6 +1207,277 @@
           "ประธานคือ The number นับเป็นเอกพจน์ ต้องใช้ has doubled",
           "since แปลว่าตั้งแต่ ใช้กับตอนที่ถนนใหม่เปิด ถูกแล้ว"
         ]
+      },
+      {
+        "id": "grammar-agreement-t01",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "The children in the front row _____ red hats every Friday.",
+        "choices": [
+          "wear",
+          "are wear",
+          "wears",
+          "is wear"
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีด in the front row (ในแถวหน้า) ทิ้ง เหลือ The children",
+          "children แปลว่าเด็กหลายคน กริยาไม่มี s",
+          "แปลว่า เด็ก ๆ แถวหน้าใส่หมวกสีแดงทุกวันศุกร์"
+        ],
+        "trap": "ดู row ที่ติดช่องว่าง หรือเห็น children ไม่มี s",
+        "why": [
+          "children คือเด็กหลายคน กริยาไม่มี s",
+          "จำนวนถูกแล้ว แต่หลัง are ใช้ wear เฉย ๆ ไม่ได้",
+          "wears ใช้กับคนเดียวหรือสิ่งเดียว row (แถว) อยู่ในส่วนขยาย ประธานคือ children",
+          "is ใช้กับเอกพจน์ และหลัง is ใช้ wear เฉย ๆ ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-agreement-t02",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "The money for the new uniforms _____ in the top drawer.",
+        "choices": [
+          "has",
+          "have",
+          "are",
+          "is"
+        ],
+        "answer": 3,
+        "steps": [
+          "ขีด for the new uniforms (สำหรับชุดใหม่) ทิ้ง เหลือ The money",
+          "money นับเป็นเอกพจน์ และข้างหลังบอกว่าอยู่ที่ไหน",
+          "แปลว่า เงินค่าชุดใหม่อยู่ในลิ้นชักบนสุด"
+        ],
+        "trap": "ดู uniforms ที่ติดช่องว่างเป็นประธาน",
+        "why": [
+          "จำนวนถูกแล้ว แต่ in the top drawer บอกว่าอยู่ที่ไหน ไม่ใช่ของที่มี",
+          "have ใช้กับพหูพจน์และแปลว่ามี ผิดทั้งจำนวนและความหมาย",
+          "are เข้ากับ uniforms แต่คำนั้นอยู่ในส่วนขยายหลัง for",
+          "money นับเป็นเอกพจน์ และ in the top drawer บอกว่าอยู่ที่ไหน จึงใช้ is"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-agreement-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "Either my sister or my brothers _____ the key, because it _____ not in the drawer.",
+        "choices": [
+          "has / is",
+          "have / is",
+          "has / are",
+          "have / are"
+        ],
+        "answer": 1,
+        "steps": [
+          "ช่องแรกมี Either ... or ให้ดูตัวที่อยู่ใกล้ช่องว่าง คือ my brothers หลายคน จึงใช้ have",
+          "ช่องที่สอง ประธานคือ it หมายถึง the key (กุญแจ) ดอกเดียว จึงใช้ is",
+          "แปลว่า พี่สาวหรือไม่ก็พี่ชายของฉันมีกุญแจอยู่ เพราะกุญแจไม่อยู่ในลิ้นชัก"
+        ],
+        "trap": "ดู my sister ที่ขึ้นต้นประโยค ทั้งที่ my brothers อยู่ใกล้ช่องว่างกว่า",
+        "why": [
+          "ช่องที่สองถูกแล้ว แต่ช่องแรกดู my sister ที่อยู่ไกล ตัวที่ใกล้ช่องว่างคือ my brothers ต้องใช้ have",
+          "ช่องแรกตัวที่ใกล้คือ my brothers หลายคน ใช้ have ช่องที่สอง it คือกุญแจดอกเดียว ใช้ is",
+          "สลับกันทั้งสองช่อง my brothers หลายคนใช้ have ส่วน it ใช้ is",
+          "ช่องแรกถูกแล้ว แต่ it คือกุญแจดอกเดียว ใช้ are ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-agreement-t04",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "Which marked part is NOT correct?\nA number of shops which [(A) sell] fruit near my house [(B) is] closed on Sunday, so the street [(C) is] very [(D) quiet].",
+        "choices": [
+          "(A) sell",
+          "(B) is",
+          "(C) is",
+          "(D) quiet"
+        ],
+        "answer": 1,
+        "steps": [
+          "ขีด which sell fruit near my house ทิ้ง เหลือ A number of shops",
+          "A number of แปลว่าหลาย เป็นพหูพจน์ ต้องแก้ is เป็น are",
+          "the street is quiet ถูกแล้ว",
+          "แปลว่า ร้านผลไม้หลายร้านใกล้บ้านฉันปิดวันอาทิตย์ ถนนจึงเงียบมาก"
+        ],
+        "trap": "จำว่า number คู่กับ is โดยไม่ดูว่าข้างหน้าเป็น A หรือ The",
+        "why": [
+          "กริยาหลัง which ให้ดู shops หลายร้าน ไม่มี s ถูกแล้ว",
+          "A number of shops คือร้านหลายร้าน ต้องใช้ are closed",
+          "ประธานคือ the street ถนนสายเดียว ใช้ is ถูกแล้ว",
+          "quiet แปลว่าเงียบ บอกว่าถนนเป็นอย่างไร ใช้ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-agreement-t05",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "A: \"Tom, as well as his dogs, is wet.\"\nB: \"Tom and his dogs are wet.\"\n\nWhat does the verb go with in each sentence?",
+        "choices": [
+          "A: his dogs; B: Tom and his dogs",
+          "A: Tom and his dogs; B: his dogs",
+          "A: Tom; B: Tom and his dogs",
+          "A: Tom; B: his dogs"
+        ],
+        "answer": 2,
+        "steps": [
+          "A มี as well as อยู่ระหว่าง , ขีดทิ้ง เหลือ Tom จึงใช้ is",
+          "B มี and นับทอมกับหมารวมกัน จึงใช้ are",
+          "สองประโยคแปลเกือบเหมือนกัน แต่ประธานไม่เหมือนกัน"
+        ],
+        "trap": "คิดว่า as well as กับ and นับเหมือนกัน",
+        "why": [
+          "B ถูกแล้ว แต่ A ใช้ is หมาหลายตัวใช้ is ไม่ได้",
+          "A ถ้านับรวมต้องใช้ are แต่ประโยคใช้ is และ B ต้องนับรวม Tom ด้วย",
+          "A ขีด as well as his dogs ทิ้ง เหลือ Tom ส่วน B มี and นับรวมทั้งหมด",
+          "A ถูกแล้ว แต่ B มี and ต้องนับ Tom รวมเข้าไปด้วย"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-agreement-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "the furniture, the bus, each of the girls, the women, the news, a number of girls\n\nHow many of these go with \"is\"?",
+        "choices": [
+          "Three",
+          "Two",
+          "Five",
+          "Four"
+        ],
+        "answer": 3,
+        "steps": [
+          "the furniture, the bus, the news นับเป็นเอกพจน์",
+          "each of the girls เหลือ each (แต่ละคน) เป็นเอกพจน์",
+          "the women (ผู้หญิงหลายคน) กับ a number of girls (เด็กผู้หญิงหลายคน) ใช้ are จึงเหลือ is 4 อย่าง"
+        ],
+        "trap": "ดูแค่ตัว s ท้ายคำ",
+        "why": [
+          "ขาดไปหนึ่ง ดู the news กับ each of the girls อีกที ทั้งคู่เป็นเอกพจน์",
+          "bus กับ news ลงท้ายด้วย s แต่เป็นเอกพจน์ทั้งคู่ นับรวมกับ furniture และ each",
+          "นับเกินหนึ่ง the women กับ a number of girls เป็นพหูพจน์ทั้งคู่",
+          "ใช้ is ได้สี่อย่าง คือ the furniture, the bus, each of the girls, the news"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-agreement-t07",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "A café has one cook and two waiters. Only the cook speaks French. The owner wants to tell a French visitor about this.\n\nWhat should the owner say?",
+        "choices": [
+          "The waiters who work with the cook speaks French.",
+          "The cook who works with the waiters speak French.",
+          "The cook who works with the waiters speaks French.",
+          "The waiters who work with the cook speak French."
+        ],
+        "answer": 2,
+        "steps": [
+          "คนที่พูดฝรั่งเศสได้คือพ่อครัว ประธานจึงต้องเป็น The cook",
+          "ขีด who works with the waiters ทิ้ง เหลือ The cook speaks French",
+          "แปลว่า พ่อครัวที่ทำงานกับพนักงานเสิร์ฟพูดภาษาฝรั่งเศสได้"
+        ],
+        "trap": "เลือกประโยคที่กริยาถูก แต่ประธานผิดคน",
+        "why": [
+          "The waiters หลายคนใช้ speaks ไม่ได้ และความหมายก็ไม่ตรง",
+          "ความหมายถูก แต่ speak เข้ากับ waiters ประธานคือ The cook คนเดียว",
+          "คนพูดฝรั่งเศสได้คือ The cook คนเดียว กริยาจึงเป็น speaks",
+          "ไวยากรณ์ถูก แต่แปลว่าพนักงานเสิร์ฟพูดฝรั่งเศสได้ ไม่ตรงกับเรื่อง"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-agreement-t08",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "\"The people next door are from Laos.\"\n\nWhy do we use \"are\" here?",
+        "choices": [
+          "\"People\" means more than one person.",
+          "\"Laos\" ends with the letter \"s.\"",
+          "\"From\" must always follow \"are.\"",
+          "\"Next door\" means two or more doors."
+        ],
+        "answer": 0,
+        "steps": [
+          "ประธานคือ The people ส่วน next door (ข้างบ้าน) บอกว่าเป็นคนไหน",
+          "people แปลว่าคนหลายคน เป็นพหูพจน์ จึงใช้ are",
+          "แปลว่า คนข้างบ้านมาจากลาว"
+        ],
+        "trap": "หาตัว s ในประโยคเพื่ออธิบาย are ทั้งที่ people ไม่ต้องมี s",
+        "why": [
+          "people แปลว่าคนหลายคน แม้ไม่มี s ก็เป็นพหูพจน์",
+          "Laos (ลาว) เป็นชื่อประเทศ อยู่หลังกริยา ไม่ใช่ประธาน",
+          "from ตามหลัง is ก็ได้ เช่น He is from Laos",
+          "next door แปลว่าบ้านข้าง ๆ เป็นส่วนขยาย ไม่ได้บอกจำนวน"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-agreement-t09",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "The missing word is \"works.\" Which sentence is it?",
+        "choices": [
+          "One of the guards _____ at night.",
+          "The guard and his son _____ at night.",
+          "The guards at this gate _____ at night.",
+          "The guard is _____ at the gate now."
+        ],
+        "answer": 0,
+        "steps": [
+          "works ต้องมีประธานเอกพจน์ และไม่มี is นำหน้า",
+          "One of the guards ขีด of the guards ทิ้ง เหลือ One",
+          "แปลว่า ยามคนหนึ่งทำงานกลางคืน"
+        ],
+        "trap": "เห็น guards หลัง One of แล้วตัดทิ้ง",
+        "why": [
+          "One คือคนเดียว กริยาจึงมี s",
+          "and รวมเป็นสองคน ต้องใช้ work",
+          "ขีด at this gate ทิ้ง เหลือ The guards หลายคน ต้องใช้ work",
+          "มี is อยู่แล้ว ต้องเป็น is working"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-agreement-t10",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.subject-verb",
+        "stem": "Which of these sentences are correct?\n\n(1) There is a bank near here.\n(2) There has a bank near here.\n(3) This town has a bank.\n(4) This town have a bank.",
+        "choices": [
+          "(2) and (4)",
+          "(1) and (4)",
+          "(2) and (3)",
+          "(1) and (3)"
+        ],
+        "answer": 3,
+        "steps": [
+          "(1) กับ (2) ขึ้นต้นด้วย There ใช้ is ได้ ใช้ has ไม่ได้",
+          "(3) กับ (4) ประธานคือ This town เมืองเดียว ใช้ has",
+          "ประโยคที่ถูกคือ (1) กับ (3)"
+        ],
+        "trap": "เห็นว่าแปลว่ามีเหมือนกัน แล้วใช้ has กับ There",
+        "why": [
+          "ผิดทั้งคู่ (2) ต้องเป็น There is และ (4) ต้องเป็น This town has",
+          "(1) ถูกแล้ว แต่ (4) This town เมืองเดียว ต้องใช้ has",
+          "(3) ถูกแล้ว แต่ (2) หลัง There ใช้ has ไม่ได้",
+          "(1) ขึ้นต้นด้วย There ใช้ is ส่วน (3) เมืองเป็นฝ่ายมีของ ใช้ has"
+        ],
+        "form": "statements"
       }
     ]
   }

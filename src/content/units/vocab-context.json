@@ -2,8 +2,8 @@
   "id": "vocab-context",
   "order": 402,
   "title": "เดาคำในช่องว่างจากคำบอกใบ้ในประโยค",
-  "minutes": 14,
-  "goal": "หาคำบอกใบ้รอบช่องว่าง เช่น because, but, such as แล้วเลือกคำที่เข้ากับทั้งประโยคได้",
+  "minutes": 15,
+  "goal": "หาคำบอกใบ้รอบช่องว่าง เช่น because, but, such as หรือประโยคข้าง ๆ ที่อธิบายซ้ำ แล้วเลือกคำที่เข้ากับทั้งประโยคได้",
   "patterns": [
     "en-vocabulary.in-context"
   ],
@@ -118,7 +118,7 @@
       "heading": "because กับ so: เหตุกับผลต้องไปทางเดียวกัน",
       "paragraphs": [
         "ถ้าเหตุเป็นเรื่องไม่ดี ผลก็มักไม่ดีตาม ลองเดาทิศทางก่อนว่าดีหรือไม่ดี แล้วค่อยเลือกคำ",
-        "บทนี้มีคำใหม่ 18 คำ เริ่มจากคำบอกการกระทำ 6 คำ ทั้งหมดนี้เป็นคำชุดแรก ยังไม่ใช่คำทั้งหมดที่ข้อสอบใช้"
+        "บทนี้มีคำใหม่ 24 คำ แบ่งเป็น 4 ชุดเล็ก ชุดนี้เป็นคำบอกการกระทำ 6 คำ กับชื่อเรียก 1 คำ คือ route ข้อสอบจริงใช้คำอื่นนอกจากนี้ด้วย"
       ],
       "table": {
         "head": [
@@ -156,6 +156,11 @@
             "recover",
             "หายป่วย กลับมาเป็นปกติ",
             "She recovered from a cold. (เธอหายจากหวัดแล้ว)"
+          ],
+          [
+            "route",
+            "เส้นทาง",
+            "This route is shorter. (เส้นทางนี้สั้นกว่า)"
           ]
         ]
       },
@@ -183,6 +188,15 @@
             "ดูรูปประโยคช่วยได้ด้วย prevent + คนหรือสัตว์ + from แปลว่ากันไม่ให้ทำ ส่วน avoid ใช้กับ from แบบนี้ไม่ได้"
           ],
           "answer": "prevents (กันไม่ให้)"
+        },
+        {
+          "show": "The bus now stops at the new hospital too, so its ______ is five kilometres longer. (route / traffic)\nตอนนี้รถเมล์แวะโรงพยาบาลใหม่ด้วย ... ของมันเลยยาวขึ้นห้ากิโล",
+          "notes": [
+            "คำบอกใบ้คือ so ผลคือบางอย่างของรถเมล์ยาวขึ้นห้ากิโล",
+            "traffic แปลว่าการจราจร เข้ากับเรื่องรถ แต่การจราจรเป็นของทั้งถนน ไม่ใช่ของรถเมล์คันเดียว",
+            "รถแวะเพิ่มอีกที่ สิ่งที่ยาวขึ้นคือเส้นทางที่รถวิ่ง"
+          ],
+          "answer": "route (เส้นทาง)"
         }
       ]
     },
@@ -263,7 +277,7 @@
           [
             "available",
             "ว่าง มีให้ใช้",
-            "Is this table available? (โต๊ะนี้ว่างไหม)"
+            "Is this table available? (โต๊ะนี้ว่างไหม) ใช้กับคนก็ได้ The manager is available at two. (ผู้จัดการว่างตอนบ่ายสอง)"
           ]
         ]
       },
@@ -392,14 +406,92 @@
       ]
     },
     {
+      "kind": "rule",
+      "heading": "ไม่มี because หรือ but: คำใบ้อยู่ในประโยคข้าง ๆ",
+      "paragraphs": [
+        "บางข้อไม่มีคำเชื่อมให้ขีดเส้นใต้เลย แต่มีอีกประโยคหนึ่งเล่าเรื่องเดิมให้ละเอียดขึ้น คำใบ้อยู่ในประโยคนั้น เครื่องหมาย : ก็ทำหน้าที่แบบนี้ได้ ข้างหลังคือคำอธิบายของเรื่องที่เพิ่งพูด",
+        "ให้ปิดประโยคที่มีช่องว่างไว้ก่อน อ่านประโยคข้าง ๆ แล้วเล่าเป็นไทยสั้น ๆ ว่าเกิดอะไรขึ้น จากนั้นหาคำเดียวที่สรุปเรื่องนั้นได้"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "accurate",
+            "ถูกต้อง แม่นยำ",
+            "This clock is accurate. (นาฬิกาเรือนนี้เดินตรง)"
+          ],
+          [
+            "reliable",
+            "ไว้ใจได้ ไม่ค่อยเสีย",
+            "My old car is still reliable. (รถเก่าของฉันยังไว้ใจได้)"
+          ],
+          [
+            "conflicting",
+            "ขัดแย้งกัน ไม่ตรงกัน",
+            "I heard two conflicting stories. (ฉันได้ยินมาสองเรื่องที่ไม่ตรงกัน)"
+          ],
+          [
+            "scarce",
+            "หายาก มีไม่พอ",
+            "Water is scarce in summer. (หน้าร้อนน้ำหายาก)"
+          ],
+          [
+            "reluctant",
+            "ลังเล ไม่ค่อยเต็มใจ",
+            "He was reluctant to lend me money. (เขาไม่ค่อยเต็มใจให้ฉันยืมเงิน)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The two signs to the beach were ______: the first pointed left, and the second pointed right. (conflicting / accurate)\nป้ายบอกทางไปทะเลสองป้าย ... ป้ายแรกชี้ไปทางซ้าย ป้ายที่สองชี้ไปทางขวา",
+          "notes": [
+            "ข้างหลังเครื่องหมาย : เล่าว่าป้ายหนึ่งชี้ซ้าย อีกป้ายชี้ขวา",
+            "สรุปเป็นไทยคำเดียวได้ว่า ขัดกัน",
+            "accurate ไม่ได้ เพราะไปที่เดียวกันแต่ชี้คนละทาง จะถูกทั้งสองป้ายไม่ได้"
+          ],
+          "answer": "conflicting (ขัดแย้งกัน ไม่ตรงกัน)"
+        },
+        {
+          "show": "My father still uses a very old map. It is ______: every road is in the right place. (conflicting / accurate)\nพ่อยังใช้แผนที่เก่ามาก มัน ... ถนนทุกสายอยู่ถูกที่",
+          "notes": [
+            "ข้างหลังเครื่องหมาย : บอกว่าถนนทุกสายอยู่ถูกที่ แปลว่าแผนที่ไม่มีที่ผิด",
+            "conflicting ต้องมีอย่างน้อยสองอย่างที่ไม่ตรงกัน แต่ตรงนี้มีแผนที่แผ่นเดียว และไม่มีอะไรผิด"
+          ],
+          "answer": "accurate (ถูกต้อง แม่นยำ)"
+        },
+        {
+          "show": "This bus is very ______. It has not been late once this year. (reliable / accurate)\nรถเมล์สายนี้ ... มาก ปีนี้ยังไม่เคยมาสายเลยสักครั้ง",
+          "notes": [
+            "ประโยคที่สองบอกว่าไม่เคยมาสาย คนรอรถจึงไว้ใจได้ว่ารถจะมา",
+            "accurate ใช้กับตัวเลข ข้อมูล หรือเครื่องวัดที่ไม่ผิด ส่วน reliable ใช้กับคนหรือของที่พึ่งได้ทุกครั้ง"
+          ],
+          "answer": "reliable (ไว้ใจได้)"
+        },
+        {
+          "show": "Taxis are ______ here after midnight. You may wait an hour for one. (scarce / available)\nหลังเที่ยงคืน แท็กซี่แถวนี้ ... คุณอาจต้องรอเป็นชั่วโมงกว่าจะได้สักคัน",
+          "notes": [
+            "ประโยคที่สองบอกว่าต้องรอนานมากกว่าจะได้รถ แปลว่ารถมีน้อย",
+            "available แปลว่ามีให้ใช้ ถ้ามีรถให้ใช้ ก็ไม่ต้องรอเป็นชั่วโมง"
+          ],
+          "answer": "scarce (หายาก มีไม่พอ)"
+        }
+      ]
+    },
+    {
       "kind": "do",
       "task": {
         "type": "sort",
-        "prompt": "คำบอกใบ้ในแต่ละประโยคบอกอะไร",
+        "prompt": "ขีดเส้นใต้คำบอกใบ้ในแต่ละข้อก่อน แล้วแยกว่าเป็นแบบไหน",
         "groups": [
           "เหตุหรือผล",
           "เรื่องกลับด้าน",
-          "ตัวอย่าง"
+          "ตัวอย่าง",
+          "ไม่มีคำอย่าง because, but, such as"
         ],
         "items": [
           {
@@ -431,6 +523,16 @@
             "text": "Pens, paper and other items are in the box.",
             "group": 2,
             "why": "and other (และอื่น ๆ) ปากกากับกระดาษเป็นตัวอย่างของสิ่งของในกล่อง"
+          },
+          {
+            "text": "My son was reluctant to go in. He held my hand and would not move.",
+            "group": 3,
+            "why": "ไม่มีคำบอกใบ้ให้ขีดเส้นใต้ ประโยคหลังเล่าซ้ำให้เห็นภาพ ลูกจับมือไว้และไม่ยอมเดิน แปลว่าไม่อยากเข้าไป"
+          },
+          {
+            "text": "Fish are scarce this year: the boats come back almost empty.",
+            "group": 3,
+            "why": "ไม่มีคำบอกใบ้ มีแค่เครื่องหมาย : ข้างหลังอธิบายซ้ำว่าเรือกลับมาแทบไม่มีปลา แปลว่าปลาหายาก"
           }
         ]
       }
@@ -593,26 +695,26 @@
       "kind": "do",
       "task": {
         "type": "choose",
-        "prompt": "The doctor is busy all morning, but she will be ______ after two o'clock.",
+        "prompt": "My daughter was ______ to try the new soup. She looked at it for a long time and then took one very small spoonful.",
         "options": [
           {
             "text": "available",
-            "why": "ช่วงเช้าหมอยุ่ง but ทำให้กลับด้าน หลังบ่ายสองหมอจึงว่าง"
+            "why": "available แปลว่าว่าง มีให้ใช้ ลูกสาวว่างหรือไม่ ประโยคไม่ได้พูดถึง"
           },
           {
-            "text": "exhausted",
-            "why": "exhausted แปลว่าหมดแรง ยุ่งทั้งเช้าแล้วเหนื่อยก็ไปทางเดียวกัน ไม่ได้กลับด้านตาม but"
+            "text": "eager",
+            "why": "eager แปลว่าอยากทำมาก ถ้าอยากกินมากก็คงไม่นั่งมองอยู่นาน แล้วตักแค่ช้อนเล็ก ๆ"
           },
           {
             "text": "familiar",
-            "why": "familiar แปลว่าคุ้นเคย ไม่ใช่เรื่องตรงข้ามกับยุ่ง"
+            "why": "familiar แปลว่าคุ้นเคย แต่ซุปนี้เป็นของใหม่ (new) ลูกสาวจึงยังไม่คุ้น"
           },
           {
-            "text": "complicated",
-            "why": "complicated แปลว่าซับซ้อน ใช้กับงานหรือเครื่องมือ ไม่ได้บอกว่าหมอว่างหรือไม่"
+            "text": "reluctant",
+            "why": "ไม่มีคำเชื่อมให้ดู แต่ประโยคหลังเล่าว่ามองอยู่นาน แล้วตักแค่ช้อนเล็กนิดเดียว แปลว่าไม่ค่อยเต็มใจลอง"
           }
         ],
-        "answer": 0
+        "answer": 3
       }
     }
   ],
@@ -1150,6 +1252,276 @@
           "familiar แปลว่าคุ้นตา ประโยคพูดว่าที่นั่งมีคนหรือไม่มีคน",
           "narrow แปลว่าแคบ ที่นั่งแคบเท่าเดิมทั้งวัน ไม่เกี่ยวกับเวลาบ่ายโมงครึ่ง"
         ]
+      },
+      {
+        "id": "vocab-context-t01",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Although the climb took ten hours, my grandfather was still ______. He even cooked dinner for all of us.",
+        "choices": [
+          "sleepy",
+          "weak",
+          "energetic",
+          "lost"
+        ],
+        "answer": 2,
+        "steps": [
+          "Although (ถึงแม้) ปีนสิบชั่วโมง ปกติต้องเหนื่อย เรื่องจึงกลับด้าน",
+          "คำใบ้คือ He even cooked dinner (เขายังทำอาหารเย็นด้วยซ้ำ)",
+          "ยังมีแรง = energetic"
+        ],
+        "trap": "เห็น ten hours แล้วเลือกคำที่แปลว่าเหนื่อยหรือง่วง โดยไม่ดู Although",
+        "why": [
+          "sleepy แปลว่าง่วง เป็นผลปกติหลังปีนสิบชั่วโมง ไม่กลับด้านตาม Although",
+          "weak แปลว่าอ่อนแรง คนอ่อนแรงคงไม่ลุกมาทำอาหารให้ทุกคน",
+          "energetic แปลว่ามีแรง กระฉับกระเฉง ปีนสิบชั่วโมงแล้วยังทำอาหารให้ทุกคน",
+          "lost แปลว่าหลงทาง เข้ากับการปีนเขา แต่ตอนนั้นเขากำลังทำอาหารอยู่"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-context-t02",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "The soup was so \"bland\" that everyone at the table asked for salt and chillies.\n\nWhat does \"bland\" mean?",
+        "choices": [
+          "without much taste",
+          "too hot to eat",
+          "full of fresh fish",
+          "cheap but very good"
+        ],
+        "answer": 0,
+        "steps": [
+          "so ... that (มากจน) หลัง that คือผล ทุกคนขอเกลือกับพริก",
+          "คนขอเครื่องปรุงเพราะอาหารไม่มีรส",
+          "bland = จืด"
+        ],
+        "trap": "เห็น soup แล้วคิดถึงความร้อน โดยไม่ดูว่าคนขออะไร",
+        "why": [
+          "แปลว่าแทบไม่มีรส ทุกคนขอเกลือกับพริกมาเติม bland จึงแปลว่าจืด",
+          "แปลว่าร้อนเกินกว่าจะกิน ถ้าร้อนต้องรอให้เย็น ไม่ใช่เติมเกลือ",
+          "แปลว่ามีปลาสดเยอะ ไม่ใช่เหตุให้ขอเกลือกับพริก",
+          "แปลว่าถูกแต่อร่อยมาก ถ้าอร่อยแล้วก็ไม่ต้องขอเครื่องปรุง"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "vocab-context-t03",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Although this shop is far from my house, ______.",
+        "choices": [
+          "I do not come here very often",
+          "it takes an hour to get here",
+          "I am too tired to walk here",
+          "I buy my rice here every week"
+        ],
+        "answer": 3,
+        "steps": [
+          "Although (ถึงแม้) สองส่วนต้องขัดกัน",
+          "ร้านไกล ปกติคนจะไม่ค่อยมา",
+          "ที่ขัดกับเรื่องนี้คือมาซื้อทุกสัปดาห์"
+        ],
+        "trap": "เลือกผลปกติของความไกล เพราะแปล Although เป็นเพราะ",
+        "why": [
+          "แปลว่าไม่ค่อยได้มา ร้านไกลก็ไม่ค่อยมา เป็นเรื่องปกติ ต้องใช้ so",
+          "แปลว่าใช้เวลาหนึ่งชั่วโมงกว่าจะถึง ไปทางเดียวกับคำว่าไกล ไม่ขัดกัน",
+          "แปลว่าเหนื่อยเกินกว่าจะเดินมา เป็นผลของความไกล ไม่ขัดกัน",
+          "แปลว่าฉันมาซื้อข้าวที่นี่ทุกสัปดาห์ ร้านไกลแต่ยังมาบ่อย เรื่องจึงกลับด้าน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-context-t04",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "A: \"The house was old, so they bought it.\"\nB: \"The house was old, but they bought it.\"\n\nWhat is the difference?",
+        "choices": [
+          "Only in B did they buy it because it was old.",
+          "Only in A did they buy it because it was old.",
+          "Only in A did they become the owners of it.",
+          "Only in B was the house really an old one."
+        ],
+        "answer": 1,
+        "steps": [
+          "A ใช้ so (เลย) บ้านเก่าเป็นเหตุ ซื้อเป็นผล พวกเขาชอบที่บ้านเก่า",
+          "B ใช้ but (แต่) สองส่วนขัดกัน บ้านเก่าน่าจะทำให้ไม่ซื้อ แต่พวกเขาก็ซื้อ",
+          "ความเก่าจึงเป็นเหตุผลที่ซื้อเฉพาะในประโยค A"
+        ],
+        "trap": "แปลแค่คำว่าบ้านเก่ากับซื้อ ซึ่งเหมือนกันทั้งสองประโยค แล้วอ่านข้าม so กับ but",
+        "why": [
+          "สลับกัน ประโยค B ใช้ but (แต่) ความเก่าเป็นเรื่องที่ขัดกับการซื้อ ไม่ใช่เหตุผลที่ซื้อ",
+          "so แปลว่าเลย ในประโยค A ความเก่าเป็นเหตุให้ซื้อ ส่วน B ใช้ but (แต่) คือซื้อทั้งที่บ้านเก่า",
+          "ทั้งสองประโยคเขียนว่า they bought it พวกเขาจึงเป็นเจ้าของบ้านทั้งใน A และ B",
+          "ทั้งสองประโยคเขียนว่า The house was old บ้านจึงเก่าทั้งใน A และ B"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "vocab-context-t05",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "(1) It was cold, ______ I put on a coat.\n(2) It was cold, ______ he went out without a coat.\n(3) The bus did not come, ______ we walked home.\n(4) I stayed at home ______ I was ill.\n\nIn how many of these sentences does \"so\" fit the blank best?",
+        "choices": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": 1,
+        "steps": [
+          "so แปลว่าเลย ข้างหลังต้องเป็นผล",
+          "(1) หนาว ผลคือใส่เสื้อ (3) รถไม่มา ผลคือเดิน",
+          "(2) เรื่องขัดกันใช้ but ส่วน (4) ข้างหลังเป็นเหตุใช้ because จึงได้ 2 ประโยค"
+        ],
+        "trap": "เห็น (4) เป็นเรื่องเหตุกับผล แล้วนับด้วย ทั้งที่ข้างหลังเป็นเหตุ ไม่ใช่ผล",
+        "why": [
+          "ขาดไปหนึ่ง ทั้ง (1) ใส่เสื้อโค้ต และ (3) เดินกลับบ้าน เป็นผลของเรื่องข้างหน้า",
+          "(1) หนาวเลยใส่เสื้อโค้ต (3) รถไม่มาเลยเดินกลับบ้าน หลังช่องว่างเป็นผลทั้งคู่ รวม 2 ประโยค",
+          "นับเกินไปหนึ่ง (2) หนาวแต่ไม่ใส่เสื้อ ต้องใช้ but ส่วน (4) ป่วยเป็นเหตุ ต้องใช้ because",
+          "(2) เรื่องขัดกัน ใช้ but (แต่) และ (4) ข้างหลังเป็นเหตุผล ใช้ because (เพราะ)"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "vocab-context-t06",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "A notice says, \"The lift is out of order. Workers will repair it tomorrow.\"\n\nFon needs to go up to the third floor now. What should she do?",
+        "choices": [
+          "Order a new lift",
+          "Wait for the lift",
+          "Repair the lift",
+          "Use the stairs"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำใบ้คือ Workers will repair it tomorrow (ช่างจะซ่อมพรุ่งนี้)",
+          "ต้องซ่อม แปลว่า out of order คือเสีย",
+          "ลิฟต์ใช้ไม่ได้ จึงต้องขึ้นบันได"
+        ],
+        "trap": "เห็น order แล้วแปลว่าสั่งซื้อ",
+        "why": [
+          "แปลว่าสั่งลิฟต์ใหม่ out of order ไม่เกี่ยวกับการสั่งของ แปลว่าเสีย",
+          "แปลว่ารอลิฟต์ ช่างจะมาพรุ่งนี้ รอวันนี้ก็ไม่มา",
+          "แปลว่าซ่อมลิฟต์ คนซ่อมคือ workers (ช่าง) ไม่ใช่ฝน",
+          "แปลว่าใช้บันได ช่างจะมาซ่อมพรุ่งนี้ วันนี้ลิฟต์จึงยังเสีย"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "vocab-context-t07",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "Tum read this: \"The water is shallow here, so small children can stand in it.\"\n\nHe told his friends, \"The water is very deep here, but children play in it.\" Which word did Tum understand wrongly?",
+        "choices": [
+          "shallow",
+          "small",
+          "stand",
+          "water"
+        ],
+        "answer": 0,
+        "steps": [
+          "ตุ้มพูดว่า very deep (ลึกมาก) จึงหาว่าคำไหนบอกความลึก",
+          "คำใบ้คือ so small children can stand in it (เด็กเล็กเลยยืนได้)",
+          "เด็กเล็กยืนได้เพราะน้ำตื้น shallow จึงแปลว่าตื้น"
+        ],
+        "trap": "ไม่รู้จัก shallow แล้วข้ามไป ทั้งที่คำใบ้หลัง so บอกความหมายไว้",
+        "why": [
+          "shallow แปลว่าตื้น เด็กเล็กยืนได้ น้ำจึงไม่ลึก แต่ตุ้มเล่าว่าลึกมาก",
+          "small แปลว่าเล็ก ตุ้มยังพูดถึงเด็กเหมือนเดิม จึงไม่ได้ผิดที่คำนี้",
+          "stand แปลว่ายืน เด็กยืนในน้ำได้ ตุ้มพูดว่าเด็กเล่นน้ำ ยังไม่ใช่จุดที่ทำให้ความหมายกลับด้าน",
+          "water แปลว่าน้ำ ตุ้มพูดถึงน้ำเหมือนกัน จึงเข้าใจคำนี้ถูก"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "vocab-context-t08",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "A learner needs to finish this sentence: \"I opened all the windows ______.\"\n\nThe clue word must show a reason. Which ending is right?",
+        "choices": [
+          "so the room was cool",
+          "but the room was hot",
+          "because the room was hot",
+          "although the room was cool"
+        ],
+        "answer": 2,
+        "steps": [
+          "show a reason = ต้องบอกเหตุผล",
+          "คำที่นำเหตุผลคือ because (เพราะ)",
+          "ห้องร้อนจึงเปิดหน้าต่าง เหตุผลเข้ากันพอดี"
+        ],
+        "trap": "เห็นว่าทั้งสี่ประโยคอ่านรู้เรื่อง จึงเลือกตามใจ โดยไม่ดูว่าโจทย์ต้องการเหตุผล",
+        "why": [
+          "so แปลว่าเลย ห้องเย็นลงเป็นผลของการเปิดหน้าต่าง ไม่ใช่เหตุผล",
+          "but แปลว่าแต่ บอกว่าเปิดแล้วห้องยังร้อน เป็นเรื่องผิดคาด ไม่ใช่เหตุผล",
+          "because แปลว่าเพราะ ห้องร้อนเป็นเหตุผลที่เปิดหน้าต่าง",
+          "although แปลว่าถึงแม้ ห้องเย็นอยู่แล้วแต่ยังเปิด เป็นเรื่องขัดกัน ไม่ใช่เหตุผล"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "vocab-context-t09",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "The hotel rooms are not ______ at night, so many guests complain that they cannot sleep.",
+        "choices": [
+          "noisy",
+          "cheap",
+          "empty",
+          "quiet"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำใบ้คือ so many guests complain that they cannot sleep (แขกเลยบ่นว่านอนไม่หลับ)",
+          "นอนไม่หลับเพราะเสียงดัง คือไม่เงียบ",
+          "หน้าช่องว่างมี not แล้ว จึงเติม quiet (เงียบ)"
+        ],
+        "trap": "คิดว่าห้องเสียงดัง แล้วเติม noisy ทันที โดยลืม not",
+        "why": [
+          "noisy แปลว่าเสียงดัง พอรวมกับ not จะกลายเป็นไม่เสียงดัง แขกก็ไม่ควรบ่น",
+          "cheap แปลว่าราคาถูก ห้องไม่ถูกทำให้แขกบ่นเรื่องเงิน ไม่ใช่เรื่องนอนไม่หลับ",
+          "empty แปลว่าว่าง ห้องไม่ว่างคือมีแขกพัก ไม่ใช่เหตุให้นอนไม่หลับ",
+          "quiet แปลว่าเงียบ รวมกับ not คือไม่เงียบ แขกจึงนอนไม่หลับ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-context-t10",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.in-context",
+        "stem": "\"Oy could not go into the house until her son came home from school, because she had lost her key.\"\n\nWhat happened first, second and third?",
+        "choices": [
+          "Her son came home, Oy lost her key, Oy went in.",
+          "Oy lost her key, her son came home, Oy went in.",
+          "Oy went in, her son came home, Oy lost her key.",
+          "Oy lost her key, Oy went in, her son came home."
+        ],
+        "answer": 1,
+        "steps": [
+          "because (เพราะ) นำเหตุ กุญแจหายจึงเกิดก่อนสุด",
+          "until (จนกว่า) ลูกกลับบ้านแล้วเธอจึงเข้าได้",
+          "ลำดับคือ กุญแจหาย ลูกกลับ เข้าบ้าน"
+        ],
+        "trap": "เรียงตามลำดับคำในประโยค ทั้งที่ because อยู่ท้ายประโยค",
+        "why": [
+          "กุญแจหายอยู่หลัง because (เพราะ) เป็นเหตุที่ต้องรอลูก จึงต้องเกิดก่อนลูกกลับ",
+          "หลัง because คือเหตุ กุญแจหายจึงเกิดก่อน รอจนลูกกลับ แล้วจึงเข้าบ้านได้",
+          "เรียงตามที่เขียนในประโยค แต่ could not go into the house until คือเข้าไม่ได้จนกว่าลูกจะกลับ",
+          "เริ่มถูกแล้ว แต่ until แปลว่าจนกว่า เธอต้องรอลูกกลับก่อนจึงเข้าบ้านได้"
+        ],
+        "form": "order"
       }
     ]
   },

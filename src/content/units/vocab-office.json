@@ -1123,7 +1123,272 @@
           "signed คือเซ็นชื่อ ไม่ได้ทำให้ต้องหาคนแทน และถ้ามีเพื่อนร่วมงานครบ ก็ไม่ต้องหา",
           "ช่องหลังถูก แต่ attended คือเข้าร่วม และต้องบอกว่าเข้าร่วมอะไร"
         ]
+      },
+      {
+        "id": "vocab-office-t01",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.office",
+        "stem": "My son has a cold today, so he cannot ______ his English class.",
+        "choices": [
+          "attach",
+          "approve",
+          "attend",
+          "delegate"
+        ],
+        "answer": 2,
+        "steps": [
+          "ป่วย จึงไปบางอย่างที่เรียกว่า English class ไม่ได้",
+          "ไปเข้าเรียนคือ attend a class"
+        ],
+        "trap": "attend กับ attach ขึ้นต้นเหมือนกัน จึงสลับ",
+        "why": [
+          "attach คือแนบ ต้องมีของสองอย่างและ to",
+          "approve คืออนุมัติ นักเรียนไม่ได้เป็นคนอนุมัติชั้นเรียน",
+          "attend a class แปลว่าเข้าเรียน ป่วยจึงไปเรียนไม่ได้",
+          "delegate คือมอบงานให้คนอื่นทำแทน ไม่ใช้กับชั้นเรียน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-office-t02",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "Please SUBMIT your form at Counter 3 before noon. The word \"SUBMIT\" is closest in meaning to ______.",
+        "choices": [
+          "fill in",
+          "hand in",
+          "pick up",
+          "put off"
+        ],
+        "answer": 1,
+        "steps": [
+          "submit แปลว่าส่งเอกสารอย่างเป็นทางการ",
+          "วาง hand in แทน ส่งแบบฟอร์มที่เคาน์เตอร์ 3 ก่อนเที่ยง ความหมายเท่าเดิม"
+        ],
+        "trap": "นึกถึงแบบฟอร์มแล้วเลือก fill in",
+        "why": [
+          "fill in แปลว่ากรอก ต้องทำก่อนแล้วจึงส่ง",
+          "submit แปลว่าส่งเอกสาร ตรงกับ hand in",
+          "pick up แปลว่าไปรับ ตรงข้ามกับการส่ง",
+          "put off แปลว่าเลื่อน ใช้กับวันนัดหรืองาน"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "vocab-office-t03",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "Who needs to read the minutes of Tuesday's meeting?",
+        "choices": [
+          "Dan, who was away and asks what was decided",
+          "Nun, who asks what we will talk about next time",
+          "Bas, who asks how long it takes to walk here",
+          "Jib, who asks how much the new clerk is paid"
+        ],
+        "answer": 0,
+        "steps": [
+          "minutes of a meeting คือบันทึกว่าประชุมแล้วตกลงอะไร",
+          "คนที่ไม่ได้มาและอยากรู้ผลต้องอ่าน คือแดน"
+        ],
+        "trap": "สลับ minutes กับ agenda",
+        "why": [
+          "minutes บอกว่าตกลงอะไร แดนไม่ได้มาจึงต้องอ่าน",
+          "เรื่องที่จะคุยครั้งหน้าอยู่ใน agenda",
+          "แบบนี้คือ minutes ที่แปลว่านาที ไม่ใช่บันทึกการประชุม",
+          "เรื่องเงินเดือนคือ salary ไม่อยู่ในความหมายของ minutes"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "vocab-office-t04",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "A new clerk wrote, \"I will finish my travel request today. I will sign it tonight, approve it to the director tomorrow, and wait for her answer.\" Which word should be used in place of \"approve\"?",
+        "choices": [
+          "submit",
+          "attend",
+          "postpone",
+          "resign"
+        ],
+        "answer": 0,
+        "steps": [
+          "ดูว่าใครทำ คนเขียนเป็นคนขอ จึงอนุมัติ (approve) เองไม่ได้",
+          "ทำแล้วรอคำตอบจากผู้อำนวยการ แปลว่าส่งให้ผู้อำนวยการ",
+          "ส่งเอกสารคือ submit"
+        ],
+        "trap": "จำได้ว่า approve เกี่ยวกับผู้อำนวยการ จึงไม่ได้ดูว่าใครเป็นคนทำ",
+        "why": [
+          "คนขอเป็นฝ่ายส่ง มี to the director ตามหลัง คือ submit it to the director",
+          "attend คือไปเข้าร่วม ใช้กับประชุมหรือชั้นเรียน",
+          "postpone คือเลื่อน ถ้าเลื่อน ก็ยังไม่มีคำตอบให้รอ",
+          "resign คือลาออก ไม่ใช่สิ่งที่ทำกับคำขอ"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "vocab-office-t05",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "Which word has its correct meaning?",
+        "choices": [
+          "applicant: a person who gives you a job",
+          "colleague: a person who wants to work here",
+          "vacancy: a person who has left the office",
+          "supervisor: a person who looks after your work"
+        ],
+        "answer": 3,
+        "steps": [
+          "applicant คือผู้สมัคร colleague คือเพื่อนร่วมงาน vacancy คือตำแหน่งว่าง",
+          "supervisor คือหัวหน้างาน ตรงกับคนที่ดูแลงานเรา"
+        ],
+        "trap": "รู้แค่ว่าเป็นเรื่องคนในที่ทำงาน แต่ไม่แยกว่าใครเป็นใคร",
+        "why": [
+          "applicant คือคนที่มาสมัครงาน ไม่ใช่คนที่ให้งาน",
+          "คนที่อยากเข้ามาทำงานคือ applicant ส่วน colleague ทำงานที่นี่อยู่แล้ว",
+          "vacancy คือตำแหน่งว่าง ไม่ใช่คน",
+          "supervisor คือหัวหน้างาน คนที่ดูแลงานเรา"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "vocab-office-t06",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.office",
+        "stem": "Read this, then look at the three statements.\n\n\"Nid has resigned. Her last day is 30 June. Eight people want her job, and we will see them all next week.\"\n\n(1) There will be a vacancy from 1 July.\n(2) Nid is getting a promotion in July.\n(3) There are eight applicants.\n\nWhich statements are true?",
+        "choices": [
+          "(1) and (2) only",
+          "(1) and (3) only",
+          "(2) and (3) only",
+          "(1), (2) and (3)"
+        ],
+        "answer": 1,
+        "steps": [
+          "resigned คือลาออก วันสุดท้าย 30 June ตำแหน่งจึงว่าง (vacancy) ตั้งแต่ 1 July",
+          "Eight people want her job คือผู้สมัคร (applicants) แปดคน",
+          "promotion คือเลื่อนตำแหน่ง ไม่มีในเรื่องนี้"
+        ],
+        "trap": "แปล resigned ไม่ออก จึงเดาว่าเป็นข่าวดีของนิด",
+        "why": [
+          "(2) ไม่จริง resigned คือลาออก ไม่ใช่เลื่อนตำแหน่ง และ (3) ที่ตัดออกไปนั้นจริง",
+          "นิดลาออก ตำแหน่งจึงว่างตั้งแต่ 1 กรกฎาคม และคนอยากได้งานแปดคนคือผู้สมัคร",
+          "(2) ไม่จริง resigned คือลาออก ไม่ใช่เลื่อนตำแหน่ง และ (1) ที่ตัดออกไปนั้นจริง",
+          "(2) ไม่จริง นิดออกจากงาน จึงไม่ได้เลื่อนตำแหน่งที่นี่"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "vocab-office-t07",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "Put these three events in the order that makes sense.\n\n(1) Everyone read in the minutes what had been agreed.\n(2) Everyone read the agenda.\n(3) Everyone discussed the new timetable.",
+        "choices": [
+          "(1), (3), (2)",
+          "(3), (2), (1)",
+          "(2), (3), (1)",
+          "(2), (1), (3)"
+        ],
+        "answer": 2,
+        "steps": [
+          "agenda อยู่ก่อนประชุม",
+          "discuss เกิดระหว่างประชุม",
+          "minutes อยู่หลังประชุม"
+        ],
+        "trap": "สลับ agenda กับ minutes",
+        "why": [
+          "สลับกัน minutes มาหลังประชุม agenda มาก่อนประชุม",
+          "agenda บอกว่าจะคุยอะไร ต้องอ่านก่อนคุย",
+          "อ่านรายการเรื่องก่อนประชุม คุยกันในประชุม แล้วอ่านบันทึกหลังประชุม",
+          "minutes บอกว่าตกลงอะไร ต้องคุยกัน (discussed) ก่อน"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "vocab-office-t08",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.office",
+        "stem": "Which sentence does NOT tell you a deadline?",
+        "choices": [
+          "Send your form by 5 p.m. on Friday.",
+          "The office opens at 8.30 a.m. every day.",
+          "We cannot take any forms after 31 May.",
+          "10 June is the last day to hand it in."
+        ],
+        "answer": 1,
+        "steps": [
+          "deadline แปลว่ากำหนดส่ง วันสุดท้าย",
+          "by Friday, after 31 May ไม่รับ, the last day บอกกำหนดส่งทั้งหมด",
+          "เวลาเปิดสำนักงานไม่ได้บอกว่าต้องส่งอะไรเมื่อไร"
+        ],
+        "trap": "เห็นเวลาแล้วคิดว่าเป็นกำหนดส่งทุกข้อความ",
+        "why": [
+          "ต้องส่งก่อนห้าโมงเย็นวันศุกร์ คือกำหนดส่ง",
+          "บอกเวลาเปิดทำการ ไม่ใช่วันสุดท้ายที่ส่งได้ โจทย์ถามหาประโยคนี้",
+          "หลัง 31 พฤษภาคมไม่รับแล้ว วันนั้นจึงเป็นวันสุดท้าย",
+          "บอกตรง ๆ ว่าเป็นวันสุดท้ายที่ส่งได้"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "vocab-office-t09",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.office",
+        "stem": "After his ______ to head of section, Sak had too much to do, so he ______ the small jobs to two clerks.",
+        "choices": [
+          "vacancy / delegated",
+          "promotion / attended",
+          "deadline / discussed",
+          "promotion / delegated"
+        ],
+        "answer": 3,
+        "steps": [
+          "to head of section บอกว่าศักดิ์ขึ้นเป็นหัวหน้า คือ promotion (เลื่อนตำแหน่ง)",
+          "งานเยอะเกิน จึงให้เสมียนทำแทน คือ delegated (มอบงาน)"
+        ],
+        "trap": "เห็นว่าตำแหน่งหัวหน้าน่าจะว่าง จึงเลือก vacancy",
+        "why": [
+          "ช่องหลังถูก แต่ vacancy คือตำแหน่งว่าง ศักดิ์ได้เป็นหัวหน้าแล้ว",
+          "ช่องแรกถูก แต่ attended คือไปเข้าร่วม ไม่ใช้กับ ... to two clerks",
+          "deadline คือกำหนดส่ง และ discussed ไม่ตามด้วย ... to two clerks",
+          "เลื่อนเป็นหัวหน้าส่วน งานล้น จึงมอบงานเล็กให้เสมียนสองคน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-office-t10",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.office",
+        "stem": "What is the difference between these two sentences?\n\n(1) The director discussed our plan.\n(2) The director approved our plan.",
+        "choices": [
+          "In (1) we do not know her answer, and in (2) she said yes.",
+          "In (1) she said yes, and in (2) we do not know her answer.",
+          "In (1) she said no, and in (2) she wants to talk about it.",
+          "There is no difference, because both show that she likes it."
+        ],
+        "answer": 0,
+        "steps": [
+          "discuss แปลว่าหารือ คุยแล้วจะตกลงหรือไม่ตกลงก็ได้",
+          "approve แปลว่าอนุมัติ คือตอบตกลงแล้ว"
+        ],
+        "trap": "เห็นผู้อำนวยการคุยเรื่องแผน แล้วเหมาว่าผ่าน",
+        "why": [
+          "discuss แค่คุยเรื่องแผน approve คืออนุมัติแล้ว",
+          "สลับกัน คำที่แปลว่าตกลงให้ทำคือ approved",
+          "discuss ไม่ได้แปลว่าไม่เห็นด้วย และ approve ไม่ใช่การขอคุย",
+          "คุยเรื่องแผนแล้วอาจไม่ชอบก็ได้ discuss ไม่ได้บอกผล"
+        ],
+        "form": "compare"
       }
-    ]
+    ],
+    "stimuli": []
   }
 }

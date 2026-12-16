@@ -1,0 +1,1095 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "conv-opinion-p01",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: I think it's going to rain.\nB: ______ Look at those black clouds.",
+      "choices": [
+        "So am I.",
+        "I don't think so.",
+        "I think so, too.",
+        "Neither do I."
+      ],
+      "answer": 2,
+      "steps": [
+        "A คิดว่าฝนจะตก",
+        "เมฆดำ (black clouds) เป็นเหตุผลว่าฝนจะตก B จึงเห็นด้วย"
+      ],
+      "trap": "ไม่ได้ดูว่าเมฆดำสนับสนุนหรือขัดกับ A",
+      "why": [
+        "ใช้ต่อจาก I'm แต่ A ขึ้นต้นด้วย I think ต้องเป็น So do I.",
+        "แปลว่าฉันไม่คิดอย่างนั้น แต่เมฆดำเป็นเหตุผลว่าฝนจะตก ขัดกัน",
+        "แปลว่าฉันก็คิดอย่างนั้น แล้วชี้ให้ดูเมฆดำ ไปทางเดียวกับ A",
+        "ใช้ต่อจากประโยคที่มี not ประโยคของ A ไม่มี"
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p02",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: I think it's going to rain.\nB: ______ There isn't a cloud in the sky.",
+      "choices": [
+        "Exactly.",
+        "You're absolutely right.",
+        "I think so, too.",
+        "I don't think so."
+      ],
+      "answer": 3,
+      "steps": [
+        "There isn't a cloud แปลว่าไม่มีเมฆสักก้อน",
+        "เหตุผลนี้บอกว่าฝนจะไม่ตก สวนทางกับ A"
+      ],
+      "trap": "จำว่า I think ต้องคู่กับ I think so, too เสมอ",
+      "why": [
+        "แปลว่าใช่เลย คือเห็นด้วยว่าฝนจะตก ขัดกับฟ้าโล่ง",
+        "แปลว่าถูกที่สุด คือเห็นด้วย ขัดกับเหตุผลที่ตามมา",
+        "แปลว่าคิดเหมือนกัน แต่ฟ้าไม่มีเมฆเลย ฝนจะตกได้ยังไง",
+        "แปลว่าฉันไม่คิดอย่างนั้น แล้วบอกว่าไม่มีเมฆสักก้อน เป็นเหตุผลว่าฝนไม่ตก"
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p03",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Which sentence means \"I agree with you completely\"?",
+      "choices": [
+        "I agree, but only a little.",
+        "I couldn't agree more.",
+        "I'm afraid I don't agree.",
+        "I don't agree any more."
+      ],
+      "answer": 1,
+      "steps": [
+        "completely แปลว่าเต็มที่ ทั้งหมด",
+        "couldn't agree more คือไม่มีทางเห็นด้วยมากกว่านี้ได้อีก"
+      ],
+      "trap": "ตัดข้อถูกทิ้งเพราะเห็น couldn't",
+      "why": [
+        "แปลว่าเห็นด้วยแต่นิดเดียว ไม่ใช่เต็มที่",
+        "แปลว่าเห็นด้วยจนมากกว่านี้ไม่ได้แล้ว คือเห็นด้วยเต็มที่ (completely)",
+        "แปลว่าเกรงว่าจะไม่เห็นด้วย",
+        "any more แปลว่าอีกต่อไป ประโยคนี้แปลว่าฉันไม่เห็นด้วยแล้ว"
+      ],
+      "unit": "conv-opinion",
+      "form": "choose"
+    },
+    {
+      "id": "conv-opinion-p04",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: I've never been to a cooking class.\nB: ______ Let's both try one for the first time.",
+      "choices": [
+        "Neither have I.",
+        "I have. It was fun.",
+        "Neither do I.",
+        "So have I."
+      ],
+      "answer": 0,
+      "steps": [
+        "never นับเป็นประโยคปฏิเสธ ใช้ Neither",
+        "I've ย่อมาจาก I have หยิบ have",
+        "for the first time แปลว่าเป็นครั้งแรก แสดงว่า B ก็ยังไม่เคย"
+      ],
+      "trap": "มองไม่เห็นคำว่า not จึงใช้ So",
+      "why": [
+        "never แปลว่าไม่เคย จึงใช้ Neither แล้วหยิบ have จาก I've แปลว่าฉันก็ไม่เคย",
+        "แปลว่าฉันเคยแล้ว สนุกดี แต่ B ชวนว่ามาลองครั้งแรกด้วยกันทั้งคู่ แสดงว่า B ยังไม่เคย",
+        "Neither ถูกแล้ว แต่ I've คือ I have ต้องหยิบ have",
+        "So ใช้กับประโยคที่ไม่มี not หรือ never แต่ A พูดว่า never"
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p05",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: ______\nB: So does my wife. We have three of them at home.",
+      "choices": [
+        "My sister had a cat.",
+        "My sister is afraid of cats.",
+        "My sister loves cats.",
+        "My sister doesn't like cats."
+      ],
+      "answer": 2,
+      "steps": [
+        "So บอกว่าบรรทัดแรกไม่มี not",
+        "does บอกว่าเป็นคำกริยาธรรมดาที่ไม่ใช่อดีต",
+        "เหลือ loves ข้อเดียว"
+      ],
+      "trap": "ดูแค่เรื่องแมว ไม่ได้ดูว่า does มาจากคำไหน",
+      "why": [
+        "had เป็นอดีต ต้องตอบ So did my wife.",
+        "ใช้ is ต้องตอบ So is my wife. และถ้ากลัวแมวคงไม่เลี้ยงสามตัว",
+        "love เป็นคำกริยาธรรมดา ตอบด้วย So does ได้ ภรรยาฉันก็ชอบ ที่บ้านมีสามตัว",
+        "มี doesn't ต้องตอบ Neither does my wife."
+      ],
+      "unit": "conv-opinion",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-opinion-p06",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Nok asks, \"Do you think my speech is too long?\" You think the length is fine. What do you say?",
+      "choices": [
+        "No, I think it's just right.",
+        "No, you should make it shorter.",
+        "Yes, I think it's just right.",
+        "Yes, I think so, too."
+      ],
+      "answer": 0,
+      "steps": [
+        "length is fine แปลว่าความยาวโอเคแล้ว",
+        "ถามว่ายาวเกินไป (too long) ไหม ไม่เกินไป จึงตอบ No"
+      ],
+      "trap": "คิดว่าจะชมต้องขึ้นต้นด้วย Yes",
+      "why": [
+        "No แปลว่าไม่ยาวไป just right แปลว่ากำลังดี ตรงกับที่คุณคิด",
+        "No แปลว่าไม่ยาวไป แต่ท่อนหลังบอกให้ตัดให้สั้นลง ขัดกัน",
+        "Yes แปลว่าใช่ ยาวไป แต่ท่อนหลังบอกว่ากำลังดี ขัดกัน",
+        "แปลว่าฉันก็คิดว่ายาวไป ไม่ตรงกับที่คุณคิด และนกแค่ถาม ยังไม่ได้บอกความเห็น"
+      ],
+      "unit": "conv-opinion",
+      "form": "case"
+    },
+    {
+      "id": "conv-opinion-p07",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "At the post office.\nA: Do you think this box is strong enough for the plates?\nB: ______",
+      "choices": [
+        "No, it's the strongest one we have.",
+        "No, the bottom is already broken.",
+        "Yes, the bottom is already broken.",
+        "Yes, it's only made of thin paper."
+      ],
+      "answer": 1,
+      "steps": [
+        "ถามว่าแข็งแรงพอ (strong enough) ไหม",
+        "อ่านเหตุผลก่อน ก้นขาด คือไม่พอ ต้องคู่กับ No"
+      ],
+      "trap": "เลือกจากคำแรกโดยไม่จับคู่กับเหตุผล",
+      "why": [
+        "เป็นกล่องที่แข็งแรงที่สุด ควรตอบ Yes",
+        "No แปลว่าไม่แข็งแรงพอ เหตุผลคือก้นกล่องขาดแล้ว ไปทางเดียวกัน",
+        "เหตุผลเดียวกัน แต่ขึ้นต้นด้วย Yes ก้นขาดแล้วจะแข็งแรงพอได้ยังไง",
+        "กล่องทำจากกระดาษบาง ๆ เป็นเหตุผลของ No"
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p08",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "At home.\nA: Do you think this box is too small for the plates?\nWhich replies make sense?\n(1) No, they all go in.\n(2) Yes, half of them won't go in.\n(3) No, half of them won't go in.",
+      "choices": [
+        "(2) and (3) only",
+        "(1) and (3) only",
+        "(1) only",
+        "(1) and (2) only"
+      ],
+      "answer": 3,
+      "steps": [
+        "ถามว่าเล็กเกินไป (too small) ไหม",
+        "ใส่ได้หมด แปลว่าไม่เล็กไป ตอบ No",
+        "ใส่ไม่ได้ครึ่งหนึ่ง แปลว่าเล็กไป ตอบ Yes"
+      ],
+      "trap": "คิดว่าข่าวดีต้องตอบ Yes ข่าวร้ายต้องตอบ No",
+      "why": [
+        "(2) กับ (3) เหตุผลเดียวกันแต่คำขึ้นต้นตรงข้าม จะถูกทั้งคู่ไม่ได้",
+        "(3) ใส่ไม่ได้ครึ่งหนึ่ง แปลว่าเล็กไป แต่ขึ้นต้นด้วย No ซึ่งแปลว่าไม่เล็กไป ขัดกัน",
+        "(2) ก็เข้ากัน ถามว่าเล็กไปไหม ใส่ไม่ได้ครึ่งหนึ่งแปลว่าเล็กไปจริง ตอบ Yes ถูกแล้ว",
+        "(1) ใส่ได้หมด คือไม่เล็กไป ตอบ No (2) ใส่ไม่ได้ครึ่งหนึ่ง คือเล็กไป ตอบ Yes เข้ากันทั้งคู่"
+      ],
+      "unit": "conv-opinion",
+      "form": "statements"
+    },
+    {
+      "id": "conv-opinion-p09",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A says, \"This app is very easy to use.\" Which replies show that B does NOT agree?\n(1) Really? I got lost three times.\n(2) You can say that again.\n(3) That hasn't been my experience.",
+      "choices": [
+        "(1) and (3) only",
+        "(3) only",
+        "(1) and (2) only",
+        "(1), (2) and (3)"
+      ],
+      "answer": 0,
+      "steps": [
+        "(1) got lost แปลว่าหลง ใช้แล้วงง คือไม่ง่าย",
+        "(2) เห็นด้วยมาก (3) ไม่เห็นด้วยเพราะเจอมาอีกแบบ"
+      ],
+      "trap": "แปล You can say that again ตามตัว",
+      "why": [
+        "(1) หลงตั้งสามรอบ คือใช้ยาก (3) ที่ฉันเจอมาไม่ใช่แบบนั้น ไม่เห็นด้วยทั้งคู่",
+        "(1) ก็ไม่เห็นด้วย Really? แปลว่าจริงเหรอ แล้วเล่าว่าหลงสามรอบ",
+        "(2) แปลว่าใช่เลย เป็นการเห็นด้วย",
+        "(2) ไม่ได้แปลว่าพูดอีกทีสิ แต่แปลว่าใช่เลย จึงเห็นด้วย"
+      ],
+      "unit": "conv-opinion",
+      "form": "statements"
+    },
+    {
+      "id": "conv-opinion-p10",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Someone says, \"I'm always busy on Mondays.\" How many of these replies are correct?\n(1) So am I.\n(2) So do I.\n(3) Really? I'm not.\n(4) Neither am I.",
+      "choices": [
+        "One",
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "answer": 1,
+      "steps": [
+        "I'm คือ I am ไม่มี not",
+        "เหมือนเขา So am I. ไม่เหมือนเขา I'm not.",
+        "So do I กับ Neither am I ผิดรูป"
+      ],
+      "trap": "นับเฉพาะคำตอบที่บอกว่าเหมือนกัน",
+      "why": [
+        "(3) ก็ถูก ไม่จำเป็นต้องเหมือนเขา บอกว่าฉันไม่ยุ่งก็ได้",
+        "(1) So am I. ฉันก็ยุ่ง (3) จริงเหรอ ฉันไม่ยุ่ง ใช้ am ตามประโยคแรก รวม 2 ข้อ",
+        "(2) ผิดที่ do และ (4) ผิดที่ Neither",
+        "(2) ใช้ do แต่ประโยคแรกใช้ am (4) ใช้ Neither แต่ประโยคแรกไม่มี not ไม่มีข้อไหนถูกเพิ่ม"
+      ],
+      "unit": "conv-opinion",
+      "form": "count"
+    },
+    {
+      "id": "conv-opinion-p11",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Wan says, \"I was late this morning.\" Ploy was late, too. She says, \"So am I.\" What should Ploy say?",
+      "choices": [
+        "Neither was I.",
+        "So I was.",
+        "So was I.",
+        "So did I."
+      ],
+      "answer": 2,
+      "steps": [
+        "วรรณพูดถึงเมื่อเช้า ใช้ was",
+        "So + was + I แปลว่าฉันก็สายเหมือนกัน"
+      ],
+      "trap": "ลืมว่าเป็นอดีต จึงใช้ am",
+      "why": [
+        "Neither ใช้กับประโยคที่มี not แต่วรรณไม่ได้พูด not",
+        "เรียงผิด ต้องเอา was มาไว้หน้า I",
+        "วรรณใช้ was พลอยก็มาสายเหมือนกัน จึงตอบ So was I.",
+        "did ใช้แทนคำกริยาอย่าง liked แต่วรรณใช้ was"
+      ],
+      "unit": "conv-opinion",
+      "form": "error"
+    },
+    {
+      "id": "conv-opinion-p12",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A says, \"I liked the film.\" How are these two replies different?\n(1) So did I.\n(2) I didn't.",
+      "choices": [
+        "Both mean that B did not like it.",
+        "Both mean that B liked the film.",
+        "In (1) B did not see it, in (2) B saw it.",
+        "In (1) B liked it, in (2) B did not."
+      ],
+      "answer": 3,
+      "steps": [
+        "did ใช้แทน liked ที่ A พูด",
+        "So did I. คือเหมือน A ส่วน I didn't. คือไม่เหมือน A"
+      ],
+      "trap": "เห็น did ทั้งสองข้อแล้วคิดว่าแปลเหมือนกัน",
+      "why": [
+        "(1) So did I. แปลว่าฉันก็ชอบ",
+        "(2) มี n't แปลว่าไม่ชอบ",
+        "did ในที่นี้ใช้แทน liked ไม่ได้บอกว่าดูหรือไม่ดู",
+        "(1) ฉันก็ชอบ (2) ฉันไม่ชอบ ใช้ did เหมือนกันแต่ความหมายตรงข้าม"
+      ],
+      "unit": "conv-opinion",
+      "form": "compare"
+    },
+    {
+      "id": "conv-opinion-p13",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.in-line",
+      "stem": "A: Why are we starting late today?\nB: We're starting late ______ the manager's bus is late.",
+      "choices": [
+        "because",
+        "or",
+        "but",
+        "so"
+      ],
+      "answer": 0,
+      "steps": [
+        "Why ถามเหตุผล",
+        "the manager's bus is late แปลว่ารถเมล์ของผู้จัดการมาช้า เป็นเหตุให้เริ่มช้า"
+      ],
+      "trap": "สลับ because กับ so เพราะจำแค่ว่าเกี่ยวกับเหตุผล",
+      "why": [
+        "A ถามว่าทำไม ท่อนหลังคือรถเมล์ของผู้จัดการมาช้า เป็นเหตุผล ใช้ because",
+        "or แปลว่าหรือ ใช้ให้เลือก แต่ตรงนี้ไม่มีอะไรให้เลือก",
+        "but ใช้ตอนสวนทางกัน แต่รถเมล์มาช้ากับเริ่มช้าไปทางเดียวกัน",
+        "so ตามด้วยผล แต่รถเมล์มาช้าเป็นเหตุ ไม่ใช่ผลของการเริ่มช้า"
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p14",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.in-line",
+      "stem": "Which two parts go together?",
+      "choices": [
+        "The cakes were bad, / so I had another one.",
+        "The cakes were good, / but the coffee was cold.",
+        "The cakes were good, / but I ate three of them.",
+        "The cakes were bad, / because I didn't eat any."
+      ],
+      "answer": 1,
+      "steps": [
+        "อ่านสองท่อนแล้วถามว่า สวนทางกัน หรือเป็นเหตุกับผล",
+        "อร่อย กับ เย็นชืด สวนทางกัน ใช้ but"
+      ],
+      "trap": "แปลรู้เรื่องทีละท่อนแล้วผ่านเลย ไม่ดูคำเชื่อม",
+      "why": [
+        "ไม่อร่อยก็เลยกินอีกชิ้น ไม่สมเหตุผล สวนทางกันต้องใช้ but",
+        "เค้กอร่อยเป็นข้อดี กาแฟเย็นชืดเป็นข้อเสีย สวนทางกันจริง ใช้ but ถูก",
+        "อร่อยแล้วกินสามชิ้นไปทางเดียวกัน ต้องใช้ so",
+        "ไม่กินไม่ได้ทำให้เค้กไม่อร่อย เหตุกับผลกลับกัน ต้องใช้ so"
+      ],
+      "unit": "conv-opinion",
+      "form": "match"
+    },
+    {
+      "id": "conv-opinion-p15",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Which reply does NOT agree with \"The food here is excellent\"?",
+      "choices": [
+        "You can say that again.",
+        "It certainly is.",
+        "I couldn't agree more.",
+        "I've eaten at better places."
+      ],
+      "answer": 3,
+      "steps": [
+        "หาข้อที่ไม่เห็นด้วยว่าอาหารดีเยี่ยม (excellent)",
+        "better places แปลว่าร้านที่ดีกว่านี้ แสดงว่าร้านนี้ยังไม่ที่สุด"
+      ],
+      "trap": "เลือก I couldn't agree more เพราะมีคำปฏิเสธ",
+      "why": [
+        "แปลว่าใช่เลย เห็นด้วยมาก",
+        "แปลว่าแน่นอนอยู่แล้ว เห็นด้วย",
+        "แปลว่าเห็นด้วยที่สุด คำว่า couldn't ทำให้หลง",
+        "แปลว่าฉันเคยกินร้านที่ดีกว่านี้ คือไม่คิดว่าที่นี่ดีเยี่ยม"
+      ],
+      "unit": "conv-opinion",
+      "form": "not"
+    },
+    {
+      "id": "conv-opinion-p16",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: ______\nB: Really? I thought it was boring.",
+      "choices": [
+        "What time did the film start?",
+        "That film was so slow.",
+        "That was a great film.",
+        "I nearly fell asleep in that film."
+      ],
+      "answer": 2,
+      "steps": [
+        "Really? I thought ... แปลว่าจริงเหรอ ฉันว่า... ใช้เมื่อคิดไม่ตรงกับอีกคน",
+        "B ว่าน่าเบื่อ A จึงต้องชม"
+      ],
+      "trap": "เลือกข้อที่เรื่องคล้าย boring แทนที่จะหาข้อที่สวนทาง",
+      "why": [
+        "ถามเวลา ต้องตอบเป็นเวลา",
+        "แปลว่าหนังเดินเรื่องช้ามาก ก็คือน่าเบื่อเหมือนกัน B จะแปลกใจทำไม",
+        "A ชมว่าหนังดีมาก B แปลกใจว่าจริงเหรอ ฉันว่าน่าเบื่อ คือไม่เห็นด้วย",
+        "แปลว่าฉันเกือบหลับ คือน่าเบื่อเหมือนกัน B ต้องตอบแบบเห็นด้วย"
+      ],
+      "unit": "conv-opinion",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-opinion-p17",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: ______\nB: Good point. I'll make it shorter.",
+      "choices": [
+        "I like your speech, but it's too quiet.",
+        "I like your speech, but it's rather long.",
+        "How long did it take you to write it?",
+        "I like your speech. Don't change a word."
+      ],
+      "answer": 1,
+      "steps": [
+        "Good point. แปลว่าก็จริงนะ A เพิ่งให้ความเห็น",
+        "make it shorter แปลว่าทำให้สั้นลง A จึงต้องบอกว่ายาว"
+      ],
+      "trap": "เห็น How long มีคำว่า long แล้วเลือก",
+      "why": [
+        "ข้อเสียคือเสียงเบาไป B ต้องบอกว่าจะพูดดังขึ้น ไม่ใช่สั้นลง",
+        "ข้อเสียอยู่หลัง but คือยาวไปหน่อย B ยอมรับแล้วจะทำให้สั้นลง",
+        "ถามว่าใช้เวลาเขียนนานไหม ต้องตอบเป็นเวลา มีคำว่า long แต่คนละเรื่อง",
+        "บอกว่าไม่ต้องแก้สักคำ B จะทำให้สั้นลงทำไม"
+      ],
+      "unit": "conv-opinion",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-opinion-p18",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: Working from home is so much better.\nB: ______\nA: But don't you miss your colleagues?",
+      "choices": [
+        "I'm not sure. I miss my colleagues.",
+        "I don't think so. I like the office.",
+        "You're right. I never want to go back.",
+        "Is it? I've never worked from home."
+      ],
+      "answer": 2,
+      "steps": [
+        "miss แปลว่าคิดถึง A ถามว่าไม่คิดถึงเพื่อนร่วมงานเหรอ",
+        "ถามแบบนี้ได้เมื่อ B ไม่ได้เจอเพื่อน และชอบทำงานที่บ้าน"
+      ],
+      "trap": "ตัดสินจากบรรทัดแรก เพราะทุกข้อตอบบรรทัดแรกได้หมด",
+      "why": [
+        "B บอกเองแล้วว่าคิดถึงเพื่อนร่วมงาน A จะถามซ้ำทำไม",
+        "B ชอบออฟฟิศและไปอยู่แล้ว คำว่า But ของ A จึงไม่มีอะไรให้แย้ง",
+        "เห็นด้วย และไม่อยากกลับไปออฟฟิศอีก A จึงถามว่าแล้วไม่คิดถึงเพื่อนร่วมงานเหรอ",
+        "B ไม่เคยทำงานที่บ้าน จะไปคิดถึงเพื่อนที่เจอกันทุกวันได้ยังไง"
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p19",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: You don't like the new plan, do you?\nB: ______ It costs too much, and it helps nobody.",
+      "choices": [
+        "No, I don't.",
+        "Yes, I do.",
+        "Yes, I don't.",
+        "Neither do I."
+      ],
+      "answer": 0,
+      "steps": [
+        "do you? ท้ายประโยคแปลว่าใช่ไหม",
+        "อ่านเหตุผล แพงและไม่ช่วยใคร คือไม่ชอบ",
+        "ตอบตามเรื่องจริง ไม่ชอบ คือ No, I don't."
+      ],
+      "trap": "แปลจากไทยว่า ใช่ แล้วตอบ Yes",
+      "why": [
+        "แพงและไม่ช่วยใคร แปลว่าไม่ชอบ เรื่องจริงคือไม่ชอบ จึงขึ้นต้นด้วย No",
+        "แปลว่าฉันชอบนะ ขัดกับเหตุผล ไทยตอบว่า ใช่ ไม่ชอบ จึงหลงเลือก Yes",
+        "Yes ต้องคู่กับ do และ No ต้องคู่กับ don't ผสมกันไม่ได้",
+        "แปลว่าฉันก็ไม่เหมือนกัน แต่ A ไม่ได้บอกว่าตัวเองไม่ชอบ A ถามถึง B"
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p20",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: You don't like the new plan, do you?\nB: ______ It's the best idea we've had all year.",
+      "choices": [
+        "Yes, I am.",
+        "Yes, I don't.",
+        "No, I don't.",
+        "Yes, I do."
+      ],
+      "answer": 3,
+      "steps": [
+        "A เข้าใจว่า B ไม่ชอบ แล้วถามว่าใช่ไหม",
+        "the best idea แปลว่าความคิดที่ดีที่สุด แสดงว่าชอบ",
+        "ชอบ ตอบ Yes, I do. ไม่ต้องสนว่าคำถามมี don't"
+      ],
+      "trap": "แปลจากไทยว่า ไม่ใช่ ฉันชอบ แล้วขึ้นต้นด้วย No",
+      "why": [
+        "A ใช้ do ต้องหยิบ do มาตอบ ไม่ใช่ am",
+        "Yes ต้องคู่กับ I do ประโยคนี้ขึ้นต้นว่าชอบ แต่ต่อด้วย don't ที่แปลว่าไม่ชอบ จึงขัดกันเอง",
+        "แปลว่าไม่ชอบ แต่เหตุผลชมแผนนี้ ขัดกัน",
+        "เป็นความคิดที่ดีที่สุดของปีนี้ แปลว่าชอบ เรื่องจริงคือชอบ จึงตอบ Yes, I do."
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p21",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Put these lines in the right order.\n(1) I'm not sure about that. It may look too dark.\n(2) What about light yellow, then?\n(3) I think we should paint the hall brown.\n(4) I like that. It will feel much warmer.",
+      "choices": [
+        "(3) (2) (1) (4)",
+        "(3) (4) (1) (2)",
+        "(3) (1) (2) (4)",
+        "(2) (1) (3) (4)"
+      ],
+      "answer": 2,
+      "steps": [
+        "(3) บอกความเห็นแรก สีน้ำตาล (brown)",
+        "(1) แย้งว่ามืดไป (2) then แปลว่างั้น เสนอสีอ่อนแทน",
+        "(4) ตกลง"
+      ],
+      "trap": "ไม่ได้เช็กว่าคำว่า dark พูดถึงสีไหน",
+      "why": [
+        "(1) ว่ามืดเกินไป ใช้กับสีน้ำตาล ไม่ใช่สีเหลืองอ่อน",
+        "(4) บอกว่าชอบ แล้ว (1) มาแย้งว่าอาจมืดไป คนเดียวกันพูดกลับไปกลับมา",
+        "เสนอสีน้ำตาล อีกคนว่าอาจมืดไป จึงเสนอสีเหลืองอ่อน แล้วตกลง",
+        "(2) มี then แปลว่างั้น ต้องมีคนพูดอะไรมาก่อน ขึ้นต้นบทสนทนาไม่ได้"
+      ],
+      "unit": "conv-opinion",
+      "form": "order"
+    },
+    {
+      "id": "conv-opinion-p22",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Which reply does NOT fit the first line?",
+      "choices": [
+        "I'm not a doctor. / Neither am I.",
+        "I can speak Lao. / So do I.",
+        "I don't eat meat. / Neither do I.",
+        "I was ill last week. / So was I."
+      ],
+      "answer": 1,
+      "steps": [
+        "ตรวจทีละคู่ มี not ไหม แล้วคำตรงกลางตรงกันไหม",
+        "can ต้องคู่กับ can"
+      ],
+      "trap": "ตรวจแค่ So กับ Neither แล้วผ่านทุกคู่",
+      "why": [
+        "I'm not คู่กับ Neither am I. เข้ากันแล้ว",
+        "ประโยคแรกใช้ can ต้องตอบ So can I. คู่นี้จึงไม่เข้ากัน",
+        "don't คู่กับ Neither do I. เข้ากันแล้ว",
+        "was คู่กับ So was I. เข้ากันแล้ว"
+      ],
+      "unit": "conv-opinion",
+      "form": "match"
+    },
+    {
+      "id": "conv-opinion-p23",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: I don't think this plan will work.\nB: Neither do I.\nWhy does B say \"Neither\" and not \"So\"?",
+      "choices": [
+        "A is asking B a question.",
+        "B thinks that the plan will work.",
+        "A's sentence has \"will\" in it.",
+        "A's sentence has \"don't\" in it."
+      ],
+      "answer": 3,
+      "steps": [
+        "So ใช้กับประโยคธรรมดา Neither ใช้กับประโยคที่มี not หรือ never",
+        "I don't think มี not อยู่ จึงใช้ Neither"
+      ],
+      "trap": "คิดว่า Neither แปลว่าไม่เห็นด้วย",
+      "why": [
+        "A บอกความเห็น ไม่ได้ถาม ไม่มีเครื่องหมายคำถาม",
+        "ตรงข้ามกัน Neither do I. แปลว่าฉันก็ไม่คิดว่าจะได้ผล",
+        "will อยู่ท้ายประโยค คำที่ B หยิบมาคือ do จาก don't ไม่ใช่ will",
+        "don't คือ do not ประโยคที่มี not ต้องตอบด้วย Neither"
+      ],
+      "unit": "conv-opinion",
+      "form": "reason"
+    },
+    {
+      "id": "conv-opinion-p24",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A says, \"Everyone likes the new uniform.\" B says, \"I'm not sure about that.\" What does B mean?",
+      "choices": [
+        "Some people may not like it.",
+        "B didn't hear what A said.",
+        "Everyone should buy a new one.",
+        "B agrees that it looks nice."
+      ],
+      "answer": 0,
+      "steps": [
+        "that คือเรื่องที่ A พูด ว่าทุกคนชอบชุดใหม่",
+        "ไม่แน่ใจเรื่องนั้น คือคิดว่าอาจไม่ใช่ทุกคน"
+      ],
+      "trap": "แปลว่า B ไม่รู้เรื่อง ทั้งที่ B กำลังแย้ง",
+      "why": [
+        "ไม่แน่ใจว่าทุกคนชอบ แปลว่าอาจมีบางคนไม่ชอบ เป็นการแย้งแบบสุภาพ",
+        "ถ้าไม่ได้ยิน ต้องพูดว่า Could you say that again?",
+        "B ไม่ได้พูดเรื่องซื้อ",
+        "I'm not sure about that. เป็นการไม่เห็นด้วย ไม่ใช่เห็นด้วย"
+      ],
+      "unit": "conv-opinion",
+      "form": "choose"
+    },
+    {
+      "id": "conv-opinion-p25",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.in-line",
+      "stem": "A: Are you ready for the sports day?\nB: Nearly. ______ how we'll get everyone home if it ends late.",
+      "choices": [
+        "My only worry",
+        "I'm only worried that",
+        "What worries me",
+        "My only worry is"
+      ],
+      "answer": 3,
+      "steps": [
+        "หลังช่องคือ how we'll get everyone home แปลว่าจะส่งทุกคนกลับบ้านยังไง",
+        "ข้างหน้าต้องลงท้ายด้วย is เช่น My only worry is แปลว่าเรื่องเดียวที่กังวลคือ"
+      ],
+      "trap": "แปลไทยแล้วฟังได้ทุกข้อ จึงไม่เห็นว่าขาด is",
+      "why": [
+        "แปลว่าเรื่องเดียวที่ฉันกังวล ขาด is แปลว่าคือ ต่อกันไม่ติด",
+        "that ต้องตามด้วยประโยคบอกเล่า ต่อด้วย how แล้วได้ that how ประโยคพัง",
+        "แปลว่าเรื่องที่ฉันกังวล ยังขาด is เหมือนกัน",
+        "แปลว่าเรื่องเดียวที่ฉันกังวลคือ มี is รอให้พูดต่อ ต่อด้วย how ได้พอดี"
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p26",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.in-line",
+      "stem": "A student writes, \"I was very tired, because I went to bed early.\" He means that he went to bed early for this reason: he was tired. What should he write?",
+      "choices": [
+        "I was very tired, but I went to bed early.",
+        "Because I went to bed early, I was very tired.",
+        "I was very tired, so I went to bed early.",
+        "I went to bed early, so I was very tired."
+      ],
+      "answer": 2,
+      "steps": [
+        "หาเหตุก่อน เหนื่อย เป็นเหตุ",
+        "เข้านอนเร็ว เป็นผล ผลต้องตามหลัง so"
+      ],
+      "trap": "เห็นว่ามี because แล้วคิดว่าถูก ไม่ดูว่าท่อนไหนเป็นเหตุ",
+      "why": [
+        "but แปลว่าแต่ เหนื่อยกับเข้านอนเร็วไม่ได้สวนทางกัน",
+        "ความหมายเหมือนประโยคเดิมที่ผิด คือเหนื่อยเพราะนอนเร็ว",
+        "เหนื่อยเป็นเหตุ เข้านอนเร็วเป็นผล ใช้ so แปลว่าก็เลย",
+        "กลายเป็นเข้านอนเร็วก็เลยเหนื่อย เหตุกับผลกลับกัน"
+      ],
+      "unit": "conv-opinion",
+      "form": "error"
+    },
+    {
+      "id": "conv-opinion-p27",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.in-line",
+      "stem": "A: Let's ask Ploy to sing at the party.\nB: Good idea, ______ if she's free that evening.",
+      "choices": [
+        "but I'm not sure",
+        "so I told",
+        "but she's too busy",
+        "because I like"
+      ],
+      "answer": 0,
+      "steps": [
+        "หลังช่องคือ if she's free แปลว่าเธอว่างหรือเปล่า เป็นเรื่องที่ยังไม่รู้",
+        "ต้องมีท่อนที่บอกว่าไม่รู้หรือไม่แน่ใจนำหน้า"
+      ],
+      "trap": "เลือกเหตุผลที่จริงเกี่ยวกับพลอย แต่ต่อกับ if ไม่ได้",
+      "why": [
+        "แปลว่าแต่ฉันไม่แน่ใจว่า ต่อด้วย if she's free (เขาว่างไหม) ติดพอดี",
+        "แปลว่าฉันก็เลยบอก ต่อแล้วได้ ฉันบอกเธอว่างไหม ไม่มีคนฟัง และไม่รู้เรื่อง",
+        "แปลว่าแต่เธอยุ่งเกินไป บอกไปแล้วว่าไม่ว่าง ต่อว่าเธอว่างไหมอีกไม่ได้",
+        "แปลว่าเพราะฉันชอบ ต่อแล้วได้ ฉันชอบเธอว่างไหม ไม่รู้เรื่อง"
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p28",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.in-line",
+      "stem": "A: Can we ask Ploy to sing at the party?\nB: We can, because she has a lovely voice, but I'm not sure if she likes parties.\nWhat is B worried about?",
+      "choices": [
+        "A may not like Ploy's songs.",
+        "Ploy may not want to come.",
+        "B may not have time to sing.",
+        "Ploy may not sing very well."
+      ],
+      "answer": 1,
+      "steps": [
+        "หลัง because คือเหตุผล เสียงเพราะ",
+        "หลัง but คือเรื่องที่ห่วง ไม่แน่ใจว่าเธอชอบงานเลี้ยงไหม"
+      ],
+      "trap": "หาข้อห่วงในท่อน because แทนที่จะดูหลัง but",
+      "why": [
+        "A เป็นคนเสนอชื่อพลอยเอง และ B ไม่ได้พูดว่า A ไม่ชอบ",
+        "หลัง but คือข้อห่วงของ B ไม่แน่ใจว่าพลอยชอบงานเลี้ยงไหม ถ้าไม่ชอบก็อาจไม่อยากมา",
+        "คนที่จะร้องคือพลอย ไม่ใช่ B",
+        "B บอกว่าพลอยเสียงเพราะ (a lovely voice) อยู่หลัง because เป็นเหตุผลที่ชวนได้ ไม่ใช่ข้อห่วง"
+      ],
+      "unit": "conv-opinion",
+      "form": "reason"
+    },
+    {
+      "id": "conv-opinion-p29",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: I don't like this restaurant.\nB: ______ do I. The food is always cold.\nA: Then ______ do we come here every week?",
+      "choices": [
+        "Neither / when",
+        "So / when",
+        "Neither / why",
+        "So / why"
+      ],
+      "answer": 2,
+      "steps": [
+        "ช่องแรก A ใช้ don't จึงใช้ Neither",
+        "ช่องหลัง ไม่ชอบทั้งคู่แต่ยังมาทุกอาทิตย์ สิ่งที่น่าถามคือทำไม"
+      ],
+      "trap": "ตรวจช่องเดียวแล้วเลือกเลย",
+      "why": [
+        "ช่องแรกถูก แต่ when ถามว่าเมื่อไร ทั้งที่บอกอยู่แล้วว่าทุกอาทิตย์",
+        "ผิดทั้งสองช่อง don't คู่กับ Neither และทุกอาทิตย์บอกเวลาไปแล้ว",
+        "don't ต้องใช้ Neither แล้ว A แปลกใจว่า งั้นทำไมเรามาที่นี่ทุกอาทิตย์",
+        "ช่องหลังถูก แต่ A พูดว่า don't ช่องแรกจึงใช้ So ไม่ได้"
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p30",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.agreeing",
+      "stem": "In a meeting, your boss says, \"I think we should close the counter at three.\" You do not agree, but you want to be polite. What is the best reply?",
+      "choices": [
+        "You can say that again. We're too busy to close.",
+        "I'm not sure about that. Many people come after work.",
+        "I couldn't agree more. Many people come after work.",
+        "I'm not sure about that. Nobody comes after two."
+      ],
+      "answer": 1,
+      "steps": [
+        "ไม่เห็นด้วยแบบสุภาพ ใช้ I'm not sure about that.",
+        "เหตุผลต้องค้านการปิดตอนบ่ายสาม คือยังมีคนมาหลังเลิกงาน"
+      ],
+      "trap": "เห็นท่อนแรกเหมือนกันสองข้อ แล้วไม่อ่านเหตุผล",
+      "why": [
+        "ท่อนแรกแปลว่าใช่เลย คือเห็นด้วย ไม่ตรงกับที่คุณคิด",
+        "แย้งแบบสุภาพ แล้วให้เหตุผลว่าคนมาหลังเลิกงานเยอะ ปิดบ่ายสามเขาจะมาไม่ทัน",
+        "ท่อนแรกแปลว่าเห็นด้วยที่สุด ขัดกับเหตุผลที่ตามมา",
+        "ท่อนแรกสุภาพดี แต่หลังบ่ายสองไม่มีใครมา เป็นเหตุผลให้ปิดได้ ขัดกัน"
+      ],
+      "unit": "conv-opinion",
+      "form": "case"
+    },
+    {
+      "id": "conv-opinion-p31",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "B answers, \"It's lovely. You look much younger.\" What did A ask?",
+      "choices": [
+        "What do you think of my new haircut?",
+        "Who cut your hair this morning?",
+        "How often do you have your hair cut?",
+        "Where did you get your hair cut?"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำตอบเป็นความเห็นว่า สวย ไม่ใช่จำนวนครั้ง สถานที่ หรือคน",
+        "คำถามที่อยากรู้ว่าเป็นยังไง คือ What do you think of ...?"
+      ],
+      "trap": "ดูแค่ว่าเป็นเรื่องผม ทั้งที่ทุกข้อเป็นเรื่องผม",
+      "why": [
+        "ถามว่าผมทรงใหม่เป็นยังไง ตอบว่าสวย ดูเด็กลงเยอะ ตรงกัน",
+        "Who ถามว่าใครตัดให้ ต้องตอบเป็นคน",
+        "How often ถามว่าบ่อยแค่ไหน ต้องตอบเช่น Once a month. (เดือนละครั้ง)",
+        "Where ถามว่าไปตัดที่ไหน ต้องตอบเป็นชื่อร้านหรือสถานที่"
+      ],
+      "unit": "conv-opinion",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-opinion-p32",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.in-line",
+      "stem": "Which of these can finish the sentence \"I'd like to come, ______.\"?\n(1) but I have to work\n(2) so I can't come\n(3) but the problem is",
+      "choices": [
+        "(1) and (2) only",
+        "(1) and (3) only",
+        "(2) and (3) only",
+        "(1) only"
+      ],
+      "answer": 3,
+      "steps": [
+        "(1) but ต่อเรื่องที่สวนทางกับอยากไป",
+        "(2) so ต้องเป็นผลของอยากไป แต่ไปไม่ได้ไม่ใช่ผล",
+        "(3) the problem is ต้องมีอะไรตามหลัง"
+      ],
+      "trap": "คิดว่าความหมายใกล้กันก็ใช้ได้หมด",
+      "why": [
+        "(2) แปลว่าอยากไปก็เลยไปไม่ได้ อยากไปไม่ได้ทำให้ไปไม่ได้ ต้องใช้ but",
+        "(3) แปลว่าแต่ปัญหาคือ แล้วจบเลย ยังไม่ได้บอกว่าปัญหาอะไร",
+        "(2) ใช้ so ผิดความหมาย และ (3) ยังพูดไม่จบ",
+        "อยากไปแต่ต้องทำงาน สวนทางกันและจบในตัว ใช้ได้ข้อเดียว"
+      ],
+      "unit": "conv-opinion",
+      "form": "statements"
+    },
+    {
+      "id": "conv-opinion-p33",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.in-line",
+      "stem": "In how many of these sentences is \"but\" the right word?\n(1) This bag is old, but it's still strong.\n(2) This bag is cheap, but it costs very little.\n(3) She's only ten, but she cooks well.\n(4) I was hungry, but I ate two plates of rice.",
+      "choices": [
+        "One",
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "answer": 1,
+      "steps": [
+        "ถามทีละข้อว่าท่อนหลังสวนทางกับท่อนหน้าไหม",
+        "(1) กับ (3) สวนทาง (2) พูดเรื่องเดียวกัน (4) เป็นเหตุกับผล"
+      ],
+      "trap": "อ่านแล้วรู้เรื่องก็นับว่าถูก ไม่ได้ถามว่าสวนทางกันไหม",
+      "why": [
+        "ถูกสองข้อ คือ (1) กับ (3) ทั้งคู่ท่อนหลังสวนทางกับที่เราคาด",
+        "(1) เก่าแต่ยังแข็งแรง (3) แค่สิบขวบแต่ทำอาหารเก่ง สองข้อนี้สวนทางกันจริง",
+        "(2) ไม่ได้สวนทางกัน และ (4) หิวกับกินเยอะเป็นเหตุกับผล ต้องใช้ so",
+        "(2) ถูกกับราคาน้อยคือเรื่องเดียวกัน (4) หิวก็เลยกินสองจาน ต้องใช้ so ไม่มีข้อที่สาม"
+      ],
+      "unit": "conv-opinion",
+      "form": "count"
+    },
+    {
+      "id": "conv-opinion-p34",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: ______\nB: Exactly. That's why I always take the stairs.",
+      "choices": [
+        "The lift here is so slow.",
+        "The lift here is really fast.",
+        "The stairs here are very dark.",
+        "Is there a lift in this building?"
+      ],
+      "answer": 0,
+      "steps": [
+        "Exactly ใช้เห็นด้วยกับความเห็นของ A",
+        "That's why แปลว่านั่นแหละฉันถึง... เดินบันได (stairs) เพราะลิฟต์ (lift) มีปัญหา"
+      ],
+      "trap": "เห็นคำว่า stairs เหมือนกันแล้วเลือก",
+      "why": [
+        "Exactly แปลว่าใช่เลย ลิฟต์ช้ามาก B จึงเดินบันไดตลอด",
+        "ถ้าลิฟต์เร็ว ก็ไม่ใช่เหตุผลให้เดินบันได",
+        "บันไดมืดเป็นเหตุผลที่จะไม่เดินบันได สวนทางกับที่ B ทำ",
+        "เป็นคำถามว่ามีลิฟต์ไหม ต้องตอบ Yes หรือ No"
+      ],
+      "unit": "conv-opinion",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-opinion-p35",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: I think we should fix the roof of the hall first.\nB: ______\nA: You're right. Nobody can use it in the dark.",
+      "choices": [
+        "I think so, too. It leaks when it rains.",
+        "Good point. The roof is nearly new.",
+        "Shouldn't we clean the floor first?",
+        "Shouldn't we fix the lights first?"
+      ],
+      "answer": 3,
+      "steps": [
+        "in the dark แปลว่าในความมืด เรื่องที่ B พูดต้องเกี่ยวกับไฟ",
+        "Shouldn't we ... first? เป็นการแย้งเบา ๆ แปลว่าควรทำอันนี้ก่อนไม่ใช่เหรอ"
+      ],
+      "trap": "เห็น You're right แล้วคิดว่า B เห็นด้วยกับ A ทั้งที่ A เป็นฝ่ายยอม B",
+      "why": [
+        "เห็นด้วยเรื่องหลังคารั่ว แต่บรรทัดหลัง A พูดเรื่องมืด ไม่ใช่เรื่องฝน",
+        "ท่อนแรกเห็นด้วย แต่หลังคาเกือบใหม่จะซ่อมทำไม ขัดกันเอง",
+        "แย้งแบบเดียวกัน แต่เรื่องพื้นไม่เกี่ยวกับความมืด (in the dark)",
+        "แปลว่าเราควรซ่อมไฟก่อนไม่ใช่เหรอ แย้งเบา ๆ A ยอมว่าจริงด้วย มืด ๆ ใช้ไม่ได้"
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p36",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.in-line",
+      "stem": "How are these two sentences different?\n(1) The shop was closed, so we ate at home.\n(2) We ate at home because the shop was closed.",
+      "choices": [
+        "In (1) they ate first, in (2) the shop closed first.",
+        "Only (2) tells us why they ate at home.",
+        "They give the same reason in a different order.",
+        "In (1) the shop was closed, in (2) it was open."
+      ],
+      "answer": 2,
+      "steps": [
+        "(1) เหตุ + so + ผล",
+        "(2) ผล + because + เหตุ",
+        "เรื่องเดียวกัน แค่สลับที่"
+      ],
+      "trap": "คิดว่าเฉพาะ because เท่านั้นที่บอกเหตุผล",
+      "why": [
+        "so กับ because บอกเหตุกับผล ไม่ได้เปลี่ยนว่าอะไรเกิดก่อน ร้านปิดก่อนทั้งคู่",
+        "(1) ก็บอก คำว่า so แปลว่าก็เลย เหตุผลคือร้านปิด อยู่ข้างหน้า",
+        "ร้านปิดเป็นเหตุ กินที่บ้านเป็นผล ทั้งสองประโยค ต่างกันแค่เอาอะไรขึ้นก่อน",
+        "(2) ก็บอกว่า the shop was closed แปลว่าร้านปิด"
+      ],
+      "unit": "conv-opinion",
+      "form": "compare"
+    },
+    {
+      "id": "conv-opinion-p37",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A says, \"I think our team will win.\" How are these two replies different?\n(1) There's no doubt about it.\n(2) I doubt it.",
+      "choices": [
+        "Both mean that the team will win.",
+        "(1) agrees with A, (2) does not.",
+        "(2) agrees with A, (1) does not.",
+        "Both mean that the team will lose."
+      ],
+      "answer": 1,
+      "steps": [
+        "doubt คือข้อสงสัย (1) ไม่มีข้อสงสัย จึงเห็นด้วยว่าทีมจะชนะ",
+        "(2) I doubt it. คือยังสงสัย ไม่คิดว่าจะเป็นแบบนั้น"
+      ],
+      "trap": "เห็น doubt ทั้งสองประโยคแล้วคิดว่าแปลเหมือนกัน",
+      "why": [
+        "(2) I doubt it. แปลว่าฉันว่าไม่น่าใช่ คือไม่คิดว่าจะชนะ",
+        "(1) แปลว่าแน่นอน ไม่มีข้อสงสัย คือเห็นด้วย (2) แปลว่าฉันว่าไม่น่าใช่ คือไม่เห็นด้วย",
+        "สลับกัน คำว่า no ใน (1) บอกว่าไม่มีข้อสงสัย จึงเป็นการเห็นด้วย",
+        "(1) There's no doubt about it. แปลว่าชนะแน่นอน ไม่ได้บอกว่าจะแพ้ (lose)"
+      ],
+      "unit": "conv-opinion",
+      "form": "compare"
+    },
+    {
+      "id": "conv-opinion-p38",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: The new bridge isn't open yet.\nB: ______ I drove over it this morning.",
+      "choices": [
+        "Yes, it isn't.",
+        "No, it isn't.",
+        "Neither is it.",
+        "Yes, it is."
+      ],
+      "answer": 3,
+      "steps": [
+        "A บอกว่าสะพานยังไม่เปิด ประโยคมี isn't",
+        "I drove over it แปลว่าฉันขับข้ามมาแล้ว เรื่องจริงคือเปิดแล้ว",
+        "เปิดแล้ว ตอบ Yes, it is. ไม่ต้องสนว่า A พูดว่า isn't"
+      ],
+      "trap": "แปลจากไทยว่า ไม่ใช่ แล้วขึ้นต้นด้วย No",
+      "why": [
+        "Yes ต้องคู่กับ it is ประโยคนี้ขึ้นต้นว่าเปิดแล้ว แต่ต่อด้วย isn't ที่แปลว่ายังไม่เปิด จึงขัดกันเอง",
+        "แปลว่าใช่ ยังไม่เปิด คือเห็นด้วยกับ A แต่ B ขับข้ามมาแล้ว",
+        "Neither ใช้บอกว่าอีกสิ่งหนึ่งก็ไม่เหมือนกัน แต่ที่นี่มีสะพานเดียว",
+        "B ขับข้ามสะพานมาเมื่อเช้า เรื่องจริงคือเปิดแล้ว จึงตอบ Yes, it is."
+      ],
+      "unit": "conv-opinion",
+      "form": "gap"
+    },
+    {
+      "id": "conv-opinion-p39",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.agreeing",
+      "stem": "Dao has never eaten snails. Her friend asks, \"You haven't eaten snails, have you?\" Dao answers, \"Yes, I haven't.\" What should she say?",
+      "choices": [
+        "Yes, I have.",
+        "No, I have.",
+        "No, I haven't.",
+        "Neither have I."
+      ],
+      "answer": 2,
+      "steps": [
+        "has never eaten แปลว่าไม่เคยกิน นี่คือเรื่องจริง",
+        "ไม่เคย ตอบ No และท่อนหลังต้องมี not คือ No, I haven't."
+      ],
+      "trap": "แปลคำว่า ใช่ ในภาษาไทยเป็น Yes",
+      "why": [
+        "แปลว่าเคยกินแล้ว แต่ดาวไม่เคยกินหอยทากเลย",
+        "No ต้องคู่กับ haven't ผสมกันแบบนี้ไม่ได้",
+        "เรื่องจริงคือไม่เคยกิน จึงขึ้นต้นด้วย No แล้วตามด้วย haven't ตรงกับไทยว่า ใช่ ไม่เคย",
+        "แปลว่าฉันก็ไม่เคยเหมือนกัน แต่เพื่อนถามถึงดาว ไม่ได้บอกว่าตัวเองไม่เคย"
+      ],
+      "unit": "conv-opinion",
+      "form": "error"
+    },
+    {
+      "id": "conv-opinion-p40",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.agreeing",
+      "stem": "A: ______\nB: I agree. My back hurts when I sit on them.",
+      "choices": [
+        "In my opinion, these chairs are too hard.",
+        "How do you feel about these chairs?",
+        "If you ask me, these chairs are great.",
+        "Where did you buy these chairs?"
+      ],
+      "answer": 0,
+      "steps": [
+        "I agree ต้องมาหลังความเห็น ตัดสองข้อที่เป็นคำถาม",
+        "นั่งแล้วปวดหลัง เข้ากับความเห็นว่าเก้าอี้แข็งเกินไป (too hard)"
+      ],
+      "trap": "เห็นว่าเป็นความเห็นเหมือนกันสองข้อ แล้วไม่ดูว่าเหตุผลไปทางไหน",
+      "why": [
+        "In my opinion แปลว่าในความเห็นของฉัน A ว่าเก้าอี้แข็งเกินไป B เห็นด้วย เพราะนั่งแล้วปวดหลัง",
+        "ถามว่ารู้สึกยังไงกับเก้าอี้พวกนี้ ยังไม่มีความเห็นให้เห็นด้วย",
+        "แปลว่าถ้าถามฉัน เก้าอี้พวกนี้ดีมาก B ปวดหลัง จึงไม่น่าเห็นด้วย",
+        "ถามว่าซื้อที่ไหน ต้องตอบเป็นร้านหรือสถานที่"
+      ],
+      "unit": "conv-opinion",
+      "form": "reverse"
+    }
+  ]
+}

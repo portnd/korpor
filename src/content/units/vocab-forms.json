@@ -1109,6 +1109,276 @@
           "understanding แปลว่าความเข้าใจ ใช้เป็นคำกริยาเดี่ยว ๆ หลัง He ไม่ได้",
           "misunderstanding ความหมายเข้ากับเรื่อง แต่เติม -ing แล้ว ใช้เดี่ยว ๆ หลัง He ไม่ได้"
         ]
+      },
+      {
+        "id": "vocab-forms-t01",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "The staff at this hotel are very ______. They carried all our bags for us.",
+        "choices": [
+          "helpless",
+          "helpfully",
+          "helpful",
+          "helps"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลัง are very ต้องเป็นคุณศัพท์ เหลือ helpful กับ helpless",
+          "คำใบ้คือ carried all our bags (ช่วยถือกระเป๋าทุกใบ)",
+          "ชอบช่วยเหลือ = helpful"
+        ],
+        "trap": "เลือกจากคำว่า help โดยไม่ดูส่วนท้าย",
+        "why": [
+          "helpless แปลว่าช่วยตัวเองไม่ได้ ชนิดถูก แต่พนักงานช่วยถือกระเป๋าให้เรา",
+          "helpfully แปลว่าอย่างช่วยเหลือ เป็นกริยาวิเศษณ์ บอกลักษณะของพนักงานไม่ได้",
+          "help (ช่วย) + -ful แปลว่าชอบช่วยเหลือ เป็นคุณศัพท์หลัง are very",
+          "helps แปลว่าช่วย เป็นคำกริยา วางหลัง are very ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-forms-t02",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "The tea is not nice without sugar. Please ______ it for me.",
+        "choices": [
+          "sweeten",
+          "sweet",
+          "sweetness",
+          "sweetly"
+        ],
+        "answer": 0,
+        "steps": [
+          "หลัง Please และหน้า it ต้องเป็นคำกริยา",
+          "ส่วนท้าย -en แปลว่าทำให้...",
+          "sweeten = ทำให้หวาน"
+        ],
+        "trap": "ภาษาไทยพูดว่าหวานคำเดียว จึงเลือก sweet",
+        "why": [
+          "sweet (หวาน) + -en แปลว่าทำให้หวาน เป็นคำกริยา วางหลัง Please ได้",
+          "sweet แปลว่าหวาน เป็นคุณศัพท์ หลัง Please ต้องเป็นสิ่งที่ขอให้ทำ",
+          "ลงท้ายด้วย -ness แปลว่าความหวาน เป็นคำนาม",
+          "ลงท้ายด้วย -ly แปลว่าอย่างอ่อนหวาน บอกว่าทำอย่างไร ไม่ใช่สิ่งที่ทำ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-forms-t03",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "Dara speaks English so ______ that people think she grew up in London.",
+        "choices": [
+          "natural",
+          "nature",
+          "unnaturally",
+          "naturally"
+        ],
+        "answer": 3,
+        "steps": [
+          "speaks English so ______ บอกว่าพูดอย่างไร ต้องเป็นกริยาวิเศษณ์",
+          "เหลือ naturally กับ unnaturally",
+          "คนคิดว่าโตที่ลอนดอน แปลว่าพูดเป็นธรรมชาติ = naturally"
+        ],
+        "trap": "เห็น so ... that แล้วนึกถึงคุณศัพท์ ทั้งที่ตรงนี้ขยาย speaks",
+        "why": [
+          "natural แปลว่าเป็นธรรมชาติ ลงท้ายด้วย -al เป็นคุณศัพท์ บอกว่าพูดอย่างไรไม่ได้",
+          "nature แปลว่าธรรมชาติ เป็นคำนาม",
+          "unnaturally แปลว่าอย่างไม่เป็นธรรมชาติ ชนิดถูก แต่คนจะไม่คิดว่าโตที่ลอนดอน",
+          "ลงท้ายด้วย -ly แปลว่าอย่างเป็นธรรมชาติ บอกว่าพูดอย่างไร"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-forms-t04",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "Which sentence has a mistake?",
+        "choices": [
+          "The road is a danger at night.",
+          "The road became danger at night.",
+          "The road is dangerous at night.",
+          "It is a dangerous road at night."
+        ],
+        "answer": 1,
+        "steps": [
+          "danger = คำนาม, dangerous = คุณศัพท์",
+          "บอกว่าถนนเป็นอย่างไร ต้องใช้คุณศัพท์",
+          "ต้องแก้เป็น The road became dangerous at night."
+        ],
+        "trap": "คิดว่า a danger ผิด เพราะไม่เคยเห็น ทั้งที่ danger เป็นคำนามและใช้หลัง a ได้",
+        "why": [
+          "a danger แปลว่าสิ่งที่เป็นอันตราย เป็นคำนามหลัง a ถูกแล้ว",
+          "became แปลว่ากลายเป็น ต้องบอกว่าถนนเป็นอย่างไร ใช้ dangerous (เป็นอันตราย) ไม่ใช่ danger ที่เป็นคำนาม",
+          "dangerous (เป็นอันตราย) เป็นคุณศัพท์หลัง is ถูกแล้ว",
+          "dangerous อยู่หน้าคำนาม road ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "vocab-forms-t05",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "\"My father ______ repaired the old clock. It took him three days.\"\n\nWhat kind of word does the blank need?",
+        "choices": [
+          "a verb",
+          "an adverb",
+          "an adjective",
+          "a noun"
+        ],
+        "answer": 1,
+        "steps": [
+          "ใครทำอะไรครบแล้ว คือพ่อซ่อมนาฬิกา",
+          "ช่องว่างอยู่หน้า repaired บอกเพิ่มว่าซ่อมอย่างไร",
+          "ต้องใช้กริยาวิเศษณ์ = an adverb"
+        ],
+        "trap": "จำว่ากริยาวิเศษณ์อยู่ท้ายประโยคเท่านั้น",
+        "why": [
+          "verb คือคำกริยา แต่มี repaired (ซ่อมแล้ว) อยู่แล้ว",
+          "adverb คือกริยาวิเศษณ์ ประโยคมีคนทำและสิ่งที่ทำแล้ว จึงบอกเพิ่มว่าทำอย่างไร เช่น slowly (อย่างช้า ๆ)",
+          "adjective คือคุณศัพท์ ใช้หน้าคำนามหรือหลัง is, was แต่หลังช่องว่างคือ repaired",
+          "noun คือคำนาม มี My father (พ่อของฉัน) เป็นคนทำอยู่แล้ว"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "vocab-forms-t06",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "\"We must ______.\"\n\nWhich of these words can finish the sentence? How many are there?\n\nimprove, improvement, succeed, success, agree",
+        "choices": [
+          "One",
+          "Two",
+          "Four",
+          "Three"
+        ],
+        "answer": 3,
+        "steps": [
+          "หลัง must ต้องเป็นคำกริยารูปเดิม",
+          "improve, succeed, agree เป็นคำกริยา",
+          "improvement ลงท้ายด้วย -ment และ success เป็นคำนาม จึงได้ 3 คำ"
+        ],
+        "trap": "จำ succeed กับ success สลับกัน",
+        "why": [
+          "ขาดไปสองคำ ลองวางทีละคำ must improve, must succeed, must agree ใช้ได้ทั้งหมด",
+          "ขาดไปหนึ่งคำ คำที่มักลืมคือ succeed เพราะหน้าตาคล้าย success แต่เป็นคำกริยา",
+          "นับคำนามเข้ามาด้วยหนึ่งคำ improvement (การปรับปรุง) กับ success (ความสำเร็จ) วางหลัง must ไม่ได้",
+          "improve (ทำให้ดีขึ้น), succeed (ทำสำเร็จ), agree (ตกลง) เป็นคำกริยารูปเดิม รวม 3 คำ"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "vocab-forms-t07",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "The right word for a blank is \"visitor.\"\n\nWhich sentence has that blank?",
+        "choices": [
+          "The ______ wrote her name in the book.",
+          "The ______ ended at four o'clock.",
+          "We will ______ the temple tomorrow.",
+          "Her ______ to Japan took two weeks."
+        ],
+        "answer": 0,
+        "steps": [
+          "visitor = visit + or คือคน",
+          "หาประโยคที่คนเป็นผู้ทำ",
+          "wrote her name (เขียนชื่อของเธอ) คนเท่านั้นที่ทำได้"
+        ],
+        "trap": "เห็น The หน้าช่องว่างแล้วเลือกประโยคแรกที่เจอ โดยไม่ถามว่าเป็นคนหรือเรื่อง",
+        "why": [
+          "คนที่เขียนชื่อของเธอได้คือ visitor (ผู้มาเยือน)",
+          "สิ่งที่จบตอนสี่โมงคือ visit (การมาเยือน) ไม่ใช่คน",
+          "หลัง will ต้องเป็นคำกริยา visit (ไปเยือน)",
+          "สิ่งที่ใช้เวลาสองสัปดาห์คือ visit (การไปเยือน)"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "vocab-forms-t08",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "A: \"Som answered correctly.\"\nB: \"Som corrected the answer.\"\n\nIn which sentence was there a wrong answer at first?",
+        "choices": [
+          "Only in A, because \"correctly\" means \"wrongly\"",
+          "In both, because both words come from \"correct\"",
+          "Only in B, because Som had to change it",
+          "In neither, because \"correct\" means \"right\""
+        ],
+        "answer": 2,
+        "steps": [
+          "correctly = อย่างถูกต้อง บอกว่าตอบอย่างไร",
+          "corrected = แก้ให้ถูกแล้ว เป็นสิ่งที่ทำ ครอบครัวเดียวกับ correction (การแก้ให้ถูก)",
+          "จะแก้ได้ต้องมีที่ผิดก่อน จึงเป็น B"
+        ],
+        "trap": "เห็น correct ในทั้งสองประโยคแล้วคิดว่าถูกมาตั้งแต่แรก",
+        "why": [
+          "correctly แปลว่าอย่างถูกต้อง คำที่แปลว่าผิดต้องมี in- เช่น incorrectly",
+          "มาจากคำเดียวกันจริง แต่ A บอกว่าตอบถูก ส่วน B บอกว่าแก้คำตอบ",
+          "corrected แปลว่าแก้ให้ถูกแล้ว มีอะไรให้แก้ก็แปลว่าตอนแรกผิด",
+          "correct แปลว่าถูกก็จริง แต่ใน B เป็นสิ่งที่ทำ คือแก้ให้ถูก แปลว่าเคยผิดมาก่อน"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "vocab-forms-t09",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "A learner writes, \"The children ran quick to the gate.\"\n\nHer teacher changes \"quick\" to \"quickly.\" Why?",
+        "choices": [
+          "The word tells us who the children were.",
+          "The word is the name of something they did.",
+          "The word tells us what the gate was like.",
+          "The word tells us how the children ran."
+        ],
+        "answer": 3,
+        "steps": [
+          "ใครทำอะไรครบแล้ว คือเด็ก ๆ วิ่ง",
+          "คำนี้บอกเพิ่มว่าวิ่งอย่างไร",
+          "ต้องใช้กริยาวิเศษณ์ quick + ly = quickly"
+        ],
+        "trap": "ภาษาไทยพูดว่าวิ่งเร็ว ใช้คำเดียวกับรถเร็ว จึงไม่เห็นว่าต้องเปลี่ยนรูป",
+        "why": [
+          "คนที่ทำคือ The children ส่วนคำนี้ไม่ได้บอกว่าเป็นใคร",
+          "ชื่อเรียกเป็นคำนาม คำนี้คือ quickness (ความเร็ว) ไม่ใช่ quickly",
+          "gate คือประตู ประโยคไม่ได้บอกว่าประตูเร็ว คำนี้ขยาย ran (วิ่ง)",
+          "quickly แปลว่าอย่างเร็ว บอกว่าวิ่งอย่างไร จึงเป็นกริยาวิเศษณ์ ลงท้ายด้วย -ly"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "vocab-forms-t10",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.word-family",
+        "stem": "\"My neighbour is a very ______ man.\"\n\nWhich words fit the blank?\n\n(1) kindness\n(2) friendly\n(3) active\n(4) carefully",
+        "choices": [
+          "(3) only",
+          "(2) and (3)",
+          "(2) and (4)",
+          "(1) and (3)"
+        ],
+        "answer": 1,
+        "steps": [
+          "a very ______ man ต้องเติมคุณศัพท์ บอกว่าผู้ชายเป็นอย่างไร",
+          "active ลงท้ายด้วย -ive เป็นคุณศัพท์",
+          "friendly ลงท้ายด้วย -ly แต่บอกลักษณะคน จึงเป็นคุณศัพท์"
+        ],
+        "trap": "ตัด friendly ทิ้งเพราะเห็น -ly",
+        "why": [
+          "active ถูกแล้ว แต่ friendly ก็เป็นคุณศัพท์ แม้จะลงท้ายด้วย -ly",
+          "friendly (เป็นมิตร) กับ active (กระฉับกระเฉง) เป็นคุณศัพท์ วางหน้า man ได้",
+          "friendly ถูกแล้ว แต่ carefully (อย่างระวัง) เป็นกริยาวิเศษณ์ บอกลักษณะของคนไม่ได้",
+          "active ถูกแล้ว แต่ kindness (ความใจดี) ลงท้ายด้วย -ness เป็นคำนาม"
+        ],
+        "form": "statements"
       }
     ]
   }

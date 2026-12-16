@@ -633,6 +633,31 @@
         "id": "eco-text-25",
         "title": "Article: The Saturday night market",
         "text": "The Saturday night market draws many visitors to our small town. People drive for two hours to eat there, and every hotel is full. Local farmers sell all their fruit in one evening. On other days, the same streets are almost empty."
+      },
+      {
+        "id": "ecm-y1",
+        "title": "E-mail: Chairs for Friday",
+        "text": "Hi everyone,\n\nWe are short of chairs for the talk on Friday. There are 40 in the hall, but 55 people have signed up. Tall or low, old or new, any chair will do. If you have a spare one in your room, please carry it down before noon. I will write your name on the back, so that it goes back to the right room.\n\nNing"
+      },
+      {
+        "id": "ecm-y2",
+        "title": "Letter: The post of office clerk",
+        "text": "Dear Ms Orathai,\n\nI would like to apply for the post of office clerk. I have worked at a small travel company since 2022. My duties there include answering the phone, opening the letters and keeping the manager's calendar.\n\nThe company will close in June, so I am looking for a new job. I enclose my CV, and I would be happy to come for an interview.\n\nYours sincerely,\nPatcharin W."
+      },
+      {
+        "id": "ecm-y3",
+        "title": "Letter: Our hotel booking",
+        "text": "Dear Mr Anucha,\n\nWe booked twelve rooms at your hotel for 8 and 9 May. Unfortunately, the trainer is ill, and the course has been called off. We therefore no longer need the rooms. Your website says that a guest who cancels at least 14 days before the visit will not be charged. Today is 20 April. Could you please confirm that we have nothing to pay?\n\nYours sincerely,\nSunee K.\nTraining Section"
+      },
+      {
+        "id": "ecm-y4",
+        "title": "Article: Two sisters and one desk",
+        "text": "My sisters share a desk, but they could not be more different. Fon's side is always tidy. Her pens stand in a cup, and her books are in order of size. Kaew's side is a mess. Last week she spent twenty minutes looking for her phone, and it was under a plate. Fon only laughed and gave her a box."
+      },
+      {
+        "id": "ecm-y5",
+        "title": "Notice: The lost property box",
+        "text": "The lost property box is at the front desk. Anyone who claims an item must describe it first. Last week two people came for the same black bag, but only one could say what was inside. If nobody asks for an item within 60 days, we will give it to the temple shop."
       }
     ],
     "items": [
@@ -1175,6 +1200,283 @@
           "ตรงกันข้าม ถ้าไล่คนออกไป โรงแรมคงไม่เต็ม",
           "เรื่องบอกว่าคนมากิน แต่ไม่ได้บอกว่าตลาดเก็บเงินใคร"
         ]
+      },
+      {
+        "id": "en-context-t01",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "ecm-y1",
+        "stem": "\"We are short of chairs\" means that the writer ______.",
+        "choices": [
+          "has only low ones in the hall",
+          "does not have enough of them",
+          "wants to throw some of them away",
+          "has chairs that are too old"
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูตัวเลขในประโยคถัดไป เก้าอี้ 40 ตัว คนลงชื่อ 55 คน",
+          "เก้าอี้น้อยกว่าคน 15 ตัว เธอจึงขอให้ทุกคนช่วยเอาลงมา",
+          "short of จึงแปลว่ามีไม่พอ"
+        ],
+        "trap": "จำได้แค่ว่า short แปลว่าสั้นหรือเตี้ย",
+        "why": [
+          "short ที่แปลว่าเตี้ยทำให้นึกถึงความสูง แต่ปัญหาคือจำนวน 40 กับ 55",
+          "มี 40 ตัว แต่คนมา 55 คน เก้าอี้จึงไม่พอ short of แปลว่าขาด",
+          "กำลังขอเพิ่ม ไม่ได้อยากทิ้ง",
+          "ประโยคที่สามบอกว่าเก่าหรือใหม่ก็ใช้ได้ ความเก่าจึงไม่ใช่ปัญหา"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-context-t02",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "ecm-y1",
+        "stem": "\"Any chair will do.\" Who has understood this sentence correctly?",
+        "choices": [
+          "Bee, who keeps her chair because it is too low",
+          "Aim, who waits until a new chair arrives",
+          "Pat, who buys a new chair to match the others",
+          "Tum, who brings an old wooden chair"
+        ],
+        "answer": 3,
+        "steps": [
+          "อ่านคำข้างหน้า \"Tall or low, old or new\" สูงหรือเตี้ย เก่าหรือใหม่",
+          "any แปลว่าอันไหนก็ได้ will do จึงแปลว่าใช้ได้ทั้งนั้น",
+          "คนที่เข้าใจถูกคือคนที่เอาเก้าอี้เก่ามาโดยไม่กังวลเรื่องแบบ"
+        ],
+        "trap": "คิดว่าเก้าอี้ต้องใหม่ ต้องสูงพอดี หรือต้องเข้าชุด ทั้งที่ any บอกว่าแบบไหนก็ได้",
+        "why": [
+          "เตี้ยก็ใช้ได้ \"Tall or low\" เธอจึงเอามาได้",
+          "\"old or new\" แปลว่าเก่าหรือใหม่ก็ได้ เธอจึงไม่ต้องรอเก้าอี้ใหม่ เอาตัวที่มีอยู่มาได้เลย",
+          "ไม่ต้องซื้อใหม่หรือให้เข้าชุด เพราะ \"old or new\" ก็ได้",
+          "เก้าอี้ไม้เก่าก็ใช้ได้ will do แปลว่าใช้ได้ พอใช้ ไม่ต้องเลือกแบบ"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "en-context-t03",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "ecm-y2",
+        "stem": "The word \"duties\" in the letter is closest in meaning to ______.",
+        "choices": [
+          "the work that she has to do",
+          "the people that she works with",
+          "the skills that she wants to learn",
+          "the money that she earns there"
+        ],
+        "answer": 0,
+        "steps": [
+          "include แปลว่ามี...รวมอยู่ด้วย ข้างหลังจึงเป็นตัวอย่างของ duties",
+          "ตัวอย่างคือ \"answering the phone, opening the letters and keeping the manager's calendar\"",
+          "สามอย่างนี้คืองานประจำของเธอ duties จึงแปลว่าหน้าที่"
+        ],
+        "trap": "เห็นคำว่า manager แล้วคิดว่าพูดถึงคน",
+        "why": [
+          "หลังคำว่า include คือรับโทรศัพท์ เปิดจดหมาย ดูแลตารางนัด ทั้งหมดเป็นงานที่เธอต้องทำ",
+          "ผู้จัดการมีในประโยคนี้ แต่สิ่งที่ยกมาเป็นงาน ไม่ใช่คน",
+          "เธอทำงานพวกนี้อยู่แล้วที่บริษัทเดิม ไม่ใช่เรื่องที่อยากเรียน",
+          "จดหมายไม่ได้บอกเงินเดือน"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-context-t04",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "ecm-y3",
+        "stem": "Which words in the letter mean \"cancelled\"?",
+        "choices": [
+          "confirm",
+          "booked",
+          "charged",
+          "called off"
+        ],
+        "answer": 3,
+        "steps": [
+          "หาประโยคที่บอกว่าเกิดอะไรกับคอร์สเมื่อผู้สอนป่วย",
+          "ประโยคถัดไปมี therefore (ดังนั้น) ไม่ต้องใช้ห้องแล้ว แปลว่าคอร์สไม่มีแล้ว",
+          "has been called off จึงแปลว่าถูกยกเลิก"
+        ],
+        "trap": "เลือกคำที่อยู่ใกล้คำว่า cancels แทนที่จะดูความหมาย",
+        "why": [
+          "แปลว่ายืนยัน เป็นสิ่งที่ขอให้โรงแรมทำ",
+          "แปลว่าจอง เป็นสิ่งที่ทำไว้ก่อนหน้า ตรงข้ามกับยกเลิก",
+          "แปลว่าถูกเรียกเก็บเงิน ใช้กับแขกที่ยกเลิก ไม่ได้แปลว่ายกเลิก",
+          "\"the trainer is ill, and the course has been called off\" ผู้สอนป่วย คอร์สจึงยกเลิก และไม่ต้องใช้ห้องแล้ว"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "en-context-t05",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "ecm-y3",
+        "stem": "In \"will not be charged\", the word \"charged\" means ______.",
+        "choices": [
+          "given a room",
+          "asked for money",
+          "sent a letter",
+          "filled with power"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคนี้พูดถึงแขกที่ยกเลิกก่อนอย่างน้อย 14 วัน",
+          "ประโยคสุดท้ายขอให้ยืนยันว่าไม่มีอะไรต้องจ่าย \"nothing to pay\"",
+          "สองประโยคพูดเรื่องเดียวกัน will not be charged จึงแปลว่าไม่ถูกเก็บเงิน"
+        ],
+        "trap": "คิดถึงการชาร์จโทรศัพท์ เพราะเป็นความหมายที่ใช้ทุกวัน",
+        "why": [
+          "แขกคนนี้ยกเลิกแล้ว จึงไม่ได้พูดถึงการได้ห้อง",
+          "ประโยคท้ายถามว่า \"we have nothing to pay\" ไม่ต้องจ่ายอะไรใช่ไหม charged จึงเป็นเรื่องเรียกเก็บเงิน",
+          "ในเรื่องไม่มีการส่งจดหมายให้แขกที่ยกเลิก",
+          "charge ที่แปลว่าชาร์จแบตเตอรี่เป็นความหมายที่คุ้น แต่ตรงนี้ใช้กับแขกของโรงแรม"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-context-t06",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "ecm-y4",
+        "stem": "Which words show what a \"tidy\" desk looks like?",
+        "choices": [
+          "Her pens stand in a cup.",
+          "My sisters share a desk.",
+          "Fon only laughed.",
+          "It was under a plate."
+        ],
+        "answer": 0,
+        "steps": [
+          "หาว่า tidy ใช้กับโต๊ะฝั่งของใคร คือ Fon",
+          "ประโยคถัดไปบอกของบนฝั่งนั้น \"Her pens stand in a cup, and her books are in order of size\"",
+          "ปากกาอยู่ในถ้วย หนังสือเรียงตามขนาด tidy จึงแปลว่าเรียบร้อย"
+        ],
+        "trap": "หยิบเรื่องบนโต๊ะฝั่งของ Kaew มา ทั้งที่คำว่า tidy ใช้กับฝั่งของ Fon",
+        "why": [
+          "ปากกาตั้งอยู่ในถ้วยเป็นที่ คือภาพของโต๊ะที่เรียบร้อย",
+          "บอกแค่ว่าใช้โต๊ะเดียวกัน ยังไม่รู้ว่าใครเรียบร้อย",
+          "หัวเราะไม่ได้บอกว่าโต๊ะเป็นอย่างไร",
+          "โทรศัพท์อยู่ใต้จาน เป็นโต๊ะฝั่งของ Kaew ที่ \"a mess\" รก ส่วน tidy ใช้กับฝั่งของ Fon"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "en-context-t07",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stimulusId": "ecm-y5",
+        "stem": "In this notice, a person who \"claims\" an item ______.",
+        "choices": [
+          "complains about the front desk",
+          "buys it at the temple shop",
+          "says that it belongs to him or her",
+          "finds it and brings it to the desk"
+        ],
+        "answer": 2,
+        "steps": [
+          "คนที่ claims ต้องบอกลักษณะของก่อน \"must describe it first\"",
+          "ประโยคถัดไปมีสองคนมาเอากระเป๋าใบเดียวกัน มีคนเดียวที่บอกได้ว่าข้างในมีอะไร",
+          "ต้องพิสูจน์ว่าเป็นเจ้าของ claims จึงแปลว่าบอกว่าเป็นของตน"
+        ],
+        "trap": "แปลตามคำว่าเคลมในภาษาไทย",
+        "why": [
+          "claim ที่คนไทยใช้ว่าเคลมทำให้นึกถึงการร้องเรียน แต่ประกาศไม่ได้พูดถึงความไม่พอใจ",
+          "ร้านของวัดมาตอนท้าย หลังครบ 60 วันแล้วไม่มีใครมาขอ",
+          "สองคนมาขอกระเป๋าใบเดียวกัน ต่างคนต่างบอกว่าเป็นของตัวเอง claims จึงแปลว่ามาอ้างว่าเป็นเจ้าของ",
+          "คนที่เก็บได้เป็นอีกคน ส่วนคนที่ต้อง describe คือคนที่มาขอของคืน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "en-context-t08",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stem": "(1) The soup is mild. Even my baby sister can eat it.\n(2) The winter was mild this year. We never needed a coat.\nIn both texts, \"mild\" means ______.",
+        "choices": [
+          "not very long",
+          "not strong",
+          "very hot",
+          "not healthy"
+        ],
+        "answer": 1,
+        "steps": [
+          "ซุปแบบที่เด็กเล็กกินได้ คือรสไม่จัด",
+          "หน้าหนาวที่ไม่ต้องใส่โค้ตเลย คือหนาวไม่จัด",
+          "หาคำที่ใช้ได้ทั้งสองที่ ไม่จัด ไม่แรง คือ not strong"
+        ],
+        "trap": "หาความหมายที่เข้ากับข้อความเดียว แล้วไม่ได้ลองกับอีกข้อความ",
+        "why": [
+          "หน้าหนาวที่สั้นก็ฟังได้ แต่ซุปไม่มีความยาว",
+          "ซุปรสไม่จัด เด็กเล็กกินได้ และหนาวไม่จัด ไม่ต้องใส่เสื้อโค้ต ความหมายร่วมคือไม่แรง",
+          "ซุปเผ็ดร้อนมาก เด็กเล็กคงกินไม่ได้ ส่วนหน้าหนาวที่ไม่ต้องใส่โค้ต ก็แค่ไม่หนาวจัด ไม่ได้แปลว่าร้อนมาก",
+          "ซุปที่ให้เด็กเล็กกินได้ไม่น่าจะไม่ดีต่อสุขภาพ"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "en-context-t09",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stem": "A shop sends this message: \"Our special price expires on Friday at noon. After that, you will have to pay the full price.\" Who comes too late?",
+        "choices": [
+          "Chat, who comes on Thursday evening",
+          "Dew, who comes on Wednesday at noon",
+          "Ann, who comes on Friday evening",
+          "Boy, who comes on Friday at 10 a.m."
+        ],
+        "answer": 2,
+        "steps": [
+          "ปิดคำว่า expires จะได้ ราคาพิเศษ... วันศุกร์ตอนเที่ยง",
+          "\"After that, you will have to pay the full price\" หลังจากนั้นจ่ายเต็ม expires จึงแปลว่าหมดเวลา",
+          "หาคนที่มาหลังเที่ยงวันศุกร์ มีแค่คนที่มาเย็นวันศุกร์"
+        ],
+        "trap": "จำแค่คำว่า Friday แล้วไม่ได้ดูว่าก่อนหรือหลังเที่ยง",
+        "why": [
+          "วันพฤหัสมาก่อนวันศุกร์ ยังทัน",
+          "เที่ยงเหมือนกันแต่เป็นวันพุธ ยังเหลืออีกสองวัน",
+          "เที่ยงวันศุกร์ราคาพิเศษหมดแล้ว ตอนเย็นจึงต้องจ่ายราคาเต็ม",
+          "สิบโมงยังไม่ถึงเที่ยง ราคาพิเศษยังอยู่"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "en-context-t10",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.vocabulary-in-context",
+        "stem": "This lamp is portable. It runs on a battery and weighs less than a phone, so you can ______.",
+        "choices": [
+          "carry it from room to room",
+          "use it only beside a wall",
+          "keep it fixed to the ceiling",
+          "leave it on all year"
+        ],
+        "answer": 0,
+        "steps": [
+          "เบาะแสมีสองอย่าง ใช้แบตเตอรี่ และเบากว่าโทรศัพท์",
+          "so แปลว่าดังนั้น ข้างหลังต้องเป็นผลของสองอย่างนี้",
+          "ของเบาที่ไม่มีสาย พกย้ายไปมาได้ portable จึงแปลว่าพกพาได้"
+        ],
+        "trap": "สนใจแค่คำว่า battery แล้วลืมเรื่องน้ำหนัก",
+        "why": [
+          "ใช้แบตเตอรี่และเบากว่าโทรศัพท์ จึงถือไปไหนก็ได้ ตรงกับ portable",
+          "ใช้แบตเตอรี่ไม่ต้องเสียบปลั๊ก จึงไม่ต้องอยู่ข้างผนัง",
+          "ติดตายบนเพดานตรงข้ามกับของที่เบาและย้ายง่าย",
+          "แบตเตอรี่มีวันหมด และสองเบาะแสนี้ไม่ได้บอกว่าเปิดได้นานแค่ไหน"
+        ],
+        "form": "gap"
       }
     ]
   }

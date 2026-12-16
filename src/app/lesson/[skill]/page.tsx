@@ -1,12 +1,14 @@
 import type { Metadata } from 'next';
 import { notFound, redirect } from 'next/navigation';
 import type { ReactNode } from 'react';
+import { COMPLETE_TOPICS } from '@/content/complete';
+import { isTaught } from '@/content/taught';
 import { library, unitsOf } from '@/content/library';
 import { methodsOf } from '@/content/methods';
 import { isSkillId, SKILLS, SUBJECTS } from '@/engine/taxonomy';
 import { requireUser } from '@/server/current-user';
 import { db } from '@/server/db';
-import { getProfile, lessonsRead, unitProgress } from '@/server/study';
+import { getProfile, lessonsRead, loadTaught, unitProgress } from '@/server/study';
 import { readLessonAction } from '../../actions';
 import { Examples } from '@/ui/Examples';
 import { LessonTable } from '@/ui/LessonTable';
@@ -28,7 +30,9 @@ export default async function Page({ params }: Props): Promise<ReactNode> {
   const lesson = library().lessons.get(skill), read = (await lessonsRead(db(), user.id)).has(skill);
   const units = unitsOf(skill), methods = methodsOf(skill);
   const progress = await unitProgress(db(), user.id), done = topicProgress(skill, progress);
-  const practise = <form action={readLessonAction}><input type="hidden" name="skill" value={skill} /><input type="hidden" name="kind" value="practice" /><input type="hidden" name="count" value="10" /><button className="btn btn-main w-full sm:w-auto">ฝึก 10 ข้อ</button></form>;
+  // Where units teach the topic, practice opens with the first unit taken and asks only what those units taught.
+  const byUnits = COMPLETE_TOPICS.includes(skill), ready = !byUnits || isTaught(skill, await loadTaught(db(), user.id));
+  const practise = <form action={readLessonAction}><input type="hidden" name="skill" value={skill} /><input type="hidden" name="kind" value="practice" /><input type="hidden" name="count" value="10" /><button className="btn btn-main w-full sm:w-auto">{byUnits ? 'ฝึก 10 ข้อจากบทที่เรียนแล้ว' : 'ฝึก 10 ข้อ'}</button></form>;
   return (
     <Shell active="/learn">
       <article className="mx-auto max-w-3xl">
@@ -37,7 +41,7 @@ export default async function Page({ params }: Props): Promise<ReactNode> {
         {lesson === undefined ? <p className="my-5">บทเรียนเรื่องนี้ยังไม่พร้อม ฝึกทำข้อสอบได้ก่อน</p> : (
           <>
             <p className="mt-2 text-lg">{lesson.goal}</p>
-            <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">{read && practise}<span className="text-sm text-soft">อ่านราว {lesson.minutes} นาที ในห้องสอบควรใช้ไม่เกิน {SKILLS[skill].paceSeconds} วินาทีต่อข้อ</span></div>
+            <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">{read && ready && practise}<span className="text-sm text-soft">อ่านราว {lesson.minutes} นาที ในห้องสอบควรใช้ไม่เกิน {SKILLS[skill].paceSeconds} วินาทีต่อข้อ</span></div>
             {units.length > 0 && <section className="mt-8"><h2>เรียนทีละวิธี</h2><p className="mb-3 mt-1 text-soft">ลองทำ ดูวิธี แล้วทำเองจนผ่าน เหมาะกับคนที่เพิ่งเริ่ม{done.passed > 0 && <> ตอนนี้คุณ{done.text}</>}{!done.complete && <> เรื่องนี้ยังเขียนไม่ครบ จะมีบทเพิ่ม</>}</p><UnitList units={units} progress={progress} /><p className="mt-8 text-soft">ด้านล่างคือสรุปทั้งหัวข้อ ไว้อ่านทบทวน</p></section>}
             <nav aria-label="ในหัวข้อนี้" className="mt-8"><h2 className="mb-1 !text-lg">ในหัวข้อนี้</h2><ol className="sm:columns-2 sm:gap-x-8">{lesson.sections.map((x, i) => <li key={x.heading} className="break-inside-avoid"><a href={`#s${String(i + 1)}`} className="link flex min-h-11 items-center py-1.5">{x.heading}</a></li>)}</ol></nav>
             {lesson.sections.map((x, i) => (
@@ -60,12 +64,12 @@ export default async function Page({ params }: Props): Promise<ReactNode> {
             <section className="mt-8"><h2 className="mb-2">ตอนอยู่ในห้องสอบ</h2><ul className="list-disc space-y-1.5 pl-5 marker:text-print">{lesson.examTips.map((t, i) => <li key={i}>{t}</li>)}</ul></section>
           </>
         )}
-        {methods.length > 0 && (
+        {methods.length > 0 && !byUnits && (
           <section className="mt-8"><h2>ฝึกทีละแบบ</h2><p className="mb-3 mt-1 text-soft">ติดแบบไหน เลือกฝึกแบบนั้นอย่างเดียว ครั้งละไม่เกิน 10 ข้อ</p>
             <ul className="sheet divide-y divide-rule">{methods.map((m) => <li key={m.id} className="flex items-center justify-between gap-4 px-4 py-2.5 sm:px-6"><span>{m.nameTh}</span><StartButton kind="practice" skills={[skill]} pattern={m.id} plain label={`ฝึกแบบ ${m.nameTh}`}>ฝึก</StartButton></li>)}</ul>
           </section>
         )}
-        <div className="mt-9 border-t border-rule pt-6">{practise}</div>
+        {ready && <div className="mt-9 border-t border-rule pt-6">{practise}</div>}
       </article>
     </Shell>
   );

@@ -1,0 +1,1524 @@
+{
+  "id": "grammar-quantity",
+  "skill": "en-grammar",
+  "order": 1112,
+  "title": "much หรือ many, few หรือ little, a หรือ the: ดูว่านับได้ไหม",
+  "minutes": 15,
+  "goal": "แยกของที่นับได้กับนับไม่ได้ แล้วเลือกคำบอกจำนวน คำว่า a, an, the และกริยาที่ตามมาได้ถูก",
+  "patterns": [
+    "en-grammar.quantifier",
+    "en-grammar.article"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "How _____ chairs do we need for the meeting?",
+        "options": [
+          {
+            "text": "much",
+            "why": "much ใช้กับของที่นับเป็นชิ้นไม่ได้ เช่น water แต่เก้าอี้นับได้ว่าหนึ่งตัว สองตัว"
+          },
+          {
+            "text": "many",
+            "why": "chairs มี s นับเป็นตัวได้ ใช้ many แปลว่า เราต้องใช้เก้าอี้กี่ตัวในการประชุม"
+          },
+          {
+            "text": "little",
+            "why": "little แปลว่า น้อย ใช้กับของที่นับไม่ได้ และไม่ใช้ถามจำนวนแบบนี้"
+          },
+          {
+            "text": "any",
+            "why": "any ไม่ใช้ต่อจาก How แบบนี้"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ถามก่อนว่านับเป็นชิ้นได้ไหม: How many days แต่ How much time",
+      "paragraphs": [
+        "คำนามบางคำนับได้ เช่น one day, two days (หนึ่งวัน สองวัน) เรียกว่านามนับได้ ถ้ามีหลายสิ่งเติม s",
+        "บางคำนับเป็นชิ้นไม่ได้ เช่น water (น้ำ) rice (ข้าว) time (เวลา) money (เงิน) เรียกว่านามนับไม่ได้ ไม่เติม s และไม่มี a ข้างหน้า",
+        "ทั้งสองแบบไทยแปลว่า มาก หรือ เท่าไร เหมือนกัน แต่อังกฤษใช้ many กับของที่นับได้ และ much กับของที่นับไม่ได้"
+      ],
+      "table": {
+        "head": [
+          "ถามว่า",
+          "ใช้กับ",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "How many",
+            "นับได้ เติม s",
+            "How many bottles? กี่ขวด"
+          ],
+          [
+            "How much",
+            "นับไม่ได้",
+            "How much water? น้ำเท่าไร"
+          ],
+          [
+            "How much is, How much are",
+            "ถามราคา",
+            "How much is this bag? กระเป๋าใบนี้ราคาเท่าไร"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "How _____ days did you stay? (much / many)\nคุณพักอยู่กี่วัน",
+          "notes": [
+            "days มี s พูดว่า one day, two days ได้",
+            "นับได้ ใช้ many"
+          ],
+          "answer": "How many days did you stay?"
+        },
+        {
+          "show": "How _____ time did you spend there? (much / many)\nคุณใช้เวลาที่นั่นเท่าไร",
+          "notes": [
+            "time (เวลา) พูดว่า one time, two times ในความหมายนี้ไม่ได้",
+            "นับไม่ได้ ใช้ much"
+          ],
+          "answer": "How much time did you spend there? เรื่องเดียวกัน แต่ days นับได้ ส่วน time นับไม่ได้"
+        },
+        {
+          "show": "How _____ money do you have? (much / many)\nคุณมีเงินเท่าไร",
+          "notes": [
+            "ไทยนับเงินเป็นบาทได้ แต่คำที่นับได้คือ baht ไม่ใช่ money",
+            "ไม่มีใครพูดว่า one money, two moneys"
+          ],
+          "answer": "How much money do you have?"
+        }
+      ],
+      "list": [
+        "people (คน) children (เด็ก ๆ) men (ผู้ชาย) ไม่มี s แต่แปลว่าหลายคน นับได้ ใช้ many",
+        "บางคำใช้ได้สองแบบ two chickens แปลว่า ไก่สองตัว แต่ some chicken แปลว่า เนื้อไก่"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำที่ไทยนับได้ แต่อังกฤษไม่นับ: advice, information, furniture",
+      "paragraphs": [
+        "ไทยพูดว่า คำแนะนำสองข้อ ข้อมูลหลายอย่าง แต่คำพวกนี้ในภาษาอังกฤษไม่เติม s และไม่มี a ข้างหน้า กลุ่มนี้ต้องจำ",
+        "ถ้าอยากนับจริง ๆ ใช้ a piece of, two pieces of เช่น two pieces of advice (คำแนะนำสองข้อ)"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "คำที่นับได้แทน"
+        ],
+        "rows": [
+          [
+            "advice, information, news",
+            "คำแนะนำ ข้อมูล ข่าว",
+            "a piece of advice"
+          ],
+          [
+            "furniture",
+            "เฟอร์นิเจอร์",
+            "a chair, two tables"
+          ],
+          [
+            "equipment",
+            "อุปกรณ์",
+            "a machine, two tools"
+          ],
+          [
+            "luggage",
+            "กระเป๋าเดินทาง",
+            "a suitcase, two bags"
+          ],
+          [
+            "work, homework",
+            "งาน การบ้าน",
+            "a job, two reports"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "She gave me _____. (an advice / some advice)\nเธอให้คำแนะนำฉัน",
+          "notes": [
+            "advice อยู่ในกลุ่มที่ไม่นับ ใส่ an ไม่ได้",
+            "ใช้ some แปลว่า บ้าง จำนวนหนึ่ง"
+          ],
+          "answer": "She gave me some advice."
+        },
+        {
+          "show": "I have a lot of _____ today. (work / works)\nวันนี้ฉันมีงานเยอะ",
+          "notes": [
+            "work แปลว่า งาน ไม่นับ ไม่เติม s",
+            "a lot of ใช้กับของที่นับไม่ได้ได้"
+          ],
+          "answer": "I have a lot of work today."
+        },
+        {
+          "show": "He is looking for _____. (a work / a job)\nเขากำลังหางาน",
+          "notes": [
+            "ไทยใช้คำว่า งาน เหมือนกัน แต่ work ไม่นับ ใส่ a ไม่ได้",
+            "job แปลว่า งาน ตำแหน่งงาน นับได้"
+          ],
+          "answer": "He is looking for a job."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "few กับ little: มี a แปลว่าพอมี ไม่มี a แปลว่าแทบไม่มี",
+      "paragraphs": [
+        "ถามสองขั้น ขั้นแรก นับได้ไหม นับได้ใช้ few นับไม่ได้ใช้ little",
+        "ขั้นที่สอง ในเรื่องมีพอหรือแทบไม่มี ถ้าพอมีอยู่บ้าง ใส่ a ถ้าน้อยจนเป็นปัญหา ไม่ใส่ a",
+        "very อยู่หน้า few หรือ little ได้ แต่ไม่อยู่หน้า a few หรือ a little"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "ใช้กับ",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "a few",
+            "นับได้",
+            "พอมีบ้าง เช่น a few coins เหรียญสองสามเหรียญ"
+          ],
+          [
+            "few",
+            "นับได้",
+            "แทบไม่มี เช่น few buses แทบไม่มีรถเมล์"
+          ],
+          [
+            "a little",
+            "นับไม่ได้",
+            "พอมีบ้าง เช่น a little sugar น้ำตาลนิดหน่อย"
+          ],
+          [
+            "little",
+            "นับไม่ได้",
+            "แทบไม่มี เช่น little hope แทบไม่มีหวัง"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "We have _____ bread, so we can make two sandwiches. (a little / little)\nเรามีขนมปังอยู่บ้าง ทำแซนด์วิชได้สองชิ้น",
+          "notes": [
+            "bread นับไม่ได้ จึงเป็นกลุ่ม little",
+            "ครึ่งหลังบอกว่าทำแซนด์วิชได้ แปลว่าพอมี ใส่ a"
+          ],
+          "answer": "We have a little bread, so we can make two sandwiches."
+        },
+        {
+          "show": "We have _____ bread, so we can't make any sandwiches. (a little / little)\nเราแทบไม่มีขนมปัง เลยทำแซนด์วิชไม่ได้",
+          "notes": [
+            "ครึ่งหลังบอกว่าทำไม่ได้ แปลว่าแทบไม่มี",
+            "ไม่ใส่ a"
+          ],
+          "answer": "We have little bread, so we can't make any sandwiches. ครึ่งหลังเป็นตัวตัดสิน"
+        },
+        {
+          "show": "_____ students knew the answer, so the teacher explained it again. (Few / Little)\nแทบไม่มีนักเรียนรู้คำตอบ ครูเลยอธิบายอีกรอบ",
+          "notes": [
+            "students มี s นับได้ ใช้ few",
+            "little ใช้กับของที่นับไม่ได้"
+          ],
+          "answer": "Few students knew the answer, so the teacher explained it again."
+        }
+      ],
+      "list": [
+        "เวลาเทียบว่าน้อยกว่า few เป็น fewer เช่น fewer cars (รถน้อยกว่า) ส่วน little เป็น less เช่น less traffic (การจราจรน้อยกว่า)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "much, many, a lot of, some, any: ประโยคบอกเล่าหรือปฏิเสธ",
+      "paragraphs": [
+        "a lot of แปลว่า มากมาย ใช้ได้ทั้งของนับได้และนับไม่ได้ ไม่ต้องคิดมาก ส่วน much มักอยู่ในประโยคปฏิเสธและคำถาม",
+        "some แปลว่า บ้าง จำนวนหนึ่ง ใช้ในประโยคบอกเล่า any ใช้ในประโยคที่มี not ตัว any ในประโยค not แปลว่า ไม่มีเลย"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "ของนับได้",
+          "ของนับไม่ได้"
+        ],
+        "rows": [
+          [
+            "many, not many",
+            "many cars",
+            "ใช้ไม่ได้"
+          ],
+          [
+            "much, not much",
+            "ใช้ไม่ได้",
+            "not much milk"
+          ],
+          [
+            "a lot of",
+            "a lot of cars",
+            "a lot of milk"
+          ],
+          [
+            "some",
+            "some cars",
+            "some milk"
+          ],
+          [
+            "not any",
+            "not any cars",
+            "not any milk"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "There isn't _____ soap in the bathroom. (some / any)\nในห้องน้ำไม่มีสบู่เลย",
+          "notes": [
+            "isn't มี not",
+            "ประโยคที่มี not ใช้ any"
+          ],
+          "answer": "There isn't any soap in the bathroom."
+        },
+        {
+          "show": "There is _____ soap in the kitchen. (some / any)\nในครัวมีสบู่อยู่",
+          "notes": [
+            "ประโยคบอกเล่า ไม่มี not",
+            "ใช้ some"
+          ],
+          "answer": "There is some soap in the kitchen."
+        },
+        {
+          "show": "We don't have _____ plates. (much / many)\nเรามีจานไม่มาก",
+          "notes": [
+            "plates มี s นับได้",
+            "นับได้ใช้ many ไม่ว่าจะมี not หรือไม่"
+          ],
+          "answer": "We don't have many plates."
+        }
+      ],
+      "list": [
+        "ในคำถามส่วนใหญ่ใช้ any แต่ถ้าชวนหรือขอ ใช้ some ได้ เช่น Would you like some tea? (รับชาไหม) บทนี้ไม่ให้เลือก some กับ any ในคำถาม"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำเหล่านี้ใช้กับ many หรือใช้กับ much",
+        "groups": [
+          "many",
+          "much"
+        ],
+        "items": [
+          {
+            "text": "tickets",
+            "group": 0,
+            "why": "tickets (ตั๋ว) มี s นับเป็นใบได้"
+          },
+          {
+            "text": "luggage",
+            "group": 1,
+            "why": "luggage (กระเป๋าเดินทาง) ไม่นับ ถ้าจะนับใช้ bags"
+          },
+          {
+            "text": "people",
+            "group": 0,
+            "why": "people (คน) ไม่มี s แต่แปลว่าหลายคน นับได้"
+          },
+          {
+            "text": "information",
+            "group": 1,
+            "why": "information (ข้อมูล) ไม่นับ ไม่มี informations"
+          },
+          {
+            "text": "noise",
+            "group": 1,
+            "why": "noise (เสียงดัง) ในความหมายนี้ไม่ได้นับเป็นครั้ง"
+          },
+          {
+            "text": "mistakes",
+            "group": 0,
+            "why": "mistakes (ที่ผิด) มี s นับได้ว่าผิดกี่ที่"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "a กับ an: ใช้กับของที่นับได้หนึ่งสิ่ง และฟังเสียงแรก",
+      "paragraphs": [
+        "a กับ an แปลว่า หนึ่ง ใช้กับของที่นับได้และมีหนึ่งเดียว ไทยพูดว่า ฉันเป็นครู โดยไม่มีคำว่าหนึ่ง แต่อังกฤษต้องพูดว่า I am a teacher.",
+        "ถ้าคำถัดไปขึ้นต้นด้วยเสียงสระ (เสียง อ) ใช้ an เช่น an egg (เอ้ก) ถ้าเป็นเสียงอื่นใช้ a ให้ฟังเสียง ไม่ใช่ดูตัวอักษร"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "เสียงแรก",
+          "ใช้"
+        ],
+        "rows": [
+          [
+            "apple, old, idea",
+            "เสียง อ",
+            "an apple, an old man, an idea"
+          ],
+          [
+            "hour ชั่วโมง, honest ซื่อสัตย์",
+            "h ไม่ออกเสียง เหลือเสียง อ",
+            "an hour, an honest man"
+          ],
+          [
+            "house, hotel",
+            "เสียง ฮ",
+            "a house, a hotel"
+          ],
+          [
+            "university, uniform, useful",
+            "เสียง ย (ยู)",
+            "a university, a uniform"
+          ],
+          [
+            "umbrella, uncle",
+            "เสียง อ (อัม อัง)",
+            "an umbrella, an uncle"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "He is _____ old friend. (a / an)\nเขาเป็นเพื่อนเก่า",
+          "notes": [
+            "ดูคำที่ติดช่องว่าง คือ old ไม่ใช่ friend",
+            "old ขึ้นต้นด้วยเสียง อ ใช้ an"
+          ],
+          "answer": "He is an old friend."
+        },
+        {
+          "show": "He is _____ friend. (a / an)\nเขาเป็นเพื่อน",
+          "notes": [
+            "คำที่ติดช่องว่างคือ friend เสียง ฟ",
+            "ใช้ a"
+          ],
+          "answer": "He is a friend. ตัด old ออกคำเดียว จาก an ก็เป็น a"
+        },
+        {
+          "show": "It took _____ to get there. (hour / an hour)\nใช้เวลาหนึ่งชั่วโมงกว่าจะถึง",
+          "notes": [
+            "hour นับได้ มีหนึ่งชั่วโมง ขาด a หรือ an ไม่ได้",
+            "h ไม่ออกเสียง ใช้ an"
+          ],
+          "answer": "It took an hour to get there."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "the ใช้เมื่อคนฟังรู้ว่าอันไหน",
+      "paragraphs": [
+        "the แปลคร่าว ๆ ว่า อันนั้น ที่เรารู้กัน จำสามกรณีนี้ก่อน และใช้ได้ทั้งของหนึ่งสิ่ง หลายสิ่ง และของที่นับไม่ได้"
+      ],
+      "table": {
+        "head": [
+          "กรณี",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "พูดถึงไปแล้ว",
+            "I bought a lamp. The lamp is blue. ฉันซื้อโคมไฟ โคมไฟนั้นสีฟ้า"
+          ],
+          [
+            "มีอันเดียว",
+            "The earth is round. โลกของเรากลม"
+          ],
+          [
+            "คำข้างหลังบอกว่าอันไหน",
+            "The keys on the table are mine. กุญแจที่อยู่บนโต๊ะเป็นของฉัน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "I have a dog and a cat. _____ dog sleeps all day. (A / The)\nฉันมีหมากับแมว หมานอนทั้งวัน",
+          "notes": [
+            "ประโยคแรกพูดถึงหมาไปแล้ว",
+            "คนฟังรู้ว่าตัวไหน ใช้ The"
+          ],
+          "answer": "The dog sleeps all day."
+        },
+        {
+          "show": "My neighbour wants to buy _____ dog. (a / the)\nเพื่อนบ้านอยากซื้อหมาสักตัว",
+          "notes": [
+            "ยังไม่เคยพูดถึงหมาตัวไหน และยังไม่รู้ว่าตัวไหน",
+            "แค่หมาสักตัว ใช้ a"
+          ],
+          "answer": "My neighbour wants to buy a dog."
+        },
+        {
+          "show": "Please shut _____ door. (a / the)\nช่วยปิดประตูหน่อย",
+          "notes": [
+            "ในห้องมีประตูบานเดียว คนฟังรู้ว่าบานไหน",
+            "ใช้ the"
+          ],
+          "answer": "Please shut the door."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "พูดถึงทั่ว ๆ ไป: ไม่ใส่ the",
+      "paragraphs": [
+        "Cats like fish. แปลว่า แมวชอบกินปลา พูดถึงแมวทั่วไป ไม่ได้ชี้ตัวไหน ถ้านับได้ให้เติม s และไม่ใส่ the ถ้านับไม่ได้ก็ใช้คำนั้นเฉย ๆ เช่น Salt is cheap. (เกลือราคาถูก)",
+        "ก่อนใส่ the ให้ถามว่า ตัวไหน อันไหน ถ้าตอบว่า ทั่วไป ทุกตัว ไม่ต้องใส่"
+      ],
+      "examples": [
+        {
+          "show": "_____ are cleverer than people think. (Pigs / The pigs)\nหมูฉลาดกว่าที่คนคิด",
+          "notes": [
+            "ถามว่า หมูตัวไหน คำตอบคือ หมูทั่วไป",
+            "ไม่ใส่ the แล้วเติม s"
+          ],
+          "answer": "Pigs are cleverer than people think."
+        },
+        {
+          "show": "_____ in that farm are very fat. (Pigs / The pigs)\nหมูในฟาร์มนั้นอ้วนมาก",
+          "notes": [
+            "in that farm (ในฟาร์มนั้น) บอกแล้วว่าหมูตัวไหน",
+            "ใช้ The"
+          ],
+          "answer": "The pigs in that farm are very fat."
+        },
+        {
+          "show": "_____ makes me happy. (Music / The music)\nดนตรีทำให้ฉันมีความสุข",
+          "notes": [
+            "ดนตรีทั่วไป ไม่ได้ชี้เพลงไหน และ music นับไม่ได้",
+            "ใช้ Music เฉย ๆ"
+          ],
+          "answer": "Music makes me happy."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "กริยาหลังจำนวน หลังของที่เป็นคู่ และหลัง There",
+      "paragraphs": [
+        "ten years (สิบปี) กับ five kilometres (ห้ากิโลเมตร) มี s ก็จริง แต่เรามองเป็นเวลาช่วงเดียว ระยะทางช่วงเดียว จึงใช้ is เงินก็เหมือนกัน two thousand baht (สองพันบาท) มองเป็นเงินก้อนเดียว",
+        "ของที่มีสองขาหรือสองข้างติดกัน เช่น trousers (กางเกง) scissors (กรรไกร) glasses (แว่นตา) ใช้ are เหมือนของหลายสิ่ง (เรียกว่าพหูพจน์) ถึงจะมีอันเดียว แต่ถ้าพูดว่า a pair of ให้ดูคำว่า pair (คู่) ใช้ is"
+      ],
+      "table": {
+        "head": [
+          "ประธาน",
+          "กริยา",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "เงิน เวลา ระยะทาง",
+            "is",
+            "Ten years is a long time. สิบปีเป็นเวลานาน"
+          ],
+          [
+            "trousers, scissors, glasses, jeans",
+            "are",
+            "These scissors are sharp. กรรไกรนี้คม"
+          ],
+          [
+            "a pair of",
+            "is",
+            "A pair of scissors is on the desk. มีกรรไกรอยู่บนโต๊ะ"
+          ],
+          [
+            "There ___ หลายสิ่งก่อน",
+            "are",
+            "There are two cups and a plate. มีถ้วยสองใบกับจานหนึ่งใบ"
+          ],
+          [
+            "There ___ หนึ่งสิ่งก่อน",
+            "is",
+            "There is a plate and two cups. มีจานหนึ่งใบกับถ้วยสองใบ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Two thousand baht _____ a lot of money for a shirt. (is / are)\nเงินสองพันบาทถือว่าเยอะสำหรับเสื้อตัวเดียว",
+          "notes": [
+            "two thousand baht เป็นเงินก้อนเดียว",
+            "มองเป็นหนึ่ง ใช้ is"
+          ],
+          "answer": "Two thousand baht is a lot of money for a shirt."
+        },
+        {
+          "show": "My trousers _____ wet. (is / are)\nกางเกงฉันเปียก",
+          "notes": [
+            "กางเกงตัวเดียวก็จริง แต่คำว่า trousers ถือเป็นพหูพจน์เสมอ",
+            "ใช้ are"
+          ],
+          "answer": "My trousers are wet."
+        },
+        {
+          "show": "A pair of trousers _____ on the chair. (is / are)\nมีกางเกงหนึ่งตัวอยู่บนเก้าอี้",
+          "notes": [
+            "ขีดทิ้ง of trousers เหลือ A pair",
+            "pair มีหนึ่ง ใช้ is"
+          ],
+          "answer": "A pair of trousers is on the chair. เติม a pair of เข้าไป กริยาก็เปลี่ยน"
+        }
+      ],
+      "list": [
+        "ถ้าไม่ได้มองเป็นก้อนเดียว แต่นับเป็นชิ้น ใช้ are ตามปกติ เช่น Ten coins are on the floor. (เหรียญสิบเหรียญตกอยู่ที่พื้น)"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "The hotel lobby was almost empty. There was _____ furniture, so we had to sit on our bags.\n(1) few\n(2) little\n(3) a few\n(4) many",
+      "steps": [
+        "ดูคำหลังช่องว่าง คือ furniture (เฟอร์นิเจอร์) เป็นคำที่ไม่นับ ไม่มี furnitures",
+        "ข้อ 1 few ข้อ 3 a few ข้อ 4 many ใช้กับของที่นับได้ ตัดทิ้งทั้งสามข้อ",
+        "เช็กความหมาย almost empty แปลว่า แทบจะว่าง และต้องนั่งบนกระเป๋า แปลว่าแทบไม่มีเฟอร์นิเจอร์",
+        "little ไม่มี a แปลว่า แทบไม่มี ตรงกับเรื่อง"
+      ],
+      "answer": "ข้อ 2 little แปลว่า ล็อบบี้โรงแรมแทบว่าง แทบไม่มีเฟอร์นิเจอร์ เราเลยต้องนั่งบนกระเป๋า"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "We still have _____ oranges, so nobody needs to go to the shop.\n(few / a few / little / a little)",
+      "given": [
+        "oranges (ส้ม) มี s นับได้ ตัด little กับ a little",
+        "ครึ่งหลังบอกว่า ไม่ต้องมีใครไปร้าน"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "few",
+            "why": "few ไม่มี a แปลว่า แทบไม่มี ถ้าแทบไม่มีก็ต้องไปซื้อ"
+          },
+          {
+            "text": "a few",
+            "why": "a few แปลว่า พอมีอยู่บ้าง จึงไม่ต้องไปร้าน แปลว่า เรายังมีส้มอยู่บ้าง"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "My brother wants to buy _____ electric car next year.",
+      "given": [
+        "car นับได้ และเขาจะซื้อหนึ่งคัน ยังไม่รู้ว่าคันไหน"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "a",
+            "why": "car นับได้ก็จริง แต่คำที่ติดช่องว่างคือ electric ขึ้นต้นด้วยเสียง อ"
+          },
+          {
+            "text": "an",
+            "why": "electric (ที่ใช้ไฟฟ้า) ขึ้นต้นด้วยเสียง อ ใช้ an แปลว่า ปีหน้าพี่ชายฉันอยากซื้อรถไฟฟ้า"
+          },
+          {
+            "text": "some",
+            "why": "some กับของที่นับได้ต้องเติม s แต่ car ไม่มี s"
+          },
+          {
+            "text": "much",
+            "why": "much ใช้กับของที่นับไม่ได้ แต่ car นับได้"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The manager did not give us _____ about the new office.",
+        "options": [
+          {
+            "text": "many informations",
+            "why": "information ไม่นับ ไม่เติม s และไม่ใช้กับ many"
+          },
+          {
+            "text": "an information",
+            "why": "information ไม่นับ ใส่ an ไม่ได้"
+          },
+          {
+            "text": "much information",
+            "why": "information นับไม่ได้ ใช้ much แปลว่า ผู้จัดการไม่ได้ให้ข้อมูลเรื่องที่ทำงานใหม่กับเรามากนัก"
+          },
+          {
+            "text": "few information",
+            "why": "few ใช้กับของที่นับได้"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Six hours _____ too long for a small child to sit on a bus.",
+        "options": [
+          {
+            "text": "is",
+            "why": "หกชั่วโมงมองเป็นเวลาช่วงเดียว ใช้ is แปลว่า หกชั่วโมงนานเกินไปสำหรับเด็กเล็กที่ต้องนั่งรถเมล์"
+          },
+          {
+            "text": "are",
+            "why": "hours มี s ก็จริง แต่พูดถึงเวลาช่วงเดียว ไม่ได้นับทีละชั่วโมง"
+          },
+          {
+            "text": "have",
+            "why": "too long บอกว่าเป็นอย่างไร ต้องใช้ is ไม่ใช่ have"
+          },
+          {
+            "text": "being",
+            "why": "ประโยคยังไม่มีกริยาหลัก being คำเดียวเป็นกริยาหลักไม่ได้"
+          }
+        ],
+        "answer": 0
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี ลองนับออกเสียงดู",
+    "question": "Please be quick. There is very _____ petrol in the car.\n(1) few\n(2) a little\n(3) little\n(4) many",
+    "steps": [
+      "ลองนับออกเสียง one petrol, two petrols (หนึ่งน้ำมัน สองน้ำมัน) ฟังแปลก แปลว่านับไม่ได้ ตัด few กับ many",
+      "เหลือ a little กับ little ดูคำหน้าช่องว่าง คือ very",
+      "very อยู่หน้า a little ไม่ได้ อยู่หน้า little ได้",
+      "เช็กความหมาย ต้องรีบเพราะน้ำมันแทบไม่มี ตรงกับ very little"
+    ],
+    "answer": "ข้อ 3 little แปลว่า รีบหน่อยนะ น้ำมันในรถแทบไม่เหลือแล้ว"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gqt-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.quantifier",
+        "stem": "How _____ children does your sister have?",
+        "choices": [
+          "much",
+          "many",
+          "little",
+          "any"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำหลังช่องว่างคือ children ไม่มี s แต่แปลว่าหลายคน",
+          "นับได้ว่า one child, two children ใช้ How many",
+          "แปลว่า พี่สาวคุณมีลูกกี่คน"
+        ],
+        "trap": "ไม่เห็น s แล้วคิดว่านับไม่ได้",
+        "why": [
+          "children ไม่มี s ก็จริง แต่นับได้ว่า one child, two children จึงไม่ใช้ much",
+          "children แปลว่า เด็กหลายคน นับเป็นคนได้ ใช้ many",
+          "little ใช้กับของที่นับไม่ได้ และแปลว่า น้อย ไม่ใช่คำถามว่ากี่",
+          "any ไม่ใช้ต่อจาก How แบบนี้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.quantifier",
+        "stem": "How _____ rice did you cook? There are six of us tonight.",
+        "choices": [
+          "much",
+          "few",
+          "any",
+          "many"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำหลังช่องว่างคือ rice ไม่มี s",
+          "ข้าวนับเป็น one rice, two rices ไม่ได้ ใช้ How much",
+          "แปลว่า หุงข้าวไว้เท่าไร คืนนี้เรามีกันหกคน"
+        ],
+        "trap": "เห็นเลขหก แล้วคิดว่าถามเรื่องที่นับได้",
+        "why": [
+          "rice นับไม่ได้ ใช้ How much แปลว่า หุงข้าวไว้เท่าไร",
+          "few ใช้กับของที่นับได้ และ How few ไม่เข้ากับคำถามนี้",
+          "any ไม่ใช้ต่อจาก How แบบนี้",
+          "many ใช้กับของที่นับได้ แต่ rice ไม่มี s"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.article",
+        "stem": "My aunt is _____ excellent cook. Everyone loves her curry.",
+        "choices": [
+          "an",
+          "any",
+          "a",
+          "much"
+        ],
+        "answer": 0,
+        "steps": [
+          "cook ตรงนี้แปลว่า คนทำอาหาร มีคนเดียว ใช้ a หรือ an",
+          "ฟังเสียงแรกของคำที่ติดช่องว่าง คือ excellent (เก่งมาก) เสียง อ",
+          "ใช้ an แปลว่า ป้าฉันเป็นคนทำอาหารเก่งมาก"
+        ],
+        "trap": "ดูเสียงของ cook แทนคำที่ติดช่องว่าง",
+        "why": [
+          "cook นับได้ มีคนเดียว และ excellent ขึ้นต้นด้วยเสียง อ ใช้ an",
+          "any ใช้ในประโยค not หรือคำถาม ประโยคนี้เป็นบอกเล่า",
+          "cook ขึ้นต้นด้วยเสียง ค ก็จริง แต่คำที่ติดช่องว่างคือ excellent",
+          "much ใช้กับของที่นับไม่ได้ แต่ cook (คนทำอาหาร) นับได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.quantifier",
+        "stem": "The old man has very _____ friends, so he often eats alone.",
+        "choices": [
+          "little",
+          "a little",
+          "few",
+          "a few"
+        ],
+        "answer": 2,
+        "steps": [
+          "friends มี s นับได้ ตัด little กับ a little",
+          "หน้าช่องว่างมี very อยู่หน้า few ได้ แต่อยู่หน้า a few ไม่ได้",
+          "แปลว่า ชายชราแทบไม่มีเพื่อน เลยกินข้าวคนเดียวบ่อย ๆ"
+        ],
+        "trap": "จำว่า a few แปลว่า น้อย แล้วไม่ดู very",
+        "why": [
+          "little ใช้กับของที่นับไม่ได้ แต่ friends นับได้",
+          "friends นับได้ และ very อยู่หน้า a little ไม่ได้",
+          "friends นับได้ และอยู่หลัง very ใช้ few แปลว่า แทบไม่มีเพื่อน",
+          "very อยู่หน้า a few ไม่ได้ และ a few แปลว่า พอมีบ้าง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.quantifier",
+        "stem": "Excuse me. Can you give me _____ about cheap hotels in Trang?",
+        "choices": [
+          "some information",
+          "an information",
+          "some informations",
+          "many information"
+        ],
+        "answer": 0,
+        "steps": [
+          "information (ข้อมูล) อยู่ในกลุ่มที่ไม่นับ",
+          "ไม่มี an ไม่มี s ไม่ใช้กับ many",
+          "แปลว่า ขอโทษนะ ขอข้อมูลโรงแรมราคาถูกในตรังหน่อยได้ไหม"
+        ],
+        "trap": "ไทยพูดว่า ข้อมูลหลายอย่าง จึงเติม s",
+        "why": [
+          "information ไม่นับ ไม่เติม s ใช้กับ some ได้",
+          "information ไม่นับ ใส่ an ไม่ได้",
+          "information ไม่เติม s",
+          "many ใช้กับของที่นับได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.quantifier",
+        "stem": "There isn't _____ milk in the fridge, so I will go and buy a bottle.",
+        "choices": [
+          "many",
+          "some",
+          "any",
+          "a few"
+        ],
+        "answer": 2,
+        "steps": [
+          "isn't มาจาก is not ประโยคนี้มี not",
+          "milk (นม) นับไม่ได้ ตัด many กับ a few",
+          "ประโยค not ใช้ any แปลว่า ในตู้เย็นไม่มีนมเลย ฉันจะไปซื้อมาขวดหนึ่ง"
+        ],
+        "trap": "ไทยไม่มีคำที่ตรงกับ any จึงเลือก some ไว้ก่อน",
+        "why": [
+          "many ใช้กับของที่นับได้ แต่ milk นับไม่ได้",
+          "some ใช้ในประโยคบอกเล่า ประโยคนี้มี not",
+          "isn't มี not ใช้ any แปลว่า ไม่มีนมเลย",
+          "a few ใช้กับของที่นับได้ แต่ milk นับไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.article",
+        "stem": "We waited for _____ hour in the rain, but the bus did not come.",
+        "choices": [
+          "many",
+          "an",
+          "any",
+          "a"
+        ],
+        "answer": 1,
+        "steps": [
+          "hour แปลว่า ชั่วโมง ไม่มี s คือหนึ่งชั่วโมง",
+          "hour อ่านว่า อาวเออร์ ขึ้นต้นด้วยเสียง อ",
+          "แปลว่า เรารอกลางฝนหนึ่งชั่วโมง แต่รถเมล์ไม่มา"
+        ],
+        "trap": "เห็นตัว h แล้วใช้ a เหมือน a house",
+        "why": [
+          "many ต้องใช้กับ hours ที่มี s",
+          "hour นับได้ หนึ่งชั่วโมง ตัว h ไม่ออกเสียง เหลือเสียง อ ใช้ an",
+          "any ใช้ในประโยค not หรือคำถาม ครึ่งนี้เป็นบอกเล่า",
+          "h ใน hour ไม่ออกเสียง ต้องฟังเสียง ไม่ใช่ดูตัวอักษร"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.quantifier",
+        "stem": "The children ate a _____ biscuits and went out to play.",
+        "choices": [
+          "few",
+          "many",
+          "much",
+          "little"
+        ],
+        "answer": 0,
+        "steps": [
+          "biscuits (ขนมปังกรอบ) มี s นับเป็นชิ้นได้",
+          "หน้าช่องว่างมี a อยู่แล้ว จึงเป็น a few หรือ a little",
+          "นับได้ใช้ few แปลว่า เด็ก ๆ กินขนมปังกรอบสองสามชิ้นแล้วออกไปเล่น"
+        ],
+        "trap": "ขนมชิ้นเล็ก จึงคิดถึง little ที่แปลว่า เล็ก",
+        "why": [
+          "biscuits นับได้ และมี a ข้างหน้า a few แปลว่า สองสามชิ้น",
+          "many ไม่มี a ข้างหน้าแบบนี้",
+          "ไม่มีคำว่า a much และ much ใช้กับของที่นับไม่ได้",
+          "a little ใช้กับของที่นับไม่ได้ แต่ biscuits มี s"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.quantifier",
+        "stem": "My neighbour gave me two _____ about growing roses.",
+        "choices": [
+          "advice",
+          "advices",
+          "piece of advices",
+          "pieces of advice"
+        ],
+        "answer": 3,
+        "steps": [
+          "advice แปลว่า คำแนะนำ อยู่ในกลุ่มที่ไม่นับ",
+          "อยากนับต้องมีคำช่วย คือ piece สองข้อจึงเป็น two pieces of",
+          "แปลว่า เพื่อนบ้านให้คำแนะนำเรื่องปลูกกุหลาบสองข้อ"
+        ],
+        "trap": "เห็น two แล้วเติม s ที่ advice",
+        "why": [
+          "advice ไม่นับ จึงใช้กับ two ตรง ๆ ไม่ได้",
+          "advice ไม่เติม s",
+          "s ต้องอยู่ที่ piece ไม่ใช่ที่ advice",
+          "advice ไม่นับ ถ้าจะบอกว่าสองข้อ ใช้ two pieces of advice"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.article",
+        "stem": "_____ moon was very bright last night, so we walked home without a lamp.",
+        "choices": [
+          "An",
+          "Any",
+          "A",
+          "The"
+        ],
+        "answer": 3,
+        "steps": [
+          "bright แปลว่า สว่าง lamp แปลว่า ตะเกียง โคมไฟ",
+          "ดวงจันทร์ที่เราเห็นมีดวงเดียว คนฟังรู้ว่าดวงไหน",
+          "แปลว่า เมื่อคืนพระจันทร์สว่างมาก เราเลยเดินกลับบ้านโดยไม่ใช้ตะเกียง"
+        ],
+        "trap": "คิดว่ามีหนึ่งดวง จึงใช้ a ที่แปลว่า หนึ่ง",
+        "why": [
+          "moon ขึ้นต้นด้วยเสียง ม ใช้ an ไม่ได้",
+          "any ใช้ในประโยค not หรือคำถาม และดวงจันทร์มีดวงเดียว",
+          "A moon แปลว่า ดวงจันทร์สักดวง เหมือนมีหลายดวงให้เลือก",
+          "พูดถึงดวงจันทร์บนฟ้า มีดวงเดียวที่ทุกคนรู้จัก ใช้ The"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.article",
+        "stem": "I bought a jacket and a hat yesterday. _____ hat is too big for me.",
+        "choices": [
+          "An",
+          "Many",
+          "The",
+          "A"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคแรกมี a hat พูดถึงครั้งแรก",
+          "ประโยคที่สองพูดถึงหมวกใบเดิม ใช้ The",
+          "แปลว่า เมื่อวานฉันซื้อเสื้อแจ็กเก็ตกับหมวก หมวกใหญ่ไปสำหรับฉัน"
+        ],
+        "trap": "ลอก a จากประโยคแรกมาใช้ต่อ",
+        "why": [
+          "hat ขึ้นต้นด้วยเสียง ฮ ใช้ an ไม่ได้",
+          "Many ต้องใช้กับ hats ที่มี s",
+          "ประโยคแรกพูดถึงหมวกไปแล้ว คนฟังรู้ว่าใบไหน ใช้ The",
+          "A hat แปลว่า หมวกสักใบ ฟังเหมือนเป็นหมวกใบอื่นที่ยังไม่เคยพูดถึง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.quantifier",
+        "stem": "Ten kilometres _____ a long way to walk with a heavy bag.",
+        "choices": [
+          "are",
+          "were",
+          "have",
+          "is"
+        ],
+        "answer": 3,
+        "steps": [
+          "ประธานคือ Ten kilometres เป็นระยะทาง",
+          "ระยะทาง เวลา เงิน มองเป็นก้อนเดียว ใช้ is",
+          "แปลว่า สิบกิโลเป็นทางไกลถ้าต้องเดินถือกระเป๋าหนัก"
+        ],
+        "trap": "เห็น s ท้าย kilometres แล้วเลือก are",
+        "why": [
+          "kilometres มี s ก็จริง แต่พูดถึงระยะทางช่วงเดียว a long way ก็บอกว่าหนึ่ง",
+          "were ใช้กับหลายสิ่ง แต่ระยะทางนี้มองเป็นหนึ่ง",
+          "ประโยคบอกว่าสิบกิโลเป็นทางไกล ต้องใช้ is ไม่ใช่ have ที่แปลว่า มี",
+          "สิบกิโลเมตรมองเป็นระยะทางช่วงเดียว ใช้ is"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.quantifier",
+        "stem": "These trousers _____ too long for me. Can you cut them?",
+        "choices": [
+          "has",
+          "is",
+          "be",
+          "are"
+        ],
+        "answer": 3,
+        "steps": [
+          "trousers (กางเกง) มีสองขา ภาษาอังกฤษถือเป็นพหูพจน์",
+          "These กับ them ก็บอกว่าเป็นหลาย",
+          "แปลว่า กางเกงตัวนี้ยาวไปสำหรับฉัน ช่วยตัดให้หน่อยได้ไหม"
+        ],
+        "trap": "นับเป็นกางเกงหนึ่งตัวแบบไทย แล้วเลือก is",
+        "why": [
+          "too long บอกว่าเป็นอย่างไร ต้องใช้ be ไม่ใช่ has",
+          "กางเกงตัวเดียวก็จริง แต่คำว่า trousers ใช้กริยาพหูพจน์",
+          "be ต้องเปลี่ยนรูปตามประธาน เป็น are",
+          "trousers ถือเป็นพหูพจน์เสมอ และมี These ใช้ are"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.quantifier",
+        "stem": "We don't have _____ homework today, so we can play football.",
+        "choices": [
+          "an",
+          "much",
+          "a few",
+          "many"
+        ],
+        "answer": 1,
+        "steps": [
+          "homework (การบ้าน) อยู่กลุ่มที่ไม่นับเหมือน work",
+          "ตัดคำที่ใช้กับของนับได้ คือ many, a few, an",
+          "แปลว่า วันนี้การบ้านไม่เยอะ เราเลยเล่นฟุตบอลได้"
+        ],
+        "trap": "ไทยพูดว่า การบ้านหลายข้อ จึงเลือก many",
+        "why": [
+          "homework ไม่นับ ใส่ an ไม่ได้",
+          "homework ไม่นับ และมี not ใช้ much แปลว่า การบ้านไม่มาก",
+          "a few ใช้กับของที่นับได้",
+          "many ใช้กับของที่นับได้ แต่ homework ไม่มี s"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.article",
+        "stem": "Which sentence is about dogs in general?",
+        "choices": [
+          "Those dogs need a lot of exercise.",
+          "The dogs need a lot of exercise.",
+          "Dogs need a lot of exercise.",
+          "My dogs need a lot of exercise."
+        ],
+        "answer": 2,
+        "steps": [
+          "in general แปลว่า โดยทั่วไป",
+          "ถามแต่ละประโยคว่า หมาตัวไหน",
+          "มีประโยคเดียวที่ตอบว่า หมาทั่วไป คือ Dogs ไม่มีคำนำหน้า"
+        ],
+        "trap": "คิดว่าต้องมี the ถึงจะหมายถึงหมาทั้งหมด",
+        "why": [
+          "Those แปลว่า พวกนั้น ชี้หมากลุ่มหนึ่ง",
+          "The บอกว่าเป็นหมากลุ่มที่คนฟังรู้จัก",
+          "Dogs มี s และไม่มี the พูดถึงหมาทั่วไป",
+          "My บอกว่าเป็นหมาของฉันเท่านั้น"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "gqt-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.quantifier",
+        "stem": "\"The hotel has many equipments for children.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Change \"many equipments\" to \"an equipment.\"",
+          "Change \"many equipments\" to \"a lot of equipment.\"",
+          "Change \"many equipments\" to \"many equipment.\"",
+          "Change \"many equipments\" to \"much equipments.\""
+        ],
+        "answer": 1,
+        "steps": [
+          "equipment แปลว่า อุปกรณ์ อยู่ในกลุ่มที่ไม่นับ",
+          "ต้องแก้สองจุด คือ ตัด s และไม่ใช้ many",
+          "แปลว่า โรงแรมมีอุปกรณ์สำหรับเด็กเยอะ"
+        ],
+        "trap": "แก้จุดเดียวแล้วหยุด",
+        "why": [
+          "equipment ไม่นับ ใส่ an ไม่ได้",
+          "equipment ไม่นับ ไม่เติม s และใช้กับ a lot of ได้",
+          "ตัด s แล้ว แต่ many ใช้กับของที่นับไม่ได้ไม่ได้",
+          "much ถูกกลุ่ม แต่ equipment ยังมี s อยู่"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gqt-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.article",
+        "stem": "My sister studies at _____ university in the north. It is about _____ hour from our house.",
+        "choices": [
+          "a / a",
+          "an / an",
+          "a / an",
+          "an / a"
+        ],
+        "answer": 2,
+        "steps": [
+          "ฟังเสียงแรก ไม่ดูตัวอักษร",
+          "university อ่านขึ้นต้นว่า ยู ใช้ a",
+          "hour อ่านขึ้นต้นว่า อาว ใช้ an แปลว่า อยู่ห่างบ้านเราราวหนึ่งชั่วโมง"
+        ],
+        "trap": "ดูตัวอักษร u เป็นสระ h เป็นพยัญชนะ แล้วเลือกตามนั้น",
+        "why": [
+          "ช่องแรกถูก แต่ hour ขึ้นต้นด้วยเสียง อ",
+          "ช่องหลังถูก แต่ university อ่านว่า ยู ไม่ใช่เสียง อ",
+          "university ขึ้นต้นด้วยเสียง ย ใช้ a ส่วน hour ไม่ออกเสียง h ใช้ an",
+          "สลับกัน u ใน university ออกเสียง ยู และ h ใน hour ไม่ออกเสียง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gqt-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.quantifier",
+        "stem": "Ann: \"There is a little petrol in the car.\"\nBee: \"There is little petrol in the car.\"\n\nWho sounds more worried?",
+        "choices": [
+          "Nobody can tell.",
+          "Ann",
+          "They sound the same.",
+          "Bee"
+        ],
+        "answer": 3,
+        "steps": [
+          "petrol แปลว่า น้ำมันรถ worried แปลว่า กังวล",
+          "a little แปลว่า พอมีบ้าง",
+          "little แปลว่า แทบไม่มี คนที่กังวลจึงเป็นบี"
+        ],
+        "trap": "แปลว่า น้อย เหมือนกันทั้งสองคน",
+        "why": [
+          "บอกได้ มี a คือพอมี ไม่มี a คือแทบไม่มี",
+          "a little แปลว่า พอมีอยู่บ้าง ฟังแล้วไม่ต้องกังวล",
+          "ต่างกันที่ a ตัวเดียว แต่ความหมายไม่เหมือนกัน",
+          "little ไม่มี a แปลว่า แทบไม่มีน้ำมันแล้ว"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "gqt-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.quantifier",
+        "stem": "\"I don't have much _____ with me.\"\n\nWhich words fit the blank?\n\n(1) money\n(2) coins\n(3) luggage\n(4) bags",
+        "choices": [
+          "(2) and (4)",
+          "(1) and (3)",
+          "(1) and (2)",
+          "(1) only"
+        ],
+        "answer": 1,
+        "steps": [
+          "much ใช้กับของที่นับไม่ได้",
+          "money กับ coins เป็นเรื่องเงินเหมือนกัน แต่ coins นับได้",
+          "luggage กับ bags เป็นกระเป๋าเหมือนกัน แต่ bags นับได้"
+        ],
+        "trap": "คิดว่าของเรื่องเดียวกันต้องนับแบบเดียวกัน",
+        "why": [
+          "coins กับ bags มี s นับได้ ต้องใช้ many",
+          "money กับ luggage นับไม่ได้ ใช้กับ much ได้",
+          "money ใช้ได้ แต่ coins (เหรียญ) นับเป็นเหรียญได้ ต้องใช้ many",
+          "money ใช้ได้ แต่ luggage (กระเป๋าเดินทาง) ก็ไม่นับ"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "gqt-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.quantifier",
+        "stem": "There _____ two beds and a small table in the room, but there isn't _____ space for a chair.",
+        "choices": [
+          "are / much",
+          "have / much",
+          "has / many",
+          "are / many"
+        ],
+        "answer": 0,
+        "steps": [
+          "There ... แปลว่า มี ใช้ is หรือ are ไม่ใช่ has หรือ have",
+          "ดูของสิ่งแรก two beds มีสองเตียง ใช้ are",
+          "space (ที่ว่าง) นับไม่ได้ และมี not ใช้ much"
+        ],
+        "trap": "แปล มี เป็น have แล้วใช้กับ There",
+        "why": [
+          "ของสิ่งแรกหลัง There คือ two beds ใช้ are ส่วน space นับไม่ได้ ใช้ much",
+          "ช่องหลังถูก แต่บอกว่ามีของอยู่ที่ไหน ใช้ There are ไม่ใช่ There have",
+          "There has ผิด และ many ใช้กับ space ไม่ได้",
+          "ช่องแรกถูก แต่ space ตรงนี้ไม่มี s นับไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-quantity-t01",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.quantifier",
+        "stem": "chair, advice, coin, furniture, suitcase, luggage\n\nHow many of these words can follow \"a\"?",
+        "choices": [
+          "Three",
+          "Four",
+          "Six",
+          "Two"
+        ],
+        "answer": 0,
+        "steps": [
+          "a ใช้กับของที่นับได้หนึ่งสิ่ง",
+          "a chair, a coin (เหรียญ), a suitcase (กระเป๋าเดินทางใบหนึ่ง) ใช้ได้",
+          "advice, furniture, luggage อยู่กลุ่มที่ไม่นับ"
+        ],
+        "trap": "แปลเป็นไทยแล้วนับตามไทย",
+        "why": [
+          "chair, coin, suitcase นับได้ ใส่ a ได้",
+          "advice, furniture, luggage ไม่นับทั้งสามคำ จึงเหลือสามคำ",
+          "คำแนะนำ เฟอร์นิเจอร์ กระเป๋าเดินทาง ไทยนับได้ แต่ภาษาอังกฤษไม่นับ",
+          "นับขาดไปหนึ่งคำ ที่นับได้คือ chair, coin, suitcase"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-quantity-t02",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.quantifier",
+        "stem": "Put these words in the right order to make a question.\n\ntime / do / have / how / we / much",
+        "choices": [
+          "How time much do we have?",
+          "How much time do we have?",
+          "How much time we do have?",
+          "How much do we time have?"
+        ],
+        "answer": 1,
+        "steps": [
+          "How much + คำนาม time อยู่ต้นประโยค",
+          "ตามด้วยตัวช่วย do ประธาน we และกริยา have",
+          "แปลว่า เรามีเวลาเท่าไร"
+        ],
+        "trap": "แยก time ออกจาก How much",
+        "why": [
+          "much ต้องอยู่หน้า time",
+          "How much อยู่ติดกับคำนาม time แล้วตามด้วย do we have",
+          "เป็นคำถาม do ต้องอยู่หน้า we",
+          "time ต้องอยู่ติด How much"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-quantity-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.article",
+        "stem": "Which pair is correct?",
+        "choices": [
+          "an / honest man",
+          "a / umbrella",
+          "a / old shoe",
+          "an / uniform"
+        ],
+        "answer": 0,
+        "steps": [
+          "อ่านออกเสียงคำที่ติดกับ a หรือ an",
+          "honest (ซื่อสัตย์) อ่านขึ้นต้นด้วยเสียง อ",
+          "umbrella กับ old ก็เสียง อ ต้องใช้ an ส่วน uniform เสียง ย ใช้ a"
+        ],
+        "trap": "ดูตัวอักษรตัวแรกแทนเสียง",
+        "why": [
+          "h ใน honest ไม่ออกเสียง ขึ้นต้นด้วยเสียง อ ใช้ an",
+          "umbrella ขึ้นต้นด้วยเสียง อ ต้องใช้ an",
+          "คำที่ติดกันคือ old เสียง อ ต้องใช้ an",
+          "uniform ขึ้นต้นด้วยเสียง ยู ต้องใช้ a"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "grammar-quantity-t04",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.quantifier",
+        "stem": "\"My glasses is on the table next to my bed.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Change \"My\" to \"A.\"",
+          "Change \"glasses\" to \"a glass.\"",
+          "Change \"is\" to \"are.\"",
+          "Change \"is\" to \"has.\""
+        ],
+        "answer": 2,
+        "steps": [
+          "glasses ตรงนี้แปลว่า แว่นตา มีเลนส์สองข้าง",
+          "แว่นอันเดียวก็ใช้กริยาพหูพจน์ are",
+          "แปลว่า แว่นฉันอยู่บนโต๊ะข้างเตียง"
+        ],
+        "trap": "มีแว่นอันเดียว จึงคิดว่า is ถูก",
+        "why": [
+          "a ใช้กับหนึ่งสิ่ง แต่ glasses เป็นรูปพหูพจน์",
+          "glass แปลว่า แก้วน้ำ และ My a glass วางติดกันไม่ได้",
+          "glasses ที่แปลว่า แว่นตา ถือเป็นพหูพจน์เสมอ ใช้ are",
+          "บอกว่าอยู่ที่ไหน ใช้ be ไม่ใช่ has"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-quantity-t05",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.article",
+        "stem": "\"I saw a cat in our kitchen. The cat was eating my fish.\"\n\nWhy does the second sentence say \"The cat\"?",
+        "choices": [
+          "We already know which cat it is.",
+          "There is only one cat in the world.",
+          "All cats like to eat fish.",
+          "\"Cat\" begins with a vowel sound."
+        ],
+        "answer": 0,
+        "steps": [
+          "ครั้งแรกพูดว่า a cat แมวตัวหนึ่ง",
+          "ครั้งที่สองเป็นแมวตัวเดิม ใช้ the",
+          "แปลว่า ฉันเห็นแมวตัวหนึ่งในครัว แมวตัวนั้นกำลังกินปลาของฉัน"
+        ],
+        "trap": "รู้ว่าต้องใช้ the แต่จำเหตุผลสลับกรณี",
+        "why": [
+          "ประโยคแรกพูดถึงแมวตัวนี้ไปแล้ว คนฟังจึงรู้ว่าตัวไหน",
+          "แมวมีหลายตัว เหตุผลนี้ใช้กับ the sun ได้ แต่ไม่ใช่กับแมว",
+          "ถ้าพูดถึงแมวทั่วไป จะใช้ Cats ไม่มี the",
+          "cat ขึ้นต้นด้วยเสียง ค และเสียงแรกใช้เลือก a กับ an ไม่ใช่ the"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-quantity-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.quantifier",
+        "stem": "Tim invited fifty people to his party. Only three came. He was sad.\n\nWhat can Tim say?",
+        "choices": [
+          "Much people came.",
+          "A lot of people came.",
+          "Little people came.",
+          "Few people came."
+        ],
+        "answer": 3,
+        "steps": [
+          "เชิญห้าสิบคน มาสามคน คือแทบไม่มีคนมา",
+          "people นับได้ ใช้ few ไม่ใช้ little",
+          "น้อยจนเสียใจ จึงไม่ใส่ a"
+        ],
+        "trap": "แปลว่า คนน้อย แล้วเลือก little",
+        "why": [
+          "much ใช้กับของที่นับไม่ได้ และแปลว่า มาก กลับด้านกับเรื่อง",
+          "รูปถูก แต่แปลว่า คนมาเยอะ ไม่ตรงกับเรื่อง",
+          "little ใช้กับของที่นับไม่ได้ ถ้าพูดแบบนี้จะแปลว่า คนตัวเล็กมา",
+          "people นับได้ few ไม่มี a แปลว่า แทบไม่มีคนมา"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-quantity-t07",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.quantifier",
+        "stem": "Which of these sentences are correct?\n\n(1) A pair of scissors is in the box.\n(2) The scissors is in the box.\n(3) Two weeks is a long time to wait.\n(4) Two hundred baht are too much for a coffee.",
+        "choices": [
+          "(3) and (4)",
+          "(1) and (3)",
+          "(1) and (2)",
+          "(2) and (4)"
+        ],
+        "answer": 1,
+        "steps": [
+          "scissors (กรรไกร) ใช้ are แต่ a pair of scissors ดูคำว่า pair ใช้ is",
+          "เวลา เงิน ระยะทาง มองเป็นก้อนเดียว ใช้ is",
+          "ประโยค 1 กับ 3 จึงถูก"
+        ],
+        "trap": "จำว่า scissors ใช้ are แล้วตัดประโยค 1 ทิ้ง",
+        "why": [
+          "ประโยค 4 ผิด เงินสองร้อยบาทมองเป็นก้อนเดียว ต้องใช้ is",
+          "A pair มีหนึ่ง ใช้ is และ Two weeks มองเป็นเวลาช่วงเดียว ใช้ is",
+          "ประโยค 2 ผิด scissors คำเดียว ไม่มี a pair of ต้องใช้ are",
+          "ผิดทั้งคู่ scissors ใช้ are ส่วนเงินสองร้อยบาทใช้ is"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-quantity-t08",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.quantifier",
+        "stem": "The missing word is \"much.\"\n\nWhich sentence is it?",
+        "choices": [
+          "We don't have _____ visitors this week.",
+          "There were so _____ people at the market.",
+          "We don't have _____ work this week.",
+          "We only have a _____ bread left."
+        ],
+        "answer": 2,
+        "steps": [
+          "much ใช้กับของที่นับไม่ได้ และไม่มี a ข้างหน้า",
+          "work กับ bread นับไม่ได้ แต่หน้าช่องของ bread มี a",
+          "เหลือประโยค work แปลว่า สัปดาห์นี้งานไม่เยอะ"
+        ],
+        "trap": "people ไม่มี s จึงคิดว่านับไม่ได้",
+        "why": [
+          "visitors (ผู้มาเยือน) มี s ใช้ many",
+          "people นับได้ ใช้ many",
+          "work นับไม่ได้ และมี not ใช้ much",
+          "หน้าช่องว่างมี a และ bread นับไม่ได้ ใช้ little"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-quantity-t09",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.quantifier",
+        "stem": "Nid has two brothers, but she doesn't have _____ sisters.",
+        "choices": [
+          "a",
+          "much",
+          "some",
+          "any"
+        ],
+        "answer": 3,
+        "steps": [
+          "but แปลว่า แต่ ครึ่งหลังจึงตรงข้ามกับการมีพี่น้องผู้ชาย",
+          "doesn't have ... sisters มี not ใช้ any",
+          "แปลว่า นิดมีพี่น้องผู้ชายสองคน แต่ไม่มีพี่น้องผู้หญิงเลย"
+        ],
+        "trap": "ไทยไม่มีคำว่า any จึงไม่รู้ว่าต้องเติมอะไร",
+        "why": [
+          "a ใช้กับหนึ่งคน แต่ sisters มี s",
+          "much ใช้กับของที่นับไม่ได้ แต่ sisters มี s",
+          "some ใช้ในประโยคบอกเล่า ครึ่งนี้มี not",
+          "doesn't มี not ใช้ any แปลว่า ไม่มีพี่สาวน้องสาวเลย"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-quantity-t10",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.article",
+        "stem": "You and your friend are in a small room. It has only one window, and the wind is cold.\n\nWhat do you say to your friend?",
+        "choices": [
+          "Please close window.",
+          "Please close the window.",
+          "Please close any windows.",
+          "Please close a window."
+        ],
+        "answer": 1,
+        "steps": [
+          "only one window แปลว่า หน้าต่างบานเดียว",
+          "มีอันเดียวและคนฟังรู้ว่าอันไหน ใช้ the",
+          "แปลว่า ช่วยปิดหน้าต่างหน่อย"
+        ],
+        "trap": "ไทยพูดว่า ปิดหน้าต่าง ไม่มีคำนำหน้า จึงลืม the",
+        "why": [
+          "window นับได้ มีบานเดียว ต้องมีคำนำหน้า",
+          "ในห้องมีหน้าต่างบานเดียว เพื่อนรู้ว่าบานไหน ใช้ the",
+          "ในห้องมีหน้าต่างบานเดียว ไม่ใช่หลายบาน",
+          "a window แปลว่า หน้าต่างสักบาน เหมือนมีหลายบานให้เลือก"
+        ],
+        "form": "case"
+      }
+    ]
+  }
+}

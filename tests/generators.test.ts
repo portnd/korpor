@@ -1,6 +1,7 @@
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
 import { generateSet, rebuild, TEMPLATES } from '../src/engine/generate.ts';
+import { mathTemplates } from '../src/engine/generators/math.ts';
 import { plausibleNext } from '../src/engine/generators/series.ts';
 import { entails, satisfiable } from '../src/engine/generators/logic.ts';
 import { holds, isConsistent, judge, type Expr, type Relation, type Statement, type Verdict } from '../src/engine/linear.ts';
@@ -41,6 +42,7 @@ describe('every template', () => {
 });
 
 describe('series', () => {
+  // Replaced by the templates of tests/series-next.test.ts, but questions already answered are still rebuilt from it.
   it('has one value that any known simple rule supports, and it is the key', () => {
     each('series', (item) => {
       const terms = (item.stem.split('\n')[1] ?? '').replace('…', '').trim().split(/\s{2,}/).map(num);
@@ -79,8 +81,9 @@ describe('maths, re-solved from the printed text', () => {
     'math.ages': (n, s) => (s.includes('ก่อน') ? ((n[2] ?? 0) + 2 * (n[1] ?? 0)) / ((n[0] ?? 0) + 1) : ((n[2] ?? 0) - 2 * (n[1] ?? 0)) / ((n[0] ?? 0) + 1)),
     'math.two-prices': (n) => { const [a = 0, b = 0, x = 0, c = 0, d = 0, y = 0] = n; return (a * y - c * x) / (a * d - b * c); },
   };
-  it('covers every maths template', () => {
-    expect(Object.keys(solvers).sort()).toEqual(TEMPLATES.filter((t) => t.id.startsWith('math.')).map((t) => t.id).sort());
+  // These are retired, but an old answer may still be opened again. The live templates are solved in tests/math-classic.test.ts and tests/math-*-more.test.ts.
+  it('covers every retired maths template', () => {
+    expect(Object.keys(solvers).sort()).toEqual(mathTemplates.map((t) => t.id).sort());
   });
   it.each(Object.keys(solvers))('%s', (id) => {
     each(id, (item) => { expect(key(item)).toBeCloseTo(solvers[id]?.(numbers(item), item.stem) ?? NaN, 1); });

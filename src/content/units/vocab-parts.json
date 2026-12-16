@@ -1046,6 +1046,276 @@
           "in ในคำนี้แปลว่าใน inside คือข้างใน",
           "im- (ไม่) + possible (เป็นไปได้) คือเป็นไปไม่ได้"
         ]
+      },
+      {
+        "id": "vocab-parts-t01",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.word-parts",
+        "stem": "The dentist told the boy that it would be \"painless.\" What did the dentist mean?",
+        "choices": [
+          "It will hurt a lot.",
+          "It will be quick.",
+          "It will not hurt.",
+          "It will be free."
+        ],
+        "answer": 2,
+        "steps": [
+          "แยกเป็น pain + less",
+          "ความเจ็บ + ไม่มี",
+          "painless = ไม่เจ็บ"
+        ],
+        "trap": "เห็น pain แล้วตอบว่าเจ็บ โดยไม่แปล -less",
+        "why": [
+          "แปลว่าเจ็บมาก แบบนี้ต้องเป็น painful (-ful แปลว่ามี)",
+          "แปลว่าเร็ว pain แปลว่าความเจ็บ ไม่เกี่ยวกับเวลา",
+          "pain (ความเจ็บ) + -less (ไม่มี) คือไม่เจ็บ",
+          "แปลว่าไม่เสียเงิน คำนี้พูดถึงความเจ็บ ไม่ได้พูดถึงราคา"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "vocab-parts-t02",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.word-parts",
+        "stem": "The water company turned off the water on Monday. A message on Friday says, \"Your water has been reconnected.\"\n\nWhat can Mrs Dam do now?",
+        "choices": [
+          "Use water at home as before",
+          "Wait for the water to stop",
+          "Pay because she used too much",
+          "Call because it was connected wrongly"
+        ],
+        "answer": 0,
+        "steps": [
+          "reconnected = re (อีกครั้ง) + connected (ต่อแล้ว)",
+          "วันจันทร์ตัดน้ำ วันศุกร์ต่อให้ใหม่",
+          "ตอนนี้ใช้น้ำได้เหมือนเดิม"
+        ],
+        "trap": "จำได้แค่ว่าน้ำถูกตัด แล้วคิดว่ายังใช้ไม่ได้",
+        "why": [
+          "re- แปลว่าอีกครั้ง connect แปลว่าต่อ น้ำถูกต่อให้อีกครั้ง จึงใช้ได้เหมือนเดิม",
+          "น้ำหยุดไปตั้งแต่วันจันทร์แล้ว ข้อความนี้บอกว่าต่อให้ใหม่แล้ว",
+          "ใช้มากเกินไปเป็นความหมายของ over- ไม่ใช่ re-",
+          "ต่อผิดเป็นความหมายของ mis- ไม่ใช่ re-"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "vocab-parts-t03",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.word-parts",
+        "stem": "(1) drinkable\n(2) table\n(3) enjoyable\n(4) vegetable\n\nIn how many of these words is \"able\" an ending added to a shorter word?",
+        "choices": [
+          "One",
+          "Three",
+          "Four",
+          "Two"
+        ],
+        "answer": 3,
+        "steps": [
+          "ตัด able ออก แล้วดูว่าที่เหลือเป็นคำไหม",
+          "drink และ enjoy เป็นคำ",
+          "t และ veget ไม่ใช่คำ จึงได้ 2 คำ"
+        ],
+        "trap": "นับจากตัวอักษรท้ายคำ โดยไม่ตัดดูส่วนที่เหลือ",
+        "why": [
+          "ขาดไปหนึ่งคำ ตัด able ออกแล้วทั้ง drink (ดื่ม) และ enjoy (สนุก) เป็นคำ",
+          "นับเกินไปหนึ่งคำ table เหลือแค่ t และ vegetable เหลือ veget ไม่ใช่คำทั้งคู่",
+          "นับทุกคำที่เห็น able แต่ table (โต๊ะ) และ vegetable (ผัก) เป็นคำเต็มของมันเอง",
+          "drink + able ดื่มได้ และ enjoy + able น่าสนุก รวม 2 คำ ส่วน table คือโต๊ะ และ vegetable คือผัก"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "vocab-parts-t04",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-parts",
+        "stem": "A: \"Som recounted the money.\"\nB: \"Som miscounted the money.\"\n\nIn which sentence did Som get the wrong number?",
+        "choices": [
+          "Only in A, because \"re\" means \"wrongly\"",
+          "Only in B, because \"mis\" means \"wrongly\"",
+          "In both, because she counted it two times",
+          "In neither, because she finished counting"
+        ],
+        "answer": 1,
+        "steps": [
+          "recounted = re (อีกครั้ง) + counted (นับ)",
+          "miscounted = mis (ผิด) + counted (นับ)",
+          "ได้จำนวนผิดเฉพาะประโยค B"
+        ],
+        "trap": "คิดว่าต้องนับใหม่ก็เพราะนับผิด จึงเลือก A ทั้งที่คำบอกแค่ว่านับอีกครั้ง",
+        "why": [
+          "re- แปลว่าอีกครั้ง ไม่ได้แปลว่าผิด นับซ้ำอาจทำให้ถูกมากขึ้นด้วย",
+          "mis- แปลว่าผิด ประโยค B จึงแปลว่านับผิด ส่วน A คือนับอีกครั้ง",
+          "นับสองครั้งเป็นความหมายของ re- ในประโยค A เท่านั้น",
+          "นับเสร็จแล้วก็ผิดได้ และ mis- ใน B บอกว่าผิด"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "vocab-parts-t05",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-parts",
+        "stem": "A message says, \"If it rains, the party will be indoors.\" Golf thinks that the party will not have any doors.\n\nWhat did he get wrong?",
+        "choices": [
+          "\"In\" means \"again\" here, not \"without.\"",
+          "\"In\" means \"inside\" here, not \"without.\"",
+          "\"Doors\" means \"people\" here, not \"doors.\"",
+          "\"Party\" means \"rain\" here, not \"a party.\""
+        ],
+        "answer": 1,
+        "steps": [
+          "กอล์ฟแปล in- ว่าไม่",
+          "เรื่องคือ If it rains (ถ้าฝนตก) ก็ต้องย้ายเข้าในอาคาร",
+          "indoors = ในอาคาร in- ตรงนี้แปลว่าใน"
+        ],
+        "trap": "จำ in- ว่าแปลว่าไม่ทุกครั้ง โดยไม่เช็กกับเรื่องฝนตก",
+        "why": [
+          "ส่วนหน้าที่แปลว่าอีกครั้งคือ re- ไม่ใช่ in-",
+          "in- ใน indoors แปลว่าใน indoors คือในอาคาร ไม่ได้แปลว่าไม่มีประตู",
+          "doors แปลว่าประตู ไม่ใช่คน ส่วนท้าย -or ที่เป็นคนใช้กับคำอย่าง actor",
+          "party แปลว่างานเลี้ยง กอล์ฟเข้าใจคำนี้ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "vocab-parts-t06",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-parts",
+        "stem": "Heavy trucks used a small road day and night for years. It was built for only a few cars, and now it is full of holes.\n\nWhich word describes what happened to the road?",
+        "choices": [
+          "It was unused.",
+          "It was useless.",
+          "It was reusable.",
+          "It was overused."
+        ],
+        "answer": 3,
+        "steps": [
+          "สร้างไว้ให้รถไม่กี่คัน แต่ใช้ทั้งวันทั้งคืนหลายปี คือใช้มากเกินไป",
+          "มากเกินไป = over-",
+          "over + used = overused"
+        ],
+        "trap": "เห็นว่าถนนเป็นหลุมตอนนี้แล้วเลือก useless ทั้งที่โจทย์ถามว่าเกิดอะไรขึ้นกับถนน",
+        "why": [
+          "un- แปลว่าไม่ unused คือไม่มีใครใช้ แต่ถนนนี้มีรถวิ่งตลอด",
+          "-less แปลว่าไม่มี useless คือไม่มีประโยชน์ แต่รถใช้ถนนนี้มาหลายปี",
+          "re- อีกครั้ง -able ได้ คือใช้ซ้ำได้ เป็นข้อดี ไม่ได้อธิบายว่าทำไมถนนเป็นหลุม",
+          "over- แปลว่ามากเกินไป ถนนทำไว้ให้รถไม่กี่คัน แต่รถบรรทุกวิ่งทั้งวันทั้งคืน"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "vocab-parts-t07",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.word-parts",
+        "stem": "The doctor's handwriting was ______. Three people in the shop tried, but nobody could read one word.",
+        "choices": [
+          "illegible",
+          "legible",
+          "readable",
+          "reread"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำใบ้คือ nobody could read one word (ไม่มีใครอ่านออกสักคำ)",
+          "ต้องเป็นคำที่มีชิ้นแปลว่าไม่",
+          "illegible มี il- แปลว่าไม่ จึงเป็นคำเดียวที่เข้ากับเรื่อง"
+        ],
+        "trap": "ไม่รู้จัก illegible แล้วเลือก readable เพราะเห็นคำว่า read",
+        "why": [
+          "il- แปลว่าไม่ ประโยคหลังบอกว่าไม่มีใครอ่านได้ illegible จึงแปลว่าอ่านไม่ออก",
+          "ไม่มี il- แปลว่าอ่านออก ขัดกับที่ไม่มีใครอ่านได้",
+          "read (อ่าน) + able (ได้) คืออ่านได้ ขัดกับประโยคหลัง",
+          "re (อีกครั้ง) + read (อ่าน) คือถูกอ่านซ้ำ แต่ประโยคหลังบอกว่าไม่มีใครอ่านออกเลยสักคำ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-parts-t08",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.word-parts",
+        "stem": "Why do we write \"impatient\" but \"incorrect,\" when both parts mean \"not\"?",
+        "choices": [
+          "\"Patient\" is a person, so \"in\" becomes \"im.\"",
+          "\"Patient\" is a long word, so \"in\" becomes \"im.\"",
+          "\"Patient\" begins with p, so \"in\" becomes \"im.\"",
+          "\"Patient\" ends with t, so \"in\" becomes \"im.\""
+        ],
+        "answer": 2,
+        "steps": [
+          "in- เปลี่ยนหน้าตาตามตัวอักษรที่ตามมา",
+          "patient ขึ้นต้นด้วย p จึงเป็น im-",
+          "correct ขึ้นต้นด้วย c ยังใช้ in- เหมือนเดิม"
+        ],
+        "trap": "หาเหตุผลจากความหมายของคำ ทั้งที่กฎนี้ดูแค่ตัวอักษร",
+        "why": [
+          "patient แปลว่าคนไข้ได้ แต่ในคำนี้แปลว่าอดทน และการเปลี่ยนรูปดูที่ตัวอักษร",
+          "ความยาวไม่เกี่ยว correct กับ patient มีเจ็ดตัวอักษรเท่ากัน",
+          "in- เปลี่ยนเป็น im- เมื่ออยู่หน้า p เช่น impatient (ใจร้อน) ความหมายยังเป็นไม่",
+          "ดูตัวอักษรตัวแรกที่ตามหลังส่วนหน้า ไม่ใช่ตัวสุดท้าย และ correct ก็ลงท้ายด้วย t เหมือนกัน"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "vocab-parts-t09",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.word-parts",
+        "stem": "Which word names an action or a thing, not a person?",
+        "choices": [
+          "visitor",
+          "trainer",
+          "employee",
+          "treatment"
+        ],
+        "answer": 3,
+        "steps": [
+          "-or, -er, -ee มักเป็นคน",
+          "-ment เป็นชื่อเรียกเรื่องหรือการกระทำ",
+          "treatment = การรักษา"
+        ],
+        "trap": "เดาจากคำที่ไม่รู้จัก แทนที่จะดูส่วนท้าย",
+        "why": [
+          "visit (ไปเยือน) + -or คือผู้มาเยือน เป็นคน",
+          "train (ฝึก) + -er คือคนฝึก เป็นคน",
+          "employ (จ้าง) + -ee คือลูกจ้าง เป็นคน",
+          "treat (รักษา) + -ment คือการรักษา เป็นชื่อเรียกเรื่อง"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "vocab-parts-t10",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.word-parts",
+        "stem": "\"Visibility\" was poor on the mountain road, so all the cars drove slowly with their lights on.\n\nWhat was the problem?",
+        "choices": [
+          "The drivers could not stop.",
+          "The drivers could not see far.",
+          "The drivers had little money.",
+          "The drivers had heavy bags."
+        ],
+        "answer": 1,
+        "steps": [
+          "หารากในคำ visibility = vis แปลว่ามองเห็น",
+          "-ty ท้ายคำเป็นชื่อเรียกเรื่อง จึงแปลว่าการมองเห็น",
+          "เช็กกับเรื่อง รถวิ่งช้าและเปิดไฟ เพราะมองได้ไม่ไกล"
+        ],
+        "trap": "แปล poor ว่าจน แล้วหาคำตอบเรื่องเงิน",
+        "why": [
+          "แปลว่าหยุดรถไม่ได้ ไม่มีชิ้นไหนใน visibility แปลว่าหยุด",
+          "vis (มองเห็น) + ibil (ได้) + ity (ความ) คือความสามารถในการมองเห็น poor คือไม่ดี",
+          "poor แปลว่าจนได้ แต่ตรงนี้บอกว่าการมองเห็นไม่ดี ไม่ได้พูดถึงเงิน",
+          "ขนของหนักเป็นเรื่องของราก port ไม่ใช่ vis"
+        ],
+        "form": "choose"
       }
     ]
   }

@@ -1,0 +1,1264 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "grammar-whclause-p01",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "I don't know _____ the baby is crying. He has just eaten.",
+      "choices": [
+        "why",
+        "what",
+        "who",
+        "which"
+      ],
+      "answer": 0,
+      "steps": [
+        "เพิ่งกินอิ่ม แต่ร้อง สิ่งที่ไม่รู้คือเหตุ",
+        "ถามเหตุใช้ why",
+        "แปลว่า ฉันไม่รู้ว่าทำไมทารกร้องไห้ เขาเพิ่งกินไปเอง"
+      ],
+      "trap": "เห็น baby แล้วเลือก who",
+      "why": [
+        "เพิ่งกินไป จึงสงสัยว่าร้องเพราะอะไร",
+        "the baby is crying ครบแล้ว ไม่ขาดอะไรให้ what",
+        "รู้แล้วว่าใครร้อง คือ the baby",
+        "ไม่มีของให้เลือก"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p02",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "Tell me _____ you want for your birthday.",
+      "choices": [
+        "that",
+        "what",
+        "where",
+        "whose"
+      ],
+      "answer": 1,
+      "steps": [
+        "you want (คุณอยากได้ ...) ยังขาดของ",
+        "ใช้ what",
+        "แปลว่า บอกฉันหน่อยว่าอยากได้อะไรเป็นของขวัญวันเกิด"
+      ],
+      "trap": "แปลว่า บอกว่า แล้วเลือก that",
+      "why": [
+        "that ต้องตามด้วยข้อความที่ครบ แต่ want ยังขาด",
+        "want ขาดว่าอยากได้อะไร",
+        "where ถามสถานที่ ไม่ได้มาเป็นของที่อยากได้",
+        "หลัง whose ต้องมีคำนาม"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p03",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "I heard _____ you said, but I don't agree.",
+      "choices": [
+        "that",
+        "whether",
+        "what",
+        "which"
+      ],
+      "answer": 2,
+      "steps": [
+        "หลังช่องว่างคือ you said แล้วจบที่จุลภาค",
+        "ยังขาดว่าพูดอะไร ใช้ what",
+        "แปลว่า ฉันได้ยินที่คุณพูดแล้ว แต่ฉันไม่เห็นด้วย"
+      ],
+      "trap": "heard that คุ้นหู จึงไม่ดูว่าข้างหลังครบไหม",
+      "why": [
+        "ถ้าใช้ that ข้างหลังต้องครบ แต่ you said ยังขาด",
+        "whether ต้องตามด้วยข้อความที่ครบ",
+        "you said ขาดว่าพูดอะไร ใช้ what",
+        "ไม่มีคำนามข้างหน้าให้ which แทน"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p04",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "I heard _____ you said no to the job.",
+      "choices": [
+        "what",
+        "which",
+        "whose",
+        "that"
+      ],
+      "answer": 3,
+      "steps": [
+        "you said no to the job (คุณปฏิเสธงานนั้น) ครบแล้ว",
+        "ใช้ that แปลว่า ว่า",
+        "แปลว่า ฉันได้ยินว่าคุณปฏิเสธงานนั้น"
+      ],
+      "trap": "เห็น you said แล้วตอบ what โดยไม่อ่านต่อ",
+      "why": [
+        "said มี no ตามหลังแล้ว ไม่ขาดอะไรให้ what",
+        "ไม่มีคำนามข้างหน้าให้ which แทน",
+        "หลัง whose ต้องเป็นคำนาม you ไม่ใช่",
+        "you said no to the job ครบแล้ว ใช้ that"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p05",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "We will serve the food when the guests _____.",
+      "choices": [
+        "arrive",
+        "will arrive",
+        "arrived",
+        "arriving"
+      ],
+      "answer": 0,
+      "steps": [
+        "แปลดู เราจะเสิร์ฟอาหาร ตอนที่ แขกมาถึง",
+        "when ที่แปลว่า ตอนที่ ใช้ V1 คือ arrive",
+        "แปลว่า เราจะเสิร์ฟอาหารตอนที่แขกมาถึง"
+      ],
+      "trap": "สองเรื่องยังไม่เกิด จึงใส่ will ทั้งสองครึ่ง",
+      "why": [
+        "when แปลว่า ตอนที่ ใช้ V1",
+        "when ที่แปลว่า ตอนที่ ใส่ will ไม่ได้",
+        "arrived เป็นอดีต แต่ครึ่งหน้าเป็น will serve",
+        "หลัง the guests ต้องเป็นกริยาที่ครบ"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p06",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "I'm not sure when the guests _____. They didn't say.",
+      "choices": [
+        "will they arrive",
+        "arriving",
+        "will arrive",
+        "to arrive"
+      ],
+      "answer": 2,
+      "steps": [
+        "I'm not sure (ไม่แน่ใจ) ว่าแขกจะมา เมื่อไร",
+        "when ตัวนี้ถามเวลา ใส่ will ได้",
+        "แปลว่า ฉันไม่แน่ใจว่าแขกจะมาถึงเมื่อไร เขาไม่ได้บอกไว้"
+      ],
+      "trap": "จำแค่ว่าหลัง when ห้ามมี will",
+      "why": [
+        "มีประธาน the guests แล้ว ใส่ they อีกจะซ้ำ",
+        "หลัง the guests ต้องเป็นกริยาที่ครบ",
+        "when แปลว่า เมื่อไร เป็นคำถามที่ซ่อนอยู่ ใส่ will ได้",
+        "หลังประธานใช้ to arrive ไม่ได้"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p07",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "Do you know _____ this bag costs? It looks expensive.",
+      "choices": [
+        "how many",
+        "how long",
+        "how often",
+        "how much"
+      ],
+      "answer": 3,
+      "steps": [
+        "ประโยคหลังบอกว่าดูแพง จึงถามราคา",
+        "ราคาใช้ how much",
+        "แปลว่า คุณรู้ไหมว่ากระเป๋าใบนี้ราคาเท่าไร ดูแพงนะ"
+      ],
+      "trap": "แยก how much กับ how many ไม่ออก",
+      "why": [
+        "how many ต้องตามด้วยคำนามที่นับได้",
+        "how long ถามความยาวหรือระยะเวลา",
+        "how often ถามว่าบ่อยแค่ไหน",
+        "cost (มีราคา) ถามราคาใช้ how much"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p08",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "I can't decide _____ shirt to buy, the blue one or the white one.",
+      "choices": [
+        "who",
+        "which",
+        "where",
+        "how"
+      ],
+      "answer": 1,
+      "steps": [
+        "มีเสื้อสองตัวให้เลือก สีน้ำเงินหรือสีขาว",
+        "เลือกอันไหน ใช้ which ตามด้วย shirt",
+        "แปลว่า ฉันตัดสินใจไม่ได้ว่าจะซื้อเสื้อตัวไหน สีน้ำเงินหรือสีขาว"
+      ],
+      "trap": "คิดว่า which ใช้แปลว่า ซึ่ง อย่างเดียว",
+      "why": [
+        "who ถามหาคน และไม่ตามด้วยคำนาม",
+        "มีให้เลือกสองตัว ใช้ which + คำนาม",
+        "where ถามสถานที่",
+        "how ตามด้วย shirt ไม่ได้"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p09",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "Tell me what your new flat _____. Is it big?",
+      "choices": [
+        "looks",
+        "does it like",
+        "is it like",
+        "is like"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำถามจริงคือ What is your new flat like? (ห้องใหม่เป็นอย่างไร)",
+        "ซ่อนแล้วประธานมาก่อน ได้ what your new flat is like",
+        "แปลว่า เล่าให้ฟังหน่อยว่าห้องใหม่เป็นอย่างไร ใหญ่ไหม"
+      ],
+      "trap": "แปล like ว่า ชอบ",
+      "why": [
+        "looks ต้องมี like ด้วย คือ looks like",
+        "เรียงแบบคำถามจริง และ like จะแปลว่า ชอบ",
+        "มีประธาน your new flat แล้ว ใส่ it อีกจะซ้ำ",
+        "what ... is like แปลว่า เป็นอย่างไร"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p10",
+      "skill": "en-grammar",
+      "level": 1,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "She _____ sorry and closed the door.",
+      "choices": [
+        "said",
+        "told",
+        "asked",
+        "spoke"
+      ],
+      "answer": 0,
+      "steps": [
+        "ขอโทษในภาษาอังกฤษคือ say sorry",
+        "อดีตของ say คือ said",
+        "แปลว่า เธอพูดขอโทษแล้วปิดประตู"
+      ],
+      "trap": "คิดว่า told แทน said ได้ทุกที่",
+      "why": [
+        "ขอโทษใช้ say sorry ทั้งก้อน",
+        "told ต้องมีคนฟังตามหลัง",
+        "asked แปลว่า ถามหรือขอ ไม่ใช้กับ sorry",
+        "spoke ไม่ตามด้วย sorry"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p11",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "He _____ to me that he didn't like his job.",
+      "choices": [
+        "told",
+        "said",
+        "asked",
+        "talked"
+      ],
+      "answer": 1,
+      "steps": [
+        "หลังช่องว่างคือ to me มี to คั่น",
+        "ใช้ said to me",
+        "แปลว่า เขาบอกฉันว่าไม่ชอบงานที่ทำ"
+      ],
+      "trap": "เห็น me แล้วเลือก told โดยไม่ดู to",
+      "why": [
+        "told ไม่มี to ต้องเป็น told me",
+        "มี to คั่นหน้าคนฟัง ใช้ said",
+        "asked ไม่ตามด้วย to me และตรงนี้ไม่ใช่คำถาม",
+        "talked to me ได้ แต่ไม่ตามด้วย that"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p12",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "My boss asked me _____ late again.",
+      "choices": [
+        "don't be",
+        "not be",
+        "not to be",
+        "not being"
+      ],
+      "answer": 2,
+      "steps": [
+        "หัวหน้าพูดว่า Please don't be late again.",
+        "เล่าต่อเป็น asked me not to be late",
+        "แปลว่า หัวหน้าขอไม่ให้ฉันมาสายอีก"
+      ],
+      "trap": "เอา don't มาต่อทั้งอย่างนั้น",
+      "why": [
+        "don't be เป็นคำที่หัวหน้าพูดจริง พอเล่าต่อต้องเปลี่ยน",
+        "ขาด to",
+        "ขอไม่ให้ทำ ใช้ asked + คน + not to + V1",
+        "หลัง asked + คน ใช้ to + V1"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p13",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "The officer asked me _____ I was from and _____ I had a passport.",
+      "choices": [
+        "where / that",
+        "where / whether",
+        "what / whether",
+        "who / that"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำถามแรก Where are you from? คงคำว่า where ไว้",
+        "คำถามที่สอง Do you have a passport? ตอบว่าใช่หรือไม่ใช่ จึงใช้ whether",
+        "แปลว่า เจ้าหน้าที่ถามว่าฉันมาจากไหน และมีพาสปอร์ตไหม"
+      ],
+      "trap": "ใช้ that เพราะไทยพูดว่า ถามว่า",
+      "why": [
+        "หลัง asked เล่าคำถามด้วย that ไม่ได้",
+        "ถามที่มาใช้ where ส่วนมีพาสปอร์ตไหม ใช้ whether",
+        "ช่องแรก from ใช้กับสถานที่ ถามว่ามาจากไหน ต้องใช้ where",
+        "ผิดทั้งสองช่อง มาจากไหนใช้ where และมีไหมใช้ whether"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p14",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "I know why are they late.",
+        "I know why do they are late.",
+        "I know why late they are.",
+        "I know why they are late."
+      ],
+      "answer": 3,
+      "steps": [
+        "I know + คำถามที่ซ่อนอยู่",
+        "เรียง why + ประธาน + กริยา",
+        "แปลว่า ฉันรู้ว่าทำไมพวกเขามาสาย"
+      ],
+      "trap": "อ่าน why are they late แล้วลื่นหู",
+      "why": [
+        "เรียงแบบคำถามจริง",
+        "do ไม่มีในคำถามที่ซ่อนอยู่ และชนกับ are",
+        "late ต้องอยู่หลัง are",
+        "ซ่อนหลัง I know ประธาน they มาก่อน are"
+      ],
+      "form": "choose",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p15",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "Ben said, \"I am not hungry.\"\n\nWhich sentence says the same thing?",
+      "choices": [
+        "Ben said that he wasn't hungry.",
+        "Ben said that I wasn't hungry.",
+        "Ben told that he wasn't hungry.",
+        "Ben said that he didn't hungry."
+      ],
+      "answer": 0,
+      "steps": [
+        "คนพูดคือเบน I จึงกลายเป็น he",
+        "am not ถอยเป็น wasn't",
+        "แปลว่า เบนบอกว่าเขาไม่หิว"
+      ],
+      "trap": "ลืมเปลี่ยน I",
+      "why": [
+        "I เป็น he และ am not เป็น wasn't",
+        "I ในคำพูดคือเบน เล่าต่อต้องเป็น he",
+        "told ต้องมีคนฟังตามหลัง",
+        "hungry เป็นคำคุณศัพท์ ต้องใช้ was ไม่ใช่ did"
+      ],
+      "form": "choose",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p16",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "\"I wonder if Ann is at home.\"\n\nWhat does the speaker mean?",
+      "choices": [
+        "I will go there if Ann is at home.",
+        "I know that Ann is at home.",
+        "I don't know whether Ann is at home.",
+        "I'm sure that Ann is not at home."
+      ],
+      "answer": 2,
+      "steps": [
+        "wonder แปลว่า สงสัย อยากรู้",
+        "if หลัง wonder แปลว่า หรือเปล่า เท่ากับ whether",
+        "แปลว่า ฉันสงสัยว่าแอนอยู่บ้านไหม"
+      ],
+      "trap": "เห็น if แล้วแปลว่า ถ้า ทุกครั้ง",
+      "why": [
+        "if ตัวนี้ไม่ได้แปลว่า ถ้า",
+        "wonder คือสงสัย ยังไม่รู้",
+        "if ตัวนี้แปลว่า หรือเปล่า",
+        "wonder คือยังไม่แน่ใจ"
+      ],
+      "form": "choose",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p17",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "\"I don't remember _____.\"\n\nWhich words do NOT fit the blank?",
+      "choices": [
+        "who did he tell",
+        "what he told me",
+        "where I heard it",
+        "who told me"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำถามที่ซ่อนอยู่ไม่มี did และประธานมาก่อนกริยา",
+        "who did he tell ต้องเปลี่ยนเป็น who he told",
+        "แปลว่า ฉันจำไม่ได้ว่าเขาบอกใคร"
+      ],
+      "trap": "เห็น who told me ไม่มี did แล้วคิดว่าผิด",
+      "why": [
+        "เรียงแบบคำถามจริง ต้องเป็น who he told",
+        "ประธาน he มาก่อน told ถูกแล้ว",
+        "ประธาน I มาก่อน heard ถูกแล้ว",
+        "who เป็นคนบอกเอง ถูกแล้ว"
+      ],
+      "form": "not",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p18",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "\"The nurse told _____.\"\n\nWhich words do NOT fit the blank?",
+      "choices": [
+        "us to wait",
+        "that we had to wait",
+        "the children a story",
+        "him that he had to wait"
+      ],
+      "answer": 1,
+      "steps": [
+        "หลัง told ต้องมีคนฟัง ยกเว้นก้อนอย่าง tell a story",
+        "that we had to wait ไม่มีคนฟัง ต้องใช้ said แทน",
+        "แปลว่า พยาบาลบอกว่าเราต้องรอ"
+      ],
+      "trap": "เห็น that แล้วคิดว่าใช้กับ told ได้เลย",
+      "why": [
+        "told + คน + to + V1 ถูกแล้ว",
+        "told ขาดคนฟัง ต้องเป็น told us that",
+        "told + คน + เรื่อง ถูกแล้ว",
+        "told + คน + that ถูกแล้ว"
+      ],
+      "form": "not",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p19",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "\"Nobody told me _____ the party is.\"\n\nWhich words fit the blank?\n\n(1) where\n(2) that\n(3) when\n(4) what time",
+      "choices": [
+        "(1) and (3)",
+        "(1) and (2)",
+        "All four",
+        "(1), (3) and (4)"
+      ],
+      "answer": 3,
+      "steps": [
+        "the party is (งานเลี้ยงอยู่หรือจัด ...) ยังขาดที่หรือเวลา",
+        "where, when, what time เติมได้ ส่วน that เติมอะไรไม่ได้",
+        "แปลว่า ไม่มีใครบอกฉันว่างานเลี้ยงจัดที่ไหน เมื่อไร หรือกี่โมง"
+      ],
+      "trap": "ไทยพูดว่า บอกว่า จึงคิดว่า that ใช้ได้",
+      "why": [
+        "what time แปลว่า กี่โมง ใช้ได้เหมือน when",
+        "that ต้องตามด้วยข้อความที่ครบ แต่ the party is ยังขาด",
+        "that ใช้ไม่ได้ เพราะ the party is ยังไม่ครบความ",
+        "ถามที่และเวลาของงานเลี้ยงได้ทั้งสามคำ"
+      ],
+      "form": "statements",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p20",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "\"Last Monday Kim said that she would call me the next day.\"\n\nWhat is true?\n\n(1) Kim said, \"I will call you tomorrow.\"\n(2) Kim called me on Sunday.\n(3) Kim planned to call me on Tuesday.",
+      "choices": [
+        "(1) and (2)",
+        "(3) only",
+        "(1) and (3)",
+        "(2) only"
+      ],
+      "answer": 2,
+      "steps": [
+        "คิมพูดวันจันทร์ว่า I will call you tomorrow.",
+        "เล่าต่อ will เป็น would และ tomorrow เป็น the next day",
+        "วันถัดจากวันจันทร์คือวันอังคาร"
+      ],
+      "trap": "คิดว่า would เป็นอดีต จึงแปลว่าโทรมาแล้ว",
+      "why": [
+        "the next day คือวันถัดไป ไม่ใช่วันก่อนหน้า",
+        "(1) ก็จริง เพราะเป็นคำที่คิมพูดตอนนั้น",
+        "would มาจาก will และ the next day คือวันอังคาร",
+        "คิมพูดถึงวันถัดไป ยังไม่ได้บอกว่าโทรมาแล้ว"
+      ],
+      "form": "statements",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p21",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "(1) I know why he left.\n(2) I know why did he leave.\n(3) Why did he leave?\n(4) Do you know why he left?\n\nHow many of these sentences are correct?",
+      "choices": [
+        "Two",
+        "Four",
+        "One",
+        "Three"
+      ],
+      "answer": 3,
+      "steps": [
+        "(3) ถามตรง ๆ ใช้ did he leave",
+        "(1) กับ (4) ซ่อนหลัง know ใช้ he left ส่วน (2) ซ่อนแล้วยังมี did จึงผิด",
+        "แปลว่า ทำไมเขาไป"
+      ],
+      "trap": "คิดว่า (4) เป็นคำถาม จึงต้องมี did ข้างหลัง",
+      "why": [
+        "(3) เป็นคำถามจริง ใช้ did ถูก และ (4) ส่วนที่ซ่อนเรียงถูก",
+        "(2) มี did ในคำถามที่ซ่อนอยู่",
+        "นอกจาก (1) ยังมี (3) กับ (4)",
+        "ถูกคือ (1) (3) (4)"
+      ],
+      "form": "count",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p22",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "Which two go together?",
+      "choices": [
+        "What does she do? / I don't know what she does.",
+        "Where did he go? / I don't know where he go.",
+        "Is it open? / I don't know is it open.",
+        "Who is he? / I don't know who is he."
+      ],
+      "answer": 0,
+      "steps": [
+        "เปลี่ยนคำถามจริงเป็นแบบซ่อน ประธานมาก่อน ไม่มีตัวช่วยที่ยืมมา",
+        "does she do กลายเป็น she does",
+        "แปลว่า ฉันไม่รู้ว่าเธอทำงานอะไร"
+      ],
+      "trap": "ตัด did ออก แล้วลืมเปลี่ยน go เป็น went",
+      "why": [
+        "ตัด does หน้า she แล้วกริยาเติม es",
+        "go ต้องเป็น went เพราะเป็นอดีต",
+        "ขาด whether และต้องเรียง it is open",
+        "ต้องเรียง who he is"
+      ],
+      "form": "match",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p23",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "Which two go together?",
+      "choices": [
+        "\"I will come tomorrow.\" / She said she would come the day before.",
+        "\"Do you drive?\" / She asked me do I drive.",
+        "\"I lost it yesterday.\" / She said she had lost it the day before.",
+        "\"Wait here.\" / She told me waiting there."
+      ],
+      "answer": 2,
+      "steps": [
+        "เทียบทั้งกริยาและคำบอกเวลา",
+        "yesterday (เมื่อวาน) พอเล่าทีหลังเป็น the day before (วันก่อนหน้านั้น)",
+        "แปลว่า เธอบอกว่าทำมันหายเมื่อวันก่อนหน้านั้น"
+      ],
+      "trap": "ดูแค่ would แล้วไม่ดูคำบอกเวลา",
+      "why": [
+        "tomorrow ต้องเป็น the next day",
+        "ต้องเป็น if I drove ไม่มี do",
+        "lost ถอยเป็น had lost และ yesterday เป็น the day before",
+        "คำสั่งต้องเป็น to wait there"
+      ],
+      "form": "match",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p24",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "\"Could you tell me where is the bank?\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"where\" to \"what.\"",
+        "Change \"is the bank\" to \"the bank is.\"",
+        "Change \"tell\" to \"say.\"",
+        "Change \"is the bank\" to \"does the bank.\""
+      ],
+      "answer": 1,
+      "steps": [
+        "Could you tell me ใช้ตัวช่วยไปแล้ว",
+        "where the bank is เรียงแบบบอกเล่า",
+        "แปลว่า ช่วยบอกหน่อยได้ไหมว่าธนาคารอยู่ไหน"
+      ],
+      "trap": "ไม่เห็นว่าผิด เพราะคำถามจริงพูดว่า Where is the bank?",
+      "why": [
+        "ถามที่ตั้งใช้ where ถูกแล้ว",
+        "ซ่อนหลัง Could you tell me ประธานมาก่อน",
+        "มี me เป็นคนฟังติดมา ใช้ tell ถูกแล้ว",
+        "does ไม่มีในคำถามที่ซ่อนอยู่ และประโยคจะไม่มีกริยา"
+      ],
+      "form": "error",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p25",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "\"He said me that the shop was closed.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"said\" to \"told to.\"",
+        "Change \"was\" to \"were.\"",
+        "Change \"said\" to \"told.\"",
+        "Change \"that\" to \"what.\""
+      ],
+      "answer": 2,
+      "steps": [
+        "said ตามด้วยคนฟังเลยไม่ได้",
+        "เปลี่ยนเป็น told me หรือ said to me",
+        "แปลว่า เขาบอกฉันว่าร้านปิดแล้ว"
+      ],
+      "trap": "รู้ว่าต้องใช้ told แต่เติม to ด้วย",
+      "why": [
+        "told ไม่มี to ก่อนคนฟัง",
+        "the shop มีร้านเดียว ใช้ was ถูกแล้ว",
+        "มี me ตามมาเลย ใช้ told",
+        "the shop was closed ครบแล้ว ใช้ that ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p26",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "Dao writes: \"A man stopped me at the station. He asked me what time was it. I told him that my watch had stopped. He thanked me and said that he was late.\"\n\nWhich words must she change?",
+      "choices": [
+        "what time was it",
+        "I told him that",
+        "my watch had stopped",
+        "said that he was late"
+      ],
+      "answer": 0,
+      "steps": [
+        "หาคำถามที่ซ่อนอยู่หลัง asked me",
+        "was it ต้องสลับเป็น it was",
+        "แปลว่า เขาถามฉันว่ากี่โมงแล้ว"
+      ],
+      "trap": "เห็น had stopped ดูยาว แล้วคิดว่าผิด",
+      "why": [
+        "คำถามที่เล่าต่อ ต้องเป็น what time it was",
+        "มีคนฟัง him ใช้ told ถูกแล้ว",
+        "นาฬิกาหยุดก่อนที่จะบอก ใช้ had stopped ถูกแล้ว",
+        "ไม่มีคนฟัง ใช้ said ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p27",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "Which sentence has a mistake?",
+      "choices": [
+        "Tell me when you will get there.",
+        "I will phone you when I will get there.",
+        "I don't know if he will get there today.",
+        "If he gets there early, he will wait."
+      ],
+      "answer": 1,
+      "steps": [
+        "แปล when กับ if ทีละประโยค",
+        "โทรหา ตอนที่ ฉันไปถึง ใช้ V1 คือ get",
+        "แปลว่า ฉันจะโทรหาคุณตอนที่ไปถึง"
+      ],
+      "trap": "เห็น will หลัง if แล้วคิดว่าผิดเสมอ",
+      "why": [
+        "when แปลว่า เมื่อไร ใส่ will ได้",
+        "when แปลว่า ตอนที่ ต้องเป็น when I get there",
+        "if แปลว่า หรือเปล่า ใส่ will ได้",
+        "if แปลว่า ถ้า ใช้ V1 ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p28",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "\"She told us to wait.\"\n\nWhy do we say \"told,\" not \"said\"?",
+      "choices": [
+        "She spoke in the past.",
+        "She did not use many words.",
+        "There is more than one of us.",
+        "The word \"us\" comes right after it."
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูคำที่ติดหลัง คือ us เป็นคนฟัง",
+        "said us ใช้ไม่ได้ ต้องใช้ told us",
+        "แปลว่า เธอบอกให้เรารอ"
+      ],
+      "trap": "คิดว่า told กับ said ต่างกันที่เวลา",
+      "why": [
+        "said ก็เป็นอดีตเหมือนกัน",
+        "พูดสั้นหรือยาวไม่ได้เป็นคนเลือกคำนี้",
+        "คนเดียวก็ใช้ told เช่น told me",
+        "told ตามด้วยคนฟังได้เลย"
+      ],
+      "form": "reason",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p29",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "\"What he wants is a new bike.\"\n\nWhy do we say \"What,\" not \"That\"?",
+      "choices": [
+        "Something is missing after \"wants.\"",
+        "The sentence is a question.",
+        "A bike is not a person.",
+        "\"That\" never begins a sentence."
+      ],
+      "answer": 0,
+      "steps": [
+        "he wants (เขาอยากได้ ...) ยังขาดคำนาม",
+        "What แปลว่า สิ่งที่ มาเป็นคำที่ขาด ส่วน that ต้องตามด้วยข้อความที่ครบ",
+        "แปลว่า สิ่งที่เขาอยากได้คือจักรยานคันใหม่"
+      ],
+      "trap": "เห็น What แล้วคิดว่าเป็นคำถาม",
+      "why": [
+        "he wants ขาดว่าอยากได้อะไร What มาเป็นคำที่ขาด",
+        "ไม่มีเครื่องหมายคำถาม เป็นประโยคบอกเล่า",
+        "ถ้าเป็นคนก็ยังต้องดูว่าข้างหลังขาดไหม",
+        "That ขึ้นต้นประโยคได้ เช่น That is my bike."
+      ],
+      "form": "reason",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p30",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "A: \"He told me to go.\"\nB: \"He told me that he had to go.\"\n\nWho has to go?",
+      "choices": [
+        "A: \"he\"; B: the speaker",
+        "A: the speaker; B: the speaker",
+        "A: \"he\"; B: \"he\"",
+        "A: the speaker; B: \"he\""
+      ],
+      "answer": 3,
+      "steps": [
+        "A told me to go เป็นคำสั่ง คนไปคือฉัน (the speaker คนพูด)",
+        "B that he had to go คนไปคือเขา"
+      ],
+      "trap": "เห็น He told me เหมือนกัน แล้วตอบเหมือนกัน",
+      "why": [
+        "สลับกัน ใน A คนที่โดนสั่งคือ me",
+        "ใน B ประธานของ had to go คือ he",
+        "ใน A told me to go คือบอกให้ฉันไป",
+        "A เขาสั่งให้ฉันไป B เขาบอกว่าตัวเขาต้องไป"
+      ],
+      "form": "compare",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p31",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "A: \"Do you know who Lek called?\"\nB: \"Do you know who called Lek?\"\n\nIn which sentence did Lek make the call?",
+      "choices": [
+        "Only B",
+        "Only A",
+        "Both A and B",
+        "Neither A nor B"
+      ],
+      "answer": 1,
+      "steps": [
+        "A คำถามจริงคือ Who did Lek call? (เล็กโทรหาใคร)",
+        "B คำถามจริงคือ Who called Lek? (ใครโทรหาเล็ก)",
+        "คนโทรคือเล็กใน A"
+      ],
+      "trap": "เห็น who เป็นคำแรก แล้วคิดว่า who เป็นคนทำเสมอ",
+      "why": [
+        "ใน B who เป็นประธานของ called คนอื่นโทรหาเล็ก",
+        "หลัง who มี Lek มาก่อน called เล็กเป็นคนโทร",
+        "ใน B เล็กเป็นคนรับสาย",
+        "ใน A มี Lek called คือเล็กโทร"
+      ],
+      "form": "compare",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p32",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "A: \"Pat says that she is ill.\"\nB: \"Pat said that she had been ill.\"\n\nWhich sentence tells us that Pat feels ill now?",
+      "choices": [
+        "Only B",
+        "Both A and B",
+        "Only A",
+        "Neither A nor B"
+      ],
+      "answer": 2,
+      "steps": [
+        "A แปลว่า แพทบอกว่าเธอป่วยอยู่",
+        "B แปลว่า แพทบอกว่าก่อนหน้านั้นเธอป่วย",
+        "ป่วยตอนนี้มีแค่ A"
+      ],
+      "trap": "เห็นคำว่า ill ทั้งสองประโยค แล้วไม่ดูเวลา",
+      "why": [
+        "had been ill คือป่วยก่อนที่จะมาบอก",
+        "B พูดถึงตอนก่อนหน้านั้น ไม่ได้บอกว่าตอนนี้ป่วย",
+        "says และ is เป็นเรื่องตอนนี้",
+        "A ใช้ is บอกว่าตอนนี้ป่วย"
+      ],
+      "form": "compare",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p33",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "Put these words in the right order. The sentence is a question.\n\nhow much / me / costs / you / can / the ticket / tell",
+      "choices": [
+        "Can you tell me how much the ticket costs?",
+        "Can you tell me how much costs the ticket?",
+        "Can you tell how much me the ticket costs?",
+        "Can tell you me how much the ticket costs?"
+      ],
+      "answer": 0,
+      "steps": [
+        "เริ่มที่ Can you tell me",
+        "ตามด้วย how much + ประธาน + กริยา",
+        "แปลว่า บอกหน่อยได้ไหมว่าตั๋วราคาเท่าไร"
+      ],
+      "trap": "วาง costs ติดกับ how much",
+      "why": [
+        "ส่วนที่ซ่อนเรียง the ticket costs",
+        "the ticket ต้องมาก่อน costs",
+        "me ต้องติดหลัง tell",
+        "you ต้องอยู่ระหว่าง Can กับ tell"
+      ],
+      "form": "order",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p34",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "Put these words in the right order.\n\nnot / run / us / the teacher / told / to",
+      "choices": [
+        "The teacher not told us to run.",
+        "The teacher told not us to run.",
+        "The teacher told us not to run.",
+        "The teacher told us run not to."
+      ],
+      "answer": 2,
+      "steps": [
+        "ครูพูดว่า Don't run. (อย่าวิ่ง)",
+        "เล่าต่อเป็น told us not to run",
+        "แปลว่า ครูบอกเราว่าอย่าวิ่ง"
+      ],
+      "trap": "วาง not ไว้หน้า told",
+      "why": [
+        "not วางหน้า told เดี่ยว ๆ ไม่ได้",
+        "us ต้องติดหลัง told",
+        "told + คน + not to + V1",
+        "run ต้องอยู่หลัง to"
+      ],
+      "form": "order",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p35",
+      "skill": "en-grammar",
+      "level": 2,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "You are in a new town. You want to take a train. You stop a woman in the street.\n\nWhat do you ask her?",
+      "choices": [
+        "Excuse me, do you know where is the station?",
+        "Excuse me, do you know where the station is?",
+        "Excuse me, do you know where does the station is?",
+        "Excuse me, do you know what the station is?"
+      ],
+      "answer": 1,
+      "steps": [
+        "อยากรู้ที่ตั้ง ใช้ where",
+        "หลัง do you know เรียง the station is",
+        "แปลว่า ขอโทษนะ คุณรู้ไหมว่าสถานีอยู่ไหน"
+      ],
+      "trap": "เอาคำถาม Where is the station? มาต่อทั้งก้อน",
+      "why": [
+        "is ต้องอยู่หลัง the station",
+        "ซ่อนหลัง do you know ประธานมาก่อน is",
+        "does ไม่มีในคำถามที่ซ่อนอยู่",
+        "what the station is แปลว่า สถานีคืออะไร"
+      ],
+      "form": "case",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p36",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "Nina calls you: \"I can't come to work. My son is ill.\" The next day your boss asks what she said.\n\nWhat do you tell him?",
+      "choices": [
+        "Nina said me she couldn't come because her son was ill.",
+        "Nina said she couldn't come because my son was ill.",
+        "Nina told she couldn't come because her son was ill.",
+        "Nina said she couldn't come because her son was ill."
+      ],
+      "answer": 3,
+      "steps": [
+        "can't เป็น couldn't และ is เป็น was",
+        "my son ของนีนา เล่าต่อเป็น her son",
+        "แปลว่า นีนาบอกว่ามาไม่ได้ เพราะลูกชายป่วย"
+      ],
+      "trap": "ถอยเวลาครบ แต่ลืมเปลี่ยน my",
+      "why": [
+        "said ตามด้วย me เลยไม่ได้",
+        "my son จะกลายเป็นลูกชายของคุณเอง",
+        "told ต้องมีคนฟังตามหลัง",
+        "I เป็น she, my เป็น her และถอยเวลา"
+      ],
+      "form": "case",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p37",
+      "skill": "en-grammar",
+      "level": 3,
+      "pattern": "en-grammar.reported-speech",
+      "stem": "The missing word is \"told.\"\n\nWhich sentence is it?",
+      "choices": [
+        "The boy _____ the truth in the end.",
+        "The boy _____ hello to all of us.",
+        "The boy _____ that he was sorry.",
+        "The boy _____ for some water."
+      ],
+      "answer": 0,
+      "steps": [
+        "told มีคนฟังตามหลัง หรืออยู่ในก้อน tell the truth, tell a story, tell a lie",
+        "the truth (ความจริง) อยู่หลังช่องว่าง",
+        "แปลว่า สุดท้ายเด็กก็พูดความจริง"
+      ],
+      "trap": "ไม่เห็นคนฟังในประโยคไหนเลย แล้วเดา",
+      "why": [
+        "tell the truth เป็นก้อนที่ไม่ต้องมีคนฟัง",
+        "ทักทายใช้ say hello",
+        "ไม่มีคนฟัง ตามด้วย that ใช้ said",
+        "ขอของใช้ asked for"
+      ],
+      "form": "reverse",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p38",
+      "skill": "en-grammar",
+      "level": 4,
+      "pattern": "en-grammar.wh-clause",
+      "stem": "The missing word is \"whether.\"\n\nWhich sentence is it?",
+      "choices": [
+        "I know _____ he wants. He wants tea.",
+        "I asked him _____ he wanted tea or coffee.",
+        "I am glad _____ he wanted tea. I had no coffee.",
+        "This is _____ he drinks tea: it helps him sleep."
+      ],
+      "answer": 1,
+      "steps": [
+        "whether แปลว่า หรือเปล่า ใช้เมื่อข้างหลังครบ และยังไม่รู้คำตอบ",
+        "ถามเขาว่าจะเอาชาหรือกาแฟ ยังไม่รู้",
+        "แปลว่า ฉันถามเขาว่าอยากได้ชาหรือกาแฟ"
+      ],
+      "trap": "เห็น tea ทุกประโยค แล้วไม่ดูว่ารู้คำตอบหรือยัง",
+      "why": [
+        "he wants ขาดของ ใช้ what",
+        "he wanted tea or coffee ครบแล้ว และยังไม่รู้คำตอบ",
+        "รู้แล้วว่าเขาเอาชา ไม่ได้สงสัย ใช้ that",
+        "ข้างหลังบอกเหตุ ใช้ why"
+      ],
+      "form": "reverse",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p39",
+      "skill": "en-grammar",
+      "pattern": "en-grammar.reported-speech",
+      "level": 3,
+      "stem": "It is important that the front door _____ locked at night.",
+      "choices": [
+        "being",
+        "be",
+        "to be",
+        "been"
+      ],
+      "answer": 1,
+      "steps": [
+        "It is important that (สำคัญที่) ตามด้วยประธาน the front door",
+        "อยากให้เป็นแบบนั้น ใช้ V1 ของ is คือ be",
+        "แปลว่า สิ่งสำคัญคือประตูหน้าต้องล็อกตอนกลางคืน"
+      ],
+      "trap": "be เดี่ยว ๆ ดูไม่คุ้นตา จึงเลือก to be",
+      "why": [
+        "หลังประธาน the front door ต้องเป็นกริยาที่ครบ being เดี่ยว ๆ ไม่ได้",
+        "อยากให้เป็นแบบนั้น หลัง It is important that ใช้ V1 คือ be",
+        "หลัง that + ประธาน ใช้ to be ไม่ได้",
+        "been ต้องมี has หรือ have อยู่ข้างหน้า"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p40",
+      "skill": "en-grammar",
+      "pattern": "en-grammar.reported-speech",
+      "level": 4,
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "The teacher insisted Nid to wait outside.",
+        "The teacher insisted that Nid waiting outside.",
+        "The teacher insisted that Nid to wait outside.",
+        "The teacher insisted that Nid wait outside."
+      ],
+      "answer": 3,
+      "steps": [
+        "insisted แปลว่า ยืนกรานว่าต้อง คือครูอยากให้นิดทำ",
+        "ใช้ that + Nid + V1 คือ wait",
+        "แปลว่า ครูยืนกรานให้นิดรอข้างนอก"
+      ],
+      "trap": "เห็น Nid wait ไม่มี s แล้วคิดว่าผิด",
+      "why": [
+        "insist ไม่ตามด้วยคน + to",
+        "หลังประธาน Nid ต้องเป็นกริยาที่ครบ",
+        "มี that กับประธานแล้ว ใส่ to ไม่ได้",
+        "insisted that + ประธาน + V1 ใช้ wait ไม่เติม s"
+      ],
+      "form": "choose",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p41",
+      "skill": "en-grammar",
+      "pattern": "en-grammar.reported-speech",
+      "level": 4,
+      "stem": "\"The doctor recommended that she _____.\"\n\nWhich words fit the blank?\n\n(1) rest\n(2) to rest\n(3) should rest\n(4) resting",
+      "choices": [
+        "(1) and (3)",
+        "(1) only",
+        "(2) and (3)",
+        "(1) and (4)"
+      ],
+      "answer": 0,
+      "steps": [
+        "recommended that (แนะนำว่า) ตามด้วยประธาน she",
+        "ใช้ rest (พัก) เฉย ๆ หรือ should rest ก็ได้ ส่วน to rest กับ resting ต่อจาก she ไม่ได้",
+        "แปลว่า หมอแนะนำให้เธอพัก"
+      ],
+      "trap": "เห็น she แล้วตัด rest ทิ้งเพราะไม่มี s",
+      "why": [
+        "แนะนำให้ทำ ใช้ V1 เฉย ๆ หรือใส่ should ก็ได้",
+        "should rest ก็ใช้ได้ แปลว่า ควรพัก",
+        "หลัง that she ใช้ to rest ไม่ได้",
+        "resting เดี่ยว ๆ ไม่ใช่กริยาที่ครบ"
+      ],
+      "form": "statements",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p42",
+      "skill": "en-grammar",
+      "pattern": "en-grammar.reported-speech",
+      "level": 3,
+      "stem": "Everyone knows that Ann _____ to work on foot.",
+      "choices": [
+        "go",
+        "going",
+        "goes",
+        "to go"
+      ],
+      "answer": 2,
+      "steps": [
+        "know that (รู้ว่า) บอกเรื่องจริง ไม่ได้ขอให้แอนทำอะไร",
+        "ใช้กริยาตามปกติ แอนคนเดียว ใช้ goes",
+        "แปลว่า ทุกคนรู้ว่าแอนเดินไปทำงาน"
+      ],
+      "trap": "จำว่าหลัง that ใช้ V1 เฉย ๆ ทุกครั้ง",
+      "why": [
+        "go เฉย ๆ ใช้หลัง suggest that ที่อยากให้ทำ ไม่ใช่หลัง know that",
+        "หลังประธาน Ann ต้องเป็นกริยาที่ครบ",
+        "knows แค่บอกเรื่องจริง ใช้กริยาตามปกติ Ann คนเดียว ใช้ goes",
+        "หลัง that Ann ใช้ to go ไม่ได้"
+      ],
+      "form": "gap",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p43",
+      "skill": "en-grammar",
+      "pattern": "en-grammar.wh-clause",
+      "level": 3,
+      "stem": "\"I can't decide if to take the job or stay here.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"if\" to \"that.\"",
+        "Change \"if\" to \"whether.\"",
+        "Change \"to take\" to \"taking.\"",
+        "Change \"decide\" to \"decided.\""
+      ],
+      "answer": 1,
+      "steps": [
+        "if ที่แปลว่า หรือเปล่า อยู่ติดหน้า to take",
+        "หน้า to + V1 ใช้ได้แต่ whether",
+        "แปลว่า ฉันตัดสินใจไม่ได้ว่าจะรับงานนั้นหรืออยู่ที่เดิม"
+      ],
+      "trap": "จำว่า if ใช้แทน whether ได้ทุกที่",
+      "why": [
+        "that ต้องตามด้วยข้อความที่มีประธานและกริยา",
+        "หน้า to + V1 ใช้ whether ไม่ใช้ if",
+        "if taking ก็ยังไม่มีประธาน และใช้ไม่ได้",
+        "can't ตามด้วย V1 ต้องเป็น decide ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p44",
+      "skill": "en-grammar",
+      "pattern": "en-grammar.wh-clause",
+      "level": 4,
+      "stem": "Which sentence is NOT correct?",
+      "choices": [
+        "Everything that he told us was true.",
+        "What he told us was true.",
+        "Everything he told us was true.",
+        "Everything what he told us was true."
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูหน้า what ว่ามีคำนามหรือ everything อยู่แล้วไหม",
+        "Everything what ซ้ำ ต้องเป็น Everything that หรือ What อย่างเดียว",
+        "ที่ถูกคือ Everything that he told us was true. (ทุกอย่างที่เขาบอกเราเป็นเรื่องจริง)"
+      ],
+      "trap": "told ยังขาดคำนาม จึงคิดว่าใช้ what ได้เสมอ",
+      "why": [
+        "หลัง Everything ใช้ that ถูกแล้ว",
+        "ไม่มีคำนามข้างหน้า ใช้ What แปลว่า สิ่งที่ ถูกแล้ว",
+        "มี he เป็นคนใหม่ ตัด that ทิ้งได้",
+        "Everything มีความหมายว่า ทุกสิ่ง อยู่แล้ว ใส่ what ที่แปลว่า สิ่งที่ จะซ้ำ ต้องใช้ that"
+      ],
+      "form": "not",
+      "unit": "grammar-whclause"
+    },
+    {
+      "id": "grammar-whclause-p45",
+      "skill": "en-grammar",
+      "pattern": "en-grammar.wh-clause",
+      "level": 2,
+      "stem": "Put these words in the right order. Start with \"Please.\"\n\nthis machine / me / to / please / how / show / use",
+      "choices": [
+        "Please show me to use how this machine.",
+        "Please show how me to use this machine.",
+        "Please show me how to use this machine.",
+        "Please show me how use to this machine."
+      ],
+      "answer": 2,
+      "steps": [
+        "เริ่มที่ Please show me (ช่วยแสดงให้ฉันดู)",
+        "ตามด้วยแบบย่อ how + to + V1 คือ how to use",
+        "แปลว่า ช่วยสอนฉันใช้เครื่องนี้หน่อย"
+      ],
+      "trap": "ไทยพูดว่า วิธีใช้ จึงวาง how ติดกับ use โดยลืม to",
+      "why": [
+        "how ต้องอยู่หน้า to use",
+        "me เป็นคนดู ต้องติดหลัง show",
+        "show me แล้วตามด้วย how + to + V1",
+        "to ต้องอยู่หน้า use"
+      ],
+      "form": "order",
+      "unit": "grammar-whclause"
+    }
+  ]
+}

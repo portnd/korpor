@@ -75,7 +75,8 @@
         "crim-147-1",
         "crim-148-1",
         "crim-149-1"
-      ]
+      ],
+      "unit": "crime-bribe"
     },
     {
       "id": "cr-004",
@@ -224,7 +225,8 @@
       "factIds": [
         "crim-157-1",
         "crim-149-1"
-      ]
+      ],
+      "unit": "crime-bribe"
     },
     {
       "id": "cr-010",
@@ -411,7 +413,8 @@
       "source": "ประมวลกฎหมายอาญา มาตรา 164",
       "factIds": [
         "crim-164-1"
-      ]
+      ],
+      "unit": "crime-papers"
     },
     {
       "id": "cr-017",
@@ -487,7 +490,8 @@
         "crim-161-1",
         "crim-154-1",
         "crim-158-1"
-      ]
+      ],
+      "unit": "crime-papers"
     },
     {
       "id": "cr-020",
@@ -514,7 +518,8 @@
         "crim-148-1",
         "crim-160-1",
         "crim-161-1"
-      ]
+      ],
+      "unit": "crime-papers"
     }
   ]
 }

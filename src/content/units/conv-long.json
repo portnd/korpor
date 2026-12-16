@@ -1,0 +1,1424 @@
+{
+  "id": "conv-long",
+  "skill": "en-conversation",
+  "order": 1010,
+  "title": "บทสนทนายาว 5 ช่องว่าง: อ่านให้จบก่อน แล้วทำช่องที่แน่ใจ",
+  "minutes": 15,
+  "goal": "ทำบทสนทนายาวที่มี 5 ช่องว่างได้ โดยหาคำใบ้ทั้งก่อนและหลังช่อง เลือกรูปคำให้ถูก และเช็กให้วัน เวลา และเรื่องตรงกันทั้งเรื่อง",
+  "patterns": [
+    "en-conversation.long"
+  ],
+  "stimuli": [
+    {
+      "id": "clo-lesson-room",
+      "title": "Phone call: A room for rent",
+      "text": "Pim: Hello, Pim speaking.\nNate: Good afternoon. I'm calling about the room for rent. (1) ______\nPim: Yes, it is. Two people looked at it this morning, but they didn't take it.\nNate: Great. How much is it?\nPim: It's 4,000 baht a month, and (2) ______.\nNate: So I only have to pay for the electricity myself?\nPim: That's right. Are you a student?\nNate: No, I work at the hospital, and I often come home after midnight. (3) ______\nPim: Not at all. You'll have your own key, so you can come and go as you like.\nNate: Perfect. Could I (4) ______ the room tomorrow?\nPim: Of course. How about five o'clock?\nNate: I'm afraid I start work at four. (5) ______\nPim: Yes, two is fine. See you then."
+    },
+    {
+      "id": "clo-lesson-bag",
+      "title": "At a bus station: The lost bag",
+      "text": "Clerk: Good morning. How can I help you?\nKanda: I left my bag on a bus last night. (1) ______\nClerk: Oh, I'm sorry to hear that. Which bus were you on?\nKanda: The Number 7. I (2) ______ at the market at about nine.\nClerk: I see. What does the bag look like?\nKanda: It's small and brown. My (3) ______ is in it, so I couldn't get into my house last night. I had to sleep at my sister's.\nClerk: Let me look in the back room. Is this the one?\nKanda: Yes! That's it! Thank you so much.\nClerk: (4) ______ Before you take it, could I see your ID card, please?\nKanda: I'm afraid it's in the bag, too.\nClerk: All right. Then please (5) ______ the bag and show me the card."
+    },
+    {
+      "id": "clo-lesson-trip",
+      "title": "Two friends: A day on the island",
+      "text": "Ann: I'm going to the island on Saturday. Would you like to come?\nBo: (1) ______ What time does the boat leave?\nAnn: At eight. It takes an hour, so we'll be there at nine.\nBo: And when is the last boat back?\nAnn: At six. (2) ______\nBo: Nine hours! That's plenty of time for swimming.\nAnn: Yes. And bring something to eat. The food there isn't cheap.\nBo: (3) ______ I'll make enough for both of us."
+    }
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "passage": "clo-lesson-room",
+      "task": {
+        "type": "choose",
+        "prompt": "ช่องว่าง (2) ควรเป็นข้อไหน",
+        "options": [
+          {
+            "text": "the electricity is included",
+            "why": "แปลว่ารวมค่าไฟแล้ว แต่บรรทัดถัดไป Nate พูดว่าต้องจ่ายค่าไฟเอง และ Pim บอกว่าถูกแล้ว"
+          },
+          {
+            "text": "the water is included",
+            "why": "แปลว่ารวมค่าน้ำแล้ว Nate จึงสรุปว่าจ่ายเองแค่ค่าไฟ คำใบ้อยู่บรรทัดหลังช่องว่าง"
+          },
+          {
+            "text": "everything is included",
+            "why": "แปลว่ารวมทุกอย่างแล้ว ถ้าอย่างนั้นก็ไม่ต้องจ่ายค่าไฟเอง"
+          },
+          {
+            "text": "nothing is included",
+            "why": "แปลว่าไม่รวมอะไรเลย ถ้าอย่างนั้นต้องจ่ายทั้งค่าน้ำและค่าไฟ ไม่ใช่แค่ค่าไฟ"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "อ่านรวดเดียวให้จบก่อน แล้วตอบ ใคร ที่ไหน มาทำอะไร",
+      "paragraphs": [
+        "ข้อสอบบางชุดให้บทสนทนายาวเรื่องเดียว มีช่องว่าง 5 ช่อง ยังไม่ต้องเลือกคำตอบ ให้อ่านตั้งแต่ต้นจนจบหนึ่งรอบ เจอช่องว่างก็ข้ามไป",
+        "อ่านจบแล้วเขียนไว้ข้างกระดาษ 3 คำ ใครคุยกับใคร คุยที่ไหน มาทำอะไร เช่น เรื่องเช่าห้องที่เพิ่งอ่าน เขียนว่า เจ้าของห้องกับคนเช่า ทางโทรศัพท์ ถามเรื่องห้อง"
+      ],
+      "examples": [
+        {
+          "show": "A: Next, please. (1) ______\nB: To Trat. One way, please. (ไปตราดค่ะ ไปอย่างเดียว)\nA: That's 250 baht. (250 บาทค่ะ)\nคำถาม: ใคร ที่ไหน มาทำอะไร",
+          "notes": [
+            "One way แปลว่าไปอย่างเดียว เป็นคำเรื่องตั๋ว",
+            "A บอกราคา A จึงเป็นคนขายตั๋ว B เป็นผู้โดยสาร",
+            "รู้แบบนี้แล้ว ช่อง (1) ต้องเป็นคำของคนขายตั๋ว เช่น Where to? (ไปไหนคะ)"
+          ],
+          "answer": "คนขายตั๋วกับผู้โดยสาร ที่สถานีขนส่ง มาซื้อตั๋ว"
+        },
+        {
+          "show": "A: Next, please. (1) ______\nB: My knee hurts when I walk. (ฉันเจ็บเข่าเวลาเดิน)\nA: I see. Please sit up here. (ค่ะ นั่งบนนี้นะคะ)\nคำถาม: ใคร ที่ไหน มาทำอะไร",
+          "notes": [
+            "บรรทัดแรกเหมือนกันเลย แต่ B บอกว่าเจ็บเข่า",
+            "คนที่ฟังอาการแล้วให้นั่งตรวจคือหมอ",
+            "ช่อง (1) จึงต้องเป็นคำของหมอ เช่น What's the problem? (เป็นอะไรมาคะ)"
+          ],
+          "answer": "หมอกับคนไข้ ที่คลินิก มาตรวจเข่า"
+        }
+      ],
+      "list": [
+        "ถ้าหน้าบรรทัดมีคำบอกตำแหน่ง เช่น Clerk, Interviewer, Guest ให้ใช้เลย ช่องของใครต้องเป็นคำที่คนนั้นพูด"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำใบ้อาจอยู่ก่อน อยู่หลัง หรืออยู่ไกลหลายบรรทัด",
+      "paragraphs": [
+        "อ่านบรรทัดก่อนช่องกับหลังช่องก่อนเสมอ ถ้ายังเหลือสองข้อ ให้ไล่อ่านต่อลงไปจนเจอคำที่พูดเรื่องเดียวกัน"
+      ],
+      "examples": [
+        {
+          "show": "คำใบ้อยู่ก่อนช่อง\nA: My flight is at noon, and I have to be there two hours early. (เครื่องออกเที่ยง ต้องไปก่อนสองชั่วโมง)\nB: So you need to be at the airport by ______. (งั้นต้องถึงสนามบินภายใน...)\n(ten / noon / two)",
+          "notes": [
+            "เที่ยงลบสองชั่วโมง คือสิบโมง",
+            "noon คือเวลาเครื่องออก ส่วน two เป็นจำนวนชั่วโมง ไม่ใช่เวลา"
+          ],
+          "answer": "ten (สิบโมง)"
+        },
+        {
+          "show": "คำใบ้อยู่หลังช่อง\nA: Let's drive to the beach on Sunday. (วันอาทิตย์ขับรถไปทะเลกัน)\nB: Great. ______ (เยี่ยมเลย)\nA: My brother's. He doesn't need it at weekends. (ของพี่ชายฉัน เสาร์อาทิตย์เขาไม่ใช้)\n(Whose car can we use? / Where can we park the car?)",
+          "notes": [
+            "My brother's แปลว่าของพี่ชายฉัน ตอบว่าเป็นของใคร",
+            "ถามว่าของใครใช้ Whose"
+          ],
+          "answer": "Whose car can we use? (ใช้รถของใครได้)"
+        },
+        {
+          "show": "คำใบ้อยู่ไกล\nA: I can meet you at ______. (ฉันเจอเธอได้ตอน...)\nB: Good. That gives us an hour to eat. (ดี มีเวลากินข้าวหนึ่งชั่วโมง)\nA: What time does the film start? (หนังเริ่มกี่โมง)\nB: At seven. (หนึ่งทุ่ม)\n(six / seven / eight)",
+          "notes": [
+            "อ่านแค่บรรทัดติดกันยังตอบไม่ได้ ต้องอ่านลงไปจนเจอเวลาหนังเริ่ม",
+            "หนังเริ่มหนึ่งทุ่ม มีเวลากินหนึ่งชั่วโมงก่อนหนัง จึงเจอกันหกโมงเย็น"
+          ],
+          "answer": "six (หกโมงเย็น)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ช่องว่างมี 3 แบบ ใช้วิธีต่างกัน",
+      "paragraphs": [
+        "ดูว่าช่องกินพื้นที่แค่ไหน ทั้งบรรทัด ท่อนหนึ่งของประโยค หรือคำเดียว แล้วใช้วิธีของแบบนั้น"
+      ],
+      "table": {
+        "head": [
+          "แบบ",
+          "ทำยังไง"
+        ],
+        "rows": [
+          [
+            "ทั้งบรรทัด",
+            "ดูว่าใครพูด แล้วดูว่าอีกคนตอบกลับมาว่าอะไร"
+          ],
+          [
+            "ท่อนหนึ่งของประโยค",
+            "อ่านคำข้างหน้าและข้างหลัง ต้องต่อกันได้ทั้งความหมายและรูปประโยค"
+          ],
+          [
+            "คำเดียว",
+            "ถ้าเป็นคนละคำกัน ดูความหมาย ถ้าเป็นคำเดียวกันสี่รูป ดูไวยากรณ์ คือรูปของคำ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ทั้งบรรทัด\nGuest: ______\nClerk: I'm sorry. I'll have one sent up. (ขอโทษค่ะ จะให้คนเอาขึ้นไปให้หนึ่งผืน)\n(There's no towel in my room. / I'd like to check out.)",
+          "notes": [
+            "Guest คือแขกโรงแรม Clerk ขอโทษแล้วจะเอาของขึ้นไปให้หนึ่งชิ้น",
+            "แขกจึงบอกว่าของขาด no towel แปลว่าไม่มีผ้าเช็ดตัว"
+          ],
+          "answer": "There's no towel in my room."
+        },
+        {
+          "show": "ท่อนหนึ่งของประโยค\nA: I'd love to come, but ______. (อยากไปนะ แต่...)\nB: Oh, what a pity. Maybe next time. (น่าเสียดาย ไว้คราวหน้า)\n(I have to work that day / I'm free that day)",
+          "notes": [
+            "ข้างหน้ามี but แปลว่าแต่ ข้างหลัง B เสียดาย ต้องเป็นเหตุที่ไปไม่ได้",
+            "I have to work แปลว่าฉันต้องทำงาน ส่วน I'm free แปลว่าว่าง"
+          ],
+          "answer": "I have to work that day"
+        },
+        {
+          "show": "คำเดียว คนละคำกัน\nA: The bus leaves at nine, so come ______ ten to nine. (รถออกเก้าโมง มา...แปดโมงห้าสิบ)\n(before / after)",
+          "notes": [
+            "สองคำนี้คนละความหมาย before แปลว่าก่อน after แปลว่าหลัง จึงดูเรื่อง ไม่ใช่ดูไวยากรณ์",
+            "รถออกเก้าโมง ต้องมาก่อน"
+          ],
+          "answer": "before"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำเดียวกันสี่รูป: ดูคำที่อยู่หน้าช่อง",
+      "paragraphs": [
+        "ถ้าตัวเลือกเป็น send, sends, sent, sending ความหมายเหมือนกันหมด โจทย์กำลังถามรูปของคำกริยา (คำที่บอกว่าทำอะไร) ให้ดูคำที่อยู่หน้าช่อง"
+      ],
+      "table": {
+        "head": [
+          "หน้าช่องมี",
+          "ใช้รูป",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "can, could, will, would, please",
+            "แบบเดิม ไม่เติมอะไร",
+            "Could you send it? ช่วยส่งหน่อยได้ไหม"
+          ],
+          [
+            "do, does, did, don't",
+            "แบบเดิม ไม่เติมอะไร",
+            "Did he send it? เขาส่งหรือยัง"
+          ],
+          [
+            "have, has, 've, 's (= has)",
+            "ช่องที่ 3 เช่น sent, seen, had",
+            "I've sent it. ฉันส่งแล้ว"
+          ],
+          [
+            "am, is, are (กำลังทำ)",
+            "เติม ing",
+            "I'm sending it. กำลังส่ง"
+          ],
+          [
+            "for, of, about, without",
+            "เติม ing",
+            "Thank you for sending it. ขอบคุณที่ส่งมา"
+          ],
+          [
+            "he, she, it (ทำเป็นประจำ)",
+            "เติม s",
+            "He sends it daily. เขาส่งทุกวัน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Could you please ______ me your address? (ช่วย...ที่อยู่ให้ฉันหน่อยได้ไหม)\n(give / gave / given / giving)",
+          "notes": [
+            "หน้าช่องมี could กับ please",
+            "หลังสองคำนี้ใช้คำกริยาแบบเดิม คือ give แม้จะมี you คั่นอยู่"
+          ],
+          "answer": "give"
+        },
+        {
+          "show": "I'm sorry, but he has ______ home. (ขอโทษค่ะ เขากลับบ้านไปแล้ว)\n(go / goes / gone / going)",
+          "notes": [
+            "หน้าช่องมี has ใช้รูปที่เรียกว่าช่องที่ 3",
+            "go เปลี่ยนเป็น went แล้วเป็น gone ช่องที่ 3 คือ gone"
+          ],
+          "answer": "gone"
+        },
+        {
+          "show": "ประโยค 1: Thank you for ______. (ขอบคุณที่โทรมา)\nประโยค 2: Please ______ again. (โทรมาใหม่นะ)\n(call / calling)",
+          "notes": [
+            "ประโยค 1 หน้าช่องเป็น for ใช้ calling",
+            "ประโยค 2 หน้าช่องเป็น please ใช้ call",
+            "คำเดียวกัน แต่รูปเปลี่ยนตามคำข้างหน้า"
+          ],
+          "answer": "ประโยค 1 calling ประโยค 2 call"
+        }
+      ],
+      "list": [
+        "ในช่องที่ 3 คำส่วนใหญ่เติม ed เช่น called, cancelled บางคำเปลี่ยนรูป เช่น see เป็น seen, take เป็น taken, have เป็น had, make เป็น made",
+        "ถ้ามีคำบอกอดีต เช่น yesterday และไม่มีคำช่วยข้างหน้า ใช้รูปอดีต เช่น I sent it yesterday.",
+        "'s ย่อมาจาก has หรือ is ก็ได้ He's sent it. คือ He has (ส่งแล้ว) ส่วน He's sending it now. คือ He is (กำลังส่งอยู่ตอนนี้) ให้ดูว่าเรื่องจบแล้วหรือกำลังทำ",
+        "หลัง and ใช้รูปเดียวกับคำกริยาตัวแรก เช่น Come in and sit down. (เข้ามาแล้วนั่งลง) ส่วนหลัง very ใช้คำบอกลักษณะ เช่น very careful (ระวังมาก) ไม่ใช่ very care",
+        "คำตอบสั้นใช้คำช่วยตัวเดียวกับคำถาม Have you eaten? ตอบ Yes, I have. Did you eat? ตอบ Yes, I did. Is there a lift? ตอบ Yes, there is."
+      ]
+    },
+    {
+      "kind": "do",
+      "passage": "clo-lesson-room",
+      "task": {
+        "type": "choose",
+        "prompt": "ช่องว่าง (4) เป็นคำเดียวกันสี่รูป ควรใช้รูปไหน",
+        "options": [
+          {
+            "text": "saw",
+            "why": "saw เป็นรูปอดีตของ see ใช้กับเรื่องที่ผ่านไปแล้ว แต่ Nate ขอดูห้องพรุ่งนี้ (tomorrow)"
+          },
+          {
+            "text": "seen",
+            "why": "seen ใช้ตามหลัง have หรือ has แต่ในประโยคนี้หน้าช่องมี Could I"
+          },
+          {
+            "text": "seeing",
+            "why": "seeing ใช้ตามหลัง for, about หรือ is แต่ประโยคนี้ไม่มีคำเหล่านั้น"
+          },
+          {
+            "text": "see",
+            "why": "Could I see the room? หลัง could ใช้แบบเดิมเสมอ ถึงจะมี I คั่นอยู่ก็ตาม แปลว่าขอดูห้องได้ไหม"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ทำช่องที่แน่ใจก่อน แล้วใช้วัน เวลา ราคา เช็กกัน",
+      "paragraphs": [
+        "ไม่ต้องทำเรียงจาก (1) ถึง (5) ช่องไหนเห็นคำตอบทันทีให้ทำก่อน พอเติมแล้ว เรื่องจะชัดขึ้น และช่วยตัดตัวเลือกของช่องที่ยังไม่แน่ใจ",
+        "ขีดเส้นใต้วัน เวลา ราคา และจำนวนคนทุกจุดในเรื่อง ตัวเลขทั้งเรื่องต้องตรงกัน"
+      ],
+      "examples": [
+        {
+          "show": "A: The course is three days, from Monday to (1) ______. (คอร์สสามวัน จันทร์ถึง...)\nB: How much is it? (เท่าไรคะ)\nA: 200 baht a day, so (2) ______ in all. (วันละ 200 รวมเป็น...)\n(1) Tuesday / Wednesday / Thursday\n(2) 200 baht / 400 baht / 600 baht",
+          "notes": [
+            "สามวันนับวันจันทร์ด้วย จันทร์ อังคาร พุธ ช่อง (1) คือ Wednesday",
+            "สามวัน วันละ 200 ช่อง (2) คือ 600 baht"
+          ],
+          "answer": "(1) Wednesday (2) 600 baht"
+        },
+        {
+          "show": "A: We're staying from the fifth to the eighth. (พักตั้งแต่วันที่ 5 ถึงวันที่ 8)\nB: So that's ______. (งั้นก็...)\n(three nights / four nights)",
+          "notes": [
+            "ดูเผิน ๆ มี 5, 6, 7, 8 เป็นสี่วัน แต่เขานับเป็นคืน",
+            "คืนวันที่ 5 คืนวันที่ 6 คืนวันที่ 7 แล้วเช้าวันที่ 8 ก็กลับ"
+          ],
+          "answer": "three nights (สามคืน)"
+        },
+        {
+          "show": "A: There are five of us, two adults and ______. (มีห้าคน ผู้ใหญ่สองคนกับ...)\n(two children / three children)",
+          "notes": [
+            "ห้าลบสองได้สาม",
+            "ถ้าเป็น two children จะรวมได้แค่สี่คน ไม่ตรงกับ five"
+          ],
+          "answer": "three children (เด็กสามคน)"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เติมครบแล้ว อ่านใหม่ทั้งเรื่องหนึ่งรอบ",
+      "paragraphs": [
+        "ใส่คำตอบทั้งห้าช่องแล้วอ่านตั้งแต่ต้น ให้จับหาจุดที่สะดุด จุดที่ขัดกันมักเป็นแบบนี้ คนพูดกลับคำตัวเอง ถามเรื่องที่เพิ่งบอกไปแล้ว หรือ he กลายเป็น she"
+      ],
+      "examples": [
+        {
+          "show": "A: Is Mr. Lee in? (คุณลีอยู่ไหม)\nB: No, but he'll be back at three. (ไม่อยู่ แต่บ่ายสามจะกลับมา)\nA: OK. I'll call her again then. (ได้ค่ะ เดี๋ยวตอนนั้นโทรหาเธออีกที)\nคำถาม: ตรงไหนสะดุด",
+          "notes": [
+            "Mr. ใช้กับผู้ชาย B จึงพูดว่า he (เขา)",
+            "บรรทัดสุดท้ายใช้ her แปลว่าเธอที่เป็นผู้หญิง จึงขัดกัน ผู้ชายต้องใช้ him"
+          ],
+          "answer": "her ต้องเป็น him"
+        },
+        {
+          "show": "A: I've never been to this town before. (ฉันไม่เคยมาเมืองนี้)\nB: ______\nA: Yes, it's my first time. (ใช่ ครั้งแรกเลย)\n(So you're new here? / When did you last come here?)",
+          "notes": [
+            "last come here แปลว่ามาที่นี่ครั้งล่าสุด แต่ A เพิ่งบอกว่าไม่เคยมา ถามแบบนี้ก็ขัดกัน",
+            "So you're new here? แปลว่างั้นคุณเพิ่งมาที่นี่สินะ ตรงกับที่ A ตอบ Yes"
+          ],
+          "answer": "So you're new here?"
+        },
+        {
+          "show": "A: Shall we go by train? (ไปรถไฟกันไหม)\nB: ______ (1)\nA: OK. The bus, then. (ได้ งั้นรถเมล์)\nB: Good. I'll buy the bus tickets. (ดี เดี๋ยวซื้อตั๋วรถเมล์)\n(Great. I love trains. / It's a bit expensive.)",
+          "notes": [
+            "ข้อแรกตอบคำถามได้ดี แต่พออ่านต่อ ทั้งสองคนไปรถเมล์",
+            "It's a bit expensive. แปลว่าแพงไปหน่อย จึงเปลี่ยนไปรถเมล์ อ่านแล้วไม่สะดุด"
+          ],
+          "answer": "It's a bit expensive."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ทำให้ดูทั้งข้อ",
+      "passage": "clo-lesson-room",
+      "question": "ช่องว่าง (3) ควรเป็นข้อไหน\n\n1) Is the street quiet at night?\n2) Do you work at night, too?\n3) Would that be a problem?\n4) Could you open the door for me?",
+      "steps": [
+        "ใคร ที่ไหน มาทำอะไร Pim ให้เช่าห้อง Nate โทรมาถาม ช่อง (3) เป็นของ Nate",
+        "ก่อนช่อง Nate บอกว่า I often come home after midnight แปลว่ามักกลับบ้านหลังเที่ยงคืน",
+        "หลังช่อง Pim ตอบ Not at all (ไม่เลย) แล้วบอกว่ามีกุญแจของตัวเอง เข้าออกได้ตามใจ",
+        "ข้อ 1 ถามว่าถนนเงียบไหมตอนกลางคืน ถ้าตอบ Not at all จะแปลว่าไม่เงียบเลย แล้วเรื่องกุญแจไม่เกี่ยวกัน ข้อ 2 ถามว่า Pim ทำงานกลางคืนไหม ก็ไม่เกี่ยวกับกุญแจ ตัดทิ้ง",
+        "ข้อ 4 ขอให้ช่วยเปิดประตู ถ้าตอบ Not at all จะฟังเป็นไม่ยอมเปิด ขัดกับน้ำเสียงใจดีของ Pim ตัดทิ้ง",
+        "ข้อ 3 แปลว่าแบบนั้นจะมีปัญหาไหม that คือการกลับดึก Pim ตอบว่าไม่เลย มีกุญแจเอง อ่านรวมแล้วไม่สะดุด"
+      ],
+      "answer": "ข้อ 3 Would that be a problem?"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "ช่องว่าง (5) ควรเป็นข้อไหน",
+      "given": [
+        "Pim เสนอห้าโมงเย็น แต่ Nate เริ่มงานสี่โมงเย็น เวลาใหม่ต้องมาก่อนสี่โมง",
+        "หลังช่อง Pim ตอบว่า Yes, two is fine. แปลว่าได้ บ่ายสองก็ได้",
+        "ช่องว่างต้องเสนอเวลาที่ตรงกับ two"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ข้อไหนเสนอเวลาบ่ายสอง",
+        "options": [
+          {
+            "text": "Could I come at six instead?",
+            "why": "หกโมงเย็นเป็นเวลาที่ Nate ทำงานอยู่ และไม่ตรงกับ two"
+          },
+          {
+            "text": "Could I bring two friends with me?",
+            "why": "มีคำว่า two ก็จริง แต่เป็นเพื่อนสองคน ไม่ได้แก้เรื่องเวลาที่ชนกับงาน และ See you then ต้องมีเวลาที่ตกลงกัน"
+          },
+          {
+            "text": "Could I come at two instead?",
+            "why": "instead แปลว่าแทน ขอมาบ่ายสองแทนห้าโมง Pim ตอบว่าบ่ายสองได้"
+          },
+          {
+            "text": "Could I come the day after?",
+            "why": "แปลว่าขอมาวันถัดไปได้ไหม Pim ต้องตอบเรื่องวัน ไม่ใช่ two"
+          }
+        ],
+        "answer": 2
+      },
+      "passage": "clo-lesson-room"
+    },
+    {
+      "kind": "finish",
+      "heading": "ให้ขั้นแรกไว้ คุณทำต่อจนจบ",
+      "question": "ช่องว่าง (1) ควรเป็นข้อไหน",
+      "given": [
+        "Nate โทรมาเรื่องห้องเช่า ช่องนี้เป็นคำถามของ Nate และ Pim ตอบว่า Yes, it is."
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "Nate ถามว่าอะไร",
+        "options": [
+          {
+            "text": "Is it still available?",
+            "why": "available แปลว่ายังว่างอยู่ Pim ตอบว่าใช่ มีคนมาดูสองคนแต่ไม่เอา ห้องจึงยังว่าง"
+          },
+          {
+            "text": "Is it very expensive?",
+            "why": "ตอบ Yes, it is. ได้ แต่ประโยคต่อไปพูดถึงคนที่มาดูห้อง และ Nate ค่อยถามราคาทีหลังว่า How much is it?"
+          },
+          {
+            "text": "Is it near the hospital?",
+            "why": "ตอบ Yes, it is. ได้ แต่คนสองคนที่มาดูห้องแล้วไม่เอา ไม่เกี่ยวกับโรงพยาบาล"
+          },
+          {
+            "text": "Are you there this morning?",
+            "why": "ถามว่าเช้านี้อยู่ไหม ต้องตอบ Yes, I am. ไม่ใช่ Yes, it is. และ Nate โทรมาตอนบ่าย"
+          }
+        ],
+        "answer": 0
+      },
+      "passage": "clo-lesson-room"
+    },
+    {
+      "kind": "do",
+      "passage": "clo-lesson-bag",
+      "task": {
+        "type": "choose",
+        "prompt": "ช่องว่าง (1) ควรเป็นข้อไหน",
+        "options": [
+          {
+            "text": "I'm so glad you found it.",
+            "why": "แปลว่าดีใจมากที่คุณเจอมัน แต่พนักงานยังไม่ได้ไปหาเลย เพิ่งไปดูให้ในบรรทัดหลัง ๆ"
+          },
+          {
+            "text": "I've brought it with me today.",
+            "why": "แปลว่าวันนี้เอามาด้วย ถ้ากระเป๋าอยู่กับตัว จะมาตามหาทำไม"
+          },
+          {
+            "text": "I'm really worried about it.",
+            "why": "แปลว่าฉันกังวลมาก พนักงานจึงเห็นใจว่า I'm sorry to hear that"
+          },
+          {
+            "text": "I'd like to buy a new one.",
+            "why": "แปลว่าอยากซื้อใบใหม่ แต่ที่นี่เป็นที่รับแจ้งของหาย ไม่ใช่ร้านกระเป๋า"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "clo-lesson-bag",
+      "task": {
+        "type": "choose",
+        "prompt": "ช่องว่าง (2) ควรเป็นข้อไหน",
+        "options": [
+          {
+            "text": "got off",
+            "why": "got off แปลว่าลงรถ คันดาลงที่ตลาดราวสามทุ่ม แล้วลืมกระเป๋าไว้บนรถ"
+          },
+          {
+            "text": "put off",
+            "why": "put off แปลว่าเลื่อนออกไป ใช้กับนัดหรืองาน ต้องบอกว่าเลื่อนอะไร"
+          },
+          {
+            "text": "cut off",
+            "why": "cut off แปลว่าตัด ถ้าเป็นโทรศัพท์คือสายหลุด ไม่เกี่ยวกับการขึ้นลงรถ"
+          },
+          {
+            "text": "called off",
+            "why": "called off แปลว่ายกเลิก ใช้กับงานหรือนัด ไม่เกี่ยวกับการลงรถ"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "clo-lesson-bag",
+      "task": {
+        "type": "choose",
+        "prompt": "ช่องว่าง (3) ควรเป็นข้อไหน",
+        "options": [
+          {
+            "text": "phone charger",
+            "why": "แปลว่าที่ชาร์จโทรศัพท์ ไม่มีที่ชาร์จก็ยังเข้าบ้านได้"
+          },
+          {
+            "text": "bus ticket",
+            "why": "แปลว่าตั๋วรถเมล์ คันดาลงรถแล้ว ไม่มีตั๋วก็เข้าบ้านได้"
+          },
+          {
+            "text": "lunch box",
+            "why": "แปลว่ากล่องข้าว ไม่เกี่ยวกับการเข้าบ้าน"
+          },
+          {
+            "text": "front door key",
+            "why": "แปลว่ากุญแจประตูบ้าน ไม่มีกุญแจจึงเข้าบ้านไม่ได้ ต้องไปนอนบ้านพี่สาว คำใบ้อยู่หลังช่อง"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "clo-lesson-bag",
+      "task": {
+        "type": "choose",
+        "prompt": "ช่องว่าง (4) ควรเป็นข้อไหน",
+        "options": [
+          {
+            "text": "Never mind.",
+            "why": "แปลว่าช่างเถอะ ใช้ตอบคำขอโทษ แต่คันดาเพิ่งขอบคุณ"
+          },
+          {
+            "text": "You're welcome.",
+            "why": "แปลว่ายินดีค่ะ ใช้ตอบ Thank you so much"
+          },
+          {
+            "text": "Not yet, thanks.",
+            "why": "แปลว่ายังค่ะ ขอบคุณ ไม่มีใครถามว่าเสร็จหรือยัง"
+          },
+          {
+            "text": "Yes, please.",
+            "why": "แปลว่าเอาค่ะ ใช้ตอนเขาเสนอของให้ แต่คันดาไม่ได้เสนออะไร"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "clo-lesson-bag",
+      "task": {
+        "type": "choose",
+        "prompt": "ช่องว่าง (5) ควรเป็นรูปไหน",
+        "options": [
+          {
+            "text": "opened",
+            "why": "opened เป็นรูปอดีต หรือใช้ตามหลัง have แต่หน้าช่องมี please"
+          },
+          {
+            "text": "opening",
+            "why": "opening ใช้ตามหลัง is หรือ for เช่น Thank you for opening it. แต่หน้าช่องมี please"
+          },
+          {
+            "text": "open",
+            "why": "please ตามด้วยคำกริยาแบบเดิม Please open the bag แปลว่ากรุณาเปิดกระเป๋า แล้วต่อด้วย and show ซึ่งเป็นแบบเดิมเหมือนกัน"
+          },
+          {
+            "text": "opens",
+            "why": "opens ใช้กับ he, she, it ที่ทำเป็นประจำ แต่นี่คือการขอให้ทำ"
+          }
+        ],
+        "answer": 2
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกแบบ หยิบประโยคไปวางทีละช่อง",
+    "passage": "clo-lesson-trip",
+    "question": "มี 4 ประโยค ใช้ได้แค่ 3 ประโยค ประโยคไหนอยู่ช่องไหน\n\n1) Don't worry about lunch.\n2) I'd love to.\n3) So we'll have the whole day there.\n4) So we won't have much time.",
+    "steps": [
+      "อ่านรวดเดียวก่อน เพื่อนสองคนคุยกันเรื่องไปเกาะวันเสาร์",
+      "ช่องที่แน่ใจที่สุดคือ (1) Ann ชวนด้วย Would you like to come? คนตอบรับพูดว่า I'd love to. วางข้อ 2",
+      "ช่อง (2) เหลือสองข้อที่พูดเรื่องเวลา ดูบรรทัดหลัง Nine hours! That's plenty of time แปลว่าตั้งเก้าชั่วโมง เวลาเหลือเฟือ",
+      "ข้อ 4 แปลว่าเราจะมีเวลาไม่มาก ขัดกัน ข้อ 3 แปลว่าเราจะได้อยู่ที่นั่นทั้งวัน เข้ากัน และเช็กเลขได้ ถึงเก้าโมงเช้า กลับหกโมงเย็น คือเก้าชั่วโมงพอดี",
+      "ช่อง (3) Ann บอกให้เอาของกินไป Bo พูดต่อว่าจะทำไปเผื่อสองคน วางข้อ 1 แปลว่าไม่ต้องห่วงเรื่องข้าวเที่ยง",
+      "อ่านใหม่ทั้งเรื่อง ไม่มีตรงไหนสะดุด"
+    ],
+    "answer": "(1) ข้อ 2, (2) ข้อ 3, (3) ข้อ 1 ส่วนข้อ 4 ไม่ได้ใช้"
+  },
+  "gate": {
+    "stimuli": [
+      {
+        "id": "clo-text-01",
+        "title": "Job interview: A travel office",
+        "text": "Interviewer: Good morning, Ms. Dao. Please sit down.\nMs. Dao: Thank you.\nInterviewer: I see that you studied tourism in Chiang Rai. (1) ______\nMs. Dao: In 2021. After that I got a job at a hotel.\nInterviewer: And what did you do there?\nMs. Dao: I was at the front desk. I checked guests in and (2) ______.\nInterviewer: Good. We get a lot of calls here, too. Do you still work there?\nMs. Dao: No. (3) ______ in March, so all of us had to look for new jobs.\nInterviewer: I'm sorry to hear that. Now, this job means working on Saturdays. Is that all right?\nMs. Dao: Yes, that's fine. I've (4) ______ at weekends before.\nInterviewer: Very good. Well, that's everything from us. (5) ______\nMs. Dao: Thank you very much. I'll wait for your call."
+      },
+      {
+        "id": "clo-text-02",
+        "title": "Phone call: A message about flowers",
+        "text": "Secretary: Good morning. Green Garden Company. (1) ______\nMs. Rose: Good morning. I'd like to speak to Mr. Arthit, please.\nSecretary: I'm afraid he's (2) ______ a visitor at the moment.\nMs. Rose: I see. (3) ______\nSecretary: At about eleven, I think.\nMs. Rose: Oh, I'll be on a plane then. Could you (4) ______?\nSecretary: Of course. Let me get a pen.\nMs. Rose: Please tell him that the flowers will arrive on Wednesday, not on Tuesday.\nSecretary: (5) ______\nMs. Rose: That's right. It's because of the heavy rain. Thank you."
+      },
+      {
+        "id": "clo-text-03",
+        "title": "Phone call: Booking a hotel room",
+        "text": "Clerk: Good afternoon, Sea Wind Hotel.\nMr. Gray: Hello. I'd like to book a room, please.\nClerk: Certainly. (1) ______\nMr. Gray: We'll arrive on the tenth of May and leave on the twelfth.\nClerk: So that's (2) ______. And how many of you are there?\nMr. Gray: My wife and I, and our baby. (3) ______\nClerk: Yes, we can put one next to yours. There's no extra charge.\nMr. Gray: Wonderful. How much is the room?\nClerk: It's 1,500 baht a night, and it (4) ______ breakfast.\nMr. Gray: Good. (5) ______\nClerk: No, you can pay when you leave. I just need your name and phone number."
+      },
+      {
+        "id": "clo-text-04",
+        "title": "Work meeting: The open day",
+        "text": "Ms. Kay: Let's get started. First, the open day. Ben, how are the invitations going?\nBen: (1) ______ We sent the last ones yesterday.\nMs. Kay: Excellent. And the food, May?\nMay: We have a problem. The cook (2) ______.\nMs. Kay: Oh dear. Can we find somebody else in time?\nMay: I think so. My cousin has a small restaurant. (3) ______\nMs. Kay: Yes, please. Do it today, and tell me what she says.\nMay: I will. And what about the parking?\nMs. Kay: Oh, thank you for (4) ______ me. The school next door says that we can use its field.\nBen: How many cars can we put there?\nMs. Kay: About fifty.\nBen: But we've invited two hundred people!\nMs. Kay: I know, but (5) ______, so fifty should be enough."
+      },
+      {
+        "id": "clo-text-05",
+        "title": "At a shop: The blue shirt",
+        "text": "Clerk: Hello again! Is everything all right with the shirt?\nMr. Cole: Not really. I bought it for my son, but (1) ______.\nClerk: Oh, I see. Would you like a bigger one?\nMr. Cole: Yes, please. (2) ______\nClerk: I'm afraid we only have that size in green. The blue ones have all been sold.\nMr. Cole: Hmm. He doesn't like green at all. (3) ______\nClerk: Certainly. Do you have the receipt?\nMr. Cole: Yes, it's in the bag.\nClerk: Thank you. That was 350 baht. (4) ______\nMr. Cole: Thanks. You've been very (5) ______."
+      },
+      {
+        "id": "clo-text-06",
+        "title": "Two workmates: A goodbye party",
+        "text": "Lek: Jan is leaving at the end of the month. Shall we have a small party for her?\nTom: (1) ______ She's been so kind to all of us.\nLek: When should we have it? Her last day is Friday the 28th.\nTom: (2) ______ She's flying home that evening.\nLek: The day before, then. After work?\nTom: Yes. And let's buy her something. What does she like?\nLek: Well, she (3) ______ a lot of tea.\nTom: Then how about a nice teapot?\nLek: Perfect. (4) ______\nTom: About 600 baht. There are twelve of us, so that's only (5) ______ each."
+      }
+    ],
+    "items": [
+      {
+        "id": "clo-001",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-01",
+        "stem": "Which question fits blank (1)?",
+        "choices": [
+          "When did you graduate?",
+          "Where did you study?",
+          "What did you study?",
+          "Why did you choose it?"
+        ],
+        "answer": 0,
+        "steps": [
+          "คำตอบคือ In 2021 ต้องถามว่าเมื่อไร",
+          "After that I got a job แปลว่าหลังจากนั้นได้งาน ปี 2021 จึงเป็นปีที่เรียนจบ"
+        ],
+        "trap": "ถามเรื่องที่คนสัมภาษณ์เพิ่งพูดไปแล้วในประโยคก่อนหน้า",
+        "why": [
+          "ถามว่าเรียนจบเมื่อไร คำตอบเป็นปี In 2021 แล้วเล่าต่อว่าหลังจากนั้นได้งาน",
+          "ถามว่าเรียนที่ไหน แต่คนสัมภาษณ์เพิ่งพูดเองว่า Chiang Rai และคำตอบเป็นปี",
+          "ถามว่าเรียนอะไร แต่คนสัมภาษณ์เพิ่งพูดเองว่า tourism (การท่องเที่ยว)",
+          "ถามว่าทำไมเลือกเรียน ต้องตอบเหตุผล ไม่ใช่ปี"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "clo-002",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-01",
+        "stem": "Which words fit blank (2)?",
+        "choices": [
+          "carried their bags",
+          "showed them the pool",
+          "gave them their keys",
+          "answered the phone"
+        ],
+        "answer": 3,
+        "steps": [
+          "อ่านบรรทัดหลัง We get a lot of calls here, too.",
+          "too แปลว่าเหมือนกัน งานเก่าจึงต้องมีเรื่องโทรศัพท์"
+        ],
+        "trap": "ทุกข้อเป็นงานโรงแรมได้ ถ้าไม่อ่านบรรทัดหลังจะเดา",
+        "why": [
+          "ถือกระเป๋าให้แขก เป็นงานโรงแรมก็จริง แต่ไม่เกี่ยวกับ calls",
+          "พาแขกไปดูสระว่ายน้ำ ไม่เกี่ยวกับ calls",
+          "ให้กุญแจแขก เป็นงานหน้าเคาน์เตอร์ก็จริง แต่ไม่เกี่ยวกับ calls",
+          "รับโทรศัพท์ คนสัมภาษณ์พูดต่อว่าที่นี่ก็มีโทรศัพท์เข้ามาเยอะเหมือนกัน (a lot of calls here, too)"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-003",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-01",
+        "stem": "Which words fit blank (3)?",
+        "choices": [
+          "I decided to leave",
+          "My contract ended",
+          "The hotel closed",
+          "The hotel got bigger"
+        ],
+        "answer": 2,
+        "steps": [
+          "so all of us had to look for new jobs แปลว่าพวกเราทุกคนเลยต้องหางานใหม่",
+          "เหตุต้องกระทบทุกคนพร้อมกัน"
+        ],
+        "trap": "เลือกเหตุผลที่ลาออกได้ข้อแรก ไม่ดูคำว่า all of us",
+        "why": [
+          "ตัดสินใจลาออกเอง คนที่ต้องหางานก็มีแค่คนเดียว ไม่ใช่ all of us",
+          "สัญญาของฉันหมด (my) เป็นเรื่องของคนเดียว ไม่ใช่ all of us",
+          "โรงแรมปิด ทุกคน (all of us) จึงต้องหางานใหม่",
+          "โรงแรมใหญ่ขึ้น พนักงานไม่ต้องหางานใหม่"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-004",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-01",
+        "stem": "Which word fits blank (4)?",
+        "choices": [
+          "work",
+          "worked",
+          "working",
+          "works"
+        ],
+        "answer": 1,
+        "steps": [
+          "สี่ตัวเลือกเป็นคำเดียวกันสี่รูป ให้ดูคำหน้าช่อง",
+          "I've คือ I have ใช้ช่องที่ 3"
+        ],
+        "trap": "เห็น I แล้วใช้ work ไม่ทันเห็น 've",
+        "why": [
+          "work เป็นแบบเดิม ใช้ตามหลัง can หรือ will แต่หน้าช่องมี I've",
+          "I've ย่อจาก I have ต้องใช้ช่องที่ 3 คือ worked แปลว่าเคยทำงานเสาร์อาทิตย์มาก่อน",
+          "working ใช้กับ I'm หรือ I've been แต่หน้าช่องมี I've เฉย ๆ",
+          "works ใช้กับ he, she, it ที่ทำเป็นประจำ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-005",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-01",
+        "stem": "Which line fits blank (5)?",
+        "choices": [
+          "We'll get back to you by Friday.",
+          "You can start work here on Friday.",
+          "Please call us when you decide.",
+          "Did you have any trouble finding us?"
+        ],
+        "answer": 0,
+        "steps": [
+          "that's everything from us แปลว่าหมดแล้ว คือขั้นสุดท้าย",
+          "I'll wait for your call แปลว่าจะรอสายจากคุณ"
+        ],
+        "trap": "ไม่ดูว่าใครเป็นคนโทรหาใคร",
+        "why": [
+          "จะติดต่อกลับภายในวันศุกร์ Ms. Dao จึงบอกว่าจะรอโทรศัพท์",
+          "แปลว่าเริ่มงานวันศุกร์ได้เลย ได้งานแล้วก็ไม่ต้องรอโทรศัพท์",
+          "ให้ Ms. Dao เป็นคนโทร แต่เธอบอกว่าจะรอ your call คือสายจากที่นี่",
+          "ถามว่าหาที่นี่ยากไหม ใช้ชวนคุยตอนเริ่ม ไม่ใช่ตอนจบ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-006",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-02",
+        "stem": "Which line fits blank (1)?",
+        "choices": [
+          "Can I leave a message?",
+          "May I speak to Ms. Rose?",
+          "How can I help you?",
+          "I'm sorry, wrong number."
+        ],
+        "answer": 2,
+        "steps": [
+          "Secretary เป็นคนรับสาย",
+          "คนรับสายบอกชื่อบริษัท แล้วถามว่าให้ช่วยอะไร"
+        ],
+        "trap": "ไม่ดูว่าช่องนี้เป็นของคนรับสายหรือคนโทรเข้า",
+        "why": [
+          "แปลว่าขอฝากข้อความได้ไหม คนโทรเข้าเป็นคนพูด ไม่ใช่คนรับสาย",
+          "แปลว่าขอสายคุณโรส แต่คุณโรสเป็นคนโทรเข้ามาเอง",
+          "แปลว่ามีอะไรให้ช่วยไหมคะ เป็นคำที่คนรับสายของบริษัทพูด แล้วผู้โทรก็บอกว่าต้องการอะไร",
+          "แปลว่าขอโทษค่ะ ผิดเบอร์ แต่คุณโรสโทรมาถูกบริษัทแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-007",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-02",
+        "stem": "Which word fits blank (2)?",
+        "choices": [
+          "see",
+          "seen",
+          "saw",
+          "seeing"
+        ],
+        "answer": 3,
+        "steps": [
+          "ตัวเลือกเป็นคำเดียวกันสี่รูป ให้ดูหน้าช่องและคำบอกเวลา",
+          "at the moment แปลว่าตอนนี้ ใช้ is + ing"
+        ],
+        "trap": "เห็น he's แล้วนึกถึง he has อย่างเดียว ไม่ดู at the moment",
+        "why": [
+          "see เป็นแบบเดิม ใช้ตามหลัง can หรือ will แต่หน้าช่องมี he's",
+          "he's seen แปลว่าพบไปแล้ว ไม่เข้ากับ at the moment ที่แปลว่าตอนนี้",
+          "saw เป็นรูปอดีต ใช้ตามหลัง he's ไม่ได้",
+          "he's ตรงนี้คือ he is และ at the moment แปลว่าตอนนี้ กำลังพบแขกอยู่ จึงเติม ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-008",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-02",
+        "stem": "Which question fits blank (3)?",
+        "choices": [
+          "Who is he talking to?",
+          "When will he be free?",
+          "Where is he right now?",
+          "How old is his visitor?"
+        ],
+        "answer": 1,
+        "steps": [
+          "At about eleven แปลว่าราวสิบเอ็ดโมง ต้องถามเวลา",
+          "แล้วคุณโรสบอกว่าตอนนั้นอยู่บนเครื่องบิน"
+        ],
+        "trap": "เห็นเลข eleven แล้วคิดว่าเป็นอายุหรือจำนวน",
+        "why": [
+          "ถามว่าเขาคุยกับใคร ต้องตอบเป็นคน",
+          "ถามว่าเขาจะว่างเมื่อไร ตอบว่าราวสิบเอ็ดโมง",
+          "ถามว่าเขาอยู่ที่ไหน ต้องตอบเป็นที่",
+          "ถามว่าแขกอายุเท่าไร ไม่เกี่ยวกับธุระ และ At about eleven เป็นเวลา"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "clo-009",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-02",
+        "stem": "Which words fit blank (4)?",
+        "choices": [
+          "give him a message",
+          "put me through to him",
+          "ask him to call at eleven",
+          "speak a little louder"
+        ],
+        "answer": 0,
+        "steps": [
+          "Let me get a pen แปลว่าขอไปหยิบปากกา คือจะจด",
+          "บรรทัดต่อไป Please tell him เป็นข้อความที่ฝาก"
+        ],
+        "trap": "เลือกเรื่องที่พูดทางโทรศัพท์ได้ ไม่ดูว่าปากกาเอามาทำอะไร",
+        "why": [
+          "ฝากข้อความให้เขา เลขาจึงไปหยิบปากกามาจด",
+          "แปลว่าโอนสายไปหาเขา แต่เขามีแขกอยู่ และโอนสายไม่ต้องใช้ปากกา",
+          "ตอนสิบเอ็ดโมงคุณโรสอยู่บนเครื่องบิน รับสายไม่ได้",
+          "แปลว่าพูดดังขึ้นหน่อย ไม่ต้องใช้ปากกา"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-010",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-02",
+        "stem": "Which line fits blank (5)?",
+        "choices": [
+          "So they're coming a day early?",
+          "So they're not coming at all?",
+          "So they're coming a day late?",
+          "So you're coming on Tuesday?"
+        ],
+        "answer": 2,
+        "steps": [
+          "on Wednesday, not on Tuesday แปลว่าวันพุธ ไม่ใช่วันอังคาร",
+          "วันพุธมาทีหลัง จึงช้าไปหนึ่งวัน a day late"
+        ],
+        "trap": "จำ early กับ late สลับกัน หรือสลับวันใหม่กับวันเดิม",
+        "why": [
+          "early แปลว่าเร็วขึ้น แต่วันพุธอยู่หลังวันอังคาร จึงช้าลง",
+          "แปลว่าไม่มาเลยใช่ไหม แต่ดอกไม้จะมาวันพุธ",
+          "วันพุธช้ากว่าวันอังคารหนึ่งวัน คุณโรสจึงตอบว่าใช่ เพราะฝนตกหนัก",
+          "คุณโรสไม่ได้มาเอง ของที่มาคือดอกไม้ และไม่ใช่วันอังคาร"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-011",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-03",
+        "stem": "Which question fits blank (1)?",
+        "choices": [
+          "What kind of room would you like?",
+          "How would you like to pay?",
+          "Where are you calling from?",
+          "What dates would you like?"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำตอบมีวันที่มาถึงและวันที่กลับ",
+          "จึงถามว่าต้องการวันไหน What dates"
+        ],
+        "trap": "แปล arrive (มาถึง) กับ leave (กลับ) ไม่ออก",
+        "why": [
+          "ถามเรื่องชนิดของห้อง ต้องตอบเช่น เตียงคู่หรือเตียงเดี่ยว",
+          "ถามว่าจะจ่ายแบบไหน ต้องตอบเช่น เงินสดหรือบัตร",
+          "ถามว่าโทรมาจากที่ไหน ต้องตอบเป็นที่",
+          "ถามว่าต้องการวันที่เท่าไร ตอบว่ามาวันที่ 10 กลับวันที่ 12 พฤษภาคม"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "clo-012",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-03",
+        "stem": "Which words fit blank (2)?",
+        "choices": [
+          "three nights",
+          "two nights",
+          "ten nights",
+          "twelve nights"
+        ],
+        "answer": 1,
+        "steps": [
+          "มาวันที่ 10 กลับวันที่ 12",
+          "นับเป็นคืน คืนที่ 10 และคืนที่ 11"
+        ],
+        "trap": "นับเป็นวันแทนที่จะนับเป็นคืน",
+        "why": [
+          "นับวันที่ 10, 11, 12 ได้สามวัน แต่คืนวันที่ 12 กลับไปแล้ว",
+          "คืนวันที่ 10 กับคืนวันที่ 11 แล้วกลับวันที่ 12 รวมสองคืน",
+          "วันที่สิบ (the tenth) เป็นวันที่มาถึง ไม่ใช่จำนวนคืน",
+          "วันที่สิบสอง (the twelfth) เป็นวันที่กลับ ไม่ใช่จำนวนคืน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-013",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-03",
+        "stem": "Which question fits blank (3)?",
+        "choices": [
+          "Do you have a garden for children?",
+          "Do we have to pay for the baby?",
+          "Do you have a small bed for her?",
+          "Is there a doctor near the hotel?"
+        ],
+        "answer": 2,
+        "steps": [
+          "we can put one next to yours ต้องเป็นของที่วางได้ และคุณก็มีอยู่แล้ว",
+          "เพิ่งพูดถึงลูกเล็ก ของนั้นคือเตียง"
+        ],
+        "trap": "จับคู่ no extra charge กับคำว่า pay โดยไม่ดูคำว่า put one next to yours",
+        "why": [
+          "ถามหาสวนให้เด็ก สวนเอามาวางข้างเตียงไม่ได้",
+          "ถามว่าต้องจ่ายค่าลูกไหม ถ้าตอบ Yes จะขัดกับ no extra charge (ไม่คิดเงินเพิ่ม)",
+          "ถามว่ามีเตียงเล็กให้ลูกไหม พนักงานตอบว่าวางไว้ข้างเตียงคุณได้ one คือเตียงเล็ก yours คือเตียงของคุณ",
+          "ถามหาหมอใกล้โรงแรม put one next to yours แปลว่าวางไว้ข้างของคุณ ใช้กับหมอไม่ได้"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "clo-014",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-03",
+        "stem": "Which word fits blank (4)?",
+        "choices": [
+          "include",
+          "including",
+          "to include",
+          "includes"
+        ],
+        "answer": 3,
+        "steps": [
+          "ตัวเลือกเป็นคำเดียวกันหลายรูป ให้ดูหน้าช่อง",
+          "หน้าช่องเป็น it และไม่มีคำช่วย ใช้รูปเติม s"
+        ],
+        "trap": "รู้ว่าแปลว่ารวม แต่ลืมเติม s",
+        "why": [
+          "include ไม่มี s ใช้กับ they หรือ we หรือตามหลัง can, will",
+          "including ต้องมี is ข้างหน้าถึงจะเป็นคำกริยาได้ ในช่องนี้มีแค่ it",
+          "to include ใช้ตามหลัง want หรือ need ต่อจาก it ทันทีไม่ได้",
+          "it คือราคาห้อง เป็นเรื่องตอนนี้ (It's) คำกริยาของ it เติม s แปลว่ารวมอาหารเช้าแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-015",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-03",
+        "stem": "Which question fits blank (5)?",
+        "choices": [
+          "Can I pay when I leave?",
+          "Do I have to pay now?",
+          "Is breakfast free?",
+          "How much is it for two?"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำตอบขึ้นด้วย No แล้วบอกว่าจ่ายตอนกลับได้",
+          "สิ่งที่ปฏิเสธคือการจ่ายตอนนี้"
+        ],
+        "trap": "รู้ว่าเป็นเรื่องจ่ายเงิน แต่ไม่ดูว่าคำตอบเป็น No",
+        "why": [
+          "ถามว่าจ่ายตอนกลับได้ไหม พนักงานบอกว่าจ่ายตอนกลับได้ ต้องตอบ Yes ไม่ใช่ No",
+          "ถามว่าต้องจ่ายตอนนี้ไหม ตอบว่าไม่ต้อง จ่ายตอนกลับได้",
+          "ถามว่าอาหารเช้าฟรีไหม พนักงานเพิ่งบอกเรื่องอาหารเช้าไปแล้ว และคำตอบเป็นเรื่องจ่ายเงิน",
+          "ถามราคา ต้องตอบเป็นเงิน ตอบ No ไม่ได้"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "clo-016",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-04",
+        "stem": "Which line fits blank (1)?",
+        "choices": [
+          "They're all finished.",
+          "We need two more days.",
+          "We haven't started yet.",
+          "I'm going there by car."
+        ],
+        "answer": 0,
+        "steps": [
+          "how are the invitations going? แปลว่าบัตรเชิญไปถึงไหนแล้ว",
+          "We sent the last ones แปลว่าส่งชุดสุดท้ายแล้ว คือเสร็จ"
+        ],
+        "trap": "แปล going ว่าเดินทาง",
+        "why": [
+          "แปลว่าเสร็จหมดแล้ว ชุดสุดท้ายส่งไปเมื่อวาน Ms. Kay จึงชมว่า Excellent",
+          "แปลว่าขออีกสองวัน แต่ชุดสุดท้ายส่งไปแล้ว",
+          "แปลว่ายังไม่ได้เริ่ม ขัดกับที่ส่งไปแล้ว",
+          "แปลว่าฉันจะไปโดยรถยนต์ how are they going ตรงนี้แปลว่าไปถึงไหนแล้ว ไม่ใช่ไปยังไง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-017",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-04",
+        "stem": "Which words fit blank (2)?",
+        "choices": [
+          "has sent us the menu",
+          "can start at any time",
+          "is ill and can't come",
+          "wants to know the date"
+        ],
+        "answer": 2,
+        "steps": [
+          "We have a problem แปลว่ามีปัญหา",
+          "find somebody else แปลว่าหาคนอื่น แสดงว่าคนเดิมมาไม่ได้"
+        ],
+        "trap": "หยุดที่คำว่าปัญหา ไม่อ่านคำว่า somebody else",
+        "why": [
+          "ส่งรายการอาหารมาแล้ว เป็นข่าวดี ไม่ต้องหาคนอื่น",
+          "เริ่มเมื่อไรก็ได้ ไม่ใช่ปัญหา",
+          "พ่อครัวป่วยและมาไม่ได้ จึงเป็นปัญหา และต้องหาคนอื่น (somebody else)",
+          "อยากรู้วันที่ บอกไปก็จบ ไม่ต้องหาคนอื่น"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-018",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-04",
+        "stem": "Which question fits blank (3)?",
+        "choices": [
+          "Shall I ask the cook again?",
+          "Have you ever eaten there?",
+          "Would you like to meet there?",
+          "Shall I ask her to help us?"
+        ],
+        "answer": 3,
+        "steps": [
+          "Do it today, and tell me what she says แปลว่าทำวันนี้ แล้วบอกฉันว่าเธอว่ายังไง",
+          "May จึงต้องเสนอว่าจะไปถามเธอ"
+        ],
+        "trap": "ไม่ดูว่า she ในบรรทัดหลังคือใคร",
+        "why": [
+          "พ่อครัวเดิมมีปัญหาแล้ว และ May เพิ่งพูดถึงลูกพี่ลูกน้อง",
+          "ถามว่าเคยกินที่นั่นไหม ต้องตอบ Yes, I have. ส่วน Do it today แปลว่าทำวันนี้เลย",
+          "ถามว่าอยากนัดกันที่นั่นไหม แต่ Ms. Kay บอกว่า tell me what she says (บอกฉันด้วยว่าเธอว่ายังไง) คือรอคำตอบจากลูกพี่ลูกน้องของ May",
+          "แปลว่าให้ฉันขอให้เธอช่วยไหม ตอบว่า Yes, please แล้วรอฟังว่าเธอว่ายังไง"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "clo-019",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-04",
+        "stem": "Which word fits blank (4)?",
+        "choices": [
+          "reminding",
+          "remind",
+          "reminded",
+          "reminds"
+        ],
+        "answer": 0,
+        "steps": [
+          "ตัวเลือกเป็นคำเดียวกันสี่รูป ให้ดูหน้าช่อง",
+          "หลัง for ใช้รูปเติม ing"
+        ],
+        "trap": "นึกว่าเตือนไปแล้วจึงใช้รูปอดีต",
+        "why": [
+          "หลัง for เติม ing thank you for reminding me แปลว่าขอบคุณที่เตือน",
+          "remind เป็นแบบเดิม ใช้ตามหลัง please หรือ could แต่หน้าช่องมี for",
+          "reminded เป็นรูปอดีต หรือใช้ตามหลัง have แต่หน้าช่องมี for",
+          "reminds ใช้กับ he, she, it ที่ทำเป็นประจำ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "clo-020",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-04",
+        "stem": "Which words fit blank (5)?",
+        "choices": [
+          "all of them will come by car",
+          "most of them will come by bus",
+          "the field is quite small",
+          "we should invite some more"
+        ],
+        "answer": 1,
+        "steps": [
+          "มีสองร้อยคน แต่จอดได้ห้าสิบคัน",
+          "so fifty should be enough แปลว่าห้าสิบเลยน่าจะพอ ต้องมีเหตุที่รถน้อย"
+        ],
+        "trap": "ไม่ดูคำว่า so ที่ต้องต่อด้วยเหตุผล",
+        "why": [
+          "ถ้าทุกคนขับรถมา ห้าสิบที่ก็ไม่พอ",
+          "ส่วนใหญ่มารถเมล์ รถยนต์จึงมีไม่มาก ที่จอดห้าสิบคันน่าจะพอ",
+          "สนามเล็ก ยิ่งไม่พอ ใช้ so ... enough ไม่ได้",
+          "เชิญเพิ่มอีก ที่จอดก็ยิ่งไม่พอ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "conv-long-t01",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-05",
+        "stem": "Which words fit blank (1)?",
+        "choices": [
+          "it's too small for him",
+          "it's too long for him",
+          "he wears it to school every day",
+          "he has the same one"
+        ],
+        "answer": 0,
+        "steps": [
+          "Would you like a bigger one? แปลว่าเอาตัวใหญ่กว่าไหม",
+          "ตัวเดิมจึงเล็กไป"
+        ],
+        "trap": "ไม่อ่านบรรทัดหลัง แล้วเลือกปัญหาข้อไหนก็ได้",
+        "why": [
+          "เล็กไปสำหรับลูก พนักงานจึงถามว่าเอาตัวใหญ่กว่าไหม (a bigger one)",
+          "ยาวไป ถ้าอย่างนั้นต้องเสนอตัวเล็กลง ไม่ใช่ตัวใหญ่กว่า",
+          "ใส่ทุกวัน แปลว่าใส่ได้ ไม่ต้องเปลี่ยน",
+          "มีตัวเหมือนกันอยู่แล้ว ตัวใหญ่กว่าก็ไม่ช่วย"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "conv-long-t02",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-05",
+        "stem": "A learner puts \"Do you have it in green?\" in blank (2). Why is this wrong?",
+        "choices": [
+          "The customer can't ask questions in a shop.",
+          "The shop doesn't have any shirts in green.",
+          "The customer wants another small shirt for his son.",
+          "The clerk would then give good news, not bad news."
+        ],
+        "answer": 3,
+        "steps": [
+          "I'm afraid we only have that size in green แปลว่าเกรงว่าขนาดนั้นมีแต่สีเขียว",
+          "ลูกค้าจึงต้องขอสีอื่น คือสีน้ำเงิน"
+        ],
+        "trap": "เห็น green ในคำตอบแล้วเอาไปใส่คำถาม",
+        "why": [
+          "ลูกค้าถามได้ และช่องนี้ก็เป็นคำถามของลูกค้าจริง",
+          "ร้านบอกเองว่ามีขนาดนั้นเป็นสีเขียว",
+          "ลูกค้าตอบ Yes, please ตอนเสนอตัวใหญ่กว่า",
+          "I'm afraid ใช้ขึ้นต้นข่าวไม่ดี ถ้าลูกค้าขอสีเขียว ร้านก็มีสีเขียวพอดี พนักงานต้องตอบเป็นข่าวดี"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "conv-long-t03",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-05",
+        "stem": "Which line does NOT fit blank (3)?",
+        "choices": [
+          "Can I return this one, then?",
+          "Could I have my money back, please?",
+          "I'll take the green one, then.",
+          "May I have a refund, please?"
+        ],
+        "answer": 2,
+        "steps": [
+          "He doesn't like green at all แปลว่าเขาไม่ชอบสีเขียวเลย",
+          "สามข้อขอคืนของหรือขอเงินคืน เหลือข้อเดียวที่ขัดกัน"
+        ],
+        "trap": "อ่านข้ามคำว่า NOT",
+        "why": [
+          "แปลว่างั้นขอคืนตัวนี้ได้ไหม ใส่ได้ พนักงานขอใบเสร็จต่อ",
+          "แปลว่าขอเงินคืนได้ไหม ใส่ได้ ต่อมาก็คืน 350 บาท",
+          "แปลว่างั้นเอาตัวสีเขียว แต่เขาเพิ่งบอกว่าลูกไม่ชอบสีเขียวเลย",
+          "refund แปลว่าเงินคืน ใส่ได้เหมือนกัน"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "conv-long-t04",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-05",
+        "stem": "Which pair fits blanks (4) and (5)?",
+        "choices": [
+          "Here you are. / help",
+          "Here you are. / helpful",
+          "Not at all. / helpful",
+          "Same to you. / help"
+        ],
+        "answer": 1,
+        "steps": [
+          "ช่อง (4) กำลังยื่นเงิน 350 บาท",
+          "ช่อง (5) หลัง very ต้องเป็นคำบอกลักษณะ"
+        ],
+        "trap": "ดูถูกแค่ช่องเดียวแล้วเลือกเลย",
+        "why": [
+          "ตัวแรกถูก แต่หลัง very ต้องเป็นคำบอกลักษณะ คือ helpful ไม่ใช่ help",
+          "Here you are. ใช้ตอนยื่นเงินให้ ส่วน very helpful แปลว่าช่วยเหลือดีมาก",
+          "Not at all ใช้ตอบคำขอบคุณ แต่ Mr. Cole ยังไม่ได้ขอบคุณ เขาขอบคุณหลังช่อง",
+          "Same to you แปลว่าเช่นกัน ใช้ตอบคำอวยพร และหลัง very ใช้ help ไม่ได้"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "conv-long-t05",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-05",
+        "stem": "What do we know from the whole conversation?",
+        "choices": [
+          "Mr. Cole's son is with him in the shop.",
+          "Mr. Cole has lost the receipt.",
+          "The shop has sold all its green shirts.",
+          "Mr. Cole has been to this shop before."
+        ],
+        "answer": 3,
+        "steps": [
+          "หาหลักฐานทีละข้อในเรื่อง",
+          "Hello again! บอกว่าเคยมาแล้ว"
+        ],
+        "trap": "สลับสีที่ขายหมดกับสีที่ยังมี",
+        "why": [
+          "ลูกถูกพูดถึงว่า him กับ He ไม่ได้อยู่ตรงนั้น และไม่มีบรรทัดไหนบอกว่ามาด้วย",
+          "เขาบอกว่าใบเสร็จอยู่ในถุง (it's in the bag)",
+          "ที่ขายหมดคือสีน้ำเงิน สีเขียวยังมี",
+          "Hello again! แปลว่าสวัสดีอีกครั้ง และเขาซื้อเสื้อไปจากที่นี่"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "conv-long-t06",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-06",
+        "stem": "Which lines go in blanks (1), (2) and (4), in that order?\n(A) How much would it be?\n(B) Friday won't work, I'm afraid.\n(C) What a lovely idea!",
+        "choices": [
+          "(C) (B) (A)",
+          "(C) (A) (B)",
+          "(B) (C) (A)",
+          "(A) (B) (C)"
+        ],
+        "answer": 0,
+        "steps": [
+          "ช่อง (4) แน่ใจที่สุด ตอบเป็นเงิน จึงเป็น (A)",
+          "ช่อง (2) ตอนเย็นวันนั้น Jan บินกลับ จึงเป็น (B) เหลือ (C) ที่ช่อง (1)"
+        ],
+        "trap": "เริ่มจากช่อง (1) แทนที่จะเริ่มจากช่องที่แน่ใจ",
+        "why": [
+          "ตอบรับเรื่องงานเลี้ยง บอกว่าวันศุกร์ไม่ได้ แล้วถามราคา",
+          "ช่อง (2) ต้องตอบเรื่องวัน ส่วน (A) ถามราคา",
+          "ช่อง (1) ยังไม่มีใครพูดเรื่องวันศุกร์ จะบอกว่าวันศุกร์ไม่ได้ทำไม",
+          "ช่อง (4) ตอบว่าราว 600 บาท ต้องเป็นคำถามราคา ไม่ใช่คำชม"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "conv-long-t07",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-06",
+        "stem": "A learner writes \"she drink\" in blank (3). What should it be?",
+        "choices": [
+          "she drinking",
+          "she to drink",
+          "she drinks",
+          "she is drink"
+        ],
+        "answer": 2,
+        "steps": [
+          "What does she like? ถามเรื่องที่เป็นประจำ",
+          "she กับเรื่องประจำ เติม s"
+        ],
+        "trap": "ลืมเติม s หลัง he, she, it",
+        "why": [
+          "drinking ต้องมี is ข้างหน้า",
+          "to drink ใช้ตามหลัง want หรือ like ต่อจาก she ทันทีไม่ได้",
+          "she ทำเป็นประจำ คำกริยาเติม s",
+          "is ต้องคู่กับ drinking และ is drinking แปลว่ากำลังดื่ม"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "conv-long-t08",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-06",
+        "stem": "Which words fit blank (5)?",
+        "choices": [
+          "12 baht",
+          "50 baht",
+          "60 baht",
+          "600 baht"
+        ],
+        "answer": 1,
+        "steps": [
+          "each แปลว่าคนละ",
+          "600 หารด้วย 12 เท่ากับ 50"
+        ],
+        "trap": "ไม่ได้แปล each จึงตอบราคาทั้งหมด",
+        "why": [
+          "12 คือจำนวนคน ไม่ใช่เงิน",
+          "600 หารด้วย 12 คน ได้คนละ 50 บาท",
+          "ถ้ามีสิบคนจึงจะได้คนละ 60 แต่ที่นี่มีสิบสองคน",
+          "600 เป็นราคาทั้งใบ ไม่ใช่ส่วนของแต่ละคน (each)"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "conv-long-t09",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-06",
+        "stem": "Which of these are true?\n(1) The party will be on Thursday.\n(2) Jan will fly home on her last day at work.\n(3) They will give Jan a box of tea.",
+        "choices": [
+          "(1) and (2) only",
+          "(1) and (3) only",
+          "(2) and (3) only",
+          "(2) only"
+        ],
+        "answer": 0,
+        "steps": [
+          "The day before, then ตอบด้วย Yes คือวันก่อนวันศุกร์",
+          "that evening คือเย็นวันศุกร์ที่ 28"
+        ],
+        "trap": "ไม่ได้คิดต่อว่า the day before คือวันอะไร",
+        "why": [
+          "วันสุดท้ายคือศุกร์ที่ 28 และบินกลับเย็นวันนั้น งานเลี้ยงจัดวันก่อนหน้า คือวันพฤหัส",
+          "(3) ไม่จริง ของขวัญคือกาน้ำชา (teapot) ไม่ใช่ใบชา",
+          "(3) ไม่จริง ของขวัญคือกาน้ำชา ส่วน (1) จริง The day before แปลว่าวันก่อนหน้า",
+          "(1) ก็จริง วันก่อนวันศุกร์คือวันพฤหัส"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "conv-long-t10",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.long",
+        "stimulusId": "clo-text-06",
+        "stem": "Why does Lek talk about tea?",
+        "choices": [
+          "To ask Tom to make some tea",
+          "To say what to drink at the party",
+          "To help choose a present for Jan",
+          "To say why Jan is leaving them"
+        ],
+        "answer": 2,
+        "steps": [
+          "let's buy her something แปลว่าซื้อของให้เธอกัน",
+          "แล้วถามว่าเธอชอบอะไร"
+        ],
+        "trap": "เห็น party แล้วคิดว่าชาเป็นเครื่องดื่มในงาน",
+        "why": [
+          "Lek ไม่ได้ขอให้ชงชา",
+          "ไม่มีใครพูดว่าจะดื่มอะไรในงาน",
+          "Tom ถามว่า Jan ชอบอะไร เพราะจะซื้อของให้",
+          "ชาไม่ใช่เหตุผลที่ Jan ลาออก"
+        ],
+        "form": "reason"
+      }
+    ]
+  }
+}

@@ -1,0 +1,955 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "conv-request-p01",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.request",
+      "stem": "A: Could you open this jar for me?\nB: ______\nA: Thanks. You're so strong!",
+      "choices": [
+        "Yes, it's a big jar.",
+        "Sure. Give it to me.",
+        "Sorry, I hurt my hand.",
+        "No, thank you. I'm full."
+      ],
+      "answer": 1,
+      "steps": [
+        "Could you ขอให้ B เปิดขวดให้",
+        "You're so strong แปลว่าแข็งแรงจัง แสดงว่าเปิดได้แล้ว"
+      ],
+      "trap": "เห็นคำว่า Yes แล้วเลือก โดยไม่ได้อ่านต่อ",
+      "why": [
+        "แปลว่าใช่ ขวดใบใหญ่ ไม่ได้บอกว่าจะเปิดให้",
+        "A ขอให้ช่วยเปิดขวด B ตอบว่าได้เลย ส่งมาสิ A จึงขอบคุณ",
+        "แปลว่าขอโทษ ฉันเจ็บมือ คือช่วยไม่ได้ A คงไม่ชมว่าแข็งแรง",
+        "แปลว่าไม่เอา ขอบคุณ อิ่มแล้ว ใช้ตอนเขาเสนออาหาร"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    },
+    {
+      "id": "conv-request-p02",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.offer",
+      "stem": "A: Would you like some water?\nB: ______\nA: Here you are. Be careful, it's very cold.",
+      "choices": [
+        "Yes, please.",
+        "No, thank you.",
+        "Yes, I can.",
+        "You're welcome."
+      ],
+      "answer": 0,
+      "steps": [
+        "Would you like some water? แปลว่ารับน้ำไหม",
+        "บรรทัดหลังยื่นให้ จึงตอบรับด้วย Yes, please"
+      ],
+      "trap": "คิดว่า Yes ตามด้วยอะไรก็ได้ ทั้งที่รับของต้องเป็น Yes, please",
+      "why": [
+        "A ยื่นน้ำให้แล้วพูดว่า Here you are (นี่ค่ะ) แสดงว่า B รับ",
+        "แปลว่าไม่เอา ขอบคุณ ถ้าไม่เอา A ก็ไม่ต้องยื่นน้ำให้",
+        "Yes, I can แปลว่าใช่ ฉันทำได้ ใช้ตอบ Can you",
+        "You're welcome ใช้ตอบคำขอบคุณ ยังไม่มีใครขอบคุณ"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    },
+    {
+      "id": "conv-request-p03",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.request",
+      "stem": "You are at a bank. You need a pen, and the woman next to you has one. What do you say to her?",
+      "choices": [
+        "Shall I use your pen for you?",
+        "Would you like to use my pen?",
+        "Why don't you use your pen?",
+        "May I use your pen, please?"
+      ],
+      "answer": 3,
+      "steps": [
+        "ใครจะใช้ปากกา คือเรา",
+        "ฉันจะทำ ถ้าคุณอนุญาต ใช้ May I"
+      ],
+      "trap": "สลับ my กับ your แล้วกลายเป็นเสนอปากกาที่ตัวเองไม่มี",
+      "why": [
+        "Shall I ... for you แปลว่าให้ฉันใช้ปากกาของคุณแทนคุณไหม เธอไม่ได้ขอให้ช่วย",
+        "แปลว่าอยากใช้ปากกาฉันไหม แต่คนไม่มีปากกาคือเรา",
+        "แปลว่าใช้ปากกาของคุณสิ เป็นการแนะนำเธอ ไม่ใช่การขอยืม",
+        "เราเป็นคนใช้ปากกา จึงขออนุญาตด้วย May I"
+      ],
+      "unit": "conv-request",
+      "form": "case"
+    },
+    {
+      "id": "conv-request-p04",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.offer",
+      "stem": "Which question means that the speaker will cook alone?",
+      "choices": [
+        "Shall we cook dinner tonight?",
+        "Could you cook dinner tonight?",
+        "Shall I cook dinner tonight?",
+        "Why don't you cook dinner tonight?"
+      ],
+      "answer": 2,
+      "steps": [
+        "speaker แปลว่าคนพูด alone แปลว่าคนเดียว",
+        "หาข้อที่มี I ข้อเดียว"
+      ],
+      "trap": "Shall I กับ Shall we ต่างกันคำเดียว ถ้าอ่านเร็วจะมองข้าม",
+      "why": [
+        "we แปลว่าเรา จึงทำด้วยกัน ไม่ใช่คนเดียว",
+        "Could you ขอให้คนฟังทำ",
+        "Shall I แปลว่าให้ฉันทำไหม คนพูดจะทำอาหารเองคนเดียว",
+        "Why don't you แนะนำให้คนฟังทำ"
+      ],
+      "unit": "conv-request",
+      "form": "choose"
+    },
+    {
+      "id": "conv-request-p05",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.suggestion",
+      "stem": "Nid wants to bake a cake together with her sister. What does she say to her sister?",
+      "choices": [
+        "Could you bake a cake for me?",
+        "Shall I bake a cake for you?",
+        "Would you like some of my birthday cake?",
+        "Let's bake a cake this afternoon."
+      ],
+      "answer": 3,
+      "steps": [
+        "together แปลว่าด้วยกัน คนทำคือเราทั้งสองคน",
+        "คำชวนทำด้วยกันคือ Let's, Shall we, Why don't we"
+      ],
+      "trap": "ทุกข้อมี cake ต้องดูว่าใครเป็นคนอบ",
+      "why": [
+        "ขอให้พี่สาวทำให้ นิดไม่ได้ทำด้วย",
+        "นิดเสนอทำให้คนเดียว พี่สาวไม่ได้ทำ",
+        "เสนอเค้กที่ทำเสร็จแล้วให้กิน ไม่ได้ชวนทำ",
+        "Let's แปลว่ามาทำกันเถอะ ใช้ชวนทำด้วยกัน"
+      ],
+      "unit": "conv-request",
+      "form": "case"
+    },
+    {
+      "id": "conv-request-p06",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.request",
+      "stem": "Two people share a room.\nA: Would you mind turning off the light?\nB: ______\nA: Oh, sorry. I didn't see you were reading.",
+      "choices": [
+        "Not at all. I'm going to bed, too.",
+        "I'm sorry, but I still need it.",
+        "Of course not. I can't see well.",
+        "No, I turned it off last night."
+      ],
+      "answer": 1,
+      "steps": [
+        "A ขอโทษและบอกว่าไม่ทันเห็นว่ากำลังอ่านหนังสือ แสดงว่า B ไม่ให้ปิด",
+        "ปฏิเสธด้วย I'm sorry, but ..."
+      ],
+      "trap": "จำว่า Not at all คือคำตอบของ Would you mind แล้วเลือกเลย ไม่ได้อ่านบรรทัดหลัง",
+      "why": [
+        "แปลว่าปิดได้เลย ฉันก็จะนอนแล้ว ถ้าจะนอนแล้วก็ไม่ได้อ่านหนังสืออยู่",
+        "แปลว่าขอโทษนะ แต่ฉันยังต้องใช้ไฟ A จึงเห็นว่า B อ่านหนังสืออยู่",
+        "Of course not หลัง Would you mind แปลว่าปิดให้ได้ A ก็ไม่ต้องขอโทษ",
+        "last night แปลว่าเมื่อคืน A ขอให้ปิดไฟตอนนี้"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    },
+    {
+      "id": "conv-request-p07",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.request",
+      "stem": "Two people share a room.\nA: Would you mind turning off the light?\nB: ______\nA: Thanks. Good night.",
+      "choices": [
+        "Not at all. I've finished my book.",
+        "Yes, I would. I'm going to sleep.",
+        "I'm sorry, but I'm still reading.",
+        "No, thank you. I like it on."
+      ],
+      "answer": 0,
+      "steps": [
+        "Thanks. Good night. แสดงว่าไฟปิดแล้ว นอนได้",
+        "ตกลงหลัง Would you mind ใช้ Not at all"
+      ],
+      "trap": "เห็นประโยค I'm going to sleep (จะนอนแล้ว) แล้วไม่ได้ดูว่า Yes, I would คือไม่ยอม",
+      "why": [
+        "แปลว่าไม่รังเกียจเลย อ่านหนังสือจบแล้ว คือปิดให้ A จึงขอบคุณแล้วบอกราตรีสวัสดิ์",
+        "Yes, I would แปลว่าใช่ รังเกียจ คือไม่ปิด ทั้งที่บอกว่าจะนอน จึงขัดกันเองด้วย",
+        "แปลว่าขอโทษ ยังอ่านอยู่ คือไม่ปิดไฟ A จะขอบคุณทำไม",
+        "No, thank you ใช้ไม่รับของที่เขาเสนอ และ I like it on แปลว่าชอบให้เปิดไว้"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    },
+    {
+      "id": "conv-request-p08",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.request",
+      "stem": "A student says, \"Would you mind to open the window?\" What should the student say?",
+      "choices": [
+        "Would you mind open the window?",
+        "Would you mind opened the window?",
+        "Would you mind opening the window?",
+        "Could you opening the window?"
+      ],
+      "answer": 2,
+      "steps": [
+        "นักเรียนอยากขอให้เปิดหน้าต่าง",
+        "Would you mind คู่กับคำกริยาเติม ing",
+        "Could you คู่กับคำกริยาแบบเดิม"
+      ],
+      "trap": "สลับแบบของ Could you กับ Would you mind",
+      "why": [
+        "ตัด to ออกแล้ว แต่ยังไม่ได้เติม ing",
+        "opened เป็นรูปอดีต หลัง mind ต้องเป็น opening",
+        "หลัง Would you mind คำกริยาต้องเติม ing จาก open เป็น opening",
+        "Could you ต้องตามด้วยคำกริยาแบบเดิม คือ Could you open"
+      ],
+      "unit": "conv-request",
+      "form": "error"
+    },
+    {
+      "id": "conv-request-p09",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.request",
+      "stem": "On a street.\nDriver: Can I park here?\nGuard: ______\nDriver: Thanks for telling me. Where can I park, then?",
+      "choices": [
+        "Of course. It's free on Sundays.",
+        "Go ahead. Nobody will mind.",
+        "Yes, but only for ten minutes.",
+        "I'm afraid not. It's for buses only."
+      ],
+      "answer": 3,
+      "steps": [
+        "Where can I park, then? แปลว่างั้นจอดที่ไหนได้ แสดงว่าที่นี่จอดไม่ได้",
+        "ไม่อนุญาตแบบสุภาพใช้ I'm afraid not"
+      ],
+      "trap": "Thanks for telling me ฟังเหมือนได้ข่าวดี แต่แค่ขอบคุณที่บอก",
+      "why": [
+        "แปลว่าได้แน่นอน วันอาทิตย์จอดฟรี ถ้าจอดได้ก็ไม่ต้องถามหาที่อื่น",
+        "Go ahead แปลว่าเชิญเลย เป็นการให้จอด ไม่เข้ากับบรรทัดหลัง",
+        "มี but แต่ยังให้จอดสิบนาที คนขับจึงยังไม่ต้องหาที่ใหม่",
+        "แปลว่าเกรงว่าจะไม่ได้ ที่นี่สำหรับรถเมล์เท่านั้น คนขับจึงถามว่าจอดที่ไหนได้"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    },
+    {
+      "id": "conv-request-p10",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.request",
+      "stem": "A visitor asks, \"May I turn on the fan?\" You are hot, too. What do you say?",
+      "choices": [
+        "Sure, go ahead.",
+        "Here you are.",
+        "I'm afraid not.",
+        "Thanks, but I can manage."
+      ],
+      "answer": 0,
+      "steps": [
+        "May I ขออนุญาตทำเอง",
+        "อนุญาตให้ทำใช้ Go ahead"
+      ],
+      "trap": "Go ahead กับ Here you are เป็นคำว่าได้ทั้งคู่ แต่อันแรกให้ทำ อันหลังยื่นของ",
+      "why": [
+        "เราก็ร้อน จึงให้เปิด เขาขอทำเอง ตอบว่า Sure, go ahead (ได้ เชิญเลย)",
+        "Here you are ใช้ตอนยื่นของให้ เขาไม่ได้ขอให้ยื่นพัดลม แต่ขอเปิด",
+        "แปลว่าเกรงว่าไม่ได้ แต่เราก็ร้อนและอยากให้เปิด",
+        "แปลว่าขอบคุณ แต่ฉันทำเองไหว ใช้ตอนเขาเสนอช่วย ไม่ใช่ตอนเขาขออนุญาต"
+      ],
+      "unit": "conv-request",
+      "form": "case"
+    },
+    {
+      "id": "conv-request-p11",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.request",
+      "stem": "You can answer \"Here you are\" to which of these?\n(1) Could you pass me the salt?\n(2) May I come in?\n(3) Can I see your ID card?",
+      "choices": [
+        "(3) only",
+        "(1) and (3) only",
+        "(1) and (2) only",
+        "(2) and (3) only"
+      ],
+      "answer": 1,
+      "steps": [
+        "ถามทีละข้อว่า เราต้องยื่นอะไรให้เขาไหม",
+        "(1) เกลือ ใช่ (2) เข้าห้อง ไม่ใช่ (3) บัตร ใช่"
+      ],
+      "trap": "แปล Here you are ว่าคุณอยู่ที่นี่ แล้วจับคู่กับการเข้าห้อง",
+      "why": [
+        "(1) ก็ยื่นของให้เหมือนกัน คือส่งเกลือ",
+        "(1) ขอให้ส่งเกลือ (3) ขอดูบัตร ต้องยื่นของให้ทั้งคู่ จึงพูดว่า Here you are (นี่ค่ะ)",
+        "(2) ขอเข้ามาในห้อง ไม่มีของให้ยื่น ต้องตอบว่า Please come in",
+        "(3) ถูก แต่ (2) ขอเข้าห้อง ไม่ได้ขอของ"
+      ],
+      "unit": "conv-request",
+      "form": "statements"
+    },
+    {
+      "id": "conv-request-p12",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.offer",
+      "stem": "A: That box looks heavy. Shall I carry it?\nB: ______\nA: OK, but put it down if your arms get tired.",
+      "choices": [
+        "Yes, please. It's very heavy.",
+        "Yes, please. Put it on my desk.",
+        "Thanks, but it's lighter than it looks.",
+        "No, I can't. My arms hurt."
+      ],
+      "answer": 2,
+      "steps": [
+        "your arms คือแขนของ B แสดงว่า B ยังถืออยู่",
+        "ปฏิเสธน้ำใจ เริ่มด้วย Thanks, but ..."
+      ],
+      "trap": "เห็นคำว่า heavy (หนัก) ซ้ำกับบรรทัดแรก แล้วเลือกข้อนั้น",
+      "why": [
+        "แปลว่าช่วยที หนักมาก ถ้า A ถือแทนแล้ว แขนของ B จะเมื่อยได้ยังไง",
+        "แปลว่าเอาสิ วางบนโต๊ะฉันเลย เป็นการให้ A ยกแทน B ก็ไม่ต้องถือแล้ว",
+        "แปลว่าขอบคุณ แต่มันเบากว่าที่เห็น คือถือเองได้ A จึงบอกว่าถ้าแขนเมื่อยก็วางนะ",
+        "แปลว่าไม่ ฉันทำไม่ได้ เจ็บแขน คนเจ็บแขนควรให้ช่วย ไม่ใช่ถือต่อ"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    },
+    {
+      "id": "conv-request-p13",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.offer",
+      "stem": "In a shoe shop, the assistant asks, \"What size do you need?\" What did the customer just say?",
+      "choices": [
+        "No, thanks. I'm just looking.",
+        "Yes, I'm looking for running shoes.",
+        "Yes, where is the toilet, please?",
+        "No, thanks. These are too expensive."
+      ],
+      "answer": 1,
+      "steps": [
+        "What size do you need? แปลว่าต้องการเบอร์อะไร",
+        "ลูกค้าต้องเพิ่งบอกว่าอยากได้รองเท้า",
+        "looking for แปลว่ากำลังหา ส่วน just looking แปลว่าแค่ดู"
+      ],
+      "trap": "looking กับ looking for ต่างกันคำเดียว",
+      "why": [
+        "แปลว่าแค่เดินดู พนักงานก็ไม่ต้องถามเบอร์",
+        "พนักงานถามเบอร์ เพราะลูกค้าบอกว่ากำลังหารองเท้าวิ่ง",
+        "ถามหาห้องน้ำ ไม่เกี่ยวกับเบอร์รองเท้า",
+        "แปลว่าไม่เอา แพงไป ลูกค้าไม่ซื้อแล้ว ไม่ต้องถามเบอร์"
+      ],
+      "unit": "conv-request",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-request-p14",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.offer",
+      "stem": "How are these two questions different?\n(1) Do you like orange juice?\n(2) Would you like some orange juice?",
+      "choices": [
+        "(1) asks what you enjoy, (2) offers you a drink now.",
+        "(1) offers you a drink now, (2) asks what you enjoy.",
+        "(1) asks about today, (2) asks about last week.",
+        "(1) asks you to buy juice, (2) asks you to make it."
+      ],
+      "answer": 0,
+      "steps": [
+        "like เฉย ๆ แปลว่าชอบ would like แปลว่าอยากได้",
+        "enjoy แปลว่าชอบ offers แปลว่าเสนอให้"
+      ],
+      "trap": "แปล like ว่าชอบทั้งสองข้อ",
+      "why": [
+        "(1) ถามว่าปกติชอบน้ำส้มไหม ตอบ Yes, I do (2) ถามว่าตอนนี้จะรับไหม ตอบ Yes, please",
+        "สลับกัน คำที่ใช้เสนอคือ Would you like",
+        "ไม่มีข้อไหนเป็นอดีต would ตรงนี้ไม่ได้เล่าเรื่องสัปดาห์ก่อน",
+        "ขอให้ทำอะไรให้ต้องขึ้นต้นด้วย Could you ไม่ใช่สองคำถามนี้"
+      ],
+      "unit": "conv-request",
+      "form": "compare"
+    },
+    {
+      "id": "conv-request-p15",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.suggestion",
+      "stem": "Friends ask Ton, \"Would you like to go fishing with us?\" He wants to go. He says, \"Yes, I like.\" What should he say?",
+      "choices": [
+        "Yes, I like it very much.",
+        "Yes, I'm going to like.",
+        "I'd love to, but I can't.",
+        "Yes, I'd love to."
+      ],
+      "answer": 3,
+      "steps": [
+        "Would you like to + คำกริยา คือคำชวน",
+        "ต้นอยากไป ตอบว่า Yes, I'd love to ไม่มี but"
+      ],
+      "trap": "ได้ยิน like ในคำถาม จึงเอา like มาตอบ",
+      "why": [
+        "แปลว่าใช่ ฉันชอบมาก ใช้ตอบว่าชอบตกปลาไหม ไม่ได้บอกว่าจะไป",
+        "ไม่มีคนพูดแบบนี้ like ต้องมีสิ่งที่ชอบตามหลัง และต้นอยากบอกว่าอยากไป",
+        "but I can't แปลว่าแต่ไปไม่ได้ ขัดกับที่ต้นอยากไป",
+        "ชวนไปทำอะไรด้วยกัน ตอบรับว่า I'd love to (อยากไปมาก)"
+      ],
+      "unit": "conv-request",
+      "form": "error"
+    },
+    {
+      "id": "conv-request-p16",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.suggestion",
+      "stem": "A says, \"Let's have lunch at the market.\" How many of these replies mean B will go?\n(1) Sounds good.\n(2) I'd rather stay here.\n(3) Good idea.\n(4) Isn't the market closed today?",
+      "choices": [
+        "One",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "answer": 2,
+      "steps": [
+        "Let's แปลว่ามา...กันเถอะ เป็นคำชวน",
+        "(1) ไป (2) ไม่ไป (3) ไป (4) แย้งว่าตลาดปิด"
+      ],
+      "trap": "ข้อ (4) ไม่มีคำว่าไม่ จึงนับเป็นตกลง",
+      "why": [
+        "ตกลงมีสองข้อ ทั้ง Sounds good และ Good idea แปลว่าไป",
+        "(4) แปลว่าวันนี้ตลาดปิดไม่ใช่เหรอ เป็นการแย้งเบา ๆ ยังไม่ได้ตกลง",
+        "(1) ฟังดูดี และ (3) เป็นความคิดที่ดี คือตกลงไป มีสองข้อ",
+        "(2) แปลว่าอยากอยู่ที่นี่มากกว่า คือไม่ไป"
+      ],
+      "unit": "conv-request",
+      "form": "count"
+    },
+    {
+      "id": "conv-request-p17",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.suggestion",
+      "stem": "A: ______\nB: I'd rather stay home. It's raining.",
+      "choices": [
+        "Would you like some hot soup?",
+        "Could you turn the TV down?",
+        "What's the weather like today?",
+        "Let's go for a walk in the park."
+      ],
+      "answer": 3,
+      "steps": [
+        "I'd rather stay home แปลว่าอยากอยู่บ้านมากกว่า ต้องเทียบกับการออกไปข้างนอก",
+        "คำชวนออกไปคือ Let's go for a walk (ไปเดินเล่นกัน)"
+      ],
+      "trap": "เห็น raining (ฝนตก) แล้วเลือกคำถามเรื่องอากาศ",
+      "why": [
+        "เสนอซุปร้อน ฝนตกก็กินที่บ้านได้ ไม่ต้องปฏิเสธว่าอยากอยู่บ้าน",
+        "ขอให้เบาทีวี ไม่ได้ชวนออกจากบ้าน",
+        "ถามว่าอากาศเป็นยังไง ตอบว่าฝนตกได้ แต่จะไม่ขึ้นต้นด้วย I'd rather (อยาก...มากกว่า)",
+        "B บอกว่าอยากอยู่บ้านมากกว่า เพราะฝนตก A จึงเพิ่งชวนออกไปข้างนอก"
+      ],
+      "unit": "conv-request",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-request-p18",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.suggestion",
+      "stem": "A: I've lost my ID card.\nB: ______\nA: I will. Is the district office open today?",
+      "choices": [
+        "You should get a new one quickly.",
+        "Why did you lose your ID card?",
+        "Shall I look for it in your car?",
+        "You should drive more slowly at night."
+      ],
+      "answer": 0,
+      "steps": [
+        "I will แปลว่าฉันจะทำ ตอบคำแนะนำ You should",
+        "A ถามถึงที่ว่าการอำเภอ ซึ่งเป็นที่ทำบัตร คำแนะนำจึงเป็นเรื่องทำบัตรใหม่"
+      ],
+      "trap": "เลือกคำถามที่อยากรู้เอง ไม่ได้ดูว่า A ตอบ I will",
+      "why": [
+        "B แนะนำให้รีบไปทำใหม่ A ตอบว่า I will (จะทำ) แล้วถามว่าที่ว่าการอำเภอเปิดไหม",
+        "แปลว่าทำไมทำหาย ต้องตอบเหตุผล ตอบว่า I will ไม่ได้",
+        "B เสนอไปหาให้ A ต้องตอบ Yes, please หรือ No, thanks",
+        "เป็นคำแนะนำ ตอบ I will ได้ แต่เรื่องขับช้าลงตอนกลางคืนไม่เกี่ยวกับบัตรหายหรืออำเภอ"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    },
+    {
+      "id": "conv-request-p19",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.suggestion",
+      "stem": "A friend says, \"Why don't you see a doctor?\" What does your friend mean?",
+      "choices": [
+        "I want to know why you didn't go.",
+        "I will go to see a doctor for you.",
+        "I think you should see a doctor.",
+        "I think you are a good doctor."
+      ],
+      "answer": 2,
+      "steps": [
+        "โจทย์ถามว่าเพื่อนหมายความว่าอะไร",
+        "Why don't you ... ? แปลว่า...สิ เป็นคำแนะนำ"
+      ],
+      "trap": "แปลตรงตัวว่าทำไมคุณไม่ไปหาหมอ แล้วคิดว่าโดนถาม",
+      "why": [
+        "ถ้าอยากรู้เหตุผลที่ไม่ได้ไป ต้องพูดว่า Why didn't you see a doctor? (ทำไมไม่ได้ไปหาหมอ)",
+        "คนไปหาหมอคือ you (คุณ) ไม่ใช่เพื่อน",
+        "Why don't you เป็นคำแนะนำ ความหมายเดียวกับ You should (คุณควร)",
+        "เพื่อนบอกให้ไปหาหมอ ไม่ได้บอกว่าเราเป็นหมอ"
+      ],
+      "unit": "conv-request",
+      "form": "choose"
+    },
+    {
+      "id": "conv-request-p20",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.request",
+      "stem": "Which reply does NOT fit the first line?",
+      "choices": [
+        "May I come in? / Of course. Sit down.",
+        "Could you lend me 20 baht? / Yes, I'd love some.",
+        "Shall I call a taxi? / Yes, please.",
+        "How about Friday? / Friday is fine."
+      ],
+      "answer": 1,
+      "steps": [
+        "โจทย์มี NOT ให้หาคู่ที่ไม่เข้ากัน",
+        "lend me แปลว่าให้ฉันยืม คนที่ได้เงินคือ A ไม่ใช่ B"
+      ],
+      "trap": "เห็น Yes แล้วผ่านไป ไม่ได้ดูว่าใครเป็นคนได้ของ",
+      "why": [
+        "ขอเข้ามา ตอบว่าได้แน่นอน นั่งสิ เข้ากัน",
+        "ขอยืมเงิน ต้องตอบ Sure. Here you are. ส่วน I'd love some แปลว่าอยากได้บ้าง ใช้รับของที่เขาเสนอ",
+        "เสนอเรียกแท็กซี่ให้ ตอบรับด้วย Yes, please เข้ากัน",
+        "เสนอวันศุกร์ ตอบว่าวันศุกร์ได้ เข้ากัน"
+      ],
+      "unit": "conv-request",
+      "form": "match"
+    },
+    {
+      "id": "conv-request-p21",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.offer",
+      "stem": "Put these lines in the right order.\n(1) No, thanks. I can find it myself.\n(2) Yes, it's on the third floor. Shall I take you there?\n(3) Excuse me. Do you know where Room 305 is?\n(4) All right. It's next to the lift.",
+      "choices": [
+        "(3) (4) (2) (1)",
+        "(3) (1) (2) (4)",
+        "(2) (1) (3) (4)",
+        "(3) (2) (1) (4)"
+      ],
+      "answer": 3,
+      "steps": [
+        "เริ่มด้วย Excuse me (ขอโทษนะคะ) ใน (3)",
+        "Do you know คู่กับ Yes ใน (2)",
+        "Shall I take you there? คู่กับ No, thanks ใน (1) แล้ว All right ใน (4) รับคำ"
+      ],
+      "trap": "วางข้อมูลเรื่องห้องไว้ติดกัน โดยไม่ได้จับคู่คำเสนอกับคำปฏิเสธ",
+      "why": [
+        "Do you know ต้องตอบ Yes หรือ No ก่อน แต่ (4) ขึ้นต้นด้วย All right ซึ่งใช้รับคำหลัง (1)",
+        "(1) No, thanks เป็นการปฏิเสธ แต่ยังไม่มีใครเสนอช่วย",
+        "(2) ขึ้นต้นด้วย Yes ต้องมีคนถามก่อน",
+        "ถามทาง ได้คำตอบพร้อมเสนอพาไป ปฏิเสธว่าไปเองได้ อีกคนจึงบอกเพิ่มว่าอยู่ข้างลิฟต์"
+      ],
+      "unit": "conv-request",
+      "form": "order"
+    },
+    {
+      "id": "conv-request-p22",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.suggestion",
+      "stem": "A: We need six chairs. Should we buy them online?\nB: I bought one online last month, and it broke in a week. ______\nA: OK. I'll drive us there on Saturday.",
+      "choices": [
+        "It might be better to order ten.",
+        "You'd better order them tonight.",
+        "It might be better to go to a shop.",
+        "They only took two days to arrive."
+      ],
+      "answer": 2,
+      "steps": [
+        "it broke in a week แปลว่าพังในหนึ่งสัปดาห์ B ไม่อยากซื้อออนไลน์",
+        "บรรทัดหลัง I'll drive us there แปลว่าจะขับรถพาไปที่นั่น ต้องมีสถานที่ คือร้าน"
+      ],
+      "trap": "It might be better to มีสองข้อ ต้องอ่านท้ายประโยคว่าให้ไปไหน",
+      "why": [
+        "แปลว่าสั่งสิบตัวน่าจะดีกว่า ถ้าสั่งออนไลน์ก็ไม่ต้องขับรถไปไหน",
+        "แนะนำให้รีบสั่งคืนนี้ ขัดกับเรื่องที่เล่าว่าของพังเร็ว",
+        "ของออนไลน์พังในหนึ่งสัปดาห์ B จึงแนะนำว่าไปร้านน่าจะดีกว่า A บอกว่าจะขับรถพาไป (there) วันเสาร์",
+        "แปลว่าใช้เวลาแค่สองวันก็มาส่ง เป็นข้อดีของการสั่งออนไลน์ ไม่เข้ากับทั้งสองบรรทัด"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    },
+    {
+      "id": "conv-request-p23",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.suggestion",
+      "stem": "A: How about having the party on Friday?\nB: ______\nA: Oh, I forgot about that! Let's have it on Saturday.",
+      "choices": [
+        "Friday is fine with me.",
+        "But you have an exam on Friday.",
+        "How about Saturday instead?",
+        "I'd love to come. What time?"
+      ],
+      "answer": 1,
+      "steps": [
+        "I forgot about that แปลว่าฉันลืมเรื่องนั้นไปเลย B ต้องเตือนเรื่องอะไรสักอย่างที่ A ควรรู้",
+        "เรื่องนั้นทำให้วันศุกร์จัดไม่ได้ คือวันสอบ"
+      ],
+      "trap": "เห็น Saturday ตรงกับบรรทัดหลัง แล้วไม่ได้ดูคำว่า forgot (ลืม)",
+      "why": [
+        "แปลว่าวันศุกร์ฉันได้ ถ้าตกลงแล้วจะเปลี่ยนเป็นวันเสาร์ทำไม",
+        "แปลว่าแต่วันศุกร์คุณมีสอบนะ A นึกขึ้นได้ว่าลืมเรื่องนี้ จึงเปลี่ยนเป็นวันเสาร์",
+        "เสนอวันเสาร์แทน A ตอบตกลงได้ แต่จะบอกว่า I forgot about that (ลืมเรื่องนั้นไปเลย) ไม่ได้ เพราะไม่มีเรื่องให้ลืม",
+        "แปลว่าอยากไปมาก กี่โมง A ต้องตอบเวลา"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    },
+    {
+      "id": "conv-request-p24",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.request",
+      "stem": "On a plane.\nA: ______\nB: Not at all. Is it the red one?",
+      "choices": [
+        "Would you mind getting my bag down?",
+        "Could you get my bag down, please?",
+        "Shall I get your bag down for you?",
+        "Would you like a bag for your books?"
+      ],
+      "answer": 0,
+      "steps": [
+        "Not at all แปลว่าไม่รังเกียจเลย ต้องมาจากคำถามที่มี mind",
+        "B ถามว่าใบสีแดงใช่ไหม แสดงว่า B จะเป็นคนหยิบ"
+      ],
+      "trap": "Could you กับ Would you mind ขอเรื่องเดียวกัน แต่คำตอบว่าได้ใช้คนละคำ",
+      "why": [
+        "Not at all ตอบ Would you mind แปลว่ายินดีหยิบให้ แล้วถามว่าใบสีแดงใช่ไหม",
+        "ความหมายใช่ แต่ Could you ต้องตอบว่า Sure หรือ Of course ถ้าตอบ Not at all จะกลายเป็นไม่ได้",
+        "A เสนอหยิบให้ ต้องตอบ Yes, please และคนที่ต้องถามว่าใบไหนคือ A",
+        "เสนอถุงให้ ต้องตอบ Yes, please หรือ No, thank you"
+      ],
+      "unit": "conv-request",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-request-p25",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.offer",
+      "stem": "A: ______ I help you with the dishes?\nB: ______, but I'm nearly done.",
+      "choices": [
+        "Can / Yes, please",
+        "Would / Thanks",
+        "Can / Thanks",
+        "Shall / Not at all"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำเสนอช่วยใช้ Can I หรือ Shall I",
+        "หลัง but บอกว่าใกล้เสร็จแล้ว จึงเป็นการปฏิเสธแบบขอบคุณก่อน"
+      ],
+      "trap": "Shall กับ Can ใช้ได้ทั้งคู่ ช่องที่สองจึงเป็นตัวตัดสิน",
+      "why": [
+        "ช่องแรกใช้ได้ แต่ Yes, please คือให้ช่วย ขัดกับ but I'm nearly done (แต่ใกล้เสร็จแล้ว)",
+        "ช่องที่สองใช้ได้ แต่ Would I help you ไม่ใช่คำเสนอ คำที่ใช้กับ I คือ Can หรือ Shall",
+        "Can I help you เป็นการเสนอช่วย B ขอบคุณแล้วบอกว่าใกล้เสร็จแล้ว คือไม่ต้อง",
+        "ช่องแรกใช้ได้ แต่ Not at all ใช้ตอบ Would you mind ไม่ใช่ Shall I"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    },
+    {
+      "id": "conv-request-p26",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.suggestion",
+      "stem": "A friend invites you to a concert. You want to go, but you have to work that night. What is the best reply?",
+      "choices": [
+        "I'd love to. I finish work at noon.",
+        "I'd rather not. I don't like music.",
+        "Not at all. I have to work.",
+        "I'd love to, but I have to work."
+      ],
+      "answer": 3,
+      "steps": [
+        "มีสองอย่างที่ต้องบอก อยากไป และไปไม่ได้",
+        "I'd love to (อยากไปมาก) + but + เหตุผล"
+      ],
+      "trap": "บอกเหตุผลอย่างเดียว แล้วเลือกข้อที่ขึ้นต้นผิด",
+      "why": [
+        "ตกลงไป และบอกว่าเลิกงานเที่ยง แต่คืนนั้นต้องทำงาน",
+        "แปลว่าไม่ไปดีกว่า ฉันไม่ชอบดนตรี แต่จริง ๆ อยากไป",
+        "Not at all ใช้ตอบ Would you mind ไม่ใช่คำชวน",
+        "บอกว่าอยากไป แล้วให้เหตุผลหลัง but ตรงกับสถานการณ์ทั้งสองอย่าง"
+      ],
+      "unit": "conv-request",
+      "form": "case"
+    },
+    {
+      "id": "conv-request-p27",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.request",
+      "stem": "Which of these does NOT ask for help?",
+      "choices": [
+        "Could you help me with this?",
+        "Would you like some help?",
+        "Would you mind helping me?",
+        "Can you help me move this bed?"
+      ],
+      "answer": 1,
+      "steps": [
+        "โจทย์มี NOT ให้หาข้อที่ไม่ได้ขอความช่วยเหลือ",
+        "ดูว่ามี help me (ช่วยฉัน) ไหม ข้อที่ไม่มีคือข้อที่เสนอช่วย"
+      ],
+      "trap": "Would you mind กับ Would you like ขึ้นต้นคล้ายกัน แต่อันหนึ่งขอ อีกอันเสนอ",
+      "why": [
+        "แปลว่าช่วยฉันเรื่องนี้หน่อยได้ไหม เป็นการขอให้ช่วย",
+        "แปลว่าอยากให้ช่วยไหม คนพูดเป็นฝ่ายเสนอช่วย ไม่ได้ขอให้ช่วย จึงเป็นข้อที่ต้องการ",
+        "แปลว่าช่วยฉันหน่อยได้ไหม เป็นการขอแบบสุภาพ",
+        "แปลว่าช่วยฉันยกเตียงหน่อยได้ไหม เป็นการขอให้ช่วย"
+      ],
+      "unit": "conv-request",
+      "form": "not"
+    },
+    {
+      "id": "conv-request-p28",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.request",
+      "stem": "Someone replies, \"Of course. Go ahead.\" What did the other person ask?",
+      "choices": [
+        "May I look at your magazine?",
+        "Could you read this magazine to me?",
+        "Which magazine do you like best?",
+        "Would you like a magazine to read?"
+      ],
+      "answer": 0,
+      "steps": [
+        "Go ahead บอกให้อีกคนลงมือทำ",
+        "คนที่จะทำเองต้องขอด้วย May I หรือ Can I"
+      ],
+      "trap": "Of course ใช้ตอบได้หลายแบบ แต่ Go ahead ใช้กับการขออนุญาต",
+      "why": [
+        "Go ahead แปลว่าเชิญทำเลย ใช้ตอบคนที่ขออนุญาตทำอะไรเอง ประโยคนี้ขอดูนิตยสาร",
+        "ขอให้เราอ่านให้ฟัง คนทำคือเรา จะบอกเขาว่าเชิญทำเลยไม่ได้",
+        "ถามว่าชอบเล่มไหนที่สุด ต้องตอบชื่อนิตยสาร",
+        "เขาเสนอนิตยสารให้ ต้องตอบ Yes, please หรือ No, thank you"
+      ],
+      "unit": "conv-request",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-request-p29",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.request",
+      "stem": "A: Could you drive me to the airport tomorrow?\nB: I'd love to, but my car is at the garage.\nA: OK. I'll book a taxi.\nWhy will A book a taxi?",
+      "choices": [
+        "B doesn't want to help A.",
+        "B can't drive A to the airport.",
+        "A's car is at the garage.",
+        "The garage is near the airport."
+      ],
+      "answer": 1,
+      "steps": [
+        "อ่านหลัง but รถของ B อยู่ที่อู่ (garage)",
+        "B ไปส่งไม่ได้ A จึงต้องจองแท็กซี่"
+      ],
+      "trap": "แปลการปฏิเสธว่าไม่อยากช่วย ทั้งที่ B บอกว่าอยากช่วยแต่ทำไม่ได้",
+      "why": [
+        "B บอกว่า I'd love to (อยากช่วยมาก) ไม่ได้ไม่อยากช่วย แต่ไม่มีรถ",
+        "I'd love to, but แปลว่าอยากช่วยนะ แต่รถอยู่ที่อู่ จึงขับไปส่งไม่ได้",
+        "my car ในบรรทัดของ B คือรถของ B ไม่ใช่ของ A",
+        "ไม่มีบรรทัดไหนบอกว่าอู่อยู่ใกล้สนามบิน"
+      ],
+      "unit": "conv-request",
+      "form": "reason"
+    },
+    {
+      "id": "conv-request-p30",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.suggestion",
+      "stem": "A is going to walk to work. B looks at the sky and says, \"You'd better take an umbrella.\" Which are true?\n(1) B is giving A advice.\n(2) B thinks it may rain.\n(3) B is offering to carry the umbrella.",
+      "choices": [
+        "(1) only",
+        "(2) and (3) only",
+        "(1), (2) and (3)",
+        "(1) and (2) only"
+      ],
+      "answer": 3,
+      "steps": [
+        "advice แปลว่าคำแนะนำ You'd better คือคำแนะนำ",
+        "looks at the sky แปลว่ามองท้องฟ้า เรื่องร่มจึงเกี่ยวกับฝน",
+        "คนลงมือคือ A ไม่ใช่ B"
+      ],
+      "trap": "คิดว่าพูดถึงร่มคือเสนอร่มให้",
+      "why": [
+        "(2) ก็จริง B มองฟ้าแล้วบอกให้เอาร่มไป เพราะคิดว่าฝนอาจตก",
+        "(3) ไม่จริง คนที่ถือร่มคือ you (คุณ) ถ้า B เสนอถือให้ ต้องพูดว่า Shall I",
+        "ต้องตัด (3) เพราะ B ไม่ได้เสนอถือร่มให้",
+        "You'd better แปลว่าคุณ...ไปดีกว่า เป็นคำแนะนำ B ดูท้องฟ้าแล้วบอกให้เอาร่ม จึงคิดว่าฝนอาจตก"
+      ],
+      "unit": "conv-request",
+      "form": "statements"
+    },
+    {
+      "id": "conv-request-p31",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.suggestion",
+      "stem": "A: Shall we take the stairs?\nB: ______\nA: Oh, I'm sorry. I forgot about your knee. Here's the lift.",
+      "choices": [
+        "I'd rather not. My leg still hurts.",
+        "I'd rather not. These stairs are dirty.",
+        "Good idea. It's only one floor up.",
+        "Sure. My knee is much better now."
+      ],
+      "answer": 0,
+      "steps": [
+        "บรรทัดหลัง A ขอโทษและพาไปลิฟต์ แสดงว่า B ไม่เดินขึ้นบันได",
+        "I forgot about your knee แปลว่าลืมเรื่องเข่าคุณ เหตุผลจึงต้องเป็นเรื่องเจ็บขา"
+      ],
+      "trap": "เลือกข้อที่มีคำว่า knee ซ้ำกับบรรทัดหลัง",
+      "why": [
+        "แปลว่าไม่ดีกว่า ฉันยังเจ็บขาอยู่ A จึงขอโทษที่ลืมเรื่องเข่า แล้วพาไปขึ้นลิฟต์",
+        "ปฏิเสธเหมือนกัน แต่เหตุผลคือบันไดสกปรก ไม่เกี่ยวกับเข่า (knee)",
+        "แปลว่าดีเลย ขึ้นแค่ชั้นเดียว เป็นการตกลงเดินขึ้นบันได A ก็ไม่ต้องพาไปลิฟต์",
+        "มีคำว่า knee ตรงกัน แต่บอกว่าเข่าดีขึ้นมากแล้วและตกลงเดิน A ก็ไม่ต้องขอโทษ"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    },
+    {
+      "id": "conv-request-p32",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.suggestion",
+      "stem": "How are these two questions different?\n(1) Shall I book a table?\n(2) Would you mind booking a table?",
+      "choices": [
+        "In (1) the listener will book, in (2) the speaker will.",
+        "In (1) they will eat at home, in (2) they will eat out.",
+        "In (1) the speaker will book, in (2) the listener will.",
+        "In (1) the table is free, in (2) it is already taken."
+      ],
+      "answer": 2,
+      "steps": [
+        "speaker แปลว่าคนพูด listener แปลว่าคนฟัง",
+        "Shall I ฉันทำ Would you mind คุณทำ"
+      ],
+      "trap": "ทั้งสองข้อสุภาพและพูดเรื่องเดียวกัน จึงคิดว่าใช้แทนกันได้",
+      "why": [
+        "สลับกัน Shall I มีคำว่า I คนพูดจึงเป็นคนจอง",
+        "ทั้งสองข้อพูดถึงการจองโต๊ะที่ร้านเหมือนกัน",
+        "(1) ให้ฉันจองโต๊ะไหม คนพูดจอง (2) ช่วยจองโต๊ะหน่อยได้ไหม คนฟังจอง",
+        "ยังไม่มีใครจอง ทั้งสองข้อแค่ถามว่าใครจะจอง"
+      ],
+      "unit": "conv-request",
+      "form": "compare"
+    },
+    {
+      "id": "conv-request-p33",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.suggestion",
+      "stem": "Ann says to her friends, \"How about go to the zoo?\" What should she say?",
+      "choices": [
+        "How about to go to the zoo?",
+        "How about going to the zoo?",
+        "How about we going to the zoo?",
+        "Let's going to the zoo."
+      ],
+      "answer": 1,
+      "steps": [
+        "แอนอยากชวนไปสวนสัตว์ (zoo)",
+        "How about + เติม ing ส่วน Let's + คำกริยาแบบเดิม"
+      ],
+      "trap": "สลับแบบของ Let's go กับ How about going",
+      "why": [
+        "ใส่ to หลัง How about ไม่ได้ ต้องเติม ing แทน",
+        "หลัง How about คำกริยาต้องเติม ing จาก go เป็น going",
+        "ถ้าใช้ going ต้องไม่มี we อยู่ข้างหน้า ตัด we ออก เหลือ How about going to the zoo?",
+        "Let's ต้องตามด้วยคำกริยาแบบเดิม คือ Let's go"
+      ],
+      "unit": "conv-request",
+      "form": "error"
+    },
+    {
+      "id": "conv-request-p34",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.suggestion",
+      "stem": "A: Would you like to have dinner with us tonight?\nB: ______\nA: Another time, then.\nWhat did B say?",
+      "choices": [
+        "I'd love to, but my parents are here.",
+        "I'd love to. Can I bring my parents, too?",
+        "Yes, please. My parents love tea.",
+        "Not at all. My parents are out."
+      ],
+      "answer": 0,
+      "steps": [
+        "Another time แปลว่าไว้คราวหน้า คืนนี้จึงไม่ได้ไป",
+        "การปฏิเสธคำชวนแบบสุภาพคือ I'd love to, but ..."
+      ],
+      "trap": "สองข้อขึ้นต้นด้วย I'd love to ต้องดูว่ามี but หรือไม่",
+      "why": [
+        "Another time, then แปลว่าไว้คราวหน้านะ B จึงปฏิเสธ เพราะพ่อแม่มาหา",
+        "แปลว่าอยากไปมาก พาพ่อแม่ไปด้วยได้ไหม เป็นการตกลง ไม่ต้องไว้คราวหน้า",
+        "Yes, please ใช้รับของ คำชวนกินข้าวต้องตอบ I'd love to",
+        "Not at all ใช้ตอบ Would you mind คำถามนี้ขึ้นต้นด้วย Would you like"
+      ],
+      "unit": "conv-request",
+      "form": "reverse"
+    },
+    {
+      "id": "conv-request-p35",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.suggestion",
+      "stem": "A: You look tired. Why don't you go home early?\nB: ______\nA: I see. At least have a coffee, then.",
+      "choices": [
+        "Good idea. I'll get my bag.",
+        "Yes, please. I need a rest.",
+        "I can't. I have to finish this.",
+        "Because I got home late."
+      ],
+      "answer": 2,
+      "steps": [
+        "Why don't you go home early? แปลว่ากลับบ้านเร็วหน่อยสิ เป็นคำแนะนำ",
+        "บรรทัดหลังมี At least แปลว่าอย่างน้อย A ยอมลดจากกลับบ้านเหลือแค่ดื่มกาแฟ แสดงว่า B ไม่กลับ",
+        "ไม่ทำตามคำแนะนำ ให้บอกว่าไม่ได้แล้วตามด้วยเหตุผล คือ I can't. I have to finish this."
+      ],
+      "trap": "เห็น Why แล้วหาข้อที่ขึ้นต้นด้วย Because",
+      "why": [
+        "แปลว่าดีเลย เดี๋ยวไปหยิบกระเป๋า คือจะกลับบ้านแล้ว A ก็ไม่ต้องบอกให้ดื่มกาแฟแก้เหนื่อย",
+        "Yes, please ใช้รับของหรือรับความช่วยเหลือที่เขาเสนอ แต่ A แค่แนะนำให้กลับบ้าน ไม่ได้จะให้อะไร",
+        "แปลว่ากลับไม่ได้ ต้องทำอันนี้ให้เสร็จ B ไม่ทำตามคำแนะนำและบอกเหตุผล A จึงว่า งั้นอย่างน้อยก็ดื่มกาแฟหน่อย",
+        "แปลว่าเพราะฉันกลับถึงบ้านดึก แต่ Why don't you ตรงนี้คือคำแนะนำ แปลว่ากลับบ้านเร็วหน่อยสิ ไม่ได้ถามเหตุผล"
+      ],
+      "unit": "conv-request",
+      "form": "gap"
+    }
+  ]
+}

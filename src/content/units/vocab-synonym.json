@@ -2,7 +2,7 @@
   "id": "vocab-synonym",
   "order": 401,
   "title": "หาคำที่แปลเหมือนกับคำที่ขีดเส้นใต้",
-  "minutes": 14,
+  "minutes": 15,
   "goal": "เลือกคำที่ความหมายใกล้ที่สุดกับคำที่ขีดเส้นใต้ในประโยคได้ และไม่หลงเลือกคำตรงข้าม",
   "patterns": [
     "en-vocabulary.synonym",
@@ -82,7 +82,7 @@
       "heading": "คำชุดที่ 1: คำบอกการกระทำ 9 คำ",
       "paragraphs": [
         "ให้จำเป็นคู่ คำที่ยากกว่าอยู่หน้าเครื่องหมาย = ส่วนคำตรงข้ามจำไว้ใช้ตัดตัวหลอก",
-        "บทนี้สอนคำหลัก 18 คำ เป็นแค่คำชุดแรก ไม่ใช่คำทั้งหมดที่ข้อสอบใช้"
+        "บทนี้สอนคำหลัก 33 คำ แบ่งเป็น 4 ชุด มีให้ฝึกคั่นระหว่างทาง ข้อสอบจริงใช้คำอื่นนอกจากนี้ด้วย"
       ],
       "table": {
         "head": [
@@ -310,6 +310,15 @@
           "answer": "wrong"
         },
         {
+          "show": "The house is \"quiet\" at night. (ตอนกลางคืนบ้านนี้เงียบ)\nThe word \"quiet\" is OPPOSITE in meaning to ______. (noisy / silent)",
+          "notes": [
+            "ชี้คำถามก่อน เขียนว่า OPPOSITE จึงหาคำตรงข้าม",
+            "silent แปลว่าเงียบเหมือน quiet เป็นตัวหลอกสำหรับคนที่ลืมดูคำว่า OPPOSITE",
+            "noisy แปลว่าเสียงดัง ตรงข้ามกับเงียบ"
+          ],
+          "answer": "noisy (เสียงดัง)"
+        },
+        {
           "show": "You are not \"allowed\" to park here. (คุณไม่ได้รับอนุญาตให้จอดตรงนี้)\nThe word \"allowed\" is closest in meaning to ______. (banned / permitted)",
           "notes": [
             "ทั้งประโยคคือห้ามจอด หลายคนจึงเลือก banned ที่แปลว่าถูกห้าม",
@@ -320,32 +329,6 @@
           "answer": "permitted"
         }
       ]
-    },
-    {
-      "kind": "do",
-      "task": {
-        "type": "choose",
-        "prompt": "My new flat is not \"enormous\", but it has two good bedrooms.\n\nThe word \"enormous\" is OPPOSITE in meaning to ______.",
-        "options": [
-          {
-            "text": "huge",
-            "why": "huge แปลว่าใหญ่มาก เหมือนกับ enormous แต่ข้อนี้ถามหาคำตรงข้าม"
-          },
-          {
-            "text": "modern",
-            "why": "modern แปลว่าสมัยใหม่ ใช้กับห้องได้ แต่คู่ตรงข้ามของมันคือ ancient"
-          },
-          {
-            "text": "clean",
-            "why": "clean แปลว่าสะอาด ไม่เกี่ยวกับขนาดของห้อง"
-          },
-          {
-            "text": "tiny",
-            "why": "แฟลตใหม่ไม่ได้ใหญ่มาก แต่มีห้องนอนดี ๆ สองห้อง โจทย์ถามคำว่า enormous (ใหญ่มาก) คำเดียว คำตรงข้ามคือ tiny (เล็กมาก) ส่วน not อยู่นอกเครื่องหมายคำพูด จึงไม่เกี่ยว"
-          }
-        ],
-        "answer": 3
-      }
     },
     {
       "kind": "rule",
@@ -408,6 +391,275 @@
           "answer": "dark (มืด)"
         }
       ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คำชุดที่ 3: คำบอกการกระทำอีก 7 คำ",
+      "paragraphs": [
+        "อ่านเป็นคู่เหมือนเดิม commence กับ obtain เป็นคำทางการ มักเจอในประกาศหรือจดหมายทางการ เวลาพูดกันทั่วไปใช้ begin กับ get",
+        "decline มีสองความหมาย ถ้าพูดถึงจำนวนหรือราคา แปลว่าลดลง ถ้าพูดถึงคนกับคำชวนหรือข้อเสนอ แปลว่าปฏิเสธ"
+      ],
+      "table": {
+        "head": [
+          "คำ = คำที่ใกล้เคียง",
+          "คำตรงข้าม",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "repair = fix (ซ่อม)",
+            "break (ทำพัง)",
+            "My uncle repairs old radios. (ลุงของฉันซ่อมวิทยุเก่า)"
+          ],
+          [
+            "commence = begin, start (เริ่ม)",
+            "finish, end (จบ)",
+            "The show commences at seven. (การแสดงเริ่มหนึ่งทุ่ม)"
+          ],
+          [
+            "obtain = get (ได้มา)",
+            "lose (เสียไป)",
+            "She obtained a copy of the map. (เธอได้สำเนาแผนที่มา)"
+          ],
+          [
+            "decline = decrease, fall (ลดลง)",
+            "increase (เพิ่มขึ้น)",
+            "Sales declined in May. (เดือนพฤษภาคมยอดขายลดลง)"
+          ],
+          [
+            "expand = make bigger (ขยาย)",
+            "reduce (ทำให้เล็กลง ลดลง)",
+            "They expanded the car park. (เขาขยายลานจอดรถ)"
+          ],
+          [
+            "hinder = make difficult (ขัดขวาง ทำให้ลำบาก)",
+            "assist, help (ช่วย)",
+            "The mud hindered the trucks. (โคลนทำให้รถบรรทุกไปลำบาก)"
+          ],
+          [
+            "arrive = reach a place (มาถึง)",
+            "depart, leave (ออกเดินทาง)",
+            "The bus arrives at noon. (รถเมล์มาถึงตอนเที่ยง)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The number of visitors \"declined\" in June. (เดือนมิถุนายน จำนวนผู้มาเยี่ยม ...)\nตัวเลือก: decreased / refused",
+          "notes": [
+            "สิ่งที่ decline ในประโยคนี้คือ the number (จำนวน)",
+            "วาง refused จะได้ว่า จำนวนปฏิเสธ อ่านไม่รู้เรื่อง",
+            "วาง decreased จะได้ว่า จำนวนลดลง รู้เรื่อง"
+          ],
+          "answer": "decreased (ลดลง)"
+        },
+        {
+          "show": "Nok \"declined\" the free ticket. (นก ... ตั๋วฟรี)\nตัวเลือก: decreased / refused",
+          "notes": [
+            "คำเดิม แต่คราวนี้คนทำคือ Nok และมีตั๋วฟรีที่คนเสนอให้",
+            "นกทำให้ตั๋วลดลงไม่ได้ แต่ไม่รับตั๋วได้"
+          ],
+          "answer": "refused (ปฏิเสธ ไม่รับ)"
+        },
+        {
+          "show": "The school will \"expand\" its library. (โรงเรียนจะขยายห้องสมุด)\nตัวเลือก: improve / make bigger",
+          "notes": [
+            "improve แปลว่าทำให้ดีขึ้น ห้องสมุดอาจดีขึ้นเพราะมีหนังสือใหม่ ทั้งที่ห้องเท่าเดิม",
+            "expand บอกแค่ว่าใหญ่ขึ้น วาง make bigger แล้วเรื่องยังเหมือนเดิม"
+          ],
+          "answer": "make bigger (ทำให้ใหญ่ขึ้น)"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "เอาคำหลังเครื่องหมาย / ไปวางแทนคำในเครื่องหมายคำพูด แล้วเรื่องเป็นอย่างไร",
+        "groups": [
+          "เหมือนเดิม",
+          "ตรงข้าม",
+          "คนละเรื่อง"
+        ],
+        "items": [
+          {
+            "text": "My neighbour \"repaired\" our water pump. / fixed",
+            "group": 0,
+            "why": "ทั้งสองคำแปลว่าซ่อม เพื่อนบ้านยังซ่อมปั๊มน้ำให้เราเหมือนเดิม"
+          },
+          {
+            "text": "The match \"commenced\" after the rain. / ended",
+            "group": 1,
+            "why": "commenced คือเริ่ม ส่วน ended คือจบ การแข่งขันที่เพิ่งเริ่มหลังฝนตกกลายเป็นจบไปแล้ว"
+          },
+          {
+            "text": "Where did you \"obtain\" this old stamp? / get",
+            "group": 0,
+            "why": "ทั้งสองคำแปลว่าได้มา ยังถามว่าได้แสตมป์เก่าดวงนี้มาจากไหน"
+          },
+          {
+            "text": "The number of fish in the river \"declined\". / refused",
+            "group": 2,
+            "why": "จำนวนปลาลดลง ปลาไม่ได้ปฏิเสธใคร refused ใช้แทน declined ได้เฉพาะตอนที่แปลว่าไม่รับ"
+          },
+          {
+            "text": "The boss wants to \"expand\" the sales team. / reduce",
+            "group": 1,
+            "why": "expand คือขยายทีมขายให้ใหญ่ขึ้น ส่วน reduce คือลดทีมขายให้เล็กลง"
+          },
+          {
+            "text": "Long grass \"hindered\" the search for the ball. / helped",
+            "group": 1,
+            "why": "หญ้ายาวทำให้หาลูกบอลลำบาก ถ้าใช้ helped หญ้าจะกลายเป็นตัวช่วย"
+          },
+          {
+            "text": "Our guests \"arrived\" before lunch. / departed",
+            "group": 1,
+            "why": "arrived คือแขกมาถึง ส่วน departed คือแขกออกเดินทางไปแล้ว"
+          },
+          {
+            "text": "Phone sales \"declined\" last month. / fell",
+            "group": 0,
+            "why": "ยอดขายลดลง fell เป็นรูปอดีตของ fall แปลว่าลดลงเหมือนกัน"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "คำชุดที่ 4: คำบอกลักษณะอีก 8 คำ",
+      "paragraphs": [
+        "ระวังคำที่ไปทางเดียวกันแต่หนักเบาไม่เท่ากัน เช่น แค่พอ กับดีเยี่ยม หรือมีประโยชน์ กับขาดไม่ได้ ให้ถามตัวเองว่า หนักเท่ากันไหม"
+      ],
+      "table": {
+        "head": [
+          "คำ = คำที่ใกล้เคียง",
+          "คำตรงข้าม",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "adequate = enough, sufficient (เพียงพอ)",
+            "not enough (ไม่พอ)",
+            "We have adequate rice for two days. (เรามีข้าวพอสำหรับสองวัน)"
+          ],
+          [
+            "vital = essential (จำเป็นมาก ขาดไม่ได้)",
+            "not important (ไม่สำคัญ)",
+            "Water is vital for plants. (ต้นไม้ขาดน้ำไม่ได้)"
+          ],
+          [
+            "minor = small (เล็กน้อย ไม่ร้ายแรง)",
+            "major (ใหญ่ ร้ายแรง สำคัญ)",
+            "It is only a minor problem. (เป็นแค่ปัญหาเล็ก ๆ)"
+          ],
+          [
+            "ambiguous = unclear (กำกวม เข้าใจได้หลายแบบ)",
+            "clear (ชัดเจน)",
+            "His answer was ambiguous. (คำตอบของเขากำกวม)"
+          ],
+          [
+            "polite = having good manners (สุภาพ)",
+            "rude (หยาบคาย)",
+            "The guard is polite. (ยามคนนี้สุภาพ)"
+          ],
+          [
+            "compulsory = required (บังคับ ต้องทำ)",
+            "optional (เลือกได้ ไม่บังคับ)",
+            "English is compulsory at my school. (โรงเรียนของฉันบังคับเรียนภาษาอังกฤษ)"
+          ],
+          [
+            "permanent = lasting (ถาวร อยู่ตลอดไป)",
+            "temporary (ชั่วคราว)",
+            "This is my permanent address. (นี่คือที่อยู่ถาวรของฉัน)"
+          ],
+          [
+            "concise = short and clear (สั้นและได้ใจความ)",
+            "lengthy (ยาวยืด)",
+            "He gave a concise answer. (เขาตอบสั้นและได้ใจความ)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The small room had \"adequate\" light for reading. (ห้องเล็กมีแสงพอให้อ่านหนังสือ)\nตัวเลือก: excellent / sufficient",
+          "notes": [
+            "excellent แปลว่าดีเยี่ยม อยู่ฝั่งดีเหมือนกัน แต่แรงเกินไป",
+            "adequate บอกแค่ว่าพออ่านได้ ไม่ได้ชมว่าแสงดีมาก",
+            "sufficient แปลว่าเพียงพอ หนักเท่ากันพอดี"
+          ],
+          "answer": "sufficient (เพียงพอ)"
+        },
+        {
+          "show": "Sleep is \"vital\" for a driver. (การนอนจำเป็นมากสำหรับคนขับรถ)\nตัวเลือก: helpful / essential",
+          "notes": [
+            "helpful แปลว่ามีประโยชน์ ไม่มีก็ยังพอไปได้ จึงเบาเกินไป",
+            "vital กับ essential แปลว่าขาดไม่ได้เหมือนกัน"
+          ],
+          "answer": "essential (จำเป็นมาก)"
+        },
+        {
+          "show": "\"Meet me at the bank\" is \"ambiguous\", because our town has two banks. (ประโยค เจอกันที่ธนาคาร กำกวม เพราะเมืองเรามีธนาคารสองแห่ง)\nตัวเลือก: wrong / unclear",
+          "notes": [
+            "คนฟังไม่รู้ว่าธนาคารไหน เพราะเข้าใจได้สองแบบ",
+            "wrong แปลว่าผิด แต่ประโยคนี้ไม่ได้ผิด แค่ไม่ชัด"
+          ],
+          "answer": "unclear (ไม่ชัดเจน)"
+        },
+        {
+          "show": "Only a \"minor\" part of the road is closed. (ถนนปิดแค่ส่วนเล็ก ๆ)\nThe word \"minor\" is OPPOSITE in meaning to ______. (small / major)",
+          "notes": [
+            "คำถามเขียนว่า OPPOSITE จึงหาคำตรงข้าม",
+            "small แปลว่าเล็ก เหมือน minor ถ้าโจทย์ถาม closest ข้อนี้จะถูก"
+          ],
+          "answer": "major (ใหญ่ สำคัญ)"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำในเครื่องหมายคำพูดของแต่ละประโยค ตรงข้ามกับคำไหน",
+        "groups": [
+          "optional",
+          "temporary",
+          "lengthy",
+          "rude"
+        ],
+        "items": [
+          {
+            "text": "The talk on road safety is \"compulsory\" for new drivers.",
+            "group": 0,
+            "why": "compulsory คือบังคับ คนขับใหม่ต้องเข้าฟังทุกคน คำตรงข้ามคือ optional (เลือกได้)"
+          },
+          {
+            "text": "My cats have found a \"permanent\" home.",
+            "group": 1,
+            "why": "permanent คือถาวร แมวจะได้อยู่บ้านนี้ตลอดไป คำตรงข้ามคือ temporary (ชั่วคราว)"
+          },
+          {
+            "text": "Keep your e-mail \"concise\". Five lines are enough.",
+            "group": 2,
+            "why": "concise คือสั้นและได้ใจความ ห้าบรรทัดก็พอ คำตรงข้ามคือ lengthy (ยาวยืด)"
+          },
+          {
+            "text": "The taxi driver was \"polite\" and opened the door for us.",
+            "group": 3,
+            "why": "polite คือสุภาพ คนขับเปิดประตูให้เรา คำตรงข้ามคือ rude (หยาบคาย)"
+          },
+          {
+            "text": "A name card is \"required\" at the gate.",
+            "group": 0,
+            "why": "required แปลว่าต้องมี เหมือน compulsory คำตรงข้ามจึงเป็น optional (ไม่บังคับ)"
+          },
+          {
+            "text": "That trip was the start of a \"lasting\" friendship.",
+            "group": 1,
+            "why": "lasting แปลว่าอยู่ได้นาน เหมือน permanent ทริปนั้นทำให้ได้เป็นเพื่อนกันไปอีกนาน คำตรงข้ามจึงเป็น temporary (ชั่วคราว)"
+          }
+        ]
+      }
     },
     {
       "kind": "example",
@@ -480,32 +732,6 @@
           }
         ],
         "answer": 0
-      }
-    },
-    {
-      "kind": "do",
-      "task": {
-        "type": "choose",
-        "prompt": "Mali works in another city and \"rarely\" sees her parents.\n\nThe word \"rarely\" is closest in meaning to ______.",
-        "options": [
-          {
-            "text": "always",
-            "why": "always แปลว่าเสมอ มาลีทำงานคนละเมืองกับพ่อแม่ จะเจอกันเสมอได้ยาก และ rarely แปลว่าไม่บ่อย"
-          },
-          {
-            "text": "not often",
-            "why": "rarely แปลว่าไม่บ่อย มาลีอยู่คนละเมือง จึงไม่ค่อยได้เจอพ่อแม่"
-          },
-          {
-            "text": "very often",
-            "why": "very often แปลว่าบ่อยมาก เป็นคำตรงข้าม"
-          },
-          {
-            "text": "every week",
-            "why": "every week แปลว่าทุกสัปดาห์ ถือว่าเจอกันบ่อย ไม่ใช่ rarely"
-          }
-        ],
-        "answer": 1
       }
     },
     {
@@ -1094,6 +1320,276 @@
           "small แปลว่าเล็ก มีอยู่ในประโยค แต่บอกขนาดตัวเด็ก และไม่ได้ตรงข้ามกับเบา",
           "easy แปลว่าง่าย กล่องเบาก็ยกง่าย จึงไปทางเดียวกัน ไม่ได้ตรงข้าม"
         ]
+      },
+      {
+        "id": "vocab-synonym-t01",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.synonym",
+        "stem": "Nobody may walk on the grass. The park has ______ it since March.",
+        "choices": [
+          "permitted",
+          "assisted",
+          "banned",
+          "answered"
+        ],
+        "answer": 2,
+        "steps": [
+          "Nobody may walk = ไม่มีใครเดินได้",
+          "แปลว่าสวนห้ามไว้ตั้งแต่เดือนมีนาคม",
+          "ห้าม = ban รูปที่เติม -ed คือ banned"
+        ],
+        "trap": "จำได้ว่า permit กับ ban เป็นคู่กัน แต่สลับว่าคำไหนคือห้าม",
+        "why": [
+          "permitted แปลว่าอนุญาต เป็นคำตรงข้าม ถ้าอนุญาต คนก็เดินได้",
+          "assisted แปลว่าช่วย ประโยคแรกไม่ได้พูดถึงการช่วยใคร",
+          "ban แปลว่าห้าม เดินบนหญ้าไม่ได้ ก็คือสวนห้ามไว้",
+          "answered แปลว่าตอบ ไม่มีใครถามอะไรในเรื่องนี้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-synonym-t02",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.synonym",
+        "stem": "On a train, the sign on the toilet door says \"VACANT.\"\n\nWhat does Ploy know from the sign?",
+        "choices": [
+          "She can go in now.",
+          "Someone is inside.",
+          "The door is broken.",
+          "She has to pay first."
+        ],
+        "answer": 0,
+        "steps": [
+          "VACANT = empty แปลว่าว่าง",
+          "ห้องน้ำว่าง แปลว่าไม่มีคนอยู่ข้างใน",
+          "ปลอยจึงเข้าไปใช้ได้"
+        ],
+        "trap": "เห็นป้ายบนประตูแล้วเดาว่าเป็นป้ายห้ามหรือป้ายเตือน",
+        "why": [
+          "vacant แปลว่าว่าง ไม่มีคนใช้ ปลอยจึงเข้าได้เลย",
+          "ถ้ามีคนอยู่ข้างใน ป้ายจะไม่ขึ้นว่า vacant เพราะคำนี้แปลว่าว่าง",
+          "ป้ายบอกแค่ว่าว่าง ไม่ได้บอกว่าประตูเสีย",
+          "vacant ไม่เกี่ยวกับการจ่ายเงิน แปลว่าไม่มีคนใช้อยู่"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "vocab-synonym-t03",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.synonym",
+        "stem": "(1) Take the light bag. I will carry the other one.\n(2) It was still light at six, so we did not need a lamp.\n(3) This chair is so light that a child can lift it.\n(4) Her new phone is thin and light.\n\nIn how many of these sentences does \"light\" mean \"not heavy\"?",
+        "choices": [
+          "One",
+          "Two",
+          "Four",
+          "Three"
+        ],
+        "answer": 3,
+        "steps": [
+          "light แปลว่าเบา (not heavy) หรือสว่าง (not dark)",
+          "ถุง เก้าอี้ โทรศัพท์ เป็นของที่ยกได้ จึงแปลว่าเบา",
+          "did not need a lamp = ไม่ต้องใช้ตะเกียง (2) จึงแปลว่าสว่าง"
+        ],
+        "trap": "แปล light เป็นความหมายเดียวทั้งสี่ประโยค",
+        "why": [
+          "นับน้อยไป ทั้งถุง เก้าอี้ และโทรศัพท์เป็นของที่ยกได้ light แปลว่าเบาทั้งสามประโยค",
+          "ขาดไปหนึ่งประโยค ประโยคที่มักลืมคือโทรศัพท์ที่บางและเบา",
+          "รวม (2) เข้าไปด้วย แต่ประโยคนั้นบอกว่าไม่ต้องใช้ตะเกียง light จึงแปลว่าสว่าง",
+          "(1) ถุงเบา (3) เก้าอี้เบา (4) โทรศัพท์เบา รวม 3 ประโยค ส่วน (2) ฟ้ายังสว่าง"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "vocab-synonym-t04",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.synonym",
+        "stem": "\"My uncle rarely drives at night.\"\n\nWhich sentences tell the same story?\n\n(1) He drives at night all the time.\n(2) He does not often drive at night.\n(3) On most nights he does not drive.",
+        "choices": [
+          "(1) and (2)",
+          "(2) and (3)",
+          "(1) and (3)",
+          "(2) only"
+        ],
+        "answer": 1,
+        "steps": [
+          "rarely = not often แปลว่าไม่บ่อย",
+          "(2) does not often drive ตรงกับ rarely",
+          "(3) คืนส่วนใหญ่ไม่ขับ เหลือคืนที่ขับแค่ไม่กี่คืน จึงไม่บ่อยเหมือนกัน"
+        ],
+        "trap": "หาแต่ประโยคที่มีคำว่า not often แล้วข้ามประโยคที่พูดเรื่องเดียวกันด้วยคำอื่น",
+        "why": [
+          "(2) ถูกแล้ว แต่ (1) all the time แปลว่าตลอดเวลา เป็นฝั่งตรงข้าม",
+          "ไม่บ่อยที่ขับตอนกลางคืน กับคืนส่วนใหญ่ไม่ได้ขับ ทั้งคู่ตรงกับ rarely",
+          "(3) ถูกแล้ว แต่ (1) บอกว่าขับกลางคืนตลอด ขัดกับ (3) เองด้วย",
+          "(2) ถูกแล้ว แต่ (3) ก็ถูกด้วย คืนส่วนใหญ่ไม่ขับ ก็คือขับไม่บ่อย"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "vocab-synonym-t05",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.antonym",
+        "stem": "Question: The park is \"enormous.\" The word \"enormous\" is OPPOSITE in meaning to ______.\n\nJoy answered \"huge.\" What did she do wrong?",
+        "choices": [
+          "She gave a word that is not about size.",
+          "She gave a word with the same meaning.",
+          "She gave the opposite of \"enormous.\"",
+          "She gave a word for a kind of park."
+        ],
+        "answer": 1,
+        "steps": [
+          "enormous = huge แปลว่าใหญ่มากทั้งคู่",
+          "คำถามเขียนว่า OPPOSITE ต้องตอบคำที่แปลว่าเล็กมาก เช่น tiny",
+          "จอยจึงพลาดเพราะตอบคำที่ความหมายเหมือนกัน"
+        ],
+        "trap": "เห็นคู่คำที่จำมาแล้วรีบตอบ โดยไม่ดูคำว่า OPPOSITE ในคำถาม",
+        "why": [
+          "huge เป็นคำบอกขนาด แปลว่าใหญ่มาก จุดนี้จอยไม่ได้พลาด",
+          "huge แปลว่าใหญ่มาก เหมือน enormous จอยจึงตอบคำเหมือน ทั้งที่โจทย์ถามหาคำตรงข้าม",
+          "ถ้าจอยตอบคำตรงข้าม คือ tiny คำตอบจะถูก แต่จอยตอบ huge",
+          "huge ไม่ใช่ชื่อสวน แต่เป็นคำบอกว่าใหญ่มาก"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "vocab-synonym-t06",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.synonym",
+        "stem": "A: \"These maps are free.\"\nB: \"I am free at noon.\"\n\nWhat does \"free\" mean in each sentence?",
+        "choices": [
+          "A: not busy; B: at no cost",
+          "A: at no cost; B: at no cost",
+          "A: not busy; B: not busy",
+          "A: at no cost; B: not busy"
+        ],
+        "answer": 3,
+        "steps": [
+          "free แปลว่าไม่เสียเงิน หรือว่าง ไม่มีงาน",
+          "แผนที่เป็นสิ่งของ จึงแปลว่าไม่เสียเงิน (at no cost)",
+          "ฉันตอนเที่ยง พูดถึงเวลา จึงแปลว่าว่าง (not busy)"
+        ],
+        "trap": "จำ free ได้ความหมายเดียวคือฟรี แล้วใช้กับทุกประโยค",
+        "why": [
+          "สลับกัน แผนที่ไม่มีธุระให้ยุ่ง และประโยค B บอกเวลา ไม่ได้บอกราคา",
+          "ใช้กับแผนที่ได้ แต่ประโยค B มี at noon (ตอนเที่ยง) จึงพูดถึงเวลาว่าง",
+          "ใช้กับคนได้ แต่แผนที่เป็นสิ่งของ ไม่มีงานให้ทำ",
+          "แผนที่แจกไม่คิดเงิน ส่วนฉันว่างตอนเที่ยง"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "vocab-synonym-t07",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.synonym",
+        "stem": "The words \"reply\" and \"answer\" have the same meaning.\n\nWhich two words also have the same meaning?",
+        "choices": [
+          "assist / help",
+          "increase / fall",
+          "select / reject",
+          "complete / begin"
+        ],
+        "answer": 0,
+        "steps": [
+          "reply กับ answer แปลว่าตอบทั้งคู่ จึงหาคู่ที่แปลเหมือนกัน",
+          "increase กับ fall, select กับ reject, complete กับ begin เป็นคู่ตรงข้าม",
+          "assist กับ help แปลว่าช่วยทั้งคู่"
+        ],
+        "trap": "จำว่าเคยเห็นสองคำนี้อยู่แถวเดียวกัน แต่ไม่ได้แยกว่าเหมือนหรือตรงข้าม",
+        "why": [
+          "สองคำนี้แปลว่าช่วยเหมือนกัน",
+          "increase คือเพิ่มขึ้น ส่วน fall คือลดลง เป็นคู่ตรงข้าม",
+          "select คือเลือก ส่วน reject คือไม่รับ เป็นคู่ตรงข้าม แม้ท้ายคำจะเสียงคล้ายกัน",
+          "complete คือทำให้เสร็จ ส่วน begin คือเริ่ม เป็นคู่ตรงข้าม"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "vocab-synonym-t08",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.synonym",
+        "stem": "The right answer to a question was: \"hard\" is closest in meaning to \"not easy.\"\n\nWhich sentence was in the question?",
+        "choices": [
+          "Nobody could bite the \"hard\" bread.",
+          "The ground here is \"hard\" in summer.",
+          "It is \"hard\" to read his small writing.",
+          "I cannot sleep on this \"hard\" bed."
+        ],
+        "answer": 2,
+        "steps": [
+          "not easy = ไม่ง่าย จึงหาประโยคที่ hard แปลว่ายาก",
+          "ขนมปัง พื้นดิน เตียง เป็นของที่จับได้ hard แปลว่าแข็ง",
+          "การอ่านลายมือเล็ก ๆ เป็นเรื่องที่ยากได้"
+        ],
+        "trap": "เห็นคำว่า cannot หรือ nobody could แล้วคิดว่ายาก ทั้งที่ยากเพราะของแข็ง",
+        "why": [
+          "ขนมปังกัดไม่เข้า เพราะแข็ง hard ตรงกับ not soft",
+          "พื้นดินหน้าร้อนแข็ง hard ตรงกับ not soft",
+          "การอ่านลายมือเป็นเรื่องที่ต้องทำ จึงยากหรือง่ายได้ hard แปลว่าไม่ง่าย",
+          "เตียงแข็งจนนอนไม่หลับ hard ตรงกับ not soft"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "vocab-synonym-t09",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.synonym",
+        "stem": "Question: I \"completed\" the course in May. The word \"completed\" is closest in meaning to ______.\n\nLin answered \"joined,\" because \"I joined the course in May\" is good English. Why is she wrong?",
+        "choices": [
+          "The new sentence is not good English.",
+          "She should look for an opposite word.",
+          "She should change \"in May\" as well.",
+          "The new sentence tells a different story."
+        ],
+        "answer": 3,
+        "steps": [
+          "completed = finished แปลว่าเรียนจบแล้ว",
+          "joined = เข้าร่วม ตอนเดือนพฤษภาคมจึงเพิ่งเข้าเรียน",
+          "ประโยคอ่านรู้เรื่องยังไม่พอ เรื่องต้องเหมือนเดิมด้วย"
+        ],
+        "trap": "ใช้แค่เกณฑ์ว่าอ่านแล้วลื่น โดยไม่ถามว่าเรื่องยังเหมือนเดิมไหม",
+        "why": [
+          "I joined the course in May เป็นภาษาอังกฤษที่ถูก ปัญหาอยู่ที่ความหมาย",
+          "คำถามเขียนว่า closest จึงไม่ได้หาคำตรงข้าม",
+          "โจทย์ให้เปลี่ยนเฉพาะคำที่ถาม ส่วนเวลายังเหมือนเดิม",
+          "joined แปลว่าเข้าร่วม ประโยคอ่านรู้เรื่อง แต่เรื่องเปลี่ยนจากเรียนจบเป็นเริ่มเข้าเรียน"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "vocab-synonym-t10",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.antonym",
+        "stem": "Most of the guests \"left\" before the last song.\n\nThe word \"left\" is OPPOSITE in meaning to ______.",
+        "choices": [
+          "went away",
+          "remained",
+          "right",
+          "listened"
+        ],
+        "answer": 1,
+        "steps": [
+          "เล่าเป็นไทย: แขกส่วนใหญ่กลับก่อนเพลงสุดท้าย",
+          "left ในที่นี้มาจาก leave แปลว่าออกไป ไม่ใช่ซ้าย",
+          "ตรงข้ามกับออกไปคืออยู่ต่อ = remain รูปอดีตคือ remained"
+        ],
+        "trap": "เห็น left แล้วนึกถึงซ้ายกับขวา จึงเลือก right",
+        "why": [
+          "went away แปลว่าไปแล้ว เหมือนกับ left แต่คำถามเขียนว่า OPPOSITE",
+          "left เป็นรูปอดีตของ leave แปลว่าออกไปแล้ว คำตรงข้ามคือ remained แปลว่าอยู่ต่อ",
+          "right เป็นคู่กับ left เมื่อ left แปลว่าซ้าย แต่ในประโยคนี้แขกทำสิ่งหนึ่ง คือออกไป",
+          "listened แปลว่าฟัง เข้ากับเพลง แต่ไม่ใช่คำตรงข้ามของออกไป"
+        ],
+        "form": "choose"
       }
     ]
   },

@@ -1,0 +1,869 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "conv-directions-p01",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.directions",
+      "stem": "You are lost and want to walk to the station. Which question do you ask?",
+      "choices": [
+        "How was your trip to the station?",
+        "How old is the station building?",
+        "How do I get to the station?",
+        "How often are you at the station?"
+      ],
+      "answer": 2,
+      "steps": [
+        "lost แปลว่าหลงทาง ต้องถามทาง",
+        "ถามทางใช้ How do I get to ... ?"
+      ],
+      "trap": "ทุกข้อขึ้นต้นด้วย How และมีคำว่า station จึงต้องดูคำที่ตามหลัง How",
+      "why": [
+        "ถามว่าการเดินทางไปสถานีเป็นยังไงบ้าง พูดถึงเรื่องที่ผ่านไปแล้ว",
+        "ถามว่าตึกสถานีอายุเท่าไร",
+        "get to แปลว่าไปถึง ถามว่าไปสถานียังไง",
+        "ถามว่าคุณมาที่สถานีบ่อยแค่ไหน"
+      ],
+      "form": "choose",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p02",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.directions",
+      "stem": "In a restaurant, a customer asks, \"Where is the toilet, please?\" Which answer helps?",
+      "choices": [
+        "Upstairs, on the left.",
+        "Yes, it's very clean.",
+        "After you have finished.",
+        "With soap and water."
+      ],
+      "answer": 0,
+      "steps": [
+        "Where แปลว่าที่ไหน",
+        "Upstairs (ชั้นบน) กับ on the left (ทางซ้าย) เป็นที่"
+      ],
+      "trap": "เห็นเรื่องห้องน้ำแล้วเลือกข้อที่พูดถึงสบู่หรือความสะอาด",
+      "why": [
+        "upstairs แปลว่าชั้นบน อยู่ทางซ้าย บอกที่ครบ",
+        "Where ถามที่ ตอบ Yes ไม่ได้ และเขาไม่ได้ถามว่าสะอาดไหม",
+        "แปลว่าหลังจากคุณกินเสร็จ เป็นเวลา",
+        "แปลว่าด้วยสบู่กับน้ำ บอกวิธีล้าง ไม่ใช่ที่"
+      ],
+      "form": "choose",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p03",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "On the street.\nA: ______\nB: Yes, there's one opposite the school.",
+      "choices": [
+        "Where is the bakery, please?",
+        "Is there a bakery near here?",
+        "How do I get to the bakery?",
+        "Is the bakery by the school open?"
+      ],
+      "answer": 1,
+      "steps": [
+        "there's one แปลว่ามีอยู่หนึ่งแห่ง",
+        "คำถามที่ตรงกันคือ Is there a ... ? (มี...ไหม)"
+      ],
+      "trap": "เห็นว่าตอบเป็นที่ตั้งแล้วเลือก Where โดยไม่ดูคำว่า Yes",
+      "why": [
+        "Where ตอบ Yes ไม่ได้ ต้องตอบว่า It's opposite the school.",
+        "ถามว่าแถวนี้มีร้านขนมปังไหม ตอบ Yes แล้วบอกว่ามีหนึ่งร้านตรงข้ามโรงเรียน",
+        "How ตอบ Yes ไม่ได้ ต้องบอกวิธีไป",
+        "ตอบ Yes ได้ แต่ต้องต่อว่า it is ไม่ใช่ there's one (มีหนึ่งร้าน)"
+      ],
+      "form": "reverse",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p04",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "On the street.\nA: Is the café next to the cinema?\nB: ______\nA: Oh, so I have to cross the road.",
+      "choices": [
+        "No, it's behind the cinema.",
+        "Yes, it's right beside it.",
+        "No, it's inside the cinema.",
+        "No, it's opposite the cinema."
+      ],
+      "answer": 3,
+      "steps": [
+        "have to cross the road แปลว่าต้องข้ามถนน",
+        "คำบอกที่ตั้งที่อยู่คนละฝั่งคือ opposite"
+      ],
+      "trap": "แปล opposite ไม่ออก จึงเดาจาก Yes กับ No",
+      "why": [
+        "behind แปลว่าข้างหลัง เดินอ้อมไป ไม่ต้องข้ามถนน",
+        "beside แปลว่าข้าง ๆ ฝั่งเดียวกัน ไม่ต้องข้าม",
+        "inside แปลว่าข้างใน เดินเข้าไปในโรงหนังได้เลย",
+        "opposite แปลว่าตรงข้าม อยู่อีกฝั่ง จึงต้องข้ามถนน"
+      ],
+      "form": "gap",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p05",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "Two friends are standing outside the cinema.\nA: The café is across the road, isn't it?\nB: ______\nA: Great. We don't have to cross, then.",
+      "choices": [
+        "Yes, it's right opposite us.",
+        "No, it's across the railway line.",
+        "No, it's right next door.",
+        "Yes, it's on the corner over there."
+      ],
+      "answer": 2,
+      "steps": [
+        "We don't have to cross แปลว่าไม่ต้องข้าม",
+        "A เข้าใจว่าอยู่อีกฝั่ง B ต้องแก้ว่าไม่ใช่ อยู่ติดกันนี่เอง"
+      ],
+      "trap": "เลือกข้อที่ขึ้นต้นด้วย No ข้อแรกที่เจอ ไม่ดูว่ายังต้องข้ามอะไรอีกไหม",
+      "why": [
+        "Yes แปลว่าใช่ opposite us แปลว่าอยู่ตรงข้ามเรา ต้องข้ามถนน",
+        "ไม่ใช่อีกฝั่งถนน แต่อยู่อีกฝั่งทางรถไฟ ยังต้องข้ามอยู่ดี",
+        "right next door แปลว่าติดกันเลย ฝั่งเดียวกับโรงหนัง ไม่ต้องข้ามถนน",
+        "Yes แปลว่าอยู่อีกฝั่งจริง ต้องข้ามถนน"
+      ],
+      "form": "gap",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p06",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "\"Go past the market, cross the bridge, and turn left at the temple.\" In which order do you reach these places?\n(1) the bridge\n(2) the temple\n(3) the market",
+      "choices": [
+        "(3) (1) (2)",
+        "(1) (3) (2)",
+        "(2) (1) (3)",
+        "(3) (2) (1)"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำบอกทางเรียงตามที่เดินจริง",
+        "past the market (ผ่านตลาด) cross the bridge (ข้ามสะพาน) at the temple (ตรงวัด)"
+      ],
+      "trap": "ดูเลขหน้าสถานที่ แทนที่จะดูลำดับในประโยค",
+      "why": [
+        "ผ่านตลาดก่อน แล้วข้ามสะพาน แล้วเลี้ยวซ้ายตรงวัด",
+        "ตลาดต้องมาก่อนสะพาน เพราะประโยคบอกให้ผ่านตลาดก่อน",
+        "กลับด้านกันหมด วัดคือที่สุดท้าย",
+        "ข้ามสะพานก่อน แล้วจึงถึงวัด"
+      ],
+      "form": "order",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p07",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.directions",
+      "stem": "Ploy is told, \"Take the second street on the left. The clinic is the third building on the right.\" What does she do first?",
+      "choices": [
+        "She turns left at the first street.",
+        "She walks past two buildings.",
+        "She looks for a street on the right.",
+        "She walks past one street on the left."
+      ],
+      "answer": 3,
+      "steps": [
+        "the second street on the left คือถนนซ้ายมือเส้นที่สอง เส้นแรกต้องผ่านไป",
+        "เลี้ยวแล้วจึงค่อยนับตึกทางขวา"
+      ],
+      "trap": "เอา left กับ right หรือ second กับ third มาปนกัน",
+      "why": [
+        "second แปลว่าที่สอง เลี้ยวเส้นแรกคือเร็วไป",
+        "นับตึกทีหลัง หลังจากเลี้ยวเข้าถนนแล้ว",
+        "ถนนอยู่ทางซ้าย ส่วนทางขวาคือตึกคลินิก",
+        "ต้องเข้าเส้นที่สอง จึงเดินผ่านถนนซ้ายมือเส้นแรกไปก่อน"
+      ],
+      "form": "case",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p08",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "On the street.\nA: Turn left at the lights.\nB: ______\nA: Yes, the ones in front of the police station.",
+      "choices": [
+        "Do you mean I should turn right?",
+        "Do you mean those lights over there?",
+        "Which street did you say, please?",
+        "Do you mean the police station?"
+      ],
+      "answer": 1,
+      "steps": [
+        "the ones แทนของหลายอันที่เพิ่งพูดถึง คือ lights (ไฟแดง)",
+        "B ถามเพื่อให้แน่ใจว่าไฟแดงไหน"
+      ],
+      "trap": "ไม่รู้ว่า the ones แทน lights",
+      "why": [
+        "A บอกว่าเลี้ยวซ้าย ต้องตอบ No และ the ones ไม่ได้แทนทิศ",
+        "ถามว่าหมายถึงไฟแดงตรงโน้นใช่ไหม A ตอบว่าใช่ อันที่อยู่หน้าโรงพัก",
+        "ถามว่าถนนไหน ตอบ Yes ไม่ได้",
+        "A พูดถึงไฟแดง ยังไม่ได้พูดถึงโรงพักเลย และ the ones เป็นของหลายอัน"
+      ],
+      "form": "gap",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p09",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "Nui wants to ask the way. She says, \"Excuse me. How I go to the museum?\" What should she say?",
+      "choices": [
+        "How I can get to the museum?",
+        "How do I got to the museum?",
+        "How do I get to the museum?",
+        "How get I to the museum?"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำถามต้องเรียง How + do + I + คำกริยาแบบเดิม",
+        "How do I get to ... ? หรือ How can I get to ... ?"
+      ],
+      "trap": "เรียงตามภาษาไทยว่า ยังไง ฉัน ไป",
+      "why": [
+        "เรียงแบบไทย can ต้องมาหน้า I เป็น How can I get to",
+        "หลัง do ใช้ get แบบเดิม ไม่ใช่ got",
+        "How + do + I + get ครบ แปลว่าไปพิพิธภัณฑ์ยังไง",
+        "ขาด do และ get มาอยู่หน้า I ไม่ได้"
+      ],
+      "form": "error",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p10",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "A: How far is the waterfall from here?\nB: ______\nA: In that case, I'll rent a motorbike.",
+      "choices": [
+        "It's about five minutes on foot.",
+        "It's about fifteen metres high.",
+        "It's about a hundred years old.",
+        "It's about fifteen kilometres."
+      ],
+      "answer": 3,
+      "steps": [
+        "How far ถามว่าไกลแค่ไหน",
+        "A จะเช่ามอเตอร์ไซค์ แสดงว่าไกล"
+      ],
+      "trap": "เห็นเลข fifteen แล้วไม่ดูว่าเป็นกิโลเมตรหรือความสูง",
+      "why": [
+        "เดินห้านาที ไม่ต้องเช่ารถ",
+        "high แปลว่าสูง บอกความสูงของน้ำตก ไม่ใช่ระยะทาง",
+        "บอกอายุ ใช้ตอบ How old",
+        "ไกลสิบห้ากิโลเมตร จึงต้องเช่ามอเตอร์ไซค์ (rent แปลว่าเช่า)"
+      ],
+      "form": "gap",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p11",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "A: How far is the waterfall? Do I need a car?\nB: ______\nA: Lovely. I'll just walk there, then.",
+      "choices": [
+        "No, it's a ten-minute walk.",
+        "No, it's a ten-minute flight.",
+        "Yes, it's a long way from here.",
+        "Yes, it's ten minutes by car."
+      ],
+      "answer": 0,
+      "steps": [
+        "A จะเดินไป แสดงว่าใกล้ และไม่ต้องใช้รถ",
+        "walk เป็นได้ทั้งเดินและระยะเดิน a ten-minute walk คือเดินสิบนาที"
+      ],
+      "trap": "ดูแค่ ten minutes ไม่ดูว่าเดิน นั่งรถ หรือบิน",
+      "why": [
+        "a ten-minute walk แปลว่าเดินสิบนาที ใกล้พอจะเดินไป",
+        "flight คือเที่ยวบิน บินสิบนาที เดินไปไม่ไหว",
+        "แปลว่าต้องใช้รถ ไกลมาก",
+        "แปลว่าต้องใช้รถ นั่งรถสิบนาที"
+      ],
+      "form": "gap",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p12",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "These lines are about buses. Which answer does NOT fit the question?",
+      "choices": [
+        "Which bus do I take? / The Number 12.",
+        "Where do I get off? / At ten past eight.",
+        "How much is the fare? / Ten baht.",
+        "How often does it come? / Every hour."
+      ],
+      "answer": 1,
+      "steps": [
+        "ขีดเส้นใต้คำถาม Where, Which, How much, How often",
+        "Where ต้องตอบเป็นที่ เช่น At the last stop."
+      ],
+      "trap": "เห็นคำว่า At แล้วคิดว่าเป็นที่",
+      "why": [
+        "ถามว่าสายไหน ตอบว่าสาย 12 เข้ากันแล้ว",
+        "Where ถามที่ แต่ At ten past eight เป็นเวลา 8:10 ต้องตอบเป็นป้าย",
+        "fare คือค่าโดยสาร ตอบเป็นเงิน เข้ากันแล้ว",
+        "ถามว่าบ่อยแค่ไหน ตอบว่าทุกชั่วโมง เข้ากันแล้ว"
+      ],
+      "form": "match",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p13",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.directions",
+      "stem": "A: Has the Number 5 left yet?\nB: Yes, about a minute ago.\nA: Oh no!\nWhy is A unhappy?",
+      "choices": [
+        "A is on the wrong bus.",
+        "The bus is a minute late.",
+        "A has just missed the bus.",
+        "The bus is full of people."
+      ],
+      "answer": 2,
+      "steps": [
+        "Has ... left yet? แปลว่าออกไปหรือยัง Yes คือออกไปแล้ว",
+        "a minute ago คือเมื่อหนึ่งนาทีที่แล้ว A จึงไม่ทัน"
+      ],
+      "trap": "แปล a minute ago ว่าอีกหนึ่งนาที",
+      "why": [
+        "A ยังไม่ได้ขึ้นรถเลย",
+        "a minute ago แปลว่าเมื่อหนึ่งนาทีที่แล้ว ไม่ใช่ช้าไปหนึ่งนาที",
+        "รถเพิ่งออกไปหนึ่งนาที A มาไม่ทัน (miss แปลว่าพลาด ไม่ทัน)",
+        "ไม่มีใครพูดว่ารถเต็ม"
+      ],
+      "form": "reason",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p14",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "On a bus.\nA: ______\nB: At the next stop, just after the bridge.",
+      "choices": [
+        "When does the stadium open?",
+        "Where do I get off for the stadium?",
+        "How long is that bridge?",
+        "Where did you get on the bus?"
+      ],
+      "answer": 1,
+      "steps": [
+        "the next stop แปลว่าป้ายหน้า ยังไม่ถึง",
+        "ลงรถใช้ get off ขึ้นรถใช้ get on"
+      ],
+      "trap": "สลับ get on กับ get off",
+      "why": [
+        "When ถามเวลา แต่ B ตอบเป็นที่",
+        "get off แปลว่าลงรถ ถามว่าต้องลงตรงไหน ตอบเป็นป้าย",
+        "ถามว่าสะพานยาวเท่าไร ต้องตอบเป็นระยะ",
+        "get on คือขึ้นรถ และ did ถามเรื่องที่ผ่านไปแล้ว แต่ the next stop คือป้ายข้างหน้า"
+      ],
+      "form": "reverse",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p15",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "A one-way ticket to the island is 80 baht, and a return ticket is 140 baht. Dan and his wife both buy return tickets. How much do they pay?",
+      "choices": [
+        "140 baht",
+        "160 baht",
+        "320 baht",
+        "280 baht"
+      ],
+      "answer": 3,
+      "steps": [
+        "return คือไปกลับ ใบเดียวต่อหนึ่งคน",
+        "140 คูณ 2 เท่ากับ 280"
+      ],
+      "trap": "คิดว่า return ต้องคูณสองอีกครั้งเพราะไปและกลับ หรือลืมว่ามีสองคน",
+      "why": [
+        "140 คือราคาของคนเดียว แต่ไปกันสองคน",
+        "160 คือ one way สองใบ ไปได้อย่างเดียว ไม่ได้กลับ",
+        "320 คือ one way สี่ใบ แต่เขาซื้อ return ซึ่งถูกกว่า",
+        "return ใบละ 140 สองคนเป็น 280 บาท"
+      ],
+      "form": "count",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p16",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "At a bus station.\nClerk: Would you like a return ticket?\nPassenger: ______\nClerk: Then a one-way is all you need. That's 90 baht.",
+      "choices": [
+        "No, my brother is driving me back.",
+        "Yes, I'm coming back on Sunday.",
+        "No, I'd like to come back, too.",
+        "Yes, for two people, please."
+      ],
+      "answer": 0,
+      "steps": [
+        "one-way is all you need แปลว่าไปอย่างเดียวก็พอ",
+        "ผู้โดยสารต้องบอกว่าขากลับไม่ได้ใช้รถคันนี้"
+      ],
+      "trap": "เห็น back แล้วคิดว่าต้องซื้อไปกลับ",
+      "why": [
+        "ขากลับน้องชายขับรถมาส่ง จึงซื้อแค่ไปอย่างเดียว",
+        "จะกลับวันอาทิตย์ ต้องซื้อ return ไม่ใช่ one-way",
+        "ถ้าอยากกลับด้วย ต้องซื้อตั๋วไปกลับ ตอบ No แล้วขัดกันเอง",
+        "ขอไปกลับสองคน พนักงานจะบอกว่า one-way ก็พอทำไม"
+      ],
+      "form": "gap",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p17",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "\"Take the Number 4 to the hospital, then change to the Number 9. Get off at the last stop.\" Which are true?\n(1) You take two buses.\n(2) You get off the Number 9 at the hospital.\n(3) You get off the Number 4 at the hospital.",
+      "choices": [
+        "(1) and (2) only",
+        "(2) and (3) only",
+        "(1) and (3) only",
+        "(3) only"
+      ],
+      "answer": 2,
+      "steps": [
+        "สาย 4 ถึงโรงพยาบาลแล้วลง",
+        "change to the Number 9 ขึ้นอีกคัน ไปลงป้ายสุดท้าย (the last stop)"
+      ],
+      "trap": "แปล change ไม่ออก จึงไม่รู้ว่าลงตรงไหนขึ้นตรงไหน",
+      "why": [
+        "(2) ไม่จริง ที่โรงพยาบาลคือที่ขึ้นสาย 9 ไม่ใช่ที่ลง",
+        "(2) ไม่จริง สาย 9 ลงป้ายสุดท้าย และ (1) ก็จริงด้วย",
+        "change แปลว่าต่อรถ ลงสาย 4 ที่โรงพยาบาล แล้วขึ้นสาย 9 ไปสุดสาย",
+        "(1) ก็จริง มีสาย 4 กับสาย 9 รวมสองคัน"
+      ],
+      "form": "statements",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p18",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "On a bus.\nA: Excuse me. Is this the right bus for the stadium?\nB: ______\nA: Oh dear. I'd better get off at the next stop.",
+      "choices": [
+        "No, you should be on the Number 12.",
+        "Yes, and it's about ten stops away.",
+        "Yes, but this one is rather slow.",
+        "No, I don't like football, either."
+      ],
+      "answer": 0,
+      "steps": [
+        "Oh dear แปลว่าตายจริง คือข่าวไม่ดี",
+        "จะรีบลงป้ายหน้า แสดงว่าขึ้นผิดคัน"
+      ],
+      "trap": "เห็น next stop แล้วคิดว่าใกล้ถึงสนามกีฬา",
+      "why": [
+        "แปลว่าไม่ใช่ ต้องขึ้นสาย 12 A ขึ้นผิดคัน จึงต้องลงป้ายหน้า",
+        "คันนี้ถูกแล้ว อีกสิบป้ายถึง ลงป้ายหน้าก็เร็วไป",
+        "คันนี้ไปถึง แค่ช้าหน่อย ไม่ต้องลง",
+        "แปลว่าฉันก็ไม่ชอบฟุตบอลเหมือนกัน ไม่ได้ตอบเรื่องรถ"
+      ],
+      "form": "gap",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p19",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.directions",
+      "stem": "What is a bus fare?",
+      "choices": [
+        "The place where the bus stops",
+        "The person who drives the bus",
+        "The time when the bus leaves",
+        "The money you pay to ride the bus"
+      ],
+      "answer": 3,
+      "steps": [
+        "fare แปลว่าค่าโดยสาร",
+        "How much is the fare? คือค่าโดยสารเท่าไร"
+      ],
+      "trap": "fare หน้าตาคล้าย far (ไกล) จึงนึกถึงระยะทาง",
+      "why": [
+        "ที่รถจอดคือ bus stop",
+        "คนขับรถคือ bus driver",
+        "แปลว่าเวลารถออก เช่น At nine. ไม่ใช่เงินที่ต้องจ่าย",
+        "fare แปลว่าค่าโดยสาร คือเงินที่จ่ายเพื่อขึ้นรถ"
+      ],
+      "form": "choose",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p20",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.directions",
+      "stem": "At a train station.\nA: Which platform is the Ayutthaya train on?\nB: ______\nA: Four? But the sign says two.",
+      "choices": [
+        "It leaves at four o'clock, I think.",
+        "It's on number four, I think.",
+        "It leaves in four minutes, I think.",
+        "It's got four coaches, I think."
+      ],
+      "answer": 1,
+      "steps": [
+        "platform แปลว่าชานชาลา ต้องตอบเป็นหมายเลข",
+        "ทุกข้อมี four ให้ดูว่า four อะไร"
+      ],
+      "trap": "เห็น Four? ในบรรทัดหลัง แล้วเลือกข้อไหนก็ได้ที่มี four",
+      "why": [
+        "สี่โมงเป็นเวลา แต่ A ถามว่าชานชาลาไหน",
+        "which platform ถามชานชาลา number four คือหมายเลข 4 A จึงแย้งว่าป้ายบอกว่าหมายเลข 2",
+        "อีกสี่นาทีเป็นเวลา ไม่ได้บอกชานชาลา",
+        "coach ตรงนี้คือตู้รถไฟ บอกจำนวนตู้ ไม่ใช่ชานชาลา"
+      ],
+      "form": "gap",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p21",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "You are on the fourth floor. Someone tells you, \"The canteen is two floors below.\" Which floor is the canteen on?",
+      "choices": [
+        "The sixth floor",
+        "The third floor",
+        "The second floor",
+        "The fourth floor"
+      ],
+      "answer": 2,
+      "steps": [
+        "below แปลว่าต่ำลงไป ให้ลบ",
+        "4 ลบ 2 เท่ากับ 2"
+      ],
+      "trap": "จำ below กับ above สลับกัน",
+      "why": [
+        "6 คือบวก 2 ใช้กับ two floors up (ขึ้นไปสองชั้น)",
+        "3 คือลงไปชั้นเดียว แต่เขาบอกสองชั้น",
+        "below แปลว่าข้างล่าง 4 ลบ 2 ได้ชั้น 2",
+        "ชั้นสี่คือที่ที่คุณยืนอยู่"
+      ],
+      "form": "count",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p22",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "You are carrying a heavy box in a tall building, and you don't want to use the stairs. What do you ask the guard?",
+      "choices": [
+        "Excuse me. Where are the stairs?",
+        "Excuse me. Where is the lift?",
+        "Excuse me. Is this box for me?",
+        "Excuse me. How tall is this?"
+      ],
+      "answer": 1,
+      "steps": [
+        "don't want to use the stairs แปลว่าไม่อยากใช้บันได",
+        "สิ่งที่ต้องหาคือ lift (elevator)"
+      ],
+      "trap": "จำ lift กับ stairs สลับกัน",
+      "why": [
+        "stairs แปลว่าบันได คุณไม่อยากใช้บันได",
+        "lift แปลว่าลิฟต์ ไม่ต้องยกกล่องขึ้นบันได",
+        "ถามว่ากล่องนี้ให้ฉันเหรอ ไม่ได้ช่วยให้ขึ้นชั้นบน",
+        "ถามว่าสูงเท่าไร ไม่ได้ถามทาง"
+      ],
+      "form": "case",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p23",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "You are standing outside a bank. In how many of these answers do you have to cross the road?\n(1) It's on the other side of the road.\n(2) It's opposite this bank.\n(3) It's next door to this bank.\n(4) Keep going. It's on this side.",
+      "choices": [
+        "One",
+        "Three",
+        "Four",
+        "Two"
+      ],
+      "answer": 3,
+      "steps": [
+        "หาคำที่แปลว่าอีกฝั่ง คือ the other side กับ opposite",
+        "next door กับ on this side คือฝั่งเดียวกัน"
+      ],
+      "trap": "ไม่รู้ว่า opposite ต้องข้ามถนน",
+      "why": [
+        "(2) opposite แปลว่าตรงข้าม ก็อยู่อีกฝั่งเหมือนกัน",
+        "(3) next door แปลว่าติดกัน ส่วน (4) บอกว่าฝั่งนี้ ไม่ต้องข้ามทั้งคู่",
+        "(3) กับ (4) อยู่ฝั่งเดียวกับที่ยืนอยู่",
+        "(1) อยู่อีกฝั่ง (2) อยู่ตรงข้ามธนาคาร ต้องข้ามทั้งสองข้อ"
+      ],
+      "form": "count",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p24",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "On the street.\nA: Go down this road and take the third street on the left.\nB: ______\nA: No, the third. You can't get through on the first one.",
+      "choices": [
+        "The first street on the left?",
+        "The third street on the left?",
+        "The third street on the right?",
+        "The fourth street on the left?"
+      ],
+      "answer": 0,
+      "steps": [
+        "A แก้คำว่า third แสดงว่า B พูดลำดับผิด",
+        "A พูดต่อถึง the first one B จึงเพิ่งพูดว่า first"
+      ],
+      "trap": "หยุดที่ No, the third ไม่อ่านประโยคต่อไปที่พูดถึงเส้นแรก",
+      "why": [
+        "B ทวนผิดจากที่สามเป็นที่หนึ่ง A จึงแก้ แล้วบอกว่าเส้นแรกผ่านไปไม่ได้",
+        "ทวนถูกแล้ว A ต้องตอบ Yes",
+        "ผิดเรื่องซ้ายขวา A ต้องแก้ว่า No, the left",
+        "ผิดเรื่องลำดับก็จริง แต่ A พูดถึงเส้นแรก (the first one) ไม่ใช่เส้นที่สี่"
+      ],
+      "form": "gap",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p25",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "A friend says, \"Take the Number 7 and get off at the market.\" You check what you heard. Which question and answer go together?",
+      "choices": [
+        "Where do I get off? / The Number 7.",
+        "Did you say the Number 11? / Yes, I did.",
+        "So I get off at the market? / No, the market.",
+        "Which bus did you say? / The Number 7."
+      ],
+      "answer": 3,
+      "steps": [
+        "สายรถคือ 7 ที่ลงคือตลาด",
+        "ทวนถูกตอบ Yes ทวนผิดตอบ No แล้วบอกคำที่ถูก"
+      ],
+      "trap": "จับคู่จากคำที่ซ้ำกับประโยคแรก ไม่ดูว่าถามอะไร",
+      "why": [
+        "where ถามที่ลง ต้องตอบว่า At the market",
+        "เพื่อนพูดว่าสาย 7 ต้องตอบ No, seven",
+        "ทวนถูกแล้ว ต้องตอบ Yes",
+        "which bus ถามสายรถ ตอบว่าสาย 7 ถูกต้อง"
+      ],
+      "form": "match",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p26",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "A: Excuse me. Can you tell me the way to the old town?\nB: I'm sorry. I'm just visiting, too.\nWhy can't B help?",
+      "choices": [
+        "B doesn't know the area.",
+        "B doesn't have enough time.",
+        "B didn't hear the question.",
+        "B lives in the old town."
+      ],
+      "answer": 0,
+      "steps": [
+        "I'm just visiting แปลว่าฉันแค่มาเที่ยว too แปลว่าเหมือนกัน",
+        "คนมาเที่ยวไม่รู้ทาง"
+      ],
+      "trap": "แปล visiting ไม่ออก จึงเดาว่า B ไม่ว่าง",
+      "why": [
+        "just visiting แปลว่าแค่มาเที่ยว B จึงไม่รู้ทางเหมือนกัน",
+        "B ไม่ได้บอกว่ารีบหรือไม่มีเวลา",
+        "ถ้าไม่ได้ยิน ต้องถามว่า Pardon?",
+        "ถ้าอยู่ที่นั่น ต้องบอกทางได้"
+      ],
+      "form": "reason",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p27",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.directions",
+      "stem": "A: Why don't we turn left here? The hotel is just down there.\nB: We can't, because ______, so let's take the next left.",
+      "choices": [
+        "we need a one-way ticket",
+        "that's a one-way street",
+        "the hotel is on that street",
+        "the next left is a long way"
+      ],
+      "answer": 1,
+      "steps": [
+        "because แปลว่าเพราะ ต้องเป็นเหตุผลที่เลี้ยวตรงนี้ไม่ได้",
+        "one-way ใช้กับถนนคือทางเดียว ใช้กับตั๋วคือไปอย่างเดียว"
+      ],
+      "trap": "เห็น one-way แล้วหยิบข้อที่มีคำนี้ ไม่ดูว่าเป็นถนนหรือตั๋ว",
+      "why": [
+        "one-way ticket คือตั๋วไปอย่างเดียว ไม่เกี่ยวกับการเลี้ยวรถ",
+        "one-way street คือถนนที่ให้รถวิ่งทางเดียว that คือถนนทางซ้ายที่ A ชี้ให้เลี้ยว รถเข้าไปจะสวนทางเขา จึงเลี้ยวไม่ได้",
+        "โรงแรมอยู่ถนนนั้น ก็ยิ่งต้องเลี้ยว ไม่ใช่เหตุผลที่เลี้ยวไม่ได้",
+        "ซ้ายถัดไปอยู่ไกล แล้วจะชวนไปเลี้ยวตรงนั้นทำไม"
+      ],
+      "form": "gap",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p28",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "Your office is very near the station. A visitor asks, \"Is it far?\" Which line would you NOT say?",
+      "choices": [
+        "It's just around the corner.",
+        "It's only a two-minute walk.",
+        "It's too far to walk.",
+        "It's next door to the station."
+      ],
+      "answer": 2,
+      "steps": [
+        "very near แปลว่าใกล้มาก",
+        "หาประโยคที่แปลว่าไกล"
+      ],
+      "trap": "เห็น walk แล้วคิดว่าเดินได้ ไม่ดูคำว่า too far",
+      "why": [
+        "แปลว่าอยู่ใกล้ ๆ นี่เอง พูดได้",
+        "แปลว่าเดินแค่สองนาที พูดได้",
+        "แปลว่าไกลเกินกว่าจะเดิน แต่สำนักงานอยู่ใกล้มาก",
+        "แปลว่าอยู่ติดสถานี พูดได้"
+      ],
+      "form": "not",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p29",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.directions",
+      "stem": "Put these lines from a ticket window in the right order.\n(1) Return, please.\n(2) That's 180 baht. It leaves from Platform 3.\n(3) Can I have a ticket to Surin, please?\n(4) Single or return?",
+      "choices": [
+        "(3) (4) (1) (2)",
+        "(4) (3) (1) (2)",
+        "(3) (1) (4) (2)",
+        "(3) (4) (2) (1)"
+      ],
+      "answer": 0,
+      "steps": [
+        "(3) ขอตั๋ว แล้ว (4) ถามว่าไปอย่างเดียวหรือไปกลับ",
+        "(1) ตอบ (4) แล้ว (2) จึงบอกราคาได้"
+      ],
+      "trap": "วางราคาไว้ก่อนเลือกชนิดตั๋ว",
+      "why": [
+        "ขอซื้อตั๋ว พนักงานถามชนิด เลือกไปกลับ แล้วบอกราคากับชานชาลา",
+        "พนักงานยังไม่รู้ว่าจะไปไหน จะถามชนิดตั๋วก่อนทำไม และ (1) ต้องตามหลัง (4)",
+        "(1) ตอบ Return ก่อนที่พนักงานจะถาม",
+        "(2) บอกราคาก่อนรู้ว่าไปกลับหรือไปอย่างเดียว"
+      ],
+      "form": "order",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p30",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.directions",
+      "stem": "On the phone.\nA: I think I'm lost. I'm standing in front of a big fountain.\nB: ______\nA: All right. I won't go anywhere.",
+      "choices": [
+        "Go back to the last corner, then.",
+        "Cross the road and turn right.",
+        "Take the first street on the left.",
+        "Stay there. I'll come and get you."
+      ],
+      "answer": 3,
+      "steps": [
+        "I won't go anywhere แปลว่าฉันจะไม่ไปไหน",
+        "B ต้องเพิ่งบอกให้รออยู่ตรงนั้น"
+      ],
+      "trap": "เห็นว่าหลงทางแล้วเลือกข้อที่บอกทาง",
+      "why": [
+        "ให้เดินย้อนกลับไป แต่ A บอกว่าจะไม่ไปไหน",
+        "ให้ข้ามถนนแล้วเลี้ยว A ต้องเดินต่อ",
+        "ให้เข้าถนนซ้ายมือเส้นแรก A ต้องเดินต่อ",
+        "แปลว่าอยู่ตรงนั้นนะ เดี๋ยวไปรับ A จึงบอกว่าจะไม่ไปไหน"
+      ],
+      "form": "gap",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p31",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.directions",
+      "stem": "\"Come out of the station and walk straight on. The school and the bank are on your right. The café is opposite the bank.\" Which is true?",
+      "choices": [
+        "The café will be on your right.",
+        "The café will be on your left.",
+        "The café is next to the school.",
+        "The café is behind the station."
+      ],
+      "answer": 1,
+      "steps": [
+        "วาดถนน แล้ววางโรงเรียนกับธนาคารไว้ขวามือ",
+        "opposite the bank คืออีกฝั่งของถนน คือซ้ายมือ"
+      ],
+      "trap": "เห็น on your right แล้วเหมาว่าทุกที่อยู่ขวามือ",
+      "why": [
+        "ขวามือคือโรงเรียนกับธนาคาร ตรงข้ามกันคือซ้าย",
+        "ธนาคารอยู่ขวามือ ร้านกาแฟอยู่ตรงข้ามธนาคาร จึงอยู่ซ้ายมือ",
+        "โรงเรียนอยู่ขวามือ ร้านกาแฟอยู่อีกฝั่ง จึงไม่ติดกัน",
+        "เดินตรงออกจากสถานีไปข้างหน้า ร้านจึงไม่ได้อยู่หลังสถานี"
+      ],
+      "form": "choose",
+      "unit": "conv-directions"
+    },
+    {
+      "id": "conv-directions-p32",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.directions",
+      "stem": "At a station.\nA: ______\nB: Only if you run! It leaves in three minutes.",
+      "choices": [
+        "How long does the train take?",
+        "Have I missed the ten o'clock train?",
+        "Can I still catch the ten o'clock train?",
+        "Do I have to run to the train?"
+      ],
+      "answer": 2,
+      "steps": [
+        "Only if you run แปลว่าทันก็ต่อเมื่อวิ่ง",
+        "คำถามต้องถามว่ายังทันไหม"
+      ],
+      "trap": "เห็น run ซ้ำกันแล้วเลือกข้อที่มี run",
+      "why": [
+        "ถามว่ารถไฟใช้เวลานานเท่าไร ต้องตอบเป็นเวลา",
+        "ถามว่าตกรถไฟแล้วใช่ไหม ถ้ารถยังไม่ออก ต้องตอบว่า Not yet ไม่ใช่ Only if you run",
+        "catch แปลว่าขึ้นให้ทัน ถามว่ายังทันไหม B บอกว่าทันถ้าวิ่ง",
+        "ถามว่าต้องวิ่งไหม ต้องตอบ Yes หรือ No ส่วน Only if you run แปลว่าเฉพาะถ้าคุณวิ่ง"
+      ],
+      "form": "reverse",
+      "unit": "conv-directions"
+    }
+  ]
+}

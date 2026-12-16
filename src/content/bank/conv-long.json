@@ -1,0 +1,933 @@
+{
+  "stimuli": [
+    {
+      "id": "clo-bank-01",
+      "title": "At a restaurant: A table for three",
+      "text": "Waiter: Good evening. (1) ______\nMs. Hill: Yes, I have. The name is Hill. It's for three people.\nWaiter: Ah, yes. This way, please. Are the others on their way?\nMs. Hill: One is parking the car. The other (2) ______, so there'll only be two of us.\nWaiter: That's fine. Here's the menu.\nMs. Hill: Thank you. My friend doesn't eat meat or fish. (3) ______\nWaiter: The mushroom rice is very good.\nMs. Hill: He'll have that, then. And I'll have the fish.\nWaiter: (4) ______\nMs. Hill: Just water, please.\nWaiter: Certainly. I'll (5) ______ it right away."
+    },
+    {
+      "id": "clo-bank-02",
+      "title": "On the street: The City Museum",
+      "text": "Visitor: Excuse me. (1) ______\nWoman: The City Museum? Yes, it's on River Road. But (2) ______. It's Monday today.\nVisitor: Oh no! I'll have to come back tomorrow, then. What time does it open?\nWoman: At nine.\nVisitor: My train leaves at half past ten, so I'll only have an hour. Is that enough to see everything?\nWoman: (3) ______ There are only four rooms.\nVisitor: Good. And how do I get there from the station?\nWoman: Go straight along Station Road and (4) ______ right at the bridge.\nVisitor: (5) ______\nWoman: About ten minutes on foot."
+    },
+    {
+      "id": "clo-bank-03",
+      "title": "Phone call: The dentist",
+      "text": "Nurse: Good morning, Smile Dental Clinic.\nTim: Hello. I'm seeing Dr. Nan on Thursday, but (1) ______.\nNurse: Oh, I'm sorry to hear that. Is it very bad?\nTim: Yes, I couldn't sleep last night. Could I see her today?\nNurse: Let me look. She's busy all morning, but she (2) ______ at three.\nTim: Three is fine. Thank you so much.\nNurse: Have you (3) ______ any medicine for it?\nTim: Yes, I had two tablets at breakfast.\nNurse: All right. Please tell the doctor about that.\nTim: I will. (4) ______\nNurse: No, we'll give that time to someone else.\nTim: I see. One more thing. I've only been to your old clinic.\nNurse: (5) ______\nTim: Oh, I know where that is. See you at three."
+    },
+    {
+      "id": "clo-bank-04",
+      "title": "At the airport: Before the flight",
+      "text": "Clerk: Good morning. May I see your passport, please?\nMr. Park: (1) ______\nClerk: Thank you. How many bags would you like to check in?\nMr. Park: Just the big one. (2) ______\nClerk: Yes, that's fine. It's small enough to go under your seat.\nMr. Park: Good. And could I sit near the front?\nClerk: I have two seats there. One is by the window, and the other is by the aisle.\nMr. Park: (3) ______ I don't like asking people to stand up when I want to go out.\nClerk: No problem. Your flight leaves at 9:40. Please be at Gate 6 half an hour before that.\nMr. Park: So I should be there (4) ______.\nClerk: That's right.\nMr. Park: Do I have time for breakfast?\nClerk: (5) ______ It's only half past seven, and there's a café near the gate."
+    },
+    {
+      "id": "clo-bank-05",
+      "title": "Two neighbours: The night market",
+      "text": "Mali: Have you been to the new night market yet?\nSam: Yes, I have. I went (1) ______.\nMali: Twice in one week! You must really like it.\nSam: I do. The food is cheap, and the people are friendly. (2) ______\nMali: I'm not happy about it, I'm afraid. I live right next to it, and the music keeps me awake.\nSam: Oh, I didn't think of that. (3) ______\nMali: Yes, I have. They said they would turn it down, but nothing has changed.\nSam: Then I could help you write to the town office.\nMali: (4) ______ I'm not very good at writing letters.\nSam: No problem. I enjoy the market, (5) ______ you need your sleep."
+    },
+    {
+      "id": "clo-bank-06",
+      "title": "Phone call: The office printer",
+      "text": "Korn: Help desk, Korn speaking.\nMs. Bell: Hello. This is Ms. Bell on the second floor. Our printer doesn't (1) ______.\nKorn: I'm sorry to hear that. (2) ______\nMs. Bell: Since yesterday afternoon.\nKorn: Is there a red light on the front?\nMs. Bell: (3) ______ There's only a green one.\nKorn: OK. Please turn it off, wait a minute, and turn it on again.\nMs. Bell: All right. Just a moment. Oh! (4) ______\nKorn: Great. Then I don't need to come up.\nMs. Bell: No, you don't. Thank you, Korn. (5) ______\nKorn: That's all right. I'm glad I could help."
+    }
+  ],
+  "items": [
+    {
+      "id": "conv-long-p01",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-01",
+      "stem": "Which question fits blank (1)?",
+      "choices": [
+        "Do you want to book a table?",
+        "Have you booked a table?",
+        "Are you ready to order?",
+        "Have you seen the menu?"
+      ],
+      "answer": 1,
+      "steps": [
+        "Yes, I have. ต้องมาจากคำถามที่ขึ้นต้นด้วย Have you",
+        "บอกชื่อกับจำนวนคน คือเรื่องจองโต๊ะ"
+      ],
+      "trap": "ดูแค่ความหมาย ไม่ดูว่า have ต้องคู่กับ Have you",
+      "why": [
+        "ถามว่าอยากจองโต๊ะไหม ต้องตอบ Yes, I do. และ Ms. Hill จองไว้แล้ว",
+        "ถามว่าจองโต๊ะไว้ไหม ตอบ Yes, I have. แล้วบอกชื่อที่จองกับจำนวนคน",
+        "ถามว่าพร้อมสั่งหรือยัง ต้องตอบ Yes, I am. และยังไม่ได้นั่งโต๊ะเลย",
+        "ตอบ Yes, I have. ได้ แต่พนักงานเพิ่งเอาเมนูมาให้ทีหลัง"
+      ],
+      "form": "reverse",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p02",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-01",
+      "stem": "Which words fit blank (2)?",
+      "choices": [
+        "can't come tonight",
+        "is just behind me",
+        "will be a bit late",
+        "is bringing a friend"
+      ],
+      "answer": 0,
+      "steps": [
+        "จองไว้สามคน แต่ there'll only be two of us แปลว่าเหลือแค่สองคน",
+        "คนหนึ่งจึงไม่มา"
+      ],
+      "trap": "ไม่นับคน จึงคิดว่ามาช้าก็ใช้ได้",
+      "why": [
+        "คืนนี้มาไม่ได้ จึงเหลือแค่สองคน",
+        "อยู่ข้างหลังฉันพอดี แปลว่ามาแล้ว จะเป็นสามคน",
+        "มาช้าหน่อย แต่ก็ยังมา จะเป็นสามคน",
+        "พาเพื่อนมาด้วย จะเป็นสี่คน"
+      ],
+      "form": "gap",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p03",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-01",
+      "stem": "What will Ms. Hill's friend eat?",
+      "choices": [
+        "Fish",
+        "Chicken soup",
+        "Mushroom rice",
+        "Nothing at all"
+      ],
+      "answer": 2,
+      "steps": [
+        "He'll have that that คือของที่พนักงานเพิ่งแนะนำ",
+        "ของที่แนะนำคือ mushroom rice"
+      ],
+      "trap": "สลับของเพื่อนกับของ Ms. Hill",
+      "why": [
+        "ปลาเป็นของ Ms. Hill เอง เพื่อนไม่กินปลา",
+        "ไม่มีใครสั่งซุปไก่ และเพื่อนไม่กินเนื้อ",
+        "ข้าวเห็ด เพราะเพื่อนไม่กินเนื้อและปลา Ms. Hill สั่งให้ว่า He'll have that",
+        "Ms. Hill สั่งให้แล้วว่า He'll have that, then."
+      ],
+      "form": "choose",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p04",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-01",
+      "stem": "Which line does NOT fit blank (4)?",
+      "choices": [
+        "And what would you like to drink?",
+        "Would you like anything to drink?",
+        "Can I get you something to drink?",
+        "How would you like to pay?"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำตอบคือ Just water, please. แปลว่าขอแค่น้ำเปล่า",
+        "หาข้อที่ไม่ได้ถามเรื่องเครื่องดื่ม"
+      ],
+      "trap": "อ่านข้ามคำว่า NOT",
+      "why": [
+        "ถามว่าจะดื่มอะไร ใส่ได้",
+        "ถามว่ารับเครื่องดื่มไหม ใส่ได้",
+        "ถามว่าเอาเครื่องดื่มไหม ใส่ได้",
+        "ถามว่าจะจ่ายแบบไหน ตอบว่าน้ำเปล่าไม่ได้ และยังไม่ได้กินเลย"
+      ],
+      "form": "not",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p05",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-01",
+      "stem": "A learner writes \"I'll bringing it\" in blank (5). What should it be?",
+      "choices": [
+        "I'll brought it",
+        "I'll bring it",
+        "I'll to bring it",
+        "I'll brings it"
+      ],
+      "answer": 1,
+      "steps": [
+        "I'll คือ I will",
+        "will + คำกริยาแบบเดิม"
+      ],
+      "trap": "ไม่รู้ว่า 'll คือ will",
+      "why": [
+        "brought เป็นรูปอดีต ใช้ตามหลัง will ไม่ได้",
+        "I'll ย่อจาก I will หลัง will ใช้แบบเดิม",
+        "หลัง will ไม่ต้องมี to",
+        "หลัง will ไม่เติม s ไม่ว่าใครเป็นคนทำ"
+      ],
+      "form": "error",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p06",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-01",
+      "stem": "Which of these are true?\n(1) Three people will eat together tonight.\n(2) Somebody came by car.\n(3) Ms. Hill will drink water.",
+      "choices": [
+        "(1) and (2) only",
+        "(1) and (3) only",
+        "(3) only",
+        "(2) and (3) only"
+      ],
+      "answer": 3,
+      "steps": [
+        "there'll only be two of us แปลว่าจะมีแค่สองคน",
+        "parking the car แปลว่าจอดรถ Just water แปลว่าแค่น้ำเปล่า"
+      ],
+      "trap": "จำเลขสามจากตอนจอง ไม่เห็นว่าเปลี่ยนเป็นสอง",
+      "why": [
+        "(1) ไม่จริง Ms. Hill บอกว่าเหลือแค่สองคน",
+        "(1) ไม่จริง ที่จองไว้คือสาม แต่มากินจริงสองคน",
+        "(2) ก็จริง parking the car แปลว่ากำลังจอดรถ",
+        "มีคนกำลังจอดรถ และ Ms. Hill สั่งน้ำเปล่า ส่วนคนกินมีแค่สองคน"
+      ],
+      "form": "statements",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p07",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-02",
+      "stem": "Which words fit blank (2)?",
+      "choices": [
+        "it opens at ten o'clock today",
+        "it's free on Mondays",
+        "it's closed on Mondays",
+        "it's busy at weekends"
+      ],
+      "answer": 2,
+      "steps": [
+        "But ต้องตามด้วยเรื่องที่สวนทาง",
+        "I'll have to come back tomorrow แปลว่าต้องกลับมาพรุ่งนี้ แสดงว่าวันนี้เข้าไม่ได้"
+      ],
+      "trap": "เห็น Mondays แล้วเลือกข้อแรกที่มีคำนี้",
+      "why": [
+        "ถ้าวันนี้เปิดสิบโมง ก็เข้าไปดูวันนี้ได้ ไม่ต้องกลับมาพรุ่งนี้",
+        "แปลว่าวันจันทร์เข้าฟรี วันนี้วันจันทร์พอดี ต้องรีบเข้าไป ไม่ใช่กลับมาพรุ่งนี้",
+        "ปิดทุกวันจันทร์ และวันนี้เป็นวันจันทร์ ผู้มาเที่ยวจึงต้องกลับมาใหม่พรุ่งนี้",
+        "แปลว่าเสาร์อาทิตย์คนเยอะ แต่วันนี้วันจันทร์ ไม่เกี่ยวกัน"
+      ],
+      "form": "gap",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p08",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-02",
+      "stem": "A learner puts \"I don't think so.\" in blank (3). Which words show that this is wrong?",
+      "choices": [
+        "There are only four rooms.",
+        "My train leaves at half past ten.",
+        "It's on River Road.",
+        "About ten minutes on foot."
+      ],
+      "answer": 0,
+      "steps": [
+        "คำถามคือ Is that enough? หนึ่งชั่วโมงพอไหม",
+        "หาบรรทัดที่บอกว่าที่นี่ใหญ่หรือเล็ก"
+      ],
+      "trap": "เห็นเลขเวลาแล้วคิดว่าเป็นคำใบ้ทันที",
+      "why": [
+        "มีแค่สี่ห้อง ชั่วโมงเดียวจึงพอ ต้องตอบว่าพอ",
+        "บอกว่าทำไมมีเวลาแค่ชั่วโมงเดียว ไม่ได้บอกว่าพอหรือไม่พอ",
+        "บอกที่ตั้ง ไม่เกี่ยวกับเวลา",
+        "บอกเวลาเดิน ไม่ใช่เวลาดูของข้างใน"
+      ],
+      "form": "reason",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p09",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-02",
+      "stem": "Which question does NOT fit blank (5)?",
+      "choices": [
+        "How far is it from there?",
+        "How long does it take?",
+        "How often do buses go there?",
+        "Is it a long walk?"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำตอบคือราวสิบนาทีถ้าเดิน",
+        "How often ถามความบ่อย ไม่ใช่ความไกล"
+      ],
+      "trap": "คิดว่าคำตอบเป็นเวลา ต้องถามด้วย How long เท่านั้น",
+      "why": [
+        "ถามว่าจากตรงนั้นไกลแค่ไหน ตอบเป็นเวลาเดินได้ ใส่ได้",
+        "ถามว่าใช้เวลานานเท่าไร ใส่ได้",
+        "ถามว่ารถเมล์ไปบ่อยแค่ไหน ต้องตอบเช่น ทุกสิบนาที และ on foot แปลว่าเดิน",
+        "ถามว่าเดินไกลไหม ตอบว่าราวสิบนาที ใส่ได้"
+      ],
+      "form": "not",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p10",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-02",
+      "stem": "Which word fits blank (4)?",
+      "choices": [
+        "turns",
+        "turned",
+        "turning",
+        "turn"
+      ],
+      "answer": 3,
+      "steps": [
+        "ประโยคเริ่มด้วย Go เป็นคำบอกให้ทำ",
+        "หลัง and ใช้รูปเดียวกับ Go"
+      ],
+      "trap": "ไม่ดูว่า and เชื่อมกับคำว่า Go",
+      "why": [
+        "turns ใช้กับ he, she, it แต่นี่คือบอกให้คนฟังทำ",
+        "turned เป็นรูปอดีต แต่เขายังไม่ได้ไป",
+        "turning ต้องมี is หรือ for อยู่ข้างหน้า และต้องเป็นรูปเดียวกับ Go",
+        "บอกทางใช้แบบเดิม Go straight ... and turn right สองคำนี้เป็นรูปเดียวกัน"
+      ],
+      "form": "gap",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p11",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-02",
+      "stem": "How many of these does the visitor learn from the woman?\n(1) When the museum opens tomorrow\n(2) How much a ticket costs\n(3) How to walk there from the station\n(4) How big the museum is",
+      "choices": [
+        "One",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "answer": 1,
+      "steps": [
+        "เอาทีละเรื่องไปหาหลักฐานในบรรทัดของ Woman",
+        "(1) At nine (3) Go straight along Station Road (4) There are only four rooms",
+        "(2) ticket แปลว่าตั๋ว หาทั้งเรื่องแล้วไม่มีราคา"
+      ],
+      "trap": "เหมาว่าเขาต้องบอกค่าตั๋วด้วย โดยไม่ได้ย้อนไปหาในเรื่อง",
+      "why": [
+        "ไม่ได้มีแค่เวลาเปิด (At nine) เธอบอกทางเดินไป และบอกว่ามีสี่ห้องด้วย",
+        "(1) At nine (3) Go straight along Station Road แล้วเลี้ยวตรงสะพาน (4) only four rooms มีแค่สี่ห้อง รวมสามเรื่อง",
+        "ขาดไปหนึ่งเรื่อง There are only four rooms ก็คือบอกว่าที่นี่เล็กหรือใหญ่",
+        "(2) ไม่มีใครพูดเรื่องค่าตั๋วเลยทั้งเรื่อง"
+      ],
+      "form": "count",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p12",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-03",
+      "stem": "Which words fit blank (1)?",
+      "choices": [
+        "my tooth hurts much more now",
+        "I have to work until six that day",
+        "I can't remember the time",
+        "I'd like to see Dr. Nan"
+      ],
+      "answer": 0,
+      "steps": [
+        "Is it very bad? แปลว่าเป็นหนักไหม ถามเรื่องอาการ",
+        "I couldn't sleep แปลว่านอนไม่หลับ คือปวดมาก"
+      ],
+      "trap": "คิดว่าโทรมาเลื่อนนัดเพราะไม่ว่าง ไม่อ่านบรรทัดหลัง",
+      "why": [
+        "ฟันปวดมากขึ้นแล้ว พยาบาลจึงถามว่าปวดมากไหม และเมื่อคืนนอนไม่หลับ",
+        "ติดงานวันนั้น ถ้าอย่างนั้นจะนอนไม่หลับเพราะอะไร",
+        "จำเวลานัดไม่ได้ พยาบาลต้องบอกเวลา ไม่ใช่ถามว่าเป็นหนักไหม",
+        "อยากพบหมอแนน แต่วันพฤหัสก็นัดหมอแนนอยู่แล้ว ไม่สวนทางกับ but"
+      ],
+      "form": "gap",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p13",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-03",
+      "stem": "Which words fit blank (2)?",
+      "choices": [
+        "has a meeting",
+        "goes home",
+        "is busy, too",
+        "has some time"
+      ],
+      "answer": 3,
+      "steps": [
+        "busy all morning แปลว่าไม่ว่างทั้งเช้า but ต้องสวนทาง คือว่าง",
+        "Three is fine แปลว่าบ่ายสามได้"
+      ],
+      "trap": "ไม่ดูคำว่า but",
+      "why": [
+        "มีประชุม จึงไม่ว่าง ทิมพบไม่ได้",
+        "กลับบ้านบ่ายสาม ทิมพบไม่ได้",
+        "ไม่ว่างเหมือนกัน ไม่สวนทางกับ busy all morning แต่มี but คั่น",
+        "พอมีเวลา ทิมจึงบอกว่าบ่ายสามได้"
+      ],
+      "form": "gap",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p14",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-03",
+      "stem": "A learner writes \"Have you took any medicine?\" in blank (3). What should it be?",
+      "choices": [
+        "Have you take any medicine?",
+        "Have you taking any medicine?",
+        "Have you taken any medicine?",
+        "Did you taken any medicine?"
+      ],
+      "answer": 2,
+      "steps": [
+        "Have you + ช่องที่ 3",
+        "take เป็น took แล้วเป็น taken ช่องที่ 3 คือ taken"
+      ],
+      "trap": "จำช่องที่ 2 (took) กับช่องที่ 3 (taken) สลับกัน",
+      "why": [
+        "take เป็นแบบเดิม ใช้กับ Did you take ไม่ใช่ Have you",
+        "taking ใช้กับ Are you taking",
+        "ขึ้นต้นด้วย Have ใช้ช่องที่ 3 คือ taken",
+        "หลัง Did ใช้แบบเดิม คือ Did you take"
+      ],
+      "form": "error",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p15",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-03",
+      "stem": "Which question fits blank (4)?",
+      "choices": [
+        "Do I still have to come on Thursday?",
+        "Can I go home after I see her?",
+        "Should I forget about Thursday?",
+        "Is there a doctor at the clinic on Sunday?"
+      ],
+      "answer": 0,
+      "steps": [
+        "we'll give that time to someone else แปลว่าจะให้เวลานั้นกับคนอื่น that time คือนัดเดิมวันพฤหัส",
+        "ตอบ No คำถามจึงถามว่ายังต้องมาไหม"
+      ],
+      "trap": "รู้ว่าเป็นเรื่องวันพฤหัส แต่ไม่ดูว่าคำตอบเป็น No",
+      "why": [
+        "ถามว่ายังต้องมาวันพฤหัสไหม ตอบว่าไม่ต้อง จะให้เวลานั้นกับคนอื่น",
+        "ถามว่าพบหมอแล้วกลับบ้านได้ไหม that time ไม่รู้ว่าเวลาไหน",
+        "ถามว่าไม่ต้องสนใจวันพฤหัสแล้วใช่ไหม พยาบาลจะให้คนอื่นใช้เวลานั้น ต้องตอบ Yes",
+        "ถามเรื่องวันอาทิตย์ ซึ่งไม่มีใครพูดถึง that time จึงไม่มีความหมาย"
+      ],
+      "form": "reverse",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p16",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-03",
+      "stem": "Which line fits blank (5)?",
+      "choices": [
+        "We're open from nine to half past five.",
+        "We're next to the post office now.",
+        "We moved to a bigger place in May.",
+        "We're very busy on Thursdays."
+      ],
+      "answer": 1,
+      "steps": [
+        "I've only been to your old clinic แปลว่าเคยไปแต่คลินิกเก่า คืออยากรู้ที่ตั้งใหม่",
+        "I know where that is ต้องเพิ่งบอกสถานที่"
+      ],
+      "trap": "ทิมไม่ได้ถามตรง ๆ จึงไม่รู้ว่าอยากรู้อะไร",
+      "why": [
+        "บอกเวลาเปิด ทิมจะตอบว่ารู้ว่าอยู่ตรงไหนไม่ได้",
+        "ตอนนี้อยู่ข้างไปรษณีย์ ทิมตอบว่ารู้ว่าอยู่ตรงไหน",
+        "แปลว่าเราย้ายไปที่ใหญ่กว่าเมื่อเดือนพฤษภาคม แต่ยังไม่บอกว่าอยู่ตรงไหน ทิมจะตอบว่ารู้ว่าอยู่ตรงไหนไม่ได้",
+        "บอกว่าวันพฤหัสคนเยอะ ไม่ใช่ที่ตั้ง"
+      ],
+      "form": "gap",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p17",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-03",
+      "stem": "In which order do these things happen?\n(1) Tim phones the clinic.\n(2) Tim sees Dr. Nan.\n(3) Tim takes two tablets.",
+      "choices": [
+        "(3) (1) (2)",
+        "(1) (3) (2)",
+        "(1) (2) (3)",
+        "(3) (2) (1)"
+      ],
+      "answer": 0,
+      "steps": [
+        "I had two tablets at breakfast เกิดก่อนโทร",
+        "See you at three แปลว่าจะพบกันบ่ายสาม ยังไม่เกิด"
+      ],
+      "trap": "เรียงตามที่อ่านเจอในเรื่อง",
+      "why": [
+        "กินยาตอนมื้อเช้า โทรมาตอนเช้า แล้วพบหมอบ่ายสาม",
+        "กินยาก่อนโทร เขาพูดว่า I had แปลว่ากินไปแล้ว",
+        "ยากินไปตั้งแต่มื้อเช้า ไม่ใช่หลังพบหมอ",
+        "ยังไม่ได้พบหมอ โทรมาเพื่อขอพบ"
+      ],
+      "form": "order",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p18",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-04",
+      "stem": "Which line does NOT fit blank (1)?",
+      "choices": [
+        "Certainly. Here you are.",
+        "Of course. Here it is.",
+        "Yes. This is my passport.",
+        "No, thank you. I'm fine."
+      ],
+      "answer": 3,
+      "steps": [
+        "May I see ... ? แปลว่าขอดู ต้องยื่นให้",
+        "พนักงานตอบ Thank you แสดงว่าได้รับแล้ว"
+      ],
+      "trap": "อ่านข้ามคำว่า NOT",
+      "why": [
+        "แปลว่าได้ครับ นี่ครับ ใส่ได้",
+        "แปลว่าได้เลย นี่ครับ ใส่ได้",
+        "แปลว่าครับ นี่หนังสือเดินทางของผม พูดตอนยื่นให้ ใส่ได้",
+        "ใช้ปฏิเสธของที่เขาเสนอให้ แต่พนักงานขอดูหนังสือเดินทาง"
+      ],
+      "form": "not",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p19",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-04",
+      "stem": "Which question fits blank (2)?",
+      "choices": [
+        "Is the big one too heavy?",
+        "Do I need to check in both?",
+        "Can I take this one with me?",
+        "Where can I buy a small bag?"
+      ],
+      "answer": 2,
+      "steps": [
+        "It's small enough to go under your seat แปลว่าเล็กพอจะวางใต้ที่นั่ง it จึงเป็นใบเล็ก",
+        "ตอบ Yes คือเอาขึ้นเครื่องได้"
+      ],
+      "trap": "ไม่ดูว่า it ในคำตอบคือใบเล็กหรือใบใหญ่",
+      "why": [
+        "ถามว่าใบใหญ่หนักไปไหม ใบใหญ่ฝากไปใต้เครื่อง ไม่ได้วางใต้ที่นั่ง",
+        "ถามว่าต้องฝากทั้งสองใบไหม ถ้าตอบ Yes ใบเล็กก็ไม่ได้วางใต้ที่นั่ง",
+        "ถามว่าเอาใบนี้ติดตัวไปได้ไหม พนักงานตอบว่าได้ เล็กพอจะวางใต้ที่นั่ง",
+        "ถามว่าซื้อกระเป๋าเล็กที่ไหน ต้องตอบเป็นที่ ไม่ใช่ Yes"
+      ],
+      "form": "reverse",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p20",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-04",
+      "stem": "Which line fits blank (3)?",
+      "choices": [
+        "I'd like the first one, please.",
+        "I'd like the second one, please.",
+        "I'd like both of them, please.",
+        "I'd rather sit at the back."
+      ],
+      "answer": 1,
+      "steps": [
+        "window คือหน้าต่าง aisle คือทางเดินระหว่างที่นั่ง",
+        "ไม่อยากขอให้คนอื่นลุก จึงต้องนั่งริมทางเดิน ซึ่งพูดถึงเป็นที่สอง"
+      ],
+      "trap": "ไม่ย้อนดูว่าที่แรกกับที่สองคืออะไร",
+      "why": [
+        "ที่แรกคือริมหน้าต่าง เวลาจะออกต้องขอให้คนข้าง ๆ ลุก ซึ่งเขาไม่ชอบ",
+        "ที่นั่งที่พูดถึงเป็นที่สองอยู่ติดทางเดิน (aisle) ลุกออกได้เลย ไม่ต้องขอให้ใครลุก",
+        "ขอทั้งสองที่ แต่เขาเดินทางคนเดียว",
+        "ขอนั่งข้างหลัง ขัดกับที่เพิ่งขอนั่งใกล้ข้างหน้า"
+      ],
+      "form": "gap",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p21",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-04",
+      "stem": "Which words fit blank (4)?",
+      "choices": [
+        "by ten past nine",
+        "by twenty to ten",
+        "by ten past ten",
+        "by half past nine"
+      ],
+      "answer": 0,
+      "steps": [
+        "half an hour before that แปลว่าก่อนนั้นครึ่งชั่วโมง",
+        "9:40 ลบ 30 นาที คือ 9:10"
+      ],
+      "trap": "เห็น half แล้วเลือก half past nine",
+      "why": [
+        "ครึ่งชั่วโมงก่อน 9:40 คือ 9:10 อ่านว่า ten past nine",
+        "คือ 9:40 เป็นเวลาที่เครื่องออก",
+        "คือ 10:10 เครื่องออกไปแล้ว",
+        "คือ 9:30 ก่อนเครื่องออกแค่สิบนาที"
+      ],
+      "form": "gap",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p22",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-04",
+      "stem": "A learner puts \"I'm afraid not.\" in blank (5). Why is this wrong?",
+      "choices": [
+        "The clerk doesn't know what time it is.",
+        "Mr. Park has already had his breakfast.",
+        "The café near the gate is closed today.",
+        "There is time, and a café is near."
+      ],
+      "answer": 3,
+      "steps": [
+        "I'm afraid not แปลว่าเกรงว่าจะไม่มี",
+        "only half past seven แปลว่าเพิ่งเจ็ดโมงครึ่ง คือยังมีเวลา"
+      ],
+      "trap": "คิดว่า I'm afraid not สุภาพ จึงใช้ได้ทุกที่",
+      "why": [
+        "พนักงานบอกเองว่า It's only half past seven",
+        "เขาถามว่ามีเวลากินไหม แสดงว่ายังไม่ได้กิน",
+        "ถ้าร้านปิด ตอบว่าไม่มีเวลาก็อาจได้ แต่เรื่องบอกว่ามีร้านอยู่",
+        "เพิ่งเจ็ดโมงครึ่ง และมีร้านกาแฟใกล้ประตูขึ้นเครื่อง จึงมีเวลากิน"
+      ],
+      "form": "reason",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p23",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-05",
+      "stem": "Which words fit blank (1)?",
+      "choices": [
+        "on Monday, but only once",
+        "every evening last week",
+        "on Monday and again on Friday",
+        "once in March and again in April"
+      ],
+      "answer": 2,
+      "steps": [
+        "Twice in one week แปลว่าสองครั้งในหนึ่งสัปดาห์",
+        "ต้องมีสองวัน และอยู่ในสัปดาห์เดียวกัน"
+      ],
+      "trap": "เห็น again แล้วพอใจ ไม่ดูว่าอยู่ในสัปดาห์เดียวกันไหม",
+      "why": [
+        "แปลว่าครั้งเดียว ไม่ใช่ twice (สองครั้ง)",
+        "ทุกเย็น คือเจ็ดครั้ง ไม่ใช่สองครั้ง",
+        "วันจันทร์ แล้วไปอีกวันศุกร์ รวมสองครั้งในหนึ่งสัปดาห์ ตรงกับ Twice in one week",
+        "สองครั้งก็จริง แต่คนละเดือน ไม่ใช่ in one week"
+      ],
+      "form": "gap",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p24",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-05",
+      "stem": "Which question fits blank (2)?",
+      "choices": [
+        "How often do you go there?",
+        "How do you feel about it?",
+        "How far is it from here?",
+        "What do you buy there?"
+      ],
+      "answer": 1,
+      "steps": [
+        "I'm not happy about it แปลว่าฉันไม่พอใจเรื่องนี้ เป็นความรู้สึก",
+        "คำถามจึงถามความรู้สึก"
+      ],
+      "trap": "เห็น right next to it แล้วคิดว่าถามระยะทาง",
+      "why": [
+        "ถามว่าไปบ่อยแค่ไหน ต้องตอบเป็นจำนวนครั้ง",
+        "ถามว่าคุณรู้สึกยังไงกับมัน ตอบว่าไม่ค่อยพอใจ",
+        "ถามว่าไกลแค่ไหน ประโยคแรกของคำตอบบอกความรู้สึก ไม่ใช่ระยะทาง",
+        "ถามว่าซื้ออะไร ต้องตอบเป็นของ"
+      ],
+      "form": "reverse",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p25",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-05",
+      "stem": "Think about blank (3).\n(A) Have you talked to them?\n(B) Did you talk to them?\nWhat is the difference here?",
+      "choices": [
+        "Only (B) goes with the answer \"Yes, I have.\"",
+        "Only (B) asks about something in the past.",
+        "Only (A) goes with the answer \"Yes, I have.\"",
+        "There is no difference. Both go with the answer."
+      ],
+      "answer": 2,
+      "steps": [
+        "มาลีตอบว่า Yes, I have.",
+        "คำตอบสั้นใช้คำช่วยตัวเดียวกับคำถาม จึงเป็น Have you"
+      ],
+      "trap": "ดูแค่ความหมาย ไม่ดูคำช่วยในคำตอบ",
+      "why": [
+        "(B) ถามด้วย Did ต้องตอบ Yes, I did.",
+        "(A) ก็ถามเรื่องที่ทำมาแล้วเหมือนกัน",
+        "ถามด้วย Have ตอบด้วย have ส่วนถามด้วย Did ต้องตอบ Yes, I did.",
+        "ความหมายใกล้กัน แต่ตามมาตรฐานคำตอบสั้นใช้คำช่วยตัวเดียวกับคำถาม"
+      ],
+      "form": "compare",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p26",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-05",
+      "stem": "Which pair fits blanks (4) and (5)?",
+      "choices": [
+        "That's very kind of you. / because",
+        "I'm sorry to hear that. / but",
+        "I'd rather do it myself. / because",
+        "That's very kind of you. / but"
+      ],
+      "answer": 3,
+      "steps": [
+        "ช่อง (4) แซมเสนอตัวช่วย ต้องขอบคุณ",
+        "ช่อง (5) สองท่อนสวนทางกัน ใช้ but"
+      ],
+      "trap": "ดูถูกแค่ช่องเดียวแล้วเลือกเลย",
+      "why": [
+        "ตัวแรกถูก แต่ because แปลว่าเพราะ แซมไม่ได้ชอบตลาดเพราะมาลีต้องนอน",
+        "ใช้ตอนฟังข่าวร้าย แต่แซมเพิ่งเสนอตัวช่วย",
+        "แปลว่าขอทำเองดีกว่า ขัดกับที่บอกว่าเขียนจดหมายไม่เก่ง",
+        "ขอบคุณที่จะช่วย และ but เชื่อมสองเรื่องที่สวนทางกัน ฉันชอบตลาด แต่คุณต้องได้นอน"
+      ],
+      "form": "match",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p27",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-05",
+      "stem": "Why is Mali unhappy about the market?",
+      "choices": [
+        "The food costs too much.",
+        "It is too loud at night.",
+        "It is too far from her home.",
+        "The people are not friendly."
+      ],
+      "answer": 1,
+      "steps": [
+        "awake แปลว่าตื่นอยู่ keeps me awake คือทำให้นอนไม่หลับ",
+        "สาเหตุคือ the music"
+      ],
+      "trap": "แปล awake ไม่ออก",
+      "why": [
+        "แซมบอกว่าอาหารถูก (cheap)",
+        "the music keeps me awake แปลว่าเสียงเพลงทำให้นอนไม่หลับ",
+        "บ้านอยู่ติดกันเลย (right next to it)",
+        "แซมบอกว่าคนเป็นมิตร (friendly)"
+      ],
+      "form": "choose",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p28",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-06",
+      "stem": "A learner writes \"Our printer doesn't works\" in blank (1). What should it be?",
+      "choices": [
+        "Our printer doesn't work",
+        "Our printer doesn't working",
+        "Our printer doesn't worked",
+        "Our printer don't works"
+      ],
+      "answer": 0,
+      "steps": [
+        "does อยู่ใน doesn't แล้ว s จึงไม่ต้องมีอีก",
+        "doesn't + คำกริยาแบบเดิม"
+      ],
+      "trap": "เติม s ซ้ำสองที่",
+      "why": [
+        "หลัง doesn't ใช้แบบเดิม ไม่เติม s",
+        "working ต้องใช้กับ isn't คือ isn't working",
+        "หลัง doesn't ไม่ใช้รูปอดีต",
+        "printer เป็นของชิ้นเดียว ใช้ doesn't และหลัง don't ก็ไม่เติม s"
+      ],
+      "form": "error",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p29",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-06",
+      "stem": "Which question fits blank (2)?",
+      "choices": [
+        "What time do you close today?",
+        "How often does that happen?",
+        "How long has it been like that?",
+        "How old is the printer now?"
+      ],
+      "answer": 2,
+      "steps": [
+        "Since แปลว่าตั้งแต่ ใช้ตอบว่าเป็นมานานแค่ไหน",
+        "How long has it been"
+      ],
+      "trap": "ไม่รู้ว่า since ใช้คู่กับ How long",
+      "why": [
+        "ถามว่าวันนี้ปิดกี่โมง ต้องตอบเป็นเวลาของวันนี้",
+        "ถามว่าเกิดบ่อยแค่ไหน ต้องตอบเช่น ทุกวัน",
+        "ถามว่าเป็นแบบนี้มานานแค่ไหน ตอบว่าตั้งแต่เมื่อวานบ่าย",
+        "ถามว่าเครื่องใช้มากี่ปี ต้องตอบเป็นจำนวนปี"
+      ],
+      "form": "reverse",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p30",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-06",
+      "stem": "Which line fits blank (3)?",
+      "choices": [
+        "Yes, there is.",
+        "No, it doesn't.",
+        "No, they aren't.",
+        "No, there isn't."
+      ],
+      "answer": 3,
+      "steps": [
+        "คำถามขึ้นด้วย Is there",
+        "There's only a green one แปลว่ามีแต่สีเขียว จึงตอบ No"
+      ],
+      "trap": "รู้ว่าต้องตอบ No แต่ไม่ดูว่าถามด้วยคำอะไร",
+      "why": [
+        "แปลว่ามีไฟแดง แต่ต่อมาบอกว่ามีแต่สีเขียว",
+        "ความหมายว่าไม่ แต่ใช้ตอบคำถามที่ขึ้นด้วย Does it",
+        "ใช้ตอบคำถามที่ขึ้นด้วย Are they",
+        "ถามด้วย Is there ตอบ No, there isn't. มีแต่ไฟสีเขียว"
+      ],
+      "form": "gap",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p31",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-06",
+      "stem": "A learner puts \"Nothing has changed.\" in blank (4). Which words show that this is wrong?",
+      "choices": [
+        "There's only a green one.",
+        "Then I don't need to come up.",
+        "Please turn it off, wait a minute.",
+        "Since yesterday afternoon."
+      ],
+      "answer": 1,
+      "steps": [
+        "Nothing has changed แปลว่าไม่มีอะไรเปลี่ยน คือยังเสียอยู่",
+        "ถ้ายังเสีย กรต้องขึ้นมาดู แต่เขาบอกว่าไม่ต้อง"
+      ],
+      "trap": "หาคำใบ้แต่ก่อนช่อง ไม่อ่านบรรทัดหลัง",
+      "why": [
+        "บอกสีไฟก่อนปิดเครื่อง ยังไม่รู้ว่าผลเป็นยังไง",
+        "แปลว่างั้นฉันไม่ต้องขึ้นไปแล้ว แสดงว่าเครื่องใช้ได้แล้ว",
+        "เป็นสิ่งที่ให้ทำ ไม่ใช่ผล",
+        "บอกว่าเสียตั้งแต่เมื่อไร ไม่ใช่ผลหลังเปิดใหม่"
+      ],
+      "form": "reason",
+      "unit": "conv-long"
+    },
+    {
+      "id": "conv-long-p32",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.long",
+      "stimulusId": "clo-bank-06",
+      "stem": "Ms. Bell wants to thank Korn in blank (5). Which line can she use?",
+      "choices": [
+        "You've been a great help.",
+        "You could help me more.",
+        "I hope you feel better.",
+        "You can't help it, I know."
+      ],
+      "answer": 0,
+      "steps": [
+        "กรตอบว่า I'm glad I could help แปลว่าดีใจที่ได้ช่วย",
+        "หาข้อที่ชมว่าช่วยได้มาก"
+      ],
+      "trap": "เห็น help แล้วเลือกเลย ทั้งที่มีสามข้อ",
+      "why": [
+        "แปลว่าคุณช่วยได้มากเลย เป็นคำขอบคุณ กรจึงบอกว่าดีใจที่ได้ช่วย",
+        "แปลว่าคุณน่าจะช่วยฉันได้มากกว่านี้ ฟังเป็นคำบ่น",
+        "แปลว่าขอให้หายดี ใช้กับคนป่วย กรไม่ได้ป่วย",
+        "can't help it แปลว่าห้ามไม่ได้ ไม่ใช่คำขอบคุณ"
+      ],
+      "form": "case",
+      "unit": "conv-long"
+    }
+  ]
+}

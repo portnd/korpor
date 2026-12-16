@@ -1,0 +1,1025 @@
+{
+  "stimuli": [
+    {
+      "id": "erf-x01",
+      "title": "Letter: The tables that came too late",
+      "text": "Dear Ms Malee,\n\nWe are very sorry that our tables did not reach you in time for your fair. Our truck broke down on 14 June, and the driver did not tell us about it until the next day.\n\nWe sent your 12,000 baht back this morning. Please look at your bank account, and call me if it has not arrived by Friday.\n\nYours sincerely,\nSompong D."
+    },
+    {
+      "id": "erf-x02",
+      "title": "Letter: The post of driver",
+      "text": "Dear Sir or Madam,\n\nI would like to apply for the post of driver. I drove a van for a furniture company for six years, until it closed in March. My old manager, Mr Pichet, has written a letter about my work, and I am sending it with this one. If you have any questions, please call him.\n\nYours faithfully,\nSomsri P."
+    },
+    {
+      "id": "erf-x03",
+      "title": "Notice: Boxes for old clothes",
+      "text": "The boxes beside the back door are for old clothes. Our volunteers empty them every Sunday and wash everything. Then they give the clothes to families who need them. Please do not leave shoes in the boxes, because nobody here knows how to repair them."
+    },
+    {
+      "id": "erf-x04",
+      "title": "Article: Sweets at the school gate",
+      "text": "My grandmother opened a sweet stall at the school gate with my aunt. She still makes the sweets at home in the morning, but it is my aunt who sells them in the afternoon. Last year the school offered my aunt a place in the canteen, but she said no. She loves to see the children's faces when they run out of school at four o'clock."
+    },
+    {
+      "id": "erf-x05",
+      "title": "Article: Ploy's bicycle",
+      "text": "Ploy's bicycle was stolen from the market, so her father bought her a second-hand one. Two weeks later, a fisherman found it under the bridge, with mud on the wheels but no damage. Ploy was happy to have her own bicycle back. Now her little brother rides the other one to school with her."
+    },
+    {
+      "id": "erf-x06",
+      "title": "Article: The baker's alarm",
+      "text": "Last Friday the baker forgot to set his alarm. Because of this, he opened his shop two hours late. When he arrived, a long line of people was waiting in the street. That surprised him, because he had expected everyone to go to the supermarket."
+    },
+    {
+      "id": "erf-x07",
+      "title": "Notice: Spare keys",
+      "text": "The spare keys are in a metal cupboard behind the stairs, which is locked at night. The guard opens it at six every morning. If you need a key before then, please call Mr Thep, who lives in the house next door. Do not wake the manager."
+    },
+    {
+      "id": "erf-x08",
+      "title": "Article: The class trip",
+      "text": "Our teacher let us choose the place for the class trip, which made everyone happy. We wrote six names on the board and voted. The sea won, but the bus company wanted 9,000 baht, which was too much for us. In the end we went to the lake, which is free and only ten minutes away."
+    },
+    {
+      "id": "erf-x09",
+      "title": "Notice: Tickets for the show",
+      "text": "The tickets for Saturday are cheaper than those for Sunday, because the Saturday show is shorter. Tickets with a red line are for children. They must be shown together with an adult's ticket, so please do not let your child come to the gate alone. The gate opens at six."
+    },
+    {
+      "id": "erf-x10",
+      "title": "E-mail: The cat in the car park",
+      "text": "Dear all,\n\nA small grey cat has moved into our car park. Please start your engine slowly, because it likes to sleep behind the wheels. Its favourite place is under the director's car. He now asks his driver to look for it every evening before they leave. If you know the owner, please call me.\n\nWan"
+    },
+    {
+      "id": "erf-x11",
+      "title": "Instructions: Sending a parcel",
+      "text": "Write your name, your address and your phone number on the parcel. Without these, we cannot return it if nobody is at home. Please do not write on the tape. It often comes off on the way, and then your parcel has no name. Use a thick black pen, not a pencil."
+    },
+    {
+      "id": "erf-x13",
+      "title": "Report: Two clinics",
+      "text": "The nurses at the north clinic see more patients than those at the south clinic. They often have no time for lunch. The south clinic has therefore agreed to lend two of its nurses on Mondays, when most people come. We will look at the numbers again after three months."
+    },
+    {
+      "id": "erf-x15",
+      "title": "Letter: Two payments",
+      "text": "Dear Mr Wan,\n\nTwo of your payments have not reached us. The first was due on 5 March, and the second on 5 April. If you have already made them, please send us a copy of the receipts. If not, please pay both by 30 April. After that date, we will have to stop your telephone service.\n\nYours sincerely,\nAccounts Section"
+    },
+    {
+      "id": "erf-x16",
+      "title": "Article: The postman and the dogs",
+      "text": "My neighbour has two dogs. They bark when the postman comes, so he leaves her letters with me. I give them to her in the evening, and she often gives me some fruit from her garden. The dogs know me well by now. When I open the gate, they run to me and lie down at my feet."
+    }
+  ],
+  "items": [
+    {
+      "id": "en-reference-p01",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x01",
+      "stem": "In \"the driver did not tell us about it until the next day\", the word \"it\" refers to ______.",
+      "choices": [
+        "the price of the repairs",
+        "the fair that Malee held",
+        "the truck breaking down",
+        "the money for the tables"
+      ],
+      "answer": 2,
+      "steps": [
+        "อ่านทั้งประโยค \"Our truck broke down on 14 June\" รถเสียวันที่ 14 มิถุนายน แล้วคนขับไม่ได้บอกเรื่อง it จนวันต่อมา",
+        "ถามว่าคนขับควรบอกเรื่องอะไร ก็คือเรื่องที่เพิ่งเกิดกับรถ",
+        "it จึงแทนทั้งเรื่องที่รถเสีย"
+      ],
+      "trap": "มองหาแต่ชื่อสิ่งของ ลืมว่าคำสั้นแทนทั้งเรื่องได้",
+      "why": [
+        "จดหมายไม่ได้พูดถึงค่าซ่อมเลย",
+        "แทนแล้วได้ คนขับไม่ได้บอกเราเรื่องงาน แต่บริษัทรู้เรื่องงานอยู่แล้ว คนขับไม่ต้องบอก",
+        "แทนแล้วได้ คนขับไม่ได้บอกเราเรื่องรถเสียจนวันต่อมา เรื่องนี้อยู่ครึ่งหน้าของประโยคเดียวกัน",
+        "เงินมาทีหลังในย่อหน้าถัดไป it ในประโยคนี้แทนสิ่งที่พูดไปแล้วข้างหน้า"
+      ],
+      "form": "choose",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p02",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x01",
+      "stem": "In \"call me if it has not arrived by Friday\", the word \"it\" refers to ______.",
+      "choices": [
+        "the bank account",
+        "the broken truck",
+        "the letter from Malee",
+        "the 12,000 baht"
+      ],
+      "answer": 3,
+      "steps": [
+        "หาของที่กำลังเดินทางไปหา Malee \"We sent your 12,000 baht back this morning\" ส่งเงินคืนแล้วเมื่อเช้า",
+        "แทนลงไป The 12,000 baht has not arrived by Friday. เงินยังไม่มาถึง อ่านรู้เรื่อง",
+        "ให้ดูบัญชีก็เพราะเงินจะเข้าที่นั่น"
+      ],
+      "trap": "เลือกคำที่อยู่ใกล้ที่สุด คือ bank account",
+      "why": [
+        "บัญชีอยู่ใกล้ it ที่สุด แต่บัญชีไม่ได้เดินทางมาถึงใคร เงินต่างหากที่เข้าบัญชี",
+        "รถเสียอยู่ในย่อหน้าก่อน และ Malee ไม่ได้รอรถแล้ว",
+        "คนที่จะโทรคือ Malee เธอไม่ต้องรอจดหมายของตัวเอง",
+        "แทนแล้วได้ โทรหาผมถ้าเงิน 12,000 บาทยังไม่มาถึงภายในวันศุกร์ เข้ากับเงินที่เพิ่งส่งคืน"
+      ],
+      "form": "choose",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p03",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x02",
+      "stem": "In \"I am sending it with this one\", the words \"this one\" refer to ______.",
+      "choices": [
+        "the letter that Mr Pichet wrote",
+        "the letter that Somsri is writing",
+        "the post that Somsri would like to get",
+        "the van that Somsri used to drive"
+      ],
+      "answer": 1,
+      "steps": [
+        "ข้างหน้ามี \"a letter about my work\" จดหมายเรื่องการทำงานของฉัน ซึ่งคุณพิเชษฐ์เขียน it แทนฉบับนี้",
+        "one แทนของชนิดเดียวกันแต่คนละชิ้น จึงเป็นจดหมายอีกฉบับ",
+        "this บอกว่าอยู่ตรงนี้ คือฉบับที่คนอ่านถืออยู่ เขียนโดย Somsri"
+      ],
+      "trap": "คิดว่า it กับ one แทนของชิ้นเดียวกัน",
+      "why": [
+        "ฉบับนั้นคือ it ที่แนบมา one ต้องเป็นอีกฉบับหนึ่ง",
+        "it คือจดหมายของคุณพิเชษฐ์ ส่วน this one คือจดหมายอีกฉบับ ซึ่งก็คือฉบับที่กำลังเขียนอยู่นี้",
+        "ตำแหน่งงานเป็นสิ่งที่เขาขอ ไม่ใช่ของที่ส่งไปด้วยกัน",
+        "รถตู้ส่งมากับจดหมายไม่ได้ และ one แทนของชนิดเดียวกับที่เพิ่งพูดถึง คือจดหมาย"
+      ],
+      "form": "choose",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p04",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x02",
+      "stem": "The reader of this letter wants to know more about Somsri's work. Who should the reader call?",
+      "choices": [
+        "Somsri, who wrote the letter",
+        "The furniture company",
+        "Somsri's old manager",
+        "A new van driver"
+      ],
+      "answer": 2,
+      "steps": [
+        "หาประโยคที่บอกให้โทร \"please call him\"",
+        "him แทนผู้ชายหนึ่งคน ผู้ชายที่พูดถึงก่อนหน้าคือ Mr Pichet",
+        "\"My old manager, Mr Pichet\" เขาคือหัวหน้าเก่า"
+      ],
+      "trap": "ไม่ได้ดูว่า him ใช้กับคน แล้วตอบบริษัท",
+      "why": [
+        "ถ้าเป็นคนเขียนเอง ต้องเขียนว่า please call me",
+        "บริษัทปิดไปแล้ว \"until it closed in March\" และ him ใช้กับผู้ชาย ไม่ใช้กับบริษัท",
+        "please call him, him แทนผู้ชายที่เพิ่งพูดถึง คือคุณพิเชษฐ์ หัวหน้าเก่าของ Somsri",
+        "ในเรื่องไม่มีคนขับคนอื่น มีแต่ Somsri ที่มาสมัคร"
+      ],
+      "form": "case",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p05",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x03",
+      "stem": "Which pair is correct?",
+      "choices": [
+        "\"Our volunteers empty them\" : them = the boxes",
+        "\"Then they give the clothes\" : they = the families",
+        "\"families who need them\" : them = the volunteers",
+        "\"how to repair them\" : them = the boxes"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำว่า them มีสามที่ แต่ละที่แทนคนละอย่าง ต้องลองแทนทีละคู่",
+        "empty the boxes เทกล่อง ได้ ส่วน they ที่ให้เสื้อผ้าคืออาสาสมัคร",
+        "need the clothes ต้องการเสื้อผ้า และ repair the shoes ซ่อมรองเท้า จึงเหลือคู่แรกที่ถูก"
+      ],
+      "trap": "คิดว่า them ทุกตัวในเรื่องเดียวกันแทนของอย่างเดียวกัน",
+      "why": [
+        "ต้องแทนของหลายชิ้นที่เททิ้งได้ กล่องหลายใบ เข้ากับ empty (เทของออก)",
+        "ครอบครัวเป็นฝ่ายรับเสื้อผ้า คนให้คืออาสาสมัคร the volunteers",
+        "สิ่งที่ครอบครัวต้องการคือเสื้อผ้าที่เพิ่งพูดถึง ไม่ใช่อาสาสมัคร",
+        "ไม่มีใครซ่อมเป็น พูดถึงของที่ห้ามเอามา คือรองเท้า shoes"
+      ],
+      "form": "match",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p06",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x04",
+      "stem": "In \"She still makes the sweets at home\", the word \"She\" refers to ______.",
+      "choices": [
+        "the writer's grandmother",
+        "one of the children",
+        "the writer's aunt",
+        "the cook at the canteen"
+      ],
+      "answer": 0,
+      "steps": [
+        "ประโยคแรกมีผู้หญิงสองคน คือคุณยายกับป้า She เป็นใครก็ได้ จึงต้องอ่านต่อ",
+        "\"but it is my aunt who sells them in the afternoon\" แปลว่าแต่คนที่ขายตอนบ่ายคือป้า",
+        "คนที่ทำขนมตอนเช้าจึงเป็นอีกคน คือคุณยาย"
+      ],
+      "trap": "เลือกชื่อที่อยู่ใกล้ที่สุดโดยไม่อ่านครึ่งหลัง",
+      "why": [
+        "ครึ่งหลังบอกว่า \"it is my aunt who sells them\" ป้าเป็นคนขาย คนทำจึงเป็นอีกคน คือคุณยาย",
+        "เด็ก ๆ เป็นคนซื้อ และเพิ่งโผล่มาในประโยคสุดท้าย",
+        "ป้าอยู่ใกล้ She ที่สุด แต่ครึ่งหลังมี but แปลว่าแต่ แล้วบอกว่าป้าเป็นคนขาย ป้าจึงไม่ใช่คนทำ",
+        "เรื่องพูดถึงโรงอาหาร แต่ไม่ได้พูดถึงคนทำอาหารที่นั่น"
+      ],
+      "form": "choose",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p07",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x04",
+      "stem": "In \"when they run out of school at four o'clock\", the word \"they\" refers to ______.",
+      "choices": [
+        "the two sellers",
+        "the faces",
+        "the sweets",
+        "the children"
+      ],
+      "answer": 3,
+      "steps": [
+        "they แทนหลายคนหรือหลายอย่าง ข้างหน้ามี \"the children's faces\"",
+        "ลอง the faces run out หน้าวิ่งออกมา ไม่รู้เรื่อง",
+        "ลอง the children run out เด็ก ๆ วิ่งออกมา รู้เรื่อง"
+      ],
+      "trap": "ตอบ faces เพราะอยู่ติดกับ when they",
+      "why": [
+        "คนขายยืนรออยู่หน้าประตู คนที่วิ่งออกมาคือเด็ก",
+        "the children's faces คือหน้าของเด็ก หน้าวิ่งเองไม่ได้",
+        "run out of school แปลว่าวิ่งออกจากโรงเรียน ขนมวิ่งเองไม่ได้",
+        "แทนแล้วได้ เด็ก ๆ วิ่งออกมาตอนสี่โมง เข้ากับเวลาโรงเรียนเลิก"
+      ],
+      "form": "choose",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p08",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x05",
+      "stem": "In \"a fisherman found it under the bridge\", the word \"it\" refers to ______.",
+      "choices": [
+        "the bicycle that was stolen",
+        "the mud on the wheels",
+        "the market",
+        "the second-hand bicycle"
+      ],
+      "answer": 0,
+      "steps": [
+        "ก่อนหน้า it มีจักรยานสองคัน คันที่ถูกขโมย กับคันมือสองที่พ่อซื้อ",
+        "found แปลว่าเจอ ใช้กับของที่หาย",
+        "ประโยคถัดไป \"happy to have her own bicycle back\" ได้คันเดิมคืน จึงเป็นคันที่ถูกขโมย"
+      ],
+      "trap": "เลือก one ที่เพิ่งอ่านมา เพราะอยู่ใกล้กว่า",
+      "why": [
+        "ของที่หายไปคือของที่มีคนไปเจอ และ Ploy ดีใจที่ได้ \"her own bicycle back\" จักรยานของตัวเองคืน",
+        "โคลนติดอยู่บนล้อ เป็นสภาพของจักรยานที่เจอ",
+        "ตลาดเป็นที่ที่จักรยานหาย คนหาปลาไม่ได้เจอตลาดใต้สะพาน",
+        "คันนี้พ่อเพิ่งซื้อมา อยู่กับ Ploy แล้ว ไม่มีใครต้องไปเจอ"
+      ],
+      "form": "choose",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p09",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x05",
+      "stem": "How many bicycles do Ploy and her brother have at the end of the story?",
+      "choices": [
+        "One",
+        "None",
+        "Three",
+        "Two"
+      ],
+      "answer": 3,
+      "steps": [
+        "คันที่หนึ่ง จักรยานของ Ploy ที่ถูกขโมย แล้วเจอใต้สะพาน it แทนคันนี้",
+        "คันที่สอง \"a second-hand one\" คันมือสองที่พ่อซื้อ",
+        "ตอนจบน้องชายขี่ \"the other one\" อีกคัน รวมเป็นสองคัน"
+      ],
+      "trap": "นับตามจำนวนครั้งที่พูดถึง ไม่ได้นับตามของจริง",
+      "why": [
+        "ถ้าคิดว่า it กับ one เป็นคันเดียวกันจะนับได้คันเดียว แต่ one คืออีกคันหนึ่ง",
+        "คันแรกหายไปจริง แต่คนหาปลาเจอแล้ว และพ่อก็ซื้อให้อีกคัน",
+        "น่าจะนับคันที่หายกับคันที่เจอแยกกัน ทั้งที่เป็นคันเดียวกัน",
+        "คันที่หายได้คืนมา และ \"the other one\" คือคันมือสองที่พ่อซื้อ พี่น้องขี่คนละคัน"
+      ],
+      "form": "count",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p10",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x06",
+      "stem": "In \"Because of this\", the word \"this\" refers to the fact that ______.",
+      "choices": [
+        "the baker opened two hours late",
+        "people were waiting in the street",
+        "the supermarket was open early",
+        "the baker did not set his alarm"
+      ],
+      "answer": 3,
+      "steps": [
+        "Because of this แปลว่าเพราะเรื่องนี้ this แทนทั้งเรื่องในประโยคก่อนหน้า",
+        "ประโยคก่อนหน้าคือ \"the baker forgot to set his alarm\" คนทำขนมปังลืมตั้งปลุก",
+        "แทนแล้วได้ เพราะลืมตั้งปลุก จึงเปิดร้านช้าสองชั่วโมง"
+      ],
+      "trap": "หยิบเรื่องหลัง this มาตอบ แทนที่จะหยิบเรื่องก่อนหน้า",
+      "why": [
+        "นี่คือผลที่ตามมา ถ้าแทนจะได้ว่า เพราะเปิดช้า จึงเปิดช้า วนกลับมาที่เดิม",
+        "คนมารออยู่ในประโยคถัดไป เกิดทีหลัง จึงไม่ใช่สาเหตุ",
+        "เรื่องไม่ได้บอกว่าซูเปอร์มาร์เก็ตเปิดกี่โมง",
+        "ประโยคก่อนหน้าเล่าว่าลืมตั้งนาฬิกาปลุก เพราะเรื่องนี้จึงเปิดร้านช้า เหตุกับผลเข้ากัน"
+      ],
+      "form": "gap",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p11",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x06",
+      "stem": "Which word in the article refers to the sight of many people waiting for the baker?",
+      "choices": [
+        "That",
+        "this",
+        "him",
+        "he"
+      ],
+      "answer": 0,
+      "steps": [
+        "โจทย์ให้ความหมายมา คือภาพคนมากมายมารอ ให้หาคำสั้นที่แทน",
+        "เรื่องคนต่อแถวอยู่ที่ \"a long line of people was waiting in the street\"",
+        "คำสั้นที่เปิดประโยคถัดไปคือ That แทนทั้งเรื่องนั้น"
+      ],
+      "trap": "เห็น this กับ That แล้วคิดว่าแทนเรื่องเดียวกัน",
+      "why": [
+        "That surprised him สิ่งที่ทำให้แปลกใจคือภาพคนต่อแถวยาวในประโยคก่อนหน้า",
+        "this ใน Because of this แทนเรื่องที่ลืมตั้งปลุก ซึ่งมาก่อนเรื่องคนต่อแถว",
+        "him คือคนที่แปลกใจ ไม่ใช่สิ่งที่ทำให้แปลกใจ",
+        "he คือคนทำขนมปัง เป็นคน ไม่ใช่ภาพที่เห็น"
+      ],
+      "form": "reverse",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p12",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x07",
+      "stem": "In \"which is locked at night\", the word \"which\" refers to ______.",
+      "choices": [
+        "the house",
+        "the spare keys",
+        "the cupboard",
+        "the stairs"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำที่ติดข้างหน้าคือ the stairs ลองแทน The stairs is locked. บันไดล็อกไม่ได้ และจำนวนก็ไม่ตรงกับ is",
+        "ถอยไปดูทั้งก้อน \"a metal cupboard behind the stairs\" ตู้เหล็กหลังบันได ตัวหลักคือตู้",
+        "แทนแล้วได้ The cupboard is locked at night. ตู้ล็อกตอนกลางคืน รู้เรื่อง"
+      ],
+      "trap": "ตอบคำที่อยู่ติดที่สุดทันทีโดยไม่ลองแทน",
+      "why": [
+        "บ้านหลังข้าง ๆ เพิ่งมาในประโยคที่สาม หลังคำว่า which",
+        "กุญแจเป็นของที่ใช้ล็อก ไม่ใช่ของที่ถูกล็อก และมีหลายดอก ต้องใช้ are",
+        "is บอกว่ามีอย่างเดียว the cupboard มีตู้เดียวและล็อกได้ ประโยคถัดไปยามก็มาเปิดตู้นี้",
+        "อยู่ติด which ที่สุด แต่บันไดล็อกไม่ได้ และ stairs มี s ต้องใช้ are"
+      ],
+      "form": "choose",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p13",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x07",
+      "stem": "You need a spare key at 5 a.m. Who should you call?",
+      "choices": [
+        "The manager of the building",
+        "The person who made the cupboard",
+        "The guard who opens the cupboard",
+        "The person in the house next door"
+      ],
+      "answer": 3,
+      "steps": [
+        "\"before then\" แปลว่าก่อนเวลานั้น คือก่อนหกโมงเช้า ตีห้าจึงเข้าข้อนี้",
+        "ประกาศบอกว่า \"please call Mr Thep, who lives in the house next door\"",
+        "who แทน Mr Thep คนที่ต้องโทรหาจึงเป็นคนที่อยู่บ้านข้าง ๆ"
+      ],
+      "trap": "เห็นคำว่า guard กับ opens แล้วไม่ได้ดูเวลา",
+      "why": [
+        "ประกาศบอกว่า \"Do not wake the manager\" อย่าปลุกผู้จัดการ",
+        "ประกาศไม่ได้พูดถึงคนทำตู้เลย",
+        "ยามเปิดตู้ตอนหกโมง ตีห้าจึงเร็วไป ประกาศบอกให้โทรหาอีกคน",
+        "who lives in the house next door, who แทน Mr Thep ที่อยู่ติดข้างหน้า เขาคือคนที่ประกาศให้โทรหา"
+      ],
+      "form": "case",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p14",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x08",
+      "stem": "Look at the word \"which\" in three places.\n(1) \"which made everyone happy\" : which = being able to choose the place\n(2) \"which was too much for us\" : which = 9,000 baht\n(3) \"which is free\" : which = the bus\n\nWhich of these are correct?",
+      "choices": [
+        "(1) and (3) only",
+        "(2) and (3) only",
+        "(1) and (2) only",
+        "(1), (2) and (3)"
+      ],
+      "answer": 2,
+      "steps": [
+        "(1) ถามว่าอะไรทำให้ทุกคนดีใจ คือเรื่องทั้งประโยคที่ครูให้เลือกที่เที่ยว ถูก",
+        "(2) ตัดประโยคได้ 9,000 baht was too much for us. 9,000 บาทแพงเกินไปสำหรับเรา ถูก",
+        "(3) ตัดประโยคได้ The lake is free. ทะเลสาบไม่เสียเงิน which จึงไม่ใช่รถ ผิด"
+      ],
+      "trap": "คิดว่า which ต้องแทนของชิ้นเดียวเสมอ เลยตัด (1) ทิ้ง",
+      "why": [
+        "(2) ถูก คำที่ติดข้างหน้าคือ 9,000 baht และ too much แปลว่ามากเกินไป",
+        "(1) ก็ถูก which แทนทั้งเรื่องที่ครูให้เลือกได้ ไม่จำเป็นต้องแทนของชิ้นเดียว",
+        "(1) ทุกคนดีใจเพราะครูให้เลือกที่เอง (2) ราคา 9,000 บาทแพงไป ส่วน (3) ที่ฟรีคือทะเลสาบ",
+        "(3) ผิด คำที่ติดข้างหน้าคือ the lake และไปทะเลสาบ ไม่ต้องจ้างรถราคา 9,000 บาทแล้ว"
+      ],
+      "form": "statements",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p15",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x09",
+      "stem": "In the first sentence, the word \"those\" refers to ______.",
+      "choices": [
+        "shows",
+        "gates",
+        "children",
+        "tickets"
+      ],
+      "answer": 3,
+      "steps": [
+        "cheaper than แปลว่าถูกกว่า เป็นการเทียบของชนิดเดียวกัน",
+        "ข้างหน้าคือ \"The tickets for Saturday\" ตั๋ววันเสาร์",
+        "แทนแล้วได้ The tickets for Saturday are cheaper than the tickets for Sunday. รู้เรื่อง"
+      ],
+      "trap": "เลือก shows เพราะเห็นคำว่า show อยู่ในประโยคเดียวกัน",
+      "why": [
+        "การแสดงวันเสาร์สั้นกว่า เป็นเหตุผลที่ถูกกว่า แต่สิ่งที่เทียบราคาคือตั๋ว",
+        "ประตูมีประตูเดียว และไม่มีราคา",
+        "เด็กเพิ่งพูดถึงในประโยคที่สอง และไม่ได้เทียบราคาเด็ก",
+        "ตั๋ววันเสาร์ถูกกว่าตั๋ววันอาทิตย์ เทียบของชนิดเดียวกัน"
+      ],
+      "form": "choose",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p16",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x09",
+      "stem": "In \"They must be shown together with an adult's ticket\", the word \"They\" refers to ______.",
+      "choices": [
+        "the tickets with a red line",
+        "the children at the show",
+        "the tickets for Sunday",
+        "the adults at the gate"
+      ],
+      "answer": 0,
+      "steps": [
+        "ประโยคก่อนหน้า \"Tickets with a red line are for children\" มีหลายอย่างอยู่สองคำ คือตั๋ว กับเด็ก",
+        "ลองแทน The children must be shown together with a ticket. เด็กต้องถูกยื่นให้ดูพร้อมตั๋ว แปลก",
+        "ลองแทน The tickets with a red line must be shown ... ตั๋วเส้นแดงต้องแสดงพร้อมตั๋วผู้ใหญ่ รู้เรื่อง"
+      ],
+      "trap": "คิดว่าเด็กต้องมากับผู้ใหญ่ แล้วรีบตอบเด็ก",
+      "why": [
+        "ต้องแสดงคู่กับตั๋วผู้ใหญ่ สิ่งที่ยื่นให้ดูคู่กันคือตั๋วเด็กที่มีเส้นแดง",
+        "เด็กอยู่ใกล้ They ที่สุด แต่ be shown แปลว่าถูกนำมาแสดง ใช้กับตั๋ว ไม่ใช่กับเด็ก",
+        "ตั๋ววันอาทิตย์อยู่ในประโยคแรก ประโยคที่สองเปลี่ยนมาพูดถึงตั๋วเด็กแล้ว",
+        "ผู้ใหญ่ถือตั๋วของตัวเองอยู่แล้ว ประโยคนี้พูดถึงของอีกอย่างที่ต้องไปคู่กัน"
+      ],
+      "form": "choose",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p17",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x10",
+      "stem": "Who wants the driver to look for the cat every evening?",
+      "choices": [
+        "The owner of the cat",
+        "The director",
+        "The driver",
+        "Wan"
+      ],
+      "answer": 1,
+      "steps": [
+        "หาประโยคที่พูดถึงการหาแมว \"He now asks his driver to look for it\"",
+        "He แทนผู้ชายหนึ่งคนที่เพิ่งพูดถึง ประโยคก่อนหน้ามี \"the director's car\"",
+        "แทนแล้วได้ The director now asks his driver to look for the cat. ผู้อำนวยการให้คนขับช่วยหาแมว รู้เรื่อง"
+      ],
+      "trap": "มองข้ามคนที่เขียนอยู่ในรูป director's",
+      "why": [
+        "ยังไม่มีใครรู้ว่าเจ้าของแมวเป็นใคร Wan กำลังตามหาอยู่",
+        "\"He now asks his driver\" He แทนผู้อำนวยการที่อยู่ใน the director's car คนที่มีคนขับของตัวเองก็คือเขา",
+        "คนขับเป็นคนที่ถูกขอให้หา ไม่ใช่คนขอ",
+        "Wan เป็นคนเขียนอีเมล ถ้าเป็น Wan ต้องใช้ I ไม่ใช่ He"
+      ],
+      "form": "case",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p18",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x10",
+      "stem": "The e-mail uses the words \"it\" and \"its\". How many times do they refer to the cat?",
+      "choices": [
+        "One",
+        "Three",
+        "Four",
+        "Two"
+      ],
+      "answer": 1,
+      "steps": [
+        "ไล่ทีละประโยค \"it likes to sleep behind the wheels\" it คือแมวที่ชอบนอนหลังล้อ",
+        "\"Its favourite place\" ที่โปรดของมัน Its คือของแมว",
+        "\"look for it\" หามัน คือหาแมว รวมสามที่"
+      ],
+      "trap": "นับเฉพาะ it แล้วลืม Its",
+      "why": [
+        "แมวถูกพูดถึงซ้ำหลายครั้ง ลองไล่หา it ทุกประโยค",
+        "it likes to sleep, Its favourite place และ look for it ทั้งสามที่คือแมว",
+        "ไม่มีที่ที่สี่ ชื่อ a small grey cat เขียนเต็ม ไม่ใช่คำว่า it",
+        "อาจลืมนับ Its ที่แปลว่าของมัน ซึ่งก็คือของแมว"
+      ],
+      "form": "count",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p19",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x11",
+      "stem": "In the second sentence, the word \"these\" refers to ______.",
+      "choices": [
+        "the black pen and the pencil",
+        "the people who are at home",
+        "the parcel and the tape",
+        "the name, the address and the phone number"
+      ],
+      "answer": 3,
+      "steps": [
+        "these แทนหลายอย่างที่เพิ่งพูดไป",
+        "ประโยคก่อนหน้ามีสามอย่าง \"your name, your address and your phone number\"",
+        "แทนแล้วได้ ถ้าไม่มีชื่อ ที่อยู่ และเบอร์โทร เราคืนพัสดุไม่ได้ รู้เรื่อง"
+      ],
+      "trap": "เลือกของที่อยู่หลัง these แทนที่จะดูข้างหน้า",
+      "why": [
+        "ปากกากับดินสออยู่ประโยคสุดท้าย และดินสอห้ามใช้ด้วย",
+        "ประโยคบอกว่าไม่มีใครอยู่บ้าน และเรื่องนี้อยู่หลัง these",
+        "ไม่มีพัสดุก็ไม่มีอะไรให้ส่ง และเทปเพิ่งพูดถึงในประโยคที่สาม",
+        "these แทนหลายอย่าง ถ้าไม่มีสามอย่างนี้ เจ้าหน้าที่ก็ส่งของคืนไม่ได้"
+      ],
+      "form": "choose",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p20",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x11",
+      "stem": "In \"It often comes off on the way\", why does \"It\" refer to the tape and not to the parcel?",
+      "choices": [
+        "Tape is one thing, but a parcel is more than one.",
+        "Tape can come off a box, but a whole parcel cannot.",
+        "Tape is always the nearest word to \"It\".",
+        "Tape comes before \"It\", but the parcel comes after."
+      ],
+      "answer": 1,
+      "steps": [
+        "ลองแทนทั้งสองคำ The tape often comes off. เทปมักหลุดออก รู้เรื่อง",
+        "The parcel often comes off. พัสดุหลุดออก หลุดจากอะไรก็ไม่รู้",
+        "ส่วนท้าย \"then your parcel has no name\" พัสดุไม่มีชื่อ เพราะชื่อหลุดไปกับเทป"
+      ],
+      "trap": "ตัดสินจากความใกล้ แทนที่จะดูความหมาย",
+      "why": [
+        "ทั้งเทปและพัสดุเป็นหนึ่งอย่างทั้งคู่ จำนวนจึงไม่ช่วยตัดข้อไหน",
+        "comes off แปลว่าหลุดออก เทปหลุดจากกล่องได้ ส่วนพัสดุทั้งชิ้นไม่มีอะไรให้หลุดออก",
+        "ใกล้จริง แต่ความใกล้อย่างเดียวพิสูจน์ไม่ได้ ต้องแทนแล้วรู้เรื่องด้วย",
+        "the parcel มีมาตั้งแต่ประโยคแรก ก่อน It เหมือนกัน"
+      ],
+      "form": "reason",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p21",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x13",
+      "stem": "In the first sentence, the word \"those\" refers to ______.",
+      "choices": [
+        "nurses",
+        "lunches",
+        "patients",
+        "clinics"
+      ],
+      "answer": 0,
+      "steps": [
+        "more ... than เทียบของชนิดเดียวกัน ถามว่าใครตรวจคนไข้มากกว่าใคร",
+        "ฝั่งซ้ายคือ \"The nurses at the north clinic\" ฝั่งขวา those at the south clinic ต้องเป็นพยาบาลเหมือนกัน",
+        "แทนแล้วได้ พยาบาลที่คลินิกเหนือตรวจคนไข้มากกว่าพยาบาลที่คลินิกใต้"
+      ],
+      "trap": "เลือก patients เพราะอยู่ติดกับ than",
+      "why": [
+        "พยาบาลคลินิกเหนือตรวจคนไข้มากกว่าพยาบาลคลินิกใต้ เทียบพยาบาลกับพยาบาล",
+        "มื้อเที่ยงอยู่ในประโยคถัดไป ไม่ได้เทียบกัน",
+        "คนไข้อยู่ใกล้ those ที่สุด แต่ประโยคนี้เทียบว่าใครตรวจคนไข้มากกว่าใคร อีกฝั่งจึงต้องเป็นคนตรวจ ไม่ใช่คนไข้",
+        "ใน those at the south clinic มีคำว่า clinic อยู่แล้ว จึงไม่ใช่คลินิกที่คลินิก"
+      ],
+      "form": "choose",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p22",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x13",
+      "stem": "Which word in the report refers to the south clinic?",
+      "choices": [
+        "those",
+        "We",
+        "its",
+        "They"
+      ],
+      "answer": 2,
+      "steps": [
+        "คลินิกใต้มีแห่งเดียว คำที่แทนต้องเป็น it หรือ its",
+        "\"The south clinic has therefore agreed to lend two of its nurses\" คลินิกใต้ตกลงให้ยืมพยาบาลของตัวเองสองคน",
+        "แทนแล้วได้ two of the south clinic's nurses รู้เรื่อง"
+      ],
+      "trap": "เห็น those อยู่หน้า south clinic แล้วคิดว่าแทนกัน",
+      "why": [
+        "those คือพยาบาล ส่วน at the south clinic ที่ตามมาเป็นแค่ที่ทำงานของเขา",
+        "We คือคนเขียนรายงาน ซึ่งจะกลับมาดูตัวเลข",
+        "two of its nurses พยาบาลสองคนของมัน คือของคลินิกใต้ที่ตกลงให้ยืมคน",
+        "They คือพยาบาลที่คลินิกเหนือ ซึ่งงานมากจนไม่มีเวลากินข้าว"
+      ],
+      "form": "reverse",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p23",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x15",
+      "stem": "Mr Wan has already paid for March and April. What does \"them\" in \"If you have already made them\" refer to, and what should he do?",
+      "choices": [
+        "The two dates; he should choose one of them.",
+        "The two telephones; he should return both of them.",
+        "The two payments; he should send copies of the receipts.",
+        "The two receipts; he should pay again by 30 April."
+      ],
+      "answer": 2,
+      "steps": [
+        "them แทนหลายอย่าง ข้างหน้ามี \"Two of your payments\" เงินสองงวด",
+        "แทนแล้วได้ If you have already made the two payments ถ้าคุณจ่ายสองงวดนั้นแล้ว",
+        "ประโยคเดียวกันบอกต่อ \"please send us a copy of the receipts\" ส่งสำเนาใบเสร็จมา"
+      ],
+      "trap": "อ่านข้ามไปที่ pay both by 30 April ซึ่งใช้กับคนที่ยังไม่จ่าย",
+      "why": [
+        "วันที่เป็นกำหนดจ่าย เขาไม่ได้เป็นคนทำวันที่ขึ้นมา",
+        "จดหมายพูดถึงบริการโทรศัพท์ ไม่ได้พูดถึงเครื่องสองเครื่อง",
+        "made payments แปลว่าจ่ายเงินแล้ว them จึงแทนสองงวด และประโยคเดียวกันขอสำเนาใบเสร็จ",
+        "ใบเสร็จมาหลัง them และคนที่จ่ายแล้วไม่ต้องจ่ายซ้ำ"
+      ],
+      "form": "case",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p24",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x15",
+      "stem": "\"After that date, we will have to stop your telephone service.\" Here \"that date\" means ______.",
+      "choices": [
+        "the date of the letter",
+        "30 April",
+        "5 April",
+        "5 March"
+      ],
+      "answer": 1,
+      "steps": [
+        "that date แปลว่าวันนั้น หลัง that มีชื่อ date บอกไว้ จึงหาวันที่ที่เพิ่งพูดถึง",
+        "ประโยคก่อนหน้า \"please pay both by 30 April\" จ่ายทั้งสองงวดภายใน 30 เมษายน",
+        "หลังวันนั้นถ้ายังไม่จ่ายจึงจะตัดบริการ"
+      ],
+      "trap": "จำวันที่แรกที่อ่านเจอมาตอบ",
+      "why": [
+        "จดหมายไม่ได้เขียนวันที่ไว้",
+        "that date แทนวันที่ที่เพิ่งพูดถึง คือวันสุดท้ายที่ให้จ่าย",
+        "เป็นกำหนดของงวดที่สอง อยู่ไกลจาก that date กว่าวันที่ 30",
+        "เป็นกำหนดของงวดแรก ผ่านไปแล้วและยังไม่ถูกตัดบริการ"
+      ],
+      "form": "gap",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p25",
+      "skill": "en-reading",
+      "level": 4,
+      "pattern": "en-reading.reference",
+      "stimulusId": "erf-x16",
+      "stem": "In this text, how many times does \"they\" or \"them\" refer to the dogs?",
+      "choices": [
+        "Two",
+        "One",
+        "Four",
+        "Three"
+      ],
+      "answer": 0,
+      "steps": [
+        "ที่หนึ่ง \"They bark when the postman comes\" หมาเห่า",
+        "ที่สอง \"I give them to her in the evening\" ให้ของที่บุรุษไปรษณีย์ฝากไว้ คือจดหมาย",
+        "ที่สาม \"they run to me\" หมาวิ่งมาหา รวมที่เป็นหมาสองที่"
+      ],
+      "trap": "เห็นเรื่องเกี่ยวกับหมา แล้วคิดว่า them ทุกตัวคือหมา",
+      "why": [
+        "They bark และ they run to me เป็นหมา ส่วน I give them to her เป็นจดหมาย",
+        "ขาดไปหนึ่งที่ ประโยคสุดท้าย \"they run to me\" ก็คือหมาเหมือนกัน",
+        "ในเรื่องมี they กับ them รวมกันแค่สามที่",
+        "น่าจะนับ them ใน \"I give them to her\" ด้วย แต่ผู้เขียนเอาจดหมายไปให้เพื่อนบ้าน ไม่ใช่เอาหมาไปให้"
+      ],
+      "form": "count",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p26",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stem": "My old umbrella is broken, so I need to buy a new ______.",
+      "choices": [
+        "one",
+        "it",
+        "this",
+        "them"
+      ],
+      "answer": 0,
+      "steps": [
+        "ถามว่า ร่มที่จะซื้อเป็นคันเดิมหรืออีกคัน",
+        "เป็นอีกคันหนึ่ง จึงใช้ one แทน umbrella",
+        "อ่านเต็ม ๆ ได้ I need to buy a new umbrella."
+      ],
+      "trap": "ใช้ it ทุกครั้งที่พูดถึงของซ้ำ",
+      "why": [
+        "ซื้อร่มคันใหม่ เป็นของชนิดเดียวกันแต่คนละคัน จึงใช้ one",
+        "it คือร่มคันเดิมที่พังแล้ว จะซื้อคันเดิมอีกไม่ได้ และ a new it ก็ไม่ใช้กัน",
+        "this ใช้ชี้ของที่อยู่ตรงนี้ หรือแทนทั้งเรื่อง ไม่ใช้หลัง a new",
+        "them แทนหลายอย่าง แต่ตรงนี้มีคันเดียว"
+      ],
+      "form": "gap",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p27",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stem": "My umbrella is old and ugly, but I still use ______ every day.",
+      "choices": [
+        "them",
+        "ones",
+        "one",
+        "it"
+      ],
+      "answer": 3,
+      "steps": [
+        "ถามว่า ร่มที่ใช้ทุกวันเป็นคันเดิมหรืออีกคัน",
+        "still แปลว่ายัง คันเดิมที่เก่าและไม่สวยนั่นแหละที่ยังใช้อยู่",
+        "ของชิ้นเดิมใช้ it"
+      ],
+      "trap": "จำมาว่าเจอร่มแล้วต้องตอบ one",
+      "why": [
+        "them แทนหลายอย่าง ร่มคันนี้มีคันเดียว",
+        "ones แทนหลายชิ้น แต่มีร่มคันเดียว",
+        "one คืออีกคันที่เป็นของชนิดเดียวกัน แต่ still (ยัง) บอกว่าเป็นคันเดิมที่ใช้อยู่",
+        "ใช้ร่มคันเดิมที่เพิ่งพูดถึง จึงใช้ it"
+      ],
+      "form": "gap",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p28",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stem": "A: Nid found her phone and sold it.\nB: Nid found her phone and bought a new one.\nWhat is the difference between A and B?",
+      "choices": [
+        "In A she sold the phone she found; in B she bought a different phone.",
+        "In A she sold a different phone; in B she bought the phone she found.",
+        "In both texts, the last word means the phone that she found.",
+        "In both texts, the last word means a phone in a shop."
+      ],
+      "answer": 0,
+      "steps": [
+        "A แทนแล้วได้ Nid found her phone and sold her phone. ขายเครื่องเดิมที่เจอ",
+        "B แทนแล้วได้ Nid found her phone and bought a new phone. ซื้อเครื่องใหม่",
+        "it คือชิ้นเดิม one คืออีกชิ้นของชนิดเดียวกัน"
+      ],
+      "trap": "คิดว่า it กับ one ใช้แทนกันได้",
+      "why": [
+        "it คือเครื่องเดิมที่เจอ ส่วน one คืออีกเครื่องหนึ่ง",
+        "สลับกัน it แทนเครื่องเดิม one แทนเครื่องอื่น",
+        "ข้อ B มี a new one เครื่องใหม่ จึงไม่ใช่เครื่องที่เจอ",
+        "ข้อ A เธอขายเครื่องของตัวเองที่เพิ่งเจอ ไม่ใช่เครื่องในร้าน"
+      ],
+      "form": "compare",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p29",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stem": "\"The guards gave the drivers day passes, because they had left their own cards at home.\"\nPim says, \"The word 'they' means the guards.\" Which fact shows that she is wrong?",
+      "choices": [
+        "The word \"passes\" is nearer to \"they\" than \"guards\" is.",
+        "The people who left their cards at home are the ones who need day passes.",
+        "The word \"they\" cannot be used for people who work.",
+        "The word \"guards\" is at the beginning of the sentence."
+      ],
+      "answer": 1,
+      "steps": [
+        "day pass คือบัตรผ่านใช้วันเดียว ลองแทนตามที่ Pim บอก ยามให้บัตรผ่านกับคนขับ เพราะยามลืมบัตรไว้ที่บ้าน เหตุกับผลไม่เข้ากัน",
+        "ลองแทน the drivers ยามให้บัตรผ่านกับคนขับ เพราะคนขับลืมบัตรไว้ที่บ้าน เข้ากัน",
+        "หลักฐานคือ คนที่ได้บัตรใช้แทน ก็คือคนที่ไม่มีบัตรของตัวเองมา"
+      ],
+      "trap": "ตัดสินจากตำแหน่งของคำ ไม่ได้ดูเหตุผลหลัง because",
+      "why": [
+        "ใกล้กว่าจริง แต่บัตรลืมอะไรไว้ที่บ้านเองไม่ได้ ความใกล้จึงไม่ใช่เหตุผล",
+        "คนขับเป็นฝ่ายได้บัตรผ่าน คนที่ลืมบัตรไว้ที่บ้านจึงเป็นคนขับ",
+        "they ใช้กับคนหลายคนได้ทุกแบบ",
+        "อยู่ต้นประโยคก็ยังเป็น they ได้ ตำแหน่งอย่างเดียวไม่ได้พิสูจน์อะไร"
+      ],
+      "form": "error",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p30",
+      "skill": "en-reading",
+      "level": 1,
+      "pattern": "en-reading.reference",
+      "stem": "\"The knives are in the drawer. They are very sharp.\"\nWhy does \"They\" not refer to the drawer?",
+      "choices": [
+        "\"They\" is used only for people, never for things.",
+        "There is only one drawer, and \"they\" means more than one thing.",
+        "The drawer comes nearer to \"They\" than the knives do.",
+        "A drawer is always bigger than the knives that are in it."
+      ],
+      "answer": 1,
+      "steps": [
+        "They แทนหลายคนหรือหลายอย่าง",
+        "knives คือมีดหลายเล่ม ส่วน the drawer มีลิ้นชักเดียว",
+        "แทนแล้วได้ The knives are very sharp. มีดคมมาก รู้เรื่อง"
+      ],
+      "trap": "คิดว่า they ใช้กับคนเท่านั้น",
+      "why": [
+        "They ใช้กับของหลายชิ้นได้ เช่น มีดหลายเล่ม",
+        "drawer ไม่มี s มีลิ้นชักเดียว ถ้าแทนลิ้นชักต้องใช้ It",
+        "อยู่ใกล้กว่าจริง ถ้าดูแค่ความใกล้ก็จะยิ่งตอบลิ้นชัก นี่จึงไม่ใช่เหตุผลที่ตัดทิ้ง",
+        "ขนาดไม่เกี่ยวกับการเลือกใช้ they"
+      ],
+      "form": "reason",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p31",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stem": "Put the sentences in the best order.\n(1) He left it on a bench in the rain.\n(2) A student borrowed a book on Monday.\n(3) This made the librarian very sad.",
+      "choices": [
+        "(1), (2), (3)",
+        "(3), (2), (1)",
+        "(2), (1), (3)",
+        "(2), (3), (1)"
+      ],
+      "answer": 2,
+      "steps": [
+        "ประโยคที่มีชื่อเต็มต้องมาก่อน \"A student borrowed a book\" มีนักเรียนกับหนังสือ",
+        "\"He left it\" He คือนักเรียน it คือหนังสือ จึงตามมา",
+        "\"This made the librarian very sad\" This แทนเรื่องที่ทิ้งหนังสือไว้กลางฝน จึงมาท้ายสุด"
+      ],
+      "trap": "วาง This ไว้ก่อนที่จะมีเรื่องให้แทน",
+      "why": [
+        "ถ้าขึ้นต้นด้วย He left it คนอ่านยังไม่รู้ว่าเขาคือใคร และ it คืออะไร",
+        "This ต้องมีเรื่องเล่ามาก่อน จะขึ้นต้นเรื่องไม่ได้",
+        "เริ่มจากนักเรียนยืมหนังสือ แล้ว He กับ it แทนนักเรียนกับหนังสือ ปิดด้วย This ที่แทนเรื่องหนังสือตากฝน",
+        "This จะไปแทนเรื่องยืมหนังสือ ซึ่งบรรณารักษ์ไม่มีเหตุให้เสียใจ"
+      ],
+      "form": "order",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p32",
+      "skill": "en-reading",
+      "level": 2,
+      "pattern": "en-reading.reference",
+      "stem": "\"Mr Somkid, the new cook, met his old teacher at the market. She tasted his noodles and asked him for some more. He was very proud.\"\nWhich word does NOT refer to Mr Somkid?",
+      "choices": [
+        "his",
+        "He",
+        "She",
+        "him"
+      ],
+      "answer": 2,
+      "steps": [
+        "โจทย์มี NOT จึงหาคำที่แทนคนอื่น",
+        "ในเรื่องมีสองคน Mr Somkid กับ his old teacher",
+        "he, him, his ใช้กับผู้ชาย เหลือ She ที่แทนครู"
+      ],
+      "trap": "ไม่ได้วงคำว่า NOT แล้วเลือกคำที่แทน Mr Somkid",
+      "why": [
+        "ทั้ง his old teacher และ his noodles คือครูของเขาและก๋วยเตี๋ยวของเขา",
+        "คนที่ภูมิใจคือคนทำก๋วยเตี๋ยว",
+        "She เป็นผู้หญิง คือครูเก่าของเขา คนที่ชิมก๋วยเตี๋ยว",
+        "ครูขอเพิ่มจากเขา him คือ Mr Somkid"
+      ],
+      "form": "not",
+      "unit": "en-reference"
+    },
+    {
+      "id": "en-reference-p33",
+      "skill": "en-reading",
+      "level": 3,
+      "pattern": "en-reading.reference",
+      "stem": "In which sentence does \"it\" NOT refer to anything?",
+      "choices": [
+        "The soup is very hot, so eat it slowly.",
+        "It is raining, so take a coat with you.",
+        "The café is new, but it is always full.",
+        "I read the book and gave it to Mali."
+      ],
+      "answer": 1,
+      "steps": [
+        "ลองเขียนชื่อลงแทน it ทุกข้อ",
+        "eat the soup, gave the book, the café is always full แทนได้หมด",
+        "It is raining ไม่มีชื่อไหนมาแทนได้ เพราะพูดถึงอากาศ"
+      ],
+      "trap": "พยายามหาชื่อมาแทน it ให้ได้ทุกครั้ง",
+      "why": [
+        "it คือซุป ค่อย ๆ กินซุป",
+        "It is raining แปลว่าฝนตก It ไม่ได้แทนของชิ้นไหน เป็นคำที่ใช้กับอากาศและเวลา",
+        "it คือร้านกาแฟที่คนเต็มเสมอ",
+        "it คือหนังสือที่อ่านแล้วให้มะลิ"
+      ],
+      "form": "not",
+      "unit": "en-reference"
+    }
+  ]
+}

@@ -1,0 +1,1076 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "vocab-public-p01",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.office",
+      "stem": "This art class is cheap. The ______ is 300 baht a month, and the paper and paint are free.",
+      "choices": [
+        "fare",
+        "fine",
+        "fee",
+        "refund"
+      ],
+      "answer": 2,
+      "steps": [
+        "300 baht a month คือจ่ายเดือนละ 300 บาทเพื่อเรียนวาดรูป",
+        "จ่ายเพื่อใช้บริการคือ fee ส่วน fare ใช้กับการเดินทาง และ fine ใช้กับการทำผิดกฎ"
+      ],
+      "trap": "ไทยขึ้นต้นด้วยค่าเหมือนกัน จึงสลับ fee กับ fare",
+      "why": [
+        "fare คือค่าโดยสาร จ่ายตอนนั่งรถหรือเรือ ไม่ใช่ค่าเรียน",
+        "fine คือค่าปรับ จ่ายเมื่อทำผิดกฎ การมาเรียนไม่ผิดกฎ",
+        "จ่ายเป็นรายเดือนเพื่อเข้าเรียน เป็นค่าบริการ คือ fee",
+        "refund คือเงินคืน แต่คนเรียนเป็นฝ่ายจ่าย 300 บาท"
+      ],
+      "unit": "vocab-public",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-public-p02",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.office",
+      "stem": "Who will have to pay a fine?",
+      "choices": [
+        "Nun, who took a taxi to the airport",
+        "Ploy, who went into a city museum",
+        "Bird, who bought new shoes in a shop",
+        "Ton, who parked in front of a fire exit"
+      ],
+      "answer": 3,
+      "steps": [
+        "fine ในที่นี้แปลว่าค่าปรับ จ่ายเมื่อทำผิดกฎ",
+        "คนเดียวที่ทำผิดกฎคือต้นที่จอดหน้าทางหนีไฟ"
+      ],
+      "trap": "คิดว่า fine คือเงินอะไรก็ได้ที่ต้องจ่าย",
+      "why": [
+        "ค่าแท็กซี่คือ fare ไม่ใช่ fine",
+        "ค่าเข้าพิพิธภัณฑ์คือ fee ไม่ใช่ fine",
+        "จ่ายราคาของแล้วได้ใบเสร็จ ไม่ใช่ค่าปรับ",
+        "จอดขวางทางหนีไฟเป็นการทำผิดกฎ ต้องจ่ายค่าปรับ คือ fine"
+      ],
+      "unit": "vocab-public",
+      "form": "case"
+    },
+    {
+      "id": "vocab-public-p03",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "Which line uses both money words correctly?",
+      "choices": [
+        "a bus ride: fee / speeding: fare",
+        "a bus ride: fine / speeding: fee",
+        "a bus ride: fare / speeding: fine",
+        "a bus ride: fare / speeding: refund"
+      ],
+      "answer": 2,
+      "steps": [
+        "ถามว่าจ่ายค่าอะไร นั่งรถคือ fare",
+        "speeding แปลว่าขับเร็วเกินกฎ ต้องจ่าย fine"
+      ],
+      "trap": "ตรวจคำแรกถูกแล้วไม่ได้ตรวจคำหลัง",
+      "why": [
+        "ค่ารถคือ fare และ fare ไม่ใช้กับการทำผิดกฎ",
+        "นั่งรถเมล์ไม่ผิดกฎ จึงไม่ใช่ fine ส่วนขับเร็วต้องจ่าย fine ไม่ใช่ fee",
+        "ค่ารถคือ fare ขับเร็วเกินกฎต้องจ่าย fine",
+        "คำแรกถูก แต่ refund คือเงินคืน คนขับเร็วไม่ได้เงินคืน"
+      ],
+      "unit": "vocab-public",
+      "form": "match"
+    },
+    {
+      "id": "vocab-public-p04",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "In how many of these sentences does \"fine\" mean money that someone pays?\n\n(1) The fine for speeding is 500 baht.\n(2) My mother was ill, but she is fine now.\n(3) He paid a fine for smoking on the train.\n(4) \"How are you?\" \"I'm fine, thanks.\"",
+      "choices": [
+        "One",
+        "Three",
+        "Two",
+        "Four"
+      ],
+      "answer": 2,
+      "steps": [
+        "(1) มี 500 baht และ (3) มี paid a fine คือเงินค่าปรับ",
+        "(2) she is fine และ (4) I'm fine บอกว่าคนสบายดี",
+        "จึงเป็นเงินสองประโยค"
+      ],
+      "trap": "จำความหมายใหม่แล้วใช้กับทุกประโยค",
+      "why": [
+        "ทั้ง (1) ที่บอกจำนวนเงิน และ (3) ที่มี paid a นำหน้า เป็นค่าปรับ จึงมีสอง",
+        "ดู (2) กับ (4) ใหม่ she is fine และ I'm fine คือสบายดี",
+        "(1) กับ (3) คือค่าปรับ ส่วน (2) กับ (4) คือสบายดี",
+        "fine มีสองความหมาย ถ้าบอกว่าคนเป็นอย่างไร จะแปลว่าสบายดี"
+      ],
+      "unit": "vocab-public",
+      "form": "count"
+    },
+    {
+      "id": "vocab-public-p05",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "Put these events in the order that makes sense.\n\n(1) The shop gave Boy a refund.\n(2) Boy paid for a fan and got a receipt.\n(3) Boy took the fan and the receipt back to the shop.\n(4) The fan stopped working.",
+      "choices": [
+        "(2), (4), (3), (1)",
+        "(1), (4), (3), (2)",
+        "(2), (3), (4), (1)",
+        "(2), (4), (1), (3)"
+      ],
+      "answer": 0,
+      "steps": [
+        "receipt คือใบเสร็จ ได้ตอนจ่ายเงิน จึงมาก่อน",
+        "refund คือเงินคืน ได้ตอนท้ายหลังเอาของที่เสียไปคืน"
+      ],
+      "trap": "receipt กับ refund ขึ้นต้นด้วย re จึงสลับกัน",
+      "why": [
+        "จ่ายเงินได้ใบเสร็จ พัดลมเสีย เอากลับไปพร้อมใบเสร็จ แล้วได้เงินคืน",
+        "สลับกัน refund คือเงินคืน ต้องจ่ายและได้ receipt ก่อน",
+        "พัดลมต้องเสียก่อน จึงมีเหตุให้เอากลับไปที่ร้าน",
+        "ร้านจะคืนเงินให้หลังจากเอาพัดลมกับใบเสร็จมาแสดงแล้ว"
+      ],
+      "unit": "vocab-public",
+      "form": "order"
+    },
+    {
+      "id": "vocab-public-p06",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Bank paid 600 baht for a radio, but it was broken, so the shop gave him a full refund. Then he paid 400 baht for a different radio and took it home. How much less money does he have now than before he went shopping?",
+      "choices": [
+        "400 baht",
+        "1,000 baht",
+        "600 baht",
+        "200 baht"
+      ],
+      "answer": 0,
+      "steps": [
+        "จ่าย 600 บาทแรก แล้วได้ full refund คือเงินคืนเต็มจำนวน 600 บาท เท่ากับยังไม่เสียเงิน",
+        "จากนั้นจ่ายอีก 400 บาทสำหรับวิทยุเครื่องที่เอากลับบ้าน",
+        "เงินจึงน้อยลง 600 - 600 + 400 = 400 บาท"
+      ],
+      "trap": "ไม่รู้ว่า refund คือเงินคืน จึงบวกทุกจำนวนเข้าด้วยกัน",
+      "why": [
+        "full refund คือได้ 600 บาทคืนครบ จึงเสียไปแค่ค่าวิทยุเครื่องที่สอง 400 บาท",
+        "เอา 600 บวก 400 แต่ 600 บาทแรกได้คืนมาแล้ว เพราะมี full refund",
+        "600 บาทคือราคาเครื่องแรก ซึ่งร้านคืนเงินให้ครบแล้ว",
+        "เอา 600 ลบ 400 แต่ร้านไม่ได้คืนแค่ส่วนต่าง ร้านคืนเต็มจำนวน แล้วเขาจ่ายใหม่ 400 บาท"
+      ],
+      "unit": "vocab-public",
+      "form": "count"
+    },
+    {
+      "id": "vocab-public-p07",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "A shoe shop put up this sign: \"Please keep your refund for seven days. You must show it if you want to change your shoes.\" Which word should they use in place of \"refund\"?",
+      "choices": [
+        "permit",
+        "fare",
+        "receipt",
+        "complaint"
+      ],
+      "answer": 2,
+      "steps": [
+        "keep (เก็บ) และ show (แสดง) ใช้กับกระดาษ",
+        "กระดาษที่แสดงว่าซื้อของแล้วคือ receipt (ใบเสร็จ) ส่วน refund คือเงินคืน"
+      ],
+      "trap": "receipt กับ refund ขึ้นต้นเหมือนกัน จึงไม่เห็นที่ผิด",
+      "why": [
+        "permit คือใบอนุญาต ซื้อรองเท้าไม่ต้องมีใบอนุญาต",
+        "fare คือค่าโดยสาร ไม่เกี่ยวกับร้านรองเท้า",
+        "สิ่งที่เก็บไว้แล้วแสดงได้คือใบเสร็จ receipt",
+        "complaint คือคำร้องเรียน ร้านไม่ได้ขอให้ลูกค้าเก็บคำร้องเรียนไว้"
+      ],
+      "unit": "vocab-public",
+      "form": "error"
+    },
+    {
+      "id": "vocab-public-p08",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "\"You need a permit to sell food at this park.\" What should a new seller do first?",
+      "choices": [
+        "Pay money for breaking the park rules.",
+        "Ask the office for a paper that allows it.",
+        "Ask a doctor for a paper about medicine.",
+        "Show a paper that says how much he paid."
+      ],
+      "answer": 1,
+      "steps": [
+        "permit แปลว่าใบอนุญาต",
+        "ต้องมีก่อนจึงขายได้ คนขายใหม่จึงต้องไปขอก่อน"
+      ],
+      "trap": "permit, prescription และ receipt เป็นกระดาษทั้งหมด จึงสลับกัน",
+      "why": [
+        "จ่ายเพราะทำผิดกฎคือ fine ไม่ใช่ permit",
+        "permit คือใบอนุญาต ต้องขอเอกสารที่ให้ขายได้ก่อน",
+        "กระดาษจากหมอคือ prescription (ใบสั่งยา)",
+        "กระดาษที่บอกว่าจ่ายแล้วคือ receipt (ใบเสร็จ)"
+      ],
+      "unit": "vocab-public",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-public-p09",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Who is asking for the right paper?",
+      "choices": [
+        "Nid wants medicine from the chemist, so she brings a prescription.",
+        "Ton wants to fish in the town lake, so he asks for a receipt.",
+        "Mali wants her money back for a broken radio, so she brings a permit.",
+        "Dan wants to build a wall by the road, so he asks for a prescription."
+      ],
+      "answer": 0,
+      "steps": [
+        "prescription คือใบสั่งยา ใช้ที่ร้านยา",
+        "permit คือใบอนุญาต ใช้เมื่อจะทำสิ่งที่ต้องขออนุญาต",
+        "receipt คือใบเสร็จ ใช้แสดงว่าจ่ายแล้ว"
+      ],
+      "trap": "ทั้งสามเป็นกระดาษ จึงไม่ได้ดูว่าใช้ทำอะไร",
+      "why": [
+        "ร้านยาให้ยาตามใบสั่งยา คือ prescription",
+        "จะตกปลาต้องมีใบอนุญาต คือ permit ไม่ใช่ใบเสร็จ",
+        "จะขอเงินคืนต้องแสดงใบเสร็จ คือ receipt ไม่ใช่ใบอนุญาต",
+        "จะสร้างต้องมีใบอนุญาต คือ permit ส่วนใบสั่งยาใช้ที่ร้านยา"
+      ],
+      "unit": "vocab-public",
+      "form": "match"
+    },
+    {
+      "id": "vocab-public-p10",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "The doctor wrote a ______, and I took it to the chemist next to the clinic to get my tablets.",
+      "choices": [
+        "symptom",
+        "complaint",
+        "refund",
+        "prescription"
+      ],
+      "answer": 3,
+      "steps": [
+        "หมอเป็นคนเขียน (wrote) และเราเอาไปที่ร้านยา (the chemist)",
+        "เดาว่า ใบสั่งยา คือ prescription มี script ข้างใน นึกถึงของที่เขียน"
+      ],
+      "trap": "คำเรื่องหมอมีหลายคำ จึงหยิบ symptom ที่คุ้นกว่า",
+      "why": [
+        "symptom คืออาการป่วย เกิดกับร่างกาย เอาไปให้ร้านยาไม่ได้",
+        "complaint คือคำร้องเรียน หมอไม่ได้ร้องเรียนใคร",
+        "refund คือเงินคืน หมอไม่ได้เขียนเงินคืน",
+        "หมอเขียน แล้วเอาไปรับยาที่ร้านยา คือใบสั่งยา"
+      ],
+      "unit": "vocab-public",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-public-p11",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Today is 15 June. Four library cards expire on these dates: 1 June, 10 June, 20 June and 30 July. How many of the cards can still be used today?",
+      "choices": [
+        "One",
+        "Three",
+        "Four",
+        "Two"
+      ],
+      "answer": 3,
+      "steps": [
+        "expire แปลว่าหมดอายุ หลังวันนั้นใช้ไม่ได้",
+        "1 June และ 10 June ผ่านไปแล้ว ใช้ไม่ได้",
+        "20 June และ 30 July ยังมาไม่ถึง ใช้ได้สองใบ"
+      ],
+      "trap": "นับใบที่หมดอายุแล้ว ทั้งที่โจทย์ถามใบที่ยังใช้ได้",
+      "why": [
+        "บัตร 20 June ก็ยังไม่หมดอายุ วันนี้เพิ่ง 15 June",
+        "บัตร 10 June หมดอายุไปห้าวันแล้ว ใช้ไม่ได้",
+        "expire แปลว่าหมดอายุ บัตร 1 June และ 10 June ใช้ไม่ได้แล้ว",
+        "บัตรที่หมดอายุ 20 June และ 30 July ยังไม่ถึงวัน จึงยังใช้ได้"
+      ],
+      "unit": "vocab-public",
+      "form": "count"
+    },
+    {
+      "id": "vocab-public-p12",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.office",
+      "stem": "Mai's bus card expires on 30 June. On 28 June she goes to the office and renews it for one year. What is true on 5 July?",
+      "choices": [
+        "She can still use the card.",
+        "The card is out of date.",
+        "She has to pay a fine.",
+        "She has to wait one year."
+      ],
+      "answer": 0,
+      "steps": [
+        "expires on 30 June คือจะหมดอายุวันที่ 30 มิถุนายน",
+        "renews it for one year คือต่ออายุไปอีกหนึ่งปี ทำก่อนหมดอายุ",
+        "วันที่ 5 กรกฎาคมจึงยังใช้ได้"
+      ],
+      "trap": "อ่านแค่ expires แล้วดูวันที่ ไม่ได้อ่านว่าต่ออายุแล้ว",
+      "why": [
+        "ต่ออายุแล้วอีกหนึ่งปี วันที่ 5 กรกฎาคมจึงยังใช้ได้",
+        "ถ้าไม่ได้ต่ออายุจะเป็นแบบนี้ แต่ใหม่ renews ไปแล้วสองวันก่อนหมด",
+        "fine คือค่าปรับ ใหม่ต่ออายุทันเวลา ไม่ได้ทำผิดกฎ",
+        "one year คือเวลาที่ใช้ต่อได้ ไม่ใช่เวลาที่ต้องรอ"
+      ],
+      "unit": "vocab-public",
+      "form": "case"
+    },
+    {
+      "id": "vocab-public-p13",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Win wrote, \"I must expire my card before Friday.\" Why is this wrong?",
+      "choices": [
+        "Cards expire by themselves, but people renew them.",
+        "\"Expire\" can only be used about food and medicine.",
+        "\"Expire\" means to pay for a card at the counter.",
+        "\"Must\" cannot be used when we talk about a card."
+      ],
+      "answer": 0,
+      "steps": [
+        "ดูว่าใครเป็นคนทำ ในประโยคคนทำคือ I",
+        "บัตรเป็นฝ่าย expire (หมดอายุ) เอง ไม่มีใครไปทำให้หมดอายุ",
+        "สิ่งที่วินต้องทำก่อนวันศุกร์คือ renew (ต่ออายุ)"
+      ],
+      "trap": "รู้ว่าเป็นเรื่องบัตร แต่ไม่ได้ดูว่าใครเป็นคนทำ",
+      "why": [
+        "expire คือบัตรหมดอายุเอง คนทำอะไรกับบัตรคือ renew (ต่ออายุ)",
+        "expire ใช้กับบัตรได้ เช่น This card expires in May.",
+        "expire แปลว่าหมดอายุ ไม่ได้แปลว่าจ่ายเงิน",
+        "must ใช้ได้ เช่น I must renew my card."
+      ],
+      "unit": "vocab-public",
+      "form": "reason"
+    },
+    {
+      "id": "vocab-public-p14",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "NOTICE: Counter 2 is not available today. Please go to Counter 5. Counter 2 will open again tomorrow.\n\nWhat do we learn from this notice?",
+      "choices": [
+        "The change is permanent.",
+        "The change is temporary.",
+        "Counter 5 is not available.",
+        "Counter 2 is available now."
+      ],
+      "answer": 1,
+      "steps": [
+        "not available today คือวันนี้ใช้ไม่ได้",
+        "will open again tomorrow คือพรุ่งนี้เปิดอีก จึงเปลี่ยนแค่ช่วงสั้น ๆ",
+        "แค่ช่วงสั้น ๆ คือ temporary"
+      ],
+      "trap": "อ่านข้าม not หรือไม่ได้อ่านประโยคสุดท้าย",
+      "why": [
+        "permanent คือถาวร แต่ประกาศบอกว่า will open again tomorrow",
+        "พรุ่งนี้ Counter 2 เปิดอีก จึงเปลี่ยนแค่วันนี้ คือชั่วคราว",
+        "ประกาศให้ไปที่ Counter 5 แปลว่าใช้ได้ ตัวที่ใช้ไม่ได้คือ Counter 2",
+        "มี not อยู่หน้า available แปลว่าวันนี้ใช้ไม่ได้"
+      ],
+      "unit": "vocab-public",
+      "form": "case"
+    },
+    {
+      "id": "vocab-public-p15",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "NOTICE: Counter 2 is closed and will not open again. From now on, please go to Counter 5.\n\nWhat do we learn from this notice?",
+      "choices": [
+        "The change is temporary.",
+        "The change is permanent.",
+        "Counter 5 is closed too.",
+        "Counter 2 opens tomorrow."
+      ],
+      "answer": 1,
+      "steps": [
+        "will not open again คือจะไม่เปิดอีก",
+        "From now on คือนับจากนี้ไป",
+        "เปลี่ยนไปตลอดคือ permanent (ถาวร)"
+      ],
+      "trap": "เคยเห็นประกาศปิดชั่วคราวบ่อย จึงตอบ temporary โดยไม่อ่าน not",
+      "why": [
+        "temporary คือชั่วคราว แต่ Counter 2 จะไม่กลับมาเปิด",
+        "will not open again คือไม่เปิดอีกแล้ว เปลี่ยนไปตลอด คือถาวร",
+        "ประกาศให้ไปที่ Counter 5 แปลว่ายังเปิดอยู่",
+        "will not open again แปลว่าจะไม่เปิดอีก พรุ่งนี้ก็ไม่เปิด"
+      ],
+      "unit": "vocab-public",
+      "form": "case"
+    },
+    {
+      "id": "vocab-public-p16",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Today is Friday. Which sentence does NOT tell you that you can use Room 4 today?",
+      "choices": [
+        "Room 4 is available until this evening.",
+        "Room 4 is empty, and anyone may use it.",
+        "Room 4 is available from next Monday.",
+        "Room 4 is available all week, even today."
+      ],
+      "answer": 2,
+      "steps": [
+        "available แปลว่าว่าง มีให้ใช้",
+        "ดูเวลาที่ตามมา until this evening, all week รวมวันนี้",
+        "from next Monday เริ่มวันจันทร์หน้า จึงไม่รวมวันนี้"
+      ],
+      "trap": "เห็น available แล้วคิดว่าใช้ได้ทันที ไม่ได้ดูวัน",
+      "why": [
+        "ใช้ได้จนถึงเย็นนี้ วันนี้จึงใช้ได้",
+        "ว่างและใครก็ใช้ได้ คือ available",
+        "ใช้ได้ตั้งแต่วันจันทร์หน้า วันนี้จึงยังใช้ไม่ได้ โจทย์ถามหาประโยคนี้",
+        "ใช้ได้ทั้งสัปดาห์ รวมวันนี้ด้วย"
+      ],
+      "unit": "vocab-public",
+      "form": "not"
+    },
+    {
+      "id": "vocab-public-p17",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "The hotel got a complaint this morning. Which message was it?",
+      "choices": [
+        "\"Thank you for the lovely breakfast by the river.\"",
+        "\"What time does the swimming pool open today?\"",
+        "\"I would like a room for two nights in May.\"",
+        "\"My room was dirty, and nobody came to clean it.\""
+      ],
+      "answer": 3,
+      "steps": [
+        "complaint แปลว่าคำร้องเรียน คือบอกเรื่องที่ไม่พอใจ",
+        "ห้องสกปรกและไม่มีคนมาทำความสะอาด เป็นเรื่องที่แขกไม่พอใจ"
+      ],
+      "trap": "คิดว่าข้อความจากแขกทุกข้อความคือ complaint",
+      "why": [
+        "ขอบคุณและชม ตรงข้ามกับการร้องเรียน",
+        "เป็นคำถาม ไม่ได้บอกว่าไม่พอใจอะไร",
+        "เป็นการขอจองห้อง ไม่ใช่การร้องเรียน",
+        "บอกเรื่องที่ไม่พอใจ คือคำร้องเรียน"
+      ],
+      "unit": "vocab-public",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-public-p18",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "What is each of these?\n\n(1) Lek told the doctor, \"My head hurts, and I feel hot.\"\n(2) Lek told the district office, \"The loud music next door goes on all night. Please do something.\"",
+      "choices": [
+        "(1) a complaint, (2) symptoms",
+        "(1) symptoms, (2) a complaint",
+        "(1) symptoms, (2) a permit",
+        "(1) a prescription, (2) a complaint"
+      ],
+      "answer": 1,
+      "steps": [
+        "(1) ปวดหัว ตัวร้อน เกิดกับร่างกายตอนป่วย คือ symptoms (อาการ)",
+        "(2) เล็กไม่พอใจเสียงเพลงและขอให้สำนักงานเขตจัดการ คือ complaint (คำร้องเรียน)"
+      ],
+      "trap": "ทั้งสองข้อความเป็นเรื่องไม่สบายใจ จึงคิดว่าเป็นอย่างเดียวกัน",
+      "why": [
+        "สลับกัน อาการเกิดกับร่างกาย เพลงดังทั้งคืนไม่ใช่อาการป่วย",
+        "ปวดหัวและตัวร้อนเป็นอาการป่วย ส่วนเรื่องเพลงดังเป็นการบอกเรื่องที่ไม่พอใจ คือคำร้องเรียน",
+        "ข้อความแรกถูก แต่ permit คือใบอนุญาต เล็กไม่ได้ขออนุญาตทำอะไร",
+        "ข้อความหลังถูก แต่ prescription คือใบสั่งยา หมอเป็นคนเขียน ไม่ใช่สิ่งที่คนไข้เล่า"
+      ],
+      "unit": "vocab-public",
+      "form": "compare"
+    },
+    {
+      "id": "vocab-public-p19",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.office",
+      "stem": "Which of these is a symptom?",
+      "choices": [
+        "a box of tablets",
+        "a sore throat",
+        "a visit at ten o'clock",
+        "a paper from a doctor"
+      ],
+      "answer": 1,
+      "steps": [
+        "symptom แปลว่าอาการป่วย",
+        "sore throat แปลว่าเจ็บคอ เกิดกับร่างกาย จึงเป็นอาการ"
+      ],
+      "trap": "คำเรื่องหมอมีหลายคำ จึงเลือกของที่เจอในคลินิก",
+      "why": [
+        "ยาหนึ่งกล่องใช้รักษา ไม่ใช่อาการ",
+        "เจ็บคอเป็นสิ่งที่เกิดกับร่างกายตอนป่วย คืออาการ",
+        "เวลาที่นัดไปหาหมอคือ appointment",
+        "กระดาษจากหมอคือ prescription (ใบสั่งยา)"
+      ],
+      "unit": "vocab-public",
+      "form": "match"
+    },
+    {
+      "id": "vocab-public-p20",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The doctor cannot write a ______ for you before she knows all your ______, such as pain, a cough or red eyes.",
+      "choices": [
+        "prescription / symptoms",
+        "symptom / prescriptions",
+        "prescription / appointments",
+        "receipt / symptoms"
+      ],
+      "answer": 0,
+      "steps": [
+        "ช่องแรก หมอเป็นคนเขียน (write) ให้คนไข้ คือ prescription (ใบสั่งยา)",
+        "ช่องหลังมี such as (เช่น) ตามด้วย pain (ปวด) a cough (ไอ) red eyes (ตาแดง) ทั้งหมดเป็น symptoms (อาการ)"
+      ],
+      "trap": "รู้ว่าเป็นคำเรื่องหมอทั้งคู่ แต่ไม่ได้ดูตัวอย่างหลัง such as",
+      "why": [
+        "หมอเขียนใบสั่งยา (prescription) หลังรู้อาการ (symptoms) เช่น ปวด ไอ ตาแดง",
+        "สลับกัน อาการเขียนให้กันไม่ได้ และปวด ไอ ตาแดง ไม่ใช่ใบสั่งยา",
+        "ช่องแรกถูก แต่ appointments คือการนัด ต้องเป็นวันหรือเวลา ไม่ใช่ปวดหรือไอ",
+        "ช่องหลังถูก แต่ receipt คือใบเสร็จ ได้ตอนจ่ายเงิน ไม่ใช่สิ่งที่หมอเขียนหลังรู้อาการ"
+      ],
+      "unit": "vocab-public",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-public-p21",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Which part of this message has the wrong word?\n\n\"My symptoms are worse today, so I called the clinic. I made a prescription for ten o'clock on Friday. If it becomes an emergency, I will go to the hospital at once.\"",
+      "choices": [
+        "My symptoms are worse",
+        "called the clinic",
+        "a prescription for ten o'clock",
+        "it becomes an emergency"
+      ],
+      "answer": 2,
+      "steps": [
+        "ดูคำข้าง ๆ for ten o'clock on Friday เป็นวันและเวลา",
+        "สิ่งที่มีวันและเวลาคือการนัด appointment ส่วน prescription คือใบสั่งยา",
+        "จึงต้องเป็น made an appointment for ten o'clock"
+      ],
+      "trap": "เห็นว่าเป็นเรื่องคลินิกทั้งหมด จึงไม่สะดุด",
+      "why": [
+        "symptoms คืออาการ อาการแย่ลง ใช้ถูกแล้ว",
+        "โทรไปคลินิกเพื่อนัด ใช้ถูกแล้ว",
+        "มีเวลาบอก และใช้กับ made ต้องเป็น an appointment (การนัด)",
+        "emergency คือเหตุฉุกเฉิน ต้องไปโรงพยาบาลทันที ใช้ถูกแล้ว"
+      ],
+      "unit": "vocab-public",
+      "form": "error"
+    },
+    {
+      "id": "vocab-public-p22",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.office",
+      "stem": "Which of these is an emergency?",
+      "choices": [
+        "A child has fallen into the canal and cannot swim.",
+        "A woman has a dentist appointment next Monday.",
+        "A man needs to renew his library card this month.",
+        "A student wants a receipt for her new school bag."
+      ],
+      "answer": 0,
+      "steps": [
+        "emergency คือเหตุฉุกเฉิน เกิดกะทันหัน รอไม่ได้",
+        "เด็กตกคลองและว่ายน้ำไม่เป็น ต้องช่วยเดี๋ยวนั้น"
+      ],
+      "trap": "คิดว่าเรื่องหมอทุกเรื่องเป็นเหตุฉุกเฉิน",
+      "why": [
+        "เกิดขึ้นกะทันหันและต้องช่วยทันที คือเหตุฉุกเฉิน",
+        "นัดไว้ล่วงหน้าแล้ว จึงไม่ใช่เรื่องด่วน",
+        "ยังมีเวลาทั้งเดือน ไม่ต้องรีบเดี๋ยวนี้",
+        "ขอใบเสร็จเป็นเรื่องธรรมดา รอได้"
+      ],
+      "unit": "vocab-public",
+      "form": "case"
+    },
+    {
+      "id": "vocab-public-p23",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.office",
+      "stem": "Look at these two sentences.\n\n(1) A good lock protects your bicycle.\n(2) A good lock prevents theft.\n\nHow are \"protect\" and \"prevent\" different?",
+      "choices": [
+        "We protect things we do not want, and prevent things we want to keep.",
+        "We protect things we want to keep, and prevent things we do not want.",
+        "We protect people only, and we prevent animals and other things only.",
+        "We protect before something bad happens, and prevent after it happens."
+      ],
+      "answer": 1,
+      "steps": [
+        "หลัง protects คือ your bicycle (จักรยาน) เป็นของที่อยากให้ปลอดภัย",
+        "หลัง prevents คือ theft (การขโมย) เป็นเรื่องที่ไม่อยากให้เกิด",
+        "ไทยใช้ป้องกันทั้งคู่ จึงต้องดูคำที่ตามหลัง"
+      ],
+      "trap": "แปลไทยว่าป้องกันเหมือนกัน จึงคิดว่าดูแค่คนหรือของ",
+      "why": [
+        "สลับกัน your bicycle อยู่หลัง protects และเป็นของที่อยากเก็บไว้",
+        "จักรยานคือสิ่งที่อยากเก็บไว้ การขโมยคือสิ่งที่ไม่อยากให้เกิด",
+        "ประโยค (1) ใช้ protects กับจักรยาน จึงไม่ได้ใช้กับคนเท่านั้น",
+        "prevent คือไม่ให้เกิด จึงต้องทำก่อน ไม่ใช่หลังเกิดแล้ว"
+      ],
+      "unit": "vocab-public",
+      "form": "compare"
+    },
+    {
+      "id": "vocab-public-p24",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Thick gloves ______ your hands when you work in the garden, and they also help to ______ cuts.",
+      "choices": [
+        "prevent / protect",
+        "protect / protect",
+        "protect / prevent",
+        "prevent / prevent"
+      ],
+      "answer": 2,
+      "steps": [
+        "หลังช่องแรกคือ your hands (มือ) อยากให้ปลอดภัย ใช้ protect",
+        "หลังช่องสองคือ cuts (แผลบาด) ไม่อยากให้เกิด ใช้ prevent"
+      ],
+      "trap": "แปลว่าป้องกันทั้งสองช่อง จึงใส่คำเดียวกัน",
+      "why": [
+        "สลับกัน ไม่มีใครอยากกันไม่ให้มีมือ และไม่มีใครอยากปกป้องแผล",
+        "ช่องแรกถูก แต่ cuts คือแผลบาด เป็นเรื่องที่ไม่อยากให้เกิด ต้อง prevent",
+        "มือคือสิ่งที่อยากให้ปลอดภัย (protect) แผลบาดคือสิ่งที่ไม่อยากให้เกิด (prevent)",
+        "ช่องหลังถูก แต่ your hands คือสิ่งที่อยากให้ปลอดภัย ต้อง protect"
+      ],
+      "unit": "vocab-public",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-public-p25",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Which group of words can all come after \"Let us prevent\"?",
+      "choices": [
+        "our eyes, our skin, our heads",
+        "accidents, floods, colds",
+        "accidents, our children, colds",
+        "our houses, floods, fires"
+      ],
+      "answer": 1,
+      "steps": [
+        "prevent ตามด้วยเรื่องที่ไม่อยากให้เกิด",
+        "protect ตามด้วยคนหรือของที่อยากให้ปลอดภัย",
+        "กลุ่มที่มีแต่เรื่องที่ไม่อยากให้เกิดคือ accidents, floods, colds"
+      ],
+      "trap": "เห็นสองคำถูก แล้วปล่อยคำที่เป็นคนหรือของผ่านไป",
+      "why": [
+        "ตา ผิว หัว คือสิ่งที่อยากให้ปลอดภัย ต้องใช้ protect",
+        "อุบัติเหตุ น้ำท่วม หวัด เป็นเรื่องที่ไม่อยากให้เกิดทั้งหมด",
+        "our children คือคนที่อยากให้ปลอดภัย ต้องใช้ protect",
+        "our houses คือของที่อยากให้ปลอดภัย ต้องใช้ protect"
+      ],
+      "unit": "vocab-public",
+      "form": "match"
+    },
+    {
+      "id": "vocab-public-p26",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "\"The fish died because the water was full of oil and dirt.\" Which sentence means the same?",
+      "choices": [
+        "A water shortage killed the fish.",
+        "Recycled water killed the fish.",
+        "Bad food killed the fish.",
+        "Water pollution killed the fish."
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้หลัง because คือ full of oil and dirt น้ำเต็มไปด้วยน้ำมันและสิ่งสกปรก",
+        "น้ำสกปรกคือ water pollution"
+      ],
+      "trap": "เห็นว่าเป็นปัญหาเรื่องน้ำ แล้วเลือก shortage",
+      "why": [
+        "shortage คือน้ำไม่พอ แต่เรื่องนี้น้ำสกปรก ไม่ได้บอกว่าน้ำน้อย",
+        "recycled คือนำกลับมาใช้ใหม่ ประโยคบอกแค่ว่าน้ำสกปรก",
+        "น้ำมันกับสิ่งสกปรกอยู่ในน้ำ ประโยคไม่ได้พูดถึงอาหารของปลา",
+        "น้ำมีน้ำมันและสิ่งสกปรก คือมลพิษทางน้ำ"
+      ],
+      "unit": "vocab-public",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-public-p27",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "\"The fish died because there was almost no water in the lake.\" Which sentence means the same?",
+      "choices": [
+        "A water shortage killed the fish.",
+        "Water pollution killed the fish.",
+        "Too much water killed the fish.",
+        "Recycled water killed the fish."
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้หลัง because คือ almost no water แทบไม่มีน้ำ",
+        "มีไม่พอคือ shortage (การขาดแคลน)"
+      ],
+      "trap": "เห็นปลาตายแล้วนึกถึงน้ำเสียทันที",
+      "why": [
+        "แทบไม่มีน้ำ คือน้ำขาดแคลน shortage",
+        "pollution คือน้ำสกปรก แต่เรื่องนี้บอกว่าแทบไม่มีน้ำ",
+        "almost no water แปลว่าแทบไม่มีน้ำ ตรงข้ามกับน้ำมากเกิน",
+        "recycled คือนำกลับมาใช้ใหม่ ประโยคไม่ได้พูดถึง"
+      ],
+      "unit": "vocab-public",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-public-p28",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.office",
+      "stem": "What does \"waste\" mean in each sentence?\n\n(1) Put your garden waste in the brown bag.\n(2) Please do not waste paper.",
+      "choices": [
+        "(1) use more than you need, (2) things to throw away",
+        "(1) things to throw away, (2) use something again",
+        "(1) things to throw away, (2) use more than you need",
+        "(1) plants you want to keep, (2) use more than you need"
+      ],
+      "answer": 2,
+      "steps": [
+        "(1) อยู่หลัง garden และใส่ถุงได้ จึงเป็นของที่ทิ้ง",
+        "(2) อยู่หลัง do not จึงเป็นการกระทำ คือใช้เปลือง"
+      ],
+      "trap": "รู้แค่ว่า waste คือขยะ แล้วใช้กับทั้งสองประโยค",
+      "why": [
+        "สลับกัน ในถุงต้องเป็นของ และหลัง do not ต้องเป็นการกระทำ",
+        "ข้อความแรกถูก แต่นำกลับมาใช้ใหม่คือ recycle",
+        "(1) เป็นชื่อเรียกขยะจากสวน (2) หลัง do not เป็นการกระทำ คือใช้ทิ้งขว้าง",
+        "ข้อความหลังถูก แต่ garden waste คือใบไม้กิ่งไม้ที่ทิ้งแล้ว"
+      ],
+      "unit": "vocab-public",
+      "form": "compare"
+    },
+    {
+      "id": "vocab-public-p29",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "Who is recycling?",
+      "choices": [
+        "Kai takes old glass to a place that makes new bottles from it.",
+        "Nun puts all her glass and food in the same black bag.",
+        "Bas buys ten new bottles of water every Monday.",
+        "Dao throws old bottles into the river near her house."
+      ],
+      "answer": 0,
+      "steps": [
+        "recycle แปลว่านำกลับมาใช้ใหม่",
+        "ต้องมีของเก่าที่กลายเป็นของที่ใช้ได้อีก",
+        "แก้วเก่าทำเป็นขวดใหม่จึงตรง"
+      ],
+      "trap": "คิดว่าทิ้งขยะลงถุงก็คือ recycle",
+      "why": [
+        "แก้วเก่ากลายเป็นขวดใหม่ คือนำกลับมาใช้ใหม่",
+        "ทิ้งรวมกันหมด ไม่ได้นำอะไรกลับมาใช้",
+        "ซื้อของใหม่ ไม่ใช่การนำของเก่ากลับมาใช้",
+        "แบบนี้ทำให้เกิด pollution (มลพิษ)"
+      ],
+      "unit": "vocab-public",
+      "form": "case"
+    },
+    {
+      "id": "vocab-public-p30",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "A café asks guests to put empty cans in a blue box. A sign says, \"All our cans are recycled.\" What happens to the cans?",
+      "choices": [
+        "They are put deep under the ground.",
+        "They are made into something new.",
+        "They are given to guests as a refund.",
+        "They are kept in the box for years."
+      ],
+      "answer": 1,
+      "steps": [
+        "recycle แปลว่านำกลับมาใช้ใหม่",
+        "กระป๋องเปล่าที่แยกไว้ในกล่องจึงถูกเอาไปทำเป็นของใหม่"
+      ],
+      "trap": "เห็นว่าเป็นกระป๋องเปล่า จึงคิดว่าเอาไปทิ้ง",
+      "why": [
+        "ฝังดินคือทิ้งไปเลย ไม่ได้นำกลับมาใช้",
+        "recycle คือนำกลับมาใช้ใหม่ กระป๋องเก่าจึงกลายเป็นของใหม่",
+        "refund คือเงินคืน ไม่ใช่กระป๋อง",
+        "เก็บไว้เฉย ๆ ยังไม่ได้นำมาใช้ใหม่"
+      ],
+      "unit": "vocab-public",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-public-p31",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Complete the sentence with the best reason: \"Our river has a pollution problem because ______.\"",
+      "choices": [
+        "a factory puts its waste in the water",
+        "a factory recycles all of its waste",
+        "there is a shortage of boats this year",
+        "the boat fare is higher than last year"
+      ],
+      "answer": 0,
+      "steps": [
+        "pollution คือมลพิษ น้ำสกปรก",
+        "หลัง because ต้องเป็นเหตุที่ทำให้น้ำสกปรก",
+        "waste คือของเสีย ทิ้งลงน้ำแล้วเกิด pollution"
+      ],
+      "trap": "เห็นคำว่า factory กับ waste แล้วไม่ได้ดูว่า recycles หรือ puts in the water",
+      "why": [
+        "โรงงานทิ้งของเสีย (waste) ลงน้ำ น้ำจึงสกปรก เป็นมลพิษ",
+        "นำของเสียกลับมาใช้ใหม่ทั้งหมด น้ำก็ไม่สกปรก เหตุกับผลไม่ไปทางเดียวกัน",
+        "เรือไม่พอ ไม่ได้ทำให้น้ำสกปรก",
+        "ค่าเรือ (fare) แพงขึ้น ไม่ได้ทำให้น้ำสกปรก"
+      ],
+      "unit": "vocab-public",
+      "form": "reason"
+    },
+    {
+      "id": "vocab-public-p32",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "Who does NOT waste anything?",
+      "choices": [
+        "Jo leaves the tap running while he talks on the phone.",
+        "Nan prints every e-mail and then throws it away.",
+        "Pim takes home the rice she cannot finish and eats it later.",
+        "Tee cooks for ten when only two people will eat."
+      ],
+      "answer": 2,
+      "steps": [
+        "waste ในที่นี้คือใช้ทิ้งขว้าง เสียเปล่า",
+        "น้ำที่เปิดทิ้ง กระดาษที่พิมพ์แล้วทิ้ง อาหารที่เกิน ล้วนเสียเปล่า",
+        "พิมเอาข้าวที่เหลือกลับไปกิน จึงไม่มีอะไรเสียเปล่า"
+      ],
+      "trap": "ลืมคำว่า NOT แล้วเลือกคนที่ใช้ของเปลือง",
+      "why": [
+        "เปิดน้ำทิ้งไว้ คือ waste water",
+        "พิมพ์แล้วทิ้ง คือ waste paper",
+        "เก็บข้าวที่เหลือไว้กิน ไม่ทิ้งขว้าง โจทย์ถามหาคนนี้",
+        "ทำอาหารเกินมาก ส่วนที่เหลือเสียเปล่า คือ waste food"
+      ],
+      "unit": "vocab-public",
+      "form": "not"
+    },
+    {
+      "id": "vocab-public-p33",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Four villages have different problems with water. Which one has a water shortage?",
+      "choices": [
+        "In Ban Mai, the canal is full, but the water is black and smells bad.",
+        "In Ban Dee, the wells are dry, and each house gets one bucket a day.",
+        "In Ban Suan, people leave their taps on all day and all night.",
+        "In Ban Nong, so much rain fell that the road is under water."
+      ],
+      "answer": 1,
+      "steps": [
+        "shortage แปลว่าการขาดแคลน มีไม่พอ",
+        "หาหมู่บ้านที่มีน้ำไม่พอใช้ คือ the wells are dry (บ่อแห้ง) และได้น้ำวันละถัง"
+      ],
+      "trap": "เห็นว่าเป็นปัญหาน้ำเหมือนกัน จึงไม่ได้แยกว่าน้ำน้อย น้ำเสีย หรือน้ำมากเกิน",
+      "why": [
+        "น้ำเต็มคลองแต่ดำและเหม็น คือ pollution (มลพิษ) ไม่ใช่มีน้ำไม่พอ",
+        "บ่อแห้ง ได้น้ำบ้านละถังต่อวัน คือน้ำมีไม่พอ ตรงกับ shortage",
+        "เปิดน้ำทิ้งไว้ทั้งวันทั้งคืนคือ waste water (ใช้น้ำทิ้งขว้าง) ตอนนี้ยังมีน้ำให้เปิด",
+        "ฝนมากจนน้ำท่วมถนน คือน้ำมากเกิน ตรงข้ามกับ shortage"
+      ],
+      "unit": "vocab-public",
+      "form": "case"
+    },
+    {
+      "id": "vocab-public-p34",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Today is 1 May. Read this notice, then look at the three statements.\n\n\"SWIMMING POOL: The entrance fee is 50 baht. The small pool is not available until 5 May. There are no refunds after 4 p.m.\"\n\n(1) You must pay 50 baht to go in.\n(2) You can swim in the small pool today.\n(3) At 5 p.m. you cannot get your money back.\n\nWhich statements are true?",
+      "choices": [
+        "(1) and (2) only",
+        "(2) and (3) only",
+        "(1), (2) and (3)",
+        "(1) and (3) only"
+      ],
+      "answer": 3,
+      "steps": [
+        "entrance fee คือค่าเข้า (1) จึงจริง",
+        "not available until 5 May วันนี้ 1 May จึงยังใช้ไม่ได้ (2) ไม่จริง",
+        "no refunds after 4 p.m. หลังสี่โมงเย็นไม่คืนเงิน ห้าโมงจึงไม่ได้ (3) จริง"
+      ],
+      "trap": "เห็น available แต่ไม่เห็น not",
+      "why": [
+        "(2) ไม่จริง not available until 5 May คือใช้ไม่ได้จนถึงวันที่ 5 และ (3) ที่ตัดออกไปนั้นจริง",
+        "(2) ไม่จริง not available until 5 May คือใช้ไม่ได้จนถึงวันที่ 5 และ (1) ที่ตัดออกไปนั้นจริง",
+        "(2) ไม่จริง วันนี้วันที่ 1 สระเล็กยังไม่เปิด",
+        "fee คือค่าเข้า 50 บาท และหลังสี่โมงไม่คืนเงิน ส่วนสระเล็กยังใช้ไม่ได้"
+      ],
+      "unit": "vocab-public",
+      "form": "statements"
+    },
+    {
+      "id": "vocab-public-p35",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Which of these are right?\n\n(1) \"Permanent\" is the opposite of \"temporary\".\n(2) When a card expires, you can use it for longer.\n(3) If something is free of charge, there is no fee.",
+      "choices": [
+        "(1) and (2) only",
+        "(2) and (3) only",
+        "(1) and (3) only",
+        "(1), (2) and (3)"
+      ],
+      "answer": 2,
+      "steps": [
+        "permanent คือถาวร temporary คือชั่วคราว ตรงข้ามกัน (1) ถูก",
+        "expire คือหมดอายุ ใช้ต่อไม่ได้ (2) ผิด",
+        "free of charge คือไม่เสียเงิน จึงไม่มี fee (3) ถูก"
+      ],
+      "trap": "สลับ expire กับ renew เพราะมักอยู่ในเรื่องเดียวกัน",
+      "why": [
+        "(2) ผิด expire คือหมดอายุ ใช้ต่อไม่ได้ และ (3) ที่ตัดออกไปนั้นถูก",
+        "(2) ผิด expire คือหมดอายุ ใช้ต่อไม่ได้ และ (1) ที่ตัดออกไปนั้นถูก",
+        "ถาวรตรงข้ามกับชั่วคราว และ free of charge คือไม่มีค่าบริการ ส่วน (2) คือความหมายของ renew",
+        "(2) ผิด ถ้าใช้ได้นานขึ้นคือ renew ส่วน expire คือหมดอายุ"
+      ],
+      "unit": "vocab-public",
+      "form": "statements"
+    },
+    {
+      "id": "vocab-public-p36",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The new stone bridge will be ______, but the wooden one beside it is only ______ and will be taken away in July.",
+      "choices": [
+        "temporary / permanent",
+        "available / permanent",
+        "permanent / expired",
+        "permanent / temporary"
+      ],
+      "answer": 3,
+      "steps": [
+        "taken away in July คือถูกรื้อไป สะพานไม้จึงอยู่แค่ช่วงหนึ่ง คือ temporary",
+        "but (แต่) บอกว่าสะพานหินตรงข้ามกัน คือ permanent"
+      ],
+      "trap": "ได้คำคู่ตรงข้ามแล้วไม่ได้ดูว่าสะพานไหนถูกรื้อ",
+      "why": [
+        "สลับกัน สะพานที่จะถูกรื้อ (taken away) อยู่ถาวรไม่ได้",
+        "สะพานไม้จะถูกรื้อเดือนกรกฎาคม จึงไม่ใช่ permanent",
+        "ช่องแรกถูก แต่ expired ใช้กับบัตรหรือเอกสารที่หมดอายุ ไม่ใช้กับสะพาน",
+        "สะพานหินอยู่ถาวร สะพานไม้ใช้ชั่วคราว เพราะจะรื้อเดือนกรกฎาคม"
+      ],
+      "unit": "vocab-public",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-public-p37",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.office",
+      "stem": "Jo had not paid the 20-baht ______, so the officer on the train made him pay a ______ of 300 baht.",
+      "choices": [
+        "fine / fare",
+        "fare / fine",
+        "fare / refund",
+        "receipt / fine"
+      ],
+      "answer": 1,
+      "steps": [
+        "อยู่บนรถไฟ เงิน 20 บาทที่ต้องจ่ายคือค่าโดยสาร fare",
+        "so บอกผล ไม่จ่ายค่าโดยสารคือทำผิดกฎ จึงโดนค่าปรับ fine"
+      ],
+      "trap": "fare กับ fine เริ่มด้วย f เหมือนกัน จึงสลับช่อง",
+      "why": [
+        "สลับกัน เงินที่ต้องจ่ายก่อนเพื่อนั่งรถไฟคือค่าโดยสาร ส่วนผลของการทำผิดคือค่าปรับ",
+        "ไม่จ่ายค่าโดยสาร จึงต้องจ่ายค่าปรับ",
+        "ช่องแรกถูก แต่ refund คือเงินคืน โจเป็นฝ่ายจ่าย ไม่ใช่ได้คืน",
+        "ช่องหลังถูก แต่ receipt คือใบเสร็จ เราไม่ได้จ่ายใบเสร็จ"
+      ],
+      "unit": "vocab-public",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-public-p38",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "A traveller wrote, \"My passport renews on 10 March. I cannot travel with it after that day, so I will go to the passport office next week.\" Which word should he use in place of \"renews\"?",
+      "choices": [
+        "recycles",
+        "prevents",
+        "attends",
+        "expires"
+      ],
+      "answer": 3,
+      "steps": [
+        "คนทำในประโยคคือ My passport และมีวันที่ตามหลัง",
+        "ประโยคถัดไปบอกว่าหลังวันนั้นใช้ไม่ได้ คือหมดอายุ expire",
+        "คนเป็นฝ่าย renew (ต่ออายุ) ส่วนหนังสือเดินทาง expire เอง"
+      ],
+      "trap": "รู้ว่าต้องไปต่ออายุ จึงมองไม่เห็นว่าใช้ renews ผิดที่",
+      "why": [
+        "recycle คือนำของเก่ามาทำใหม่ ใช้กับขยะ ไม่ใช้กับวันหมดอายุ",
+        "prevent คือไม่ให้เกิด ต้องมีเรื่องที่ไม่อยากให้เกิดตามหลัง",
+        "attend คือไปเข้าร่วมประชุมหรือชั้นเรียน หนังสือเดินทางไปประชุมไม่ได้",
+        "หลังวันนั้นใช้เดินทางไม่ได้ คือหมดอายุ expires"
+      ],
+      "unit": "vocab-public",
+      "form": "error"
+    },
+    {
+      "id": "vocab-public-p39",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "The nurse says, \"I am sorry, but Dr Lek is not available on Monday.\" Which answer fits best?",
+      "choices": [
+        "\"Good. I will see her on Monday.\"",
+        "\"Why does she cost so much?\"",
+        "\"When did she leave her job?\"",
+        "\"Can I see her on Tuesday, then?\""
+      ],
+      "answer": 3,
+      "steps": [
+        "not available on Monday คือวันจันทร์หมอไม่ว่าง",
+        "สิ่งที่คนไข้ควรทำคือถามหาวันอื่น"
+      ],
+      "trap": "ได้ยินแค่ available กับ Monday ไม่ได้ยิน not",
+      "why": [
+        "not available คือไม่ว่าง ไปวันจันทร์ก็ไม่ได้พบ",
+        "available ไม่เกี่ยวกับราคา",
+        "ไม่ว่างวันเดียวไม่ได้แปลว่าลาออก",
+        "หมอไม่ว่างวันจันทร์ จึงขอเป็นวันอื่น"
+      ],
+      "unit": "vocab-public",
+      "form": "case"
+    }
+  ]
+}

@@ -1,0 +1,1548 @@
+{
+  "id": "conv-phone",
+  "skill": "en-conversation",
+  "order": 1005,
+  "title": "คุยโทรศัพท์ และถามซ้ำเมื่อฟังไม่ทัน: ดูก่อนว่าใครโทร ใครรับ",
+  "minutes": 15,
+  "goal": "แยกได้ว่าประโยคไหนเป็นของคนโทร ประโยคไหนเป็นของคนรับ และเลือกคำถามซ้ำได้ตรงกับส่วนที่ฟังไม่ทัน",
+  "patterns": [
+    "en-conversation.phone",
+    "en-conversation.clarifying"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "On the phone.\nA: Good morning, City Library.\nB: Hello. May I speak to Ms. Aon, please?\nA: I'm afraid she's out. ______\nB: No, thanks. I'll call back at two.",
+        "options": [
+          {
+            "text": "May I leave a message?",
+            "why": "leave a message แปลว่าฝากข้อความ คนที่ฝากคือคนโทรเข้ามา แต่ A เป็นคนรับสาย"
+          },
+          {
+            "text": "May I take a message?",
+            "why": "take a message แปลว่ารับฝากข้อความ A เป็นคนรับสาย จึงเสนอจดให้ B ตอบว่าไม่เป็นไร เดี๋ยวโทรใหม่ตอนบ่ายสอง"
+          },
+          {
+            "text": "Who would you like to speak to?",
+            "why": "แปลว่าอยากคุยกับใคร แต่ B บอกไปแล้วว่าขอสายคุณอ้อน"
+          },
+          {
+            "text": "Is she in the office today?",
+            "why": "แปลว่าวันนี้เธออยู่ที่ทำงานไหม A เพิ่งบอกเองว่าเธอออกไปข้างนอก จะถามทำไม"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ขั้นแรก: ใครเป็นคนโทร ใครเป็นคนรับ",
+      "paragraphs": [
+        "เขียนกำกับหน้าบรรทัดเลยว่า โทร หรือ รับ คนรับมักพูดก่อน และบอกชื่อที่ทำงาน เช่น Good morning, City Library. (สวัสดีค่ะ ห้องสมุดเมือง)",
+        "แต่ละฝ่ายมีประโยคของตัวเอง ถ้าตัวเลือกเป็นประโยคของอีกฝ่าย ตัดทิ้งได้ทันที ในโจทย์ Caller คือคนโทร ส่วน Receiver, Receptionist (พนักงานต้อนรับ) และ Secretary (เลขา) คือคนรับ"
+      ],
+      "table": {
+        "head": [
+          "คนโทร (caller) พูด",
+          "คนรับพูด"
+        ],
+        "rows": [
+          [
+            "May I speak to Nid, please? / Is Nid there? / Is Nid in?\nขอสายคุณนิดค่ะ / นิดอยู่ไหมคะ",
+            "Who's calling, please?\nใครโทรมาคะ"
+          ],
+          [
+            "This is Dan from the bank.\nผมแดนจากธนาคารครับ",
+            "Hold on, please.\nรอสักครู่ค่ะ"
+          ],
+          [
+            "I'm calling about my bill.\nโทรมาเรื่องบิลค่ะ",
+            "I'm afraid she's out.\nเกรงว่าเธอจะออกไปข้างนอกค่ะ"
+          ],
+          [
+            "Could I leave a message?\nขอฝากข้อความได้ไหม",
+            "Can I take a message?\nจะฝากข้อความไว้ไหมคะ"
+          ],
+          [
+            "I'll call back later.\nเดี๋ยวโทรมาใหม่",
+            "Could you call back later?\nโทรมาใหม่ทีหลังได้ไหมคะ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Who's calling, please? (ใครโทรมาคะ)\nคำถาม: ใครพูดประโยคนี้",
+          "notes": [
+            "คนโทรรู้อยู่แล้วว่าตัวเองเป็นใคร คนที่ต้องถามคือคนรับ"
+          ],
+          "answer": "คนรับ"
+        },
+        {
+          "show": "ประโยค 1: I'll call back at two. (เดี๋ยวโทรมาใหม่ตอนบ่ายสอง)\nประโยค 2: Could you call back at two? (โทรมาใหม่ตอนบ่ายสองได้ไหมคะ)\nคำถาม: ใครพูดประโยคไหน",
+          "notes": [
+            "call back แปลว่าโทรกลับ หรือโทรมาใหม่",
+            "ประโยค 1 ฉันจะโทรเอง คนพูดคือคนโทร",
+            "ประโยค 2 ขอให้คุณโทรมาใหม่ คนพูดคือคนรับ"
+          ],
+          "answer": "ประโยค 1 คนโทร ประโยค 2 คนรับ"
+        },
+        {
+          "show": "A: Good morning, Green Hotel. (สวัสดีค่ะ โรงแรมกรีน)\nB: ______\n(May I speak to the manager, please? / May I ask who's calling?)",
+          "notes": [
+            "A บอกชื่อโรงแรม จึงเป็นคนรับ B เป็นคนโทร",
+            "May I ask who's calling? แปลว่าขอทราบว่าใครโทรมา เป็นประโยคของคนรับ ตัดทิ้ง"
+          ],
+          "answer": "May I speak to the manager, please?"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "บอกชื่อทางโทรศัพท์: This is ... กับ Speaking",
+      "paragraphs": [
+        "ภาษาไทยพูดว่า ฉันชื่อนิด แต่ทางโทรศัพท์ภาษาอังกฤษพูดว่า This is Nid. ไม่พูดว่า I am Nid.",
+        "ถ้าเขาขอสายเรา แล้วเราเป็นคนรับเอง ตอบคำเดียวว่า Speaking. แปลว่ากำลังพูดสายอยู่ค่ะ"
+      ],
+      "table": {
+        "head": [
+          "เขาพูดว่า",
+          "เราตอบว่า"
+        ],
+        "rows": [
+          [
+            "Who's calling, please?\nใครโทรมาคะ",
+            "This is Nid. / It's Nid.\nนิดค่ะ"
+          ],
+          [
+            "May I speak to Nid, please?\nขอสายคุณนิดค่ะ",
+            "Speaking. / This is Nid speaking.\nกำลังพูดสายอยู่ค่ะ"
+          ],
+          [
+            "Is that Nid?\nนั่นนิดใช่ไหม",
+            "Yes, speaking.\nใช่ค่ะ นิดพูดอยู่"
+          ],
+          [
+            "Is that the Lake Hotel?\nที่นั่นโรงแรมเลคใช่ไหม",
+            "Yes, it is. How can I help you?\nใช่ค่ะ ให้ช่วยอะไรดีคะ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: Hello, may I speak to Bo, please? (ขอสายโบหน่อยค่ะ)\nB: ______\nA: Hi, Bo! It's Fah. (สวัสดีโบ ฟ้าเองนะ)\n(Speaking. / I'll get him for you.)",
+          "notes": [
+            "A ทักว่า Hi, Bo! แสดงว่าคนที่รับอยู่คือโบเอง",
+            "Speaking. แปลว่ากำลังพูดสายอยู่",
+            "I'll get him for you. แปลว่าเดี๋ยวไปตามให้ ใช้ตอนเราไม่ใช่โบ"
+          ],
+          "answer": "Speaking."
+        },
+        {
+          "show": "A: Hello, may I speak to Bo, please? (ขอสายโบหน่อยค่ะ)\nB: ______\nA: Thank you. I'll wait. (ขอบคุณค่ะ จะรอนะคะ)\n(Speaking. / I'll get him for you.)",
+          "notes": [
+            "บรรทัดแรกเหมือนเดิม แต่คราวนี้ A จะรอ แสดงว่าโบยังไม่ได้อยู่ในสาย",
+            "B จึงไม่ใช่โบ และกำลังจะไปตามให้"
+          ],
+          "answer": "I'll get him for you."
+        },
+        {
+          "show": "A: Who's calling, please? (ใครโทรมาคะ)\nB: ______\n(This is Mali from Trang. / Speaking.)",
+          "notes": [
+            "A ถามชื่อคนโทร ต้องบอกชื่อ This is Mali from Trang. แปลว่ามะลิจากตรังค่ะ",
+            "Speaking. ใช้ตอนเขาเอ่ยชื่อเราแล้ว ถ้าตอบคำนี้ A ก็ยังไม่รู้ว่าใครโทรมา"
+          ],
+          "answer": "This is Mali from Trang."
+        }
+      ],
+      "list": [
+        "Is that Nid? คนอเมริกันมักพูดว่า Is this Nid? ความหมายเดียวกัน คือนั่นนิดใช่ไหม",
+        "May I ask who's calling? หรือ Who's speaking, please? ก็คือถามว่าใครโทรมา"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "รอสาย โอนสาย วางสาย",
+      "table": {
+        "head": [
+          "พูดว่า",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "Hold on, please. / Hold the line, please.\nJust a moment, please.",
+            "รอสักครู่ อย่าเพิ่งวาง"
+          ],
+          [
+            "I'll put you through.",
+            "เดี๋ยวโอนสายให้"
+          ],
+          [
+            "I'll get him for you. / It's for you.",
+            "เดี๋ยวไปตามให้ / มีคนโทรหาเธอ"
+          ],
+          [
+            "Would you like to hold?",
+            "จะถือสายรอไหม"
+          ],
+          [
+            "hang up",
+            "วางสาย จบการคุย"
+          ],
+          [
+            "We were cut off.",
+            "สายหลุด"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Caller: Could I speak to someone about my ID card? (ขอคุยกับเจ้าหน้าที่เรื่องบัตรประชาชนค่ะ)\nOfficer: Certainly. ______ (ได้ค่ะ)\n(Hold on. I'll put you through. / You can hang up now.)",
+          "notes": [
+            "Certainly แปลว่าได้แน่นอน เจ้าหน้าที่กำลังจะช่วย",
+            "I'll put you through. แปลว่าเดี๋ยวโอนสายให้ จึงบอกให้รอ",
+            "hang up แปลว่าวางสาย ถ้าวาง คนโทรก็ไม่ได้คุย"
+          ],
+          "answer": "Hold on. I'll put you through."
+        },
+        {
+          "show": "Receiver: She's on another line. Would you like to hold? (เธอติดอีกสาย จะถือสายรอไหมคะ)\nCaller: ______\n(Yes, I can wait. / Yes, please tell her I called.)",
+          "notes": [
+            "on another line แปลว่ากำลังคุยอีกสายหนึ่ง",
+            "hold คือถือสายรอ ตอบรับก็ต้องบอกว่ารอได้",
+            "please tell her I called แปลว่าช่วยบอกเธอว่าฉันโทรมา ใช้ตอบตอนเขาจะจดข้อความให้"
+          ],
+          "answer": "Yes, I can wait."
+        },
+        {
+          "show": "A: Sorry, we were cut off. (ขอโทษที เมื่อกี้สายหลุด)\nB: Sorry, I hung up. (ขอโทษที เมื่อกี้ฉันวางสายไป)\nคำถาม: สองประโยคนี้ต่างกันยังไง",
+          "notes": [
+            "were cut off สายหลุดไปเอง ไม่มีใครตั้งใจ",
+            "hung up เป็นอดีตของ hang up คือมีคนกดวาง"
+          ],
+          "answer": "A สายหลุดเอง B เป็นคนกดวาง"
+        }
+      ],
+      "list": [
+        "I'll transfer you. หรือ I'll connect you. แปลว่าเดี๋ยวโอนสายให้ เหมือน I'll put you through.",
+        "The line is busy. แปลว่าสายไม่ว่าง คือโทรไปแล้วไม่ติด เพราะเขากำลังคุยกับคนอื่นอยู่"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "คนที่ขอสายไม่อยู่: leave กับ take",
+      "paragraphs": [
+        "ได้ยิน I'm afraid ให้รู้เลยว่าข่าวไม่ดีกำลังตามมา ตรงนี้ไม่ได้แปลว่ากลัว แต่แปลว่า เกรงว่า หรือ ขอโทษด้วย",
+        "message แปลว่าข้อความ คนโทรเป็นฝ่ายฝากไว้ ใช้ leave (ทิ้งไว้) คนรับเป็นฝ่ายรับจด ใช้ take (รับมา)"
+      ],
+      "table": {
+        "head": [
+          "คนรับบอกว่า",
+          "คนโทรตอบได้ว่า"
+        ],
+        "rows": [
+          [
+            "I'm afraid he's not available.\nเกรงว่าตอนนี้เขาไม่สะดวกรับสาย",
+            "When will he be back?\nเขาจะกลับมาเมื่อไร"
+          ],
+          [
+            "He's not in. / He's out.\nเขาไม่อยู่",
+            "I'll call back later.\nเดี๋ยวโทรมาใหม่"
+          ],
+          [
+            "Can I take a message?\nWould you like to leave a message?\nจะฝากข้อความไหม",
+            "Yes, please. Could you tell him that Ann called?\nค่ะ ช่วยบอกเขาว่าแอนโทรมา"
+          ],
+          [
+            "Shall I ask him to call you back?\nให้เขาโทรกลับไหม",
+            "Yes, please. He has my number.\nค่ะ เขามีเบอร์ฉันแล้ว"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Receiver: I'm afraid he's at lunch. ______ (ขอโทษค่ะ เขาไปกินข้าวเที่ยง)\nCaller: Yes, please. I can't come tomorrow. (ค่ะ บอกว่าพรุ่งนี้ฉันไปไม่ได้)\n(Can I take a message? / Can I leave a message?)",
+          "notes": [
+            "ช่องว่างเป็นของคนรับ คนรับเป็นคนจด",
+            "จด ใช้ take"
+          ],
+          "answer": "Can I take a message?"
+        },
+        {
+          "show": "Receiver: I'm afraid he's at lunch. (ขอโทษค่ะ เขาไปกินข้าวเที่ยง)\nCaller: ______\nReceiver: Of course. I have a pen here. (ได้ค่ะ มีปากกาอยู่พอดี)\n(Can I take a message? / Can I leave a message?)",
+          "notes": [
+            "เรื่องเดียวกัน แต่คราวนี้ช่องว่างเป็นของคนโทร",
+            "คนโทรเป็นคนฝากไว้ ใช้ leave"
+          ],
+          "answer": "Can I leave a message?"
+        },
+        {
+          "show": "Receiver: Would you like to leave a message? (จะฝากข้อความไหมคะ)\nCaller: ______\n(No, thanks. I'll call back at two. / No, thanks. I'll take it.)",
+          "notes": [
+            "ประโยคนี้คนรับพูด แต่มีคำว่า leave เพราะถามว่า คุณ (you) อยากฝากไหม คนฝากก็ยังเป็นคนโทร",
+            "ไม่ฝาก ก็บอกว่าเดี๋ยวโทรมาใหม่"
+          ],
+          "answer": "No, thanks. I'll call back at two."
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "ประโยคนี้ คนโทรหรือคนรับเป็นคนพูด",
+        "groups": [
+          "คนโทร",
+          "คนรับ"
+        ],
+        "items": [
+          {
+            "text": "I'm calling about the job.",
+            "group": 0,
+            "why": "แปลว่าโทรมาเรื่องงานที่ประกาศ คนที่บอกว่าโทรมาทำไมคือคนโทร"
+          },
+          {
+            "text": "Can I take a message?",
+            "group": 1,
+            "why": "take คือรับจดข้อความ คนจดคือคนรับ"
+          },
+          {
+            "text": "Who's calling, please?",
+            "group": 1,
+            "why": "ถามว่าใครโทรมา คนที่อยากรู้คือคนรับ"
+          },
+          {
+            "text": "Could you put me through to Mr. Yod?",
+            "group": 0,
+            "why": "put me through แปลว่าโอนสายให้ฉัน คนที่อยากให้โอนคือคนโทร"
+          },
+          {
+            "text": "I'll put you through now.",
+            "group": 1,
+            "why": "เปลี่ยน me เป็น you แปลว่าจะโอนสายให้คุณ คนโอนคือคนรับ"
+          },
+          {
+            "text": "I'll call back this afternoon.",
+            "group": 0,
+            "why": "แปลว่าบ่ายนี้จะโทรมาใหม่ คนที่จะโทรอีกรอบคือคนโทร"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "โทรผิดเบอร์ กับฟังไม่ค่อยได้ยิน",
+      "table": {
+        "head": [
+          "พูดว่า",
+          "แปลว่า",
+          "อีกคนมักตอบ"
+        ],
+        "rows": [
+          [
+            "I'm afraid you have the wrong number.",
+            "คุณโทรผิดเบอร์แล้วค่ะ",
+            "Oh, I'm sorry. อุ๊ย ขอโทษค่ะ"
+          ],
+          [
+            "There's nobody called Kai here.",
+            "ที่นี่ไม่มีคนชื่อไก่ค่ะ",
+            "Oh, sorry. Is that the post office? ที่นั่นไปรษณีย์ใช่ไหมคะ"
+          ],
+          [
+            "I can't hear you very well.\nThe line is bad.",
+            "ไม่ค่อยได้ยินเลย สัญญาณไม่ดี",
+            "Is this better? แบบนี้ดีขึ้นไหม"
+          ],
+          [
+            "Could you speak up, please?",
+            "ช่วยพูดดังขึ้นหน่อย",
+            "Sorry. Can you hear me now? ตอนนี้ได้ยินไหม"
+          ],
+          [
+            "Could you speak more slowly, please?",
+            "ช่วยพูดช้าลงหน่อย",
+            "Sorry. I'll say it again. ขอโทษที เดี๋ยวพูดใหม่"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: Hello, is that the post office? (ที่นั่นไปรษณีย์ใช่ไหมคะ)\nB: ______ This is a flower shop. (ที่นี่ร้านดอกไม้ค่ะ)\n(I'm afraid you have the wrong number. / I'm afraid the line is bad.)",
+          "notes": [
+            "A โทรหาไปรษณีย์ แต่ไปติดร้านดอกไม้",
+            "wrong number แปลว่าผิดเบอร์ ส่วน the line is bad แปลว่าสัญญาณไม่ดี ซึ่งไม่เกี่ยวกัน"
+          ],
+          "answer": "I'm afraid you have the wrong number."
+        },
+        {
+          "show": "A: ______\nB: Sorry. The music is loud here. I'll go outside. (ขอโทษที ตรงนี้เพลงดัง เดี๋ยวออกไปข้างนอก)\n(Could you speak up? / Could you speak more slowly?)",
+          "notes": [
+            "ปัญหาคือเพลงดัง (loud) กลบเสียงพูด A ได้ยินไม่ชัด",
+            "speak up แปลว่าพูดดังขึ้น ไม่ได้แปลว่าพูดขึ้นมา"
+          ],
+          "answer": "Could you speak up?"
+        },
+        {
+          "show": "A: ______\nB: Sorry. I always talk too fast. (ขอโทษที ฉันพูดเร็วตลอดเลย)\n(Could you speak up? / Could you speak more slowly?)",
+          "notes": [
+            "คราวนี้ปัญหาคือพูดเร็ว (fast) ไม่ใช่เสียงเบา",
+            "more slowly แปลว่าช้าลง"
+          ],
+          "answer": "Could you speak more slowly?"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ฟังไม่ทันตรงไหน ให้ถามตรงนั้น",
+      "paragraphs": [
+        "ใช้ได้ทั้งในโทรศัพท์และตอนคุยต่อหน้า ถ้าไม่ได้ยินทั้งประโยค ให้ถามกว้าง ๆ ถ้าพลาดแค่คำเดียว ให้ถามหาคำนั้นแล้วลงท้ายว่า did you say",
+        "บรรทัดหลังช่องว่างเฉลยให้ เพราะอีกคนจะพูดคำที่เราไม่ได้ยินซ้ำ คำที่พูดซ้ำเป็นเวลา ก็แปลว่าเราถามเวลา"
+      ],
+      "table": {
+        "head": [
+          "ไม่ได้ยิน",
+          "ถามว่า"
+        ],
+        "rows": [
+          [
+            "ทั้งประโยค",
+            "Pardon? / Could you repeat that, please?\nขอโทษค่ะ พูดอีกทีได้ไหม"
+          ],
+          [
+            "เวลา",
+            "Sorry, what time did you say?\nขอโทษค่ะ กี่โมงนะ"
+          ],
+          [
+            "ห้อง หรือแบบฟอร์ม",
+            "Sorry, which room did you say?\nขอโทษค่ะ ห้องไหนนะ"
+          ],
+          [
+            "จำนวน",
+            "Sorry, how many did you say?\nขอโทษค่ะ กี่อันนะ"
+          ],
+          [
+            "ตัวสะกดของชื่อ",
+            "Could you spell that, please?\nช่วยสะกดทีละตัวอักษร (letter) ได้ไหม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: Please bring two copies to Counter 3. (เอาสำเนา 2 ชุดไปที่ช่อง 3)\nB: Sorry, ______\nA: Counter 3. It's near the door. (ช่อง 3 ใกล้ประตูค่ะ)\n(which counter did you say? / how many did you say?)",
+          "notes": [
+            "A พูดซ้ำแค่ Counter 3 แสดงว่า B ไม่ได้ยินเลขช่อง",
+            "which counter แปลว่าช่องไหน"
+          ],
+          "answer": "which counter did you say?"
+        },
+        {
+          "show": "A: Please bring two copies to Counter 3. (เอาสำเนา 2 ชุดไปที่ช่อง 3)\nB: Sorry, ______\nA: Two, please. (2 ชุดค่ะ)\n(which counter did you say? / how many did you say?)",
+          "notes": [
+            "ประโยคแรกเหมือนเดิม แต่คราวนี้ A พูดซ้ำว่า Two คือจำนวน",
+            "how many แปลว่ากี่ชุด"
+          ],
+          "answer": "how many did you say?"
+        },
+        {
+          "show": "เลือกประโยคที่ถูก\n1) What time did you say?\n2) What time you said?",
+          "notes": [
+            "เป็นคำถาม ต้องมี did มาอยู่หน้า you",
+            "หลัง did ใช้ say แบบเดิม ไม่ใช่ said"
+          ],
+          "answer": "ข้อ 1 What time did you say? (คุณบอกว่ากี่โมงนะ)"
+        },
+        {
+          "show": "A: My name is Siri Boon. (ฉันชื่อศิริ บุญ)\nB: ______\nA: B, double O, N.\n(Could you spell that, please? / Could you speak up, please?)",
+          "notes": [
+            "A บอกทีละตัวอักษร คือสะกดให้",
+            "double O แปลว่าตัว O สองตัวติดกัน"
+          ],
+          "answer": "Could you spell that, please?"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เช็กว่าเข้าใจถูกไหม: Did you say, Do you mean, So ...?",
+      "paragraphs": [
+        "ถ้าได้ยินแล้วแต่ไม่แน่ใจ ให้พูดสิ่งที่เข้าใจออกไป แล้วให้อีกคนบอกว่าถูกหรือผิด ถูก เขาตอบ Yes หรือ That's right. ผิด เขาตอบ No แล้วบอกคำที่ถูก",
+        "ในช่องว่างจึงต้องดูบรรทัดหลัง ถ้าขึ้นต้นด้วย No คนถามต้องเข้าใจผิด ถ้าขึ้นต้นด้วย Yes คนถามต้องเข้าใจถูก"
+      ],
+      "table": {
+        "head": [
+          "ถามว่า",
+          "ใช้เมื่อ"
+        ],
+        "rows": [
+          [
+            "Did you say Tuesday?\nคุณพูดว่าวันอังคารใช่ไหม",
+            "ไม่แน่ใจว่าได้ยินถูกไหม"
+          ],
+          [
+            "Do you mean this form?\nคุณหมายถึงใบนี้ใช่ไหม",
+            "ได้ยินครบ แต่ไม่แน่ใจว่าหมายถึงอันไหน"
+          ],
+          [
+            "So you need it today?\nงั้นคุณต้องใช้วันนี้ใช่ไหม",
+            "สรุปเป็นคำของเราเอง แล้วให้เขายืนยัน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: The bus leaves at six. (รถออกหกโมง)\nB: ______\nA: No, six. (ไม่ใช่ หกโมง)\n(Did you say six? / Did you say seven?)",
+          "notes": [
+            "A ตอบ No แล้วแก้ให้ แสดงว่า B ฟังผิด",
+            "ถ้า B ถามว่า Did you say six? A ต้องตอบ Yes"
+          ],
+          "answer": "Did you say seven?"
+        },
+        {
+          "show": "A: Please sign your name here. (เซ็นชื่อตรงนี้ค่ะ)\nB: ______\nA: Yes, on the last line. (ใช่ค่ะ บรรทัดสุดท้าย)\n(Do you mean at the top? / Do you mean at the bottom?)",
+          "notes": [
+            "Yes แปลว่า B เข้าใจถูกแล้ว",
+            "บรรทัดสุดท้ายอยู่ข้างล่าง (at the bottom) ไม่ใช่ข้างบน (at the top)"
+          ],
+          "answer": "Do you mean at the bottom?"
+        },
+        {
+          "show": "A: It would be good to leave before it gets dark. (ออกก่อนมืดก็ดีนะ)\nB: ______\nA: Yes, five would be fine. (ใช่ ห้าโมงกำลังดี)\n(So we should go at about five? / So we should stay until night?)",
+          "notes": [
+            "A ไม่ได้บอกเวลา B จึงสรุปเองแล้วถามกลับ",
+            "A ตอบ Yes และพูดถึงห้าโมง ข้อสรุปจึงต้องเป็นห้าโมง"
+          ],
+          "answer": "So we should go at about five?"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เลขที่เสียงคล้ายกัน: thirteen กับ thirty",
+      "paragraphs": [
+        "เลขที่ลงท้าย teen คือ 13 ถึง 19 ลงท้าย ty คือ 30, 40, 50 ไปจนถึง 90 เสียงใกล้กันมาก คนจึงถามซ้ำบ่อย",
+        "คนพูดมักแก้ด้วยการอ่านทีละตัว One-three คือ 13 Three-zero คือ 30"
+      ],
+      "table": {
+        "head": [
+          "ลงท้าย teen",
+          "ลงท้าย ty"
+        ],
+        "rows": [
+          [
+            "thirteen 13",
+            "thirty 30"
+          ],
+          [
+            "fourteen 14",
+            "forty 40"
+          ],
+          [
+            "fifteen 15",
+            "fifty 50"
+          ],
+          [
+            "sixteen 16",
+            "sixty 60"
+          ],
+          [
+            "seventeen 17, eighteen 18, nineteen 19",
+            "seventy 70, eighty 80, ninety 90"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "A: It's on page forty. (อยู่หน้า 40)\nB: Did you say fourteen? (14 ใช่ไหม)\nA: ______\n(No, forty. Four-zero. / Yes, forty.)",
+          "notes": [
+            "A พูดว่า 40 B ได้ยินเป็น 14 คือฟังผิด ต้องตอบ No",
+            "Four-zero อ่านทีละตัว คือ 4 กับ 0"
+          ],
+          "answer": "No, forty. Four-zero."
+        },
+        {
+          "show": "A: It's on page forty. (อยู่หน้า 40)\nB: Did you say forty? (40 ใช่ไหม)\nA: ______\n(No, four-zero. / Yes, four-zero.)",
+          "notes": [
+            "คราวนี้ B ฟังถูกแล้ว ต้องตอบ Yes",
+            "ทั้งสองข้ออ่านเลขเหมือนกัน ต่างกันแค่ Yes กับ No"
+          ],
+          "answer": "Yes, four-zero."
+        },
+        {
+          "show": "A: The meeting is on the sixteenth. (ประชุมวันที่ 16)\nB: Is that one-six? (หนึ่ง หก ใช่ไหม)\nA: ______\n(That's right. / No, sixteen.)",
+          "notes": [
+            "วันที่ ให้เติม th ท้ายเลข sixteenth คือวันที่ 16",
+            "one-six คือ 16 ตรงกัน ตอบว่า That's right. (ถูกแล้ว)"
+          ],
+          "answer": "That's right."
+        }
+      ],
+      "list": [
+        "เวลาก็ฟังผิดได้ half past four คือ 4:30 (สี่โมงครึ่ง)",
+        "ten past eight คือ 8:10 past แปลว่าเลยมาแล้ว",
+        "ten to eight คือ 7:50 to แปลว่าอีกสิบนาทีจะถึงแปดโมง",
+        "เบอร์โทรอ่านทีละตัว เลข 0 อ่านว่า oh หรือ zero ก็ได้ เช่น oh-eight-one คือ 081",
+        "double แปลว่าตัวเดียวกัน 2 ตัวติดกัน double five คือ 55 เช่น six, double five, two คือ 6552"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ทำให้ดูทั้งข้อ",
+      "question": "On the phone.\nA: Good afternoon, Star Travel.\nB: Hello. May I speak to Ms. June, please?\nA: I'm afraid she's not available. She's back at three.\nB: ______\nA: Certainly. May I have your name, please?\n\n1) Could I take a message?\n2) Who's calling, please?\n3) Could you ask her to call me back?\n4) I'm afraid you have the wrong number.",
+      "steps": [
+        "เขียนกำกับ A บอกชื่อบริษัท คือคนรับ B ขอสายคุณจูน คือคนโทร ช่องว่างเป็นของคนโทร",
+        "ข้อ 1 take a message คือรับจดข้อความ ข้อ 2 ถามว่าใครโทรมา ทั้งสองข้อเป็นประโยคของคนรับ ตัดทิ้ง",
+        "ข้อ 4 แปลว่าคุณโทรผิดเบอร์แล้ว คนที่บอกแบบนี้คือคนรับ และที่นี่ก็มีคุณจูนจริง ตัดทิ้ง",
+        "อ่านบรรทัดหลัง Certainly. May I have your name? แปลว่าได้ค่ะ ขอทราบชื่อด้วย แสดงว่า B เพิ่งขอให้ทำอะไรให้",
+        "ข้อ 3 แปลว่าช่วยบอกให้เธอโทรกลับได้ไหม A รับปาก แล้วขอชื่อไว้บอกคุณจูน เข้ากัน"
+      ],
+      "answer": "ข้อ 3 Could you ask her to call me back?"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "At a service counter.\nOfficer: Please come back on the fourteenth with your house papers.\nVisitor: ______\nOfficer: No, the fourteenth. It's next Monday.",
+      "given": [
+        "the fourteenth แปลว่าวันที่ 14",
+        "เจ้าหน้าที่ตอบ No แล้วพูดวันที่ซ้ำ แสดงว่าผู้มาติดต่อเข้าใจวันที่ผิด",
+        "ต้องหาคำถามที่พูดวันที่ผิดออกมา"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "ข้อไหนพูดวันที่ผิด จนเจ้าหน้าที่ต้องแก้",
+        "options": [
+          {
+            "text": "Did you say the fourteenth?",
+            "why": "ฟังถูกแล้วว่าวันที่ 14 เจ้าหน้าที่ต้องตอบ Yes ไม่ใช่ No"
+          },
+          {
+            "text": "Did you say the fourth?",
+            "why": "the fourth แปลว่าวันที่ 4 ได้ยินแค่ต้นคำ fourteenth เจ้าหน้าที่จึงแก้ว่าไม่ใช่ วันที่ 14"
+          },
+          {
+            "text": "Which papers did you say?",
+            "why": "ถามว่าเอกสารอะไร เจ้าหน้าที่ต้องพูดซ้ำเรื่องเอกสาร ไม่ใช่วันที่"
+          },
+          {
+            "text": "What day is it today?",
+            "why": "ถามว่าวันนี้วันอะไร ไม่ได้ถามวันที่ต้องกลับมา และตอบด้วย No ไม่ได้"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "ให้ขั้นแรกไว้ คุณทำต่อจนจบ",
+      "question": "On the phone.\nA: Hello?\nB: Hello. Could I speak to Win, please?\nA: ______\nB: Oh, I'm sorry to call so late. I'll try again tomorrow.",
+      "given": [
+        "B ขอสายวิน จึงเป็นคนโทร A เป็นคนรับ ช่องว่างเป็นของคนรับ"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "A บอกอะไร B ถึงขอโทษที่โทรดึก แล้วบอกว่าจะโทรใหม่พรุ่งนี้",
+        "options": [
+          {
+            "text": "Hold on. I'll get him.",
+            "why": "แปลว่ารอเดี๋ยว จะไปตามให้ ถ้าได้คุย B คงไม่ต้องโทรใหม่พรุ่งนี้"
+          },
+          {
+            "text": "Speaking. Who's this?",
+            "why": "แปลว่าวินพูดอยู่ นั่นใคร ถ้าวินรับเอง B ก็คุยได้เลย"
+          },
+          {
+            "text": "You have the wrong number.",
+            "why": "แปลว่าโทรผิดเบอร์ ถ้าผิดเบอร์ B คงไม่โทรเบอร์เดิมอีก"
+          },
+          {
+            "text": "I'm afraid he's asleep.",
+            "why": "asleep แปลว่าหลับ วินหลับแล้ว B จึงขอโทษที่โทรดึก และจะโทรใหม่พรุ่งนี้"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "On the phone.\nA: Hello. This is Pat from the garage. Is Mr. Orn in?\nB: ______\nA: Yes, please. Could you tell him that his car is ready?",
+        "options": [
+          {
+            "text": "Yes, speaking. Is my car ready?",
+            "why": "แปลว่าใช่ครับ พูดอยู่ ถ้าคุณอรรับเอง A ต้องพูดว่า your car ไม่ใช่ขอให้ไป tell him (บอกเขา)"
+          },
+          {
+            "text": "No, he's out. Can I take a message?",
+            "why": "เขาไม่อยู่ จะฝากข้อความไหม A จึงฝากว่าบอกเขาด้วยว่ารถเสร็จแล้ว"
+          },
+          {
+            "text": "No, he's out. Can I leave a message?",
+            "why": "ท่อนแรกใช้ได้ แต่ leave คือฝากข้อความ B เป็นคนรับ ต้องใช้ take"
+          },
+          {
+            "text": "Hold on, please. I'll get him.",
+            "why": "จะไปตามให้ ถ้าตามมาได้ A ก็บอกเขาเอง ไม่ต้องขอให้ B ช่วยบอก"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "A: Take one of these every morning, after food.\nB: Sorry, ______\nA: After. Never on an empty stomach.",
+        "options": [
+          {
+            "text": "how many did you say?",
+            "why": "ถามว่ากี่เม็ด A ต้องพูดซ้ำว่า One"
+          },
+          {
+            "text": "what time did you say?",
+            "why": "ถามว่ากี่โมง A ต้องพูดเรื่องเวลา เช่น Every morning"
+          },
+          {
+            "text": "who should take them?",
+            "why": "ถามว่าใครต้องกิน ไม่เกี่ยวกับคำว่า After"
+          },
+          {
+            "text": "did you say before or after food?",
+            "why": "ถามว่าก่อนหรือหลังอาหาร A จึงพูดซ้ำว่า After แล้วย้ำว่าอย่ากินตอนท้องว่าง (an empty stomach)"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "On the phone.\nSecretary: Good morning. Mr. Field's office.\nCaller: ______\nSecretary: I'm afraid he's on another line. Would you like to hold?",
+        "options": [
+          {
+            "text": "Who's calling, please?",
+            "why": "ถามว่าใครโทรมา เป็นประโยคของคนรับ แต่ช่องนี้เป็นของคนโทร"
+          },
+          {
+            "text": "I'm afraid he isn't here.",
+            "why": "แปลว่าเกรงว่าเขาไม่อยู่ คนที่บอกได้คือคนรับ ไม่ใช่คนโทร"
+          },
+          {
+            "text": "Could you put me through to him?",
+            "why": "แปลว่าช่วยโอนสายไปหาเขาได้ไหม เลขาจึงบอกว่าเขาติดอีกสาย จะรอไหม"
+          },
+          {
+            "text": "Could you tell him that I called?",
+            "why": "ขอฝากบอกว่าโทรมา ถ้าไม่ได้จะคุยแล้ว เลขาคงไม่ถามว่าจะถือสายรอไหม"
+          }
+        ],
+        "answer": 2
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกแบบ นึกว่าโทรศัพท์อยู่ในมือใคร",
+    "question": "On the phone.\nA: Good morning, Sun Dental Clinic.\nB: Hello. This is Earth Meesuk. I'm calling about my appointment on Friday.\nA: ______\nB: M, double E, S-U-K.\n\n1) Who's calling, please?\n2) Could you spell your family name, please?\n3) Did you say Friday?\n4) Could I leave a message?",
+    "steps": [
+      "นึกภาพ A นั่งอยู่ที่คลินิก โทรศัพท์ดัง แล้วยกหู A คือคนรับ B เป็นคนไข้ที่โทรมา",
+      "ข้อ 4 leave a message คือฝากข้อความ คนรับไม่ต้องฝากใคร ตัดทิ้ง",
+      "ข้อ 1 ถามว่าใครโทรมา แต่ B บอกชื่อไปแล้วว่า This is Earth Meesuk. ตัดทิ้ง",
+      "ดูบรรทัดหลัง B พูดทีละตัวอักษร ไม่ได้พูดเรื่องวันศุกร์ ข้อ 3 จึงไม่ใช่",
+      "พูดทีละตัวอักษรคือสะกด double E แปลว่า E สองตัว ตรงกับข้อ 2 ช่วยสะกดนามสกุลให้หน่อย"
+    ],
+    "answer": "ข้อ 2 Could you spell your family name, please?"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "cph-001",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nA: Good afternoon, Sunrise School.\nB: ______\nA: Certainly. I'll get her for you.",
+        "choices": [
+          "May I take a message?",
+          "Who's calling, please?",
+          "This is Ms. Wan speaking.",
+          "Is Ms. Wan there, please?"
+        ],
+        "answer": 3,
+        "steps": [
+          "A บอกชื่อโรงเรียน คือคนรับ B จึงเป็นคนโทร",
+          "I'll get her แปลว่าเดี๋ยวไปตามเธอให้ B ต้องเพิ่งขอสายผู้หญิงคนหนึ่ง"
+        ],
+        "trap": "เลือกประโยคโทรศัพท์ที่คุ้นหู โดยไม่ดูว่าเป็นของคนโทรหรือคนรับ",
+        "why": [
+          "take คือรับจดข้อความ เป็นหน้าที่ของคนรับ ไม่ใช่คนโทร",
+          "ถามว่าใครโทรมา เป็นประโยคของคนรับ แต่ B เป็นคนโทร",
+          "แปลว่าวรรณพูดค่ะ ถ้า B คือคุณวรรณเอง A จะไปตามใครมา",
+          "แปลว่าคุณวรรณอยู่ไหม เป็นการขอสาย A จึงบอกว่าเดี๋ยวไปตามให้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-002",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nReceiver: Hill Travel, good morning.\nCaller: Hello. This is Paul Bell. May I speak to Nan?\nReceiver: ______",
+        "choices": [
+          "I'm afraid she's not in today.",
+          "Speaking. She's in a meeting.",
+          "Who would you like to speak to?",
+          "Could I leave a message for her?"
+        ],
+        "answer": 0,
+        "steps": [
+          "ช่องว่างอยู่บรรทัดสุดท้าย เป็นของคนรับ (Receiver)",
+          "พอลบอกแล้วว่าตัวเองเป็นใคร และขอสายใคร",
+          "คนรับต้องตอบว่านันอยู่หรือไม่อยู่"
+        ],
+        "trap": "เห็น Speaking แล้วเลือกเลย ไม่อ่านท่อนหลัง",
+        "why": [
+          "แปลว่าเกรงว่าวันนี้เธอไม่อยู่ เป็นคำตอบของคนรับเมื่อเขาขอสายนัน",
+          "Speaking แปลว่าฉันคือนัน แต่ท่อนหลังบอกว่าเธอติดประชุม ขัดกันเอง",
+          "แปลว่าอยากคุยกับใคร แต่พอลบอกชื่อนันไปแล้ว",
+          "leave คือฝากข้อความ คนฝากคือคนโทร แต่ช่องนี้เป็นของคนรับ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-003",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nA: Who's calling, please?\nB: ______\nA: Hello, Mr. Somsak. How can I help you?",
+        "choices": [
+          "I'm calling you, please.",
+          "He's calling from Room 12.",
+          "This is Somsak from Room 12.",
+          "Mr. Somsak is not available."
+        ],
+        "answer": 2,
+        "steps": [
+          "Who's calling? แปลว่าใครโทรมา ต้องตอบเป็นชื่อ",
+          "ทางโทรศัพท์ใช้ This is แล้วตามด้วยชื่อ"
+        ],
+        "trap": "แปลคำถามทีละคำแล้วตอบว่า I'm calling",
+        "why": [
+          "แปลว่าฉันกำลังโทรหาคุณ ไม่ได้บอกชื่อ A จะรู้ได้ยังไงว่าเป็นคุณสมศักดิ์",
+          "He แปลว่าเขา กลายเป็นคนอื่นโทร ไม่ใช่คนที่พูดอยู่",
+          "บอกชื่อทางโทรศัพท์ใช้ This is แปลว่าผมสมศักดิ์ห้อง 12 A จึงทักชื่อกลับได้",
+          "แปลว่าคุณสมศักดิ์ไม่สะดวกรับสาย แต่ A ทักคุณสมศักดิ์อยู่ในสาย"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-004",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nReceptionist: I'm afraid Dr. Lin is with a patient.\nCaller: ______\nReceptionist: Of course. Go ahead. I have a pen here.",
+        "choices": [
+          "Could I hold on for a minute?",
+          "Could I leave a message for her?",
+          "Could you tell me your name?",
+          "Could I take a message for her?"
+        ],
+        "answer": 1,
+        "steps": [
+          "ช่องว่างเป็นของคนโทร (Caller)",
+          "I have a pen here แปลว่ามีปากกาอยู่ตรงนี้ คือพร้อมจดข้อความ",
+          "คนโทรฝาก ใช้ leave"
+        ],
+        "trap": "จำว่า message คู่กับ take เสมอ",
+        "why": [
+          "แปลว่าขอถือสายรอได้ไหม ถ้าจะรอ พนักงานไม่ต้องใช้ปากกา",
+          "คนโทรขอฝากข้อความ ใช้ leave พนักงานมีปากกาพร้อมจด จึงบอกว่าเชิญเลย",
+          "ขอชื่อพนักงาน ถ้าใช่ พนักงานต้องบอกชื่อ ไม่ใช่หยิบปากกา",
+          "take คือรับจด เป็นหน้าที่ของคนรับ คนโทรต้องใช้ leave"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-005",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nA: He's out until two. Would you like to leave a message?\nB: ______\nA: All right. He'll be at his desk when you call.",
+        "choices": [
+          "Yes, please. Tell him Ann called.",
+          "No, thanks. It isn't important.",
+          "No, thanks. I'll call back at three.",
+          "Yes, please. I'll leave it here."
+        ],
+        "answer": 2,
+        "steps": [
+          "when you call แปลว่าตอนที่คุณโทรมา B ต้องเพิ่งบอกว่าจะโทรมาใหม่",
+          "เขากลับมาบ่ายสอง B โทรบ่ายสาม ตอนนั้นเขาอยู่แล้ว"
+        ],
+        "trap": "ข้ามคำว่า when you call ไป จึงเห็นว่าใช้ได้หลายข้อ",
+        "why": [
+          "แปลว่าฝากบอกว่าแอนโทรมา ถ้าฝากแล้ว B ก็ไม่ต้องโทรมาอีก",
+          "แปลว่าไม่เป็นไร ไม่ใช่เรื่องสำคัญ ไม่ได้บอกว่าจะโทรมาอีก แล้ว A จะพูดถึงตอนที่คุณโทรมาทำไม",
+          "ไม่ฝาก เดี๋ยวโทรใหม่ตอนบ่ายสาม A จึงบอกว่าตอนคุณโทรมา เขาจะอยู่ที่โต๊ะแล้ว",
+          "แปลว่าจะวางไว้ตรงนี้ ใช้กับสิ่งของ ไม่ใช่การฝากข้อความทางโทรศัพท์"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-006",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nCaller: Could I speak to someone about my water bill?\nOfficer: ______\nCaller: Thank you. I'll wait.",
+        "choices": [
+          "I'm afraid there's nobody here today.",
+          "You can hang up the phone now.",
+          "Could you call back tomorrow, please?",
+          "Hold on, please. I'll put you through."
+        ],
+        "answer": 3,
+        "steps": [
+          "I'll wait แปลว่าจะรอ เจ้าหน้าที่ต้องเพิ่งบอกให้รอ",
+          "Hold on คือรอสักครู่ put you through คือโอนสายให้"
+        ],
+        "trap": "สลับความหมายของ hold on กับ hang up",
+        "why": [
+          "แปลว่าวันนี้ไม่มีใครอยู่ คนโทรจะรอใคร",
+          "hang up แปลว่าวางสาย ถ้าวางแล้วจะรออะไร",
+          "ขอให้โทรมาใหม่พรุ่งนี้ คนโทรต้องบอกว่าจะโทรใหม่ ไม่ใช่จะรอ",
+          "แปลว่ารอสักครู่ เดี๋ยวโอนสายให้ คนโทรจึงขอบคุณและบอกว่าจะรอ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-007",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nA: Hello. I'd like two large pizzas, please.\nB: ______\nA: Oh, I'm so sorry. Isn't that Mario's Pizza?",
+        "choices": [
+          "I think you have the wrong number.",
+          "I'm sorry, we only have small ones.",
+          "What's your address, please?",
+          "Hold on, please. I'll get a pen."
+        ],
+        "answer": 0,
+        "steps": [
+          "บรรทัดหลัง A ขอโทษ แล้วถามว่าที่นั่นไม่ใช่ร้านพิซซ่าเหรอ",
+          "แสดงว่า A โทรผิดที่ wrong number แปลว่าผิดเบอร์"
+        ],
+        "trap": "คิดตามว่าเป็นร้านพิซซ่า จึงเลือกคำตอบของคนขาย",
+        "why": [
+          "แปลว่าคุณน่าจะโทรผิดเบอร์ A จึงขอโทษแล้วถามว่าที่นั่นไม่ใช่ร้านมาริโอเหรอ",
+          "แปลว่ามีแต่ขนาดเล็ก แสดงว่าเป็นร้านพิซซ่า A จะสงสัยทำไมว่าใช่ร้านไหม",
+          "ถามที่อยู่เพื่อไปส่ง คือรับออร์เดอร์แล้ว",
+          "แปลว่ารอเดี๋ยว ไปหยิบปากกา คือจะรับออร์เดอร์ A ไม่ต้องขอโทษ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-008",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nReceiver: I'm afraid she's on another line. ______\nCaller: Yes, I can wait for a few minutes.",
+        "choices": [
+          "Shall I ask her to call you back?",
+          "Would you like to hold?",
+          "Would you like to leave a message?",
+          "Can I ask who's calling, please?"
+        ],
+        "answer": 1,
+        "steps": [
+          "on another line แปลว่าติดอีกสาย",
+          "I can wait แปลว่ารอได้ คำถามต้องเป็น จะถือสายรอไหม"
+        ],
+        "trap": "เห็นว่าเธอไม่ว่างแล้วนึกถึงการฝากข้อความทันที",
+        "why": [
+          "เสนอให้เธอโทรกลับ ถ้าตกลงก็วางสายได้เลย ไม่ต้องถือสายรอไม่กี่นาที",
+          "hold แปลว่าถือสายรอ คนโทรตอบว่ารอได้สักพัก ตรงกัน",
+          "ถามว่าจะฝากข้อความไหม คนโทรต้องบอกข้อความ ไม่ใช่บอกว่ารอได้",
+          "ถามว่าใครโทรมา ต้องตอบเป็นชื่อ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-009",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nA: I'm afraid Ms. Hill has gone home.\nB: ______\nA: Certainly. Does she have your number?\nB: Yes, she does.",
+        "choices": [
+          "Could you ask her to call me back?",
+          "Could you tell me when she left?",
+          "Could you give me her number?",
+          "Could I call her back tomorrow?"
+        ],
+        "answer": 0,
+        "steps": [
+          "Does she have your number? ถามว่าเธอมีเบอร์คุณไหม",
+          "คนที่ต้องใช้เบอร์ของ B คือคนที่จะโทรหา B คือคุณฮิลล์"
+        ],
+        "trap": "เห็นคำว่า number แล้วเลือกข้อที่ขอเบอร์",
+        "why": [
+          "ขอให้บอกเธอโทรกลับ A จึงถามว่าเธอมีเบอร์คุณไหม",
+          "ถามว่าเธอกลับกี่โมง A ต้องตอบเป็นเวลา",
+          "ขอเบอร์ของเธอ A ต้องพูดถึงเบอร์ของเธอ ไม่ใช่เบอร์ของ B",
+          "B จะโทรมาเอง A ไม่ต้องถามว่าเธอมีเบอร์ของ B หรือเปล่า"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-010",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nA: Hello. Could I speak to Mr. Arthit, please?\nB: ______ What can I do for you?",
+        "choices": [
+          "I'm calling Mr. Arthit.",
+          "Speaking.",
+          "Could you call back?",
+          "I'll put you through."
+        ],
+        "answer": 1,
+        "steps": [
+          "B ถามต่อว่า What can I do for you? (ให้ช่วยอะไรดีครับ) พร้อมคุยเอง",
+          "B จึงเป็นคุณอาทิตย์ ตอบว่า Speaking."
+        ],
+        "trap": "แปล Speaking ว่ากำลังพูดกับคนอื่นอยู่",
+        "why": [
+          "แปลว่าฉันกำลังโทรหาคุณอาทิตย์ คนที่โทรคือ A ไม่ใช่ B",
+          "แปลว่าผมเองครับ กำลังพูดสายอยู่ แล้วถามต่อว่าให้ช่วยอะไรดี",
+          "ขอให้โทรมาใหม่ แต่ท่อนหลังพร้อมช่วยตอนนี้เลย",
+          "แปลว่าเดี๋ยวโอนสายให้ ถ้าโอนแล้ว จะถามเองทำไมว่าให้ช่วยอะไร"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-011",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nA: So, the meeting room is on the ...\nB: ______\nA: Is this better? I've moved closer to the window.",
+        "choices": [
+          "I'm sorry, could you spell that for me?",
+          "I'm sorry, the meeting room is closed.",
+          "I'm sorry, I can't hear you very well.",
+          "I'm sorry, I can't come to the meeting."
+        ],
+        "answer": 2,
+        "steps": [
+          "Is this better? แปลว่าแบบนี้ดีขึ้นไหม",
+          "A ขยับไปใกล้หน้าต่างเพื่อให้สัญญาณดีขึ้น แสดงว่า B ได้ยินไม่ชัด"
+        ],
+        "trap": "เห็น meeting room แล้วเลือกข้อที่พูดเรื่องห้องประชุม",
+        "why": [
+          "ขอให้สะกด A ต้องพูดทีละตัวอักษร",
+          "แปลว่าห้องประชุมปิด ไม่เกี่ยวกับการขยับไปหาสัญญาณ",
+          "แปลว่าไม่ค่อยได้ยินเลย A จึงย้ายไปใกล้หน้าต่างแล้วถามว่าดีขึ้นไหม",
+          "แปลว่าไปประชุมไม่ได้ A จะย้ายไปใกล้หน้าต่างทำไม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-012",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nA: Hello, is that Ken?\nB: No, this is his brother. ______\nA: Yes, please. I'll hold on.",
+        "choices": [
+          "Shall I ask him to call you?",
+          "Shall I tell him you called?",
+          "Shall I give him a message?",
+          "Shall I get him for you?"
+        ],
+        "answer": 3,
+        "steps": [
+          "ทุกข้อขึ้นต้นด้วย Shall I เหมือนกัน ต้องดูบรรทัดหลัง",
+          "I'll hold on แปลว่าจะถือสายรอ B ต้องกำลังจะไปตามเคน"
+        ],
+        "trap": "เห็น Yes, please แล้วคิดว่าตอบได้ทุกข้อ",
+        "why": [
+          "เสนอให้เขาโทรกลับ A ก็ไม่ต้องถือสายรอ",
+          "เสนอบอกว่า A โทรมา จบแล้วก็วางสายได้ ไม่ต้องรอ",
+          "เสนอบอกข้อความให้ A ต้องบอกข้อความ ไม่ใช่ถือสายรอ",
+          "แปลว่าให้ไปตามเขามาไหม A ตอบว่าเอาค่ะ เดี๋ยวถือสายรอ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-013",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.clarifying",
+        "stem": "A: Please come back on Thursday with two photos.\nB: Sorry, ______\nA: Two. One is for the card, and one is for our file.",
+        "choices": [
+          "how many did you say?",
+          "what time do you open?",
+          "how much do they cost?",
+          "which day did you say?"
+        ],
+        "answer": 0,
+        "steps": [
+          "A พูดซ้ำคำว่า Two แสดงว่า B ไม่ได้ยินจำนวน",
+          "ถามจำนวนใช้ how many"
+        ],
+        "trap": "ไม่ได้ดูว่าคำที่ A พูดซ้ำคือจำนวน ไม่ใช่วัน",
+        "why": [
+          "ถามว่ากี่รูปนะ A จึงพูดซ้ำว่า Two",
+          "ถามเวลาเปิด A ต้องตอบเป็นเวลา",
+          "ถามราคา A ต้องตอบเป็นเงิน",
+          "ถามว่าวันไหนนะ A ต้องพูดซ้ำว่า Thursday"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-014",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.clarifying",
+        "stem": "At a counter.\nClerk: A new card costs fifty baht.\nCustomer: ______\nClerk: No, fifty. Five-zero.",
+        "choices": [
+          "Can I get one today?",
+          "Did you say fifteen?",
+          "How much did you say?",
+          "Did you say fifty?"
+        ],
+        "answer": 1,
+        "steps": [
+          "พนักงานตอบ No แล้วแก้เลข ลูกค้าต้องพูดเลขผิดออกมา",
+          "fifty (50) เสียงคล้าย fifteen (15)"
+        ],
+        "trap": "เลือก How much did you say? เพราะพนักงานพูดราคาซ้ำ แต่ลืมดูคำว่า No",
+        "why": [
+          "ถามว่าได้วันนี้เลยไหม พนักงานจะพูดเรื่องเลขห้าสิบทำไม",
+          "ได้ยิน 50 เป็น 15 พนักงานจึงแก้ว่าไม่ใช่ ห้าสิบ ห้ากับศูนย์",
+          "ขอให้บอกราคาอีกที พนักงานพูด fifty ซ้ำได้ แต่จะไม่ขึ้นต้นด้วย No",
+          "ฟังถูกแล้ว พนักงานต้องตอบ Yes ไม่ใช่ No"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-015",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.clarifying",
+        "stem": "A: Write your name at the top, please.\nB: ______\nA: Yes, your first name and your family name.",
+        "choices": [
+          "Who else needs to write?",
+          "Do you mean my family name only?",
+          "Do you mean on the back?",
+          "Do you mean my full name?"
+        ],
+        "answer": 3,
+        "steps": [
+          "Yes แปลว่า B เข้าใจถูกแล้ว",
+          "A ขยายว่าทั้งชื่อและนามสกุล ตรงกับ full name (ชื่อเต็ม)"
+        ],
+        "trap": "เห็น family name ซ้ำกับบรรทัดหลังแล้วเลือก โดยไม่ดูคำว่า only (เท่านั้น)",
+        "why": [
+          "ถามว่ามีใครต้องเขียนอีก ตอบด้วย Yes ไม่ได้",
+          "ถามว่านามสกุลอย่างเดียวใช่ไหม ถ้า A ตอบ Yes จะไม่พูดถึงชื่อด้วย",
+          "ถามว่าข้างหลังกระดาษใช่ไหม A ต้องตอบ No เพราะบอกว่าข้างบน",
+          "full name แปลว่าชื่อเต็ม A ตอบว่าใช่ ทั้งชื่อและนามสกุล"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-016",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.clarifying",
+        "stem": "On the phone.\nClerk: May I have your family name, please?\nCaller: It's Thongdee.\nClerk: ______\nCaller: T-H-O-N-G, then D, double E.",
+        "choices": [
+          "Did you say Thonglor?",
+          "Could you speak up, please?",
+          "Could you spell that, please?",
+          "Is that your first name?"
+        ],
+        "answer": 2,
+        "steps": [
+          "คนโทรพูดทีละตัวอักษร คือสะกดชื่อ",
+          "spell แปลว่าสะกด"
+        ],
+        "trap": "เลือกประโยคขอให้พูดใหม่ข้อไหนก็ได้ ไม่ดูว่าคนโทรทำอะไรต่อ",
+        "why": [
+          "ถามว่าทองหล่อใช่ไหม ต้องตอบ No ก่อนแล้วแก้",
+          "ขอให้พูดดังขึ้น คนโทรต้องพูดชื่อดังขึ้น ไม่ใช่สะกด",
+          "แปลว่าช่วยสะกดหน่อย คนโทรจึงบอกทีละตัวอักษร double E คือ E สองตัว",
+          "ถามว่าเป็นชื่อตัวใช่ไหม ต้องตอบ Yes หรือ No"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-017",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.clarifying",
+        "stem": "A: We'd like everyone to be here a little before eight tomorrow.\nB: ______\nA: Yes, ten to eight would be perfect.",
+        "choices": [
+          "So we should come at seven-fifty?",
+          "So only eight people are coming?",
+          "So we should come at ten past eight?",
+          "So the meeting is at ten o'clock?"
+        ],
+        "answer": 0,
+        "steps": [
+          "a little before eight แปลว่าก่อนแปดโมงนิดหน่อย",
+          "ten to eight แปลว่าอีกสิบนาทีแปดโมง คือ 7:50",
+          "A ตอบ Yes ข้อสรุปของ B ต้องถูก"
+        ],
+        "trap": "แปล ten to eight ว่าสิบโมง หรือแปดโมงสิบนาที",
+        "why": [
+          "7:50 คือก่อนแปดโมงสิบนาที ตรงกับ ten to eight A จึงตอบว่าใช่",
+          "eight ในที่นี้คือแปดโมง ไม่ใช่แปดคน",
+          "8:10 คือหลังแปดโมง A บอกว่าก่อนแปดโมง ต้องตอบ No",
+          "เห็นคำว่า ten แล้วหลง ten to eight แปลว่าอีกสิบนาทีแปดโมง ไม่ใช่สิบโมง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-018",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.clarifying",
+        "stem": "Driver: I'll wait for you at the front gate at six.\nGuest: Sorry, did you say the front gate?\nDriver: ______",
+        "choices": [
+          "No, I'll be at the front gate.",
+          "Yes, the one behind the hotel.",
+          "Yes, the one on the main road.",
+          "No, I said at six o'clock."
+        ],
+        "answer": 2,
+        "steps": [
+          "คนขับบอกว่า the front gate แขกพูดคำเดียวกัน แปลว่าฟังถูก ต้องตอบ Yes",
+          "คำอธิบายต่อต้องเข้ากับประตูหน้า"
+        ],
+        "trap": "คิดว่าถามซ้ำแปลว่าฟังผิด จึงเลือก No",
+        "why": [
+          "No แปลว่าฟังผิด แต่ยังพูดว่าประตูหน้าเหมือนเดิม ขัดกัน",
+          "behind แปลว่าข้างหลัง ประตูหน้าไม่ได้อยู่หลังโรงแรม",
+          "แขกฟังถูกแล้ว จึงตอบ Yes แล้วบอกเพิ่มว่าประตูฝั่งถนนใหญ่",
+          "แขกถามเรื่องประตู ไม่ได้ถามเวลา และแขกก็ฟังถูกแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-019",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.clarifying",
+        "stem": "At a district office.\nOfficer: Fill in this form, sign page two, copy your ID card, and go to Counter 6.\nVisitor: ______\nOfficer: Of course. First, fill in this form.",
+        "choices": [
+          "Which counter did you say?",
+          "Could you say that more slowly?",
+          "Can I do it at home?",
+          "Did you say page two?"
+        ],
+        "answer": 1,
+        "steps": [
+          "Of course แปลว่าได้แน่นอน ผู้มาติดต่อต้องเพิ่งขอให้ทำอะไร",
+          "First แปลว่าอย่างแรก เจ้าหน้าที่พูดใหม่ตั้งแต่ต้น",
+          "ต้องเป็นคำขอให้พูดใหม่ทั้งหมดแบบช้า ๆ"
+        ],
+        "trap": "เลือกคำถามที่ถามแค่จุดเดียว ทั้งที่เจ้าหน้าที่เริ่มพูดใหม่หมด",
+        "why": [
+          "ถามแค่เลขช่อง เจ้าหน้าที่ต้องตอบว่า Counter 6",
+          "ขอให้พูดช้าลง เจ้าหน้าที่ตอบว่าได้ แล้วเริ่มพูดใหม่ตั้งแต่ขั้นแรก",
+          "ขอกลับไปทำที่บ้าน ถ้าได้ เจ้าหน้าที่ไม่ต้องเริ่มบอกขั้นแรกใหม่",
+          "ถามว่าหน้าสองใช่ไหม เจ้าหน้าที่ต้องตอบ Yes, page two"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "cph-020",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.clarifying",
+        "stem": "A: ______\nB: Sorry, what time did you say?\nA: Half past four.",
+        "choices": [
+          "Please wait near the ticket office.",
+          "Do you know what time it is?",
+          "Please come to the station on Friday.",
+          "Please be at the station at half past four."
+        ],
+        "answer": 3,
+        "steps": [
+          "what time did you say? แปลว่าคุณบอกว่ากี่โมงนะ A ต้องเคยพูดเวลามาแล้ว",
+          "หาข้อที่มีเวลาอยู่"
+        ],
+        "trap": "เลือกข้อที่มีคำว่า time แทนที่จะหาข้อที่บอกเวลา",
+        "why": [
+          "บอกที่ ไม่ได้บอกเวลา",
+          "A ถามเวลา ยังไม่ได้บอกเวลาอะไร",
+          "บอกวัน ไม่ได้บอกเวลา B จะถามว่า คุณบอกว่ากี่โมง ไม่ได้",
+          "บอกเวลาไว้ B ฟังเวลาไม่ทันจึงถามว่ากี่โมงนะ แล้ว A พูดซ้ำ"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "conv-phone-t01",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "These lines are from phone calls. Which reply fits the first line?",
+        "choices": [
+          "Would you like to hold? / Yes, tell him I called.",
+          "May I speak to Tim? / I'm calling Tim.",
+          "Could you spell that? / Yes, I said it again.",
+          "Who's calling, please? / This is Ann Park."
+        ],
+        "answer": 3,
+        "steps": [
+          "ดูว่าบรรทัดแรกอยากได้อะไร ชื่อ คนที่ขอสาย การรอ หรือตัวสะกด",
+          "This is Ann Park. บอกชื่อ ตรงกับ Who's calling?"
+        ],
+        "trap": "เห็นเป็นเรื่องโทรศัพท์เหมือนกันก็ผ่าน",
+        "why": [
+          "hold คือถือสายรอ ต้องตอบเช่น Yes, I can wait.",
+          "คนรับไม่ได้เป็นคนโทร ถ้าเป็นทิมเองต้องตอบว่า Speaking.",
+          "spell คือสะกด ต้องบอกทีละตัวอักษร",
+          "ถามว่าใครโทรมา ตอบชื่อด้วย This is ถูกต้อง"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "conv-phone-t02",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.phone",
+        "stem": "Boy calls his friend Ann at work, but Ann is out. Boy wants the receptionist to tell Ann about the party. He says, \"Can I take a message?\" What should he say?",
+        "choices": [
+          "Can I hold the message?",
+          "Can I leave a message?",
+          "Can you leave a message?",
+          "Can I bring a message?"
+        ],
+        "answer": 1,
+        "steps": [
+          "บอยเป็นคนโทร",
+          "คนโทรฝาก ใช้ leave คนรับจด ใช้ take"
+        ],
+        "trap": "แปล take ว่าเอา แล้วคิดว่าเอาข้อความไปบอก",
+        "why": [
+          "hold ใช้กับการถือสายรอ ไม่ใช่การฝากข้อความ",
+          "บอยเป็นคนโทรและเป็นคนฝาก ต้องใช้ leave",
+          "you คือพนักงาน กลายเป็นถามว่าพนักงานฝากได้ไหม คนฝากคือบอย",
+          "bring แปลว่านำมา ไม่ใช้กับการฝากข้อความทางโทรศัพท์"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "conv-phone-t03",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "You answer the phone at work. The caller wants to speak to your boss, but she has gone to lunch. You have a pen and paper. What is the best thing to ask?",
+        "choices": [
+          "Would you like to leave a message?",
+          "Who would you like to speak to?",
+          "Could I leave a message for her?",
+          "Shall I put you through to her?"
+        ],
+        "answer": 0,
+        "steps": [
+          "คุณเป็นคนรับสาย หัวหน้าไม่อยู่",
+          "Would you like to leave ... คนที่ leave คือ you คือคนโทร จึงเป็นประโยคของคนรับ"
+        ],
+        "trap": "เห็น leave แล้วคิดว่าเป็นประโยคของคนโทรทุกครั้ง ไม่ดูว่า I หรือ you",
+        "why": [
+          "ถามคนโทรว่าจะฝากข้อความไหม คุณมีปากกากับกระดาษพร้อมจดอยู่แล้ว",
+          "คนโทรบอกไปแล้วว่าขอสายหัวหน้า",
+          "เป็นประโยคของคนโทร คุณเป็นคนรับ",
+          "put through คือโอนสาย แต่หัวหน้าไปกินข้าว โอนไปก็ไม่มีใครรับ"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "conv-phone-t04",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.phone",
+        "stem": "What is the difference between these two on the phone?\n(1) hold on\n(2) hang up",
+        "choices": [
+          "(1) is to call back, (2) is to speak louder.",
+          "(1) is to speak up, (2) is to wait.",
+          "(1) is to wait, (2) is to end the call.",
+          "(1) is to end the call, (2) is to wait."
+        ],
+        "answer": 2,
+        "steps": [
+          "hold แปลว่าถือไว้ hold on คือถือสายรอ",
+          "hang up คือวางสาย จบการคุย"
+        ],
+        "trap": "hang แปลว่าแขวน จึงเดาว่าแขวนสายรอไว้",
+        "why": [
+          "โทรกลับคือ call back พูดดังขึ้นคือ speak up",
+          "พูดดังขึ้นคือ speak up ส่วน hang up ไม่ใช่การรอ",
+          "hold on คือถือสายรอ hang up คือวางสาย",
+          "สลับกัน hang up แปลว่าวางสาย"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "conv-phone-t05",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "How many of these lines mean that the person cannot talk to you now?\n(1) He's on another line.\n(2) I'm afraid he's not available.\n(3) Speaking.\n(4) He's in a meeting.",
+        "choices": [
+          "Two",
+          "Four",
+          "One",
+          "Three"
+        ],
+        "answer": 3,
+        "steps": [
+          "(1) (2) และ (4) คือไม่ว่าง",
+          "(3) Speaking. แปลว่าคนที่คุณขอสายกำลังพูดกับคุณ"
+        ],
+        "trap": "แปล Speaking ว่ากำลังคุยกับคนอื่น",
+        "why": [
+          "ยังขาดไปหนึ่ง ลองดู (1) อีกที on another line แปลว่ากำลังคุยสายอื่นอยู่",
+          "(3) Speaking. แปลว่าฉันเองกำลังพูดอยู่ คือคุยได้เลย",
+          "มีมากกว่าหนึ่ง on another line กับ in a meeting ก็คือคุยไม่ได้ตอนนี้",
+          "(1) ติดอีกสาย (2) ไม่สะดวกรับสาย (4) ติดประชุม คุยไม่ได้ทั้งสามข้อ"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "conv-phone-t06",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.clarifying",
+        "stem": "A says, \"Our office is on floor seventeen.\" B asks, \"Did you say seventy?\" Which answers are correct?\n(1) No, seventeen.\n(2) Yes, seventeen.\n(3) No, one-seven.",
+        "choices": [
+          "(1) and (3) only",
+          "(2) and (3) only",
+          "(1) only",
+          "(2) only"
+        ],
+        "answer": 0,
+        "steps": [
+          "A พูด 17 B ได้ยินเป็น 70 จึงต้องตอบ No",
+          "seventeen กับ one-seven คือเลขเดียวกัน"
+        ],
+        "trap": "ดูแค่เลขในคำตอบ ไม่ดู Yes กับ No",
+        "why": [
+          "B ฟังผิดเป็น 70 ต้องตอบ No แล้วบอก 17 ซึ่ง one-seven ก็คือ 17",
+          "(2) ขึ้นต้นด้วย Yes ทั้งที่ B ฟังผิด",
+          "(3) ก็ถูก one-seven คืออ่านทีละตัว หนึ่ง เจ็ด ช่วยให้ชัดขึ้น",
+          "B พูด seventy ซึ่งผิด ตอบ Yes ไม่ได้"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "conv-phone-t07",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "Put these lines from a phone call in the right order.\n(1) It's Jim Hall. I'm calling about the job.\n(2) Good morning, Lake Hotel.\n(3) Thank you, Mr. Hall. I'll put you through.\n(4) Hello. Could I speak to the manager, please?\n(5) May I ask who's calling?",
+        "choices": [
+          "(2) (1) (4) (3) (5)",
+          "(2) (4) (5) (1) (3)",
+          "(4) (2) (5) (1) (3)",
+          "(2) (4) (3) (5) (1)"
+        ],
+        "answer": 1,
+        "steps": [
+          "คนรับพูดก่อน (2) แล้วคนโทรขอสาย (4)",
+          "ถามชื่อ (5) บอกชื่อ (1)",
+          "รู้ชื่อแล้วจึงโอนสาย (3)"
+        ],
+        "trap": "ลืมดูว่า Mr. Hall ใน (3) ต้องรู้ชื่อก่อน",
+        "why": [
+          "โอนสายไปแล้วจะถามชื่อทีหลังไม่ได้ และ (3) เรียกชื่อได้เพราะรู้ชื่อแล้ว",
+          "คนรับบอกชื่อโรงแรม คนโทรขอสาย คนรับถามชื่อ คนโทรบอกชื่อ แล้วจึงโอนสาย",
+          "คนโทรขอสายก่อนที่คนรับจะรับสาย ไม่ได้ คนรับพูดก่อน",
+          "(3) เรียก Mr. Hall ได้ ต้องหลังจาก (1) บอกชื่อแล้ว"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "conv-phone-t08",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.phone",
+        "stem": "A: Hello, may I speak to Fon, please?\nB: There's nobody called Fon here. What number did you want?\nA: Oh, I'm so sorry.\nWhy does A say sorry?",
+        "choices": [
+          "Fon has gone home already.",
+          "B cannot hear A very well.",
+          "A has called the wrong number.",
+          "Fon does not want to talk to A."
+        ],
+        "answer": 2,
+        "steps": [
+          "nobody called Fon แปลว่าไม่มีคนชื่อฝน called ตรงนี้แปลว่าชื่อ ไม่ใช่โทร",
+          "โทรหาคนที่ไม่มีอยู่ที่นั่น คือโทรผิดเบอร์"
+        ],
+        "trap": "แปล nobody called ว่าไม่มีใครโทรมา",
+        "why": [
+          "B บอกว่าไม่มีคนชื่อฝน ไม่ใช่ฝนกลับบ้านแล้ว",
+          "B ตอบตรงคำถาม แสดงว่าได้ยินชัด",
+          "ที่นั่นไม่มีคนชื่อฝน A โทรผิดเบอร์ จึงขอโทษที่รบกวน",
+          "ที่นั่นไม่มีฝนเลย จึงไม่มีใครบอกได้ว่าฝนอยากคุยหรือไม่"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "conv-phone-t09",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.phone",
+        "stem": "On the phone.\nA: I'm afraid he's out. Would you like to ______ a message?\nB: Yes, please. Could you ask him to ______ me back tonight?",
+        "choices": [
+          "leave / call",
+          "take / hold",
+          "take / call",
+          "leave / speak"
+        ],
+        "answer": 0,
+        "steps": [
+          "Would you like to คนทำคือ B เป็นคนโทร คนโทรฝาก ใช้ leave",
+          "โทรกลับหาฉัน คือ call me back"
+        ],
+        "trap": "เห็นว่า A เป็นคนรับก็ใส่ take ไม่ดูว่าในประโยคมี you",
+        "why": [
+          "A ถามว่าคุณจะฝากข้อความไหม ใช้ leave B ขอให้เขาโทรกลับ ใช้ call back",
+          "ช่องแรกต้องเป็น leave ช่องหลังต้องเป็น call โทรกลับคือ call back",
+          "ช่องหลังถูก แต่ช่องแรก คนทำคือ you คือคนโทร ต้องใช้ leave",
+          "ช่องแรกถูก แต่ speak back ไม่ได้แปลว่าโทรกลับ"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "conv-phone-t10",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.clarifying",
+        "stem": "A: Could you send me the photos by the end of the week?\nB: ______\nA: Friday, please. I'm away at the weekend.",
+        "choices": [
+          "How many photos do you need?",
+          "Did you say the end of the month?",
+          "Do you mean Friday or Sunday?",
+          "Do you mean the big ones or all?"
+        ],
+        "answer": 2,
+        "steps": [
+          "A ตอบเป็นวัน คือ Friday และบอกว่าเสาร์อาทิตย์ (the weekend) ไม่อยู่",
+          "คำถามต้องให้เลือกวัน"
+        ],
+        "trap": "เห็นคำว่า photos ซ้ำกับบรรทัดแรกแล้วเลือก",
+        "why": [
+          "ถามจำนวนรูป A ต้องตอบเป็นจำนวน",
+          "ฟังผิดเป็นสิ้นเดือน A ต้องตอบ No ก่อน",
+          "the end of the week ไม่ชัดว่าวันไหน B จึงให้เลือก A ตอบว่าวันศุกร์",
+          "ให้เลือกว่าเอาเฉพาะรูปใหญ่หรือทั้งหมด A ต้องตอบเรื่องรูป ไม่ใช่วันศุกร์"
+        ],
+        "form": "gap"
+      }
+    ]
+  }
+}

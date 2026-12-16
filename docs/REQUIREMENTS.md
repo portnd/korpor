@@ -24,7 +24,7 @@ P0 = must hold in R1. P1 = private beta. P2 = later. "Check" is how we prove it.
 | LRN-4 | P0 | "Strong" needs enough evidence, not one lucky run | Unit test on mastery rules |
 | LRN-5 | P0 | A learner can say "I guessed"; a guessed hit does not count as knowledge | Unit test |
 | LRN-6 | P0 | Difficulty follows the learner, aiming at about 78% success | Unit test and simulation |
-| LRN-7 | P0 | Skills are mixed within a session once introduced | Unit test on session assembly |
+| LRN-7 | P0 | Practice, reviews and tests ask only what the learner has been taught. Topics are mixed only after each one has been taught. The level check and the full mock are the two exceptions, because they measure the whole exam | Unit and server tests |
 | LRN-8 | P0 | A unit teaches one method: try, rule, full example, part-done solutions, own practice, then a test | Unit schema; content check |
 | LRN-9 | P0 | A unit is passed only by 4 of 5 new questions right, guesses not counted, and is asked again on two later days | Unit and integration tests |
 | LRN-10 | P0 | Answers given with help inside a unit never raise the ability estimate; the test questions do count | Integration test |
@@ -44,6 +44,9 @@ P0 = must hold in R1. P1 = private beta. P2 = later. "Check" is how we prove it.
 | QST-7 | P0 | Answer keys are spread evenly and not given away by length | Content check |
 | QST-8 | P0 | The same reference always rebuilds the same question | Property test |
 | QST-9 | P0 | Learners can report a question | Browser test |
+| QST-11 | P0 | An answer cannot be remembered by its place or its wording: choices move every time, a review asks the same thing through another question where one exists, and a retaken test draws questions not met yet first | Unit and server tests |
+| LRN-13 | P0 | A unit can be practised in rounds of 10 and its test retaken at any time, also after it was passed; every round asks questions not met yet while there are any, and the screen says when they run out | Unit and server tests |
+| QST-12 | P0 | Every unit has at least 60 written questions of its own (30 for the test, 30 for practice) in at least six forms, or a generator. Two questions are the same when knowing one answer gives the other away | Content check, switched on per topic as its questions are written |
 | QST-10 | P1 | An outside subject expert reviews the whole written bank | Sign-off |
 
 ## 3. Ability, planning and memory
@@ -54,6 +57,7 @@ P0 = must hold in R1. P1 = private beta. P2 = later. "Check" is how we prove it.
 | ADP-2 | P0 | The first check adapts and covers all three subjects | Unit and browser test |
 | ADP-3 | P0 | The pass chance combines ability, uncertainty, forecast and all three pass marks | Agreement with simulation within 3 points |
 | ADP-4 | P0 | Today's plan ranks study by rise in pass chance per minute and says why in plain Thai | Unit test; browser test |
+| ADP-9 | P1 | After today's plan is done, one button adds the next lesson and ten questions on it. Reviews due on later days are never pulled forward | Unit test; server test |
 | ADP-5 | P0 | The planner beats studying topics evenly, for simulated learners | Simulation test |
 | ADP-6 | P0 | Spaced review runs on FSRS and never schedules past the exam | Unit test |
 | ADP-7 | P1 | Difficulty recalibrates from real answers | R1 records the answers; calibration job in R2 |

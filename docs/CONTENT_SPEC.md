@@ -47,3 +47,9 @@ Short, plain sentences a person would say. No stacked clauses, no translated-sou
 
 ## Facts
 Passages may use only common knowledge or clearly general statements. No invented statistics, agencies, people or events presented as real. No party politics, no living public figures, nothing about the monarchy.
+
+## Many different questions
+- Practice questions for a unit live in `src/content/bank/<unit-id>.json`; each names its `unit` and its `form` (`FORMS` in `schema.ts`). A question that names its unit is asked only after that unit.
+- Spread a unit's questions over everything it teaches: each point from two or three sides, near twins whose answers differ by one detail, the same right answer at most three times.
+- Choices are shuffled on every showing. Never refer to a choice by its letter or number, and avoid choices that speak of the others.
+- A due review asks another question on the same fact or rule when one exists (`src/content/variants.ts`).

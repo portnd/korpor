@@ -1,0 +1,1805 @@
+{
+  "stimuli": [
+    {
+      "id": "con-bakery",
+      "title": "My neighbour's bakery",
+      "text": "My neighbour opened a small bakery last year. At first, business was slack. On some days only two or three people came in, and she gave the old bread to her chickens. Then she began to open at five in the morning, when people were going to work. However early she gets up now, there is already a queue at the door. Business has really picked up. She sleeps less than before, but she smiles more."
+    }
+  ],
+  "items": [
+    {
+      "id": "vocab-context-p01",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "I took a taxi ______ my leg hurt.",
+      "choices": [
+        "so",
+        "but",
+        "because",
+        "such as"
+      ],
+      "answer": 2,
+      "steps": [
+        "แปลสองส่วนก่อน: ฉันนั่งแท็กซี่ กับ ขาฉันเจ็บ",
+        "ถามว่าอะไรเป็นเหตุ ขาเจ็บเป็นเหตุ การนั่งแท็กซี่เป็นผล",
+        "เหตุอยู่หลังช่องว่าง จึงใช้ because (เพราะ)"
+      ],
+      "trap": "รู้ว่าเป็นเหตุกับผล แต่สลับด้านแล้วเลือก so",
+      "why": [
+        "so แปลว่าเลย ข้างหลังต้องเป็นผล แต่ขาไม่ได้เจ็บเพราะนั่งแท็กซี่",
+        "but แปลว่าแต่ สองเรื่องต้องขัดกัน ขาเจ็บแล้วนั่งแท็กซี่เป็นเรื่องปกติ",
+        "because แปลว่าเพราะ ขาเจ็บเป็นเหตุผลที่นั่งแท็กซี่",
+        "such as แปลว่าเช่น ข้างหลังต้องเป็นตัวอย่าง ขาเจ็บไม่ใช่ตัวอย่างของแท็กซี่"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p02",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "He had a ticket, ______ the guard did not let him in.",
+      "choices": [
+        "but",
+        "so",
+        "because",
+        "for example"
+      ],
+      "answer": 0,
+      "steps": [
+        "ส่วนหน้า: เขามีตั๋ว ปกติก็ต้องได้เข้า",
+        "ส่วนหลัง: ยามไม่ให้เข้า ตรงข้ามกับที่คิด",
+        "เรื่องกลับด้านใช้ but (แต่)"
+      ],
+      "trap": "อ่านแค่ว่ามีตั๋วกับยาม แล้วเติม so โดยไม่เห็นคำว่า did not",
+      "why": [
+        "but แปลว่าแต่ มีตั๋วแล้วควรได้เข้า แต่ยามไม่ให้เข้า เรื่องจึงกลับด้าน",
+        "so แปลว่าเลย มีตั๋วแล้วเลยไม่ได้เข้า ไม่เป็นเหตุเป็นผลกัน",
+        "because แปลว่าเพราะ ยามไม่ให้เข้าไม่ใช่เหตุผลที่เขามีตั๋ว",
+        "for example แปลว่าตัวอย่างเช่น การไม่ให้เข้าไม่ใช่ตัวอย่างของการมีตั๋ว"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p03",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Which clue word is matched with the right job?",
+      "choices": [
+        "because: a result comes next",
+        "although: an example comes next",
+        "such as: a surprise comes next",
+        "so: a result comes next"
+      ],
+      "answer": 3,
+      "steps": [
+        "because (เพราะ) นำเหตุผล",
+        "although (ถึงแม้) นำเรื่องที่ขัดกัน ส่วน such as (เช่น) นำตัวอย่าง",
+        "so (เลย) นำผล จึงมีคู่นี้คู่เดียวที่ถูก"
+      ],
+      "trap": "จำว่า because กับ so เป็นเรื่องเหตุผลเหมือนกัน แต่ไม่จำว่าคำไหนนำเหตุ คำไหนนำผล",
+      "why": [
+        "because แปลว่าเพราะ ข้างหลังคือเหตุผล ไม่ใช่ผล",
+        "although แปลว่าถึงแม้ บอกว่าสองส่วนขัดกัน คำที่นำตัวอย่างคือ such as",
+        "such as แปลว่าเช่น ข้างหลังคือตัวอย่าง คำที่นำเรื่องผิดคาดคือ but หรือ although",
+        "so แปลว่าเลย ข้างหลังคือผล เช่น I was ill, so I stayed in bed."
+      ],
+      "form": "match",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p04",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "This shelf is so ______ that the books fall off the front.",
+      "choices": [
+        "wide",
+        "narrow",
+        "clean",
+        "strong"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ so ... that (มากจน) หลัง that คือผล หนังสือตกจากด้านหน้า",
+        "หนังสือล้นออกมาด้านหน้า เพราะชั้นมีที่ไม่พอ",
+        "เดาว่าแคบ = narrow"
+      ],
+      "trap": "จำ narrow กับ wide สลับกัน",
+      "why": [
+        "wide แปลว่ากว้าง ถ้าชั้นกว้าง หนังสือก็วางได้สบาย ไม่ตก",
+        "narrow แปลว่าแคบ ชั้นแคบมากจนหนังสือวางไม่พอ จึงตกลงมา",
+        "clean แปลว่าสะอาด ชั้นสะอาดไม่ทำให้หนังสือตก",
+        "strong แปลว่าแข็งแรง ชั้นแข็งแรงยิ่งรับหนังสือได้ดี"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p05",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "This shelf is not ______ enough, so the books fall off the front.",
+      "choices": [
+        "narrow",
+        "wide",
+        "old",
+        "expensive"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ so the books fall off the front (หนังสือเลยตกจากด้านหน้า)",
+        "ชั้นมีที่ไม่พอ คือไม่กว้างพอ",
+        "ในประโยคมี not แล้ว จึงเติมแค่คำว่ากว้าง = wide"
+      ],
+      "trap": "คิดได้ว่าชั้นแคบ แล้วเติม narrow ทันที โดยลืม not ที่อยู่ข้างหน้า",
+      "why": [
+        "narrow แปลว่าแคบ พอรวมกับ not จะกลายเป็นแคบไม่พอ แปลว่าต้องทำให้แคบลงอีก หนังสือยิ่งตก",
+        "wide แปลว่ากว้าง รวมกับ not ... enough คือกว้างไม่พอ หนังสือจึงตก",
+        "old แปลว่าเก่า ชั้นเก่าไม่พอ ไม่ใช่เหตุผลที่หนังสือตก",
+        "expensive แปลว่าแพง ชั้นแพงไม่พอ ไม่ได้ทำให้หนังสือตก"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p06",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The bus was almost empty, so ______.",
+      "choices": [
+        "the boy had to stand",
+        "it was very noisy",
+        "nobody could get on",
+        "everyone found a seat"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ so (เลย) ข้างหลังต้องเป็นผล",
+        "almost empty แปลว่าเกือบว่าง",
+        "รถเกือบว่าง ทุกคนจึงได้นั่ง"
+      ],
+      "trap": "อ่าน almost empty เป็นเกือบเต็ม เพราะเห็นคำว่า almost",
+      "why": [
+        "แปลว่าเด็กชายต้องยืน ถ้ารถเกือบว่างก็ไม่ต้องยืน แบบนี้ต้องใช้ but",
+        "แปลว่าเสียงดังมาก รถที่คนน้อยมักเงียบ จึงไม่ใช่ผลที่ตามมา",
+        "แปลว่าไม่มีใครขึ้นได้ แบบนี้เกิดตอนรถเต็ม ไม่ใช่ตอนรถว่าง",
+        "แปลว่าทุกคนได้ที่นั่ง รถเกือบว่าง ผลก็คือมีที่นั่งให้ทุกคน"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p07",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The bus was almost empty, but ______.",
+      "choices": [
+        "the boy stood all the way",
+        "there were many free seats",
+        "we sat down straight away",
+        "it did not have many people"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ but (แต่) ข้างหลังต้องผิดจากที่คิด",
+        "รถเกือบว่าง เราคิดว่าทุกคนจะได้นั่ง",
+        "ที่ผิดจากนั้นคือมีคนยืนตลอดทาง"
+      ],
+      "trap": "เลือกประโยคที่เข้ากับรถว่าง โดยไม่ได้ดูว่าคำเชื่อมคือ but",
+      "why": [
+        "แปลว่าเด็กชายยืนตลอดทาง รถมีที่นั่งว่าง แต่เขาไม่นั่ง เรื่องจึงกลับด้าน",
+        "แปลว่ามีที่นั่งว่างมาก ตรงกับรถเกือบว่างอยู่แล้ว ไม่กลับด้าน",
+        "แปลว่าเรานั่งได้ทันที เป็นผลปกติของรถว่าง ต้องใช้ so",
+        "แปลว่าคนไม่มาก เป็นการพูดซ้ำว่ารถเกือบว่าง ไม่ได้ขัดกัน"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p08",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Although Ton had slept for nine hours, he was still \"drowsy\" and almost fell asleep at lunch.\n\nWhat does \"drowsy\" mean?",
+      "choices": [
+        "full of energy",
+        "ready to eat",
+        "wanting to sleep",
+        "late for work"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำใบ้ที่หนึ่งคือ Although (ถึงแม้) นอนมากแล้ว แต่ยังเป็นอีกแบบ",
+        "คำใบ้ที่สองคือ almost fell asleep (เกือบหลับ)",
+        "drowsy จึงแปลว่าง่วง"
+      ],
+      "trap": "เห็นว่านอนเก้าชั่วโมงแล้วเลือกว่ามีแรง โดยไม่อ่าน Although",
+      "why": [
+        "แปลว่ามีแรงเต็มที่ ปกตินอนเก้าชั่วโมงก็ควรเป็นแบบนี้ แต่มี Although (ถึงแม้) เรื่องจึงกลับด้าน",
+        "แปลว่าพร้อมกิน ประโยคมีคำว่า lunch แต่สิ่งที่เกิดคือเกือบหลับ",
+        "แปลว่าอยากนอน ต้นเกือบหลับตอนกินข้าว drowsy จึงแปลว่าง่วง",
+        "แปลว่าไปทำงานสาย ไม่มีส่วนไหนในประโยคพูดถึงเวลาเข้างาน"
+      ],
+      "form": "choose",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p09",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The café has new \"cutlery,\" such as knives, forks and spoons.\n\nWhat does \"cutlery\" mean?",
+      "choices": [
+        "cups and glasses",
+        "food from the sea",
+        "people who cook",
+        "tools for eating with"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ such as (เช่น) ข้างหลังคือตัวอย่าง",
+        "knives มีด, forks ส้อม, spoons ช้อน",
+        "ทั้งสามอย่างใช้กินอาหาร cutlery จึงเป็นชื่อกลุ่มของของพวกนี้"
+      ],
+      "trap": "เห็น cut ใน cutlery แล้วคิดแค่เรื่องตัด ทั้งที่ช้อนไม่ได้ใช้ตัด",
+      "why": [
+        "แปลว่าถ้วยและแก้ว ใช้ในร้านเหมือนกัน แต่ตัวอย่างไม่มีถ้วยหรือแก้ว",
+        "แปลว่าอาหารทะเล ร้านขายอาหารได้ แต่มีด ส้อม ช้อน กินไม่ได้",
+        "แปลว่าคนทำอาหาร ตัวอย่างทั้งหมดเป็นสิ่งของ ไม่ใช่คน",
+        "แปลว่าของที่ใช้กินอาหาร มีด ส้อม ช้อน รวมเรียกว่าแบบนี้ได้"
+      ],
+      "form": "choose",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p10",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The path was \"slippery\" after the rain, so we walked slowly and held the rail.\n\nWhat does \"slippery\" mean?",
+      "choices": [
+        "closed to walkers",
+        "easy to fall on",
+        "wide and dry",
+        "far from home"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ after the rain (หลังฝนตก) และ so we walked slowly and held the rail (เลยเดินช้าและจับราว)",
+        "คนจับราวเพราะกลัวล้ม",
+        "slippery จึงแปลว่าลื่น"
+      ],
+      "trap": "เห็นว่าเดินช้าแล้วคิดว่าทางไกลหรือเหนื่อย โดยไม่ดูว่าฝนเพิ่งตก",
+      "why": [
+        "แปลว่าปิดไม่ให้คนเดิน แต่เรายังเดินอยู่บนทางนั้น",
+        "แปลว่าหกล้มง่าย ฝนเพิ่งตก ต้องเดินช้าและจับราว slippery จึงแปลว่าลื่น",
+        "แปลว่ากว้างและแห้ง ฝนเพิ่งตก ทางจึงไม่แห้ง",
+        "แปลว่าไกลบ้าน ความไกลไม่ใช่เหตุให้ต้องจับราว"
+      ],
+      "form": "choose",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p11",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "My sister talks to everyone on the bus, but my brother is \"reserved\" and waits for other people to speak first.\n\nWhat does \"reserved\" mean here?",
+      "choices": [
+        "kept for somebody else",
+        "friendly to strangers",
+        "quiet with other people",
+        "often late for the bus"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำใบ้คือ but (แต่) พี่ชายจึงต่างจากพี่สาวที่คุยกับทุกคน",
+        "คำใบ้ต่อมาคือ waits for other people to speak first (รอให้คนอื่นพูดก่อน)",
+        "reserved ในที่นี้จึงแปลว่าพูดน้อย เก็บตัว"
+      ],
+      "trap": "เคยเห็น reserved บนโต๊ะร้านอาหารที่แปลว่าจองแล้ว จึงใช้ความหมายนั้นทันที",
+      "why": [
+        "แปลว่าเก็บไว้ให้คนอื่น คือจองแล้ว เป็นความหมายที่ใช้กับโต๊ะหรือที่นั่ง ไม่ใช่กับนิสัยคน",
+        "แปลว่าเป็นมิตรกับคนแปลกหน้า แบบนี้เหมือนพี่สาว แต่ประโยคมี but",
+        "แปลว่าเงียบกับคนอื่น พี่สาวคุยกับทุกคน แต่พี่ชายรอให้คนอื่นพูดก่อน จึงเป็นคนเก็บตัว พูดน้อย",
+        "แปลว่าขึ้นรถเมล์สายบ่อย bus เป็นแค่ที่ที่เกิดเรื่อง ไม่ได้พูดถึงการมาสาย"
+      ],
+      "form": "choose",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p12",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "This market sells fresh ______, such as crabs, prawns and squid.",
+      "choices": [
+        "seafood",
+        "fruit",
+        "vegetables",
+        "bread"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ such as (เช่น) ข้างหลังคือตัวอย่าง",
+        "crabs ปู, prawns กุ้ง, squid ปลาหมึก",
+        "ทั้งหมดเป็นของจากทะเล = seafood"
+      ],
+      "trap": "เห็น market กับ fresh แล้วเติมผักหรือผลไม้ โดยไม่อ่านตัวอย่าง",
+      "why": [
+        "seafood แปลว่าอาหารทะเล ปู กุ้ง และปลาหมึก รวมเรียกว่าอาหารทะเล",
+        "fruit แปลว่าผลไม้ ปูกับกุ้งไม่ใช่ผลไม้",
+        "vegetables แปลว่าผัก ตลาดขายผักสดได้ แต่ตัวอย่างข้างหลังไม่ใช่ผัก",
+        "bread แปลว่าขนมปัง ปู กุ้ง ปลาหมึก ไม่ใช่ขนมปัง"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p13",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A family moved into a new house. For a week they sat on the floor, ate on the floor and slept on the floor.\n\nWhich sentence gives the best reason?",
+      "choices": [
+        "They had no electricity yet.",
+        "They had no neighbours yet.",
+        "They had no furniture yet.",
+        "They had no equipment yet."
+      ],
+      "answer": 2,
+      "steps": [
+        "คำใบ้คือ sat, ate, slept on the floor (นั่ง กิน นอนบนพื้น)",
+        "นั่งพื้นเพราะไม่มีเก้าอี้ นอนพื้นเพราะไม่มีเตียง",
+        "เก้าอี้ โต๊ะ เตียง รวมเรียกว่า furniture"
+      ],
+      "trap": "คิดถึงสิ่งที่บ้านใหม่มักไม่มี เช่น ไฟฟ้า โดยไม่ดูว่าผลคืออยู่บนพื้น",
+      "why": [
+        "electricity แปลว่าไฟฟ้า ไม่มีไฟบ้านก็มืด แต่ยังนั่งเก้าอี้และนอนเตียงได้",
+        "neighbours แปลว่าเพื่อนบ้าน ไม่มีเพื่อนบ้านไม่ได้ทำให้ต้องนั่งพื้น",
+        "furniture แปลว่าเฟอร์นิเจอร์ เช่น เก้าอี้ โต๊ะ เตียง ไม่มีของพวกนี้จึงต้องอยู่บนพื้น",
+        "equipment แปลว่าอุปกรณ์ เครื่องมือ เช่น เตาอบ ไม่ใช่ของที่ใช้นั่งหรือนอน"
+      ],
+      "form": "reverse",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p14",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "(1) The soup was cold, so I heated it.\n(2) The soup was cold, but he ate all of it.\n(3) Although it was midnight, the shop was still open.\n(4) I was late because the bus broke down.\n\nIn how many of these sentences is one part the opposite of what the other part makes us expect?",
+      "choices": [
+        "Two",
+        "One",
+        "Three",
+        "Four"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำที่บอกว่าเรื่องกลับด้านคือ but และ although",
+        "(2) มี but และ (3) มี Although",
+        "(1) มี so ส่วน (4) มี because เป็นเหตุกับผลธรรมดา จึงได้ 2 ประโยค"
+      ],
+      "trap": "นับ (4) ด้วย เพราะรถเสียเป็นเรื่องไม่ดี แต่รถเสียแล้วมาสายไปทางเดียวกัน ไม่ได้ขัดกัน",
+      "why": [
+        "(2) but แปลว่าแต่ ซุปเย็นแต่เขากินหมด (3) Although แปลว่าถึงแม้ เที่ยงคืนแล้วร้านยังเปิด รวม 2 ประโยค",
+        "ขาดไปหนึ่ง Although (ถึงแม้) ที่อยู่หน้าประโยคก็บอกเรื่องผิดคาดเหมือน but (แต่)",
+        "นับเกินไปหนึ่ง (1) so แปลว่าเลย (4) because แปลว่าเพราะ ทั้งคู่เป็นเหตุผลที่เข้ากันปกติ",
+        "(1) ซุปเย็นเลยอุ่น และ (4) สายเพราะรถเสีย เป็นเรื่องที่คาดได้ ไม่ได้ขัดกัน"
+      ],
+      "form": "count",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p15",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "\"Dan missed his train because his alarm did not ring, so he had to take a bus.\"\n\nWhat happened first, second and third?",
+      "choices": [
+        "He missed the train, the alarm did not ring, he took a bus.",
+        "He took a bus, he missed the train, the alarm did not ring.",
+        "The alarm did not ring, he took a bus, he missed the train.",
+        "The alarm did not ring, he missed the train, he took a bus."
+      ],
+      "answer": 3,
+      "steps": [
+        "because (เพราะ) นำเหตุ นาฬิกาไม่ปลุกจึงเกิดก่อน",
+        "ผลแรกคือตกรถไฟ",
+        "so (เลย) นำผลต่อไป คือต้องขึ้นรถเมล์"
+      ],
+      "trap": "เรียงตามลำดับคำในประโยค แทนที่จะเรียงตามเหตุและผล",
+      "why": [
+        "เรียงตามที่เขียนในประโยค แต่ because แปลว่าเพราะ เรื่องข้างหลังต้องเกิดก่อน",
+        "กลับหัวทั้งหมด การขึ้นรถเมล์อยู่หลัง so (เลย) เป็นผลสุดท้าย",
+        "เริ่มถูกแล้ว แต่เขาขึ้นรถเมล์เพราะตกรถไฟ ตกรถไฟจึงต้องมาก่อน",
+        "หลัง because คือเหตุ นาฬิกาไม่ปลุกจึงเกิดก่อน แล้วตกรถไฟ สุดท้ายต้องขึ้นรถเมล์"
+      ],
+      "form": "order",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p16",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Mint filled in a blank like this: \"______ the exam was easy, everybody passed.\" She wrote \"Although.\"\n\nWhy is \"Although\" wrong here?",
+      "choices": [
+        "We do not expect people to pass an easy exam.",
+        "We expect people to pass an easy exam.",
+        "\"Although\" cannot be the first word in a sentence.",
+        "\"Although\" must have an example after it."
+      ],
+      "answer": 1,
+      "steps": [
+        "although แปลว่าถึงแม้ สองส่วนต้องขัดกัน",
+        "ข้อสอบง่าย กับ ทุกคนผ่าน ไปทางเดียวกัน",
+        "ความสัมพันธ์จริงคือเหตุกับผล จึงต้องใช้ Because"
+      ],
+      "trap": "จำกฎผิดว่า although ห้ามขึ้นต้นประโยค",
+      "why": [
+        "ข้อสอบง่ายก็ต้องคาดว่าจะผ่าน ถ้าไม่คาดว่าจะผ่าน การใช้ Although จะกลับเป็นถูก",
+        "ข้อสอบง่าย ทุกคนผ่าน เป็นเรื่องที่คาดได้ ไม่ขัดกัน จึงใช้ Although (ถึงแม้) ไม่ได้ ต้องใช้ Because (เพราะ)",
+        "Although อยู่หน้าประโยคได้ เช่น Although it was late, she kept working.",
+        "คำที่นำตัวอย่างคือ such as กับ for example ส่วน Although นำเรื่องที่ขัดกัน"
+      ],
+      "form": "error",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p17",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Which sentence uses its joining word in the wrong way?",
+      "choices": [
+        "He was thirsty, so he bought a bottle of water.",
+        "He was thirsty, but he drank two glasses of water.",
+        "He was thirsty, but there was no water in the house.",
+        "He was thirsty because he had run for an hour."
+      ],
+      "answer": 1,
+      "steps": [
+        "ถามทีละประโยคว่าสองส่วนไปทางเดียวกันหรือขัดกัน",
+        "หิวน้ำ กับ ดื่มน้ำสองแก้ว ไปทางเดียวกัน",
+        "ไปทางเดียวกันต้องใช้ so จึงผิดที่ใช้ but"
+      ],
+      "trap": "เห็น thirsty กับ water เข้ากันดี แล้วคิดว่าประโยคถูก โดยไม่ดูคำเชื่อม",
+      "why": [
+        "หิวน้ำเลยซื้อน้ำ so (เลย) นำผลได้ถูกต้องแล้ว",
+        "thirsty แปลว่าหิวน้ำ หิวน้ำแล้วดื่มน้ำเป็นผลปกติ ต้องใช้ so (เลย) ไม่ใช่ but (แต่)",
+        "หิวน้ำแต่ในบ้านไม่มีน้ำ but (แต่) ใช้กับเรื่องที่ติดขัดได้ถูกแล้ว",
+        "หิวน้ำเพราะวิ่งมาหนึ่งชั่วโมง because (เพราะ) นำเหตุผลได้ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p18",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The right word for a blank is \"exhausted.\"\n\nWhich sentence has that blank?",
+      "choices": [
+        "I was ______ because I had slept very well.",
+        "I was not ______, so I went straight to bed.",
+        "I was ______, so I ran ten more kilometres.",
+        "I was ______ because I had worked all night."
+      ],
+      "answer": 3,
+      "steps": [
+        "exhausted = หมดแรง เหนื่อยมาก",
+        "หาเหตุที่ทำให้หมดแรง หรือผลของความหมดแรง",
+        "worked all night (ทำงานทั้งคืน) เป็นเหตุที่พอดี"
+      ],
+      "trap": "เห็น went straight to bed แล้วเลือก โดยไม่เห็น not ที่อยู่หน้าช่องว่าง",
+      "why": [
+        "หลับสบายไม่ทำให้หมดแรง ช่องนี้ควรเป็นคำที่แปลว่าสดชื่น",
+        "ใส่แล้วได้ ไม่หมดแรงเลยเข้านอนทันที เหตุกับผลไม่เข้ากัน",
+        "หมดแรงแล้วเลยวิ่งต่ออีกสิบกิโลเมตร ไม่เป็นเหตุเป็นผลกัน",
+        "exhausted แปลว่าหมดแรง ทำงานทั้งคืนเป็นเหตุให้หมดแรงพอดี"
+      ],
+      "form": "reverse",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p19",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Somchai sees water on the shop floor and walks around it. Malee sees the same water and dries the floor so that nobody will fall.\n\nWhich sentence is right?",
+      "choices": [
+        "Somchai avoids the water; Malee prevents a fall.",
+        "Somchai prevents the water; Malee avoids a fall.",
+        "Somchai prevents a fall; Malee avoids the water.",
+        "Both of them avoid the water on the floor."
+      ],
+      "answer": 0,
+      "steps": [
+        "avoid = หลบ สิ่งนั้นยังอยู่",
+        "prevent = กันไม่ให้เกิด",
+        "สมชายเดินอ้อม (walks around it) จึงหลบ มาลีเช็ดให้แห้ง (so that nobody will fall) จึงกันไม่ให้คนล้ม"
+      ],
+      "trap": "จำว่าทั้งสองคำเกี่ยวกับเรื่องไม่ดี แล้วใช้แทนกัน",
+      "why": [
+        "avoid คือหลบ สมชายเดินอ้อม ส่วน prevent คือกันไม่ให้เกิด มาลีเช็ดพื้นเพื่อกันคนล้ม",
+        "สลับคำกัน น้ำอยู่บนพื้นแล้ว สมชายกันไม่ให้เกิดไม่ได้ เขาแค่หลบ",
+        "มาลีไม่ได้หลบน้ำ เธอเข้าไปเช็ด ส่วนสมชายไม่ได้ทำให้พื้นปลอดภัยขึ้นสำหรับคนอื่น",
+        "สมชายหลบจริง แต่มาลีเข้าไปเช็ดน้ำ จึงไม่ได้หลบ"
+      ],
+      "form": "compare",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p20",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Which sentences can have \"recovered\" in the blank?\n(1) After two weeks in bed, she has ______ and is back at work.\n(2) The town has ______ from the flood, and the market is full again.\n(3) My brother has ______ the broken gate, and now it closes well.",
+      "choices": [
+        "(1) only",
+        "(1) and (3)",
+        "(1) and (2)",
+        "(2) and (3)"
+      ],
+      "answer": 2,
+      "steps": [
+        "recover = หายป่วย กลับมาเป็นปกติ",
+        "(1) back at work (กลับไปทำงาน) และ (2) full again (เต็มอีกครั้ง) บอกว่ากลับมาเป็นปกติ",
+        "(3) the broken gate, now it closes well (ประตูที่พัง ตอนนี้ปิดได้ดี) คือมีคนซ่อม จึงใช้ repaired"
+      ],
+      "trap": "จำ recover ว่าหายป่วยอย่างเดียว แล้วตัดเมืองทิ้ง",
+      "why": [
+        "(1) ถูกแล้ว แต่เมืองที่กลับมาคึกคักหลังน้ำท่วมก็ใช้ recovered ได้ คำใบ้คือ full again (เต็มอีกครั้ง)",
+        "(1) ถูกแล้ว แต่ (3) พี่ชายซ่อมประตูที่พัง ต้องใช้ repaired แปลว่าซ่อม",
+        "recovered แปลว่าหายป่วยหรือกลับมาเป็นปกติ (1) หายป่วยแล้ว (2) เมืองกลับมาเหมือนเดิม",
+        "(2) ถูกแล้ว แต่ (3) คือการซ่อมของ ใช้ repaired และยังขาด (1) ที่แปลว่าหายป่วย"
+      ],
+      "form": "statements",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p21",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Nit says, \"The shop refused to give my money back, so I have to write to the head office.\"\n\nOat says, \"Good! You have your money now.\" Which word did Oat understand wrongly?",
+      "choices": [
+        "money",
+        "shop",
+        "office",
+        "refused"
+      ],
+      "answer": 3,
+      "steps": [
+        "โอ๊ตคิดว่านิดได้เงินคืนแล้ว",
+        "คำใบ้คือ so I have to write to the head office (เลยต้องเขียนไปสำนักงานใหญ่) แปลว่ายังมีปัญหา",
+        "refused = ไม่ยอม ร้านจึงยังไม่คืนเงิน"
+      ],
+      "trap": "อ่านแค่ give my money back แล้วคิดว่าได้เงินคืน",
+      "why": [
+        "money แปลว่าเงิน โอ๊ตพูดถึงเงินเหมือนกัน จึงเข้าใจคำนี้ถูก",
+        "shop แปลว่าร้าน โอ๊ตไม่ได้สับสนว่าใครถือเงินอยู่ แต่สับสนว่าร้านยอมคืนหรือไม่",
+        "office แปลว่าสำนักงาน คำนี้บอกว่านิดต้องเขียนไปที่ไหน ไม่ได้ทำให้คิดว่าได้เงินแล้ว",
+        "refused แปลว่าไม่ยอม ร้านไม่ยอมคืนเงิน นิดจึงยังไม่ได้เงิน แต่โอ๊ตคิดว่าได้แล้ว"
+      ],
+      "form": "error",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p22",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "We waited an hour for our food here last year. The food is still good. However, the service has not ______, because we waited an hour again today.",
+      "choices": [
+        "damaged",
+        "improved",
+        "worsened",
+        "closed"
+      ],
+      "answer": 1,
+      "steps": [
+        "However (แต่) ทำให้กลับด้านจากอาหารดี ข้างหลังจึงเป็นข้อเสีย",
+        "คำใบ้คือ waited an hour again today (วันนี้รอหนึ่งชั่วโมงอีกแล้ว)",
+        "ไม่ + ดีขึ้น จึงเติม improved"
+      ],
+      "trap": "รู้ว่าเป็นข้อเสียแล้วเลือกคำที่แปลว่าแย่ลง โดยลืม not",
+      "why": [
+        "damaged แปลว่าทำให้เสียหาย บริการไม่ได้ทำให้สิ่งของเสียหาย และพอมี not จะกลายเป็นเรื่องดี",
+        "improved แปลว่าดีขึ้น ปีที่แล้วรอหนึ่งชั่วโมง วันนี้ก็รอหนึ่งชั่วโมง บริการจึงไม่ดีขึ้น",
+        "worsened แปลว่าแย่ลง ใส่แล้วได้ ไม่แย่ลง ฟังเป็นข้อดี แต่ However ต้องการข้อเสีย",
+        "closed แปลว่าปิด บริการของร้านยังไม่ปิด เพราะวันนี้ยังได้กินอาหาร"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p23",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The truck was carrying two thousand eggs when it hit a tree. Luckily, only six of them were ______.",
+      "choices": [
+        "safe",
+        "fresh",
+        "damaged",
+        "cooked"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำใบ้คือ Luckily (โชคดี) เรื่องข้างหลังจึงต้องเป็นเรื่องดี",
+        "only six แปลว่าแค่หกฟอง จำนวนน้อย",
+        "เรื่องไม่ดีที่เกิดกับไข่แค่หกฟอง คือเสียหาย"
+      ],
+      "trap": "เห็น Luckily แล้วรีบเติมคำดี ๆ อย่าง safe โดยไม่ดู only six",
+      "why": [
+        "safe แปลว่าปลอดภัย ถ้าปลอดภัยแค่หกฟองจากสองพัน ก็ไม่ใช่เรื่องโชคดี",
+        "fresh แปลว่าสด รถชนต้นไม้ไม่ได้ทำให้ไข่สดหรือไม่สด",
+        "damaged แปลว่าเสียหาย Luckily (โชคดี) และ only six (แค่หกฟอง) บอกว่าเสียหายน้อย",
+        "cooked แปลว่าทำสุกแล้ว ไข่ในรถบรรทุกไม่ได้สุกเพราะรถชน"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p24",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "It is eight in the morning. Nan has an interview at nine. Her hands are shaking, and she could not eat any breakfast.\n\nWhich word tells us how Nan feels?",
+      "choices": [
+        "nervous",
+        "relaxed",
+        "generous",
+        "bored"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ interview (สัมภาษณ์) อีกหนึ่งชั่วโมง",
+        "hands are shaking (มือสั่น) และ could not eat (กินไม่ลง)",
+        "อาการแบบนี้คือประหม่า = nervous"
+      ],
+      "trap": "ไม่มีคำเชื่อมอย่าง because ให้เห็น จึงคิดว่าไม่มีคำใบ้ ทั้งที่อาการของแนนคือคำใบ้",
+      "why": [
+        "nervous แปลว่าประหม่า กังวล ก่อนสัมภาษณ์มือสั่นและกินข้าวไม่ลง",
+        "relaxed แปลว่าสบาย ๆ คนที่สบายใจมือไม่สั่น",
+        "generous แปลว่าใจกว้าง ชอบแบ่งปัน ไม่มีตอนไหนที่แนนให้ของใคร",
+        "bored แปลว่าเบื่อ คนเบื่อไม่ได้มือสั่นหรือกินไม่ลง"
+      ],
+      "form": "case",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p25",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Although Pim had worked with him for ten years, his voice on the phone did not sound ______, so she asked who he was.",
+      "choices": [
+        "strange",
+        "angry",
+        "familiar",
+        "sleepy"
+      ],
+      "answer": 2,
+      "steps": [
+        "Although (ถึงแม้) ทำงานด้วยกันสิบปี เรื่องต่อไปจึงผิดคาด",
+        "คำใบ้คือ so she asked who he was (เลยถามว่าเขาเป็นใคร) แปลว่าจำเสียงไม่ได้",
+        "ไม่ + คุ้น จึงเติม familiar"
+      ],
+      "trap": "คิดถูกว่าเสียงฟังแปลก แล้วเติม strange โดยไม่เห็น did not",
+      "why": [
+        "strange แปลว่าแปลก ไม่คุ้น พอรวมกับ did not จะกลายเป็นไม่แปลก ก็ไม่ต้องถามว่าใคร",
+        "angry แปลว่าโกรธ เสียงไม่โกรธ ไม่ใช่เหตุที่ต้องถามว่าใคร",
+        "familiar แปลว่าคุ้นเคย ทำงานด้วยกันสิบปีแต่ไม่คุ้นเสียง พิมจึงถามว่าเขาเป็นใคร",
+        "sleepy แปลว่าง่วง เสียงไม่ง่วง ไม่ทำให้ต้องถามว่าใคร"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p26",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A family with three small children wants to rent a house by the sea.\n\nWhich fact makes a house NOT suitable for them?",
+      "choices": [
+        "The garden ends at deep water with no fence.",
+        "The beds are clean, and the kitchen is large.",
+        "There is a quiet beach two minutes away.",
+        "There are four bedrooms and two bathrooms."
+      ],
+      "answer": 0,
+      "steps": [
+        "not suitable = ไม่เหมาะ",
+        "ดูว่าใครจะมาอยู่ คำใบ้คือ three small children (เด็กเล็กสามคน)",
+        "น้ำลึกที่ไม่มีรั้วเป็นอันตรายกับเด็กเล็ก จึงไม่เหมาะ"
+      ],
+      "trap": "หาบ้านที่ดี แทนที่จะหาข้อที่ทำให้ไม่เหมาะ เพราะมองข้าม NOT",
+      "why": [
+        "suitable แปลว่าเหมาะสม สวนติดน้ำลึกและไม่มีรั้ว อันตรายกับเด็กเล็ก จึงไม่เหมาะ",
+        "แปลว่าเตียงสะอาดและครัวใหญ่ เป็นข้อดีสำหรับครอบครัว",
+        "แปลว่ามีหาดเงียบ ๆ ใกล้บ้าน ครอบครัวนี้อยากอยู่ริมทะเลอยู่แล้ว",
+        "แปลว่ามีสี่ห้องนอนสองห้องน้ำ พอสำหรับพ่อแม่และลูกสามคน"
+      ],
+      "form": "case",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p27",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Which person is NOT generous?",
+      "choices": [
+        "Pim, who often pays for lunch when her friend has no money",
+        "Mr Dam, who gives free rice to his neighbours every year",
+        "Nok, who lets a new student use her books all term",
+        "Boy, who has ten oranges but tells his friends that he has none"
+      ],
+      "answer": 3,
+      "steps": [
+        "generous = ใจกว้าง ชอบแบ่งปัน",
+        "พิม คุณดำ และนก ให้เงิน ให้ข้าว ให้ยืมหนังสือ",
+        "บอยซ่อนส้มไว้ไม่แบ่ง จึงไม่ใช่คน generous"
+      ],
+      "trap": "อ่านแค่ว่าบอยมีส้มตั้งสิบลูก แล้วคิดว่าเขาให้เพื่อน",
+      "why": [
+        "พิมจ่ายค่าข้าวให้เพื่อนที่ไม่มีเงิน แบบนี้คือใจกว้าง",
+        "คุณดำแจกข้าวให้เพื่อนบ้านทุกปี แบบนี้คือใจกว้าง",
+        "นกให้นักเรียนใหม่ใช้หนังสือทั้งเทอม แบ่งของให้คนอื่นก็คือใจกว้าง",
+        "generous แปลว่าใจกว้าง บอยมีส้มสิบลูกแต่บอกว่าไม่มี แปลว่าไม่อยากแบ่ง"
+      ],
+      "form": "not",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p28",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A clinic notice says, \"The eye doctor is available only on Mondays.\" Today is Thursday, and Mali wants to see this doctor.\n\nWhen is the first day that she can go?",
+      "choices": [
+        "This Thursday",
+        "Next Monday",
+        "This Friday",
+        "Next Tuesday"
+      ],
+      "answer": 1,
+      "steps": [
+        "available = ว่าง พบได้",
+        "only on Mondays = เฉพาะวันจันทร์",
+        "วันนี้วันพฤหัส วันจันทร์ที่ใกล้ที่สุดคือวันจันทร์หน้า"
+      ],
+      "trap": "จำ available สลับเป็นไม่ว่าง หรืออ่านข้ามคำว่า only",
+      "why": [
+        "วันนี้วันพฤหัส ประกาศเขียนว่า only on Mondays (เฉพาะวันจันทร์) จึงยังพบไม่ได้",
+        "available แปลว่าว่าง พบได้ only on Mondays คือเฉพาะวันจันทร์ วันแรกที่พบได้จึงเป็นวันจันทร์หน้า",
+        "พรุ่งนี้เป็นวันศุกร์ หมอไม่ได้ว่างวันศุกร์ เพราะมี only (เฉพาะ) วันจันทร์",
+        "ถ้าคิดว่า available แปลว่าไม่ว่าง จะข้ามวันจันทร์ไปวันอังคาร แต่คำนี้แปลว่าว่าง"
+      ],
+      "form": "case",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p29",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The rules of this game are not ______. Even a child of five can learn them in a minute.",
+      "choices": [
+        "simple",
+        "complicated",
+        "clear",
+        "funny"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ Even a child of five can learn them (แม้แต่เด็กห้าขวบก็เรียนรู้ได้)",
+        "กติกาจึงง่าย คือไม่ยุ่งยาก",
+        "หน้าช่องว่างมี not แล้ว จึงเติมคำที่แปลว่ายุ่งยาก = complicated"
+      ],
+      "trap": "คิดว่ากติกาง่าย แล้วเติม simple ทันทีทั้งที่มี not",
+      "why": [
+        "simple แปลว่าง่าย พอรวมกับ not จะกลายเป็นไม่ง่าย ขัดกับเด็กห้าขวบที่เรียนรู้ได้ในหนึ่งนาที",
+        "complicated แปลว่าซับซ้อน รวมกับ not คือไม่ซับซ้อน เด็กห้าขวบจึงเรียนรู้ได้",
+        "clear แปลว่าชัดเจน ถ้ากติกาไม่ชัดเจน เด็กจะเรียนรู้ได้ยาก",
+        "funny แปลว่าตลก กติกาตลกหรือไม่ตลกไม่ทำให้เรียนรู้เร็วขึ้น"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p30",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "\"The hall was so ______ that some people had to listen from outside.\"\n\nWhich words fit the blank?\n\n(1) small\n(2) empty\n(3) crowded\n(4) full",
+      "choices": [
+        "(1), (2) and (4)",
+        "(3) and (4) only",
+        "(1) and (3) only",
+        "(1), (3) and (4)"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ so ... that (มากจน) ผลคือบางคนต้องฟังจากข้างนอก",
+        "คนต้องอยู่ข้างนอกเพราะข้างในไม่มีที่พอ",
+        "เล็ก คนแน่น หรือเต็ม ทำให้ที่ไม่พอ ส่วนว่างทำให้มีที่เหลือ"
+      ],
+      "trap": "คิดแค่เรื่องจำนวนคน จึงลืมว่าห้องเล็กก็ทำให้ที่ไม่พอ",
+      "why": [
+        "empty แปลว่าว่าง ถ้าห้องว่าง คนก็เข้าไปได้ และยังขาด crowded (คนแน่น)",
+        "crowded กับ full ถูกแล้ว แต่ small (เล็ก) ก็เป็นเหตุให้คนเข้าไม่หมดได้",
+        "small กับ crowded ถูกแล้ว แต่ full (เต็ม) ก็ทำให้คนต้องอยู่ข้างนอกเหมือนกัน",
+        "small เล็ก, crowded คนแน่น, full เต็ม ทั้งสามคำทำให้คนบางส่วนเข้าไปไม่ได้"
+      ],
+      "form": "statements",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p31",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "\"The swimming teacher could not find her glasses, so she could not ______ the names on the list.\"\n\nTon chose \"swim.\" Why is \"read\" better?",
+      "choices": [
+        "The clue is \"glasses,\" so the word is about seeing.",
+        "The clue is \"teacher,\" so the word is about school.",
+        "The clue is \"so,\" so the word must be an opposite.",
+        "The clue is \"swimming,\" so the word is about water."
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ could not find her glasses, so (หาแว่นไม่เจอ เลย...)",
+        "ไม่มีแว่นจึงมองตัวหนังสือไม่ชัด",
+        "สิ่งที่ทำกับ the names on the list (รายชื่อ) ไม่ได้ คืออ่าน = read"
+      ],
+      "trap": "เลือกคำที่เข้ากับหัวข้อว่ายน้ำ โดยไม่ชี้คำใบ้ที่เป็นเหตุ",
+      "why": [
+        "glasses แปลว่าแว่นตา หาแว่นไม่เจอ ผลก็คืออ่าน (read) ชื่อไม่ได้",
+        "teacher แปลว่าครู แต่เหตุที่อยู่หน้า so คือหาแว่นไม่เจอ",
+        "so แปลว่าเลย นำผล ไม่ได้บอกให้หาคำตรงข้าม คำที่กลับด้านคือ but",
+        "swimming แปลว่าว่ายน้ำ เป็นแค่หัวข้อ คนว่าย (swim) รายชื่อไม่ได้"
+      ],
+      "form": "reason",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p32",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The hospital café had sold all its food by noon, so my father went back to his bed ______.",
+      "choices": [
+        "ill",
+        "full",
+        "hungry",
+        "asleep"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำใบ้คือ had sold all its food (ขายอาหารหมดแล้ว) และ so (เลย)",
+        "ไปหาของกินแต่ไม่ได้กิน ผลคือยังหิว",
+        "hungry = หิว"
+      ],
+      "trap": "เห็น hospital กับ bed แล้วเลือก ill เพราะเข้ากับหัวข้อ",
+      "why": [
+        "ill แปลว่าป่วย เข้ากับโรงพยาบาล แต่คำใบ้คืออาหารหมด การซื้ออาหารไม่ได้ทำให้หายป่วยอยู่แล้ว",
+        "full แปลว่าอิ่ม ถ้าซื้ออาหารไม่ได้ก็ไม่อิ่ม",
+        "hungry แปลว่าหิว อาหารขายหมดแล้ว พ่อเลยกลับไปที่เตียงทั้งที่ยังหิว",
+        "asleep แปลว่าหลับอยู่ คนที่เดินกลับไปที่เตียงยังไม่ได้หลับ"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p33",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stimulusId": "con-bakery",
+      "stem": "What does \"slack\" mean in this story?",
+      "choices": [
+        "very dirty",
+        "too early",
+        "growing fast",
+        "not busy"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้อยู่ในประโยคถัดไป only two or three people came in (มีคนเข้าแค่สองสามคน)",
+        "ขนมปังเหลือจนต้องเอาไปให้ไก่",
+        "slack จึงแปลว่าซบเซา ลูกค้าน้อย"
+      ],
+      "trap": "หยุดอยู่ที่คำที่ไม่รู้จัก ไม่อ่านประโยคถัดไปที่เป็นคำใบ้",
+      "why": [
+        "แปลว่าสกปรกมาก เรื่องเล่าถึงไก่ก็จริง แต่ไก่เอาไว้กินขนมปังเก่า ไม่ได้อยู่ในร้าน",
+        "แปลว่าเช้าเกินไป การเปิดตีห้าเกิดทีหลัง ไม่ใช่ตอนแรก",
+        "แปลว่าโตเร็ว ถ้าโตเร็ว คงไม่มีขนมปังเหลือไปให้ไก่",
+        "แปลว่าไม่ยุ่ง ลูกค้าน้อย บางวันมีคนเข้าร้านแค่สองสามคน (only two or three people)"
+      ],
+      "form": "choose",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p34",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stimulusId": "con-bakery",
+      "stem": "How do we know that \"picked up\" means \"became better\" here?",
+      "choices": [
+        "The bread was lifted off the floor.",
+        "People now wait in a line at the door.",
+        "The owner sleeps less than before.",
+        "The chickens still eat the old bread."
+      ],
+      "answer": 1,
+      "steps": [
+        "ตอนแรก only two or three people (แค่สองสามคน) เข้าร้าน",
+        "ตอนนี้ there is already a queue at the door (มีคนต่อแถวหน้าประตู)",
+        "คนมากขึ้น Business has picked up จึงแปลว่าค้าขายดีขึ้น"
+      ],
+      "trap": "แปล picked up ว่าหยิบขึ้นทุกครั้ง โดยไม่ดูว่าประธานคือ business",
+      "why": [
+        "picked up แปลว่าหยิบขึ้นได้ แต่เรื่องนี้พูดถึง business (การค้า) ไม่มีใครหยิบขนมปังจากพื้น",
+        "queue แปลว่าแถวคนรอ มีคนต่อแถวหน้าร้าน แปลว่าขายดีขึ้น",
+        "เจ้าของนอนน้อยลงจริง แต่นอนน้อยไม่ได้บอกว่าร้านขายดีหรือไม่ดี",
+        "ไก่ได้กินขนมปังตอนร้านยังเงียบ ตรงนั้นบอกว่าขายไม่ดี ไม่ใช่ขายดีขึ้น"
+      ],
+      "form": "reason",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p35",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A sign in front of an old bridge says, \"Not suitable for heavy vehicles.\"\n\nWho must find another way?",
+      "choices": [
+        "Noi, who is carrying a heavy bag on foot",
+        "Kai, who is riding a bicycle to school",
+        "Boon, who is driving a truck full of sand",
+        "Lek, who is walking her dog to the park"
+      ],
+      "answer": 2,
+      "steps": [
+        "Not suitable for = ไม่เหมาะสำหรับ",
+        "heavy vehicles = ยานพาหนะที่หนัก ต้องครบทั้งหนักและเป็นยานพาหนะ",
+        "รถบรรทุกที่มีทรายเต็มคันครบทั้งสองอย่าง"
+      ],
+      "trap": "เห็นคำว่า heavy ในเรื่องของหน่อยแล้วเลือก ทั้งที่กระเป๋าไม่ใช่ยานพาหนะ",
+      "why": [
+        "หน่อยถือกระเป๋าหนัก (heavy) แต่เดินเท้า (on foot) ไม่ได้ใช้ยานพาหนะ",
+        "จักรยานเป็นยานพาหนะ (vehicle) แต่ไม่หนัก จึงข้ามได้",
+        "vehicles แปลว่ายานพาหนะ heavy แปลว่าหนัก รถบรรทุกทรายเป็นยานพาหนะที่หนัก",
+        "เล็กเดินจูงหมา ไม่ได้ขับยานพาหนะ ป้ายจึงไม่ได้พูดถึงเธอ"
+      ],
+      "form": "case",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p36",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Which group name fits its examples?",
+      "choices": [
+        "equipment, such as hoses and ladders",
+        "ingredients, such as pans and plates",
+        "vehicles, such as roads and bridges",
+        "furniture, such as doors and windows"
+      ],
+      "answer": 0,
+      "steps": [
+        "such as (เช่น) ข้างหลังต้องเป็นตัวอย่างของกลุ่มจริง ๆ",
+        "ถามทีละคู่ว่า กระทะเป็นวัตถุดิบไหม ถนนเป็นรถไหม ประตูเป็นเฟอร์นิเจอร์ไหม คำตอบคือไม่",
+        "สายน้ำกับบันไดเป็นอุปกรณ์ จึงเข้ากัน"
+      ],
+      "trap": "เลือกเพราะอยู่ในเรื่องเดียวกัน เช่น กระทะกับวัตถุดิบอยู่ในครัวเหมือนกัน",
+      "why": [
+        "equipment แปลว่าอุปกรณ์ สายน้ำและบันไดเป็นเครื่องมือทำงาน จึงเข้ากลุ่ม",
+        "ingredients แปลว่าวัตถุดิบอาหาร แต่กระทะกับจานเป็นของใช้ กินไม่ได้",
+        "vehicles แปลว่ายานพาหนะ แต่ถนนกับสะพานคือที่ที่รถวิ่ง ไม่ใช่รถ",
+        "furniture แปลว่าเฟอร์นิเจอร์ เช่น โต๊ะ เตียง ประตูกับหน้าต่างเป็นส่วนของบ้าน"
+      ],
+      "form": "match",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p37",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Fah wants to make an omelette. She has everything that she needs except one ingredient.\n\nWhat is missing?",
+      "choices": [
+        "the pan",
+        "the plate",
+        "the eggs",
+        "the stove"
+      ],
+      "answer": 2,
+      "steps": [
+        "ingredient = วัตถุดิบ ส่วนผสมของอาหาร",
+        "except one ingredient = ขาดวัตถุดิบไปหนึ่งอย่าง",
+        "กระทะ จาน เตา เป็นของใช้ มีแต่ไข่ที่อยู่ในอาหาร"
+      ],
+      "trap": "คิดถึงของที่ต้องใช้ทำไข่เจียวทั้งหมด โดยไม่แยกวัตถุดิบกับอุปกรณ์",
+      "why": [
+        "pan แปลว่ากระทะ ใช้ทำไข่เจียวก็จริง แต่เป็นอุปกรณ์ (equipment) กินไม่ได้",
+        "plate แปลว่าจาน ใช้ใส่อาหารที่เสร็จแล้ว ไม่ได้อยู่ในอาหาร",
+        "eggs แปลว่าไข่ เป็นของที่ใส่ในอาหาร ตรงกับ ingredient ที่แปลว่าวัตถุดิบ",
+        "stove แปลว่าเตา ใช้ให้ความร้อน เป็นอุปกรณ์ ไม่ใช่ส่วนผสม"
+      ],
+      "form": "reverse",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p38",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The flat is beautiful, but we cannot ______ it. The rent is more than we earn in a month.",
+      "choices": [
+        "afford",
+        "clean",
+        "describe",
+        "admire"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ The rent is more than we earn (ค่าเช่ามากกว่าที่เราหาได้)",
+        "เดาเป็นไทยว่า จ่ายไม่ไหว",
+        "cannot afford = ไม่มีเงินพอ"
+      ],
+      "trap": "อ่านแค่ประโยคแรก แล้วเลือกคำที่ใช้กับความสวย",
+      "why": [
+        "afford แปลว่ามีเงินพอจ่าย ค่าเช่ามากกว่าเงินที่หาได้ทั้งเดือน จึงจ่ายไม่ไหว",
+        "clean แปลว่าทำความสะอาด ค่าเช่าแพงไม่ทำให้ทำความสะอาดไม่ได้",
+        "describe แปลว่าบรรยาย คนพูดบอกไปแล้วว่าแฟลตสวย แปลว่าบรรยายได้",
+        "admire แปลว่าชื่นชม เขาชมว่าสวย แปลว่าชื่นชมได้"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p39",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Never leave a candle burning when you go out. There is always a ______ of fire.",
+      "choices": [
+        "lack",
+        "shape",
+        "need",
+        "risk"
+      ],
+      "answer": 3,
+      "steps": [
+        "ประโยคแรกเตือนว่า Never leave a candle burning (อย่าจุดเทียนทิ้งไว้)",
+        "เตือนเพราะอาจเกิดเรื่องไม่ดี คือไฟไหม้",
+        "โอกาสที่จะเกิดเรื่องไม่ดี = risk (ความเสี่ยง)"
+      ],
+      "trap": "เห็น candle กับ fire แล้วคิดแค่เรื่องไฟ โดยไม่ถามว่าประโยคหลังเป็นเหตุผลของอะไร",
+      "why": [
+        "lack แปลว่าการขาด a lack of fire คือไม่มีไฟ ไม่ใช่เหตุที่ต้องดับเทียน",
+        "shape แปลว่ารูปร่าง รูปร่างของไฟไม่ใช่เหตุผลที่ห้ามทิ้งเทียนไว้",
+        "need แปลว่าความจำเป็น a need of fire คือจำเป็นต้องมีไฟ ขัดกับคำเตือน",
+        "risk แปลว่าความเสี่ยง จุดเทียนทิ้งไว้ อาจเกิดไฟไหม้ได้"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p40",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "I first read this story in English. Last year a Thai ______ came out, so my father could enjoy it too.",
+      "choices": [
+        "author",
+        "version",
+        "library",
+        "language"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ in English (เป็นภาษาอังกฤษ) แล้วต่อมาเป็น a Thai ... (ไทย)",
+        "so my father could enjoy it too (พ่อเลยสนุกกับเรื่องนี้ได้ด้วย) เรื่องเดิมแต่เป็นภาษาไทย",
+        "เรื่องเดียวกันในอีกแบบหนึ่ง = version (ฉบับ)"
+      ],
+      "trap": "เห็น English กับ Thai แล้วรีบเลือก language",
+      "why": [
+        "author แปลว่าผู้เขียน นักเขียนไทยออกมา ไม่ได้ทำให้พ่ออ่านเรื่องเดิมได้",
+        "version แปลว่าฉบับ ฉบับภาษาไทยออกมา พ่อจึงอ่านได้ด้วย",
+        "library แปลว่าห้องสมุด คำนี้ไม่ใช้กับ came out (ออกวางขาย)",
+        "language แปลว่าภาษา ภาษาไทยมีมานานแล้ว ไม่ได้เพิ่งออกมาปีที่แล้ว"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p41",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "All six of us are free on Tuesday afternoon, so I will ______ a meeting for that time.",
+      "choices": [
+        "miss",
+        "arrange",
+        "forget",
+        "refuse"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ All six of us are free (เราทั้งหกคนว่าง) และ so (เลย)",
+        "ทุกคนว่าง ผลก็คือนัดประชุมได้",
+        "นัด จัด = arrange"
+      ],
+      "trap": "ไม่รู้จัก arrange แล้วเลือกคำที่คุ้นกว่าอย่าง miss ทั้งที่เหตุผลไม่เข้ากัน",
+      "why": [
+        "miss แปลว่าพลาด ไม่ได้เข้า ทุกคนว่างแล้วไม่มีเหตุต้องพลาด",
+        "arrange แปลว่าจัด นัดหมาย ทุกคนว่าง จึงนัดประชุมเวลานั้นได้",
+        "forget แปลว่าลืม การที่ทุกคนว่างไม่ใช่เหตุให้ลืม",
+        "refuse แปลว่าปฏิเสธ ถ้าปฏิเสธ แปลว่าไม่อยากประชุม ขัดกับที่ทุกคนว่าง"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p42",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Two people talk about their villages.\n\nA: \"There was a warning two days before the flood.\"\nB: \"There was no warning before the flood.\"\n\nIn which village did people have time to move their things?",
+      "choices": [
+        "In B, because someone told them early",
+        "In A, because there was no flood there",
+        "In B, because the flood was very small",
+        "In A, because someone told them early"
+      ],
+      "answer": 3,
+      "steps": [
+        "สิ่งที่ต่างกันคือ a warning กับ no warning",
+        "คำใบ้คือ two days before (สองวันก่อน) สิ่งที่มาก่อนเหตุร้ายและช่วยให้เตรียมตัวได้คือคำเตือน",
+        "หมู่บ้าน A รู้ล่วงหน้า จึงมีเวลาขนของ"
+      ],
+      "trap": "คิดว่า warning คือความเสียหาย จึงเลือกหมู่บ้านที่ไม่มี warning",
+      "why": [
+        "no warning แปลว่าไม่มีคำเตือน หมู่บ้าน B จึงไม่มีใครบอกก่อน",
+        "ประโยค A เขียนว่า before the flood แปลว่าหมู่บ้าน A ก็มีน้ำท่วม แค่รู้ก่อน",
+        "ประโยค B ไม่ได้บอกว่าน้ำมากหรือน้อย บอกแค่ว่าไม่มีคำเตือน",
+        "warning แปลว่าคำเตือน หมู่บ้าน A มีคนเตือนก่อนสองวัน จึงมีเวลาขนของ"
+      ],
+      "form": "compare",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p43",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A bus company says, \"Put all luggage, such as suitcases and big bags, under the bus.\"\n\nWhich of these is NOT luggage?",
+      "choices": [
+        "a bus seat",
+        "a travel bag",
+        "a large backpack",
+        "a box of clothes"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้คือ such as suitcases and big bags (เช่น กระเป๋าเดินทางและกระเป๋าใบใหญ่)",
+        "luggage จึงแปลว่าสัมภาระที่คนเอาไปตอนเดินทาง",
+        "ที่นั่งเป็นของรถ ผู้โดยสารไม่ได้ขนมา"
+      ],
+      "trap": "มองข้าม NOT แล้วเลือกสิ่งที่เป็นสัมภาระ",
+      "why": [
+        "bus seat แปลว่าที่นั่งบนรถ เป็นส่วนหนึ่งของรถ ไม่ใช่สัมภาระที่คนขนมา",
+        "travel bag แปลว่ากระเป๋าเดินทาง ตรงกับตัวอย่าง big bags (กระเป๋าใบใหญ่)",
+        "backpack แปลว่าเป้สะพายหลัง เป็นกระเป๋าที่ผู้โดยสารเอามา",
+        "box of clothes แปลว่ากล่องใส่เสื้อผ้า เป็นของที่คนขนไปด้วยตอนเดินทาง"
+      ],
+      "form": "not",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p44",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "I told my son three times that the pan was hot, but he \"ignored\" me and burned his hand.\n\nWhat does \"ignored me\" mean?",
+      "choices": [
+        "said thank you to me",
+        "helped me to cook",
+        "did not listen to me",
+        "believed what I said"
+      ],
+      "answer": 2,
+      "steps": [
+        "but (แต่) บอกว่าเตือนแล้ว แต่ผลไม่เป็นอย่างที่หวัง",
+        "คำใบ้คือ burned his hand (มือโดนลวก)",
+        "ignored จึงแปลว่าไม่สนใจ ไม่ฟัง"
+      ],
+      "trap": "เลือกสิ่งที่ลูกควรทำ แทนที่จะดูว่าเกิดอะไรขึ้นจริง",
+      "why": [
+        "แปลว่าขอบคุณฉัน คนที่ขอบคุณคำเตือนมักระวังตัว ไม่กลับด้านตาม but",
+        "แปลว่าช่วยฉันทำอาหาร เข้ากับกระทะ แต่ไม่ได้บอกว่าทำไมมือโดนลวกทั้งที่เตือนแล้ว",
+        "แปลว่าไม่ฟังฉัน เตือนสามครั้งแต่มือยังโดนลวก แปลว่าเขาไม่สนใจคำเตือน",
+        "แปลว่าเชื่อสิ่งที่ฉันพูด ถ้าเชื่อว่ากระทะร้อน เขาก็ไม่จับ"
+      ],
+      "form": "choose",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p45",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Krit broke his neighbour's window with a ball. His mother said, \"That was wrong. Go to her house and apologise.\"\n\nWhat should Krit say to the neighbour?",
+      "choices": [
+        "\"Your window was very old.\"",
+        "\"Please give me back my ball.\"",
+        "\"Who broke your window?\"",
+        "\"I am sorry about your window.\""
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ broke (ทำแตก) และ That was wrong (แบบนั้นผิด)",
+        "ทำผิดแล้วไปหาเจ้าของบ้าน ก็ต้องไปขอโทษ",
+        "apologise = say sorry"
+      ],
+      "trap": "ไม่รู้จัก apologise แล้วเดาว่าให้ไปเอาลูกบอลคืน",
+      "why": [
+        "แปลว่าหน้าต่างคุณเก่ามาก เป็นการแก้ตัว ไม่ใช่การขอโทษ",
+        "แปลว่าขอลูกบอลคืน กฤตอาจอยากได้บอล แต่แม่ไม่ได้สั่งให้ไปขอของ",
+        "แปลว่าใครทำหน้าต่างแตก กฤตรู้อยู่แล้วว่าตัวเองทำ ถามแบบนี้คือไม่ยอมรับผิด",
+        "แปลว่าผมขอโทษเรื่องหน้าต่าง apologise แปลว่าขอโทษ คนทำผิดต้องพูดแบบนี้"
+      ],
+      "form": "case",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p46",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A letter says, \"Only two people bought tickets for Sunday's boat tour, so we have cancelled it. We will return your money.\"\n\nWhat will happen on Sunday?",
+      "choices": [
+        "Two people will take the tour.",
+        "There will be no boat tour.",
+        "The tour will start later.",
+        "Tickets will cost less."
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ We will return your money (เราจะคืนเงินให้)",
+        "คืนเงินเพราะไม่มีทัวร์แล้ว",
+        "cancelled = ยกเลิกแล้ว"
+      ],
+      "trap": "อ่าน Only two people แล้วคิดว่ายังไปกันสองคน",
+      "why": [
+        "แปลว่าสองคนจะไปทัวร์ สองคนนี้ซื้อตั๋วแล้วก็จริง แต่กำลังจะได้เงินคืน",
+        "cancelled แปลว่ายกเลิก บริษัทคืนเงินให้ วันอาทิตย์จึงไม่มีทัวร์",
+        "แปลว่าทัวร์จะเริ่มช้าลง ถ้าแค่เลื่อนเวลา ก็ไม่ต้องคืนเงิน",
+        "แปลว่าตั๋วจะถูกลง จดหมายพูดถึงการคืนเงิน ไม่ได้พูดถึงการลดราคา"
+      ],
+      "form": "case",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p47",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "We did not count everyone, but we \"estimate\" that about three hundred people came to the fair.\n\nWhat does \"estimate\" mean?",
+      "choices": [
+        "count one by one",
+        "hope very strongly",
+        "make a careful guess",
+        "tell everyone a lie"
+      ],
+      "answer": 2,
+      "steps": [
+        "but (แต่) บอกว่าไม่ได้นับ แต่ยังบอกตัวเลขได้",
+        "คำใบ้คือ about three hundred (ประมาณสามร้อย)",
+        "estimate จึงแปลว่าประมาณ คาดคะเน"
+      ],
+      "trap": "เห็นตัวเลขแล้วคิดว่าต้องนับ ทั้งที่ประโยคแรกบอกว่าไม่ได้นับทุกคน",
+      "why": [
+        "แปลว่านับทีละคน ประโยคบอกแล้วว่า We did not count everyone",
+        "แปลว่าหวังมาก งานจบไปแล้ว (came) จึงไม่ต้องหวังว่าคนจะมา",
+        "แปลว่าคาดคะเนอย่างรอบคอบ ไม่ได้นับทุกคน และใช้คำว่า about (ประมาณ)",
+        "แปลว่าโกหกทุกคน คนพูดบอกตรง ๆ ว่าไม่ได้นับ จึงไม่ได้หลอก"
+      ],
+      "form": "choose",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p48",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The police think that Mr Korn took the money, but they have no ______. Nobody saw him, and the money was not in his house.",
+      "choices": [
+        "evidence",
+        "uniforms",
+        "prisons",
+        "doubts"
+      ],
+      "answer": 0,
+      "steps": [
+        "but (แต่) บอกว่าตำรวจคิดแบบนั้น แต่ยังขาดบางอย่าง",
+        "คำใบ้คือ Nobody saw him (ไม่มีใครเห็น) และ the money was not in his house (ไม่มีเงินในบ้าน)",
+        "สิ่งที่ใช้พิสูจน์ = evidence (หลักฐาน)"
+      ],
+      "trap": "เลือกคำที่อยู่ในเรื่องตำรวจ โดยไม่อ่านประโยคที่สอง",
+      "why": [
+        "evidence แปลว่าหลักฐาน ไม่มีใครเห็น และไม่เจอเงินที่บ้าน ก็คือไม่มีหลักฐาน",
+        "uniforms แปลว่าเครื่องแบบ เข้ากับตำรวจ แต่การไม่มีคนเห็นไม่เกี่ยวกับเครื่องแบบ",
+        "prisons แปลว่าเรือนจำ เข้ากับเรื่องตำรวจ แต่ประโยคหลังพูดเรื่องไม่มีใครเห็น",
+        "doubts แปลว่าความสงสัย ไม่มีข้อสงสัยคือมั่นใจ แต่ประโยคหลังบอกว่าหาอะไรไม่เจอเลย"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p49",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Ploy wanted to leave her course. She said later, \"My friend Fon encouraged me, so I stayed and finished it.\"\n\nWhat did Fon say to Ploy?",
+      "choices": [
+        "\"It is too hard. Stop now.\"",
+        "\"I do not like this course.\"",
+        "\"You can do it. Keep trying!\"",
+        "\"When did your course begin?\""
+      ],
+      "answer": 2,
+      "steps": [
+        "คำใบ้คือ so I stayed and finished it (ฉันเลยอยู่ต่อและเรียนจบ)",
+        "คำพูดของฝนทำให้พลอยไม่เลิก",
+        "encouraged = ให้กำลังใจ"
+      ],
+      "trap": "เห็น wanted to leave แล้วเลือกคำพูดที่เข้ากับการเลิก โดยไม่ดูผลท้ายประโยค",
+      "why": [
+        "แปลว่ายากเกินไป หยุดเถอะ คำพูดนี้ชวนให้เลิก แต่พลอยเรียนจนจบ",
+        "แปลว่าฉันไม่ชอบวิชานี้ ไม่ได้ช่วยให้พลอยอยากเรียนต่อ",
+        "แปลว่าเธอทำได้ พยายามต่อไป คำพูดแบบนี้คือให้กำลังใจ พลอยจึงเรียนต่อจนจบ",
+        "แปลว่าวิชานี้เริ่มเมื่อไร เป็นแค่คำถาม ไม่ได้ทำให้พลอยเปลี่ยนใจ"
+      ],
+      "form": "reverse",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p50",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Although I had not seen my old teacher for twenty years, I ______ her at once and called her name.",
+      "choices": [
+        "recognised",
+        "forgot",
+        "avoided",
+        "doubted"
+      ],
+      "answer": 0,
+      "steps": [
+        "Although (ถึงแม้) ไม่เจอกันยี่สิบปี ปกติน่าจะจำไม่ได้ เรื่องจึงกลับด้านเป็นจำได้",
+        "คำใบ้คือ called her name (เรียกชื่อ)",
+        "จำได้ = recognised"
+      ],
+      "trap": "เห็น twenty years แล้วเลือก forgot ตามที่คิดว่าปกติควรเป็น",
+      "why": [
+        "recognised แปลว่าจำได้ว่าเป็นใคร ไม่เจอกันยี่สิบปีแต่จำได้ทันทีและเรียกชื่อ",
+        "forgot แปลว่าลืม ถ้าลืมก็เรียกชื่อไม่ได้ และไม่กลับด้านตาม Although",
+        "avoided แปลว่าหลบ คนที่หลบจะไม่เรียกชื่อให้หันมา",
+        "doubted แปลว่าสงสัย ไม่แน่ใจ ขัดกับ at once (ทันที)"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p51",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A notice says, \"Do not keep fuels, such as petrol, near the kitchen fire.\"\n\nWhich of these are fuels?\n\n(1) cooking gas\n(2) drinking water\n(3) diesel oil\n(4) cooking pots",
+      "choices": [
+        "(1) and (4)",
+        "(2) and (3)",
+        "(1), (2) and (3)",
+        "(1) and (3)"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ such as petrol (เช่น น้ำมันเบนซิน) และ near the kitchen fire (ใกล้ไฟในครัว)",
+        "ป้ายห้ามเพราะของพวกนี้ติดไฟได้",
+        "แก๊สหุงต้มกับน้ำมันดีเซลติดไฟได้ จึงเป็น fuels"
+      ],
+      "trap": "ดูแค่ว่าน้ำมันเบนซินเป็นของเหลว แล้วนับน้ำดื่มด้วย",
+      "why": [
+        "แก๊สหุงต้มถูกแล้ว แต่ cooking pots คือหม้อ อยู่ในครัวแต่ไม่ใช่เชื้อเพลิง",
+        "น้ำมันดีเซลถูกแล้ว แต่ drinking water คือน้ำดื่ม เป็นของเหลวที่ไม่ติดไฟ",
+        "แก๊สกับดีเซลถูกแล้ว แต่น้ำดื่มไม่ติดไฟ ไม่ต้องกลัวว่าจะอยู่ใกล้เตา",
+        "fuels แปลว่าเชื้อเพลิง แก๊สหุงต้มและน้ำมันดีเซลติดไฟได้เหมือนน้ำมันเบนซิน"
+      ],
+      "form": "statements",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p52",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "It did not rain for four months, so the farmers lost most of their ______, such as rice and corn.",
+      "choices": [
+        "tools",
+        "crops",
+        "animals",
+        "customers"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้ที่หนึ่งคือ so (เลย) ฝนไม่ตกสี่เดือน ผลจึงไม่ดี",
+        "คำใบ้ที่สองคือ such as rice and corn (เช่น ข้าวและข้าวโพด)",
+        "ของที่ปลูกในไร่นา = crops"
+      ],
+      "trap": "ใช้คำใบ้แค่เรื่องฝน แล้วเลือก animals โดยไม่ดูตัวอย่างท้ายประโยค",
+      "why": [
+        "tools แปลว่าเครื่องมือ ฝนไม่ตกไม่ทำให้เครื่องมือหาย และข้าวไม่ใช่เครื่องมือ",
+        "crops แปลว่าพืชผลที่ปลูก ข้าวกับข้าวโพดเป็นพืชผล ฝนไม่ตกจึงเสียหาย",
+        "animals แปลว่าสัตว์ ขาดน้ำก็ตายได้ แต่ตัวอย่างคือข้าวกับข้าวโพด",
+        "customers แปลว่าลูกค้า เสียลูกค้าได้ แต่ข้าวกับข้าวโพดไม่ใช่คน"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p53",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Dan has practised every day for three months, so he feels \"confident\" about his driving test.\n\nWhat does \"confident\" mean?",
+      "choices": [
+        "afraid that he will fail",
+        "sure that he will do well",
+        "too tired to drive a car",
+        "angry about the long wait"
+      ],
+      "answer": 1,
+      "steps": [
+        "คำใบ้คือ practised every day for three months (ฝึกทุกวันสามเดือน)",
+        "so (เลย) นำผลที่ไปทางเดียวกัน ฝึกมากก็ทำได้ดี",
+        "confident จึงแปลว่ามั่นใจ"
+      ],
+      "trap": "คิดถึงความรู้สึกก่อนสอบทั่วไปว่ากลัว โดยไม่ดูเหตุที่อยู่หน้า so",
+      "why": [
+        "แปลว่ากลัวสอบตก ฝึกมามากแล้วใช้ so ผลควรเป็นเรื่องดี",
+        "แปลว่ามั่นใจว่าจะทำได้ดี ฝึกทุกวันสามเดือน ผลจึงเป็นความมั่นใจ",
+        "แปลว่าเหนื่อยเกินกว่าจะขับ ประโยคบอกว่าฝึก ไม่ได้บอกว่าเหนื่อย",
+        "แปลว่าโกรธที่รอนาน สามเดือนนั้นเขาฝึก ไม่ได้รอ"
+      ],
+      "form": "choose",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p54",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "This bird is \"rare.\" Some people wait in the forest for years before they see one.\n\nWhat does \"rare\" mean?",
+      "choices": [
+        "easy to find",
+        "very noisy",
+        "afraid of water",
+        "not often seen"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้อยู่ในประโยคที่สอง wait for years before they see one (รอเป็นปีกว่าจะเห็น)",
+        "รอนานเพราะมีน้อย เจอยาก",
+        "rare = หายาก"
+      ],
+      "trap": "ประโยคแรกไม่มีคำเชื่อมให้เห็น จึงเดามั่วโดยไม่อ่านประโยคถัดไป",
+      "why": [
+        "แปลว่าหาง่าย ถ้าหาง่ายก็ไม่ต้องรอเป็นปี",
+        "แปลว่าเสียงดังมาก ประโยคหลังพูดถึงการรอ ไม่ได้พูดถึงเสียง",
+        "แปลว่ากลัวน้ำ ไม่มีคำไหนพูดถึงน้ำ",
+        "แปลว่าไม่ค่อยได้เห็น ต้องรอเป็นปีกว่าจะเจอสักตัว rare จึงแปลว่าหายาก"
+      ],
+      "form": "choose",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p55",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Call someone to look at this pipe. It is \"leaking,\" and there is water all over the kitchen floor.\n\nWhat does \"leaking\" mean?",
+      "choices": [
+        "letting water come out",
+        "keeping the water hot",
+        "working as it should",
+        "making a loud noise"
+      ],
+      "answer": 0,
+      "steps": [
+        "คำใบ้ที่หนึ่งคือ Call someone (เรียกคนมาดู) แปลว่าท่อมีปัญหา",
+        "คำใบ้ที่สองคือ water all over the kitchen floor (น้ำเต็มพื้นครัว)",
+        "leaking จึงแปลว่ารั่ว"
+      ],
+      "trap": "เลือกปัญหาที่ท่อมีได้ เช่น เสียงดัง โดยไม่ดูว่าน้ำอยู่บนพื้น",
+      "why": [
+        "แปลว่าปล่อยให้น้ำไหลออกมา น้ำเต็มพื้นครัว ท่อจึงรั่ว",
+        "แปลว่าทำให้น้ำร้อน น้ำบนพื้นไม่ได้บอกว่าร้อนหรือเย็น",
+        "แปลว่าทำงานตามปกติ ถ้าปกติก็ไม่ต้องเรียกคนมาดู",
+        "แปลว่าส่งเสียงดัง ท่อเสียอาจมีเสียง แต่คำใบ้คือน้ำบนพื้น"
+      ],
+      "form": "choose",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p56",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A radio says, \"The storm is very close, and the wind is dangerous. Find shelter now and stay there until the storm is over.\"\n\nWhere should people go?",
+      "choices": [
+        "Under a tall tree in an open field",
+        "Onto a small boat on the river",
+        "Into a strong building with a roof",
+        "Out to the road to watch the sky"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำใบ้คือ the wind is dangerous (ลมเป็นอันตราย) และ stay there until the storm is over (อยู่ที่นั่นจนพายุผ่านไป)",
+        "ที่ที่อยู่แล้วปลอดภัยจากพายุ = shelter",
+        "อาคารแข็งแรงที่มีหลังคาเป็นที่เดียวที่กันลมได้"
+      ],
+      "trap": "คิดว่าใต้ต้นไม้หลบฝนได้ก็พอ โดยไม่ดูว่าประกาศเตือนเรื่องลม",
+      "why": [
+        "แปลว่าใต้ต้นไม้สูงกลางทุ่ง ลมแรงทำให้ต้นไม้ล้มได้ จึงไม่ปลอดภัย",
+        "แปลว่าลงเรือเล็กในแม่น้ำ เรือเล็กล่มได้ตอนลมแรง",
+        "แปลว่าเข้าไปในอาคารแข็งแรงที่มีหลังคา shelter แปลว่าที่หลบภัย ที่นี่กันทั้งลมและฝนได้",
+        "แปลว่าออกไปดูฟ้าที่ถนน อยู่กลางแจ้งไม่มีอะไรกันลมและฝน"
+      ],
+      "form": "case",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p57",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A museum sign says, \"Every Monday: a 20% discount for students. Show your card and save money!\"\n\nA normal ticket is 100 baht. How much does a student with a card pay on Monday?",
+      "choices": [
+        "20 baht",
+        "100 baht",
+        "120 baht",
+        "80 baht"
+      ],
+      "answer": 3,
+      "steps": [
+        "คำใบ้คือ save money (ประหยัดเงิน) discount จึงทำให้จ่ายน้อยลง",
+        "20% ของ 100 บาท = 20 บาท",
+        "100 - 20 = 80 บาท"
+      ],
+      "trap": "ไม่รู้ว่า discount คือส่วนลด จึงตอบ 20 หรือเอาไปบวก",
+      "why": [
+        "20 บาทคือส่วนที่ลดให้ ไม่ใช่เงินที่ต้องจ่าย",
+        "100 บาทคือราคาปกติ แต่นักเรียนที่มีบัตรได้ลดในวันจันทร์",
+        "เอา 20 ไปบวกเพิ่ม ขัดกับ save money (ประหยัดเงิน)",
+        "discount แปลว่าส่วนลด ลด 20% จาก 100 บาท คือลด 20 บาท เหลือ 80 บาท"
+      ],
+      "form": "count",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p58",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A: \"Last Monday, Dan left his lunch at home.\"\nB: \"Dan has a habit of leaving his lunch at home. His wife brings it to him almost every week.\"\n\nWhat is the difference?",
+      "choices": [
+        "In B, Dan did it on only one day.",
+        "In B, Dan does it again and again.",
+        "In A, Dan does it again and again.",
+        "In A, Dan does not like his lunch."
+      ],
+      "answer": 1,
+      "steps": [
+        "A พูดถึงวันจันทร์ที่แล้ววันเดียว",
+        "B มีคำใบ้ almost every week (เกือบทุกสัปดาห์) แปลว่าเกิดซ้ำ ๆ",
+        "habit = นิสัยที่ทำจนเคยชิน"
+      ],
+      "trap": "เห็นว่าทั้งสองประโยคพูดเรื่องลืมอาหารเหมือนกัน แล้วไม่ดูว่าเกิดบ่อยแค่ไหน",
+      "why": [
+        "ทำวันเดียวคือประโยค A เพราะเขียนว่า Last Monday (วันจันทร์ที่แล้ว)",
+        "habit แปลว่านิสัยที่ทำบ่อยจนเคยชิน คำใบ้คือ almost every week (เกือบทุกสัปดาห์)",
+        "ประโยค A เล่าเรื่องวันจันทร์ที่แล้ววันเดียว ไม่ได้บอกว่าทำบ่อย",
+        "ประโยค A บอกว่าลืมอาหารไว้ที่บ้าน ไม่ได้บอกว่าไม่ชอบ"
+      ],
+      "form": "compare",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p59",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "The owner of a shop says, \"Ben is my most reliable worker.\"\n\nWhat has she seen Ben do?",
+      "choices": [
+        "He comes every day and does what he promised.",
+        "He works very fast but often comes to work late.",
+        "He knows many jokes and makes the others laugh.",
+        "He says yes to every job and then forgets them."
+      ],
+      "answer": 0,
+      "steps": [
+        "reliable = ไว้ใจได้ พึ่งได้ทุกครั้ง",
+        "หาสิ่งที่ทำให้พึ่งได้ ไม่ใช่แค่ข้อดีทั่วไป",
+        "comes every day (มาทุกวัน) และ does what he promised (ทำตามที่รับปาก)"
+      ],
+      "trap": "เลือกข้อดีข้อไหนก็ได้ของคนทำงาน โดยไม่ถามว่าพึ่งได้ทุกครั้งไหม",
+      "why": [
+        "reliable แปลว่าไว้ใจได้ มาทุกวันและทำตามที่พูด เจ้าของร้านจึงพึ่งเขาได้",
+        "ทำงานเร็วเป็นข้อดี แต่มาสายบ่อย พึ่งไม่ได้ทุกวัน จึงไม่ใช่ reliable",
+        "แบบนี้คือคนตลก คนตลกอาจพึ่งได้หรือไม่ได้ก็ได้",
+        "รับปากแล้วลืม ตรงข้ามกับคนที่ไว้ใจได้"
+      ],
+      "form": "reverse",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p60",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Fah asks two people about the last bus. One says, \"It leaves at ten.\" The other says, \"It leaves at eleven.\"\n\nWhat kind of answers did she get?",
+      "choices": [
+        "accurate",
+        "familiar",
+        "conflicting",
+        "reluctant"
+      ],
+      "answer": 2,
+      "steps": [
+        "ข้อนี้ไม่มี because หรือ but ต้องเล่าเรื่องเป็นไทยเอง",
+        "คนหนึ่งบอกสี่ทุ่ม อีกคนบอกห้าทุ่ม คือไม่ตรงกัน",
+        "ไม่ตรงกัน = conflicting"
+      ],
+      "trap": "คิดว่าคนท้องถิ่นต้องรู้ดี แล้วเลือก accurate โดยไม่เทียบสองคำตอบ",
+      "why": [
+        "accurate แปลว่าถูกต้อง รถเที่ยวสุดท้ายมีเที่ยวเดียว สองเวลาจึงถูกทั้งคู่ไม่ได้",
+        "familiar แปลว่าคุ้นเคย ไม่มีส่วนไหนบอกว่าฟ้าเคยได้ยินคำตอบนี้มาก่อน",
+        "conflicting แปลว่าไม่ตรงกัน คนหนึ่งบอกสี่ทุ่ม อีกคนบอกห้าทุ่ม รถเที่ยวสุดท้ายมีเที่ยวเดียว",
+        "reluctant แปลว่าไม่ค่อยเต็มใจ ใช้กับคน และทั้งสองคนก็ตอบทันที"
+      ],
+      "form": "case",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p61",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "This kitchen scale is not ______: it shows two kilos when there is nothing on it.",
+      "choices": [
+        "broken",
+        "accurate",
+        "heavy",
+        "empty"
+      ],
+      "answer": 1,
+      "steps": [
+        "ข้างหลังเครื่องหมาย : คือคำอธิบาย ไม่มีของแต่ขึ้นสองกิโล แปลว่าตัวเลขผิด",
+        "เดาเป็นไทยว่า ไม่แม่นยำ",
+        "หน้าช่องว่างมี not แล้ว จึงเติมแค่แม่นยำ = accurate"
+      ],
+      "trap": "รู้ว่าตาชั่งเสีย แล้วเติม broken ทันที โดยลืม not",
+      "why": [
+        "broken แปลว่าเสีย ตาชั่งเสียจริง แต่ประโยคมี not แล้ว เติมเข้าไปจะกลายเป็นไม่เสีย",
+        "accurate แปลว่าแม่นยำ มี not อยู่หน้า จึงเป็นไม่แม่นยำ ไม่มีของแต่ขึ้นสองกิโล",
+        "heavy แปลว่าหนัก เข้ากับเรื่องกิโล แต่หลังเครื่องหมาย : พูดถึงตัวเลขที่ผิด ไม่ใช่น้ำหนักของตาชั่ง",
+        "empty แปลว่าว่าง not empty คือมีของอยู่ ขัดกับ nothing on it (ไม่มีอะไรอยู่บนนั้น)"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p62",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "Fresh fish is ______ in this mountain village. The sea is far away, and only one small truck brings some each month.",
+      "choices": [
+        "common",
+        "familiar",
+        "complicated",
+        "scarce"
+      ],
+      "answer": 3,
+      "steps": [
+        "ไม่มีคำเชื่อม คำใบ้อยู่ในประโยคที่สอง",
+        "only one small truck ... each month (รถเล็กแค่คันเดียวต่อเดือน) แปลว่าปลามีน้อย",
+        "มีน้อย หายาก = scarce"
+      ],
+      "trap": "อ่านแค่ประโยคแรก ซึ่งเติมคำไหนก็ดูได้ แล้วเดาจากความคุ้นตา",
+      "why": [
+        "common แปลว่ามีทั่วไป เจอบ่อย ถ้าเดือนหนึ่งมาคันเดียวก็ไม่ใช่ของที่มีทั่วไป",
+        "familiar แปลว่าคุ้นเคย ปลาที่นาน ๆ มาครั้งหนึ่งไม่ใช่ของที่คนที่นี่คุ้น",
+        "complicated แปลว่าซับซ้อน ใช้กับเรื่องหรือวิธีทำ ปลาไม่ได้ซับซ้อนเพราะอยู่ไกลทะเล",
+        "scarce แปลว่าหายาก มีไม่พอ เดือนหนึ่งมีรถเล็กมาคันเดียว ปลาสดจึงมีน้อย"
+      ],
+      "form": "gap",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p63",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A: \"Tam was reluctant to sing.\"\nB: \"Tam refused to sing.\"\n\nWhat is the difference?",
+      "choices": [
+        "Only in B did Tam say no to singing.",
+        "Only in A did Tam say no to singing.",
+        "Only in B was Tam happy to sing.",
+        "Only in A was Tam happy to sing."
+      ],
+      "answer": 0,
+      "steps": [
+        "reluctant = ลังเล ไม่ค่อยเต็มใจ แต่ยังไม่ได้บอกว่าไม่ทำ",
+        "refused = ปฏิเสธ ไม่ยอมทำ",
+        "สองคำไปทางเดียวกัน แต่ refused หนักกว่า"
+      ],
+      "trap": "เห็นว่าทั้งสองคำแปลว่าไม่อยากทำ แล้วคิดว่าใช้แทนกันได้",
+      "why": [
+        "refused แปลว่าไม่ยอม คือบอกปฏิเสธไปแล้ว ส่วน reluctant แปลว่าไม่ค่อยเต็มใจ อาจยอมร้องทีหลังก็ได้",
+        "สลับกัน reluctant แปลว่าลังเล ไม่ค่อยเต็มใจ ยังไม่ได้ปฏิเสธ คำที่แปลว่าไม่ยอมคือ refused",
+        "refused แปลว่าไม่ยอมร้อง คนที่ไม่ยอมร้องไม่ได้อยากร้อง",
+        "reluctant แปลว่าไม่ค่อยเต็มใจ แทมใน A จึงไม่ได้อยากร้องเหมือนกัน"
+      ],
+      "form": "compare",
+      "unit": "vocab-context"
+    },
+    {
+      "id": "vocab-context-p64",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.in-context",
+      "stem": "A notice says, \"Bus 8 has a new route from today. It does not go past the hospital any more.\"\n\nWho must change their plan?",
+      "choices": [
+        "Kai, who takes Bus 5 to see a friend at the hospital",
+        "Lek, who walks past the hospital on her way to school",
+        "Nan, who takes Bus 8 to see a doctor at the hospital",
+        "Pim, who drives to the hospital in her own car each day"
+      ],
+      "answer": 2,
+      "steps": [
+        "route = เส้นทาง",
+        "does not go past the hospital any more (ไม่ผ่านโรงพยาบาลแล้ว)",
+        "คนที่เดือดร้อนต้องครบสองอย่าง คือนั่งสาย 8 และไปโรงพยาบาล"
+      ],
+      "trap": "เห็นคำว่า hospital ในตัวเลือกแล้วเลือกเลย โดยไม่ดูว่านั่งรถสายไหน",
+      "why": [
+        "ไก่ไปโรงพยาบาลเหมือนกัน แต่นั่งสาย 5 ประกาศพูดถึงสาย 8 เท่านั้น",
+        "เล็กเดินไป ไม่ได้นั่งรถสาย 8 เส้นทางรถเปลี่ยนจึงไม่เกี่ยวกับเธอ",
+        "route แปลว่าเส้นทาง รถสาย 8 ไม่ผ่านโรงพยาบาลแล้ว แนนจึงต้องไปทางอื่น",
+        "พิมขับรถเอง เลือกทางเองได้ เส้นทางของรถเมล์จึงไม่กระทบ"
+      ],
+      "form": "case",
+      "unit": "vocab-context"
+    }
+  ]
+}

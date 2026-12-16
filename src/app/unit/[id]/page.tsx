@@ -7,7 +7,7 @@ import { SKILLS } from '@/engine/taxonomy';
 import { NEW_UNIT, unitOpen } from '@/engine/units';
 import { requireUser } from '@/server/current-user';
 import { db } from '@/server/db';
-import { endOfDay, getProfile, unitProgress } from '@/server/study';
+import { endOfDay, getProfile, unitPracticeLeft, unitProgress } from '@/server/study';
 import { thaiDate } from '@/ui/format';
 import { UnitRunner } from '@/ui/UnitRunner';
 
@@ -28,5 +28,5 @@ export default async function Page({ params }: Props): Promise<ReactNode> {
   // A passed unit opens on its status; a failed test opens on another worked example.
   const at = p.stage > 0 ? steps.length : p.tries > 0 ? 'again' : Math.min(p.step, steps.length);
   const place = unitPlace(id);
-  return <UnitRunner topic={place === null ? '' : `${SKILLS[skill].nameTh} บทที่ ${String(place.n)}${COMPLETE_TOPICS.includes(skill) ? ` จาก ${String(place.total)}` : ''}`} unit={{ id, skill, title, goal, minutes, steps, again, stimuli, source }} at={at} stage={p.stage} waiting={waiting} />;
+  return <UnitRunner topic={place === null ? '' : `${SKILLS[skill].nameTh} บทที่ ${String(place.n)}${COMPLETE_TOPICS.includes(skill) ? ` จาก ${String(place.total)}` : ''}`} unit={{ id, skill, title, goal, minutes, steps, again, stimuli, source }} at={at} stage={p.stage} waiting={waiting} left={await unitPracticeLeft(db(), user.id, id)} />;
 }

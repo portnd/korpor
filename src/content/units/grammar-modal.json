@@ -1,0 +1,1400 @@
+{
+  "id": "grammar-modal",
+  "skill": "en-grammar",
+  "order": 1107,
+  "title": "ทำได้ ต้องทำ ห้ามทำ ไม่จำเป็น: can, must, must not, don't have to",
+  "minutes": 15,
+  "goal": "เลือก can, may, should, must, used to ได้ตรงความหมาย และต่อกริยาข้างหลังได้ถูกรูป",
+  "patterns": [
+    "en-grammar.modal"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "You _____ touch that wire. It can kill you.",
+        "options": [
+          {
+            "text": "don't have to",
+            "why": "don't have to แปลว่า ไม่จำเป็นต้อง คือจะจับก็ได้ ไม่จับก็ได้ แต่สายไฟเส้นนี้จับแล้วตายได้"
+          },
+          {
+            "text": "should",
+            "why": "should แปลว่า ควร กลายเป็นแนะนำให้ไปจับสายไฟ"
+          },
+          {
+            "text": "must not",
+            "why": "must not แปลว่า ห้าม แปลว่า ห้ามจับสายไฟเส้นนั้น มันทำให้ตายได้"
+          },
+          {
+            "text": "may",
+            "why": "may แปลว่า อาจจะ หรืออนุญาตให้ทำ ขัดกับเรื่องอันตราย"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ตัวช่วยตามด้วยกริยารูปเฉย ๆ เสมอ",
+      "paragraphs": [
+        "can (สามารถ) must (ต้อง) should (ควร) may กับ might (อาจจะ) will (จะ) could (รูปอดีตของ can) เป็นกริยาช่วย คือคำที่วางหน้ากริยาอีกตัวเพื่อเพิ่มความหมาย บทนี้จะเรียกสั้น ๆ ว่าตัวช่วย",
+        "หลังตัวช่วยใช้ V1 เฉย ๆ ไม่เติม s ไม่เติม ing ไม่มี to และตัวช่วยเองก็ไม่เติม s แม้ประธานเป็นคนเดียว",
+        "ที่ต้องมี to คือ have to (ต้อง) ought to (ควร) กับ used to (เคย) เพราะ to เป็นส่วนหนึ่งของคำ"
+      ],
+      "table": {
+        "head": [
+          "ผิด",
+          "ผิดตรงไหน",
+          "ถูก"
+        ],
+        "rows": [
+          [
+            "She can drives.",
+            "หลัง can ห้ามเติม s",
+            "She can drive. เธอขับรถได้"
+          ],
+          [
+            "He musts go.",
+            "must ไม่เติม s",
+            "He must go. เขาต้องไป"
+          ],
+          [
+            "You should to rest.",
+            "หลัง should ไม่มี to",
+            "You should rest. คุณควรพัก"
+          ],
+          [
+            "I will can help you.",
+            "ตัวช่วยสองตัวติดกันไม่ได้",
+            "I will be able to help you. ฉันจะช่วยคุณได้"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Nok must _____ the house at six. (leave / leaves)\nนกต้องออกจากบ้านหกโมง",
+          "notes": [
+            "ประธาน Nok คนเดียว ปกติกริยาต้องมี s",
+            "แต่มี must นำหน้า กริยาจึงเป็นรูปเฉย ๆ"
+          ],
+          "answer": "Nok must leave the house at six."
+        },
+        {
+          "show": "Nok has _____ the house at six. (leave / to leave)\nนกต้องออกจากบ้านหกโมง",
+          "notes": [
+            "has to แปลว่าต้อง เหมือน must แต่ต้องมี to",
+            "ประธานคนเดียวใช้ has to หลายคนใช้ have to"
+          ],
+          "answer": "Nok has to leave the house at six. ความหมายเกือบเท่า must แต่ has to มี to"
+        },
+        {
+          "show": "This road may _____ dangerous at night. (is / be)\nถนนเส้นนี้ตอนกลางคืนอาจอันตราย",
+          "notes": [
+            "dangerous (อันตราย) เป็นคำคุณศัพท์ ต้องมี be",
+            "รูปเฉย ๆ ของ is, am, are คือ be"
+          ],
+          "answer": "This road may be dangerous at night."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "แต่ละตัวแปลว่าอะไร ใช้ตอนไหน",
+      "paragraphs": [
+        "เลือกตัวช่วยจากความหมาย ให้อ่านทั้งสองประโยคในโจทย์ก่อน แล้วถามว่าผู้พูดกำลังบอกว่าทำได้ ต้องทำ ควรทำ หรือแค่อาจจะ"
+      ],
+      "table": {
+        "head": [
+          "ตัวช่วย",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "can",
+            "ทำได้ ทำเป็น",
+            "He can cook. เขาทำอาหารเป็น"
+          ],
+          [
+            "could",
+            "ทำได้ (ในอดีต) หรือขอร้องสุภาพ",
+            "She could read at four. เธออ่านหนังสือได้ตั้งแต่สี่ขวบ / Could you help me? ช่วยฉันหน่อยได้ไหม"
+          ],
+          [
+            "may",
+            "อาจจะ หรือขออนุญาต",
+            "He may be late. เขาอาจมาสาย / May I sit here? ขอนั่งตรงนี้ได้ไหม"
+          ],
+          [
+            "might",
+            "อาจจะ เหมือน may",
+            "She might know. เธออาจจะรู้"
+          ],
+          [
+            "should",
+            "ควร เป็นคำแนะนำ",
+            "You should sleep more. คุณควรนอนให้มากกว่านี้"
+          ],
+          [
+            "must, have to",
+            "ต้อง",
+            "We must pay today. เราต้องจ่ายวันนี้"
+          ],
+          [
+            "had to",
+            "ต้อง (ในอดีต)",
+            "We had to walk home last night. เมื่อคืนเราต้องเดินกลับบ้าน"
+          ],
+          [
+            "will have to",
+            "ต้อง (ในอนาคต)",
+            "We will have to pay next week. สัปดาห์หน้าเราจะต้องจ่าย"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Yesterday the lift was broken, so I _____ use the stairs. (must / had to)\nเมื่อวานลิฟต์เสีย ฉันเลยต้องใช้บันได",
+          "notes": [
+            "yesterday เป็นอดีต",
+            "must ใช้เล่าว่าต้องทำในอดีตไม่ได้ ใช้ had to แทน"
+          ],
+          "answer": "Yesterday I had to use the stairs."
+        },
+        {
+          "show": "_____ he is at home. (Maybe / May be)\nบางทีเขาอาจอยู่บ้าน",
+          "notes": [
+            "ในประโยคมี is เป็นกริยาหลักแล้ว",
+            "Maybe เขียนติดกัน แปลว่า บางที วางหน้าประโยค ส่วน may be เขียนแยก เป็นกริยา วางหลังประธาน"
+          ],
+          "answer": "Maybe he is at home. เท่ากับ He may be at home."
+        },
+        {
+          "show": "I _____ come tonight. I have to ask my boss first. (may not / cannot)\nคืนนี้ฉันอาจไม่ได้มา ต้องถามหัวหน้าก่อน",
+          "notes": [
+            "ยังต้องถามหัวหน้า แปลว่ายังไม่รู้แน่",
+            "may not แปลว่า อาจจะไม่ ส่วน cannot แปลว่า มาไม่ได้แน่นอน"
+          ],
+          "answer": "I may not come tonight."
+        }
+      ],
+      "list": [
+        "could ใช้กับสิ่งที่ทำเป็นหรือทำได้ทั่วไปในอดีต ถ้าเล่าว่าครั้งหนึ่งทำสำเร็จ ใช้ was able to เช่น The car was on fire, but he was able to get out. (รถไฟไหม้ แต่เขาออกมาได้) บทนี้ไม่ให้เลือกระหว่างสองคำนี้",
+        "ought to แปลว่า ควร เหมือน should เช่น You ought to rest. (คุณควรพัก) บทนี้ไม่ให้เลือกระหว่างคู่ที่ความหมายเหมือนกัน คือ should กับ ought to และ may กับ might"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "must not คือห้าม แต่ don't have to คือไม่จำเป็น",
+      "paragraphs": [
+        "must กับ have to แปลว่าต้อง เหมือนกัน แต่พอเติม not ความหมายแยกกันคนละทาง",
+        "คนไทยมักสับสนเพราะแปล don't have to ว่า ไม่ต้อง แล้วคิดว่าเป็นคำสั่งห้าม ให้ถามตัวเองว่า ถ้ายังทำอยู่จะผิดกฎหรืออันตรายไหม ถ้าใช่ ใช้ must not ถ้าทำก็ได้ไม่ทำก็ได้ ใช้ don't have to"
+      ],
+      "table": {
+        "head": [
+          "ใช้",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "must not (mustn't), cannot (can't)",
+            "ห้าม ไม่ได้",
+            "You must not park here. ห้ามจอดรถตรงนี้"
+          ],
+          [
+            "don't have to, doesn't have to",
+            "ไม่จำเป็นต้อง ทำก็ได้",
+            "You don't have to park here. คุณไม่จำเป็นต้องจอดตรงนี้"
+          ],
+          [
+            "didn't have to",
+            "ไม่จำเป็นต้อง (ในอดีต)",
+            "We didn't have to wait. เราไม่ต้องรอ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The museum is free today. You _____ buy a ticket. (must not / don't have to)\nวันนี้พิพิธภัณฑ์เข้าฟรี ไม่ต้องซื้อตั๋ว",
+          "notes": [
+            "เข้าฟรี แปลว่าไม่จำเป็นต้องซื้อ",
+            "ไม่มีกฎห้ามซื้อตั๋ว จึงไม่ใช้ must not"
+          ],
+          "answer": "You don't have to buy a ticket."
+        },
+        {
+          "show": "The paintings are very old. You _____ touch them. (must not / don't have to)\nภาพวาดพวกนี้เก่ามาก ห้ามจับ",
+          "notes": [
+            "จับแล้วภาพเสียหาย แปลว่าทำไม่ได้",
+            "ใช้ must not"
+          ],
+          "answer": "You must not touch them. พิพิธภัณฑ์เดียวกัน แต่เรื่องหนึ่งไม่จำเป็น อีกเรื่องห้าม"
+        },
+        {
+          "show": "Nid _____ work on Fridays. (don't have to / doesn't have to)\nนิดไม่ต้องทำงานวันศุกร์",
+          "notes": [
+            "have to ใช้ do, does, did ทำปฏิเสธ เหมือนกริยาธรรมดา",
+            "Nid คนเดียวใช้ doesn't"
+          ],
+          "answer": "Nid doesn't have to work on Fridays."
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "แต่ละเรื่องควรใช้คำไหนแทนช่องว่าง",
+        "groups": [
+          "must ต้อง",
+          "must not ห้าม",
+          "don't have to ไม่จำเป็น"
+        ],
+        "items": [
+          {
+            "text": "It is free. You _____ pay.",
+            "group": 2,
+            "why": "free แปลว่า ฟรี จึงไม่จำเป็นต้องจ่าย"
+          },
+          {
+            "text": "The water is dirty. You _____ drink it.",
+            "group": 1,
+            "why": "น้ำสกปรก ดื่มแล้วป่วยได้ จึงห้ามดื่ม"
+          },
+          {
+            "text": "The light is red. You _____ stop.",
+            "group": 0,
+            "why": "ไฟแดงเป็นกฎ ต้องหยุด"
+          },
+          {
+            "text": "The baby is asleep. You _____ shout.",
+            "group": 1,
+            "why": "เด็กหลับอยู่ ตะโกนแล้วเด็กตื่น จึงห้ามตะโกน"
+          },
+          {
+            "text": "There is no hurry. You _____ run.",
+            "group": 2,
+            "why": "There is no hurry แปลว่า ไม่ต้องรีบ จะวิ่งก็ได้ แต่ไม่จำเป็น"
+          },
+          {
+            "text": "The door locks by itself. You _____ lock it.",
+            "group": 2,
+            "why": "ประตูล็อกเองอยู่แล้ว จึงไม่จำเป็นต้องล็อก"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "used to คือเคย แต่ be used to คือชิน",
+      "paragraphs": [
+        "He used to smoke. แปลว่า เขาเคยสูบบุหรี่ ตอนนี้ไม่สูบแล้ว ใช้ used to + V1",
+        "He is used to smoke ในความหมายว่าชิน ผิด ถ้าจะบอกว่าชิน ใช้ be used to + V-ing หรือคำนาม เช่น He is used to getting up early. (เขาชินกับการตื่นเช้า)",
+        "ให้ดูว่าหน้า used มี be (is, am, are, was, were) หรือ get ไหม ไม่มีแปลว่าเคย มีแปลว่าชิน"
+      ],
+      "table": {
+        "head": [
+          "รูป",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "used to + V1",
+            "เคย ตอนนี้ไม่แล้ว",
+            "I used to live in Nan. ฉันเคยอยู่น่าน"
+          ],
+          [
+            "didn't use to + V1",
+            "เมื่อก่อนไม่ แต่ตอนนี้ใช่",
+            "She didn't use to cook. เมื่อก่อนเธอไม่ทำอาหาร"
+          ],
+          [
+            "be used to + V-ing หรือคำนาม",
+            "ชินกับ",
+            "I am used to living alone. ฉันชินกับการอยู่คนเดียว / I am used to the noise. ฉันชินกับเสียงดัง"
+          ],
+          [
+            "get used to + V-ing หรือคำนาม",
+            "เริ่มชิน",
+            "You will get used to the cold. เดี๋ยวคุณก็ชินกับอากาศหนาว"
+          ],
+          [
+            "Did ... use to + V1 ?",
+            "เคย ... ไหม",
+            "Did you use to live here? คุณเคยอยู่ที่นี่ไหม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "My uncle _____ a farmer, but now he drives a taxi. (used to be / is used to being)\nลุงเคยเป็นชาวนา แต่ตอนนี้ขับแท็กซี่",
+          "notes": [
+            "but now (แต่ตอนนี้) บอกว่าเรื่องเดิมไม่เป็นแล้ว",
+            "เคย ใช้ used to + V1 คือ be"
+          ],
+          "answer": "My uncle used to be a farmer."
+        },
+        {
+          "show": "My uncle is used to _____ at night. (drive / driving)\nลุงชินกับการขับรถตอนกลางคืน",
+          "notes": [
+            "หน้า used มี is จึงแปลว่าชิน",
+            "หลัง be used to ใช้ V-ing"
+          ],
+          "answer": "My uncle is used to driving at night."
+        },
+        {
+          "show": "This key is used to _____ the back door. (open / opening)\nกุญแจดอกนี้ใช้เปิดประตูหลัง",
+          "notes": [
+            "มี is ก็จริง แต่กุญแจชินกับอะไรไม่ได้",
+            "ตรงนี้ is used เป็น passive แปลว่า ใช้ (โดนคนใช้) ตามด้วย to + V1 บอกว่าใช้ทำอะไร"
+          ],
+          "answer": "This key is used to open the back door. ถ้าประธานเป็นของใช้ ให้นึกถึงความหมายนี้ก่อน"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เดาเรื่องที่ผ่านไปแล้ว: must have + V3",
+      "paragraphs": [
+        "must แปลว่า คงจะ หรือ ต้อง ... แน่ ๆ ได้ด้วย ใช้ตอนที่เห็นหลักฐานแล้วเดา เช่น His light is on. He must be at home. (ไฟห้องเขาเปิดอยู่ เขาต้องอยู่บ้านแน่ ๆ)",
+        "ถ้าเดาเรื่องที่ผ่านไปแล้ว ใช้ must have + V3 เช่น His car is gone. He must have left. (รถเขาไม่อยู่ เขาคงออกไปแล้ว) หลัง must ใช้ have เสมอ ไม่ใช้ has"
+      ],
+      "table": {
+        "head": [
+          "รูป",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "must be",
+            "ต้อง ... แน่ ๆ (ตอนนี้)",
+            "You must be tired. คุณต้องเหนื่อยแน่ ๆ"
+          ],
+          [
+            "can't be",
+            "ไม่ใช่แน่ ๆ เป็นไปไม่ได้ (ตอนนี้)",
+            "He can't be at school. Today is Sunday. เขาไม่ได้อยู่โรงเรียนแน่ ๆ วันนี้วันอาทิตย์"
+          ],
+          [
+            "must have + V3",
+            "คงจะ (ผ่านไปแล้ว) ค่อนข้างแน่ใจ",
+            "She must have forgotten. เธอคงลืมไปแล้ว"
+          ],
+          [
+            "may have + V3",
+            "อาจจะ (ผ่านไปแล้ว) ไม่แน่ใจ",
+            "She may have forgotten. เธออาจจะลืม"
+          ],
+          [
+            "should have + V3",
+            "ควรทำ แต่ไม่ได้ทำ",
+            "You should have called me. คุณน่าจะโทรหาฉัน (แต่ไม่ได้โทร)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The plants look fresh. Someone _____ them this morning. (must have watered / must water)\nต้นไม้ดูสดชื่น เมื่อเช้าคงมีคนมารดน้ำ",
+          "notes": [
+            "ต้นไม้สดชื่นเป็นหลักฐานที่เห็นตอนนี้",
+            "เดาเรื่องที่เกิดไปแล้วเมื่อเช้า ใช้ must have + V3"
+          ],
+          "answer": "Someone must have watered them this morning."
+        },
+        {
+          "show": "My son was ill yesterday, so I _____ to the hospital with him. (had to go / must have gone)\nเมื่อวานลูกป่วย ฉันเลยต้องพาเขาไปโรงพยาบาล",
+          "notes": [
+            "ผู้พูดเล่าเรื่องของตัวเอง ไม่ได้เดา",
+            "ต้องทำในอดีต ใช้ had to + V1"
+          ],
+          "answer": "I had to go to the hospital. must have gone แปลว่า คงไปแล้ว ใช้ตอนเดาเท่านั้น"
+        },
+        {
+          "show": "I have a stomach ache. I _____ so much last night. (shouldn't have eaten / must not eat)\nปวดท้อง เมื่อคืนไม่น่ากินเยอะเลย",
+          "notes": [
+            "กินไปแล้ว และเสียใจทีหลัง",
+            "ไม่ควรทำแต่ทำไปแล้ว ใช้ should not have + V3"
+          ],
+          "answer": "I shouldn't have eaten so much last night."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "The office gives every worker a free lunch, so you _____ bring your own food.\n(1) must not\n(2) don't have to\n(3) must to\n(4) used to",
+      "steps": [
+        "ดูรูปก่อน ข้อ 3 must to ผิดแน่ เพราะหลัง must ไม่มี to ตัดทิ้ง",
+        "อ่านครึ่งแรก แปลว่า ที่ทำงานมีข้าวเที่ยงฟรีให้ทุกคน",
+        "ถามว่า ถ้ายังเอาข้าวไปเอง จะผิดกฎไหม ไม่ผิด แค่ไม่จำเป็น ข้อ 1 must not (ห้าม) จึงตัดออก",
+        "ข้อ 4 used to (เคย) พูดถึงอดีต แต่ gives เป็นเรื่องประจำตอนนี้ ตัดทิ้ง"
+      ],
+      "answer": "ข้อ 2 don't have to แปลว่า ที่ทำงานเลี้ยงข้าวเที่ยงฟรีทุกคน คุณจึงไม่ต้องเอาอาหารไปเอง"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "Pim lived in Norway for ten years, so she is used to _____ in the snow.\n(walk / walking / walked / walks)",
+      "given": [
+        "หน้า used มี is จึงไม่ได้แปลว่าเคย",
+        "Pim เป็นคน และอยู่นอร์เวย์มาสิบปี จึงแปลว่า ชินกับ"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "walk",
+            "why": "walk ใช้หลัง used to ที่แปลว่าเคย แต่ประโยคนี้มี is แปลว่าชิน"
+          },
+          {
+            "text": "walking",
+            "why": "be used to ที่แปลว่าชิน ตามด้วย V-ing แปลว่า พิมชินกับการเดินในหิมะ"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "Their house is dark and nobody opens the door. They _____ to bed already.",
+      "given": [
+        "บ้านมืดและไม่มีใครเปิดประตู เป็นหลักฐานให้เดา"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "must go",
+            "why": "must go แปลว่าต้องไปนอน เป็นคำสั่งหรือหน้าที่ และไม่เข้ากับ already (แล้ว)"
+          },
+          {
+            "text": "must have gone",
+            "why": "เดาเรื่องที่เกิดไปแล้วจากหลักฐาน ใช้ must have + V3 แปลว่า พวกเขาคงเข้านอนไปแล้ว"
+          },
+          {
+            "text": "must has gone",
+            "why": "หลัง must ใช้ have เสมอ ไม่ใช้ has"
+          },
+          {
+            "text": "should go",
+            "why": "should go แปลว่าควรไปนอน เป็นคำแนะนำ ไม่ใช่การเดา"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "You _____ open the window while it is raining. The computers will get wet.",
+        "options": [
+          {
+            "text": "must not",
+            "why": "เปิดแล้วคอมพิวเตอร์เปียก จึงห้ามเปิด แปลว่า ห้ามเปิดหน้าต่างตอนฝนตก"
+          },
+          {
+            "text": "don't have to",
+            "why": "แปลว่าไม่จำเป็นต้องเปิด คือเปิดก็ได้ แต่เปิดแล้วของเสียหาย"
+          },
+          {
+            "text": "have to",
+            "why": "แปลว่าต้องเปิด ตรงข้ามกับเรื่อง"
+          },
+          {
+            "text": "must to not",
+            "why": "ปฏิเสธของ must คือ must not ไม่มี to"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Last year the school had no bus, so the children _____ to school on foot.",
+        "options": [
+          {
+            "text": "must go",
+            "why": "must ใช้เล่าว่าต้องทำในอดีตไม่ได้ แต่ Last year เป็นอดีต"
+          },
+          {
+            "text": "have to go",
+            "why": "have to ถูกความหมาย แต่เป็นตอนนี้ ปีที่แล้วต้องใช้ had to"
+          },
+          {
+            "text": "had to going",
+            "why": "had to ต้องตามด้วย V1 คือ go"
+          },
+          {
+            "text": "had to go",
+            "why": "ต้องทำในอดีต ใช้ had to + V1 แปลว่า ปีที่แล้วโรงเรียนไม่มีรถ เด็ก ๆ จึงต้องเดินไปโรงเรียน"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "When I was young, this street _____ very quiet. Now there are cars all day.",
+        "options": [
+          {
+            "text": "is used to being",
+            "why": "แปลว่าถนนชินกับความเงียบ และ is ก็ไม่เข้ากับ When I was young"
+          },
+          {
+            "text": "used to be",
+            "why": "เมื่อก่อนเงียบ ตอนนี้ไม่เงียบแล้ว ใช้ used to + V1 แปลว่า ตอนฉันเด็ก ถนนนี้เคยเงียบมาก"
+          },
+          {
+            "text": "used to being",
+            "why": "used to ที่แปลว่าเคย ตามด้วย V1 คือ be"
+          },
+          {
+            "text": "must be",
+            "why": "must be แปลว่าคงจะเงียบตอนนี้ แต่ประโยคเล่าถึงตอนเด็ก"
+          }
+        ],
+        "answer": 1
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี แปลช่องว่างเป็นไทยก่อน",
+    "question": "It is only a small cut. You _____ go to the hospital.\n(1) must not\n(2) had to\n(3) don't have to\n(4) must have",
+    "steps": [
+      "ปิดตัวเลือกไว้ก่อน แปลโจทย์ว่า แผลนิดเดียวเอง คุณ ... ไปโรงพยาบาล",
+      "เติมคำไทยที่ฟังแล้วใช่ คือ ไม่จำเป็นต้อง",
+      "เปิดตัวเลือกแล้วหาคำที่แปลว่า ไม่จำเป็นต้อง คือ don't have to",
+      "เช็กตัวที่เหลือ must not แปลว่าห้ามไป ซึ่งแรงเกินเรื่อง had to แปลว่าต้องไป (ในอดีต) ส่วน must have ต้องตามด้วย V3 ไม่ใช่ go"
+    ],
+    "answer": "ข้อ 3 don't have to แปลว่า แผลนิดเดียวเอง ไม่ต้องไปโรงพยาบาลก็ได้"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gmd-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.modal",
+        "stem": "My grandmother can _____ three languages.",
+        "choices": [
+          "speaking",
+          "to speak",
+          "speaks",
+          "speak"
+        ],
+        "answer": 3,
+        "steps": [
+          "ข้างหน้าช่องว่างคือ can (พูดได้ ทำได้)",
+          "หลังตัวช่วยใช้ V1 เฉย ๆ",
+          "แปลว่า ยายฉันพูดได้สามภาษา"
+        ],
+        "trap": "เห็น My grandmother คนเดียว แล้วเติม s ตามความเคยชิน",
+        "why": [
+          "V-ing ต้องมี be นำหน้า ไม่ใช่ can",
+          "หลัง can ไม่มี to",
+          "ประธานคนเดียวก็จริง แต่มี can แล้วห้ามเติม s",
+          "หลัง can ใช้ V1 เฉย ๆ คือ speak"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.modal",
+        "stem": "You _____ smoke in this hospital. It is against the rules.",
+        "choices": [
+          "should",
+          "don't have to",
+          "must not",
+          "can"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคหลังแปลว่า มันผิดกฎ",
+          "ผิดกฎ คือห้ามทำ ใช้ must not",
+          "แปลว่า ห้ามสูบบุหรี่ในโรงพยาบาลนี้ ผิดกฎ"
+        ],
+        "trap": "แปล don't have to ว่า ไม่ต้อง แล้วคิดว่าเป็นคำห้าม",
+        "why": [
+          "แปลว่าควรสูบ ตรงข้ามกับเรื่อง",
+          "แปลว่าไม่จำเป็นต้องสูบ คือสูบก็ได้ ขัดกับเรื่องผิดกฎ",
+          "against the rules แปลว่า ผิดกฎ จึงต้องห้าม",
+          "แปลว่าสูบได้ ขัดกับ against the rules"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.modal",
+        "stem": "It is going to be very cold tonight. You _____ take a warm coat.",
+        "choices": [
+          "must not",
+          "should",
+          "should to",
+          "used to"
+        ],
+        "answer": 1,
+        "steps": [
+          "อากาศจะหนาว เป็นเหตุผลให้เอาเสื้อไป",
+          "คำแนะนำใช้ should + V1",
+          "แปลว่า คืนนี้จะหนาวมาก คุณควรเอาเสื้อหนา ๆ ไปด้วย"
+        ],
+        "trap": "แปลว่า ควรจะ แล้วใส่ to ตามหลัง should",
+        "why": [
+          "แปลว่าห้ามเอาเสื้อไป ขัดกับอากาศหนาว",
+          "คืนนี้จะหนาวมาก แนะนำให้เอาเสื้อไป ใช้ should (ควร)",
+          "should ความหมายถูก แต่ข้างหลังไม่มี to",
+          "used to แปลว่าเคย พูดถึงอดีต แต่คืนนี้ยังมาไม่ถึง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.modal",
+        "stem": "Tomorrow is a holiday, so we _____ get up early.",
+        "choices": [
+          "must not",
+          "have to",
+          "don't have to",
+          "doesn't have to"
+        ],
+        "answer": 2,
+        "steps": [
+          "holiday แปลว่า วันหยุด",
+          "ตื่นเช้าก็ไม่ผิดกฎ แค่ไม่จำเป็น ใช้ don't have to",
+          "แปลว่า พรุ่งนี้เป็นวันหยุด เราเลยไม่ต้องตื่นเช้า"
+        ],
+        "trap": "ไทยพูดว่า ไม่ต้อง จึงเลือก must not",
+        "why": [
+          "แปลว่าห้ามตื่นเช้า ไม่มีกฎแบบนั้น",
+          "แปลว่าต้องตื่นเช้า ขัดกับวันหยุด",
+          "วันหยุดจึงไม่จำเป็นต้องตื่นเช้า แต่จะตื่นก็ได้",
+          "ความหมายถูก แต่ we ใช้ don't"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.modal",
+        "stem": "My sister _____ swim when she was only three years old.",
+        "choices": [
+          "could",
+          "may",
+          "can",
+          "could to"
+        ],
+        "answer": 0,
+        "steps": [
+          "when she was only three (ตอนเธออายุแค่สามขวบ) เป็นอดีต",
+          "can เปลี่ยนเป็น could",
+          "แปลว่า พี่สาวฉันว่ายน้ำเป็นตั้งแต่อายุแค่สามขวบ"
+        ],
+        "trap": "แปลว่า ว่ายน้ำได้ แล้วเลือก can โดยไม่ดู was",
+        "why": [
+          "when she was three เป็นอดีต ทำได้ในอดีตใช้ could",
+          "may แปลว่าอาจจะ ใช้บอกความสามารถไม่ได้",
+          "can พูดถึงตอนนี้ ไม่เข้ากับ was",
+          "could ถูกแล้ว แต่ข้างหลังไม่มี to"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.modal",
+        "stem": "My father _____ play football every weekend, but he stopped ten years ago.",
+        "choices": [
+          "use to",
+          "has to",
+          "is used to",
+          "used to"
+        ],
+        "answer": 3,
+        "steps": [
+          "he stopped ten years ago บอกว่าเลิกไปแล้ว",
+          "เคยทำแต่ตอนนี้ไม่แล้ว ใช้ used to + V1",
+          "แปลว่า พ่อฉันเคยเล่นฟุตบอลทุกสุดสัปดาห์ แต่เลิกเมื่อสิบปีก่อน"
+        ],
+        "trap": "จำไม่ได้ว่ามี is กับไม่มี is แปลต่างกัน",
+        "why": [
+          "ประโยคบอกเล่าต้องมี d เป็น used to ส่วน use to ใช้หลัง did",
+          "แปลว่าต้องเล่น ขัดกับ stopped (เลิกแล้ว)",
+          "มี is แปลว่าชิน และต้องตามด้วย V-ing",
+          "เมื่อก่อนเล่น ตอนนี้เลิกแล้ว ใช้ used to + V1"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.modal",
+        "stem": "There were no taxis last night, so we _____ walk home in the rain.",
+        "choices": [
+          "have to",
+          "must",
+          "had",
+          "had to"
+        ],
+        "answer": 3,
+        "steps": [
+          "were กับ last night บอกว่าเป็นอดีต",
+          "must ไม่มีรูปอดีต ใช้ had to แทน",
+          "แปลว่า เมื่อคืนไม่มีแท็กซี่ เราเลยต้องเดินตากฝนกลับบ้าน"
+        ],
+        "trap": "แปลว่า ต้อง แล้วเลือก must โดยไม่ดูเวลา",
+        "why": [
+          "ความหมายถูก แต่ have to เป็นตอนนี้",
+          "must ใช้เล่าว่าต้องทำในอดีตไม่ได้",
+          "had ตัวเดียวแปลว่ามี ต้องมี to จึงจะแปลว่าต้อง",
+          "last night เป็นอดีต ต้องทำในอดีตใช้ had to"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.modal",
+        "stem": "All the windows are dark. The family _____ away on holiday.",
+        "choices": [
+          "must to be",
+          "must be",
+          "must are",
+          "must being"
+        ],
+        "answer": 1,
+        "steps": [
+          "must ตรงนี้แปลว่า คงจะ เป็นการเดา",
+          "หลัง must ใช้รูปเฉย ๆ ของ is คือ be",
+          "แปลว่า หน้าต่างมืดทุกบาน ครอบครัวนี้คงไปเที่ยว"
+        ],
+        "trap": "รู้ว่าต้องใช้ must แต่ต่อด้วยรูปผิด",
+        "why": [
+          "หลัง must ไม่มี to",
+          "เห็นหน้าต่างมืด แล้วเดาเรื่องตอนนี้ ใช้ must + be",
+          "หลัง must ใช้รูปเฉย ๆ คือ be",
+          "หลัง must ไม่ใช้ V-ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "Take an umbrella with you. It _____ rain this afternoon.",
+        "choices": [
+          "may be",
+          "may",
+          "maybe",
+          "may to"
+        ],
+        "answer": 1,
+        "steps": [
+          "rain ในประโยคนี้เป็นกริยา แปลว่า ฝนตก",
+          "ต้องการตัวช่วยหน้า V1 คือ may",
+          "แปลว่า เอาร่มไปด้วย บ่ายนี้ฝนอาจตก"
+        ],
+        "trap": "จำ maybe กับ may be และ may สลับกัน",
+        "why": [
+          "may be ตามด้วย rain ไม่ได้ เพราะมี be แล้วจะมี V1 อีกตัวไม่ได้",
+          "may แปลว่าอาจจะ ตามด้วย rain ที่เป็น V1",
+          "maybe เขียนติดกัน แปลว่าบางที ไม่ใช่กริยาช่วย วางหน้า rain แบบนี้ไม่ได้",
+          "หลัง may ไม่มี to"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "I live next to a railway line, so I am used to _____ with a lot of noise.",
+        "choices": [
+          "sleeping",
+          "sleep",
+          "slept",
+          "be sleeping"
+        ],
+        "answer": 0,
+        "steps": [
+          "หน้า used มี am จึงแปลว่า ชิน",
+          "ชินกับ ตามด้วย V-ing",
+          "แปลว่า ฉันอยู่ติดทางรถไฟ จึงชินกับการนอนที่มีเสียงดังมาก"
+        ],
+        "trap": "เห็น to แล้วใส่ V1 ทันที",
+        "why": [
+          "am used to แปลว่าชินกับ ตามด้วย V-ing",
+          "V1 ใช้หลัง used to ที่แปลว่าเคย แต่ประโยคนี้มี am",
+          "slept เป็นรูปอดีต ใช้หลัง to ไม่ได้",
+          "หลัง am used to ใช้ V-ing เลย ไม่ต้องมี be"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "The streets are wet this morning. It _____ during the night.",
+        "choices": [
+          "must have rained",
+          "must has rained",
+          "must rain",
+          "should rain"
+        ],
+        "answer": 0,
+        "steps": [
+          "ถนนเปียกเป็นหลักฐานตอนนี้",
+          "เดาเรื่องที่เกิดเมื่อคืน ใช้ must have + V3",
+          "แปลว่า เช้านี้ถนนเปียก เมื่อคืนฝนคงตก"
+        ],
+        "trap": "แปล must ว่า ต้อง อย่างเดียว จึงไม่เห็นว่าเป็นการเดา",
+        "why": [
+          "เดาเรื่องเมื่อคืนจากถนนเปียก ใช้ must have + V3",
+          "หลัง must ใช้ have ไม่ใช้ has",
+          "must rain แปลว่าฝนต้องตก ใช้เดาเรื่องเมื่อคืนไม่ได้",
+          "แปลว่าฝนน่าจะตก (ต่อจากนี้) แต่ฝนตกไปแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "This small tool is used to _____ glass.",
+        "choices": [
+          "cuts",
+          "be cut",
+          "cut",
+          "cutting"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประธานคือ tool (เครื่องมือ) เป็นของใช้ ไม่ใช่คน",
+          "is used to จึงแปลว่า ใช้เพื่อ ตามด้วย V1",
+          "แปลว่า เครื่องมือเล็ก ๆ อันนี้ใช้ตัดกระจก"
+        ],
+        "trap": "จำว่า is used to ต้องตามด้วย V-ing เสมอ",
+        "why": [
+          "หลัง to ไม่เติม s",
+          "แปลว่าใช้เพื่อโดนตัด แต่กระจกต่างหากที่โดนตัด",
+          "เครื่องมือใช้ตัดกระจก is used to ตรงนี้แปลว่าใช้เพื่อ ตามด้วย V1",
+          "V-ing ใช้เมื่อแปลว่าชิน แต่เครื่องมือชินกับอะไรไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "Uncle Dam _____ wear a uniform. He can go to work in his own clothes.",
+        "choices": [
+          "don't have to",
+          "has to",
+          "doesn't have to",
+          "must not"
+        ],
+        "answer": 2,
+        "steps": [
+          "can go in his own clothes แปลว่า ใส่ชุดตัวเองไปทำงานได้",
+          "เครื่องแบบจึงไม่จำเป็น ใช้ doesn't have to กับประธานคนเดียว",
+          "แปลว่า ลุงดำไม่ต้องใส่เครื่องแบบ ใส่ชุดตัวเองไปทำงานได้"
+        ],
+        "trap": "ไม่ได้อ่านประโยคหลัง จึงเลือก must not หรือ has to",
+        "why": [
+          "ความหมายถูก แต่ Uncle Dam คนเดียวใช้ doesn't",
+          "แปลว่าต้องใส่เครื่องแบบ ขัดกับประโยคหลัง",
+          "ใส่ชุดตัวเองได้ แปลว่าไม่จำเป็นต้องใส่เครื่องแบบ",
+          "แปลว่าห้ามใส่เครื่องแบบ แต่ประโยคหลังแค่บอกว่าใส่ชุดตัวเองก็ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "_____ your family use to live near the sea?",
+        "choices": [
+          "Has",
+          "Did",
+          "Was",
+          "Does"
+        ],
+        "answer": 1,
+        "steps": [
+          "use to ไม่มี d เพราะมี Did บอกอดีตแทนแล้ว",
+          "Did + your family + use to live",
+          "แปลว่า ครอบครัวคุณเคยอยู่ใกล้ทะเลไหม"
+        ],
+        "trap": "เห็น use ไม่มี d แล้วคิดว่าเป็นเรื่องตอนนี้",
+        "why": [
+          "หลัง Has ต้องเป็น V3 แต่ use เป็น V1",
+          "ถามว่าเคยไหม ใช้ Did + ประธาน + use to",
+          "Was ใช้กับ used to ที่แปลว่าชิน และต้องเป็น used มี d",
+          "ถามเรื่องประจำตอนนี้ แต่ use to แปลว่าเคย เป็นเรื่องในอดีต"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "Which sentence has a mistake?",
+        "choices": [
+          "He may not come with us.",
+          "He may be at home.",
+          "He may comes with us.",
+          "Maybe he is at home."
+        ],
+        "answer": 2,
+        "steps": [
+          "ดูคำหลัง may ทุกประโยค ต้องเป็นรูปเฉย ๆ",
+          "comes มี s จึงผิด",
+          "ที่ถูกคือ He may come with us. (เขาอาจจะไปกับเรา)"
+        ],
+        "trap": "มัวดูว่า may be กับ maybe อันไหนผิด ทั้งที่ถูกทั้งคู่",
+        "why": [
+          "may not + V1 แปลว่าอาจจะไม่มา ถูกแล้ว",
+          "may be เขียนแยก เป็นกริยา ถูกแล้ว",
+          "หลัง may ใช้ V1 เฉย ๆ ต้องเป็น may come",
+          "Maybe เขียนติด วางหน้าประโยค ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gmd-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "Passengers _____ have a ticket before they get on. They cannot buy one on the bus.",
+        "choices": [
+          "must",
+          "used to",
+          "don't have to",
+          "must to"
+        ],
+        "answer": 0,
+        "steps": [
+          "cannot buy one on the bus แปลว่า ซื้อบนรถไม่ได้",
+          "จึงจำเป็นต้องมีก่อน ใช้ must + V1",
+          "แปลว่า ผู้โดยสารต้องมีตั๋วก่อนขึ้นรถ"
+        ],
+        "trap": "ไม่ได้อ่านประโยคหลังที่บอกเหตุผล",
+        "why": [
+          "ซื้อบนรถไม่ได้ จึงต้องมีตั๋วก่อนขึ้น",
+          "แปลว่าเคยมีตั๋ว พูดถึงอดีต แต่กฎนี้ใช้ตอนนี้",
+          "แปลว่าไม่จำเป็นต้องมีตั๋ว ขัดกับประโยคหลัง",
+          "ความหมายถูก แต่หลัง must ไม่มี to"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.modal",
+        "stem": "My new job starts at six. It was hard at first, but now I _____ up early.",
+        "choices": [
+          "am used to get",
+          "used to getting",
+          "used to get",
+          "am used to getting"
+        ],
+        "answer": 3,
+        "steps": [
+          "hard at first, but now (ตอนแรกยาก แต่ตอนนี้) แปลว่าเริ่มชินแล้ว",
+          "ชินกับ ต้องมีครบทั้ง am และ V-ing",
+          "แปลว่า งานใหม่เริ่มหกโมง ตอนแรกลำบาก แต่ตอนนี้ฉันชินกับการตื่นเช้าแล้ว"
+        ],
+        "trap": "ไทยแปลได้ทั้งเคยและเคยชิน จึงเลือก used to get",
+        "why": [
+          "มี am แปลว่าชิน ต้องตามด้วย V-ing",
+          "ถ้าแปลว่าชิน ต้องมี am อยู่หน้า used",
+          "แปลว่าเมื่อก่อนเคยตื่นเช้า ตอนนี้ไม่แล้ว ขัดกับ now",
+          "ตอนแรกยาก แต่ตอนนี้ชินแล้ว ใช้ am used to + V-ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.modal",
+        "stem": "You _____ me about the party yesterday! I stayed at home alone all evening.",
+        "choices": [
+          "should have tell",
+          "should tell",
+          "must have told",
+          "should have told"
+        ],
+        "answer": 3,
+        "steps": [
+          "ผู้พูดอยู่บ้านคนเดียวทั้งเย็น แปลว่าไม่มีใครบอกเรื่องงานเลี้ยง",
+          "ควรทำแต่ไม่ได้ทำในอดีต ใช้ should have + V3",
+          "แปลว่า เมื่อวานคุณน่าจะบอกฉันเรื่องงานเลี้ยง ฉันอยู่บ้านคนเดียวทั้งเย็น"
+        ],
+        "trap": "จำได้แค่ must have + V3 แล้วใช้กับทุกเรื่องในอดีต",
+        "why": [
+          "should have ถูกแล้ว แต่ต้องตามด้วย V3 คือ told",
+          "แปลว่าควรบอก (ต่อจากนี้) แต่ yesterday ผ่านไปแล้ว",
+          "แปลว่าคุณคงบอกฉันแล้ว แต่ฉันไม่รู้เรื่อง จึงอยู่บ้านคนเดียว",
+          "ควรบอกแต่ไม่ได้บอก ใช้ should have + V3"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gmd-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.modal",
+        "stem": "A: \"Somchai used to drive a bus.\"\nB: \"Somchai is used to driving a bus.\"\n\nWhat do these sentences mean?",
+        "choices": [
+          "A: it is normal for him; B: he does not do it now",
+          "A: he does not do it now; B: it is normal for him",
+          "A: it is normal for him; B: it is normal for him",
+          "A: he does not do it now; B: he does not do it now"
+        ],
+        "answer": 1,
+        "steps": [
+          "A ไม่มี is แปลว่า สมชายเคยขับรถเมล์",
+          "B มี is และ driving แปลว่า สมชายชินกับการขับรถเมล์",
+          "normal for him แปลว่า เป็นเรื่องปกติสำหรับเขา"
+        ],
+        "trap": "เห็น used to เหมือนกัน จึงคิดว่าแปลเหมือนกัน",
+        "why": [
+          "สลับกัน ประโยคที่แปลว่าชินคือประโยคที่มี is",
+          "used to คือเคย ส่วน is used to คือชิน",
+          "B ถูก แต่ A แปลว่าเคยขับ ตอนนี้ไม่ขับแล้ว",
+          "A ถูก แต่ B แปลว่าเขาชินกับการขับรถเมล์ ไม่ได้บอกว่าเลิก"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "gmd-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.modal",
+        "stem": "You _____ show your card at the gate, but you _____ show it again inside. Once is enough.",
+        "choices": [
+          "must / don't have to",
+          "don't have to / must",
+          "must / have to",
+          "must / must not"
+        ],
+        "answer": 0,
+        "steps": [
+          "Once is enough แปลว่า ครั้งเดียวพอ",
+          "ที่ประตูต้องโชว์ ใช้ must ข้างในไม่จำเป็น ใช้ don't have to",
+          "แปลว่า ต้องโชว์บัตรที่ประตู แต่ข้างในไม่ต้องโชว์อีก ครั้งเดียวพอ"
+        ],
+        "trap": "เห็น but แล้วคิดว่าช่องหลังต้องเป็นคำห้าม",
+        "why": [
+          "ที่ประตูต้องโชว์ ส่วนข้างในไม่จำเป็น เพราะครั้งเดียวพอ",
+          "สลับกัน ครั้งเดียวที่ต้องโชว์คือที่ประตู",
+          "แปลว่าต้องโชว์ทั้งสองที่ ขัดกับ Once is enough",
+          "ช่องแรกถูก แต่ครั้งเดียวพอ แปลว่าไม่จำเป็น ไม่ได้ห้ามโชว์อีก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-modal-t01",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "The shop was already closed, so we _____ buy any milk.",
+        "choices": [
+          "mustn't",
+          "couldn't",
+          "can't",
+          "don't have to"
+        ],
+        "answer": 1,
+        "steps": [
+          "was already closed แปลว่า ร้านปิดไปแล้ว",
+          "อยากซื้อแต่ซื้อไม่ได้ ในอดีตใช้ could not",
+          "แปลว่า ร้านปิดไปแล้ว เราเลยซื้อนมไม่ได้"
+        ],
+        "trap": "แปลว่า ซื้อไม่ได้ แล้วเลือก can't โดยไม่ดู was",
+        "why": [
+          "แปลว่าห้ามซื้อ แต่ที่จริงแค่ซื้อไม่ได้เพราะร้านปิด",
+          "was บอกว่าเป็นอดีต ทำไม่ได้ในอดีตใช้ couldn't",
+          "can't เป็นตอนนี้ แต่ร้านปิดไปแล้วในอดีต",
+          "แปลว่าไม่จำเป็นต้องซื้อ และเป็นตอนนี้ ไม่ใช่อดีต"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-modal-t02",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.modal",
+        "stem": "\"You should to drink more water in this hot weather.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Take out \"to.\"",
+          "Change \"drink\" to \"drinking.\"",
+          "Change \"should\" to \"shoulds.\"",
+          "Change \"should\" to \"must.\""
+        ],
+        "answer": 0,
+        "steps": [
+          "ที่ผิดคือ should to drink",
+          "ตัด to ทิ้ง เหลือ should drink",
+          "แปลว่า อากาศร้อนแบบนี้คุณควรดื่มน้ำให้มากขึ้น"
+        ],
+        "trap": "จำ have to แล้วใส่ to หลัง should ด้วย",
+        "why": [
+          "หลัง should ใช้ V1 เฉย ๆ คือ should drink",
+          "should to drinking ยิ่งผิด หลัง should ใช้ V1",
+          "ตัวช่วยไม่เติม s",
+          "must to ก็ผิด เพราะหลัง must ไม่มี to เหมือนกัน"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-modal-t03",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.modal",
+        "stem": "Put these words in the right order to make a question.\n\nto / we / wait / do / have",
+        "choices": [
+          "Do have we to wait?",
+          "Have we to do wait?",
+          "We do have to wait?",
+          "Do we have to wait?"
+        ],
+        "answer": 3,
+        "steps": [
+          "have to แปลว่า ต้อง",
+          "Do + we + have to + wait",
+          "แปลว่า เราต้องรอไหม"
+        ],
+        "trap": "ใช้ have เป็นตัวช่วยเหมือนตอนที่ตามด้วย V3",
+        "why": [
+          "ประธาน we ต้องอยู่ติดหลัง do",
+          "ตัวที่ย้ายไปหน้าประธานคือ do ไม่ใช่ have",
+          "คำถามต้องเอา do ไปไว้หน้า we",
+          "have to ทำคำถามด้วย do เหมือนกริยาธรรมดา"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-modal-t04",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.modal",
+        "stem": "A: \"You must not pay today.\"\nB: \"You don't have to pay today.\"\n\nIn which sentence can the listener still pay today if he wants to?",
+        "choices": [
+          "Only in B",
+          "In both A and B",
+          "In neither A nor B",
+          "Only in A"
+        ],
+        "answer": 0,
+        "steps": [
+          "A แปลว่า ห้ามจ่ายวันนี้",
+          "B แปลว่า วันนี้ยังไม่จำเป็นต้องจ่าย",
+          "ถ้าอยากจ่ายวันนี้ ทำได้แค่ใน B"
+        ],
+        "trap": "แปลทั้งสองประโยคว่า ไม่ต้องจ่าย",
+        "why": [
+          "don't have to แปลว่าไม่จำเป็น จะจ่ายก็ได้",
+          "B ได้ แต่ A ห้ามจ่าย",
+          "A ไม่ได้ก็จริง แต่ B ไม่ได้ห้าม",
+          "must not แปลว่าห้ามจ่ายวันนี้"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-modal-t05",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "\"Ms. Orn's desk is empty, and her bag is gone. She must have left.\"\n\nWhy does the speaker say \"must have left\"?",
+        "choices": [
+          "He is guessing from what he can see.",
+          "He is talking about an office rule.",
+          "He is telling her to leave.",
+          "He is sorry that she did not leave."
+        ],
+        "answer": 0,
+        "steps": [
+          "โต๊ะว่างกับกระเป๋าไม่อยู่ เป็นหลักฐาน",
+          "must have + V3 ใช้เดาเรื่องที่ผ่านไปแล้ว",
+          "แปลว่า คุณอรคงกลับไปแล้ว"
+        ],
+        "trap": "แปล must ว่า ต้อง จึงคิดว่าเป็นคำสั่งหรือกฎ",
+        "why": [
+          "เห็นโต๊ะว่างกับกระเป๋าหายไป แล้วเดาว่าเธอกลับแล้ว",
+          "กฎใช้ must + V1 ไม่ใช่ must have + V3",
+          "ถ้าสั่งให้ไปต้องพูดว่า You must leave.",
+          "ถ้าเสียดายที่ไม่ได้ทำ ใช้ should have left"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-modal-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "\"She _____ come to work tomorrow.\"\n\nWhich words fit the blank?\n\n(1) can\n(2) cans\n(3) may\n(4) has",
+        "choices": [
+          "(2) and (4)",
+          "(1) only",
+          "(1) and (3)",
+          "(1), (3) and (4)"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลังช่องว่างเป็น come ซึ่งเป็น V1",
+          "can กับ may ใช้ได้ ส่วน cans ผิดรูป",
+          "has ต้องเป็น has to จึงจะแปลว่าต้อง"
+        ],
+        "trap": "เห็น She แล้วคิดว่า can ต้องเติม s",
+        "why": [
+          "cans ไม่มีอยู่จริง ส่วน has ต้องตามด้วย to หรือ V3",
+          "(1) ถูก แต่ may come (อาจจะมา) ก็ใช้ได้",
+          "can กับ may ตามด้วย V1 come ได้ และไม่เติม s",
+          "(1) กับ (3) ถูก แต่ has come แปลว่ามาแล้ว ขัดกับ tomorrow"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-modal-t07",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.modal",
+        "stem": "(1) I used to live here.\n(2) I am used to live here.\n(3) I am used to living here.\n(4) Did you use to live here?\n\nHow many of these sentences are correct?",
+        "choices": [
+          "One",
+          "Three",
+          "Two",
+          "Four"
+        ],
+        "answer": 1,
+        "steps": [
+          "ไม่มี be ใช้ used to + V1 (1) จึงถูก",
+          "มี be ใช้ used to + V-ing (3) ถูก (2) ผิด",
+          "หลัง Did ใช้ use to ไม่มี d (4) จึงถูก"
+        ],
+        "trap": "ไม่แน่ใจเรื่อง Did ... use to",
+        "why": [
+          "ถูกมากกว่าหนึ่ง เช่น (1) กับ (3) ถูกทั้งคู่",
+          "(1) เคยอยู่ (3) ชินกับการอยู่ (4) ถามว่าเคยไหม ถูกทั้งสามประโยค",
+          "อาจคิดว่า (4) ผิดเพราะ use ไม่มี d แต่หลัง Did ใช้ use to ถูกแล้ว",
+          "(2) มี am แปลว่าชิน ต้องตามด้วย living ไม่ใช่ live"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-modal-t08",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "Which sentence can we complete with \"don't have to\"?",
+        "choices": [
+          "The water is dirty. You _____ boil it first.",
+          "The water is clean. You _____ boil it.",
+          "The water is deep. You _____ be careful.",
+          "The sign says \"No swimming.\" You _____ swim here."
+        ],
+        "answer": 1,
+        "steps": [
+          "don't have to แปลว่า ไม่จำเป็นต้อง",
+          "หาเรื่องที่ทำก็ได้ไม่ทำก็ได้",
+          "แปลว่า น้ำสะอาดแล้ว ไม่ต้องต้มก็ได้"
+        ],
+        "trap": "แปล don't have to ว่า ห้าม แล้วเลือกเรื่องป้ายห้ามว่ายน้ำ",
+        "why": [
+          "น้ำสกปรก ต้องต้มก่อน ใช้ must หรือ have to",
+          "น้ำสะอาดอยู่แล้ว จึงไม่จำเป็นต้องต้ม",
+          "น้ำลึก ต้องระวัง ใช้ must",
+          "No swimming แปลว่า ห้ามว่ายน้ำ ต้องใช้ must not"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-modal-t09",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.modal",
+        "stem": "Your friend is coming to your house for dinner. He asks if he should bring some food, but you have plenty.\n\nWhat do you tell him?",
+        "choices": [
+          "You don't have bring anything.",
+          "You doesn't have to bring anything.",
+          "You don't have to bring anything.",
+          "You must not bring anything."
+        ],
+        "answer": 2,
+        "steps": [
+          "plenty แปลว่า มีเยอะแล้ว",
+          "เขาจะเอามาก็ได้ แต่ไม่จำเป็น",
+          "แปลว่า ไม่ต้องเอาอะไรมาก็ได้"
+        ],
+        "trap": "แปลไทยว่า ไม่ต้องเอามา แล้วเลือก must not",
+        "why": [
+          "ขาด to ต้องเป็น don't have to",
+          "ความหมายถูก แต่ You ใช้ don't",
+          "มีพอแล้ว จึงไม่จำเป็นต้องเอามา",
+          "แปลว่าห้ามเอาอะไรมา ฟังเหมือนออกคำสั่ง ทั้งที่แค่ไม่จำเป็น"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-modal-t10",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.modal",
+        "stem": "Which word and meaning go together?",
+        "choices": [
+          "must not / It is not necessary.",
+          "used to / It is true now.",
+          "should / It is impossible.",
+          "may / It is possible."
+        ],
+        "answer": 3,
+        "steps": [
+          "possible แปลว่า เป็นไปได้ necessary แปลว่า จำเป็น",
+          "may (อาจจะ) ตรงกับ It is possible.",
+          "คู่อื่นความหมายไม่ตรงกัน"
+        ],
+        "trap": "สลับ must not กับ don't have to",
+        "why": [
+          "must not แปลว่าห้าม ส่วนไม่จำเป็นคือ don't have to",
+          "used to แปลว่าเคย ตอนนี้ไม่เป็นแล้ว",
+          "should แปลว่าควร ส่วนเป็นไปไม่ได้คือ cannot",
+          "may แปลว่า อาจจะ คือเป็นไปได้"
+        ],
+        "form": "match"
+      }
+    ]
+  }
+}

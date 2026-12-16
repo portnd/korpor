@@ -36,7 +36,7 @@ const pair = (v: readonly Verdict[]): string => (v.length === 2 && v[0] !== v[1]
 export function proveSymbolic(unit: Unit): { errors: string[]; unproved: string[]; proved: number } {
   const errors: string[] = [], unproved: string[] = [];
   let proved = 0;
-  const passages = new Map(unit.stimuli.map((s) => [s.id, conditionsOf(s.text)]));
+  const passages = new Map(unit.stimuli.map((s) => [s.id, conditionsOf(s.text ?? '')]));
   for (const [id, c] of passages) if (c.length === 0 || !isConsistent(c)) errors.push(`passage ${id}: no readable conditions, or they contradict each other`);
   const same = (where: string, claims: readonly Statement[], conditions: readonly Statement[], said: string): void => {
     const want = pair(claims.map((c) => judge(conditions, c)));

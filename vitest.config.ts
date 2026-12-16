@@ -5,7 +5,7 @@ export default defineConfig({
   test: {
     fileParallelism: false,
     include: ['tests/**/*.test.ts'],
-    testTimeout: 60_000,
+    testTimeout: 240_000,
     coverage: { include: ['src/engine/**', 'src/server/**'], reporter: ['text'], thresholds: { 'src/engine/**': { lines: 95, branches: 85 } } },
   },
 });

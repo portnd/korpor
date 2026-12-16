@@ -2,9 +2,9 @@
   "id": "en-reference",
   "skill": "en-reading",
   "order": 303,
-  "title": "he, she, it, they, this แทนใครหรืออะไร",
+  "title": "he, she, it, they, this, which แทนใครหรืออะไร",
   "minutes": 15,
-  "goal": "บอกได้ว่าคำสั้น ๆ อย่าง he, it, they, one, this ในเรื่อง หมายถึงใครหรืออะไร และตรวจคำตอบเองได้",
+  "goal": "บอกได้ว่าคำสั้น ๆ อย่าง he, it, they, one, this, which ในเรื่อง หมายถึงใครหรืออะไร และตรวจคำตอบเองได้",
   "patterns": [
     "en-reading.reference"
   ],
@@ -339,6 +339,98 @@
       }
     },
     {
+      "kind": "rule",
+      "heading": "which กับ who แทนคำที่เขียนอยู่ข้างหน้ามัน",
+      "paragraphs": [
+        "which กับ who อยู่กลางประโยค แปลว่า ที่ หรือ ซึ่ง ใช้เล่าต่อเรื่องคนหรือของที่เพิ่งเขียนไป who ใช้กับคน ส่วน which ใช้กับของหรือเรื่อง",
+        "วิธีหา: ตัดประโยคออกเป็นสองประโยคตรงหน้า which หรือ who แล้วเอาชื่อที่อยู่ติดข้างหน้าไปเริ่มประโยคที่สอง ถ้าอ่านรู้เรื่อง ชื่อนั้นคือคำตอบ"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "ใช้แทน",
+          "ประโยคในเรื่อง",
+          "ตัดออกมาเป็นประโยคใหม่"
+        ],
+        "rows": [
+          [
+            "which",
+            "ของหรือเรื่อง",
+            "I bought a fan, which was cheap. (ฉันซื้อพัดลมมา ซึ่งราคาถูก)",
+            "The fan was cheap. (พัดลมราคาถูก)"
+          ],
+          [
+            "who",
+            "คน",
+            "Ask Nida, who works in Room 4. (ถามนิดา ซึ่งทำงานอยู่ห้อง 4)",
+            "Nida works in Room 4. (นิดาทำงานอยู่ห้อง 4)"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "We took the parcel to the guard, who put it in the office.\n(เราเอาพัสดุไปให้ยาม ซึ่งเอามันไปเก็บไว้ในสำนักงาน) คำว่า who แทนใคร",
+          "notes": [
+            "ชื่อที่อยู่ติดข้างหน้า who คือ the guard (ยาม) และ who ใช้กับคน",
+            "ตัดเป็นสองประโยค: We took the parcel to the guard. The guard put it in the office. (ยามเอามันไปเก็บไว้ในสำนักงาน)",
+            "ส่วน it ในประโยคเดียวกันแทน the parcel (พัสดุ)"
+          ],
+          "answer": "the guard (ยาม)"
+        },
+        {
+          "show": "The key is in a small box, which is under the desk.\n(กุญแจอยู่ในกล่องเล็ก ซึ่งอยู่ใต้โต๊ะ) คำว่า which แทนอะไร",
+          "notes": [
+            "ประโยคเริ่มด้วย The key หลายคนจึงตอบว่ากุญแจ",
+            "แต่ชื่อที่อยู่ติดข้างหน้า which คือ a small box",
+            "ตัดเป็นสองประโยค: The key is in a small box. The box is under the desk. (กล่องอยู่ใต้โต๊ะ) รู้เรื่อง"
+          ],
+          "answer": "the small box (กล่องเล็ก)"
+        },
+        {
+          "show": "I need the list of guests, which is on your desk.\n(ฉันต้องใช้รายชื่อแขก ซึ่งอยู่บนโต๊ะคุณ) คำว่า which แทนอะไร",
+          "notes": [
+            "คำที่ติดที่สุดคือ guests (แขก) ลองวางดู: The guests are on your desk. แขกอยู่บนโต๊ะ ไม่รู้เรื่อง และแขกเป็นคน ต้องใช้ who",
+            "the list of guests เป็นชื่อก้อนเดียวกัน ตัวหลักคือ the list: The list is on your desk. (รายชื่ออยู่บนโต๊ะคุณ) รู้เรื่อง"
+          ],
+          "answer": "the list of guests (รายชื่อแขก) เมื่อคำที่ติดที่สุดใส่แล้วไม่รู้เรื่อง ให้ถอยไปดูทั้งก้อน"
+        },
+        {
+          "show": "The bus was an hour late, which made everyone angry.\n(รถเมล์มาช้าหนึ่งชั่วโมง ซึ่งทำให้ทุกคนโกรธ) คำว่า which แทนอะไร",
+          "notes": [
+            "ถามว่าอะไรทำให้ทุกคนโกรธ ไม่ใช่ตัวรถเมล์ แต่เป็นเรื่องที่รถมาช้า",
+            "which แทนทั้งเรื่องได้ เหมือน This ใน This made everyone angry. (เรื่องนี้ทำให้ทุกคนโกรธ)"
+          ],
+          "answer": "ทั้งเรื่องที่รถเมล์มาช้าหนึ่งชั่วโมง"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Tom put the cups on a table near the window, which does not close properly.\n\nThe word \"which\" refers to ______.",
+        "options": [
+          {
+            "text": "the cups",
+            "why": "ตัดออกมาได้ The cups do not close properly. แปลว่าถ้วยปิดไม่สนิท ถ้วยไม่มีการปิด"
+          },
+          {
+            "text": "the table",
+            "why": "ตัดออกมาได้ The table does not close properly. แปลว่าโต๊ะปิดไม่สนิท โต๊ะก็ไม่ใช่ของที่ปิดได้"
+          },
+          {
+            "text": "Tom",
+            "why": "ทอมเป็นคน ต้องใช้ who ไม่ใช่ which"
+          },
+          {
+            "text": "the window",
+            "why": "the window อยู่ติดข้างหน้า which ตัดออกมาได้ The window does not close properly. แปลว่าหน้าต่างปิดไม่สนิท รู้เรื่อง"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
       "kind": "example",
       "passage": "erf-lesson-ladder",
       "heading": "ดูวิธีทำเต็ม ๆ หนึ่งข้อ",
@@ -609,6 +701,21 @@
         "id": "erf-text-11",
         "title": "E-mail: Our phone number",
         "text": "For two days, our website showed an old phone number, so nobody could reach us. That was our mistake, and we are sorry. The correct number is now on every page. If you called us on Monday or Tuesday, please try again today."
+      },
+      {
+        "id": "erf-y1",
+        "title": "Memo: Old office phones",
+        "text": "To: Section heads\nSubject: Old office phones\n\nEvery section has some old phones that nobody uses. Please bring yours to Room 6 on Monday at ten. A man from a repair shop will test them, pay for the ones that still work and take the others away. This should not take more than an hour. Please keep the chargers in your drawers for now."
+      },
+      {
+        "id": "erf-y2",
+        "title": "Article: The way to the temple",
+        "text": "Nuan asked an old man for the way to the temple. He had no paper, so he drew a small map on a leaf, which made her laugh. She found the temple in ten minutes. When she got home, she put the leaf in a book, and it is still there today."
+      },
+      {
+        "id": "erf-y3",
+        "title": "Letter: The wrong shirts",
+        "text": "Dear Mr Thong,\n\nThe shirts that we ordered for our staff arrived today. The blue ones are perfect. However, the white ones are too small, so we are going to send them back this afternoon. Three of them also have no buttons. Could you please send us larger ones before our open day on 10 July?\n\nYours sincerely,\nJintana\nSupplies Section"
       }
     ],
     "items": [
@@ -1150,6 +1257,281 @@
           "คนที่โทรมาคือผู้อ่าน ไม่ได้ทำผิดอะไร",
           "เป็นคำขอในประโยคสุดท้าย ไม่ใช่เรื่องที่ต้องขอโทษ"
         ]
+      },
+      {
+        "id": "en-reference-t01",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-y1",
+        "stem": "In \"pay for the ones that still work\", the word \"ones\" refers to ______.",
+        "choices": [
+          "sections",
+          "chargers",
+          "phones",
+          "repair shops"
+        ],
+        "answer": 2,
+        "steps": [
+          "ones แทนของหลายชิ้นที่เพิ่งพูดถึง",
+          "ในประโยคเดียวกัน ช่างมา \"test them\" ตรวจของที่ทุกฝ่ายเอามา คือโทรศัพท์เก่า",
+          "แทนแล้วได้ จ่ายเงินสำหรับโทรศัพท์ที่ยังใช้ได้ แล้วเอาเครื่องที่เหลือไป"
+        ],
+        "trap": "เห็นว่ายังใช้ได้ แล้วนึกถึงที่ชาร์จ",
+        "why": [
+          "ฝ่ายต่าง ๆ เป็นคนเอาโทรศัพท์มา ไม่ใช่ของที่ขาย",
+          "ที่ชาร์จมาในประโยคสุดท้าย และให้เก็บไว้ในลิ้นชักก่อน ไม่ได้ขาย",
+          "แทนแล้วได้ pay for the phones that still work จ่ายเงินซื้อโทรศัพท์ที่ยังใช้ได้ รู้เรื่อง",
+          "มีร้านเดียว a repair shop และร้านเป็นฝ่ายจ่ายเงิน"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-reference-t02",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-y1",
+        "stem": "\"This should not take more than an hour.\" What does \"This\" refer to?",
+        "choices": [
+          "Walking from each section to Room 6",
+          "One of the old phones in the room",
+          "Testing, buying and taking away the phones",
+          "Putting all the chargers back in the drawers"
+        ],
+        "answer": 2,
+        "steps": [
+          "หลัง This เป็น should not take ไม่มีชื่อของบอกไว้ จึงให้คิดถึงทั้งเรื่องก่อน",
+          "ประโยคก่อนหน้า ช่างจะตรวจโทรศัพท์ จ่ายเงิน และขนเครื่องที่เหลือไป",
+          "แทนแล้วได้ว่า ทั้งหมดนี้ไม่น่าเกินหนึ่งชั่วโมง รู้เรื่อง"
+        ],
+        "trap": "มองหาของชิ้นเดียวมาแทน This",
+        "why": [
+          "การเอามาที่ห้อง 6 อยู่ก่อนหน้านั้นอีกประโยค และคงไม่มีใครต้องบอกว่าเดินไม่เกินหนึ่งชั่วโมง",
+          "โทรศัพท์เป็นของ ไม่ได้ใช้เวลา ถ้าจะแทนหนึ่งเครื่องต้องมีชื่อตามหลัง This",
+          "สิ่งที่ใช้เวลาคือเรื่องทั้งประโยคก่อนหน้า ตรวจ จ่ายเงิน แล้วขนออกไป",
+          "เรื่องที่ชาร์จมาทีหลัง This"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-reference-t03",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-y2",
+        "stem": "In \"which made her laugh\", the word \"which\" refers to the fact that ______.",
+        "choices": [
+          "the leaf was small and green",
+          "the old man had lost his way",
+          "she found the temple quickly",
+          "the man drew the map on a leaf"
+        ],
+        "answer": 3,
+        "steps": [
+          "ตัดประโยคตรงหน้า which แล้วถามว่าอะไรทำให้เธอหัวเราะ",
+          "ลอง The leaf made her laugh. ใบไม้ทำให้หัวเราะ ยังไม่ชัดว่าขำอะไร",
+          "ลองทั้งเรื่อง การวาดแผนที่บนใบไม้ทำให้เธอหัวเราะ รู้เรื่องกว่า เพราะไม่มีใครทำแบบนี้บ่อย ๆ"
+        ],
+        "trap": "ตอบชื่อที่ติดอยู่หน้า which โดยไม่ถามว่าอะไรทำให้ขำ",
+        "why": [
+          "leaf อยู่ติด which ที่สุด แต่ใบไม้ธรรมดาไม่ทำให้ใครหัวเราะ และเรื่องไม่ได้บอกสี",
+          "เขาเป็นคนบอกทาง ไม่ได้หลง",
+          "เจอวัดในสิบนาทีอยู่ในประโยคถัดไป เกิดหลังจากหัวเราะแล้ว",
+          "ไม่มีกระดาษเลยวาดแผนที่บนใบไม้ เรื่องนี้แปลกและน่าขำ which แทนทั้งเรื่อง"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "en-reference-t04",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-y2",
+        "stem": "\"It is still there today.\" Where is \"there\", and what is \"it\"?",
+        "choices": [
+          "It is the book, and it is at the temple.",
+          "It is the leaf, and it is in a book.",
+          "It is the paper, and it is with the old man.",
+          "It is the temple, and it is near her home."
+        ],
+        "answer": 1,
+        "steps": [
+          "อ่านครึ่งหน้าของประโยคเดียวกัน \"she put the leaf in a book\" เธอใส่ใบไม้ไว้ในหนังสือ",
+          "it คือของที่ถูกวางไว้ there คือที่ที่วาง",
+          "แทนแล้วได้ The leaf is still in the book today. รู้เรื่อง"
+        ],
+        "trap": "เลือกวัดเพราะเป็นเป้าหมายของเรื่อง",
+        "why": [
+          "เธอกลับถึงบ้านแล้วจึงใส่ใบไม้ในหนังสือ หนังสืออยู่ที่บ้าน",
+          "เธอเอาใบไม้ใส่ไว้ในหนังสือ ใบไม้จึงยังอยู่ในนั้นถึงวันนี้",
+          "ชายแก่ไม่มีกระดาษ \"He had no paper\"",
+          "วัดอยู่ในประโยคก่อนหน้า แต่ประโยคเดียวกันเพิ่งพูดถึงใบไม้กับหนังสือ"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "en-reference-t05",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.reference",
+        "stimulusId": "erf-y3",
+        "stem": "What will Jintana's office send back to Mr Thong this afternoon?",
+        "choices": [
+          "All the blue and the white shirts",
+          "All the white shirts",
+          "All the blue shirts",
+          "Only the three shirts without buttons"
+        ],
+        "answer": 1,
+        "steps": [
+          "หาประโยคที่พูดถึงการส่งคืน \"the white ones are too small, so we are going to send them back this afternoon\"",
+          "them แทนหลายอย่างที่เพิ่งพูดถึงในประโยคเดียวกัน คือ the white ones เสื้อขาว",
+          "ประโยคถัดไป \"Three of them also have no buttons\" also แปลว่ามีปัญหาเพิ่มอีกอย่าง แต่เสื้อขาวเล็กทุกตัว จึงส่งคืนทั้งหมด"
+        ],
+        "trap": "เห็นเลขสามแล้วคิดว่าส่งคืนแค่สามตัว",
+        "why": [
+          "them หมายถึงกลุ่มที่มีปัญหาเท่านั้น สีน้ำเงินใช้ได้ดีแล้ว",
+          "them อยู่ประโยคเดียวกับ the white ones แปลว่าเสื้อสีขาว ซึ่งเล็กเกินไปทุกตัว จึงส่งคืนทุกตัว",
+          "เสื้อสีน้ำเงิน \"are perfect\" ไม่มีปัญหา ไม่ต้องส่งคืน",
+          "three of them เป็นส่วนหนึ่งของเสื้อขาว แต่ตัวที่มีกระดุมก็เล็กไปเหมือนกัน จึงต้องเปลี่ยนด้วย"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "en-reference-t06",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stem": "In which sentence does \"they\" refer to the children?",
+        "choices": [
+          "The children opened the boxes because they were not locked.",
+          "The teachers helped the children because they had no classes to teach.",
+          "The children thanked the teachers because they were so helpful.",
+          "The teachers helped the children because they could not open the box."
+        ],
+        "answer": 3,
+        "steps": [
+          "ทุกประโยคมี they หลัง because ให้แทนแล้วดูว่าเหตุผลเข้ากับครึ่งหน้าไหม",
+          "เด็กเปิดกล่องไม่ได้ ครูจึงมาช่วย they คือเด็ก",
+          "อีกสามประโยค คนที่ไม่มีสอนคือครู คนที่ช่วยดีคือครู สิ่งที่ไม่ล็อกคือกล่อง"
+        ],
+        "trap": "คิดว่า they หลัง children ต้องเป็นเด็กเสมอ",
+        "why": [
+          "สิ่งที่ไม่ได้ล็อกคือกล่อง เด็กจึงเปิดได้",
+          "คนที่ไม่มีชั่วโมงสอนคือครู ครูจึงว่างไปช่วยได้",
+          "คนที่ช่วยเหลือดีคือครู เด็กจึงขอบคุณ",
+          "เด็กเปิดกล่องไม่ได้ ครูจึงช่วย เหตุกับผลเข้ากัน"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "en-reference-t07",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stem": "Which sentence can come after \"The office bought a large table and ten chairs\" if it is only about the table?",
+        "choices": [
+          "It stands in the middle of the hall.",
+          "These came from a shop in town.",
+          "They are made of dark wood.",
+          "The old ones went to a school."
+        ],
+        "answer": 0,
+        "steps": [
+          "โต๊ะมีตัวเดียว a large table ส่วนเก้าอี้มีสิบตัว",
+          "คำที่แทนของหนึ่งอย่างคือ It",
+          "แทนแล้วได้ The table stands in the middle of the hall. โต๊ะตั้งอยู่กลางห้องโถง รู้เรื่อง"
+        ],
+        "trap": "เลือกประโยคที่เนื้อหาเข้ากับเฟอร์นิเจอร์ แต่ไม่ได้ดูจำนวน",
+        "why": [
+          "It แทนหนึ่งอย่าง ในประโยคแรกมีโต๊ะตัวเดียว",
+          "These แทนหลายอย่างที่เพิ่งพูดถึง ไม่ใช่โต๊ะตัวเดียว",
+          "They แทนหลายอย่าง จึงรวมเก้าอี้ด้วย ไม่ใช่โต๊ะอย่างเดียว",
+          "ones แทนหลายชิ้น คือเก้าอี้เก่าหรือของเก่าหลายตัว"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "en-reference-t08",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stem": "\"The bus to the island did not come. This made us miss the boat.\"\nOat says, \"'This' refers to the island.\" What is wrong with his answer?",
+        "choices": [
+          "An island is one thing, but \"this\" means many things.",
+          "An island cannot make people miss a boat, but a missing bus can.",
+          "An island is near the boat, so the right answer should be the boat.",
+          "An island is a place, and \"this\" is never used for places."
+        ],
+        "answer": 1,
+        "steps": [
+          "หลัง This เป็น made ไม่มีชื่อของตามหลัง จึงมักแทนทั้งเรื่องก่อนหน้า",
+          "ถามว่าอะไรทำให้ไปขึ้นเรือไม่ทัน ก็คือเรื่องที่รถเมล์ไม่มา",
+          "ลองแทนด้วยเกาะ เกาะทำให้ขึ้นเรือไม่ทัน ไม่รู้เรื่อง"
+        ],
+        "trap": "รู้ว่าคำตอบผิด แต่ให้เหตุผลผิด",
+        "why": [
+          "this แทนหนึ่งอย่าง คำที่แทนหลายอย่างคือ these",
+          "แทนแล้วได้ เกาะทำให้เราขึ้นเรือไม่ทัน ไม่รู้เรื่อง เรื่องรถเมล์ไม่มาต่างหากที่เป็นสาเหตุ",
+          "ถ้าแทนด้วยเรือ จะได้ว่าเรือทำให้ขึ้นเรือไม่ทัน ก็ยังไม่ใช่",
+          "this ใช้กับสถานที่ได้ เช่น this island ปัญหาอยู่ที่ความหมาย"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "en-reference-t09",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.reference",
+        "stem": "\"I put the cake in a box, tied it with a ribbon and gave it to Nan. She opened it, ate it all and kept the ribbon.\"\nWhich words refer to the cake?",
+        "choices": [
+          "\"it\" in \"ate it all\"",
+          "\"it\" in \"tied it with a ribbon\"",
+          "\"it\" in \"opened it\"",
+          "\"She\" in \"She opened it\""
+        ],
+        "answer": 0,
+        "steps": [
+          "ในเรื่องมี it หลายที่ ให้ดูกริยาที่อยู่ข้างหน้า",
+          "tied ผูกริบบิ้น กับ opened เปิด ใช้กับกล่อง",
+          "ate แปลว่ากิน ใช้กับเค้ก แทนแล้วได้ She ate the cake. รู้เรื่อง"
+        ],
+        "trap": "คิดว่า it ทุกตัวแทนของอย่างเดียวกัน",
+        "why": [
+          "ของที่กินได้มีอย่างเดียวคือเค้ก",
+          "ของที่ผูกริบบิ้นคือกล่องที่ใส่เค้กไว้แล้ว",
+          "ของที่เปิดได้คือกล่อง ไม่ใช่เค้ก",
+          "She คือ Nan คนที่ได้รับของขวัญ"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "en-reference-t10",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.reference",
+        "stem": "\"Mrs Lee told her son to call his teacher, Ms Orn, because he was too ill to go to school.\"\nHow many of the words \"her\", \"his\" and \"he\" refer to the son?",
+        "choices": [
+          "Two",
+          "Three",
+          "One",
+          "None"
+        ],
+        "answer": 0,
+        "steps": [
+          "her ใน her son แทน Mrs Lee แปลว่าลูกชายของเธอ",
+          "his ใน his teacher แทนลูกชาย แปลว่าครูของเขา",
+          "he was too ill เขาป่วยไปโรงเรียนไม่ได้ ครูคือ Ms Orn เป็นผู้หญิง he จึงเป็นลูกชาย รวมสองคำ"
+        ],
+        "trap": "นับ her เข้าไปด้วยเพราะอยู่ติดกับ son",
+        "why": [
+          "his ใน his teacher คือครูของลูกชาย และ he คือลูกชายที่ป่วย",
+          "น่าจะนับ her ด้วย แต่ her son คือลูกชายของ Mrs Lee her จึงแทนแม่",
+          "น่าจะนับแค่ he แต่ his ใน his teacher ก็คือของลูกชายเหมือนกัน",
+          "he กับ his ใช้กับผู้ชาย ครูคือ Ms Orn เป็นผู้หญิง ผู้ชายในประโยคนี้มีแค่ลูกชาย"
+        ],
+        "form": "count"
       }
     ]
   }

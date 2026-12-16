@@ -1,0 +1,1533 @@
+{
+  "id": "grammar-verbing",
+  "skill": "en-grammar",
+  "order": 1108,
+  "title": "to go หรือ going: กริยาตัวที่สองต้องใช้รูปไหน",
+  "minutes": 15,
+  "goal": "เลือกได้ว่าช่องว่างต้องเป็น to + V1, V-ing หรือ V1 เฉย ๆ โดยดูคำที่อยู่ข้างหน้า",
+  "patterns": [
+    "en-grammar.gerund-infinitive"
+  ],
+  "stimuli": [],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "Before _____ the house, she turned off all the lights.",
+        "options": [
+          {
+            "text": "leave",
+            "why": "leave เป็น V1 เฉย ๆ ใช้ต่อจาก Before (ก่อน) ทันทีไม่ได้"
+          },
+          {
+            "text": "leaving",
+            "why": "หลังคำอย่าง before, after, without ใช้ V-ing แปลว่า ก่อนออกจากบ้าน เธอปิดไฟทุกดวง"
+          },
+          {
+            "text": "to leave",
+            "why": "ไทยพูดว่า ก่อนจะออก ชวนให้ใส่ to แต่หลัง before ไม่ใช้ to"
+          },
+          {
+            "text": "left",
+            "why": "left เป็นรูปอดีต ถ้าจะใช้ต้องมีประธานก่อน คือ Before she left"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "หลังบุพบท ใช้ V-ing",
+      "paragraphs": [
+        "บุพบทคือคำที่วางหน้าคำนาม เช่น in ใน in the box (ในกล่อง) และ after ใน after lunch (หลังมื้อเที่ยง) ถ้าอยากเปลี่ยน lunch เป็นกริยา eat ต้องเติม ing เป็น after eating (หลังจากกิน) เพราะ V-ing ใช้แทนคำนามได้",
+        "ให้ดูคำที่ติดหน้าช่องว่าง ถ้าเป็น at, of, in, for, about, by, with, without, before, after และไม่มีประธานคั่น เลือก V-ing ได้เลย"
+      ],
+      "table": {
+        "head": [
+          "คำหน้าช่องว่าง",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "after, before",
+            "หลังจาก ก่อน",
+            "After eating, he slept. กินเสร็จเขาก็นอน"
+          ],
+          [
+            "without",
+            "โดยไม่",
+            "She left without eating. เธอไปโดยไม่ได้กิน"
+          ],
+          [
+            "by",
+            "ด้วยการ",
+            "He got fit by running. เขาแข็งแรงขึ้นด้วยการวิ่ง"
+          ],
+          [
+            "instead of",
+            "แทนที่จะ",
+            "We slept instead of working. เรานอนแทนที่จะทำงาน"
+          ],
+          [
+            "good at, afraid of",
+            "เก่งเรื่อง กลัว",
+            "He is good at drawing. เขาวาดรูปเก่ง"
+          ],
+          [
+            "interested in, tired of",
+            "สนใจ เบื่อ",
+            "I am tired of waiting. ฉันเบื่อที่จะรอ"
+          ],
+          [
+            "think about, thank you for",
+            "คิดเรื่อง ขอบคุณที่",
+            "Thank you for waiting. ขอบคุณที่รอ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "She learned to cook by _____ videos. (watch / watching)\nเธอหัดทำอาหารด้วยการดูวิดีโอ",
+          "notes": [
+            "คำหน้าช่องว่างคือ by เป็นบุพบท",
+            "หลังบุพบทเปลี่ยน watch เป็น watching"
+          ],
+          "answer": "She learned to cook by watching videos."
+        },
+        {
+          "show": "After _____ his car, he went inside. (wash / washing)\nล้างรถเสร็จแล้วเขาก็เข้าบ้าน",
+          "notes": [
+            "After ติดกับช่องว่าง ไม่มีประธานคั่น",
+            "After เป็นบุพบท ใช้ V-ing"
+          ],
+          "answer": "After washing his car, he went inside."
+        },
+        {
+          "show": "After he _____ his car, he went inside. (washed / washing)\nหลังจากที่เขาล้างรถ เขาก็เข้าบ้าน",
+          "notes": [
+            "คราวนี้มี he คั่นระหว่าง After กับช่องว่าง",
+            "he เป็นประธาน จึงต้องมีกริยาหลัก อีกครึ่งคือ went เป็นอดีต ใช้ V2"
+          ],
+          "answer": "After he washed his car, he went inside. มีประธานคั่น ไม่ใช้ V-ing"
+        }
+      ],
+      "list": [
+        "ยกเว้น be about to + V1 แปลว่า กำลังจะ เช่น The bus is about to leave. (รถเมล์กำลังจะออก)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "to สองแบบ: want to go แต่ look forward to going",
+      "paragraphs": [
+        "to ใน want to go เป็น to ที่คู่กับกริยา ตามด้วย V1 แต่ to ใน look forward to (ตั้งตารอ) เป็นบุพบท เหมือน in กับ about จึงตามด้วยคำนามหรือ V-ing",
+        "วิธีเลือก: ขีดเส้นใต้คำที่อยู่หน้า to ถ้าเป็น look forward, be used หรือ get used ใช้ V-ing ถ้าเป็นคำอื่นที่เจอในบทนี้ ใช้ V1 (be คือ is, am, are, was, were)",
+        "ทำไมสามคำนี้ถึงใช้ V-ing ลองเอาคำนามมาวางหลัง to ดู I look forward to the party. (ฉันตั้งตารองานเลี้ยง) พูดได้ แปลว่า to เป็นบุพบท แต่ I want to the party. พูดไม่ได้ ต้องเป็น I want to go."
+      ],
+      "table": {
+        "head": [
+          "หลัง to ใช้ V-ing",
+          "หลัง to ใช้ V1"
+        ],
+        "rows": [
+          [
+            "look forward to going ตั้งตารอที่จะไป",
+            "want to go อยากไป"
+          ],
+          [
+            "be used to going ชินกับการไป",
+            "used to go เคยไป"
+          ],
+          [
+            "get used to going เริ่มชินกับการไป",
+            "have to go ต้องไป"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "I look forward to _____ from you. (hear / hearing)\nฉันตั้งตารอข่าวจากคุณ",
+          "notes": [
+            "คำหน้า to คือ look forward",
+            "อยู่ในสามคำที่ใช้ V-ing"
+          ],
+          "answer": "I look forward to hearing from you. ใช้ตอนจบจดหมายได้"
+        },
+        {
+          "show": "I would like to _____ from you. (hear / hearing)\nฉันอยากได้ข่าวจากคุณ",
+          "notes": [
+            "คำหน้า to คือ would like (อยาก) ใช้เหมือน want",
+            "ไม่ใช่ look forward, be used หรือ get used จึงใช้ V1"
+          ],
+          "answer": "I would like to hear from you."
+        },
+        {
+          "show": "I am used to _____ with the light on. (sleep / sleeping)\nฉันชินกับการนอนเปิดไฟ",
+          "notes": [
+            "หน้า used มี am จึงเป็น be used to แปลว่า ชินกับ",
+            "ลองวางคำนาม I am used to the light. (ฉันชินกับแสงไฟ) พูดได้ ใช้ V-ing"
+          ],
+          "answer": "I am used to sleeping with the light on."
+        },
+        {
+          "show": "I used to _____ with the light on. (sleep / sleeping)\nเมื่อก่อนฉันเคยนอนเปิดไฟ",
+          "notes": [
+            "หน้า used ไม่มี am และไม่มี get แปลว่า เคย",
+            "used to ที่แปลว่า เคย ตามด้วย V1"
+          ],
+          "answer": "I used to sleep with the light on. ต่างกันแค่ am คำเดียว คำตอบก็เปลี่ยน"
+        }
+      ],
+      "list": [
+        "อย่าใช้วิธีลองวางคำนามกับ come และ go เพราะ He came to the party. (เขามางานเลี้ยง) พูดได้ แต่ถ้าตามด้วยกริยา ยังต้องใช้ V1 เช่น He came to see me. (เขามาหาฉัน) คำว่า to see บอกว่ามาทำไม"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "V-ing ขึ้นต้นประโยค: Drinking แปลว่า การดื่ม",
+      "paragraphs": [
+        "ไทยพูดได้เลยว่า ดื่มชาร้อนช่วยให้ฉันผ่อนคลาย แต่ภาษาอังกฤษเอา V1 เช่น drink มาเป็นประธานไม่ได้ ต้องเปลี่ยนเป็น drinking แปลว่า การดื่ม",
+        "ถ้าช่องว่างอยู่ต้นประโยค ให้หากริยาหลักก่อน ถ้าข้างหลังมีกริยาหลักที่ยังไม่มีประธาน ช่องว่างคือประธาน ใช้ V-ing ถ้าไม่มีกริยาหลักเลย เป็นประโยคบอกให้ทำ ใช้ V1"
+      ],
+      "examples": [
+        {
+          "show": "_____ hot tea helps me relax. (Drink / Drinking)\nการดื่มชาร้อนช่วยให้ฉันผ่อนคลาย",
+          "notes": [
+            "helps (ช่วย) เป็นกริยาหลัก ถามว่า อะไรช่วย คำตอบคือ การดื่มชาร้อน",
+            "ช่องว่างเป็นประธาน เปลี่ยน Drink เป็น Drinking"
+          ],
+          "answer": "Drinking hot tea helps me relax."
+        },
+        {
+          "show": "_____ some hot tea, and you will feel better. (Drink / Drinking)\nดื่มชาร้อนหน่อย แล้วคุณจะรู้สึกดีขึ้น",
+          "notes": [
+            "will feel เป็นกริยาของ you ส่วนครึ่งหน้า and ไม่มีกริยาหลักเลย",
+            "ครึ่งหน้าเป็นประโยคบอกให้ทำ ขึ้นต้นด้วย V1"
+          ],
+          "answer": "Drink some hot tea, and you will feel better."
+        },
+        {
+          "show": "_____ at night makes him tired. (Work / Working)\nการทำงานกลางคืนทำให้เขาเหนื่อย",
+          "notes": [
+            "makes (ทำให้) เป็นกริยาหลัก ถามว่า อะไรทำให้เขาเหนื่อย คำตอบคือ การทำงานกลางคืน",
+            "ช่องว่างเป็นประธาน ใช้ V-ing"
+          ],
+          "answer": "Working at night makes him tired."
+        }
+      ],
+      "list": [
+        "to + V1 เป็นประธานก็ได้ เช่น To swim here is dangerous. (การว่ายน้ำตรงนี้อันตราย) แต่ใช้น้อยกว่า บทนี้ไม่ให้เลือกระหว่างสองแบบนี้"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "การทำอะไรอย่างหนึ่ง นับเป็นหนึ่งเรื่อง",
+      "paragraphs": [
+        "Reading old letters makes her happy. แปลว่า การอ่านจดหมายเก่าทำให้เธอมีความสุข จดหมายมีหลายฉบับก็จริง แต่การอ่านเป็นเรื่องเดียว กริยาหลักจึงใช้แบบประธานคนเดียว คือเติม s หรือใช้ is, was, has",
+        "คนมักพลาดเพราะเห็น letters มี s อยู่ติดกับช่องว่าง แล้วเลือก make ให้ถามว่า อะไรทำให้เธอมีความสุข ถ้าคำตอบขึ้นต้นด้วย การ ให้นับเป็นหนึ่ง"
+      ],
+      "table": {
+        "head": [
+          "ประโยค",
+          "ประธาน",
+          "นับเป็น"
+        ],
+        "rows": [
+          [
+            "Old letters make her happy. จดหมายเก่าทำให้เธอมีความสุข",
+            "Old letters จดหมาย",
+            "หลาย ใช้ make"
+          ],
+          [
+            "Reading old letters makes her happy. การอ่านจดหมายเก่าทำให้เธอมีความสุข",
+            "Reading old letters การอ่าน",
+            "หนึ่ง ใช้ makes"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Cooking for ten people _____ a long time. (takes / take)\nการทำอาหารให้สิบคนใช้เวลานาน",
+          "notes": [
+            "ถามว่า อะไรใช้เวลานาน คำตอบคือ การทำอาหาร ไม่ใช่คนสิบคน",
+            "ขีดทิ้ง for ten people เหลือ Cooking นับเป็นหนึ่ง ใช้ takes"
+          ],
+          "answer": "Cooking for ten people takes a long time."
+        },
+        {
+          "show": "The women selling flowers _____ my aunts. (is / are)\nผู้หญิงที่ขายดอกไม้เป็นป้าฉัน",
+          "notes": [
+            "ถามว่า ใครเป็นป้าฉัน คำตอบคือ ผู้หญิง ไม่ใช่ การขาย",
+            "selling flowers แค่บอกว่าผู้หญิงคนไหน ขีดทิ้ง เหลือ The women หลายคน ใช้ are"
+          ],
+          "answer": "The women selling flowers are my aunts. มี V-ing ในประโยค แต่ประธานคือ The women"
+        }
+      ],
+      "list": [
+        "ถ้าเป็นสองเรื่องเชื่อมด้วย and นับเป็นหลาย เช่น Reading and writing are different skills. (การอ่านกับการเขียนเป็นทักษะคนละอย่าง)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "กริยาตัวแรกเป็นคนเลือก: want to do แต่ enjoy doing",
+      "paragraphs": [
+        "ถ้ามีกริยาสองตัวต่อกัน ให้ดูตัวแรก บางตัวตามด้วย to + V1 บางตัวตามด้วย V-ing",
+        "ช่วยจำ: กลุ่ม to มักเป็นเรื่องที่ยังไม่ได้ทำ เช่น want (อยาก) plan (วางแผน) promise (สัญญา) แต่ไม่ได้เป็นแบบนี้ทุกคำ suggest (เสนอ) ก็พูดถึงเรื่องที่ยังไม่ได้ทำ แต่ตามด้วย V-ing จึงต้องจำเป็นกลุ่ม"
+      ],
+      "table": {
+        "head": [
+          "ตามด้วย to + V1",
+          "แปลว่า",
+          "ตามด้วย V-ing",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "want",
+            "อยาก",
+            "enjoy",
+            "ชอบ สนุกกับ"
+          ],
+          [
+            "decide",
+            "ตัดสินใจ",
+            "avoid",
+            "หลีกเลี่ยง"
+          ],
+          [
+            "plan",
+            "วางแผน",
+            "finish",
+            "ทำเสร็จ"
+          ],
+          [
+            "hope",
+            "หวัง",
+            "mind",
+            "รังเกียจ"
+          ],
+          [
+            "agree",
+            "ตกลง",
+            "suggest",
+            "เสนอ"
+          ],
+          [
+            "manage",
+            "ทำได้สำเร็จ",
+            "consider",
+            "คิดว่าจะ"
+          ],
+          [
+            "promise",
+            "สัญญา",
+            "keep",
+            "ทำซ้ำ ๆ ไม่หยุด"
+          ],
+          [
+            "refuse",
+            "ปฏิเสธ",
+            "practise",
+            "ฝึก"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "We plan _____ a small shop. (to open / opening)\nเราวางแผนจะเปิดร้านเล็ก ๆ",
+          "notes": [
+            "กริยาตัวแรกคือ plan (วางแผน)",
+            "plan ตามด้วย to + V1"
+          ],
+          "answer": "We plan to open a small shop."
+        },
+        {
+          "show": "She practises _____ the piano every day. (to play / playing)\nเธอฝึกเล่นเปียโนทุกวัน",
+          "notes": [
+            "กริยาตัวแรกคือ practise (ฝึก)",
+            "practise ตามด้วย V-ing"
+          ],
+          "answer": "She practises playing the piano every day."
+        },
+        {
+          "show": "He promised _____ anyone. (not to tell / to not telling)\nเขาสัญญาว่าจะไม่บอกใคร",
+          "notes": [
+            "promise ตามด้วย to + V1 คือ to tell",
+            "ถ้าจะบอกว่าไม่ วาง not หน้า to"
+          ],
+          "answer": "He promised not to tell anyone."
+        }
+      ],
+      "list": [
+        "start, begin (เริ่ม) continue (ทำต่อ) like, love (ชอบ) hate (เกลียด) ใช้ได้ทั้งสองแบบ เช่น It started to rain. และ It started raining. (ฝนเริ่มตก) บทนี้ไม่ให้เลือกระหว่างสองแบบนี้",
+        "suggest ตามด้วยประโยคก็ได้ เช่น I suggest that we go now. (ฉันว่าเราไปกันเลยดีกว่า) แต่ suggest to go ผิด",
+        "mind (รังเกียจ) ใช้ขอร้องอย่างสุภาพได้ เช่น Would you mind waiting? แปลตรงตัวว่า คุณจะรังเกียจไหมที่จะรอ คือขอให้ช่วยรอ"
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "คำที่หายไปคือ swim (ว่ายน้ำ) แต่ละช่องต้องใช้รูปไหน",
+        "groups": [
+          "to swim",
+          "swimming"
+        ],
+        "items": [
+          {
+            "text": "He refused _____ in the cold water.",
+            "group": 0,
+            "why": "refuse (ปฏิเสธ) ตามด้วย to + V1"
+          },
+          {
+            "text": "They kept _____ until dark.",
+            "group": 1,
+            "why": "keep (ทำไปเรื่อย ๆ) ตามด้วย V-ing"
+          },
+          {
+            "text": "She is afraid of _____ in deep water.",
+            "group": 1,
+            "why": "of เป็นบุพบท ใช้ V-ing"
+          },
+          {
+            "text": "I hope _____ in the sea next month.",
+            "group": 0,
+            "why": "hope (หวัง) ตามด้วย to + V1"
+          },
+          {
+            "text": "The team practises _____ three times a week.",
+            "group": 1,
+            "why": "practise (ฝึก) ตามด้วย V-ing แปลว่า ทีมฝึกว่ายน้ำสัปดาห์ละสามครั้ง"
+          },
+          {
+            "text": "We decided _____ after lunch.",
+            "group": 0,
+            "why": "decide (ตัดสินใจ) ตามด้วย to + V1"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ไปทำไม ไปเพื่ออะไร: ใช้ to + V1",
+      "paragraphs": [
+        "ถ้าช่องว่างตอบคำถามว่า ทำไปเพื่ออะไร ใช้ to + V1 เช่น He got up early to catch the bus. (เขาตื่นเช้าเพื่อให้ทันรถเมล์)",
+        "for แปลว่า เพื่อ ได้ก็จริง แต่ for + V1 เช่น for catch ผิดเสมอ ถ้าจะบอกเหตุผลที่คนทำ ให้ใช้ to + V1"
+      ],
+      "examples": [
+        {
+          "show": "I called the hotel _____ a room. (to book / for book)\nฉันโทรไปโรงแรมเพื่อจองห้อง",
+          "notes": [
+            "ถามว่า โทรไปเพื่ออะไร คำตอบคือ จองห้อง",
+            "ใช้ to + V1"
+          ],
+          "answer": "I called the hotel to book a room."
+        },
+        {
+          "show": "I called the hotel for _____. (some information / ask)\nฉันโทรไปโรงแรมเพื่อขอข้อมูล",
+          "notes": [
+            "หน้าช่องว่างมี for แล้ว",
+            "for ตามด้วยคำนาม ไม่ตามด้วย V1"
+          ],
+          "answer": "I called the hotel for some information. ถ้าเป็นคำนามใช้ for ถ้าเป็นกริยาใช้ to"
+        },
+        {
+          "show": "This knife is for _____ bread. (cut / cutting)\nมีดเล่มนี้ไว้ใช้หั่นขนมปัง",
+          "notes": [
+            "ประโยคนี้บอกว่าของใช้ทำอะไร ใช้ for ได้",
+            "for เป็นบุพบท ข้างหลังต้องเป็น V-ing"
+          ],
+          "answer": "This knife is for cutting bread."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "let กับ make: ตามด้วยคน แล้วใช้ V1 เฉย ๆ",
+      "paragraphs": [
+        "let แปลว่า ยอมให้ make แปลว่า ทำให้ หรือ บังคับให้ สองคำนี้ตามด้วยคนหรือสิ่งของ แล้วตามด้วย V1 ไม่มี to ไม่มี ing",
+        "ส่วน want (อยากให้) ask (ขอให้) tell (บอกให้) ตามด้วยคน แล้วต้องมี to",
+        "ความหมายก็ต่างกัน She made me drive. (เธอบังคับให้ฉันขับ) แปลว่าฉันขับจริง ๆ แต่ She wanted me to drive. (เธออยากให้ฉันขับ) ไม่ได้บอกว่าสุดท้ายฉันขับหรือเปล่า"
+      ],
+      "table": {
+        "head": [
+          "กริยา + คน",
+          "ตามด้วย",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "let me, make me",
+            "V1",
+            "She let me drive. เธอยอมให้ฉันขับ"
+          ],
+          [
+            "want me, ask me, tell me",
+            "to + V1",
+            "She asked me to drive. เธอขอให้ฉันขับ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "The smoke made us _____. (cough / to cough)\nควันทำให้เราไอ",
+          "notes": [
+            "made us ตามด้วย V1",
+            "ไม่ใส่ to"
+          ],
+          "answer": "The smoke made us cough."
+        },
+        {
+          "show": "The nurse told us _____ outside. (wait / to wait)\nพยาบาลบอกให้เรารอข้างนอก",
+          "notes": [
+            "กริยาคือ told ไม่ใช่ let หรือ make",
+            "told + คน ต้องมี to"
+          ],
+          "answer": "The nurse told us to wait outside."
+        }
+      ],
+      "list": [
+        "ถ้าเป็น passive ของ make ต้องมี to เช่น We were made to wait. (เราโดนบังคับให้รอ) แบบนี้บทนี้ยังไม่ถาม",
+        "help (ช่วย) ใช้ได้ทั้ง help me carry และ help me to carry (ช่วยฉันถือ)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "remember กับ stop: เปลี่ยนรูป ความหมายเปลี่ยน",
+      "paragraphs": [
+        "สองคำนี้ตามด้วยได้ทั้งสองแบบ แต่แปลไม่เหมือนกัน ต้องอ่านทั้งเรื่องก่อนเลือก",
+        "ให้ถามว่า อะไรเกิดก่อน ถ้าทำเรื่องในช่องว่างก่อน แล้วค่อยจำได้หรือค่อยหยุด ใช้ V-ing ถ้าจำหรือหยุดก่อน แล้วค่อยทำเรื่องในช่องว่าง ใช้ to + V1"
+      ],
+      "table": {
+        "head": [
+          "รูป",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "remember to + V1",
+            "ไม่ลืมที่จะทำ",
+            "Remember to call Dad. อย่าลืมโทรหาพ่อ"
+          ],
+          [
+            "remember + V-ing",
+            "จำได้ว่าเคยทำ",
+            "I remember calling Dad. ฉันจำได้ว่าโทรหาพ่อแล้ว"
+          ],
+          [
+            "stop to + V1",
+            "หยุดเพื่อไปทำอีกอย่าง",
+            "He stopped to eat. เขาหยุดเพื่อกินข้าว"
+          ],
+          [
+            "stop + V-ing",
+            "เลิกทำ หยุดทำสิ่งนั้น",
+            "He stopped eating. เขาหยุดกิน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "I remember _____ this film when I was ten. (to watch / watching)\nฉันจำได้ว่าเคยดูหนังเรื่องนี้ตอนสิบขวบ",
+          "notes": [
+            "ดูหนังไปแล้วตอนสิบขวบ แล้วจึงจำได้ตอนนี้",
+            "เกิดก่อน ใช้ V-ing"
+          ],
+          "answer": "I remember watching this film when I was ten."
+        },
+        {
+          "show": "The baby stopped _____ when she saw her mother. (to cry / crying)\nเด็กหยุดร้องไห้ตอนเห็นแม่",
+          "notes": [
+            "เด็กร้องไห้อยู่ก่อน แล้วจึงหยุด",
+            "เลิกทำสิ่งนั้น ใช้ stop + V-ing"
+          ],
+          "answer": "The baby stopped crying when she saw her mother."
+        },
+        {
+          "show": "The driver felt sleepy, so he stopped _____ some coffee. (to get / getting)\nคนขับง่วง เลยจอดเพื่อซื้อกาแฟ",
+          "notes": [
+            "เขาหยุดขับก่อน แล้วจึงไปซื้อกาแฟ",
+            "หยุดเพื่อทำอีกอย่าง ใช้ stop to + V1"
+          ],
+          "answer": "The driver felt sleepy, so he stopped to get some coffee."
+        }
+      ],
+      "list": [
+        "forget (ลืม) แยกแบบเดียวกัน I forgot to call. (ลืมโทร คือยังไม่ได้โทร) ส่วน I will never forget meeting him. (ไม่มีวันลืมตอนที่ได้เจอเขา คือเจอไปแล้ว)"
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำทั้งข้อ",
+      "question": "The workers finished _____ the wall and then sat down to rest.\n(1) to paint\n(2) painting\n(3) paint\n(4) painted",
+      "steps": [
+        "ดูคำที่ติดหน้าช่องว่าง เจอ finished (ทำเสร็จ) เป็นกริยาตัวแรก",
+        "ข้อ 3 paint กับข้อ 4 painted เป็นกริยาเฉย ๆ วางต่อจาก finished โดยไม่มีคำคั่นไม่ได้ ตัดทิ้ง",
+        "เหลือ to paint กับ painting ต้องนึกว่า finish อยู่กลุ่มไหน finish อยู่กลุ่มเดียวกับ enjoy และ avoid ตามด้วย V-ing",
+        "to rest ท้ายประโยคเป็นคนละเรื่อง บอกว่านั่งลงเพื่อพัก ไม่ได้บอกว่าช่องว่างต้องมี to"
+      ],
+      "answer": "ข้อ 2 painting แปลว่า คนงานทาสีผนังเสร็จแล้วก็นั่งพัก"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "Taking care of three young children _____ a lot of energy.\n(need / needs / needing / to need)",
+      "given": [
+        "ทั้งประโยคยังไม่มีกริยาหลัก ช่องว่างจึงต้องเป็นกริยาหลัก ตัด needing กับ to need",
+        "ประธานคือ Taking care of three young children แปลว่า การดูแลเด็กเล็กสามคน"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "need",
+            "why": "children มีหลายคนก็จริง แต่สิ่งที่ใช้แรงคือการดูแล ซึ่งเป็นเรื่องเดียว"
+          },
+          {
+            "text": "needs",
+            "why": "V-ing เป็นประธาน นับเป็นหนึ่ง กริยามี s แปลว่า การดูแลเด็กเล็กสามคนต้องใช้แรงมาก"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้บอกให้แค่ขั้นแรก",
+      "question": "The small boy managed _____ the top shelf with a long stick.",
+      "given": [
+        "คำหน้าช่องว่างคือ managed แปลว่า ทำได้สำเร็จ เป็นกริยาตัวแรก"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เลือกคำที่ถูก",
+        "options": [
+          {
+            "text": "reach",
+            "why": "กริยาสองตัวติดกันต้องมีคำคั่น managed reach จึงผิด"
+          },
+          {
+            "text": "reaching",
+            "why": "reaching ใช้กับกลุ่ม enjoy, finish แต่ manage ไม่อยู่กลุ่มนั้น"
+          },
+          {
+            "text": "to reach",
+            "why": "manage ตามด้วย to + V1 แปลว่า เด็กชายตัวเล็กใช้ไม้ยาวเอื้อมถึงชั้นบนสุดจนได้"
+          },
+          {
+            "text": "reached",
+            "why": "reached เป็นรูปอดีต วางต่อจาก managed ไม่ได้"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "They talked for hours about _____ to a smaller town.",
+        "options": [
+          {
+            "text": "moving",
+            "why": "about เป็นบุพบท ใช้ V-ing แปลว่า พวกเขาคุยกันหลายชั่วโมงเรื่องย้ายไปเมืองที่เล็กกว่า"
+          },
+          {
+            "text": "move",
+            "why": "หลังบุพบท about ใช้ V1 เฉย ๆ ไม่ได้"
+          },
+          {
+            "text": "to move",
+            "why": "ไทยพูดว่า เรื่องที่จะย้าย ชวนให้ใส่ to แต่หลังบุพบทต้องเป็น V-ing"
+          },
+          {
+            "text": "moved",
+            "why": "moved เป็นรูปอดีต ใช้หลังบุพบทไม่ได้"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "Her father made her _____ sorry to the neighbours.",
+        "options": [
+          {
+            "text": "to say",
+            "why": "told her to say ใช้ได้ แต่ make + คน ไม่มี to"
+          },
+          {
+            "text": "saying",
+            "why": "make + คน ตามด้วย V1 ไม่ใช่ V-ing"
+          },
+          {
+            "text": "said",
+            "why": "made เป็นอดีตแล้ว กริยาตัวหลังไม่ต้องเปลี่ยนเป็นอดีต"
+          },
+          {
+            "text": "say",
+            "why": "make + คน + V1 แปลว่า พ่อให้เธอไปขอโทษเพื่อนบ้าน"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "I know I paid the bill. I remember _____ the money to the clerk.",
+        "options": [
+          {
+            "text": "to give",
+            "why": "remember to give แปลว่าไม่ลืมที่จะให้ แต่เรื่องนี้ให้ไปแล้วและกำลังนึกถึง"
+          },
+          {
+            "text": "giving",
+            "why": "จ่ายไปแล้ว และจำตอนนั้นได้ ใช้ remember + V-ing แปลว่า ฉันจำได้ว่ายื่นเงินให้เจ้าหน้าที่แล้ว"
+          },
+          {
+            "text": "give",
+            "why": "กริยาสองตัวติดกันต้องมีคำคั่นหรือเปลี่ยนรูป"
+          },
+          {
+            "text": "to giving",
+            "why": "remember to ตามด้วย V1 และความหมายก็ไม่ตรง"
+          }
+        ],
+        "answer": 1
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกวิธี ถามคำหน้าช่องว่างสามคำถาม",
+    "question": "He opened the box by _____ the rope with a knife.\n(1) cut\n(2) to cut\n(3) cutting\n(4) for cutting",
+    "steps": [
+      "ชี้ไปที่คำที่ติดหน้าช่องว่าง คือ by",
+      "คำถามแรก คำนี้เป็นบุพบทไหม ลองวางคำนาม by car (ด้วยรถ) พูดได้ แปลว่าใช่",
+      "เป็นบุพบทแล้วหยุดถามได้เลย ใช้ V-ing ถ้าไม่ใช่ จึงถามต่อว่า เป็นกริยากลุ่ม want หรือกลุ่ม enjoy และถามว่า บอกเหตุผลที่ทำหรือเปล่า",
+      "ข้อ 4 มี for ซ้ำกับ by บุพบทสองตัวติดกันแบบนี้ไม่ได้ ส่วนข้อ 1 กับข้อ 2 ไม่ใช่ V-ing"
+    ],
+    "answer": "ข้อ 3 cutting แปลว่า เขาเปิดกล่องด้วยการใช้มีดตัดเชือก"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "gvb-001",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "My sister is very good at _____ cakes.",
+        "choices": [
+          "bake",
+          "baked",
+          "to bake",
+          "baking"
+        ],
+        "answer": 3,
+        "steps": [
+          "คำที่ติดหน้าช่องว่างคือ at",
+          "good at แปลว่า เก่งเรื่อง ตามด้วยคำนามหรือ V-ing",
+          "แปลว่า พี่สาวฉันอบเค้กเก่งมาก"
+        ],
+        "trap": "ไทยพูดว่า เก่งอบเค้ก จึงใช้ V1",
+        "why": [
+          "หลังบุพบท at ใช้ V1 เฉย ๆ ไม่ได้",
+          "baked เป็นรูปอดีต ใช้หลังบุพบทแบบนี้ไม่ได้",
+          "หลัง at ไม่ใส่ to ต้องเปลี่ยนกริยาเป็น V-ing",
+          "at เป็นบุพบท ใช้ V-ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-002",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "We hope _____ our new house before the rainy season.",
+        "choices": [
+          "finishing",
+          "finished",
+          "finish",
+          "to finish"
+        ],
+        "answer": 3,
+        "steps": [
+          "กริยาตัวแรกคือ hope แปลว่า หวัง",
+          "hope อยู่กลุ่มเดียวกับ want, plan ตามด้วย to + V1",
+          "แปลว่า เราหวังว่าจะสร้างบ้านใหม่เสร็จก่อนหน้าฝน"
+        ],
+        "trap": "ไทยวางกริยาติดกันได้ จึงลืม to",
+        "why": [
+          "V-ing ใช้กับกลุ่ม enjoy, avoid แต่ hope ไม่อยู่กลุ่มนั้น",
+          "finished เป็นรูปอดีต วางต่อจาก hope ไม่ได้",
+          "กริยาสองตัวติดกันต้องมี to คั่น",
+          "hope (หวัง) ตามด้วย to + V1"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-003",
+        "skill": "en-grammar",
+        "level": 1,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "My children enjoy _____ in the rain.",
+        "choices": [
+          "played",
+          "to play",
+          "playing",
+          "play"
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาตัวแรกคือ enjoy",
+          "enjoy ถ้าตามด้วยกริยา ใช้ V-ing",
+          "แปลว่า ลูก ๆ ของฉันชอบเล่นน้ำฝน"
+        ],
+        "trap": "แปลว่า ชอบที่จะเล่น แล้วใส่ to",
+        "why": [
+          "played เป็นรูปอดีต วางต่อจาก enjoy ไม่ได้",
+          "to + V1 ใช้กับกลุ่ม want, hope ไม่ใช่ enjoy",
+          "enjoy (ชอบ สนุกกับ) ตามด้วย V-ing",
+          "กริยาสองตัวติดกันไม่ได้ ต้องเปลี่ยน play เป็น playing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-004",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "_____ alone in this river is dangerous, so always go with a friend.",
+        "choices": [
+          "Swimming",
+          "Swim",
+          "Is swimming",
+          "Swam"
+        ],
+        "answer": 0,
+        "steps": [
+          "กริยาหลักของครึ่งแรกคือ is จึงต้องหาประธานมาใส่",
+          "กริยาที่จะเป็นประธานต้องเปลี่ยนเป็น V-ing",
+          "แปลว่า การว่ายน้ำคนเดียวในแม่น้ำนี้อันตราย ไปกับเพื่อนเสมอนะ"
+        ],
+        "trap": "ไทยพูดว่า ว่ายน้ำคนเดียวอันตราย จึงขึ้นต้นด้วย V1",
+        "why": [
+          "is เป็นกริยาหลัก หน้ามันต้องเป็นประธาน ใช้ V-ing แปลว่า การว่ายน้ำ",
+          "V1 เป็นประธานไม่ได้ และ is ก็จะไม่มีประธาน",
+          "จะมี is สองตัวในประโยคเดียว และยังไม่มีประธาน",
+          "V2 เป็นประธานไม่ได้เหมือนกัน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-005",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "The man walked out of the restaurant without _____ for his food.",
+        "choices": [
+          "paid",
+          "paying",
+          "to pay",
+          "pay"
+        ],
+        "answer": 1,
+        "steps": [
+          "คำที่ติดหน้าช่องว่างคือ without",
+          "without แปลว่า โดยไม่ ตามด้วย V-ing",
+          "แปลว่า ผู้ชายคนนั้นเดินออกจากร้านอาหารโดยไม่จ่ายเงิน"
+        ],
+        "trap": "เห็น walked เป็นอดีต แล้วเลือก paid ให้เป็นอดีตตาม",
+        "why": [
+          "ประโยคเป็นอดีตก็จริง แต่หลังบุพบทใช้ V-ing เสมอ ไม่ว่าเวลาไหน",
+          "without (โดยไม่) เป็นบุพบท ใช้ V-ing",
+          "หลัง without ไม่ใส่ to",
+          "หลังบุพบทใช้ V1 เฉย ๆ ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-006",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "Nid went to the post office _____ a parcel to her son.",
+        "choices": [
+          "for to send",
+          "to send",
+          "for send",
+          "send"
+        ],
+        "answer": 1,
+        "steps": [
+          "ถามว่า นิดไปไปรษณีย์เพื่ออะไร คำตอบคือ ส่งพัสดุ",
+          "บอกเหตุผลที่ทำ ใช้ to + V1",
+          "แปลว่า นิดไปไปรษณีย์เพื่อส่งพัสดุให้ลูกชาย"
+        ],
+        "trap": "for แปลว่าเพื่อ จึงเลือก for send",
+        "why": [
+          "for กับ to ใช้ซ้อนกันไม่ได้",
+          "บอกว่าไปเพื่ออะไร ใช้ to + V1",
+          "for ตามด้วย V1 ไม่ได้",
+          "went กับ send เป็นกริยาสองตัว ต้องมี to คั่น"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-007",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "My parents don't let me _____ out alone at night.",
+        "choices": [
+          "go",
+          "went",
+          "to go",
+          "going"
+        ],
+        "answer": 0,
+        "steps": [
+          "let แปลว่า ยอมให้ ตามด้วย me",
+          "let + คน + V1",
+          "แปลว่า พ่อแม่ไม่ยอมให้ฉันออกไปข้างนอกคนเดียวตอนกลางคืน"
+        ],
+        "trap": "จำ want me to go แล้วใส่ to หลัง let ด้วย",
+        "why": [
+          "let + คน ตามด้วย V1 เฉย ๆ",
+          "went เป็นอดีต หลัง let me ใช้ V1",
+          "allow me to go ใช้ได้ แต่ let ไม่มี to",
+          "let + คน ไม่ใช้ V-ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-008",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "Thank you for _____ me with my heavy bags.",
+        "choices": [
+          "helped",
+          "to help",
+          "helping",
+          "help"
+        ],
+        "answer": 2,
+        "steps": [
+          "คำที่ติดหน้าช่องว่างคือ for",
+          "Thank you for + V-ing แปลว่า ขอบคุณที่",
+          "แปลว่า ขอบคุณที่ช่วยฉันถือกระเป๋าหนัก ๆ"
+        ],
+        "trap": "เขาช่วยไปแล้ว จึงเลือก helped",
+        "why": [
+          "ช่วยไปแล้วก็จริง แต่หลังบุพบทใช้ V-ing เสมอ",
+          "for กับ to ซ้อนกันไม่ได้",
+          "for เป็นบุพบท ใช้ V-ing",
+          "หลังบุพบท for ใช้ V1 ไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-009",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "I am looking forward to my holiday. My wife is looking forward to _____ nothing for a week.",
+        "choices": [
+          "does",
+          "do",
+          "doing",
+          "done"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคแรกมี looking forward to my holiday หลัง to เป็นคำนาม",
+          "to ตัวนี้จึงเป็นบุพบท กริยาต้องเป็น V-ing",
+          "แปลว่า ฉันตั้งตารอวันหยุด ส่วนภรรยาตั้งตารอที่จะได้อยู่เฉย ๆ หนึ่งสัปดาห์"
+        ],
+        "trap": "เห็น to แล้วใส่ V1 ทันที",
+        "why": [
+          "does เติม es เป็นกริยาหลัก ใช้หลัง to ไม่ได้",
+          "V1 ใช้หลัง to แบบ want to แต่ to ตัวนี้ตามด้วยคำนามอย่าง my holiday ได้ จึงเป็นบุพบท",
+          "to ใน look forward to เป็นบุพบท ใช้ V-ing",
+          "หลังบุพบทใช้ V-ing ไม่ใช่ V3"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-010",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "Feeding the birds in the park _____ my father calm.",
+        "choices": [
+          "keeps",
+          "keeping",
+          "to keep",
+          "keep"
+        ],
+        "answer": 0,
+        "steps": [
+          "ประโยคยังไม่มีกริยาหลัก ตัด keeping กับ to keep",
+          "ถามว่า อะไรทำให้พ่อใจสงบ คำตอบคือการให้อาหารนก เป็นเรื่องเดียว",
+          "แปลว่า การให้อาหารนกในสวนทำให้พ่อฉันใจสงบ"
+        ],
+        "trap": "ดูคำที่ใกล้กริยา คือ birds แทนที่จะดู Feeding",
+        "why": [
+          "ประธานคือ Feeding (การให้อาหาร) เป็นเรื่องเดียว กริยามี s",
+          "มี Feeding แล้ว ถ้าใช้ keeping อีก ประโยคจะไม่มีกริยาหลัก",
+          "to + V1 เป็นกริยาหลักไม่ได้",
+          "เลือกเพราะเห็น the birds หลายตัว แต่ประธานคือการให้อาหารนก"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-011",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "The manager agreed _____ us a new fan, but we are still waiting for it.",
+        "choices": [
+          "to buy",
+          "bought",
+          "buy",
+          "buying"
+        ],
+        "answer": 0,
+        "steps": [
+          "กริยาตัวแรกคือ agreed แปลว่า ตกลง",
+          "agree อยู่กลุ่มเดียวกับ promise, decide ตามด้วย to + V1",
+          "แปลว่า ผู้จัดการตกลงจะซื้อพัดลมใหม่ให้เรา แต่เรายังรออยู่"
+        ],
+        "trap": "จำกลุ่ม to กับกลุ่ม V-ing สลับกัน",
+        "why": [
+          "agree (ตกลง) ตามด้วย to + V1",
+          "bought เป็นอดีต วางต่อจาก agreed ไม่ได้",
+          "กริยาสองตัวติดกันต้องมี to คั่น",
+          "V-ing ใช้กับกลุ่ม enjoy, finish ไม่ใช่ agree"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-012",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "You can save a lot of money by _____ your own lunch to work.",
+        "choices": [
+          "bring",
+          "to bring",
+          "brought",
+          "bringing"
+        ],
+        "answer": 3,
+        "steps": [
+          "by ตรงนี้ตอบว่า ประหยัดด้วยวิธีไหน",
+          "by + V-ing แปลว่า ด้วยการ",
+          "แปลว่า คุณประหยัดเงินได้มากด้วยการห่อข้าวไปกินที่ทำงาน"
+        ],
+        "trap": "เห็นว่าเป็นคำแนะนำ จึงเลือก bring",
+        "why": [
+          "หลัง by ใช้ V1 ไม่ได้",
+          "by กับ to ซ้อนกันไม่ได้ หลัง by ใช้ V-ing",
+          "brought เป็นรูปอดีต ใช้หลัง by แบบนี้ไม่ได้",
+          "by (ด้วยการ) เป็นบุพบท ใช้ V-ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-013",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "Have you finished _____ the newspaper? I would like to see it.",
+        "choices": [
+          "read",
+          "to read",
+          "reading",
+          "for read"
+        ],
+        "answer": 2,
+        "steps": [
+          "กริยาตัวแรกคือ finished",
+          "finish ตามด้วย V-ing",
+          "แปลว่า คุณอ่านหนังสือพิมพ์เสร็จหรือยัง ฉันอยากดูบ้าง"
+        ],
+        "trap": "เห็น would like to see แล้วใช้ to ตาม",
+        "why": [
+          "finished กับ read ติดกันไม่ได้ ต้องเปลี่ยนเป็น reading",
+          "to + V1 ใช้กับกลุ่ม hope, plan ไม่ใช่ finish",
+          "finish (ทำเสร็จ) ตามด้วย V-ing",
+          "for ตามด้วย V1 ไม่ได้ และ finish ก็ไม่ต้องมี for"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-014",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "The end of the film was so sad that it made everyone _____.",
+        "choices": [
+          "crying",
+          "cry",
+          "to cry",
+          "cried"
+        ],
+        "answer": 1,
+        "steps": [
+          "made everyone คือ make + คน",
+          "ตามด้วย V1 เฉย ๆ แม้เรื่องจะเป็นอดีต",
+          "แปลว่า ตอนจบของหนังเศร้ามากจนทำให้ทุกคนร้องไห้"
+        ],
+        "trap": "เปลี่ยน cry เป็นอดีตตาม made",
+        "why": [
+          "make + คน ไม่ใช้ V-ing",
+          "make + คน ตามด้วย V1 เฉย ๆ",
+          "make + คน ไม่มี to",
+          "made เป็นอดีตแล้ว ตัวหลังยังเป็น V1"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-015",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "Instead of _____ a taxi, we walked home along the river.",
+        "choices": [
+          "we took",
+          "take",
+          "to take",
+          "taking"
+        ],
+        "answer": 3,
+        "steps": [
+          "Instead of แปลว่า แทนที่จะ คำสุดท้ายคือ of เป็นบุพบท",
+          "หลังบุพบทใช้ V-ing",
+          "แปลว่า แทนที่จะนั่งแท็กซี่ เราเดินกลับบ้านเลียบแม่น้ำ"
+        ],
+        "trap": "ไทยแปลว่า แทนที่จะ จึงใส่ to",
+        "why": [
+          "หลัง of ไม่ตามด้วยประธานกับกริยา ใช้ V-ing แทน",
+          "หลัง of ใช้ V1 ไม่ได้",
+          "หลัง of ไม่ใส่ to",
+          "of เป็นบุพบท ใช้ V-ing"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-016",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "Which sentence has a mistake?",
+        "choices": [
+          "They suggested to take the early bus.",
+          "They got up at five to take the early bus.",
+          "They avoided taking the early bus.",
+          "They planned to take the early bus."
+        ],
+        "answer": 0,
+        "steps": [
+          "ดูกริยาตัวแรกทีละประโยค",
+          "plan คู่กับ to ส่วน avoid กับ suggest คู่กับ V-ing",
+          "ที่ถูกคือ They suggested taking the early bus. (พวกเขาเสนอให้นั่งรถเที่ยวเช้า)"
+        ],
+        "trap": "คิดว่า suggest เหมือน plan เพราะเป็นเรื่องที่ยังไม่ได้ทำ",
+        "why": [
+          "suggest (เสนอ) ตามด้วย V-ing ต้องเป็น suggested taking",
+          "บอกว่าตื่นเพื่ออะไร ใช้ to + V1 ถูกแล้ว",
+          "avoid (หลีกเลี่ยง) ตามด้วย V-ing ถูกแล้ว",
+          "plan (วางแผน) ตามด้วย to + V1 ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "gvb-017",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "My father stopped _____ coffee last year. Now he drinks only water.",
+        "choices": [
+          "to drink",
+          "drinking",
+          "drank",
+          "drink"
+        ],
+        "answer": 1,
+        "steps": [
+          "Now he drinks only water (ตอนนี้ดื่มแต่น้ำเปล่า) บอกว่าเลิกกาแฟไปแล้ว",
+          "เลิกทำ ใช้ stop + V-ing",
+          "แปลว่า พ่อฉันเลิกดื่มกาแฟเมื่อปีที่แล้ว ตอนนี้ดื่มแต่น้ำเปล่า"
+        ],
+        "trap": "จำได้ว่า stop ใช้ได้ทั้งสองแบบ แต่ไม่ได้ดูความหมาย",
+        "why": [
+          "แปลว่าหยุดทำอย่างอื่นเพื่อไปดื่มกาแฟ ขัดกับ he drinks only water (เขาดื่มแต่น้ำเปล่า)",
+          "เลิกดื่มกาแฟ ใช้ stop + V-ing",
+          "drank เป็น V2 วางต่อจาก stopped ไม่ได้",
+          "stopped กับ drink ติดกันไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-018",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "Please remember _____ off the gas before you go to bed tonight.",
+        "choices": [
+          "to turning",
+          "to turn",
+          "turn",
+          "turning"
+        ],
+        "answer": 1,
+        "steps": [
+          "before you go to bed tonight (ก่อนเข้านอนคืนนี้) ยังไม่ถึงเวลา",
+          "ขอให้ไม่ลืมทำ ใช้ remember to + V1",
+          "แปลว่า คืนนี้ก่อนนอนอย่าลืมปิดแก๊สนะ"
+        ],
+        "trap": "จำว่า remember คู่กับ V-ing โดยไม่ดูว่าทำไปแล้วหรือยัง",
+        "why": [
+          "หลัง remember to ใช้ V1",
+          "ยังไม่ได้ปิด ขอให้อย่าลืมทำ ใช้ remember to + V1",
+          "remember กับ turn ติดกันต้องมี to",
+          "remember turning แปลว่าจำได้ว่าปิดไปแล้ว แต่คืนนี้ยังไม่ถึงเวลา"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-019",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "After _____ the letter twice, she decided _____ it.",
+        "choices": [
+          "to read / to not sending",
+          "read / not to send",
+          "reading / not to send",
+          "reading / not sending"
+        ],
+        "answer": 2,
+        "steps": [
+          "ช่องแรกติดกับ After และไม่มีประธานคั่น ใช้ reading",
+          "ช่องสองอยู่หลัง decided ใช้ to + V1 ถ้าไม่ทำ ใส่ not หน้า to",
+          "แปลว่า หลังจากอ่านจดหมายสองรอบ เธอตัดสินใจไม่ส่ง"
+        ],
+        "trap": "ใช้ V-ing ทั้งสองช่อง เพราะเป็นประโยคเดียวกัน",
+        "why": [
+          "หลัง After ไม่ใส่ to และหลัง decide to ต้องเป็น V1",
+          "ช่องสองถูก แต่หลัง After ที่ไม่มีประธาน ต้องใช้ V-ing",
+          "After เป็นบุพบทใช้ V-ing ส่วน decide ตามด้วย to และ not อยู่หน้า to",
+          "ช่องแรกถูก แต่ decide ตามด้วย to + V1"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "gvb-020",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "A: \"Mr. Chai stopped to talk to me.\"\nB: \"Mr. Chai stopped talking to me.\"\n\nIn which sentence did he talk to me after he stopped?",
+        "choices": [
+          "Only in B",
+          "In neither A nor B",
+          "In both A and B",
+          "Only in A"
+        ],
+        "answer": 3,
+        "steps": [
+          "A มี to + V1 แปลว่า หยุดเพื่อคุย",
+          "B มี V-ing แปลว่า เลิกคุย",
+          "คนที่คุยหลังจากหยุดคือใน A"
+        ],
+        "trap": "เห็น stopped กับ talk เหมือนกัน แล้วคิดว่าแปลเหมือนกัน",
+        "why": [
+          "stopped talking แปลว่าเลิกคุยกับฉัน",
+          "B ไม่ใช่ก็จริง แต่ A เขาหยุดแล้วจึงคุย",
+          "A ใช่ แต่ B แปลว่าเขาหยุดคุย",
+          "stopped to talk แปลว่าหยุดเดินเพื่อมาคุยกับฉัน"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-verbing-t01",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "Growing vegetables on small balconies _____ very popular in the city now.",
+        "choices": [
+          "being",
+          "are",
+          "is",
+          "have"
+        ],
+        "answer": 2,
+        "steps": [
+          "ขีดทิ้ง on small balconies (บนระเบียงเล็ก ๆ)",
+          "เหลือ Growing vegetables แปลว่า การปลูกผัก นับเป็นหนึ่ง",
+          "แปลว่า ตอนนี้การปลูกผักบนระเบียงเล็ก ๆ เป็นที่นิยมมากในเมือง"
+        ],
+        "trap": "เลือกตามคำมี s ที่อยู่ติดช่องว่าง",
+        "why": [
+          "being เป็นกริยาหลักไม่ได้ ประโยคจะมีแต่ V-ing",
+          "เลือกเพราะเห็น balconies หรือ vegetables มี s แต่สิ่งที่นิยมคือการปลูก",
+          "ประธานคือ Growing (การปลูก) เป็นเรื่องเดียว ใช้ is",
+          "popular เป็นคำคุณศัพท์ ต้องใช้ be ไม่ใช่ have"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "grammar-verbing-t02",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "\"My husband is thinking about to sell his car.\"\n\nHow can we correct this sentence?",
+        "choices": [
+          "Change \"to sell\" to \"selling.\"",
+          "Change \"thinking\" to \"think.\"",
+          "Change \"about\" to \"for.\"",
+          "Change \"to sell\" to \"sell.\""
+        ],
+        "answer": 0,
+        "steps": [
+          "ดูคำหลัง about ต้องเป็นคำนามหรือ V-ing",
+          "to sell จึงต้องแก้เป็น selling",
+          "แปลว่า สามีฉันกำลังคิดเรื่องขายรถ"
+        ],
+        "trap": "ไทยพูดว่า คิดที่จะขาย จึงรู้สึกว่า to sell ถูก",
+        "why": [
+          "about เป็นบุพบท ใช้ V-ing",
+          "is think ผิด ส่วน is thinking ถูกอยู่แล้ว",
+          "for to sell ก็ผิด เพราะ for เป็นบุพบทเหมือนกัน",
+          "หลัง about ใช้ V1 เฉย ๆ ก็ยังผิด"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "grammar-verbing-t03",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "Put these words in the right order.\n\nnot / she / late / promised / be / to",
+        "choices": [
+          "She promised to be late not.",
+          "She promised not to be late.",
+          "She promised be not to late.",
+          "She not promised to be late."
+        ],
+        "answer": 1,
+        "steps": [
+          "promise ตามด้วย to + V1 คือ to be late",
+          "สัญญาว่าจะไม่ วาง not หน้า to",
+          "แปลว่า เธอสัญญาว่าจะไม่มาสาย"
+        ],
+        "trap": "วาง not หน้า promised ตามความเคยชิน",
+        "why": [
+          "not ต้องอยู่หน้า to ไม่ใช่ท้ายประโยค",
+          "promise + not + to + V1",
+          "to ต้องอยู่หน้า be",
+          "จะบอกว่าไม่ได้สัญญา ต้องใช้ did not promise"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "grammar-verbing-t04",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "A: \"Mum made him wash the car.\"\nB: \"Mum wanted him to wash the car.\"\n\nIn which sentence do we know that he washed the car?",
+        "choices": [
+          "Only in A",
+          "In both A and B",
+          "Only in B",
+          "In neither A nor B"
+        ],
+        "answer": 0,
+        "steps": [
+          "A แปลว่า แม่ให้เขาล้างรถ และเขาก็ทำ",
+          "B แปลว่า แม่อยากให้เขาล้างรถ ยังไม่รู้ว่าทำหรือเปล่า",
+          "จึงรู้แน่แค่ใน A"
+        ],
+        "trap": "แปลทั้งสองประโยคว่า แม่ให้เขาล้างรถ",
+        "why": [
+          "made him wash แปลว่าแม่ทำให้เขาล้าง คือเขาได้ล้างแล้ว",
+          "A ใช่ แต่ B บอกแค่ว่าแม่อยากให้ทำ",
+          "wanted แปลว่าแม่อยากให้ล้าง แต่ไม่ได้บอกว่าเขาล้างไหม",
+          "B ไม่รู้ก็จริง แต่ A บอกว่าเขาล้างแล้ว"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "grammar-verbing-t05",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "\"We look forward to meeting you.\"\n\nWhy do we say \"meeting,\" not \"meet\"?",
+        "choices": [
+          "After this \"to\" we can also put a noun.",
+          "After every \"to\" we must use V-ing.",
+          "The word \"look\" is never used with V1.",
+          "The meeting is happening at this moment."
+        ],
+        "answer": 0,
+        "steps": [
+          "ลองวางคำนามหลัง to พูดว่า look forward to the party ได้",
+          "to ตัวนี้เป็นบุพบท กริยาต้องเป็น V-ing",
+          "แปลว่า เราตั้งตารอที่จะได้พบคุณ"
+        ],
+        "trap": "จำว่าหลัง to ใช้ V-ing ทุกครั้ง หรือใช้ V1 ทุกครั้ง",
+        "why": [
+          "look forward to the party พูดได้ to จึงเป็นบุพบท ต้องใช้ V-ing",
+          "ไม่จริง want to meet กับ have to meet ใช้ V1",
+          "รูปของกริยาหลัง to ขึ้นกับ to ไม่ได้ขึ้นกับ look อย่างเดียว",
+          "ตั้งตารอ แปลว่ายังไม่ได้เจอกัน"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "grammar-verbing-t06",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "\"My brother _____ to learn Chinese.\"\n\nWhich words fit the blank?\n\n(1) wants\n(2) enjoys\n(3) plans\n(4) avoids",
+        "choices": [
+          "(2) and (4)",
+          "(1), (2) and (3)",
+          "(1) only",
+          "(1) and (3)"
+        ],
+        "answer": 3,
+        "steps": [
+          "หลังช่องว่างเป็น to learn",
+          "หากริยาที่ตามด้วย to คือ want กับ plan",
+          "แปลว่า พี่ชายฉันอยาก หรือ วางแผนจะ เรียนภาษาจีน"
+        ],
+        "trap": "enjoy แปลว่าชอบ จึงคิดว่าใช้เหมือน want",
+        "why": [
+          "enjoy กับ avoid ต้องตามด้วย learning",
+          "(1) กับ (3) ถูก แต่ enjoy ต้องตามด้วย V-ing",
+          "(1) ถูก แต่ plans to learn ก็ใช้ได้",
+          "want (อยาก) กับ plan (วางแผน) ตามด้วย to + V1"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "grammar-verbing-t07",
+        "skill": "en-grammar",
+        "level": 4,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "(1) Living alone is not easy.\n(2) Live alone is not easy.\n(3) Living with two cats are not easy.\n(4) The men living next door are noisy.\n\nHow many of these sentences are correct?",
+        "choices": [
+          "One",
+          "Four",
+          "Two",
+          "Three"
+        ],
+        "answer": 2,
+        "steps": [
+          "V-ing ขึ้นต้นประโยค นับเป็นหนึ่ง (1) ถูก (3) ผิด",
+          "V1 เป็นประธานไม่ได้ (2) ผิด",
+          "(4) living next door แค่บอกว่าผู้ชายคนไหน ประธานคือ The men"
+        ],
+        "trap": "จำว่าเห็น living แล้วต้องใช้ is ทุกครั้ง",
+        "why": [
+          "อาจคิดว่า (4) ผิดเพราะมี living แต่ประธานจริงคือ The men หลายคน",
+          "(2) Live เป็น V1 เป็นประธานไม่ได้ และ (3) ต้องใช้ is",
+          "ถูกคือ (1) การอยู่คนเดียวใช้ is และ (4) ประธานคือ The men ใช้ are",
+          "(3) ประธานคือการอยู่กับแมว เป็นเรื่องเดียว ต้องใช้ is"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "grammar-verbing-t08",
+        "skill": "en-grammar",
+        "level": 3,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "The missing words are \"to buy.\"\n\nWhich sentence is it?",
+        "choices": [
+          "His mother made him _____ the tickets.",
+          "He left home early _____ the tickets.",
+          "He went in without _____ the tickets.",
+          "He was thinking of _____ the tickets."
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูคำหน้าช่องว่างทีละประโยค",
+          "of กับ without ใช้ V-ing ส่วน made him ใช้ V1",
+          "เหลือประโยคที่แปลว่า เขาออกจากบ้านเร็วเพื่อไปซื้อตั๋ว"
+        ],
+        "trap": "ดูแค่ว่าแปลไทยแล้วมีคำว่าซื้อ",
+        "why": [
+          "make + คน ใช้ buy เฉย ๆ",
+          "บอกว่าออกเร็วเพื่ออะไร ใช้ to + V1",
+          "without เป็นบุพบท ใช้ buying",
+          "of เป็นบุพบท ใช้ buying"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "grammar-verbing-t09",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "Your friends don't know what to do on Sunday. You have an idea: the zoo.\n\nWhat can you say?",
+        "choices": [
+          "I suggest go to the zoo.",
+          "I suggest to go to the zoo.",
+          "I suggest to going to the zoo.",
+          "I suggest going to the zoo."
+        ],
+        "answer": 3,
+        "steps": [
+          "มีความคิดมาเสนอ ใช้ suggest",
+          "suggest ตามด้วย V-ing",
+          "แปลว่า ฉันว่าไปสวนสัตว์กันดีกว่า"
+        ],
+        "trap": "แปลว่า เสนอให้ไป แล้วใส่ to",
+        "why": [
+          "กริยาสองตัวติดกันไม่ได้",
+          "suggest ไม่ตามด้วย to + V1",
+          "หลัง suggest ไม่มี to",
+          "suggest (เสนอ) ตามด้วย V-ing"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "grammar-verbing-t10",
+        "skill": "en-grammar",
+        "level": 2,
+        "pattern": "en-grammar.gerund-infinitive",
+        "stem": "Which two words go together?",
+        "choices": [
+          "hope / eating",
+          "finish / eating",
+          "refuse / eating",
+          "mind / to eat"
+        ],
+        "answer": 1,
+        "steps": [
+          "กลุ่ม V-ing คือ enjoy, avoid, finish, mind, keep",
+          "กลุ่ม to คือ want, hope, refuse, plan",
+          "finish eating แปลว่า กินเสร็จ จับคู่ถูก"
+        ],
+        "trap": "จำได้ว่ามีสองกลุ่ม แต่จำสลับกลุ่ม",
+        "why": [
+          "hope ตามด้วย to eat",
+          "finish ตามด้วย V-ing",
+          "refuse (ปฏิเสธ) ตามด้วย to eat",
+          "mind (รังเกียจ) ตามด้วย eating"
+        ],
+        "form": "match"
+      }
+    ]
+  }
+}

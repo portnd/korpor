@@ -58,4 +58,4 @@ function draw(rng: Rng, level: Level): Draft | null {
   };
 }
 
-export const operatorTemplates: Template[] = [{ id: 'operator', skill: 'operator', levels: [1, 2, 3, 4], draw }];
+export const operatorTemplates: Template[] = [{ id: 'operator', skill: 'operator', levels: [1, 2, 3, 4], draw, retired: true }];

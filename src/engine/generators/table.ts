@@ -105,4 +105,4 @@ function draw(rng: Rng, level: Level): Draft[] | null {
   return found.slice(0, 4).map((q) => ({ ...q, stimulus }));
 }
 
-export const tableTemplates: Template[] = [{ id: 'table', skill: 'table', levels: [1, 2, 3, 4], draw }];
+export const tableTemplates: Template[] = [{ id: 'table', skill: 'table', levels: [1, 2, 3, 4], draw, retired: true }];

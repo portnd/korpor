@@ -1,0 +1,1553 @@
+{
+  "id": "conv-service",
+  "skill": "en-conversation",
+  "order": 1007,
+  "title": "ซื้อของ ร้านอาหาร โรงแรม สนามบิน: ลูกค้าพูดหรือพนักงานพูด",
+  "minutes": 15,
+  "goal": "แยกได้ว่าประโยคไหนเป็นของลูกค้า ประโยคไหนเป็นของพนักงาน และเลือกประโยคที่เข้ากับร้านค้า ร้านอาหาร โรงแรม และสนามบินได้",
+  "patterns": [
+    "en-conversation.shopping",
+    "en-conversation.booking"
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "task": {
+        "type": "choose",
+        "prompt": "At a hotel.\nA: Good evening, sir. How can I help you?\nB: ______\nA: Certainly. May I have your name, please?",
+        "options": [
+          {
+            "text": "How many nights will you be staying?",
+            "why": "แปลว่าจะพักกี่คืนคะ คนที่ถามแบบนี้คือพนักงานโรงแรม แต่ B เป็นแขกที่เพิ่งเดินเข้ามา"
+          },
+          {
+            "text": "I have a reservation for tonight.",
+            "why": "แปลว่าผมจองห้องไว้สำหรับคืนนี้ครับ เป็นประโยคของแขก A จึงขอชื่อไปหาในรายการจอง"
+          },
+          {
+            "text": "Would you like to see the room first?",
+            "why": "แปลว่าอยากดูห้องก่อนไหมคะ คนที่พาดูห้องได้คือพนักงาน ไม่ใช่แขก"
+          },
+          {
+            "text": "I'm afraid we're full tonight.",
+            "why": "แปลว่าเกรงว่าคืนนี้ห้องเต็มแล้วค่ะ คนที่รู้ว่าห้องเต็มคือพนักงาน"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ขั้นแรก: ใครเป็นลูกค้า ใครเป็นพนักงาน",
+      "paragraphs": [
+        "ร้านค้า ร้านอาหาร โรงแรม และสนามบิน มีคนคุยกันสองฝ่ายเสมอ คือลูกค้ากับพนักงาน แต่ละฝ่ายมีประโยคของตัวเอง ให้เขียนกำกับหน้าบรรทัดว่า ลูกค้า หรือ พนักงาน แล้วตัดตัวเลือกที่เป็นของอีกฝ่ายทิ้ง",
+        "ในโจทย์ customer คือลูกค้า guest คือแขกของโรงแรม passenger คือผู้โดยสาร ส่วน clerk, assistant, waiter (พนักงานเสิร์ฟ) และ receptionist (พนักงานต้อนรับ) คือพนักงาน"
+      ],
+      "table": {
+        "head": [
+          "ที่",
+          "พนักงานพูด",
+          "ลูกค้าพูด"
+        ],
+        "rows": [
+          [
+            "ร้านค้า",
+            "Can I help you?\nให้ช่วยอะไรไหมคะ",
+            "I'm looking for a raincoat.\nกำลังหาเสื้อกันฝนค่ะ"
+          ],
+          [
+            "ร้านอาหาร",
+            "Are you ready to order?\nพร้อมสั่งหรือยังคะ",
+            "Could we have the menu, please?\nขอเมนูหน่อยค่ะ"
+          ],
+          [
+            "โรงแรม",
+            "Do you have a reservation?\nจองไว้ไหมคะ",
+            "I have a reservation.\nจองไว้ค่ะ"
+          ],
+          [
+            "สนามบิน",
+            "May I see your passport?\nขอดูหนังสือเดินทางค่ะ",
+            "Can I have a window seat?\nขอที่นั่งริมหน้าต่างได้ไหมคะ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Are you ready to order? (พร้อมสั่งหรือยังคะ)\nคำถาม: ใครพูดประโยคนี้",
+          "notes": [
+            "order แปลว่าสั่งอาหาร คนสั่งคือลูกค้า",
+            "คนที่ถามว่า คุณ (you) พร้อมสั่งหรือยัง จึงเป็นพนักงานเสิร์ฟ"
+          ],
+          "answer": "พนักงาน"
+        },
+        {
+          "show": "We're ready to order. (พวกเราพร้อมสั่งแล้วค่ะ)\nคำถาม: ใครพูดประโยคนี้",
+          "notes": [
+            "มี ready to order เหมือนกัน แต่คราวนี้ขึ้นต้นด้วย We (พวกเรา)",
+            "คนที่พร้อมสั่งคือคนพูดเอง"
+          ],
+          "answer": "ลูกค้า"
+        },
+        {
+          "show": "At an airport.\nA: ______\nB: Here you are. (นี่ค่ะ)\nA: Thank you. How many bags do you have? (มีกระเป๋ากี่ใบคะ)\n(May I see your passport, please? / Where do I show my passport?)",
+          "notes": [
+            "A ถามว่า B มีกระเป๋ากี่ใบ A จึงเป็นพนักงาน",
+            "Where do I show my passport? แปลว่าฉันต้องแสดงหนังสือเดินทางที่ไหน เป็นคำถามของผู้โดยสาร ตัดทิ้ง",
+            "May I see your passport, please? แปลว่าขอดูหนังสือเดินทางค่ะ B จึงยื่นให้แล้วพูดว่า Here you are."
+          ],
+          "answer": "May I see your passport, please?"
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ร้านค้า: ขนาด สี ลอง และของหมด",
+      "paragraphs": [
+        "size แปลว่าขนาด ที่เจอบ่อยคือ small (เล็ก) medium (กลาง) large (ใหญ่) ลูกค้าบอกปัญหาของตัวที่ลองก่อน แล้วขอตัวใหม่ ปัญหากับสิ่งที่ขอต้องสวนทางกัน คับไปก็ขอตัวใหญ่ขึ้น หลวมไปก็ขอตัวเล็กลง"
+      ],
+      "table": {
+        "head": [
+          "พูดว่า",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "Could I try this on?\nThe fitting room is over there.",
+            "ขอลองตัวนี้ได้ไหม\nห้องลองอยู่ทางโน้นค่ะ"
+          ],
+          [
+            "It's too tight. / It's too loose.",
+            "คับไป / หลวมไป"
+          ],
+          [
+            "It fits well. / It suits you.",
+            "ใส่พอดีตัว / เหมาะกับคุณ (ใส่แล้วดูดี)"
+          ],
+          [
+            "Do you have it in black?",
+            "ตัวนี้มีสีดำไหม"
+          ],
+          [
+            "I'm afraid it's out of stock. / It's sold out.",
+            "เกรงว่าของหมดค่ะ / ขายหมดแล้ว"
+          ],
+          [
+            "I'll take it. / I'll leave it, thanks.",
+            "เอาอันนี้ค่ะ / ไม่เอาดีกว่า ขอบคุณค่ะ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "In a clothes shop.\nCustomer: This skirt is too loose. (กระโปรงตัวนี้หลวมไป)\nAssistant: ______\n(Shall I bring you a smaller one? / Shall I bring you a bigger one?)",
+          "notes": [
+            "too loose แปลว่าหลวมไป คือตัวใหญ่เกิน",
+            "ต้องเปลี่ยนเป็นตัวเล็กลง smaller แปลว่าเล็กกว่า"
+          ],
+          "answer": "Shall I bring you a smaller one? (เอาตัวเล็กกว่านี้ให้ไหมคะ)"
+        },
+        {
+          "show": "In a clothes shop.\nCustomer: This skirt is the right size, but it's too dark. (ขนาดพอดี แต่สีเข้มไป)\nAssistant: ______\n(We have it in yellow, too. / We have a larger one, too.)",
+          "notes": [
+            "the right size แปลว่าขนาดพอดีแล้ว ปัญหาอยู่ที่สี",
+            "in + สี ใช้บอกสีของของชิ้นเดียวกัน in yellow แปลว่าสีเหลือง"
+          ],
+          "answer": "We have it in yellow, too. (มีสีเหลืองด้วยค่ะ)"
+        },
+        {
+          "show": "Customer: Do you have these boots in size 40? (รองเท้าบูตคู่นี้มีเบอร์ 40 ไหม)\nAssistant: ______ We'll get some more on Monday. (วันจันทร์จะมีมาเพิ่ม)\n(Yes, here they are. / I'm afraid they're out of stock.)",
+          "notes": [
+            "วันจันทร์จะมีของมาเพิ่ม แสดงว่าตอนนี้ไม่มี",
+            "stock แปลว่าของที่มีอยู่ในร้าน out of stock จึงแปลว่าของหมด"
+          ],
+          "answer": "I'm afraid they're out of stock."
+        },
+        {
+          "show": "ประโยค 1: I'll take it. (เอาอันนี้ค่ะ)\nประโยค 2: I'll leave it, thanks. (ไม่เอาดีกว่าค่ะ)\nคำถาม: ลูกค้าคนไหนต้องจ่ายเงิน",
+          "notes": [
+            "take แปลว่าเอาไป ในร้านค้าจึงแปลว่าตกลงซื้อ",
+            "leave แปลว่าทิ้งไว้ คือวางของไว้ ไม่ซื้อ"
+          ],
+          "answer": "คนที่พูดประโยค 1"
+        }
+      ],
+      "list": [
+        "I'll think about it. แปลว่าขอคิดดูก่อน คือยังไม่ซื้อ",
+        "I'm just looking, thanks. แปลว่าแค่เดินดูเฉย ๆ ค่ะ ใช้บอกพนักงานว่ายังไม่ต้องช่วย ส่วน I'm looking for a belt. แปลว่ากำลังหาเข็มขัด คำว่า for ตามด้วยของที่อยากได้"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "จ่ายเงิน: in cash, by card, change, discount",
+      "paragraphs": [
+        "พอลูกค้าบอกว่า I'll take it. ก็ถึงขั้นจ่ายเงิน พนักงานบอกราคา ถามวิธีจ่าย แล้วให้เงินทอนกับใบเสร็จ"
+      ],
+      "table": {
+        "head": [
+          "พูดว่า",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "That comes to 350 baht.",
+            "ทั้งหมด 350 บาทค่ะ"
+          ],
+          [
+            "How would you like to pay?\nIn cash. / By card.",
+            "จ่ายแบบไหนดีคะ\nเงินสด / บัตร"
+          ],
+          [
+            "Do you take cards?",
+            "ที่นี่รับบัตรไหม"
+          ],
+          [
+            "Here's your change.",
+            "นี่เงินทอนค่ะ"
+          ],
+          [
+            "Here's your receipt.",
+            "นี่ใบเสร็จค่ะ"
+          ],
+          [
+            "Can you give me a discount?",
+            "ลดราคาให้หน่อยได้ไหม"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Clerk: How would you like to pay? (จ่ายแบบไหนดีคะ)\nCustomer: ______\nClerk: Thank you. And here's 20 baht change. (ขอบคุณค่ะ นี่เงินทอน 20 บาท)\n(In cash. / By card.)",
+          "notes": [
+            "change ตรงนี้แปลว่าเงินทอน ไม่ได้แปลว่าเปลี่ยน",
+            "มีเงินทอน แสดงว่าลูกค้าจ่ายเงินสด จ่ายบัตรไม่ต้องทอน"
+          ],
+          "answer": "In cash. (เงินสดค่ะ)"
+        },
+        {
+          "show": "Clerk: How would you like to pay? (จ่ายแบบไหนดีคะ)\nCustomer: ______\nClerk: Sure. Just touch it here. (ได้ค่ะ แตะตรงนี้ได้เลย)\n(In cash. / By card.)",
+          "notes": [
+            "คำถามเหมือนเดิม แต่คราวนี้พนักงานให้แตะ (touch) ที่เครื่อง",
+            "ของที่เอามาแตะคือบัตร เงินสดแตะไม่ได้"
+          ],
+          "answer": "By card. (บัตรค่ะ)"
+        },
+        {
+          "show": "Customer: How much are these two bowls? (ชามสองใบนี้เท่าไร)\nSeller: 400 baht. (400 บาท)\nCustomer: ______\nSeller: All right. 350 for the two. (ก็ได้ สองใบ 350)\n(Can you give me a discount? / Can you give me a receipt?)",
+          "notes": [
+            "ราคาลงจาก 400 เป็น 350 แสดงว่าลูกค้าเพิ่งขอลดราคา",
+            "discount แปลว่าส่วนลด ส่วน receipt แปลว่าใบเสร็จ ถ้าขอใบเสร็จ ราคาก็ยังเท่าเดิม"
+          ],
+          "answer": "Can you give me a discount?"
+        }
+      ],
+      "list": [
+        "on sale แปลว่าลดราคาอยู่ เช่น These shoes are on sale. (รองเท้าคู่นี้ลดราคาอยู่)"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "เอาของมาคืน: refund คือเงินคืน exchange คือเปลี่ยนของ",
+      "paragraphs": [
+        "ลูกค้าเอาของกลับมาที่ร้าน มักพูด 3 ขั้น บอกว่าซื้อเมื่อไร บอกว่าของเป็นอะไร แล้วบอกว่าอยากได้อะไร พนักงานมักขอดูใบเสร็จก่อน เพราะใบเสร็จบอกว่าซื้อที่ไหน เมื่อไร ราคาเท่าไร"
+      ],
+      "table": {
+        "head": [
+          "พูดว่า",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "It doesn't work. / It's broken.",
+            "มันใช้ไม่ได้ / มันเสีย มันแตก"
+          ],
+          [
+            "There's a hole in it.",
+            "มันมีรู มันขาดเป็นรู"
+          ],
+          [
+            "I'd like a refund, please.\nI'd like my money back, please.",
+            "ขอเงินคืนค่ะ\nสองประโยคนี้ความหมายเดียวกัน"
+          ],
+          [
+            "I'd like to exchange it.",
+            "ขอเปลี่ยนเป็นอันอื่นค่ะ"
+          ],
+          [
+            "Do you have the receipt?",
+            "มีใบเสร็จไหมคะ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Customer: These headphones don't work. (หูฟังอันนี้ใช้ไม่ได้)\nClerk: I'm sorry. ______\nCustomer: No, thanks. I'd just like another pair. (ไม่ค่ะ ขออันใหม่ก็พอ)\n(Would you like a refund? / Would you like to exchange them?)",
+          "notes": [
+            "ลูกค้าตอบ No แล้วบอกว่าขออันใหม่ (another pair)",
+            "สิ่งที่ลูกค้าไม่เอาคือเงินคืน พนักงานจึงเพิ่งถามเรื่อง refund"
+          ],
+          "answer": "Would you like a refund? (รับเงินคืนไหมคะ)"
+        },
+        {
+          "show": "Customer: These headphones don't work. (หูฟังอันนี้ใช้ไม่ได้)\nClerk: I'm sorry. ______\nCustomer: No, thanks. I'd just like my money back. (ไม่ค่ะ ขอเงินคืนก็พอ)\n(Would you like a refund? / Would you like to exchange them?)",
+          "notes": [
+            "ลูกค้าตอบ No เหมือนเดิม แต่คราวนี้ขอเงินคืน (my money back)",
+            "สิ่งที่ลูกค้าไม่เอาคือเปลี่ยนของ พนักงานจึงถามเรื่อง exchange"
+          ],
+          "answer": "Would you like to exchange them? (จะเปลี่ยนอันใหม่ไหมคะ)"
+        },
+        {
+          "show": "Clerk: Do you have the receipt? (มีใบเสร็จไหมคะ)\nCustomer: ______\nClerk: Then I'm afraid I can't give you a refund. (งั้นเกรงว่าจะคืนเงินให้ไม่ได้ค่ะ)\n(Yes, here it is. / No, I threw it away.)",
+          "notes": [
+            "พนักงานคืนเงินให้ไม่ได้ แสดงว่าไม่มีใบเสร็จ",
+            "I threw it away. แปลว่าฉันทิ้งไปแล้ว"
+          ],
+          "answer": "No, I threw it away."
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "sort",
+        "prompt": "ประโยคเหล่านี้ได้ยินในร้านค้า ใครเป็นคนพูด",
+        "groups": [
+          "ลูกค้า",
+          "พนักงาน"
+        ],
+        "items": [
+          {
+            "text": "Could I try these on?",
+            "group": 0,
+            "why": "try on แปลว่าลองใส่ คนที่ขอลองคือลูกค้า"
+          },
+          {
+            "text": "That comes to 120 baht.",
+            "group": 1,
+            "why": "แปลว่าทั้งหมด 120 บาท คนบอกราคาคือพนักงาน"
+          },
+          {
+            "text": "Do you take cards?",
+            "group": 0,
+            "why": "แปลว่าร้านนี้รับบัตรไหม you คือทางร้าน คนถามจึงเป็นลูกค้า"
+          },
+          {
+            "text": "Do you have the receipt?",
+            "group": 1,
+            "why": "ขึ้นต้น Do you เหมือนกัน แต่คนที่ขอดูใบเสร็จคือพนักงาน ตอนลูกค้าเอาของมาคืน"
+          },
+          {
+            "text": "I'd like my money back.",
+            "group": 0,
+            "why": "แปลว่าขอเงินคืน คนที่จ่ายเงินไปแล้วคือลูกค้า"
+          },
+          {
+            "text": "Here's your change.",
+            "group": 1,
+            "why": "แปลว่านี่เงินทอนของคุณ คนทอนเงินคือพนักงาน"
+          }
+        ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ร้านอาหาร: จอง สั่ง แล้วขอบิล",
+      "paragraphs": [
+        "มาร้านอาหารหนึ่งครั้ง เรียงเป็น 4 ขั้น จองหรือขอโต๊ะ สั่งอาหาร กิน แล้วจ่ายเงิน ดูว่าบทสนทนาอยู่ขั้นไหน ประโยคของขั้นอื่นตัดทิ้งได้",
+        "book ตรงนี้แปลว่าจอง ไม่ได้แปลว่าหนังสือ"
+      ],
+      "table": {
+        "head": [
+          "ขั้น",
+          "พนักงานพูด",
+          "ลูกค้าพูด"
+        ],
+        "rows": [
+          [
+            "จอง ขอโต๊ะ",
+            "For how many people?\nกี่คนคะ",
+            "I'd like to book a table for four.\nขอจองโต๊ะสำหรับ 4 คน"
+          ],
+          [
+            "สั่ง",
+            "What would you like to drink?\nรับเครื่องดื่มอะไรดีคะ\nAnything else?\nรับอะไรเพิ่มไหมคะ",
+            "I'll have the fish soup.\nขอซุปปลาค่ะ\nThat's all, thanks.\nเท่านี้ค่ะ"
+          ],
+          [
+            "กิน",
+            "Is everything all right?\nทุกอย่างเรียบร้อยดีไหมคะ",
+            "This isn't what I ordered.\nอันนี้ไม่ใช่ที่ฉันสั่งค่ะ"
+          ],
+          [
+            "จ่าย",
+            "Did you enjoy your meal?\nอาหารถูกปากไหมคะ",
+            "Could we have the bill, please?\nเช็กบิลด้วยค่ะ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Waiter: ______\nCustomer: I'll have the fried rice, please. (ขอข้าวผัดค่ะ)\n(Are you ready to order? / Did you enjoy your meal?)",
+          "notes": [
+            "I'll have + อาหาร แปลว่าขอ... เป็นการสั่ง",
+            "Did you enjoy your meal? ถามหลังกินเสร็จ แต่ลูกค้าเพิ่งจะสั่ง"
+          ],
+          "answer": "Are you ready to order?"
+        },
+        {
+          "show": "Customer: ______\nWaiter: Certainly. Would you like to pay together? (ได้ค่ะ จ่ายรวมกันไหมคะ)\n(Could we have the bill, please? / Could we have the menu, please?)",
+          "notes": [
+            "pay แปลว่าจ่าย อยู่ขั้นสุดท้ายแล้ว",
+            "bill คือใบเก็บเงิน ส่วน menu คือรายการอาหาร ใช้ตอนจะสั่ง"
+          ],
+          "answer": "Could we have the bill, please?"
+        },
+        {
+          "show": "Waiter: Anything else? (รับอะไรเพิ่มไหมคะ)\nCustomer: That's all, thanks. (เท่านี้ค่ะ ขอบคุณ)\nคำถาม: ลูกค้าสั่งเพิ่มไหม",
+          "notes": [
+            "That's all แปลว่าเท่านี้ หมดแล้ว",
+            "ถ้าจะสั่งเพิ่ม ต้องบอกชื่ออาหาร เช่น Yes, an iced tea, please. (ขอชาเย็นหนึ่งแก้ว)"
+          ],
+          "answer": "ไม่สั่งเพิ่ม"
+        }
+      ],
+      "list": [
+        "We're fully booked. แปลว่าที่เต็มแล้ว มีคนจองหมด ใช้ได้ทั้งร้านอาหารและโรงแรม",
+        "bill เป็นคำที่คนอังกฤษใช้ คนอเมริกันมักพูดว่า Could we have the check? ความหมายเดียวกัน"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "โรงแรม: จองไว้ไหม พักกี่คืน ห้องแบบไหน",
+      "paragraphs": [
+        "reservation แปลว่าการจอง check in คือแจ้งเข้าพัก check out คือคืนห้อง พนักงานมักถามเรียงแบบนี้ จองไว้ไหม ชื่ออะไร ห้องแบบไหน พักกี่คืน แล้วให้กุญแจ"
+      ],
+      "table": {
+        "head": [
+          "พนักงานถาม",
+          "แขกตอบ"
+        ],
+        "rows": [
+          [
+            "Do you have a reservation?\nจองไว้ไหมคะ",
+            "Yes, under the name of Mali.\nค่ะ จองไว้ในชื่อมะลิ"
+          ],
+          [
+            "What name is it under?\nจองไว้ในชื่ออะไรคะ",
+            "Boon. B, double O, N.\nบุญค่ะ แล้วสะกดให้"
+          ],
+          [
+            "A single or a double room?\nห้องเดี่ยวหรือห้องคู่คะ",
+            "A double, please.\nห้องคู่ค่ะ (พักสองคน)"
+          ],
+          [
+            "How many nights will you be staying?\nจะพักกี่คืนคะ",
+            "Two nights. / Until Friday.\nสองคืน / ถึงวันศุกร์"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Clerk: ______\nGuest: Just one. I'm leaving tomorrow. (คืนเดียวค่ะ พรุ่งนี้ก็ไปแล้ว)\n(How many nights will you be staying? / How many people will be staying?)",
+          "notes": [
+            "I'm leaving tomorrow แปลว่าพรุ่งนี้ไปแล้ว one จึงหมายถึงหนึ่งคืน",
+            "How many people ถามว่ากี่คน ถ้าตอบว่าคนเดียว ก็ไม่ต้องพูดเรื่องวันที่จะไป"
+          ],
+          "answer": "How many nights will you be staying?"
+        },
+        {
+          "show": "Clerk: ______\nGuest: Just one. My wife couldn't come. (คนเดียวครับ ภรรยามาไม่ได้)\n(How many nights will you be staying? / How many people will be staying?)",
+          "notes": [
+            "ตอบว่า Just one เหมือนกัน แต่คราวนี้พูดถึงภรรยาที่มาไม่ได้",
+            "one จึงหมายถึงหนึ่งคน ต้องถามว่า How many people"
+          ],
+          "answer": "How many people will be staying?"
+        },
+        {
+          "show": "Clerk: Do you have a reservation? (จองไว้ไหมคะ)\nGuest: ______\nClerk: I'm sorry. We're fully booked tonight. (ขอโทษค่ะ คืนนี้ห้องเต็มแล้ว)\n(Yes, under the name of Mali. / No, I don't. Do you have any rooms?)",
+          "notes": [
+            "พนักงานบอกว่าห้องเต็ม แขกคนนี้จึงยังไม่มีห้อง",
+            "Do you have any rooms? แปลว่ามีห้องว่างไหม เป็นคำถามของคนที่ไม่ได้จองมา"
+          ],
+          "answer": "No, I don't. Do you have any rooms?"
+        }
+      ],
+      "list": [
+        "Is breakfast included? แปลว่ารวมอาหารเช้าไหม include แปลว่ารวมอยู่ด้วย ถ้ารวมแล้ว ไม่ต้องจ่ายเพิ่ม"
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "ห้องมีปัญหา: บอกปัญหา แล้วพนักงานแก้ให้ตรงจุด",
+      "paragraphs": [
+        "แขกบอกว่าอะไรเสียหรืออะไรขาด พนักงานขอโทษแล้วบอกว่าจะทำอะไร วิธีแก้ต้องตรงกับปัญหา ของเสียก็ส่งช่าง ของขาดก็เอามาให้ ห้องเสียงดังก็ย้ายห้อง"
+      ],
+      "table": {
+        "head": [
+          "แขกพูด",
+          "พนักงานตอบ"
+        ],
+        "rows": [
+          [
+            "The shower doesn't work.\nฝักบัวใช้ไม่ได้",
+            "I'll send someone up to fix it.\nจะส่งคนขึ้นไปซ่อมให้ค่ะ"
+          ],
+          [
+            "There are no towels in my room.\nในห้องไม่มีผ้าเช็ดตัว",
+            "I'll have some sent up.\nจะให้คนเอาขึ้นไปให้ค่ะ"
+          ],
+          [
+            "My room is too noisy.\nห้องฉันเสียงดังมาก",
+            "We can move you to another room.\nย้ายไปอีกห้องให้ได้ค่ะ"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Guest: The light in the bathroom doesn't work. (ไฟในห้องน้ำไม่ติด)\nClerk: I'm sorry about that. ______\n(I'll send someone up to fix it. / I'll have some sent up.)",
+          "notes": [
+            "ไฟเสีย ต้องซ่อม fix แปลว่าซ่อม",
+            "I'll have some sent up. แปลว่าจะให้คนเอาขึ้นไปให้ ใช้กับของที่ขาด เช่น ผ้าเช็ดตัว"
+          ],
+          "answer": "I'll send someone up to fix it."
+        },
+        {
+          "show": "Guest: ______\nClerk: I'm sorry. I'll have two sent up right away. (ขอโทษค่ะ จะให้คนเอาขึ้นไปให้ 2 ใบเดี๋ยวนี้เลย)\n(There are no pillows on the bed. / The bed is broken.)",
+          "notes": [
+            "two แปลว่าสอง พนักงานจะเอาของขึ้นไปให้ 2 ใบ แสดงว่าของขาด",
+            "no pillows แปลว่าไม่มีหมอน ส่วน broken แปลว่าหัก เตียงหักต้องซ่อม ไม่ใช่เอาขึ้นไปเพิ่ม"
+          ],
+          "answer": "There are no pillows on the bed."
+        },
+        {
+          "show": "Guest: ______\nClerk: I'm sorry. I'll move you to a room at the back. It's away from the road. (ขอโทษค่ะ จะย้ายให้ไปห้องด้านหลัง ไกลถนนหน่อย)\n(I can hear the cars all night. / I can't find my car key.)",
+          "notes": [
+            "ห้องใหม่อยู่ไกลถนน ปัญหาจึงมาจากถนน",
+            "I can hear the cars all night. แปลว่าได้ยินเสียงรถทั้งคืน"
+          ],
+          "answer": "I can hear the cars all night."
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "สนามบิน: passport, luggage, aisle กับ window",
+      "paragraphs": [
+        "ที่สนามบิน check in คือแจ้งว่ามาแล้ว เอากระเป๋าใบใหญ่ให้พนักงาน แล้วรับบัตรขึ้นเครื่อง luggage กับ baggage แปลว่ากระเป๋าเดินทางทั้งคู่ flight คือเที่ยวบิน"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "a window seat",
+            "ที่นั่งริมหน้าต่าง มองเห็นวิว"
+          ],
+          [
+            "an aisle seat (อ่านว่า ไอล์)",
+            "ที่นั่งติดทางเดิน ลุกง่าย"
+          ],
+          [
+            "hand luggage / a carry-on",
+            "กระเป๋าที่ถือขึ้นเครื่องเอง"
+          ],
+          [
+            "Are you checking in any bags?",
+            "มีกระเป๋าจะโหลดใต้เครื่องไหมคะ"
+          ],
+          [
+            "a boarding pass / a gate",
+            "บัตรขึ้นเครื่อง / ประตูขึ้นเครื่อง"
+          ],
+          [
+            "My flight is delayed.",
+            "เที่ยวบินของฉันล่าช้า"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "Clerk: Would you like a window seat or an aisle seat? (ริมหน้าต่างหรือติดทางเดินดีคะ)\nPassenger: ______ I like to look at the clouds. (ชอบดูเมฆ)\n(A window seat, please. / An aisle seat, please.)",
+          "notes": [
+            "look at the clouds แปลว่าดูเมฆ ต้องมองออกไปข้างนอก",
+            "window แปลว่าหน้าต่าง"
+          ],
+          "answer": "A window seat, please."
+        },
+        {
+          "show": "Clerk: Would you like a window seat or an aisle seat? (ริมหน้าต่างหรือติดทางเดินดีคะ)\nPassenger: ______ I get up a lot. (ฉันลุกบ่อย)\n(A window seat, please. / An aisle seat, please.)",
+          "notes": [
+            "get up a lot แปลว่าลุกบ่อย นั่งติดทางเดินจะลุกง่าย ไม่ต้องข้ามคนอื่น",
+            "aisle แปลว่าทางเดินระหว่างที่นั่ง"
+          ],
+          "answer": "An aisle seat, please."
+        },
+        {
+          "show": "Clerk: Are you checking in any bags? (มีกระเป๋าจะโหลดไหมคะ)\nPassenger: ______ I'm taking it on the plane with me. (จะถือขึ้นเครื่องไปด้วย)\n(Yes, just this one. / No, I only have this small one.)",
+          "notes": [
+            "I'm taking it on the plane with me แปลว่าจะถือขึ้นเครื่องเอง จึงไม่ได้โหลด",
+            "โหลดกระเป๋า ภาษาอังกฤษใช้ check in a bag ไม่ใช้คำว่า load แบบที่คนไทยพูด"
+          ],
+          "answer": "No, I only have this small one."
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ทำให้ดูทั้งข้อ",
+      "question": "At a shoe shop.\nA: I bought these shoes here on Sunday, but they're too small for my son.\nB: ______\nA: No, thanks. He really likes them. I just need the next size up.\n\n1) Could I have my money back, please?\n2) Would you like a refund?\n3) Would you like a bigger size?\n4) I'm afraid they're out of stock.",
+      "steps": [
+        "เขียนกำกับ A ซื้อรองเท้าไปแล้ว จึงเป็นลูกค้า B เป็นพนักงาน ช่องว่างเป็นของพนักงาน",
+        "ข้อ 1 แปลว่าขอเงินคืนได้ไหม เป็นประโยคของลูกค้า ตัดทิ้ง",
+        "บรรทัดหลัง A ตอบ No, thanks. แล้วขอเบอร์ใหญ่ขึ้นหนึ่งเบอร์ (the next size up) สิ่งที่ B เสนอต้องเป็นอย่างอื่นที่ A ไม่เอา",
+        "ข้อ 3 ถามว่าเอาเบอร์ใหญ่กว่านี้ไหม ถ้าถามแบบนี้ A ต้องตอบ Yes ข้อ 4 บอกว่าของหมด ไม่ใช่การเสนอ ตอบว่า No, thanks ไม่ได้",
+        "ข้อ 2 ถามว่ารับเงินคืนไหม A ไม่เอา เพราะลูกชอบคู่นี้มาก ขอแค่เปลี่ยนเบอร์"
+      ],
+      "answer": "ข้อ 2 Would you like a refund? (รับเงินคืนไหมคะ)"
+    },
+    {
+      "kind": "finish",
+      "heading": "เหลือขั้นสุดท้าย คุณทำต่อ",
+      "question": "At a restaurant.\nA: Good evening. ______\nB: Yes, a table for six at seven. The name is Dao.\nA: Ah, yes. Please follow me.",
+      "given": [
+        "A พูดต้อนรับและพาไปที่โต๊ะ (Please follow me แปลว่าเชิญตามมาเลย) A จึงเป็นพนักงาน",
+        "B ตอบ Yes แล้วบอกจำนวนคน เวลา และชื่อ",
+        "ข้อมูลสามอย่างนี้ใช้ตอนจองโต๊ะ"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "พนักงานเพิ่งถามว่าอะไร",
+        "options": [
+          {
+            "text": "Are you ready to order?",
+            "why": "แปลว่าพร้อมสั่งหรือยังคะ ลูกค้ายังไม่ได้นั่งโต๊ะเลย และต้องตอบเป็นชื่ออาหาร"
+          },
+          {
+            "text": "Did you enjoy your meal?",
+            "why": "แปลว่าอาหารถูกปากไหมคะ ใช้ถามหลังกินเสร็จ แต่ลูกค้าเพิ่งมาถึง"
+          },
+          {
+            "text": "Could I book a table?",
+            "why": "แปลว่าขอจองโต๊ะได้ไหม เป็นประโยคของลูกค้า แต่ A เป็นพนักงาน"
+          },
+          {
+            "text": "Do you have a reservation?",
+            "why": "แปลว่าจองไว้ไหมคะ ลูกค้าจึงตอบว่าจองไว้ โต๊ะสำหรับหกคน ตอนหนึ่งทุ่ม ชื่อดาว"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "ให้ขั้นแรกไว้ คุณทำต่อจนจบ",
+      "question": "In a hotel.\nGuest: Hello. I'm in Room 210. ______\nReceptionist: I'm so sorry. Someone will be there in five minutes to look at it.",
+      "given": [
+        "แขกโทรจากห้องมาบอกปัญหา พนักงานบอกว่าอีก 5 นาทีจะมีคนไปดูให้ look at it ตรงนี้แปลว่าไปตรวจดูของที่เสีย"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "แขกบอกว่าอะไร",
+        "options": [
+          {
+            "text": "Could I check out at noon?",
+            "why": "แปลว่าขอคืนห้องตอนเที่ยงได้ไหม พนักงานต้องตอบว่าได้หรือไม่ได้ ไม่ต้องส่งคนขึ้นไปดู"
+          },
+          {
+            "text": "The fridge is making a strange noise.",
+            "why": "แปลว่าตู้เย็นมีเสียงแปลก ๆ คือของมีปัญหา ต้องมีคนขึ้นไปดู เข้ากันพอดี"
+          },
+          {
+            "text": "Is breakfast included in the price?",
+            "why": "แปลว่าราคานี้รวมอาหารเช้าไหม เป็นคำถามธรรมดา ไม่มีอะไรเสียให้ไปดู"
+          },
+          {
+            "text": "I'd like to stay one more night.",
+            "why": "แปลว่าอยากพักต่ออีกคืน พนักงานต้องเช็กว่าห้องว่างไหม ไม่ต้องขอโทษ"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "In a clothes shop.\nCustomer: I've tried this jacket on. ______\nAssistant: Great. Will that be cash or card?",
+        "options": [
+          {
+            "text": "It's too tight for me.",
+            "why": "แปลว่าคับไปสำหรับฉัน พนักงานต้องถามเรื่องขนาดอื่น ไม่ใช่ถามวิธีจ่ายเงิน"
+          },
+          {
+            "text": "I'd like to think about it.",
+            "why": "แปลว่าขอคิดดูก่อน คือยังไม่ซื้อ พนักงานจึงยังไม่ถามเรื่องจ่ายเงิน"
+          },
+          {
+            "text": "Where is the fitting room?",
+            "why": "ถามว่าห้องลองอยู่ไหน แต่ลูกค้าเพิ่งบอกว่าลองแล้ว"
+          },
+          {
+            "text": "It fits perfectly, so I'll take it.",
+            "why": "แปลว่าใส่พอดีเลย งั้นเอาตัวนี้ พนักงานจึงถามว่าเงินสดหรือบัตร"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "At an airport.\nClerk: I'm sorry. There are no window seats left.\nPassenger: ______\nClerk: Here you are. Seat 14C. You can get up easily from there.",
+        "options": [
+          {
+            "text": "An aisle seat will be fine, then.",
+            "why": "แปลว่างั้นติดทางเดินก็ได้ พนักงานบอกว่าลุกง่าย ตรงกับที่นั่งติดทางเดิน"
+          },
+          {
+            "text": "A window seat is fine with me.",
+            "why": "แปลว่าริมหน้าต่างก็ได้ แต่พนักงานเพิ่งบอกว่าที่ริมหน้าต่างหมดแล้ว"
+          },
+          {
+            "text": "My bag is too heavy for me.",
+            "why": "แปลว่ากระเป๋าหนักไป พนักงานกำลังพูดเรื่องที่นั่ง ไม่ใช่กระเป๋า"
+          },
+          {
+            "text": "Would you like to sit here?",
+            "why": "แปลว่าอยากนั่งตรงนี้ไหมคะ คนที่เลือกที่นั่งคือผู้โดยสาร ไม่ใช่พนักงาน"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "At a market.\nA: How much is this clock?\nB: It's 600 baht, but it's on sale today, so it's only 450.\nA: ______\nB: Thank you. And here's your change, 50 baht.",
+        "options": [
+          {
+            "text": "Great. I'll pay by card.",
+            "why": "แปลว่าจ่ายด้วยบัตร ถ้าจ่ายบัตรจะไม่มีเงินทอน (change)"
+          },
+          {
+            "text": "I'll leave it, thanks.",
+            "why": "แปลว่าไม่เอาดีกว่า ถ้าไม่ซื้อก็ไม่มีเงินทอน"
+          },
+          {
+            "text": "I'll take it. Here's 500.",
+            "why": "แปลว่าเอาอันนี้ค่ะ นี่เงิน 500 ราคา 450 จึงทอน 50 ตรงพอดี"
+          },
+          {
+            "text": "I'll take it. Here's 600.",
+            "why": "จ่าย 600 ต้องทอน 150 คนที่เลือกข้อนี้ดูราคาก่อนลด"
+          }
+        ],
+        "answer": 2
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกแบบ เดินไปตามขั้นของร้าน",
+    "question": "At a restaurant.\nA: How was everything?\nB: Lovely, thank you. ______\nA: Of course. Would you like to pay in cash?\n\n1) What would you like to drink?\n2) Could we have the menu, please?\n3) Could I have the bill, please?\n4) I'd like to book a table for two.",
+    "steps": [
+      "เขียนขั้นของร้านอาหารลงไปหนึ่งแถว จอง สั่ง กิน จ่าย แล้วเอานิ้วชี้ว่าตอนนี้อยู่ขั้นไหน",
+      "How was everything? แปลว่าอาหารเป็นยังไงบ้าง B ตอบว่า Lovely คืออร่อยดี กินเสร็จแล้ว นิ้วอยู่ที่ขั้นจ่าย",
+      "บรรทัดหลัง Would you like to pay in cash? แปลว่าจ่ายเงินสดไหม ยืนยันว่าเป็นขั้นจ่าย",
+      "ข้อ 4 อยู่ขั้นจอง ข้อ 1 กับข้อ 2 อยู่ขั้นสั่ง แถมข้อ 1 เป็นประโยคของพนักงานด้วย ตัดทิ้งทั้งสามข้อ",
+      "ข้อ 3 แปลว่าขอบิลด้วยค่ะ อยู่ขั้นจ่ายพอดี"
+    ],
+    "answer": "ข้อ 3 Could I have the bill, please?"
+  },
+  "gate": {
+    "stimuli": [],
+    "items": [
+      {
+        "id": "csv-001",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.shopping",
+        "stem": "In a shoe shop.\nCustomer: Could I try these on?\nAssistant: ______\nCustomer: Size 40. I'll sit down here.",
+        "choices": [
+          "That comes to 900 baht.",
+          "Of course. What size are you?",
+          "Here's your change.",
+          "Do you have the receipt?"
+        ],
+        "answer": 1,
+        "steps": [
+          "try on แปลว่าลองใส่ ลูกค้าขอลองรองเท้า",
+          "พนักงานต้องตอบว่าลองได้ไหม Of course แปลว่าได้แน่นอน",
+          "บรรทัดหลัง ลูกค้าบอกว่า Size 40 พนักงานจึงเพิ่งถามเบอร์ (What size)"
+        ],
+        "trap": "เลือกประโยคของพนักงานที่คุ้นหู โดยไม่ดูว่าตอนนี้ลองของหรือจ่ายเงิน",
+        "why": [
+          "แปลว่าทั้งหมด 900 บาท ใช้ตอนจะจ่ายเงิน แต่ลูกค้าเพิ่งขอลอง",
+          "แปลว่าได้ค่ะ ใส่เบอร์อะไรคะ ลูกค้าขอลอง พนักงานตอบว่าได้ แล้วถามเบอร์ ลูกค้าจึงบอกว่าเบอร์ 40",
+          "แปลว่านี่เงินทอนค่ะ ลูกค้ายังไม่ได้จ่ายเงินเลย",
+          "แปลว่ามีใบเสร็จไหมคะ ใช้ตอนลูกค้าเอาของมาคืน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-002",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.shopping",
+        "stem": "In a clothes shop.\nCustomer: ______\nAssistant: I'm afraid we only have it in white.",
+        "choices": [
+          "Do you have this shirt in green?",
+          "Could I try this shirt on?",
+          "Can I pay for this shirt by card?",
+          "Do you have this shirt in a small?"
+        ],
+        "answer": 0,
+        "steps": [
+          "we only have it in white แปลว่ามีแต่สีขาว",
+          "คำตอบเป็นเรื่องสี คำถามต้องถามสี ไม่ใช่ขนาด"
+        ],
+        "trap": "เห็น Do you have this shirt แล้วเลือกเลย ไม่อ่านว่าท้ายประโยคเป็นสีหรือขนาด",
+        "why": [
+          "in green แปลว่าสีเขียว พนักงานตอบเรื่องสีว่ามีแต่สีขาว ตรงกัน",
+          "ขอลองเสื้อ ต้องตอบว่าลองได้ไหม ไม่ใช่บอกสี",
+          "ถามว่าจ่ายบัตรได้ไหม คำตอบต้องเป็นเรื่องวิธีจ่าย",
+          "ขึ้นต้นเหมือนกัน แต่ in a small ถามขนาดเล็ก พนักงานกลับตอบเรื่องสี"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "csv-003",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.shopping",
+        "stem": "In a clothes shop.\nCustomer: This coat is lovely, but I can't close it at the front.\nAssistant: ______\nCustomer: Yes, please. I want to wear a sweater under it.",
+        "choices": [
+          "Shall I get you a smaller one?",
+          "Shall I get you a darker one?",
+          "Shall I put it in a bag for you?",
+          "Shall I get you a larger one?"
+        ],
+        "answer": 3,
+        "steps": [
+          "I can't close it at the front แปลว่าปิดด้านหน้าไม่ได้ คือเสื้อคับไป",
+          "คับก็ต้องขอตัวใหญ่ขึ้น"
+        ],
+        "trap": "โจทย์ไม่ได้พูดคำว่า tight (คับ) ตรง ๆ เลยไม่รู้ว่าปัญหาอยู่ที่ขนาด",
+        "why": [
+          "smaller แปลว่าเล็กกว่า เสื้อคับอยู่แล้ว ตัวเล็กลงยิ่งปิดไม่ได้",
+          "darker แปลว่าสีเข้มกว่า ลูกค้าไม่ได้บอกว่ามีปัญหาเรื่องสี",
+          "แปลว่าใส่ถุงให้ไหม ใช้ตอนลูกค้าตกลงซื้อแล้ว แต่ตัวนี้ยังใส่ไม่ได้",
+          "larger แปลว่าใหญ่กว่า เสื้อปิดด้านหน้าไม่ได้เพราะคับ แล้วยังจะใส่เสื้อหนาวข้างในอีก ต้องตัวใหญ่ขึ้น"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-004",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.shopping",
+        "stem": "At a small shop.\nClerk: How would you like to pay?\nCustomer: ______\nClerk: I'm sorry. I don't have change for that.",
+        "choices": [
+          "By card. Here it is.",
+          "Could I have a receipt?",
+          "In cash. Here's 1,000 baht.",
+          "I'd like to change my shirt."
+        ],
+        "answer": 2,
+        "steps": [
+          "I don't have change for that แปลว่าไม่มีเงินทอน",
+          "จะต้องทอนก็ต่อเมื่อลูกค้าจ่ายเงินสด"
+        ],
+        "trap": "แปล change ว่าเปลี่ยนอย่างเดียว เลยไม่รู้ว่าพูดเรื่องเงินทอน",
+        "why": [
+          "จ่ายบัตรไม่ต้องมีเงินทอน พนักงานจะพูดเรื่อง change ทำไม",
+          "แปลว่าขอใบเสร็จได้ไหม ไม่ได้ตอบว่าจะจ่ายแบบไหน",
+          "จ่ายเงินสดเป็นใบ 1,000 พนักงานบอกว่าไม่มีเงินทอน change ตรงนี้แปลว่าเงินทอน",
+          "แปลว่าอยากเปลี่ยนเสื้อ คำว่า change ตรงนี้แปลว่าเปลี่ยน ไม่ใช่เงินทอน และไม่ได้ตอบเรื่องจ่ายเงิน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-005",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.shopping",
+        "stem": "At a souvenir shop.\nCustomer: ______\nClerk: I'm sorry, we don't. There's a cash machine next door.",
+        "choices": [
+          "Can you give me a discount?",
+          "Do you take cards?",
+          "Do you have the receipt?",
+          "Is there a bank near here?"
+        ],
+        "answer": 1,
+        "steps": [
+          "we don't ต้องมาจากคำถามที่ขึ้นต้นว่า Do you",
+          "บอกที่กดเงินสดให้ แสดงว่าร้านไม่รับบัตร"
+        ],
+        "trap": "เห็นเรื่องตู้กดเงินแล้วเลือกข้อที่มีคำว่าธนาคาร",
+        "why": [
+          "ขอลดราคา ถ้าตอบว่าไม่ได้ต้องเป็น we can't และไม่เกี่ยวกับตู้กดเงิน",
+          "ถามว่ารับบัตรไหม ร้านไม่รับ เลยบอกว่ามีตู้กดเงินสด (cash machine) อยู่ข้าง ๆ",
+          "ถามว่ามีใบเสร็จไหม ประโยคนี้พนักงานเป็นคนถาม",
+          "ถามว่าแถวนี้มีธนาคารไหม ต้องตอบว่า there is หรือ there isn't ไม่ใช่ we don't"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "csv-006",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.shopping",
+        "stem": "At a shop counter.\nCustomer: I got this T-shirt as a gift, but I already have the same one.\nClerk: I'm afraid we don't give refunds, ______\nCustomer: That's great. I'll take this cap instead.",
+        "choices": [
+          "but you can have your money back.",
+          "but you can try it on.",
+          "so you have to keep it.",
+          "but you can exchange it."
+        ],
+        "answer": 3,
+        "steps": [
+          "we don't give refunds แปลว่าไม่คืนเงิน",
+          "ลูกค้าเอาหมวกแทนเสื้อ (instead) คือการเปลี่ยนของ exchange"
+        ],
+        "trap": "ไม่รู้ว่า refund กับ money back คือเรื่องเดียวกัน",
+        "why": [
+          "แปลว่าแต่ขอเงินคืนได้ ขัดกับท่อนหน้าที่บอกว่าไม่คืนเงิน refund กับ money back คือเรื่องเดียวกัน",
+          "แปลว่าแต่ลองใส่ได้ ลูกค้ามีเสื้อแบบนี้อยู่แล้ว ลองไปก็ไม่ช่วย",
+          "แปลว่าก็เลยต้องเก็บไว้ ถ้าต้องเก็บเสื้อไว้ ลูกค้าคงไม่ดีใจแล้วเลือกหมวกแทน",
+          "แปลว่าแต่เปลี่ยนเป็นของอื่นได้ ลูกค้าจึงเลือกหมวก (cap) แทน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-007",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.shopping",
+        "stem": "At a shop counter.\nCustomer: This lamp stopped working after two days.\nClerk: I'm sorry. Do you have the receipt?\nCustomer: ______\nClerk: Never mind. I remember you. You came in on Monday.",
+        "choices": [
+          "I'm afraid I've lost it.",
+          "Yes, here it is.",
+          "It was 600 baht.",
+          "I'd like a smaller size."
+        ],
+        "answer": 0,
+        "steps": [
+          "Never mind แปลว่าไม่เป็นไร แสดงว่าลูกค้าเพิ่งบอกเรื่องที่ไม่ดี",
+          "พนักงานจำได้ว่าซื้อวันจันทร์ จึงไม่ต้องใช้ใบเสร็จ"
+        ],
+        "trap": "ตอบว่ามีใบเสร็จทันที โดยไม่อ่านบรรทัดหลัง",
+        "why": [
+          "แปลว่าเกรงว่าทำหายไปแล้ว พนักงานจึงบอกว่าไม่เป็นไร จำลูกค้าได้",
+          "แปลว่ามีค่ะ นี่ไง ถ้ามีใบเสร็จ พนักงานก็ไม่ต้องบอกว่าไม่เป็นไร จำได้",
+          "บอกราคาโคมไฟ แต่พนักงานถามว่ามีใบเสร็จไหม",
+          "ขอขนาดเล็กลง แต่ปัญหาคือโคมไฟเสีย ไม่ใช่ใหญ่ไป"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-008",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.shopping",
+        "stem": "At a department store.\nCustomer: Do you still have the blue umbrellas?\nAssistant: ______\nCustomer: What a pity! My sister bought hers here only last week.",
+        "choices": [
+          "Yes, they're by the door.",
+          "Yes, and they're on sale.",
+          "I'm sorry, they're sold out.",
+          "They come in two sizes."
+        ],
+        "answer": 2,
+        "steps": [
+          "What a pity! แปลว่าน่าเสียดาย คำตอบต้องเป็นข่าวไม่ดี",
+          "sold out คือขายหมด ส่วน on sale คือลดราคา"
+        ],
+        "trap": "สับสน sold out (ขายหมด) กับ on sale (ลดราคา) เพราะมี sold กับ sale คล้ายกัน",
+        "why": [
+          "แปลว่ามีค่ะ อยู่ข้างประตู ถ้ามีของ ลูกค้าจะเสียดายทำไม",
+          "on sale แปลว่าลดราคาอยู่ เป็นข่าวดี ไม่ใช่เรื่องน่าเสียดาย",
+          "sold out แปลว่าขายหมดแล้ว ลูกค้าจึงพูดว่าน่าเสียดาย",
+          "แปลว่ามีสองขนาด ไม่ได้บอกว่าหมดหรือไม่หมด"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-009",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.shopping",
+        "stem": "You try on some trousers in a shop. The size is just right, and you want to buy them. What do you say?",
+        "choices": [
+          "They fit well. I'll leave them.",
+          "They fit well. I'll take them.",
+          "They're too loose. I'll take them.",
+          "They're fine. Can I try them on?"
+        ],
+        "answer": 1,
+        "steps": [
+          "just right แปลว่ากำลังดี ตรงกับ fit well",
+          "จะซื้อ ใช้ I'll take them ไม่ใช่ leave"
+        ],
+        "trap": "จำสลับกันระหว่าง take (เอา) กับ leave (ไม่เอา)",
+        "why": [
+          "ท่อนแรกถูก แต่ I'll leave them แปลว่าไม่เอาดีกว่า คือไม่ซื้อ",
+          "fit well แปลว่าใส่พอดี I'll take them แปลว่าเอาตัวนี้ คือซื้อ",
+          "too loose แปลว่าหลวมไป แต่โจทย์บอกว่าขนาดพอดี",
+          "try on แปลว่าลองใส่ แต่คุณลองไปแล้ว"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "csv-010",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.shopping",
+        "stem": "A bag costs 280 baht. Nid gives the clerk 300 baht. He gives her 20 baht and says, \"Here's your exchange.\" What should he say?",
+        "choices": [
+          "Here's your receipt.",
+          "Here's your refund.",
+          "Here's your bill.",
+          "Here's your change."
+        ],
+        "answer": 3,
+        "steps": [
+          "300 ลบ 280 เหลือ 20 คือเงินทอน",
+          "เงินทอนคือ change ส่วน exchange แปลว่าเปลี่ยนของหรือแลก"
+        ],
+        "trap": "change กับ exchange หน้าตาคล้ายกัน แต่เงินทอนใช้ change",
+        "why": [
+          "receipt แปลว่าใบเสร็จ แต่เขากำลังยื่นเงิน 20 บาท",
+          "refund คือเงินคืนตอนเอาของมาคืน แต่นิดเพิ่งซื้อกระเป๋า",
+          "bill คือใบเก็บเงิน ให้ก่อนจ่าย แต่นิดจ่ายแล้ว",
+          "change แปลว่าเงินทอน 300 ลบ 280 เหลือ 20 บาท"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "csv-011",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.booking",
+        "stem": "At a restaurant.\nWaiter: Are you ready to order?\nCustomer: ______\nWaiter: That's fine. I'll come back in five minutes.",
+        "choices": [
+          "Not yet. We need more time.",
+          "Yes. Two coffees, please.",
+          "Yes. We enjoyed our meal.",
+          "Not yet. The bill, please."
+        ],
+        "answer": 0,
+        "steps": [
+          "ready to order แปลว่าพร้อมสั่ง",
+          "I'll come back in five minutes แปลว่าอีก 5 นาทีจะกลับมา ลูกค้าจึงยังไม่พร้อม"
+        ],
+        "trap": "อ่านแค่คำถาม แล้วรีบเลือกข้อที่สั่งอาหาร",
+        "why": [
+          "แปลว่ายังค่ะ ขอเวลาอีกหน่อย พนักงานจึงบอกว่าอีก 5 นาทีจะกลับมา",
+          "สั่งแล้ว พนักงานต้องไปเอากาแฟ ไม่ต้องกลับมาถามใหม่",
+          "แปลว่าค่ะ อาหารถูกปาก ใช้ตอบหลังกินเสร็จ",
+          "The bill, please แปลว่าขอบิลด้วย ลูกค้ายังไม่ได้สั่งอะไรเลย"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-012",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.booking",
+        "stem": "On the phone.\nA: Good morning, Lotus Restaurant.\nB: ______\nA: Certainly. For how many people?",
+        "choices": [
+          "I'd like to pay my bill, please.",
+          "I'd like to speak to the manager.",
+          "I'd like to book a table for tonight.",
+          "I think I left my book there."
+        ],
+        "answer": 2,
+        "steps": [
+          "For how many people? แปลว่าสำหรับกี่คน ร้านถามตอนลูกค้าจองโต๊ะ",
+          "book a table แปลว่าจองโต๊ะ"
+        ],
+        "trap": "แปล book ว่าหนังสืออย่างเดียว",
+        "why": [
+          "แปลว่าขอจ่ายเงิน ไม่ต้องถามว่ากี่คน",
+          "ขอคุยกับผู้จัดการ A ต้องบอกให้ถือสายรอ ไม่ใช่ถามว่ากี่คน",
+          "book แปลว่าจอง ขอจองโต๊ะคืนนี้ A จึงถามว่ากี่คน",
+          "book ตรงนี้แปลว่าหนังสือ คนพูดลืมหนังสือไว้ที่ร้าน ไม่เกี่ยวกับจำนวนคน"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "csv-013",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.booking",
+        "stem": "At a restaurant.\nCustomer: Excuse me. ______\nWaiter: I'm so sorry. That's for the next table.",
+        "choices": [
+          "I'd like another salad.",
+          "I didn't order this salad.",
+          "I've finished my salad.",
+          "I'm ready to order a salad."
+        ],
+        "answer": 1,
+        "steps": [
+          "That's for the next table แปลว่าอันนั้นของโต๊ะข้าง ๆ คือเสิร์ฟผิดโต๊ะ",
+          "ลูกค้าจึงเพิ่งบอกว่าไม่ได้สั่ง"
+        ],
+        "trap": "ทุกข้อมีคำว่า salad เลยดูไม่ออกว่าข้อไหนทำให้พนักงานต้องขอโทษ",
+        "why": [
+          "แปลว่าขอสลัดอีกจาน พนักงานต้องตอบว่าได้ ไม่ต้องขอโทษ",
+          "แปลว่าฉันไม่ได้สั่งสลัดจานนี้ พนักงานจึงขอโทษ เพราะเป็นของโต๊ะข้าง ๆ",
+          "แปลว่ากินสลัดหมดแล้ว ไม่มีอะไรให้ขอโทษ",
+          "แปลว่าพร้อมสั่งสลัดแล้ว ยังไม่มีจานไหนมาที่โต๊ะ คำว่า That's จึงไม่รู้ว่าหมายถึงจานไหน"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-014",
+        "skill": "en-conversation",
+        "level": 1,
+        "pattern": "en-conversation.booking",
+        "stem": "At a hotel.\nClerk: Would you like a single or a double room?\nGuest: ______\nClerk: Then a double would be better for you.",
+        "choices": [
+          "I'm travelling alone.",
+          "It's just for one night.",
+          "I'd like to check out.",
+          "There are two of us."
+        ],
+        "answer": 3,
+        "steps": [
+          "single คือห้องสำหรับคนเดียว double คือห้องสำหรับสองคน",
+          "พนักงานแนะนำ double แขกจึงมากันสองคน"
+        ],
+        "trap": "ตอบเรื่องจำนวนคืน ทั้งที่เขาถามเรื่องแบบห้อง",
+        "why": [
+          "แปลว่ามาคนเดียว ห้องที่เหมาะคือ single (ห้องเดี่ยว)",
+          "บอกว่าพักคืนเดียว ตอบเรื่องจำนวนคืน ไม่ได้บอกว่ามากี่คน",
+          "check out แปลว่าคืนห้อง แต่แขกเพิ่งมาเลือกห้อง",
+          "แปลว่าเรามากันสองคน จึงควรเป็น double room (ห้องคู่)"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-015",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.booking",
+        "stem": "At a hotel.\nGuest: Is breakfast included?\nClerk: ______\nGuest: That's a lot for breakfast. I'll eat at the market.",
+        "choices": [
+          "Yes, it's free for guests.",
+          "Yes, it's on the first floor.",
+          "No, it's 400 baht each.",
+          "No, it starts at seven."
+        ],
+        "answer": 2,
+        "steps": [
+          "included แปลว่ารวมอยู่ในราคาแล้ว",
+          "That's a lot แปลว่าแพงไปนะ พนักงานจึงเพิ่งบอกราคา"
+        ],
+        "trap": "แปล included ไม่ออก จึงเดาว่าถามเวลาหรือถามที่",
+        "why": [
+          "แปลว่ารวมแล้ว แขกไม่ต้องจ่าย จะบ่นเรื่องราคาทำไม",
+          "แปลว่ารวมแล้ว อยู่ชั้นหนึ่ง ไม่มีราคาให้บ่น",
+          "แปลว่าไม่รวมค่ะ คนละ 400 บาท แขกจึงบ่นว่าแพงไป แล้วจะไปกินที่ตลาด",
+          "ท่อนหลังบอกเวลาเริ่ม ไม่ได้บอกราคา แขกจึงบ่นว่าแพงไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-016",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.booking",
+        "stem": "At a hotel.\nGuest: ______\nClerk: I'm sorry about that. I'll have some sent up right away.",
+        "choices": [
+          "There's no soap in the bathroom.",
+          "The bathroom door won't close.",
+          "The bathroom light isn't working.",
+          "The people next door are noisy."
+        ],
+        "answer": 0,
+        "steps": [
+          "have some sent up แปลว่าให้คนเอาขึ้นไปให้ some คือของที่ขาด",
+          "ของขาดมีข้อเดียวคือสบู่"
+        ],
+        "trap": "จำแค่ว่า sent up คือส่งขึ้นไป ไม่ดูว่าส่งคนหรือส่งของ",
+        "why": [
+          "ในห้องน้ำไม่มีสบู่ ของขาด พนักงานจึงให้คนเอาขึ้นไปให้",
+          "ประตูห้องน้ำปิดไม่ได้ ต้องส่งช่างไปซ่อม ไม่ใช่เอาของขึ้นไปให้",
+          "ไฟห้องน้ำไม่ติด ต้องพูดว่า I'll send someone up to fix it. (จะส่งคนไปซ่อม)",
+          "ห้องข้าง ๆ เสียงดัง ต้องย้ายห้องหรือไปเตือน ไม่มีอะไรให้เอาขึ้นไป"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "csv-017",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.booking",
+        "stem": "At a hotel.\nGuest: ______\nClerk: Certainly. Did you enjoy your stay?\nGuest: Yes, very much. Here's the key.",
+        "choices": [
+          "I'd like to check in, please.",
+          "I'd like to stay another night.",
+          "I'd like a room for two nights.",
+          "I'd like to check out, please."
+        ],
+        "answer": 3,
+        "steps": [
+          "Did you enjoy your stay? ใช้ did ถามเรื่องที่ผ่านไปแล้ว",
+          "Here's the key แขกเป็นคนยื่นกุญแจ คือคืนห้อง"
+        ],
+        "trap": "จำสลับกันระหว่าง check in (เข้าพัก) กับ check out (คืนห้อง)",
+        "why": [
+          "check in แปลว่าแจ้งเข้าพัก ถ้าเพิ่งมาถึง พนักงานต้องเป็นคนให้กุญแจ",
+          "แปลว่าขอพักต่ออีกคืน ถ้ายังอยู่ต่อก็ไม่ต้องคืนกุญแจ",
+          "แปลว่าขอห้องสองคืน เป็นคนที่เพิ่งมา ยังไม่มีกุญแจ",
+          "check out แปลว่าคืนห้อง แขกจึงคืนกุญแจ และพนักงานถามว่าพักสบายไหม"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "csv-018",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.booking",
+        "stem": "At an airport.\nClerk: How many bags are you checking in?\nPassenger: ______\nClerk: OK. Please put them here, one at a time.",
+        "choices": [
+          "Just this one. It's quite heavy.",
+          "Two. They're both quite heavy.",
+          "None. I only have hand luggage.",
+          "Two hours. I'm a bit early."
+        ],
+        "answer": 1,
+        "steps": [
+          "check in a bag แปลว่าโหลดกระเป๋าใต้เครื่อง",
+          "them กับ one at a time (ทีละใบ) บอกว่ามีหลายใบ"
+        ],
+        "trap": "ไม่ดูคำว่า them จึงเลือกข้อที่มีกระเป๋าใบเดียว",
+        "why": [
+          "ใบเดียว พนักงานต้องพูดว่า put it here ไม่ใช่ them",
+          "สองใบ พนักงานใช้ them (พวกมัน) และให้วางทีละใบ แสดงว่ามีมากกว่าหนึ่งใบ",
+          "ไม่โหลดเลย มีแต่กระเป๋าถือขึ้นเครื่อง ก็ไม่ต้องวางอะไร",
+          "How many bags ถามจำนวนกระเป๋า แต่ข้อนี้ตอบเป็นเวลา"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-019",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.booking",
+        "stem": "At an airport.\nClerk: Would you like to sit by the window?\nPassenger: ______\nClerk: Then I'll give you an aisle seat.",
+        "choices": [
+          "Yes, I want to see the sea.",
+          "Yes, if you have one left.",
+          "No, I need space for my legs.",
+          "No, I don't have a ticket."
+        ],
+        "answer": 2,
+        "steps": [
+          "aisle seat แปลว่าที่นั่งติดทางเดิน",
+          "พนักงานให้ติดทางเดิน ผู้โดยสารจึงไม่เอาริมหน้าต่าง"
+        ],
+        "trap": "แปล aisle ไม่ออก เลยคิดว่าเป็นที่นั่งริมหน้าต่าง",
+        "why": [
+          "ตอบว่าเอา อยากดูทะเล พนักงานต้องให้ริมหน้าต่าง ไม่ใช่ทางเดิน",
+          "แปลว่าเอาค่ะ ถ้ายังเหลือ คือยังอยากได้ริมหน้าต่าง",
+          "แปลว่าไม่ค่ะ ต้องการที่เหยียดขา ที่นั่งติดทางเดิน (aisle) มีที่ว่างข้างตัวมากกว่า",
+          "แปลว่าไม่มีตั๋ว ถ้าไม่มีตั๋ว พนักงานก็ยังให้ที่นั่งไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "csv-020",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.booking",
+        "stem": "At an airport.\nPassenger: Is the flight to Udon on time?\nStaff: ______\nPassenger: Oh dear. I'll tell my brother to pick me up later, then.",
+        "choices": [
+          "It's delayed for about an hour.",
+          "Yes, we're leaving as planned.",
+          "It'll be about an hour early.",
+          "It leaves from Gate 5 today."
+        ],
+        "answer": 0,
+        "steps": [
+          "pick me up later แปลว่ามารับช้าลง",
+          "เครื่องถึงช้าก็คือเที่ยวบินล่าช้า delayed"
+        ],
+        "trap": "เห็น Oh dear แล้วรู้ว่าข่าวไม่ดี แต่ไม่ดูคำว่า later ว่าเร็วขึ้นหรือช้าลง",
+        "why": [
+          "delayed แปลว่าล่าช้า ช้าไปราวหนึ่งชั่วโมง จึงต้องบอกให้น้องมารับช้าลง",
+          "แปลว่าค่ะ ออกตามแผน ถ้าตรงเวลา น้องก็มารับเวลาเดิมได้",
+          "early แปลว่าเร็วกว่ากำหนด น้องต้องมารับเร็วขึ้น ไม่ใช่ช้าลง",
+          "บอกประตูขึ้นเครื่อง ไม่ได้ตอบว่าตรงเวลาไหม"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "conv-service-t01",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.shopping",
+        "stem": "Put these lines from a clothes shop in the right order.\n(1) I'm afraid we only have a medium.\n(2) Great. The fitting room is over there.\n(3) Do you have this jacket in a small?\n(4) Medium might be all right. Can I try it on?",
+        "choices": [
+          "(3) (2) (1) (4)",
+          "(3) (1) (4) (2)",
+          "(1) (3) (4) (2)",
+          "(3) (4) (1) (2)"
+        ],
+        "answer": 1,
+        "steps": [
+          "เริ่มที่คำถาม (3) มีไซซ์เล็กไหม",
+          "(1) มีแต่กลาง (4) กลางก็ได้ ขอลองหน่อย",
+          "(2) บอกห้องลอง ตอบคำว่า try it on"
+        ],
+        "trap": "วางห้องลองไว้ก่อนคนขอลอง",
+        "why": [
+          "(2) บอกที่ห้องลอง ทั้งที่ยังไม่มีใครขอลอง",
+          "ถามหาไซซ์เล็ก พนักงานบอกว่ามีแต่กลาง ลูกค้าขอลองกลาง พนักงานบอกที่ห้องลอง",
+          "(1) บอกว่ามีแต่ไซซ์กลาง ต้องมีคนถามหาไซซ์อื่นมาก่อน",
+          "(4) พูดถึงไซซ์กลาง ต้องรู้ก่อนจาก (1) ว่าเหลือแต่ไซซ์กลาง"
+        ],
+        "form": "order"
+      },
+      {
+        "id": "conv-service-t02",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.booking",
+        "stem": "You work at a hotel front desk. Which line is NOT for you to say?",
+        "choices": [
+          "What name is it under?",
+          "How long will you be staying?",
+          "I'll have a blanket sent up.",
+          "Could someone fix my shower?"
+        ],
+        "answer": 3,
+        "steps": [
+          "front desk คือเคาน์เตอร์ต้อนรับ คุณเป็นพนักงาน",
+          "หาประโยคที่แขกเป็นคนพูด"
+        ],
+        "trap": "อ่านแค่ว่าประโยคไหนใช้ในโรงแรม ไม่ได้ดูว่าใครพูด",
+        "why": [
+          "ถามว่าจองไว้ในชื่ออะไร พนักงานใช้ถามแขก คุณพูดได้",
+          "ถามว่าจะพักนานแค่ไหน พนักงานใช้ถามแขก คุณพูดได้",
+          "แปลว่าจะให้คนเอาผ้าห่มขึ้นไปให้ คนที่สั่งได้คือพนักงาน คุณพูดได้",
+          "แปลว่าช่วยส่งคนมาซ่อมฝักบัวหน่อยได้ไหม my shower คือของห้องแขก แขกเป็นคนพูด"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "conv-service-t03",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.booking",
+        "stem": "A guest can say these two lines at a hotel. What is the difference?\n(1) I'd like to check in.\n(2) I'd like to check out.",
+        "choices": [
+          "(1) is for leaving, (2) is for arriving.",
+          "(1) is for rooms, (2) is for meals.",
+          "(1) is for arriving, (2) is for leaving.",
+          "(1) is for paying, (2) is for booking."
+        ],
+        "answer": 2,
+        "steps": [
+          "check in ตอนมาถึง (arrive)",
+          "check out ตอนจะกลับ (leave)"
+        ],
+        "trap": "เห็น check แล้วนึกถึงเช็กบิล เลยคิดว่าเป็นเรื่องจ่ายเงิน",
+        "why": [
+          "สลับกัน in แปลว่าเข้า out แปลว่าออก",
+          "ทั้งสองประโยคเกี่ยวกับห้องพัก ไม่มีประโยคไหนเกี่ยวกับอาหาร",
+          "check in คือแจ้งเข้าพักตอนมาถึง check out คือคืนห้องตอนจะกลับ",
+          "check in ไม่ได้แปลว่าจ่าย และ check out ไม่ได้แปลว่าจอง จองใช้ book"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "conv-service-t04",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.booking",
+        "stem": "How many of these lines does a CUSTOMER say in a restaurant?\n(1) I'll have the noodles, please.\n(2) Did you enjoy your meal?\n(3) This isn't what I ordered.\n(4) Could we have the bill?",
+        "choices": [
+          "Three",
+          "One",
+          "Two",
+          "Four"
+        ],
+        "answer": 0,
+        "steps": [
+          "ขีดเส้นใต้ I, we, you ในแต่ละประโยค",
+          "(2) ถามถึงมื้ออาหารของคุณ (your meal) จึงเป็นพนักงาน",
+          "เหลือ (1) (3) (4) เป็นของลูกค้า"
+        ],
+        "trap": "นับทุกประโยคที่ใช้ในร้านอาหาร โดยไม่แยกว่าใครพูด",
+        "why": [
+          "(1) สั่งอาหาร (3) บอกว่าไม่ใช่ที่สั่ง (4) ขอบิล ลูกค้าพูดทั้งสามประโยค",
+          "(1) (3) และ (4) เป็นของลูกค้าทั้งหมด",
+          "ขาดไปหนึ่ง (3) ก็เป็นของลูกค้า เพราะ I ordered แปลว่าฉันสั่ง",
+          "(2) แปลว่าอาหารถูกปากไหมคะ คนที่ถามคือพนักงาน"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "conv-service-t05",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.shopping",
+        "stem": "Customer: I'd like a refund for this radio, please.\nClerk: Do you have the receipt?\nWhy does the clerk ask this?",
+        "choices": [
+          "To give the customer some change",
+          "To see when and where it was sold",
+          "To learn how the radio works",
+          "To sell the customer a new one"
+        ],
+        "answer": 1,
+        "steps": [
+          "refund แปลว่าเงินคืน receipt แปลว่าใบเสร็จ",
+          "ใบเสร็จใช้ดูว่าซื้อจากร้านนี้จริงไหม เมื่อไร"
+        ],
+        "trap": "สับสน receipt (ใบเสร็จ) กับ change (เงินทอน)",
+        "why": [
+          "change คือเงินทอน แต่ตอนนี้ลูกค้ามาขอเงินคืน ไม่ได้มาจ่ายเงิน",
+          "ใบเสร็จ (receipt) บอกร้าน วันที่ และราคา พนักงานต้องดูก่อนคืนเงิน",
+          "วิธีใช้วิทยุอยู่ในคู่มือ ไม่ได้อยู่ในใบเสร็จ",
+          "ลูกค้าขอเงินคืน ใบเสร็จไม่ได้ใช้ขายของใหม่"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "conv-service-t06",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.booking",
+        "stem": "On the phone.\nA: I'm afraid we're fully booked at seven.\nB: ______\nA: Yes, we have a table at half past eight.",
+        "choices": [
+          "Do you have anything later?",
+          "Do you have anything earlier?",
+          "Do you have a bigger table?",
+          "Do you have my book there?"
+        ],
+        "answer": 0,
+        "steps": [
+          "fully booked แปลว่าที่เต็มแล้ว",
+          "จาก seven ไป half past eight คือช้าลง ใช้ later"
+        ],
+        "trap": "เลือกข้อที่พูดเรื่องเวลา แต่ไม่ได้เทียบว่าเร็วขึ้นหรือช้าลง",
+        "why": [
+          "later แปลว่าช้ากว่า หนึ่งทุ่มเต็ม จึงถามหาเวลาหลังจากนั้น A เสนอสองทุ่มครึ่ง",
+          "earlier แปลว่าเร็วกว่า แต่ half past eight (2 ทุ่มครึ่ง) ช้ากว่า seven",
+          "ถามเรื่องขนาดโต๊ะ แต่ A ตอบเรื่องเวลา",
+          "book ตรงนี้แปลว่าหนังสือ คนละความหมายกับ booked ที่แปลว่ามีคนจองแล้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "conv-service-t07",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.booking",
+        "stem": "Ton is at the airport. He wants to stand up easily on the plane, so he says, \"A window seat, please.\" What should he say?",
+        "choices": [
+          "A middle seat, please.",
+          "A double seat, please.",
+          "An outside seat, please.",
+          "An aisle seat, please."
+        ],
+        "answer": 3,
+        "steps": [
+          "stand up easily แปลว่าลุกได้ง่าย",
+          "ที่นั่งติดทางเดินคือ an aisle seat"
+        ],
+        "trap": "นึกคำว่า aisle ไม่ออก เพราะเขียนมีตัว s แต่อ่านว่า ไอล์",
+        "why": [
+          "middle แปลว่าตรงกลาง จะลุกก็ต้องข้ามคนข้าง ๆ",
+          "double ใช้กับห้องพักสองคน ไม่ใช่ชื่อที่นั่งที่ลุกง่าย",
+          "outside แปลว่าข้างนอก บนเครื่องบินไม่มีที่นั่งข้างนอก คำที่ใช้คือ aisle",
+          "aisle แปลว่าทางเดิน นั่งตรงนี้ลุกได้เลย ไม่ต้องข้ามใคร"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "conv-service-t08",
+        "skill": "en-conversation",
+        "level": 3,
+        "pattern": "en-conversation.shopping",
+        "stem": "A shop assistant says, \"I'm afraid these boots are sold out.\" Which are true?\n(1) The boots are cheaper today.\n(2) The shop has no more of these boots.\n(3) The customer can't buy them there now.",
+        "choices": [
+          "(1) only",
+          "(1) and (2) only",
+          "(2) and (3) only",
+          "(2) only"
+        ],
+        "answer": 2,
+        "steps": [
+          "sold out แปลว่าขายหมด",
+          "หมดแล้วก็แปลว่าไม่มีเหลือ และซื้อตอนนี้ไม่ได้"
+        ],
+        "trap": "เห็นคำว่า sold แล้วนึกถึง sale จึงคิดว่าลดราคา",
+        "why": [
+          "(1) คือ on sale (ลดราคา) ไม่ใช่ sold out",
+          "(2) จริง แต่ (1) ไม่จริง sold out ไม่ได้พูดเรื่องราคา",
+          "sold out แปลว่าขายหมดแล้ว ร้านไม่มีเหลือ ลูกค้าจึงซื้อตอนนี้ไม่ได้",
+          "(3) ก็จริง ของหมดแล้วจะซื้อได้ยังไง"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "conv-service-t09",
+        "skill": "en-conversation",
+        "level": 2,
+        "pattern": "en-conversation.shopping",
+        "stem": "At a shop counter, the clerk says, \"Of course. Here's your 250 baht back.\" What did the customer just say?",
+        "choices": [
+          "I'd like a discount, please.",
+          "I'd like a receipt, please.",
+          "I'd like to exchange this.",
+          "I'd like a refund, please."
+        ],
+        "answer": 3,
+        "steps": [
+          "Here's your 250 baht back แปลว่านี่เงิน 250 บาทคืนค่ะ",
+          "ขอเงินคืนคือ refund"
+        ],
+        "trap": "refund, receipt และ exchange ใช้ตอนเอาของมาคืนทั้งหมด เลยหยิบผิดคำ",
+        "why": [
+          "discount แปลว่าส่วนลด ถ้าขอลด พนักงานต้องบอกราคาใหม่ ไม่ใช่คืนเงิน",
+          "receipt แปลว่าใบเสร็จ พนักงานต้องยื่นกระดาษให้ ไม่ใช่เงิน",
+          "exchange แปลว่าเปลี่ยนของ พนักงานต้องหยิบของชิ้นใหม่ให้",
+          "refund แปลว่าเงินคืน พนักงานจึงคืนเงิน 250 บาท (back แปลว่าคืน)"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "conv-service-t10",
+        "skill": "en-conversation",
+        "level": 4,
+        "pattern": "en-conversation.booking",
+        "stem": "These lines are from a hotel. Which reply does NOT fit the problem?",
+        "choices": [
+          "It's noisy here. / We can change your room.",
+          "The TV is broken. / I'll have two sent up.",
+          "There are no cups. / I'll bring you some.",
+          "The fan won't start. / I'll send someone up."
+        ],
+        "answer": 1,
+        "steps": [
+          "ของเสียต้องส่งคน (someone) ขึ้นไป ของขาดจึงเอาของขึ้นไปให้",
+          "ทีวีเสีย แต่พนักงานจะส่งของสองชิ้น จึงไม่เข้ากัน"
+        ],
+        "trap": "เห็น sent up แล้วคิดว่าเป็นคำตอบของโรงแรมเสมอ",
+        "why": [
+          "เสียงดัง เสนอย้ายห้องให้ ตรงกับปัญหาแล้ว",
+          "ทีวีเสีย ต้องส่งคนไปซ่อม ไม่ใช่เอาทีวีขึ้นไปให้สองเครื่อง คู่นี้ไม่เข้ากัน",
+          "ไม่มีถ้วย จะเอาไปให้ ตรงกับปัญหาแล้ว",
+          "พัดลมไม่ติด จะส่งคนไปดูให้ ตรงกับปัญหาแล้ว"
+        ],
+        "form": "match"
+      }
+    ]
+  }
+}

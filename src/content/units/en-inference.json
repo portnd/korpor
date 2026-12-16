@@ -3,8 +3,8 @@
   "skill": "en-reading",
   "order": 307,
   "title": "infer, probably: สรุปจากเบาะแส โดยไม่เดาเกินเรื่อง",
-  "minutes": 14,
-  "goal": "ตอบโจทย์ inferred กับ probably ได้ โดยชี้เบาะแสในเรื่องที่พาไปถึงคำตอบ",
+  "minutes": 15,
+  "goal": "ตอบโจทย์ inferred, probably และโจทย์ถามความคิดของผู้เขียนได้ โดยชี้เบาะแสในเรื่องที่พาไปถึงคำตอบ",
   "patterns": [
     "en-reading.inference"
   ],
@@ -42,7 +42,7 @@
     {
       "id": "ein-lesson-quiet",
       "title": "Article: The quiet room",
-      "text": "An office turned one of its rooms into a quiet room, with no telephones and no talking. Staff could use it when they needed to think.\n\nIn the first month, hardly anyone went there. Then the office moved the big printer out of that room. Now people have to book a place one day before."
+      "text": "An office turned one of its rooms into a quiet room, with no telephones and no talking. Staff could use it when they needed to think.\n\nIn the first month, hardly anyone went there. Then the office moved the big printer out of that room. Now people have to book a place one day in advance."
     },
     {
       "id": "ein-lesson-photo",
@@ -360,6 +360,93 @@
       ]
     },
     {
+      "kind": "rule",
+      "heading": "โจทย์ถามความคิดของผู้เขียน: เขาชมอะไร บ่นอะไร",
+      "paragraphs": [
+        "เพื่อนส่งข้อความมาว่า รอคิวสองชั่วโมง ได้ข้าวมาจานเดียว เพื่อนไม่ได้อยากเล่าจำนวนจาน เขากำลังบ่นว่าไม่คุ้มที่รอ โจทย์สองแบบนี้ให้หาความคิดที่ซ่อนอยู่แบบเดียวกัน",
+        "ขีดเส้นใต้สิ่งที่เขาชมหรือบ่น แล้วพูดความคิดนั้นเป็นไทยสั้น ๆ หนึ่งประโยค จากนั้นค่อยหาตัวเลือกที่ตรงกับประโยคของเรา"
+      ],
+      "table": {
+        "head": [
+          "คำในโจทย์",
+          "แปลว่า"
+        ],
+        "rows": [
+          [
+            "With which statement would the writer most likely agree?",
+            "ผู้เขียนน่าจะเห็นด้วยกับข้อใดที่สุด"
+          ],
+          [
+            "What does the writer mean by \"...\"?",
+            "ผู้เขียนเขียนว่า \"...\" หมายความว่าอะไร"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "ในเรื่อง: I bought three cheap umbrellas last year, and all of them broke. This year I paid more for one, and it still works well.\n(ปีที่แล้วฉันซื้อร่มถูก ๆ สามคัน พังหมดเลย ปีนี้ยอมจ่ายแพงขึ้นซื้อคันเดียว ตอนนี้ยังใช้ดีอยู่)\nตัวเลือก: It can be better to pay more for one good thing. (บางทีซื้อของดีชิ้นเดียวในราคาแพงขึ้นก็คุ้มกว่า)",
+          "notes": [
+            "โจทย์คือ With which statement would the writer most likely agree?",
+            "เขาบ่นร่มถูกที่พังหมด และชมร่มแพงที่ยังใช้ดี",
+            "พูดเป็นไทยสั้น ๆ ว่า ซื้อของดีชิ้นเดียวคุ้มกว่า ตรงกับตัวเลือก",
+            "can be แปลว่าบางทีเป็นแบบนั้นได้ จึงไม่เกินเรื่อง"
+          ],
+          "answer": "เลือกได้ ผู้เขียนน่าจะเห็นด้วย"
+        },
+        {
+          "show": "ในเรื่อง: I bought three cheap umbrellas last year, and all of them broke. This year I paid more for one, and it still works well.\n(ปีที่แล้วฉันซื้อร่มถูก ๆ สามคัน พังหมดเลย ปีนี้ยอมจ่ายแพงขึ้นซื้อคันเดียว ตอนนี้ยังใช้ดีอยู่)\nตัวเลือก: Everything cheap breaks quickly. (ของถูกทุกอย่างพังเร็ว)",
+          "notes": [
+            "โจทย์เดิม และข้อนี้ก็เริ่มจากคำบ่นเดียวกัน",
+            "แต่เขาเล่าแค่เรื่องร่ม คำว่า Everything (ทุกอย่าง) เหมาไปถึงของอื่นที่เขาไม่ได้พูดถึง"
+          ],
+          "answer": "ไกลเกินไป"
+        },
+        {
+          "show": "ในเรื่อง: Rain came through the roof of your shop and into my new shoes. You said sorry, but \"sorry\" does not dry my shoes.\n(ฝนรั่วจากหลังคาร้านคุณลงรองเท้าใหม่ของฉัน คุณขอโทษแล้ว แต่คำขอโทษไม่ได้ทำให้รองเท้าแห้ง)\nคำถาม: What does the writer mean by \"sorry does not dry my shoes\"?",
+          "notes": [
+            "แปลตรงตัวคือ คำขอโทษทำให้รองเท้าแห้งไม่ได้ เรื่องนี้ใครก็รู้อยู่แล้ว เขาจึงต้องหมายถึงอย่างอื่น",
+            "เขาบ่นอะไร บ่นว่าร้านแค่พูดขอโทษ แต่รองเท้ายังเปียก",
+            "พูดเป็นไทยสั้น ๆ ว่า ขอโทษเฉย ๆ ยังไม่พอ"
+          ],
+          "answer": "An apology alone is not enough. (คำขอโทษอย่างเดียวยังไม่พอ)"
+        },
+        {
+          "show": "ในเรื่อง: Rain came through the roof of your shop and into my new shoes. You said sorry, but \"sorry\" does not dry my shoes.\n(ฝนรั่วจากหลังคาร้านคุณลงรองเท้าใหม่ของฉัน คุณขอโทษแล้ว แต่คำขอโทษไม่ได้ทำให้รองเท้าแห้ง)\nตัวเลือก: The writer wants to know how to dry the shoes. (ผู้เขียนอยากรู้วิธีทำให้รองเท้าแห้ง)",
+          "notes": [
+            "มีคำว่า dry กับ shoes ตรงกับในเรื่อง จึงชวนให้เลือก",
+            "แต่ข้อนี้แปลตามตัวหนังสือ ในเรื่องเขากำลังต่อว่าร้าน ไม่ได้ถามวิธี"
+          ],
+          "answer": "ผิด เพราะแปลตรงตัว"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "My aunt makes the best noodles in our street. When she puts the bowls on the table, nobody has to call me twice.\n(ป้าทำก๋วยเตี๋ยวอร่อยที่สุดในซอย พอป้าวางชามลงบนโต๊ะ ไม่มีใครต้องเรียกฉันซ้ำสองครั้ง)\n\nWhat does the writer mean by \"nobody has to call me twice\"?",
+        "options": [
+          {
+            "text": "The aunt has a very loud voice.",
+            "why": "คำว่า call (เรียก) ชวนให้คิดถึงเสียงดัง แต่ประโยคแรกชมรสก๋วยเตี๋ยว ไม่ได้พูดถึงเสียงของป้า"
+          },
+          {
+            "text": "The aunt cooks only once a day.",
+            "why": "มีคำว่า twice (สองครั้ง) จึงชวนให้คิดถึงจำนวนครั้งที่ทำอาหาร แต่สิ่งที่นับคือการเรียก"
+          },
+          {
+            "text": "The writer comes to eat at once.",
+            "why": "ผู้เขียนชมว่าอร่อยที่สุดในซอย เรียกครั้งเดียวก็มาเลย เพราะอยากกิน at once แปลว่าทันที"
+          },
+          {
+            "text": "The writer does not hear well.",
+            "why": "ถ้าหูไม่ค่อยดี ต้องเรียกหลายครั้ง แต่เรื่องนี้เรียกครั้งเดียวพอ"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
       "kind": "example",
       "heading": "ทำทั้งข้อ: เช็กทีละข้อว่าก้าวเดียวหรือเกิน",
       "passage": "ein-lesson-door",
@@ -498,23 +585,23 @@
       "passage": "ein-lesson-quiet",
       "task": {
         "type": "choose",
-        "prompt": "What can be inferred from the article?",
+        "prompt": "With which statement would the writer most likely agree?",
         "options": [
           {
-            "text": "The printer had probably disturbed people in the room.",
-            "why": "ก่อนย้ายแทบไม่มีคนใช้ หลังย้ายต้องจองล่วงหน้า สิ่งที่เปลี่ยนมีอย่างเดียวคือเครื่องพิมพ์ disturb แปลว่ารบกวน"
+            "text": "A room for thinking should have no noisy machines in it.",
+            "why": "ก่อนย้ายแทบไม่มีคนใช้ หลังย้ายต้องจองล่วงหน้า สิ่งที่เปลี่ยนมีอย่างเดียวคือเครื่องพิมพ์ เสียงเครื่องจึงน่าจะรบกวนคนที่มาใช้ความคิด ผู้เขียนเล่าเรื่องนี้ให้เห็นว่าห้องเงียบต้องเงียบจริง"
           },
           {
-            "text": "All the staff now work in the quiet room every day.",
-            "why": "ต้องจองแปลว่าคนอยากใช้มาก แต่ All กับ every day ไกลเกินหลักฐาน"
+            "text": "Every office should have at least two quiet rooms.",
+            "why": "คนอยากใช้ห้องนี้มากก็จริง แต่ Every (ทุกที่) กับสองห้อง ไม่มีในเรื่อง เราเติมเอง"
           },
           {
-            "text": "The office will soon make a second quiet room.",
-            "why": "ห้องเต็มแล้วน่าจะทำเพิ่ม ฟังเข้าท่า แต่บทความไม่ได้พูดถึงแผนนี้"
+            "text": "People think better when they talk to others.",
+            "why": "ห้องนี้ห้ามคุย และคนแย่งกันจอง ข้อนี้สวนทางกับเรื่อง"
           },
           {
-            "text": "Staff did not know about the room in the first month.",
-            "why": "เป็นเหตุผลที่เป็นไปได้ แต่เรื่องไม่ได้ใบ้ไว้ สิ่งที่ใบ้ไว้คือคนเริ่มมาหลังย้ายเครื่องพิมพ์"
+            "text": "Staff should book a room one month in advance.",
+            "why": "เรื่องบอกว่าจองล่วงหน้าหนึ่งวัน \"one day in advance\" ส่วนคำว่า month มาจากเดือนแรกที่เปิดห้อง"
           }
         ],
         "answer": 0
@@ -635,6 +722,21 @@
         "id": "ein-text-20",
         "title": "E-mail: Thank you for Saturday",
         "text": "Dear team,\n\nThank you for coming in last Saturday to move the files. I know that it was your day off. Because of you, we opened the new office on Monday as we had planned. I have asked for one extra day off for everyone who came. I will let you know as soon as the director signs the form.\n\nLadda"
+      },
+      {
+        "id": "ein-y1",
+        "title": "Letter: The price of boxes",
+        "text": "Dear Mr Somkiat,\n\nThank you for visiting our factory on Monday. You asked for a lower price for 500 boxes. I am afraid that we cannot change the price for that number. As our price list shows, however, each box costs less if you order 1,000. By the way, our bill for your May order is still waiting on your desk, I believe.\n\nYours sincerely,\nOrasa\nSales Section"
+      },
+      {
+        "id": "ein-y2",
+        "title": "Letter: This morning's interview",
+        "text": "Dear Ms Siri,\n\nI am very sorry that I could not come to the interview this morning. The road into the town was under water, and all the buses turned back. My phone was not working either, so I could not call you before. I would still very much like to work at your school. I can come on any day this week, if the rain stops.\n\nYours sincerely,\nKanok"
+      },
+      {
+        "id": "ein-y3",
+        "title": "Article: The swings on Hill Road",
+        "text": "Our town has just opened its fifth playground, and the mayor's office is very proud of it. I took my daughter to the first one, on Hill Road. Two of the swings have no seats, and the grass is higher than the slide. A pot of paint costs less than a new slide. So does a man with a grass cutter."
       }
     ],
     "items": [
@@ -1177,6 +1279,281 @@
           "วันเสาร์ในเรื่องคือวันที่มาขนแฟ้ม ไม่ได้บอกว่าวันหยุดเพิ่มจะเป็นวันไหน",
           "ยังไม่เซ็นไม่ได้แปลว่าไม่เห็นด้วย แค่ยังไม่รู้ผล"
         ]
+      },
+      {
+        "id": "en-inference-t01",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-y1",
+        "stem": "What does Orasa suggest that Mr Somkiat should do?",
+        "choices": [
+          "Look for cheaper boxes at some other factories",
+          "Order more boxes to get a lower price for each one",
+          "Order 500 boxes now, before the price goes up",
+          "Visit the factory again next week to see a new price list"
+        ],
+        "answer": 1,
+        "steps": [
+          "ประโยคหนึ่งบอกว่าราคาสำหรับ 500 กล่องเปลี่ยนไม่ได้",
+          "หลัง however บอกว่า \"each box costs less if you order 1,000\" สั่ง 1,000 กล่องได้ราคาต่อกล่องถูกลง",
+          "ต่อกันได้ว่า ถ้าอยากได้ราคาถูก ให้สั่งมากขึ้น"
+        ],
+        "trap": "หยุดที่คำว่า cannot แล้วคิดว่าไม่มีทางลดราคา",
+        "why": [
+          "คนขายคงไม่ชวนให้ไปซื้อที่อื่น และเธอเสนอทางที่ซื้อกับเธอได้ถูกลง",
+          "ราคาของ 500 กล่องลดไม่ได้ แต่สั่ง 1,000 กล่องจะถูกลงต่อกล่อง จึงบอกใบ้ให้สั่งเพิ่ม",
+          "ไม่มีคำไหนบอกว่าราคาจะขึ้น",
+          "เขาเพิ่งมาเมื่อวันจันทร์ และรายการราคามีอยู่แล้ว"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-inference-t02",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-y1",
+        "stem": "Why does Orasa probably mention the bill for the May order?",
+        "choices": [
+          "It has not been paid yet.",
+          "It was sent by mistake.",
+          "It is lying on her own desk.",
+          "It shows a lower price."
+        ],
+        "answer": 0,
+        "steps": [
+          "\"still waiting on your desk\" คำว่า still แปลว่ายัง บิลยังค้างอยู่",
+          "บิลแบบไหนที่ยังรออยู่ ก็คือบิลที่ยังไม่มีใครจัดการจ่าย",
+          "คนขายพูดถึงบิลในจดหมาย เพราะอยากให้จ่าย"
+        ],
+        "trap": "แปลตรงตัวว่าบิลวางอยู่บนโต๊ะเฉย ๆ",
+        "why": [
+          "บิลยังวางรออยู่บนโต๊ะเขา เป็นวิธีเตือนอย่างสุภาพว่ายังไม่ได้จ่าย",
+          "ไม่มีคำว่าส่งผิด",
+          "บิลอยู่บนโต๊ะของ Mr Somkiat \"on your desk\"",
+          "เรื่องราคาที่ถูกลงอยู่ใน price list ไม่ใช่ในบิล"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "en-inference-t03",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-y2",
+        "stem": "What can be inferred from Kanok's letter?",
+        "choices": [
+          "Kanok has not told Ms Siri the reason before.",
+          "Ms Siri has already given the job to someone else.",
+          "Ms Siri could not get to the school that morning.",
+          "Kanok does not really want the job any more."
+        ],
+        "answer": 0,
+        "steps": [
+          "หาเบาะแสว่าเคยบอกหรือยัง \"My phone was not working either, so I could not call you before\"",
+          "โทรไม่ได้ ก็คือยังไม่ได้บอกเหตุผล",
+          "ข้ออื่นขัดกับเรื่องหรือไม่มีเบาะแส"
+        ],
+        "trap": "เติมเองว่าคนที่พลาดสัมภาษณ์ต้องเสียงานไปแล้ว",
+        "why": [
+          "โทรศัพท์ใช้ไม่ได้ จึงโทรบอกไม่ได้ จดหมายนี้เป็นครั้งแรกที่บอกเหตุผล",
+          "ไม่มีเบาะแสว่า Ms Siri ตัดสินใจแล้ว",
+          "คนที่มาไม่ได้คือ Kanok เรื่องของ Ms Siri ไม่ได้บอก",
+          "\"I would still very much like to work at your school\" ยังอยากทำมาก"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-inference-t04",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-y3",
+        "stem": "With which statement would the writer most likely agree?",
+        "choices": [
+          "The new playground is too far away from Hill Road.",
+          "It is better to look after old playgrounds than to build new ones.",
+          "The mayor's office has every reason to be proud.",
+          "It is wrong to spend the money of the town on places for children."
+        ],
+        "answer": 1,
+        "steps": [
+          "ขีดเส้นใต้สิ่งที่บ่น \"Two of the swings have no seats\" และหญ้าสูงกว่าสไลเดอร์",
+          "ประโยคท้ายเทียบราคา ทาสีหรือตัดหญ้าถูกกว่าซื้อของใหม่",
+          "พูดเป็นไทยว่า ดูแลของเก่าดีกว่าสร้างใหม่"
+        ],
+        "trap": "คิดว่าผู้เขียนภูมิใจด้วย เพราะประโยคแรกมีคำว่า proud",
+        "why": [
+          "ไม่มีคำไหนพูดถึงระยะทาง",
+          "บ่นว่าสนามแรกชิงช้าไม่มีที่นั่ง หญ้าสูง แล้วบอกว่าสีหนึ่งกระป๋องถูกกว่าสไลเดอร์ใหม่",
+          "เขาเล่าว่าสำนักงานภูมิใจ แล้วยกสนามเก่าที่ทรุดโทรมมาค้าน",
+          "เขาอยากให้ใช้เงินดูแลของเดิม ไม่ได้บอกว่าห้ามใช้เงิน"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-inference-t05",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.inference",
+        "stimulusId": "ein-y3",
+        "stem": "By writing \"So does a man with a grass cutter\", the writer means that cutting the grass ______.",
+        "choices": [
+          "costs as much as a new slide",
+          "is a job only for a man",
+          "would be a cheap way to help",
+          "has been done at Hill Road"
+        ],
+        "answer": 2,
+        "steps": [
+          "อ่านประโยคก่อนหน้า \"A pot of paint costs less than a new slide\" สีหนึ่งกระป๋องถูกกว่าสไลเดอร์ใหม่",
+          "So does a man with a grass cutter แปลว่าคนตัดหญ้าก็ถูกกว่าเหมือนกัน",
+          "เขากำลังบอกว่ามีวิธีถูก ๆ ที่ช่วยสนามเก่าได้"
+        ],
+        "trap": "แปลประโยคเดียวโดยไม่ย้อนดูประโยคก่อนหน้า",
+        "why": [
+          "ประโยคก่อนหน้าใช้ costs less จึงถูกกว่า ไม่ใช่เท่ากัน",
+          "ไม่ได้พูดว่าใครควรทำ พูดเรื่องค่าใช้จ่าย",
+          "So does แปลว่าก็เหมือนกัน คือจ้างคนตัดหญ้าก็ถูกกว่าสไลเดอร์ใหม่เหมือนกัน",
+          "หญ้ายังสูงกว่าสไลเดอร์ แปลว่ายังไม่มีใครตัด"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "en-inference-t06",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stem": "A: \"The bank is closed until Tuesday.\"\nB: \"The bank is closed on Tuesday.\"\nToday is Monday. What can we infer?",
+        "choices": [
+          "In A the bank is closed today; in B we cannot tell about today.",
+          "In A the bank is open today; in B the bank is closed today.",
+          "In both A and B, the bank is open on Tuesday.",
+          "In both A and B, the bank is closed today."
+        ],
+        "answer": 0,
+        "steps": [
+          "A มี until Tuesday ปิดจนกว่าจะวันอังคาร ก่อนหน้านั้นจึงปิด รวมวันจันทร์",
+          "B มี on Tuesday ปิดในวันอังคาร ไม่ได้พูดถึงวันอื่น",
+          "วันนี้วันจันทร์ รู้ได้จาก A เท่านั้น"
+        ],
+        "trap": "อ่าน until กับ on ว่าเหมือนกัน",
+        "why": [
+          "A ปิดจนถึงวันอังคาร วันจันทร์จึงปิด B บอกแค่วันอังคาร วันนี้จะเปิดหรือปิดไม่รู้",
+          "until แปลว่าจนถึง ก่อนวันอังคารจึงยังปิดอยู่",
+          "B บอกว่าวันอังคารปิด",
+          "B พูดถึงวันอังคารวันเดียว ไม่ได้บอกเรื่องวันจันทร์"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "en-inference-t07",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.inference",
+        "stem": "\"Mrs Jun bought three children's tickets and one adult's ticket for the zoo.\"\nBen says, \"So Mrs Jun has three children.\" Why is this going too far?",
+        "choices": [
+          "The tickets may be for another day.",
+          "The zoo may be free for all children.",
+          "She may have bought only one ticket.",
+          "The children may not be her own."
+        ],
+        "answer": 3,
+        "steps": [
+          "ก้าวแรก ตั๋วเด็กสามใบ จึงมีเด็กสามคน",
+          "ก้าวที่สอง เด็กสามคนนั้นเป็นลูกของเธอ ก้าวนี้ Ben เติมเอง",
+          "ถามว่าผิดได้ไหม ได้ เด็กอาจเป็นหลานหรือนักเรียน"
+        ],
+        "trap": "คิดว่าผู้ใหญ่ที่พาเด็กไปเที่ยวต้องเป็นพ่อแม่เสมอ",
+        "why": [
+          "จะใช้วันไหนก็ไม่เกี่ยวกับว่าเด็กเป็นลูกของใคร",
+          "ถ้าฟรีก็ไม่ต้องซื้อตั๋วเด็ก",
+          "เรื่องบอกไว้ชัดว่าตั๋วเด็กสามใบ ผู้ใหญ่หนึ่งใบ",
+          "อาจเป็นหลาน ลูกเพื่อน หรือนักเรียนก็ได้ ตั๋วบอกแค่จำนวนเด็ก"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "en-inference-t08",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.inference",
+        "stem": "Which sentence tells us that something has happened before?",
+        "choices": [
+          "The copier stops when you open its door.",
+          "The copier will probably stop working very soon.",
+          "The copier has stopped working once again.",
+          "The copier is the only one on this floor."
+        ],
+        "answer": 2,
+        "steps": [
+          "มองหาคำเล็กที่ซ่อนเรื่องเก่า เช่น again, still, used to",
+          "once again แปลว่าอีกครั้งหนึ่ง เรื่องเดียวกันจึงเคยเกิดมาแล้ว",
+          "ข้ออื่นไม่มีคำแบบนี้"
+        ],
+        "trap": "แปล once ว่าครั้งเดียว แล้วคิดว่าเพิ่งเสียครั้งแรก",
+        "why": [
+          "บอกว่าเครื่องทำงานแบบนี้เป็นปกติ ไม่ได้บอกว่าเคยเสีย",
+          "will พูดถึงอนาคต ยังไม่เกิด",
+          "once again แปลว่าอีกครั้ง ซ่อนว่าเคยเสียมาก่อน",
+          "บอกจำนวนเครื่อง ไม่เกี่ยวกับเรื่องที่เคยเกิด"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "en-inference-t09",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.inference",
+        "stem": "\"My shoes are full of sand, my hair is wet, and I have forgotten my towel under the big umbrella.\" Where has the speaker probably been?",
+        "choices": [
+          "At a building site",
+          "At the beach",
+          "At a swimming pool in town",
+          "At a bus stop in the rain"
+        ],
+        "answer": 1,
+        "steps": [
+          "วงเบาะแส sand ทราย wet hair ผมเปียก towel ผ้าเช็ดตัว big umbrella ร่มคันใหญ่",
+          "ตัวลวงแต่ละข้อเข้าได้แค่บางคำ",
+          "ที่เดียวที่เข้ากับทุกคำคือชายหาด"
+        ],
+        "trap": "เจอเบาะแสเดียวแล้วรีบตอบ",
+        "why": [
+          "ทรายเข้าได้ แต่ผ้าเช็ดตัวกับร่มคันใหญ่ไม่เข้า",
+          "ทรายในรองเท้า ผมเปียก ผ้าเช็ดตัว ร่มคันใหญ่ ทุกอย่างเข้ากับชายทะเล",
+          "ผมเปียกกับผ้าเช็ดตัวเข้าได้ แต่สระว่ายน้ำไม่มีทรายเต็มรองเท้า",
+          "ผมเปียกกับร่มเข้าได้ แต่ทรายกับผ้าเช็ดตัวไม่เข้า"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "en-inference-t10",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.inference",
+        "stem": "\"Tam used to play the guitar every night. The neighbours say that they sleep better now.\"\nWhich of these can be inferred?\n(1) Tam does not play every night any more.\n(2) The neighbours could hear the guitar.\n(3) The neighbours asked Tam to stop.",
+        "choices": [
+          "(1) and (3) only",
+          "(1), (2) and (3)",
+          "(2) and (3) only",
+          "(1) and (2) only"
+        ],
+        "answer": 3,
+        "steps": [
+          "used to แปลว่าเคย เดี๋ยวนี้จึงไม่ได้เล่นทุกคืนแล้ว (1) ได้",
+          "\"they sleep better now\" ตอนนี้หลับดีขึ้น แปลว่าเมื่อก่อนเสียงรบกวน (2) ได้",
+          "เหตุที่เลิกเล่นไม่มีเบาะแส (3) ไม่ได้"
+        ],
+        "trap": "เห็นว่าเพื่อนบ้านดีใจ แล้วคิดว่าเพื่อนบ้านเป็นคนขอ",
+        "why": [
+          "(3) ไม่มีคำไหนบอกว่าเพื่อนบ้านไปขอ เขาอาจเลิกเองก็ได้",
+          "(3) เดินเกินไปหนึ่งก้าว เรื่องไม่บอกเหตุที่เลิกเล่น",
+          "(1) ได้จาก used to แน่นอน ส่วน (3) เราเติมเอง",
+          "used to บอกว่าเดี๋ยวนี้ไม่ได้เล่นทุกคืนแล้ว และเพื่อนบ้านหลับดีขึ้น แปลว่าเมื่อก่อนเสียงกีตาร์ไปถึงพวกเขา"
+        ],
+        "form": "statements"
       }
     ]
   }

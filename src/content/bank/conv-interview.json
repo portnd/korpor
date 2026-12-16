@@ -1,0 +1,815 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "conv-interview-p01",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.interview",
+      "stem": "Who says, \"I'd like to apply for this position\"?",
+      "choices": [
+        "Someone who wants the job",
+        "Someone who gives the job",
+        "Someone who is leaving the job",
+        "Someone who trains new staff"
+      ],
+      "answer": 0,
+      "steps": [
+        "position แปลว่าตำแหน่งงาน",
+        "apply for แปลว่าสมัคร"
+      ],
+      "trap": "แปล apply ไม่ออก จึงเดาจากคำว่า position",
+      "why": [
+        "apply for แปลว่าสมัคร คนที่อยากได้งานเป็นคนพูด",
+        "คนที่รับคนเข้าทำงานไม่ต้องสมัคร",
+        "คนที่จะลาออกไม่สมัครตำแหน่งที่ตัวเองทำอยู่",
+        "คนที่สอนงานคือพนักงานอยู่แล้ว"
+      ],
+      "form": "choose",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p02",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: Please tell me a little about yourself.\nB: ______\nA: I see. And what do you sell at the shop?",
+      "choices": [
+        "I'm very well, thank you. And you?",
+        "I'm from Surin, and I work in a shop.",
+        "I'm from Surin, and I love playing football.",
+        "I'd like a cup of coffee, thanks."
+      ],
+      "answer": 1,
+      "steps": [
+        "tell me about yourself แปลว่าเล่าเรื่องตัวเอง",
+        "A ถามต่อเรื่อง the shop B จึงต้องพูดถึงร้านมาก่อน"
+      ],
+      "trap": "เลือกข้อที่แนะนำตัวได้ข้อแรก ไม่ดูคำว่า the shop",
+      "why": [
+        "ตอบคำถาม How are you? แต่ A ให้เล่าเรื่องตัวเอง",
+        "บอกบ้านเกิดกับงานที่ทำ คือแนะนำตัว A จึงถามต่อว่าร้านขายอะไร",
+        "แนะนำตัวได้ แต่ไม่มีเรื่องร้าน A จึงถามเรื่องร้านไม่ได้",
+        "แปลว่าขอกาแฟหนึ่งแก้ว ใช้ตอบตอนเขาเสนอเครื่องดื่ม"
+      ],
+      "form": "gap",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p03",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: ______\nB: Only a little. I got on the wrong bus at first.",
+      "choices": [
+        "How long did it take to get here?",
+        "Did you come here by train this morning?",
+        "Did you have any trouble getting here?",
+        "What was wrong with your bus?"
+      ],
+      "answer": 2,
+      "steps": [
+        "Only a little แปลว่าแค่นิดหน่อย สิ่งที่มีนิดหน่อยคือความลำบาก (trouble)",
+        "the wrong bus แปลว่าผิดคัน"
+      ],
+      "trap": "จับคู่คำว่า wrong กับ bus ที่ซ้ำกัน",
+      "why": [
+        "ถามว่าใช้เวลานานเท่าไร ต้องตอบเป็นเวลา",
+        "ถามว่าเมื่อเช้ามาด้วยรถไฟใช่ไหม ต้องตอบว่าใช่หรือไม่ใช่ ไม่ใช่แค่นิดหน่อย",
+        "ถามว่ามาที่นี่ลำบากไหม ตอบว่านิดหน่อย ขึ้นรถผิดสาย",
+        "ถามว่ารถเสียอะไร wrong ตรงนี้แปลว่าผิดปกติ ส่วน B ขึ้นผิดคัน"
+      ],
+      "form": "reverse",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p04",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: Let's move on to your ______.\nB: Well, I've had three jobs since college, all of them in hotels.",
+      "choices": [
+        "educational background",
+        "family background",
+        "hotel reservation",
+        "work experience"
+      ],
+      "answer": 3,
+      "steps": [
+        "three jobs แปลว่าสามงาน",
+        "รวมหลายงานเรียกว่า work experience"
+      ],
+      "trap": "เห็น college แล้วเลือกเรื่องการศึกษา",
+      "why": [
+        "มีคำว่า college ก็จริง แต่ since college แปลว่าหลังเรียนจบ B เล่าเรื่องงาน",
+        "แปลว่าเรื่องครอบครัว B ไม่ได้พูดถึงใครในบ้าน",
+        "แปลว่าการจองโรงแรม B ทำงานโรงแรม ไม่ได้จะเข้าพัก",
+        "ทำมาแล้วสามงาน ในโรงแรมทั้งหมด คือประสบการณ์ทำงาน"
+      ],
+      "form": "gap",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p05",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.interview",
+      "stem": "An interviewer asks about your educational background. Which answer fits?",
+      "choices": [
+        "I worked for a small law office in Yala.",
+        "I taught law at a college in Yala.",
+        "I studied law at a college in Yala.",
+        "I hope to be a lawyer in Yala."
+      ],
+      "answer": 2,
+      "steps": [
+        "educational background แปลว่าประวัติการศึกษา",
+        "หาคำที่แปลว่าเรียน คือ studied"
+      ],
+      "trap": "แยก studied (เรียน) กับ taught (สอน) ไม่ออก",
+      "why": [
+        "worked แปลว่าทำงาน เป็นประสบการณ์ทำงาน",
+        "taught แปลว่าสอน คือทำงานเป็นครู ไม่ใช่เรียน",
+        "studied แปลว่าเรียน บอกวิชาและที่เรียน",
+        "แปลว่าหวังว่าจะได้เป็นทนาย เป็นแผนในอนาคต"
+      ],
+      "form": "choose",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p06",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.interview",
+      "stem": "Which answer tells an interviewer about a previous job?",
+      "choices": [
+        "I'd like to be a cashier here.",
+        "I was a cashier at a supermarket.",
+        "I'm learning to be a cashier.",
+        "I'll be a shop manager one day."
+      ],
+      "answer": 1,
+      "steps": [
+        "previous แปลว่าก่อนหน้านี้ ต้องเป็นอดีต",
+        "was เป็นอดีต ส่วน I'd like, I'm learning, I'll ไม่ใช่"
+      ],
+      "trap": "ดูแค่ชื่ออาชีพ ไม่ดูว่าเกิดไปแล้วหรือยัง",
+      "why": [
+        "แปลว่าอยากเป็นพนักงานเก็บเงินที่นี่ เป็นงานที่กำลังสมัคร",
+        "was บอกว่าเคยเป็นพนักงานเก็บเงิน คืองานก่อนหน้านี้",
+        "แปลว่ากำลังเรียนเพื่อเป็นพนักงานเก็บเงิน ยังไม่ได้ทำ",
+        "แปลว่าวันหนึ่งจะเป็นผู้จัดการร้าน เป็นเรื่องอนาคต"
+      ],
+      "form": "choose",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p07",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.interview",
+      "stem": "What is the difference between these two lines?\n(1) I worked at the hospital for five years.\n(2) I've worked at the hospital for five years.",
+      "choices": [
+        "Only the person in (1) still works there.",
+        "Both of them have left the hospital.",
+        "The person in (1) worked there longer.",
+        "Only the person in (2) still works there."
+      ],
+      "answer": 3,
+      "steps": [
+        "worked คือเคยทำในอดีต",
+        "have worked for + เวลา คือทำมาจนถึงตอนนี้"
+      ],
+      "trap": "เห็น five years เท่ากันแล้วคิดว่าความหมายเหมือนกัน",
+      "why": [
+        "สลับกัน worked เฉย ๆ เป็นเรื่องที่จบไปแล้ว",
+        "(2) I've worked ยังทำอยู่",
+        "ห้าปีเท่ากัน ต่างกันที่ยังทำอยู่ไหม",
+        "I've worked ... for five years คือทำมาจนถึงตอนนี้ ส่วน I worked คือเคยทำ ออกแล้ว"
+      ],
+      "form": "compare",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p08",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: Do you still work at the bakery?\nB: ______\nA: I see. And what have you been doing since then?",
+      "choices": [
+        "No, I left at the end of March.",
+        "Yes, I've been there since March.",
+        "Yes, but I'd like to leave soon.",
+        "No, I've never worked in a shop."
+      ],
+      "answer": 0,
+      "steps": [
+        "still แปลว่ายังอยู่ไหม",
+        "since then แปลว่าตั้งแต่ตอนนั้น ต้องมีวันที่ออกจากงาน"
+      ],
+      "trap": "เห็น since March กับ since then แล้วจับคู่กัน",
+      "why": [
+        "ออกตอนสิ้นเดือนมีนาคม since then จึงแปลว่าตั้งแต่เดือนมีนาคม",
+        "ยังทำอยู่ A จะถามว่าหลังจากนั้นทำอะไรทำไม",
+        "ยังไม่ได้ออก จึงยังไม่มี since then",
+        "แปลว่าไม่เคยทำงานร้าน แต่ A รู้แล้วว่าเคยทำร้านขนมปัง"
+      ],
+      "form": "gap",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p09",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: ______\nB: Because I'd like to use my languages, and you have visitors from all over the world.",
+      "choices": [
+        "Why did you leave your last job?",
+        "Why did you learn languages?",
+        "Why do you want to work here?",
+        "Why do you have so many visitors?"
+      ],
+      "answer": 2,
+      "steps": [
+        "Because บอกเหตุผล คำถามเป็น Why",
+        "you have visitors แปลว่าที่นี่มีคนมา B ชมที่ทำงานนี้"
+      ],
+      "trap": "มี Why ทุกข้อ ต้องดูว่าพูดถึงที่ไหน",
+      "why": [
+        "ต้องเล่าเรื่องงานเก่า แต่ B พูดถึง you คือที่นี่",
+        "B พูดถึงการเอาภาษามาใช้ที่นี่ ไม่ได้บอกว่าเรียนภาษาเพราะอะไร",
+        "อยากใช้ภาษา และที่นี่มีคนมาจากทั่วโลก เป็นเหตุผลที่อยากทำที่นี่",
+        "ถามว่าทำไมมีคนมาเยอะ คนที่มีคนมาเยอะคือที่นี่ ไม่ใช่ B"
+      ],
+      "form": "reverse",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p10",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: It says here that you were at the toy shop for only three weeks.\nB: ______\nA: Ah, I understand. So it was never going to be a long job.",
+      "choices": [
+        "That's right. I didn't like the manager.",
+        "That's right. It was too far from my home.",
+        "That's not right. I was there for three years.",
+        "That's right. I was just helping at New Year."
+      ],
+      "answer": 3,
+      "steps": [
+        "never going to be a long job แปลว่าตั้งใจให้เป็นงานสั้นตั้งแต่แรก",
+        "งานช่วยช่วงปีใหม่จบเองเมื่อพ้นช่วงนั้น"
+      ],
+      "trap": "เลือกเหตุผลที่ลาออกข้อไหนก็ได้ ไม่ดูคำว่า never going to be",
+      "why": [
+        "ออกเพราะไม่ชอบผู้จัดการ งานนี้จะทำยาวก็ได้ ไม่ใช่งานสั้นตั้งแต่แรก",
+        "ออกเพราะไกลบ้าน ไม่ได้แปลว่างานสั้นตั้งแต่แรก",
+        "ถ้าอยู่สามปี A จะสรุปว่าเป็นงานสั้นทำไม",
+        "แค่ช่วยช่วงปีใหม่ งานจึงสั้นตั้งแต่แรก ตรงกับที่ A เข้าใจ"
+      ],
+      "form": "gap",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p11",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.interview",
+      "stem": "Wan sees a job on a website and writes, \"I want to apply this job.\" What should she write?",
+      "choices": [
+        "I want to apply for this job.",
+        "I want to apply from this job.",
+        "I want to apply in this job.",
+        "I want apply for this job."
+      ],
+      "answer": 0,
+      "steps": [
+        "ไทยพูดว่า สมัครงาน แต่อังกฤษต้องมี for",
+        "want to + คำกริยา"
+      ],
+      "trap": "แปลทีละคำจากไทย จึงลืม for",
+      "why": [
+        "สมัครงานใช้ apply for",
+        "from แปลว่าจาก ใช้กับ graduate from (จบจาก)",
+        "in ใช้กับ a degree in (ปริญญาสาขา) ไม่ใช้กับ apply a job",
+        "มี for แล้ว แต่ขาด to หลัง want"
+      ],
+      "form": "error",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p12",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.interview",
+      "stem": "Which word is matched with the right meaning?",
+      "choices": [
+        "applicant / the person asking the questions",
+        "vacancy / a job that is open now",
+        "salary / the hours that you work",
+        "degree / the job you had before"
+      ],
+      "answer": 1,
+      "steps": [
+        "แปลทีละคำ vacancy (ตำแหน่งว่าง) applicant (ผู้สมัคร) salary (เงินเดือน) degree (ปริญญา)",
+        "แล้วดูว่าความหมายตรงไหม"
+      ],
+      "trap": "สี่คำนี้มาด้วยกันในเรื่องสมัครงาน เลยจำปนกัน",
+      "why": [
+        "applicant คือผู้สมัคร คนถามคือ interviewer",
+        "vacancy แปลว่าตำแหน่งที่ยังว่าง",
+        "salary คือเงินเดือน ส่วนเวลาทำงานคือ working hours",
+        "degree คือปริญญา ส่วนงานก่อนหน้าคือ previous job"
+      ],
+      "form": "match",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p13",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nThe interviewer answers, \"It's 18,000 baht a month.\" What did the applicant ask?",
+      "choices": [
+        "May I ask about the working hours?",
+        "May I ask when I can start?",
+        "May I ask about the qualifications?",
+        "May I ask about the salary?"
+      ],
+      "answer": 3,
+      "steps": [
+        "a month แปลว่าต่อเดือน เงินต่อเดือนคือเงินเดือน",
+        "เงินเดือนคือ salary"
+      ],
+      "trap": "แปล salary ไม่ออก",
+      "why": [
+        "ถามเวลาทำงาน ต้องตอบเป็นกี่โมง",
+        "ถามว่าเริ่มงานเมื่อไร ต้องตอบเป็นวัน",
+        "ถามเรื่องวุฒิที่ต้องมี ต้องตอบเป็นปริญญาหรือใบรับรอง",
+        "salary แปลว่าเงินเดือน เดือนละ 18,000 บาท"
+      ],
+      "form": "reverse",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p14",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.interview",
+      "stem": "Put these lines from an interview in the right order.\n(1) I worked at a tea shop for two years.\n(2) And why did you leave?\n(3) Could you tell me about your last job?\n(4) The owner closed it and moved away.",
+      "choices": [
+        "(3) (4) (2) (1)",
+        "(3) (1) (2) (4)",
+        "(2) (4) (3) (1)",
+        "(1) (3) (2) (4)"
+      ],
+      "answer": 1,
+      "steps": [
+        "(3) ถาม (1) ตอบ",
+        "(2) And why ถามต่อ (4) ตอบเหตุผล it คือร้านชา"
+      ],
+      "trap": "ไม่ดูคำว่า And กับ it ที่ต้องมีเรื่องมาก่อน",
+      "why": [
+        "(4) บอกว่าเจ้าของปิด it แต่ยังไม่รู้ว่า it คือร้านอะไร",
+        "ถามเรื่องงานที่แล้ว เล่าว่าทำร้านชา ถามว่าทำไมออก ตอบว่าเจ้าของปิดร้าน",
+        "(2) ขึ้นต้นด้วย And แปลว่าถามต่อจากเรื่องเดิม จะเป็นบรรทัดแรกไม่ได้",
+        "(1) ตอบก่อนที่จะมีคนถาม"
+      ],
+      "form": "order",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p15",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.interview",
+      "stem": "An applicant says, \"I got my degree in 2022. Before college, I worked on a farm for a year. After college, I joined a bank.\" In which order did these things happen?\n(1) She got her degree.\n(2) She worked on a farm.\n(3) She worked at a bank.",
+      "choices": [
+        "(1) (2) (3)",
+        "(2) (3) (1)",
+        "(2) (1) (3)",
+        "(3) (1) (2)"
+      ],
+      "answer": 2,
+      "steps": [
+        "ขีดเส้นใต้ Before (ก่อน) กับ After (หลัง)",
+        "ไร่ ก่อน วิทยาลัย ก่อน ธนาคาร"
+      ],
+      "trap": "เรียงตามที่เล่า ไม่ได้ดู Before",
+      "why": [
+        "นี่คือลำดับที่เล่า ไม่ใช่ลำดับที่เกิดจริง Before college แปลว่าก่อนเรียน",
+        "After college แปลว่าหลังเรียนจบ ธนาคารจึงมาหลังปริญญา",
+        "ทำไร่ก่อนเข้าวิทยาลัย แล้วได้ปริญญา แล้วจึงเข้าธนาคาร",
+        "กลับด้านกันหมด ธนาคารคืองานหลังสุด"
+      ],
+      "form": "order",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p16",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.interview",
+      "stem": "At the end of an interview, B is told, \"Thank you. You'll hear from us by Wednesday.\" Which are true?\n(1) B doesn't know the result yet.\n(2) The office will contact B.\n(3) B has to come back on Wednesday.",
+      "choices": [
+        "(1) and (2) only",
+        "(1) and (3) only",
+        "(2) only",
+        "(2) and (3) only"
+      ],
+      "answer": 0,
+      "steps": [
+        "You'll hear from us แปลว่าคุณจะได้ข่าวจากเรา",
+        "by Wednesday แปลว่าภายในวันพุธ"
+      ],
+      "trap": "เห็น Wednesday แล้วคิดว่าเป็นวันนัดให้กลับมา",
+      "why": [
+        "hear from us แปลว่าเราจะติดต่อไป ภายในวันพุธ จึงยังไม่รู้ผล และไม่ต้องมาเอง",
+        "(3) ไม่จริง B แค่รอการติดต่อ ไม่ต้องกลับมา",
+        "(1) ก็จริง ถ้ารู้ผลแล้วก็ไม่ต้องรอ",
+        "(3) ไม่จริง วันพุธคือวันสุดท้ายที่สำนักงานจะติดต่อไป"
+      ],
+      "form": "statements",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p17",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: Do you have any questions for us?\nB: ______\nA: Yes, two weeks. Someone will sit with you and show you everything.",
+      "choices": [
+        "How long is the holiday each year?",
+        "Is there any training for new staff?",
+        "When will I know the result?",
+        "Is the office open on Saturdays?"
+      ],
+      "answer": 1,
+      "steps": [
+        "A ตอบ Yes คำถามต้องตอบใช่หรือไม่ใช่ได้",
+        "show you everything แปลว่าสอนให้ทุกอย่าง คือการสอนงาน"
+      ],
+      "trap": "เห็น two weeks แล้วเลือก How long",
+      "why": [
+        "ถามว่าวันหยุดปีละกี่วัน How long ตอบด้วย Yes ไม่ได้ และคนสอนงานไม่เกี่ยวกับวันหยุด",
+        "training แปลว่าการอบรมสอนงาน A ตอบว่ามี สองสัปดาห์ จะมีคนนั่งสอน",
+        "ถามว่าจะรู้ผลเมื่อไร ตอบด้วย Yes ไม่ได้",
+        "ตอบ Yes ได้ แต่สองสัปดาห์กับคนนั่งสอนไม่เกี่ยวกับวันเสาร์"
+      ],
+      "form": "gap",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p18",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: Do you prefer to work alone or in a team?\nB: ______\nA: That's good. Everyone here shares the work.",
+      "choices": [
+        "Alone. I need a quiet room.",
+        "Yes, I do. I work very hard.",
+        "In a team. I like helping people.",
+        "In the morning. I get up early."
+      ],
+      "answer": 2,
+      "steps": [
+        "alone or in a team ให้เลือกหนึ่งอย่าง",
+        "That's good. Everyone shares the work แสดงว่า B เลือกทีม"
+      ],
+      "trap": "เห็น Do you แล้วตอบ Yes ทันที",
+      "why": [
+        "alone แปลว่าคนเดียว ไม่เข้ากับที่ที่ทุกคนแบ่งงานกัน",
+        "คำถามให้เลือกอย่างใดอย่างหนึ่ง ตอบ Yes ไม่ได้",
+        "in a team แปลว่าเป็นทีม ตรงกับที่นี่ที่แบ่งงานกันทำ (shares the work)",
+        "บอกเวลา แต่ A ถามว่าทำคนเดียวหรือเป็นทีม"
+      ],
+      "form": "gap",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p19",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: Your degree is in music, but this job is in accounts.\nB: ______\nA: Oh, that's useful. Do you have the certificate with you?",
+      "choices": [
+        "I've done a bookkeeping course, too.",
+        "I still play in a band on Saturday nights.",
+        "I've always been bad with numbers.",
+        "I've brought my own calculator."
+      ],
+      "answer": 0,
+      "steps": [
+        "accounts แปลว่าบัญชี A กังวลว่าเรียนดนตรีมา",
+        "that's useful กับ certificate แสดงว่า B เพิ่งบอกว่าเรียนบัญชีด้วย"
+      ],
+      "trap": "เลือกข้อที่เกี่ยวกับดนตรีหรือตัวเลข ไม่ดูคำว่า certificate",
+      "why": [
+        "bookkeeping แปลว่าการทำบัญชี เรียนมาแล้ว จึงมีใบรับรอง (certificate) ให้ดู",
+        "ยังเล่นดนตรีอยู่ ไม่ช่วยเรื่องงานบัญชี และไม่มีใบรับรอง",
+        "แปลว่าไม่เก่งตัวเลขมาตลอด ไม่มีประโยชน์กับงานบัญชี",
+        "เอาเครื่องคิดเลขมาเอง ไม่มีใบรับรองของเครื่องคิดเลขให้ดู"
+      ],
+      "form": "gap",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p20",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.interview",
+      "stem": "A: We'd like to offer you the job. Can you start on the first of June?\nB: Oh, thank you so much! I'll be there.\nWhy does B say thank you?",
+      "choices": [
+        "B has got an interview.",
+        "B has got more holidays.",
+        "B has got a higher salary.",
+        "B has got the job."
+      ],
+      "answer": 3,
+      "steps": [
+        "offer แปลว่าเสนอให้",
+        "start on the first of June คือวันเริ่มงาน"
+      ],
+      "trap": "แปล offer ไม่ออก จึงคิดว่าเป็นวันนัดสัมภาษณ์",
+      "why": [
+        "สัมภาษณ์ผ่านไปแล้ว ตอนนี้เขารับเข้าทำงาน",
+        "วันที่ 1 มิถุนายนคือวันเริ่มงาน ไม่ใช่วันหยุด",
+        "ไม่มีใครพูดเรื่องเงินเดือนเลย",
+        "offer you the job แปลว่าเสนองานให้ คือได้งานแล้ว"
+      ],
+      "form": "reason",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p21",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.interview",
+      "stem": "How many of these questions are about your studies?\n(1) What was your degree in?\n(2) When did you graduate?\n(3) How long did you work there?\n(4) Which college did you go to?",
+      "choices": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 2,
+      "steps": [
+        "studies แปลว่าการเรียน",
+        "ขีดเส้นใต้ degree, graduate, college กับ work"
+      ],
+      "trap": "แปล graduate ไม่ออก เลยไม่นับ",
+      "why": [
+        "degree, graduate และ college เป็นเรื่องเรียนทั้งหมด",
+        "นับขาดไปหนึ่ง graduate แปลว่าเรียนจบ ก็เป็นเรื่องเรียน",
+        "(1) ปริญญาสาขาอะไร (2) จบเมื่อไร (4) เรียนวิทยาลัยไหน เป็นเรื่องเรียนทั้งสามข้อ",
+        "(3) ถามว่าทำงานที่นั่นนานแค่ไหน เป็นเรื่องงาน"
+      ],
+      "form": "count",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p22",
+      "skill": "en-conversation",
+      "level": 1,
+      "pattern": "en-conversation.interview",
+      "stem": "An interviewer asks, \"What are your strengths?\" Which is NOT a good answer?",
+      "choices": [
+        "I learn new things fast.",
+        "I'm good with people.",
+        "I'm never late for work.",
+        "I often forget things."
+      ],
+      "answer": 3,
+      "steps": [
+        "strengths แปลว่าจุดแข็ง",
+        "หาข้อที่เป็นข้อเสีย"
+      ],
+      "trap": "เห็น never แล้วคิดว่าเป็นข้อเสีย",
+      "why": [
+        "เรียนรู้เร็ว เป็นจุดแข็ง ตอบได้",
+        "เข้ากับคนเก่ง เป็นจุดแข็ง ตอบได้",
+        "ไม่เคยมาสาย เป็นจุดแข็ง ตอบได้",
+        "แปลว่าฉันขี้ลืม เป็นจุดอ่อน แต่เขาถามจุดแข็ง"
+      ],
+      "form": "not",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p23",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: How is your English?\nB: I can read it well, but ______, so I'm taking a speaking class.",
+      "choices": [
+        "I'm shy when I have to talk",
+        "I speak it every day at work",
+        "I can write it very well, too",
+        "I don't have many books"
+      ],
+      "answer": 0,
+      "steps": [
+        "but แปลว่าแต่ ท่อนในช่องต้องสวนทางกับอ่านได้ดี",
+        "so แปลว่าก็เลย ต้องเป็นเหตุให้ไปเรียนพูด"
+      ],
+      "trap": "ดูแค่คำข้างหน้าช่อง ไม่ดู so I'm taking a speaking class",
+      "why": [
+        "อ่านได้ดี แต่พูดแล้วเขิน จึงไปเรียนพูด เข้ากันทั้งสองข้าง",
+        "พูดทุกวันอยู่แล้ว ไม่สวนทางกับอ่านได้ดี และไม่ใช่เหตุที่ต้องไปเรียนพูด",
+        "เขียนก็ดีด้วย ไปทางเดียวกัน ต้องใช้ and ไม่ใช่ but",
+        "มีหนังสือไม่เยอะ แก้ด้วยการเรียนพูดไม่ได้"
+      ],
+      "form": "gap",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p24",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.interview",
+      "stem": "On the phone.\nA: ______\nB: I'm afraid that one has been filled. But we do need a receptionist.",
+      "choices": [
+        "Have you filled in the form yet?",
+        "Is the driver's job still open?",
+        "Do you need a receptionist?",
+        "Is your office still open today?"
+      ],
+      "answer": 1,
+      "steps": [
+        "has been filled แปลว่ามีคนได้ตำแหน่งไปแล้ว that one คืองานที่ A ถามถึง",
+        "But we do need a receptionist งานที่ถามจึงไม่ใช่พนักงานต้อนรับ"
+      ],
+      "trap": "จับคู่คำว่า filled หรือ receptionist ที่ซ้ำกัน",
+      "why": [
+        "filled in the form แปลว่ากรอกฟอร์ม คนละความหมายกับ filled ที่แปลว่ามีคนได้ตำแหน่งแล้ว",
+        "ถามว่าตำแหน่งคนขับรถยังว่างไหม B บอกว่ามีคนได้ไปแล้ว แต่ยังขาดพนักงานต้อนรับ",
+        "ถ้าถามหาพนักงานต้อนรับ B ต้องตอบ Yes เพราะยังขาดอยู่",
+        "ถามว่าวันนี้สำนักงานเปิดไหม that one has been filled ตอบเรื่องตำแหน่งงาน"
+      ],
+      "form": "reverse",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p25",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: Have you ever worked with children?\nB: ______\nA: That's nice. And how many were in your group?",
+      "choices": [
+        "Yes, I helped at a summer camp.",
+        "No, but I'd really like to try.",
+        "Yes, I was a very happy child.",
+        "No, I've always worked alone."
+      ],
+      "answer": 0,
+      "steps": [
+        "Have you ever worked แปลว่าเคยทำงานไหม",
+        "in your group แปลว่าในกลุ่มของคุณ B จึงเคยดูแลเด็กเป็นกลุ่ม"
+      ],
+      "trap": "เห็น Yes กับ child แล้วเลือกเลย",
+      "why": [
+        "เคยช่วยงานค่ายฤดูร้อน A จึงถามว่าในกลุ่มมีเด็กกี่คน",
+        "ยังไม่เคย จึงไม่มีกลุ่มให้ถามถึง",
+        "แปลว่าตอนเด็กมีความสุขมาก ไม่ใช่การทำงานกับเด็ก",
+        "แปลว่าทำงานคนเดียวมาตลอด จึงไม่มีกลุ่มให้ถามว่ามีกี่คน"
+      ],
+      "form": "gap",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p26",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.interview",
+      "stem": "You left college before the end because your parents needed help on the farm. How do you say this in an interview?",
+      "choices": [
+        "I graduated to help my parents.",
+        "I enrolled to help my parents.",
+        "I applied to help my parents.",
+        "I dropped out to help my parents."
+      ],
+      "answer": 3,
+      "steps": [
+        "left college before the end แปลว่าออกก่อนเรียนจบ",
+        "คำที่ตรงกันคือ drop out"
+      ],
+      "trap": "เลือกคำเกี่ยวกับการเรียนคำไหนก็ได้ที่คุ้น",
+      "why": [
+        "graduated แปลว่าเรียนจบ แต่คุณเรียนไม่จบ",
+        "enrolled แปลว่าสมัครเข้าเรียน ตรงข้ามกับเลิกเรียน",
+        "applied แปลว่าสมัคร พ่อแม่คงไม่ได้ให้สมัคร",
+        "drop out แปลว่าเลิกเรียนกลางคัน"
+      ],
+      "form": "case",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p27",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: Your experience is excellent, but we need someone who can start this week.\nB: I'm afraid I can't leave my old job until next month.\nA: I see. That could be a problem.\nWhat does A mean?",
+      "choices": [
+        "B has too little experience.",
+        "B has already got the job.",
+        "B may not get the job.",
+        "B must leave the old job today."
+      ],
+      "answer": 2,
+      "steps": [
+        "เทียบเวลา this week กับ next month ไม่ตรงกัน",
+        "could be a problem แปลว่าอาจเป็นปัญหา"
+      ],
+      "trap": "หยุดที่คำชม excellent แล้วคิดว่าได้งาน",
+      "why": [
+        "A ชมว่า Your experience is excellent แปลว่าประสบการณ์ดีเยี่ยม",
+        "That could be a problem แปลว่าอาจเป็นปัญหา ยังไม่ได้รับเข้าทำงาน",
+        "ต้องการคนเริ่มอาทิตย์นี้ แต่ B เริ่มไม่ได้จนเดือนหน้า จึงอาจไม่ได้งาน",
+        "A ไม่ได้สั่งให้ลาออก แค่บอกว่าเป็นปัญหา"
+      ],
+      "form": "choose",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p28",
+      "skill": "en-conversation",
+      "level": 2,
+      "pattern": "en-conversation.interview",
+      "stem": "On the phone.\nA: Thank you for your application. We'd like you to come for an interview on Tuesday.\nB: That's great. ______\nA: Just your ID card and your certificates.",
+      "choices": [
+        "Where should I go on Tuesday?",
+        "What should I bring with me?",
+        "What time should I be there?",
+        "Who should I ask to speak to?"
+      ],
+      "answer": 1,
+      "steps": [
+        "Just your ID card แปลว่าแค่บัตรประชาชน เป็นของที่ต้องเอาไป",
+        "ถามหาของใช้ What should I bring?"
+      ],
+      "trap": "คำถามทุกข้อใช้ถามเรื่องนัดได้ ต้องดูคำตอบ",
+      "why": [
+        "ถามว่าต้องไปที่ไหน ต้องตอบเป็นที่",
+        "ถามว่าต้องเอาอะไรไปด้วย ตอบว่าบัตรประชาชนกับใบรับรอง",
+        "ถามเวลา ต้องตอบเป็นกี่โมง",
+        "ถามว่าต้องขอพบใคร ต้องตอบเป็นชื่อคน"
+      ],
+      "form": "gap",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p29",
+      "skill": "en-conversation",
+      "level": 3,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: You've worked for four companies in three years. ______\nB: They were all short projects. I'd like to stay in one place now.",
+      "choices": [
+        "Which one did you like best?",
+        "How many people worked there?",
+        "Where are those four companies now?",
+        "Why did you change jobs so often?"
+      ],
+      "answer": 3,
+      "steps": [
+        "B อธิบายว่าเป็นงานสั้น และตอนนี้อยากอยู่ที่เดียว",
+        "เป็นคำอธิบายว่าทำไมย้ายงานบ่อย"
+      ],
+      "trap": "B ไม่ได้ขึ้นต้นด้วย Because เลยไม่คิดว่าเป็นเหตุผล",
+      "why": [
+        "ถามว่าชอบที่ไหนที่สุด ต้องเลือกมาหนึ่งที่",
+        "ถามว่ามีคนทำงานกี่คน ต้องตอบเป็นจำนวน",
+        "ถามว่าบริษัทเหล่านั้นอยู่ที่ไหน ต้องตอบเป็นที่",
+        "ถามว่าทำไมเปลี่ยนงานบ่อย B อธิบายว่าเป็นงานระยะสั้นทั้งหมด"
+      ],
+      "form": "reverse",
+      "unit": "conv-interview"
+    },
+    {
+      "id": "conv-interview-p30",
+      "skill": "en-conversation",
+      "level": 4,
+      "pattern": "en-conversation.interview",
+      "stem": "In a job interview.\nA: Well, that's all from me. ______\nB: Just one. Do I have to wear a uniform?",
+      "choices": [
+        "Is there anything you'd like to ask?",
+        "How many jobs have you had so far?",
+        "How many people are waiting outside?",
+        "Would you like some more coffee?"
+      ],
+      "answer": 0,
+      "steps": [
+        "that's all from me แปลว่าฉันถามครบแล้ว ขั้นต่อไปคือให้ผู้สมัครถาม",
+        "หลัง Just one B ถามหนึ่งคำถามพอดี one จึงคือ one question"
+      ],
+      "trap": "หลายข้อตอบ Just one ได้ ต้องดูประโยคที่ B พูดต่อ",
+      "why": [
+        "ถามว่ามีอะไรอยากถามไหม Just one คือมีคำถามเดียว เรื่องเครื่องแบบ (uniform)",
+        "ตอบ Just one ได้ แต่ A บอกว่าถามครบแล้ว และ B ถามเรื่องเครื่องแบบต่อทันที",
+        "ตอบ Just one ได้ แต่คำถามเรื่องเครื่องแบบไม่ต่อกัน",
+        "ตอบ Just one แก้วเดียวพอก็ได้ แต่แล้ว B ถามเรื่องเครื่องแบบทำไม"
+      ],
+      "form": "reverse",
+      "unit": "conv-interview"
+    }
+  ]
+}

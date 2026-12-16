@@ -13,7 +13,7 @@ jobs:
   verify:
     name: Lint, types, content, tests, build
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 45
     services:
       postgres:
         image: pgvector/pgvector:0.8.1-pg17

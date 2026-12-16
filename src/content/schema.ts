@@ -5,6 +5,9 @@ const text = (max: number) => z.string().trim().min(1).max(max);
 const skill = z.custom<SkillId>((v) => typeof v === 'string' && isSkillId(v), 'unknown skill');
 const level = z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5)]);
 
+/** How a question asks. A learner who meets one fact in many forms has to know it, not recognise it. */
+export const FORMS = ['choose', 'not', 'statements', 'case', 'match', 'order', 'gap', 'error', 'reason', 'compare', 'count', 'reverse'] as const;
+
 export const bankItemSchema = z.strictObject({
   id: z.string().regex(/^[a-z0-9-]+$/),
   skill, level,
@@ -20,8 +23,21 @@ export const bankItemSchema = z.strictObject({
   why: z.array(text(300)).length(4).optional(),
   source: text(300).optional(),
   factIds: z.array(z.string()).optional(),
+  /** The unit that teaches what this practice question asks, when its method alone does not say. */
+  unit: z.string().regex(/^[a-z0-9-]+$/).optional(),
+  form: z.enum(FORMS).optional(),
 });
-export const stimulusSchema = z.strictObject({ id: z.string().regex(/^[a-z0-9-]+$/), title: text(200), text: text(3000) });
+/** Numbers with their unit. A left-out cell is "?"; `sub` holds the places (from 0) of rows that are part of the main row above them, `total` the place of the row that adds up the main rows. */
+const dataTable = z.strictObject({ caption: text(200), unit: z.string().max(60), head: z.array(text(60)).min(2).max(8), rows: z.array(z.array(text(60)).min(2).max(8)).min(1).max(12), sub: z.array(z.number().int()).min(1).optional(), total: z.number().int().min(0).optional() })
+  .refine((t) => t.rows.every((r) => r.length === t.head.length), 'every row needs one cell per column')
+  .refine((t) => (t.sub ?? []).every((n) => n > 0 && n < t.rows.length && n !== t.total), 'a row inside another row comes after its main row and is not the total')
+  .refine((t) => t.total === undefined || t.total < t.rows.length, 'the total must be one of the rows')
+  .refine((t) => t.total === undefined || !(t.sub ?? []).includes(t.total + 1), 'nothing is inside the total');
+const figure = z.strictObject({ shape: z.enum(['triangle', 'square', 'pentagon', 'circle', 'arrow', 'ell']), count: z.number().int().min(1).max(6), fill: z.enum(['empty', 'half', 'solid']), turn: z.number() });
+export const stimulusSchema = z.strictObject({ id: z.string().regex(/^[a-z0-9-]+$/), title: text(200), text: text(3000).optional(), table: dataTable.optional(), figures: z.array(figure).min(2).max(8).optional(), pair: z.boolean().optional() })
+  .refine((s) => s.text !== undefined || s.table !== undefined || s.figures !== undefined, 'a stimulus shows a text, a table or figures');
+/** One source of generated questions: a template, the levels it runs on, and the methods wanted when it makes several. */
+const drawSchema = z.strictObject({ template: z.string(), levels: z.array(level).min(1), patterns: z.array(z.string().regex(/^[a-z0-9-]+\.[a-z0-9-]+$/)).min(1).optional() });
 export const bankFileSchema = z.strictObject({ stimuli: z.array(stimulusSchema).default([]), items: z.array(bankItemSchema) });
 export type BankItem = z.infer<typeof bankItemSchema>;
 export type BankFile = z.infer<typeof bankFileSchema>;
@@ -61,7 +77,7 @@ export type Task = z.infer<typeof taskSchema>;
 
 const stepSchema = z.discriminatedUnion('kind', [
   z.strictObject({ kind: z.literal('try'), passage: z.string().optional(), task: taskSchema }),
-  z.strictObject({ kind: z.literal('rule'), heading: text(120), paragraphs: z.array(text(600)).max(3).optional(), table: table.optional(), examples: z.array(shownExample).min(2).max(4), list: z.array(text(300)).max(6).optional() }),
+  z.strictObject({ kind: z.literal('rule'), heading: text(120), passage: z.string().optional(), paragraphs: z.array(text(600)).max(3).optional(), table: table.optional(), examples: z.array(shownExample).min(2).max(4), list: z.array(text(300)).max(6).optional() }),
   z.strictObject({ kind: z.literal('example'), heading: text(120), passage: z.string().optional(), question: text(900), steps: z.array(text(500)).min(2).max(6), answer: text(300) }),
   z.strictObject({ kind: z.literal('finish'), heading: text(120), passage: z.string().optional(), question: text(900), given: z.array(text(500)).min(1).max(5), task: taskSchema }),
   z.strictObject({ kind: z.literal('do'), passage: z.string().optional(), task: taskSchema }),
@@ -86,6 +102,6 @@ export const unitSchema = z.strictObject({
   source: text(300).optional(),
   factIds: z.array(z.string().regex(/^[a-z0-9-]+$/)).optional(),
   /** Where gate questions come from: a pool no mock or practice ever shows, or a generator with a solver. */
-  gate: z.union([z.strictObject({ levels: z.array(level).min(1), /** One generator that always tests what the level adds. */ template: z.string().optional() }), z.strictObject({ stimuli: z.array(stimulusSchema).default([]), items: z.array(bankItemSchema).min(15) })]),
+  gate: z.union([z.strictObject({ levels: z.array(level).min(1), /** One generator that always tests what the level adds. */ template: z.string().optional() }), /** Several methods or generators, asked in turn. */ z.strictObject({ draws: z.array(drawSchema).min(1) }), z.strictObject({ stimuli: z.array(stimulusSchema).default([]), items: z.array(bankItemSchema).min(15) })]),
 });
 export type Unit = z.infer<typeof unitSchema>;

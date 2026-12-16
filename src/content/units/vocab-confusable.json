@@ -3,8 +3,8 @@
   "skill": "en-vocabulary",
   "order": 407,
   "title": "คำคู่ที่คนสับสน เช่น borrow กับ lend, affect กับ effect",
-  "minutes": 14,
-  "goal": "แยกคำคู่ที่สับสนบ่อย 10 คู่ได้ โดยดูว่าใครเป็นคนทำ และช่องว่างต้องการคำแบบไหน",
+  "minutes": 15,
+  "goal": "แยกคำคู่ที่สับสนบ่อย 11 คู่ได้ โดยดูว่าใครเป็นคนทำ และช่องว่างต้องการคำแบบไหน",
   "patterns": [
     "en-vocabulary.confusable"
   ],
@@ -374,7 +374,7 @@
         }
       ],
       "list": [
-        "10 คู่ในบทนี้เป็นชุดแรกเท่านั้น ข้อสอบจริงอาจใช้คู่อื่น แต่แยกด้วยคำถามเดียวกันได้"
+        "บทนี้มีทั้งหมด 11 คู่ ข้อสอบจริงอาจใช้คู่อื่น แต่แยกด้วยคำถามเดียวกันได้"
       ]
     },
     {
@@ -415,6 +415,85 @@
             "why": "รับรางวัลไว้ เป็นการกระทำ จึงเป็น accept"
           }
         ]
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "ใช้วิธีที่ 3 กับอีกคู่: complimentary กับ complementary",
+      "paragraphs": [
+        "คู่นี้ยาว อ่านออกเสียงเหมือนกัน และเขียนต่างกันแค่ตัวเดียว ให้ชี้ตัวที่อยู่หลัง compl แล้วดูว่าเป็น i หรือ e",
+        "ช่วยจำ: e เหมือนใน complete (ครบ) คือสองอย่างมาเติมกันให้ครบ ส่วน i เหมือนใน gift (ของขวัญ) คือของที่ให้ฟรี หรือคำชมที่ให้กัน"
+      ],
+      "table": {
+        "head": [
+          "คำ",
+          "แปลว่า",
+          "ตัวอย่าง"
+        ],
+        "rows": [
+          [
+            "complimentary",
+            "ฟรี แถมให้ หรือ ที่ชม",
+            "We got complimentary tickets. เราได้ตั๋วฟรี"
+          ],
+          [
+            "complementary",
+            "เสริมกัน เข้าคู่กันพอดี",
+            "Our jobs are complementary. งานของเราสองคนเสริมกัน"
+          ]
+        ]
+      },
+      "examples": [
+        {
+          "show": "1) The tea is ______. You do not have to pay. (ชานี้ ... คุณไม่ต้องจ่ายเงิน)\n2) Their skills are ______: one cooks, and the other sells. (ความสามารถของสองคนนี้ ... คนหนึ่งทำอาหาร อีกคนขายเก่ง)\n(complimentary / complementary)",
+          "notes": [
+            "ข้อ 1 ประโยคหลังบอกว่าไม่ต้องจ่าย คือให้ฟรี ใช้ตัว i",
+            "ข้อ 2 มีสองคนที่เก่งคนละอย่าง มารวมกันแล้วครบ ใช้ตัว e"
+          ],
+          "answer": "ข้อ 1 complimentary ข้อ 2 complementary"
+        },
+        {
+          "show": "Every cinema ticket comes with a ______ drink. (complimentary / complementary)\nตั๋วหนังทุกใบได้เครื่องดื่ม ... หนึ่งแก้ว",
+          "notes": [
+            "เครื่องดื่มมาคู่กับตั๋ว จึงชวนให้คิดว่าเสริมกัน แล้วเลือกตัว e",
+            "แต่ประโยคบอกว่าซื้อตั๋วแล้วได้เครื่องดื่มด้วย คือแถมให้ ไม่คิดเงิน ใช้ตัว i"
+          ],
+          "answer": "complimentary (แถมให้ฟรี)"
+        },
+        {
+          "show": "The visitors were very ______ about our garden. They said it was beautiful. (complimentary / complementary)\nผู้มาเยี่ยม ... สวนของเรา เขาบอกว่าสวยมาก",
+          "notes": [
+            "ตรงนี้ไม่มีเรื่องเงิน แต่ประโยคหลังเป็นคำชม",
+            "complimentary มีอีกความหมายคือ ที่ชม ใช้ตัว i เหมือนกัน"
+          ],
+          "answer": "complimentary (พูดชม)"
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "task": {
+        "type": "choose",
+        "prompt": "The two evening classes cost 500 baht each. They are ______: one teaches reading, and the other teaches writing, so many students take both.",
+        "options": [
+          {
+            "text": "complimentary",
+            "why": "ตัว i แปลว่าฟรี หรือที่ชม แต่สองวิชานี้เก็บเงินวิชาละ 500 บาท และไม่มีใครชมใคร"
+          },
+          {
+            "text": "personnel",
+            "why": "personnel แปลว่าพนักงาน ประโยคนี้พูดถึงวิชาเรียน (classes) ไม่ได้พูดถึงคนทำงาน"
+          },
+          {
+            "text": "complementary",
+            "why": "วิชาหนึ่งสอนอ่าน อีกวิชาสอนเขียน เรียนทั้งสองอย่างแล้วครบ ใช้ตัว e เหมือนใน complete (ครบ)"
+          },
+          {
+            "text": "personal",
+            "why": "personal แปลว่าส่วนตัว แต่สองวิชานี้มีนักเรียนหลายคน (many students) มาเรียนด้วยกัน"
+          }
+        ],
+        "answer": 2
       }
     },
     {
@@ -1101,7 +1180,327 @@
           "ช่องหลังถูก แต่เวลาทำงานยอมรับใครไม่ได้ คนต่างหากที่ยอมรับเวลา",
           "ช่องแรกถูก แต่หลัง the biggest ต้องเป็นผล ซึ่งเป็นชื่อเรียก"
         ]
+      },
+      {
+        "id": "vocab-confusable-t01",
+        "skill": "en-vocabulary",
+        "level": 1,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "All the children are at school, so the house is very ______ this morning.",
+        "choices": [
+          "quite",
+          "loose",
+          "personnel",
+          "quiet"
+        ],
+        "answer": 3,
+        "steps": [
+          "so บอกผล เด็กไปโรงเรียนหมด บ้านจึงเป็นอย่างไร",
+          "เดาว่า เงียบ คือ quiet"
+        ],
+        "trap": "สลับตัวท้าย et กับ te",
+        "why": [
+          "quite แปลว่าค่อนข้าง บ้านค่อนข้างมาก แล้วค่อนข้างอะไร ประโยคค้าง",
+          "loose แปลว่าหลวม ใช้กับเสื้อผ้าหรือสกรู ไม่ใช้กับบ้านแบบนี้",
+          "personnel แปลว่าพนักงาน ไม่ใช่คำบอกว่าบ้านเป็นอย่างไร",
+          "เด็กไม่อยู่ บ้านจึงเงียบ คือ quiet"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-confusable-t02",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Mai left her calculator at home. What should she say to the boy next to her?",
+        "choices": [
+          "Can I borrow your calculator?",
+          "Can I lend your calculator?",
+          "Can you borrow me your calculator?",
+          "Can you lend my calculator?"
+        ],
+        "answer": 0,
+        "steps": [
+          "ใหม่ไม่มีเครื่องคิดเลข จึงเป็นฝ่ายยืมมา",
+          "ขึ้นต้นด้วย I ใช้ borrow ถ้าขึ้นต้นด้วย you ใช้ lend"
+        ],
+        "trap": "เห็น your calculator แล้วไม่ได้ดูว่าใครเป็นคนทำ",
+        "why": [
+          "คนทำคือ I ใหม่เป็นคนยืมมา ใช้ borrow",
+          "lend คือให้คนอื่นยืม แต่ใหม่ไม่มีเครื่องคิดเลขให้ใคร",
+          "คนทำคือ you เจ้าของ ต้องใช้ lend",
+          "เครื่องคิดเลขของใหม่อยู่ที่บ้าน เธอต้องขอใช้ของเขา"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "vocab-confusable-t03",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "\"The hotel raised its prices in December.\" What does this sentence tell us?",
+        "choices": [
+          "The hotel asked guests to pay less.",
+          "The hotel built one more floor.",
+          "The hotel asked guests to pay more.",
+          "The hotel told guests not to forget."
+        ],
+        "answer": 2,
+        "steps": [
+          "raised แปลว่าทำให้สูงขึ้น",
+          "สิ่งที่ตามหลังคือ its prices (ราคาของโรงแรม)",
+          "จึงหมายถึงโรงแรมขึ้นราคา"
+        ],
+        "trap": "จับแค่คำว่าสูงขึ้น แล้วนึกถึงตัวตึก",
+        "why": [
+          "raise คือทำให้สูงขึ้น ไม่ใช่ลดลง",
+          "raised ตามด้วย its prices สิ่งที่สูงขึ้นคือราคา ไม่ใช่ตัวตึก",
+          "raised คือทำให้สูงขึ้น โรงแรมขึ้นราคา แขกจึงต้องจ่ายมากขึ้น",
+          "เตือนไม่ให้ลืมคือ remind ไม่ใช่ raise"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "vocab-confusable-t04",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Which part of this e-mail has a mistake?\n\n\"Thank you for your advise about the trip. We accept your price. Please remind the driver that our gate is quite narrow.\"",
+        "choices": [
+          "accept your price",
+          "your advise",
+          "remind the driver",
+          "quite narrow"
+        ],
+        "answer": 1,
+        "steps": [
+          "ดูคำหน้า your ต้องตามด้วยชื่อเรียก",
+          "advise เป็นการกระทำ ต้องเปลี่ยนเป็น advice",
+          "อีกสามที่แปลแล้วรู้เรื่อง รับราคา เตือนคนขับ ค่อนข้างแคบ"
+        ],
+        "trap": "อ่านเร็วแล้วเห็น advise เป็น advice",
+        "why": [
+          "accept แปลว่ารับ ตกลงตามราคา ใช้ถูกแล้ว",
+          "หลัง your ต้องเป็นชื่อเรียก คือ your advice",
+          "remind แปลว่าเตือน มี the driver ตามหลัง ใช้ถูกแล้ว",
+          "quite แปลว่าค่อนข้าง ค่อนข้างแคบ ใช้ถูกแล้ว"
+        ],
+        "form": "error"
+      },
+      {
+        "id": "vocab-confusable-t05",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Which pair of sentences has no mistake?",
+        "choices": [
+          "The heat effected us. The heat had an affect on us.",
+          "The heat affected us. The heat had an affect on us.",
+          "The heat affected us. The heat had an effect on us.",
+          "The heat effected us. The heat had an effect on us."
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคแรก คำที่ตามหลัง The heat ต้องเป็นการกระทำ แปลว่าส่งผล คือ affect รูปอดีตคือ affected",
+          "ประโยคหลังมี an นำหน้า ต้องเป็นชื่อเรียก แปลว่าผล คือ effect"
+        ],
+        "trap": "ใช้ตัวเดียวกันทั้งสองประโยคเพราะความหมายเหมือนกัน",
+        "why": [
+          "สลับกันทั้งสองประโยค",
+          "ประโยคแรกถูก แต่หลัง an ต้องเป็น effect",
+          "หลัง The heat เป็นการกระทำ affected หลัง an เป็นชื่อเรียก effect ถูกทั้งคู่",
+          "ประโยคหลังถูก แต่การกระทำว่าส่งผลคือ affected"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "vocab-confusable-t06",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Which of these is NOT personal?",
+        "choices": [
+          "a letter to you from your mother",
+          "the opening hours on a shop door",
+          "the photos of your family at home",
+          "what you write in your diary"
+        ],
+        "answer": 1,
+        "steps": [
+          "personal แปลว่าส่วนตัว เป็นของคนคนเดียว",
+          "จดหมายจากแม่ รูปครอบครัว และสมุดบันทึก เป็นเรื่องส่วนตัว",
+          "เวลาเปิดร้านบอกให้ทุกคนรู้ จึงไม่ใช่เรื่องส่วนตัว"
+        ],
+        "trap": "ลืมคำว่า NOT แล้วเลือกสิ่งที่เป็นส่วนตัว",
+        "why": [
+          "จดหมายจากแม่ถึงคุณเป็นเรื่องส่วนตัว",
+          "เวลาเปิดร้านติดไว้ให้ทุกคนอ่าน ไม่ใช่เรื่องส่วนตัว โจทย์ถามหาข้อนี้",
+          "รูปครอบครัวที่บ้านเป็นของส่วนตัว",
+          "สิ่งที่เขียนในสมุดบันทึกเป็นเรื่องส่วนตัว"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "vocab-confusable-t07",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "How many wrong words are there in this message?\n\n\"I often lose my umbrella, so may I borrow yours? Please remember me about the trip. My old shoes are lose, so I must buy new ones. Everyone is coming accept Jan.\"",
+        "choices": [
+          "Two",
+          "Three",
+          "One",
+          "Four"
+        ],
+        "answer": 1,
+        "steps": [
+          "lose my umbrella (ทำร่มหาย) และ borrow yours (ยืมของคุณ) ถูก",
+          "remember me about ต้องเป็น remind me about และ shoes are lose ต้องเป็น loose (หลวม)",
+          "accept Jan ต้องเป็น except Jan (ยกเว้นแจน) รวมผิดสามคำ"
+        ],
+        "trap": "เห็น lose ถูกที่แรก จึงปล่อย lose ที่สองผ่านไป",
+        "why": [
+          "ยังขาดอีกหนึ่ง ลองดู remember me, shoes are lose และ accept Jan ใหม่",
+          "ผิดที่ remember (ต้อง remind) shoes are lose (ต้อง loose) และ accept Jan (ต้อง except)",
+          "ยังมีอีกสองที่ เช่น shoes are lose ต้องเป็น loose และ accept Jan ต้องเป็น except",
+          "นับที่ถูกเข้าไปด้วย lose my umbrella กับ borrow yours ใช้ถูกแล้ว"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "vocab-confusable-t08",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "Look at these three sentences.\n\n(1) A small motorbike is more economical than a big car.\n(2) The country had economic problems ten years ago.\n(3) Please be more economic with the hot water.\n\nWhich of them are correct?",
+        "choices": [
+          "(1) and (2) only",
+          "(1) and (3) only",
+          "(2) and (3) only",
+          "(1), (2) and (3)"
+        ],
+        "answer": 0,
+        "steps": [
+          "economical คือประหยัด ใช้กับมอเตอร์ไซค์และการใช้น้ำ",
+          "economic คือทางเศรษฐกิจ ใช้กับปัญหาของประเทศ",
+          "(3) ใช้ economic กับน้ำ จึงผิด"
+        ],
+        "trap": "คิดว่าสองคำนี้ใช้แทนกันได้",
+        "why": [
+          "ประหยัดกว่าคือ economical ปัญหาเศรษฐกิจคือ economic ส่วน (3) ต้องเป็น economical",
+          "(3) ผิด ใช้น้ำอย่างประหยัดคือ economical และ (2) ที่ตัดออกไปนั้นถูก",
+          "(3) ผิด ใช้น้ำอย่างประหยัดคือ economical และ (1) ที่ตัดออกไปนั้นถูก",
+          "(3) พูดถึงการใช้น้ำไม่ให้เปลือง ต้องเป็น economical"
+        ],
+        "form": "statements"
+      },
+      {
+        "id": "vocab-confusable-t09",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "When the river ______, the farmers ______ their wall by half a metre to keep the water out.",
+        "choices": [
+          "raised / rose",
+          "rose / rose",
+          "raised / raised",
+          "rose / raised"
+        ],
+        "answer": 3,
+        "steps": [
+          "ช่องแรกจบที่เครื่องหมายจุลภาค ไม่มีของตามหลัง แม่น้ำขึ้นเอง คือ rose",
+          "ช่องหลังมี their wall ชาวนาเป็นคนทำให้สูงขึ้น คือ raised"
+        ],
+        "trap": "เห็นว่าเป็นเรื่องสูงขึ้นทั้งคู่ จึงใช้คำเดียวกัน",
+        "why": [
+          "สลับกัน หลังช่องแรกไม่มีของ แต่หลังช่องสองมี their wall",
+          "ช่องแรกถูก แต่ their wall ตามหลังช่องสอง จึงต้องเป็น raised",
+          "ช่องหลังถูก แต่แม่น้ำขึ้นเอง ไม่มีของตามหลัง จึงต้องเป็น rose",
+          "แม่น้ำขึ้นเองใช้ rose ชาวนาทำให้กำแพงสูงขึ้นใช้ raised"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-confusable-t10",
+        "skill": "en-vocabulary",
+        "level": 3,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "\"There is something loose on Dan's shirt.\" What is the matter?",
+        "choices": [
+          "A button is moving and may fall off.",
+          "He does not know where the shirt is.",
+          "He spilled some coffee on his shirt.",
+          "The shirt is too small for him now."
+        ],
+        "answer": 0,
+        "steps": [
+          "loose แปลว่าหลวม ไม่แน่น",
+          "something on his shirt คือบางอย่างบนเสื้อ ไม่ใช่ทั้งตัว",
+          "กระดุมที่ขยับได้และจะหลุดจึงตรงที่สุด"
+        ],
+        "trap": "สลับกับ lose จึงคิดว่าเสื้อหาย",
+        "why": [
+          "กระดุมขยับได้และจะหลุด คือหลวม ไม่แน่น ตรงกับ loose",
+          "หาเสื้อไม่เจอคือ lost มาจาก lose ไม่ใช่ loose",
+          "กาแฟหกเป็นรอยเปื้อน ไม่ได้หลวม",
+          "เสื้อเล็กไปคือคับ ตรงข้ามกับหลวม"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "vocab-confusable-t11",
+        "skill": "en-vocabulary",
+        "level": 2,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "We are sorry that you had to wait so long. Please enjoy a ______ cup of coffee. There is nothing to pay.",
+        "choices": [
+          "complementary",
+          "personnel",
+          "complimentary",
+          "economic"
+        ],
+        "answer": 2,
+        "steps": [
+          "ประโยคสุดท้าย There is nothing to pay. แปลว่าไม่ต้องจ่ายอะไร",
+          "ให้ฟรีคือ complimentary มีตัว i เหมือนใน gift (ของขวัญ)"
+        ],
+        "trap": "จำได้ว่าเป็นคำยาวขึ้นต้น compl แต่ไม่แน่ใจว่า i หรือ e",
+        "why": [
+          "ตัว e แปลว่าเสริมกัน ประโยคนี้ไม่มีของอีกอย่างให้เข้าคู่ แต่บอกว่าไม่ต้องจ่าย",
+          "personnel แปลว่าพนักงาน ใช้บอกลักษณะของกาแฟไม่ได้",
+          "There is nothing to pay. คือไม่ต้องจ่าย ฟรีคือ complimentary ตัว i",
+          "economic แปลว่าทางเศรษฐกิจ ใช้กับเงินและงานของทั้งประเทศ ไม่ใช้กับกาแฟหนึ่งแก้ว"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "vocab-confusable-t12",
+        "skill": "en-vocabulary",
+        "level": 4,
+        "pattern": "en-vocabulary.confusable",
+        "stem": "A student wrote, \"Ton and I work well together because our skills are complimentary.\" The teacher changed one letter. Why?",
+        "choices": [
+          "The student means that their skills cost no money.",
+          "The student means that people say nice things about them.",
+          "The student means that they both have the same skills.",
+          "The student means that each has skills the other needs."
+        ],
+        "answer": 3,
+        "steps": [
+          "work well together because (ทำงานด้วยกันได้ดีเพราะ) บอกว่าความสามารถของสองคนเสริมกัน",
+          "เสริมกันคือ complementary ตัว e ส่วนตัว i แปลว่าฟรี หรือที่ชม",
+          "ครูจึงเปลี่ยน i เป็น e"
+        ],
+        "trap": "คิดว่าเสริมกันแปลว่าเก่งเหมือนกัน",
+        "why": [
+          "ถ้าหมายถึงฟรี ตัว i ก็ถูกอยู่แล้ว ครูไม่ต้องแก้ และความสามารถไม่ได้มีไว้แจกฟรี",
+          "ถ้าหมายถึงคำชม ตัว i ก็ถูกอยู่แล้ว และประโยคบอกเหตุผลที่ทำงานด้วยกันได้ดี ไม่ใช่เรื่องคำชม",
+          "เก่งเหมือนกันไม่ใช่ complementary คำนี้คือต่างกันแล้วเติมกันให้ครบ",
+          "ทำงานด้วยกันได้ดีเพราะเสริมกัน ต้องเป็น complementary ตัว e เหมือนใน complete (ครบ)"
+        ],
+        "form": "reason"
       }
-    ]
+    ],
+    "stimuli": []
   }
 }

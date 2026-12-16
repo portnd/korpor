@@ -4,13 +4,14 @@ import { redirect } from 'next/navigation';
 import type { ReactNode } from 'react';
 import { unitPlace, unitById } from '@/content/library';
 import { roundById } from '@/content/rounds';
-import type { PlanStep } from '@/engine/daily';
+import type { PlanStep, PracticeWhy } from '@/engine/daily';
 import { masteryOf } from '@/engine/learner';
 import { SKILLS } from '@/engine/taxonomy';
 import { requireUser } from '@/server/current-user';
 import { db } from '@/server/db';
 import { getHome } from '@/server/study';
 import { thaiDate } from '@/ui/format';
+import { ContinueButton } from '@/ui/ContinueButton';
 import { LinkPending } from '@/ui/LinkPending';
 import { ReadinessPanel } from '@/ui/ReadinessPanel';
 import { Disclaimer, Shell } from '@/ui/Shell';
@@ -18,6 +19,12 @@ import { StartButton } from '@/ui/StartButton';
 
 export const metadata: Metadata = { title: 'วันนี้' };
 
+const PRACTICE_WHY: Record<PracticeWhy, string> = {
+  today: 'ถามเฉพาะสิ่งที่เรียนแล้วในเรื่องนี้',
+  mix: 'เรื่องที่เรียนแล้ว สลับกันเพื่อฝึกดูว่าข้อไหนใช้วิธีไหน',
+  'raises-pass': 'ฝึกเรื่องนี้ตอนนี้เพิ่มโอกาสผ่านได้มากที่สุดต่อนาที',
+  'find-level': 'ยังมีคำตอบจากคุณน้อย ฝึกแล้วจะรู้ระดับจริง',
+};
 function describe(s: PlanStep): { title: string; why: string } {
   switch (s.kind) {
     case 'diagnostic': return { title: 'วัดระดับ', why: `${String(s.count)} ข้อ ครบสามวิชา เพื่อรู้ว่าควรเริ่มตรงไหน` };
@@ -27,14 +34,14 @@ function describe(s: PlanStep): { title: string; why: string } {
       const place = unitPlace(s.unit), own = unitById(s.unit)?.unit.title ?? 'บทเรียน', title = place === null ? own : `${SKILLS[place.skill].nameTh} บทที่ ${String(place.n)} ${own}`;
       return s.why === 'learn' ? { title: `เรียน: ${title}`, why: 'ลองทำ ดูวิธี แล้วทดสอบท้ายบท' } : { title: `เช็กอีกรอบ: ${title}`, why: 'ข้อใหม่ 5 ข้อ ดูว่าเว้นไปแล้วยังทำได้ไหม' };
     }
-    case 'practice': return { title: `ฝึก ${String(s.count)} ข้อ: ${s.skills.map((k) => SKILLS[k].nameTh).join(', ')}`, why: s.why === 'raises-pass' ? 'ฝึกเรื่องนี้ตอนนี้เพิ่มโอกาสผ่านได้มากที่สุดต่อนาที' : 'ยังมีคำตอบจากคุณน้อย ฝึกแล้วจะรู้ระดับจริง' };
+    case 'practice': return { title: `ฝึก ${String(s.count)} ข้อ: ${s.skills.map((k) => SKILLS[k].nameTh).join(', ')}`, why: PRACTICE_WHY[s.why] };
     case 'mock': return { title: 'สอบเสมือนจริง', why: '100 ข้อ 3 ชั่วโมง หาช่วงว่างยาว ๆ แล้วทำรวดเดียว' };
   }
 }
 function Go({ s, plain }: { s: PlanStep; plain: boolean }): ReactNode {
   if (s.kind === 'lesson') return <Link className={`btn ${plain ? 'btn-plain' : 'btn-main'}`} href={`/lesson/${s.skill}`}>อ่าน<LinkPending /></Link>;
   if (s.kind === 'unit' && s.why === 'learn') return <Link className={`btn ${plain ? 'btn-plain' : 'btn-main'}`} href={`/unit/${s.unit}`}>เรียน<LinkPending /></Link>;
-  return <StartButton kind={s.kind} plain={plain} label={`เริ่ม ${describe(s).title}`} {...('count' in s ? { count: s.count } : {})} {...(s.kind === 'practice' ? { skills: s.skills } : s.kind === 'unit' ? { unit: s.unit } : {})}>เริ่ม</StartButton>;
+  return <StartButton kind={s.kind} plain={plain} label={`เริ่ม ${describe(s).title}`} {...('count' in s ? { count: s.count } : {})} {...(s.kind === 'practice' ? { skills: s.skills, ...(s.why === 'today' || s.why === 'mix' ? { taughtOnly: true } : {}) } : s.kind === 'unit' ? { unit: s.unit } : {})}>เริ่ม</StartButton>;
 }
 
 export default async function Page(): Promise<ReactNode> {
@@ -66,7 +73,16 @@ export default async function Page(): Promise<ReactNode> {
           <Link href="/learn" className="btn btn-plain w-full sm:w-auto">เลือกบทเรียน</Link>
         </div>
       )}
-      {next < 0 && <div className="mt-4 flex flex-wrap items-center gap-3"><StartButton kind="practice" skills={ranked.slice(0, 2).map((r) => r.skill)} count={10} plain>ฝึกต่ออีก 10 ข้อ</StartButton><span className="text-soft">หรือพักก่อน พรุ่งนี้มีแผนใหม่ให้</span></div>}
+      {home.more.length > 0 && (
+        <section className="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 rounded-lg border border-rule bg-sheet p-4 sm:px-6">
+          <div className="flex-1 basis-60">
+            <h2 className="!text-lg">ยังมีแรง เรียนต่อได้เลย</h2>
+            <ul className="mt-1 text-soft">{home.more.map((s, i) => <li key={i}>{describe(s).title} <span className="whitespace-nowrap text-sm">ราว {s.minutes} นาที</span></li>)}</ul>
+            <p className="mt-1 text-sm text-soft">หรือพักก่อนก็ได้ พรุ่งนี้มีแผนใหม่ให้</p>
+          </div>
+          <div className="w-full sm:w-auto"><ContinueButton /></div>
+        </section>
+      )}
       {profile.diagnosed && (
         <div className="mt-8 grid items-start gap-6 lg:grid-cols-[3fr_2fr]">
           <ReadinessPanel r={home.readiness} />

@@ -1,9 +1,10 @@
 'use client';
 import Link from 'next/link';
 import { Fragment, useEffect, useRef, useState, type ReactNode } from 'react';
-import { describeFigure } from '@/engine/generators/figure';
+import { tellFigure } from '@/engine/generators/figure-words';
 import type { Stimulus } from '@/engine/item';
 import type { Feedback, PublicItem } from '@/server/study';
+import { DataTable, needsDataTable } from './DataTable';
 import { Drawer } from './Drawer';
 import { Figure } from './Figure';
 import { LETTERS } from './format';
@@ -16,12 +17,18 @@ export function Marked({ text }: { text: string }): ReactNode {
   });
 }
 
+/** A question that asks for the one that is NOT so underlines the word, as printed exams do: it is easy to read past. */
+export function Stem({ text }: { text: string }): ReactNode {
+  const m = /^([\s\S]*?ข้อใด(?:กล่าว|ใช้ภาษา)?)ไม่([\s\S]*)$/.exec(text);
+  return m === null ? <Marked text={text} /> : <><Marked text={m[1] ?? ''} /><u className="font-bold underline-offset-4">ไม่</u><Marked text={m[2] ?? ''} /></>;
+}
+
 export function StimulusView({ s }: { s: Stimulus }): ReactNode {
   return (
     <section className="rounded-lg border border-rule bg-paper p-3.5 sm:p-5" aria-label={s.title}>
       <p className="mb-2 font-semibold text-print">{s.title}</p>
       {s.text !== undefined && <p className="read">{s.text}</p>}
-      {s.table !== undefined && (
+      {s.table !== undefined && (needsDataTable(s.table) ? <DataTable table={s.table} /> : (
         <div className="overflow-x-auto">
           <table className="w-full border-collapse tabular-nums">
             <caption className="pb-2 text-left text-sm text-soft">{s.table.caption} หน่วย: {s.table.unit}</caption>
@@ -29,10 +36,10 @@ export function StimulusView({ s }: { s: Stimulus }): ReactNode {
             <tbody>{s.table.rows.map((r) => <tr key={r[0]}>{r.map((c, i) => i === 0 ? <th key={i} scope="row" className="border-b border-rule px-1.5 py-1.5 sm:px-2 text-left font-normal">{c}</th> : <td key={i} className="border-b border-rule px-1.5 py-1.5 sm:px-2 text-right">{c}</td>)}</tr>)}</tbody>
           </table>
         </div>
-      )}
+      ))}
       {s.figures !== undefined && (
-        <ol className="flex flex-wrap items-stretch gap-2">
-          {s.figures.map((f, i) => <li key={i} className="grid min-h-20 min-w-20 place-items-center rounded border border-rule bg-sheet p-2"><span className="sr-only">{describeFigure(f)}</span><Figure figure={f} /></li>)}
+        <ol className={s.pair === true ? 'grid w-fit grid-cols-[auto_auto_auto] items-stretch gap-2' : 'flex flex-wrap items-stretch gap-2'}>
+          {s.figures.map((f, i) => <Fragment key={i}><li className="relative grid min-h-20 min-w-20 place-items-center rounded border border-rule bg-sheet p-2">{s.pair === true && <span className="absolute top-0.5 left-1.5 text-sm text-soft">{i + 1}</span>}<span className="sr-only">{tellFigure(f)}</span><Figure figure={f} /></li>{s.pair === true && i % 2 === 0 && <li className="grid place-items-center text-xl text-soft" aria-label="เปลี่ยนเป็น">→</li>}</Fragment>)}
           <li className="grid min-h-20 min-w-20 place-items-center rounded border-2 border-dashed border-print bg-sheet text-2xl font-semibold text-print">?</li>
         </ol>
       )}
@@ -65,7 +72,7 @@ export function Question({ item, choice, feedback, onChoose, name, peek = false,
   const ask = (
     <div className="space-y-5">
       <fieldset disabled={onChoose === undefined}>
-        <legend className="read mb-4 font-[600]"><Marked text={item.stem} /></legend>
+        <legend className="read mb-4 font-[600]"><Stem text={item.stem} /></legend>
         <div className="grid gap-2.5">
           {item.choices.map((text, i) => {
             const right = feedback?.answer === i, wrong = feedback !== null && choice === i && !right, figure = item.choiceFigures?.[i];
@@ -96,7 +103,7 @@ export function Solution({ f }: { f: Feedback }): ReactNode {
       <ol className="list-decimal space-y-1.5 pl-5">{f.steps.map((s, i) => <li key={i} className="read !text-base">{s}</li>)}</ol>
       {f.trap !== null && <p className="read !text-base"><strong>จุดพลาด </strong>{f.trap}</p>}
       {f.source !== null && <p className="text-sm text-soft">อ้างอิง: {f.source}</p>}
-      {f.learn !== null && <p className="border-t border-rule pt-3">ยังไม่แน่ใจ <Link className="link inline-flex min-h-11 items-center font-semibold" href={f.learn.href}>เรียนเรื่อง{f.learn.label}</Link></p>}
+      {f.learn !== null && <p className="border-t border-rule pt-3">ยังไม่แน่ใจ <Link className="link inline-flex min-h-11 items-center font-semibold" href={f.learn.href}>{f.learn.label}</Link></p>}
     </section>
   );
 }

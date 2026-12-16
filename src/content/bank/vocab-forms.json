@@ -1,0 +1,1217 @@
+{
+  "stimuli": [
+    {
+      "id": "for-letter",
+      "title": "A letter from a hotel",
+      "text": "Dear Ms Orn,\nThank you for your ______(1)______ for the job of night clerk. We have read it ______(2)______ from the first page to the last, and we would like to meet you. Please come to the hotel on Monday at ten o'clock and bring your ID card. If you cannot come, please call us before Friday.\nYours sincerely,\nDara Suk, Manager"
+    }
+  ],
+  "items": [
+    {
+      "id": "vocab-forms-p01",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Please do not climb on that roof. It is not ______.",
+      "choices": [
+        "safely",
+        "safety",
+        "safe",
+        "unsafe"
+      ],
+      "answer": 2,
+      "steps": [
+        "หลัง is ต้องเป็นคำที่บอกว่าหลังคาเป็นอย่างไร คือคุณศัพท์",
+        "เหลือ safe กับ unsafe จึงดูความหมายต่อ",
+        "ห้ามปีนเพราะไม่ปลอดภัย มี not แล้วจึงเติม safe"
+      ],
+      "trap": "เห็นว่าหลังคาอันตรายแล้วเลือก unsafe โดยลืม not",
+      "why": [
+        "safely แปลว่าอย่างปลอดภัย เป็นกริยาวิเศษณ์ ต้องมีสิ่งที่ทำให้ขยาย เช่น climb safely",
+        "safety แปลว่าความปลอดภัย เป็นคำนาม หลังคาไม่ใช่ตัวความปลอดภัย แต่มีลักษณะว่าปลอดภัยหรือไม่",
+        "safe แปลว่าปลอดภัย เป็นคุณศัพท์ วางหลัง is not เพื่อบอกว่าหลังคาเป็นอย่างไร",
+        "unsafe แปลว่าไม่ปลอดภัย ชนิดถูก แต่มี not อยู่แล้ว จะกลายเป็นไม่ใช่ไม่ปลอดภัย คือปลอดภัย"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p02",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Please close the door ______. The baby is asleep.",
+      "choices": [
+        "quietly",
+        "quiet",
+        "quietness",
+        "quieten"
+      ],
+      "answer": 0,
+      "steps": [
+        "ประโยคครบแล้วว่าทำอะไร คือปิดประตู",
+        "ช่องว่างบอกเพิ่มว่าปิดอย่างไร ต้องเป็นกริยาวิเศษณ์",
+        "quiet + ly = quietly"
+      ],
+      "trap": "ภาษาไทยพูดว่าปิดเงียบ ๆ ได้ จึงเลือก quiet โดยไม่เติม -ly",
+      "why": [
+        "quietly แปลว่าอย่างเงียบ ๆ บอกว่าปิดประตูอย่างไร ลงท้ายด้วย -ly",
+        "quiet แปลว่าเงียบ เป็นคุณศัพท์ ใช้บอกว่าคำนามเป็นอย่างไร เช่น a quiet room",
+        "quietness แปลว่าความเงียบ ลงท้ายด้วย -ness เป็นคำนาม บอกว่าปิดอย่างไรไม่ได้",
+        "quieten ลงท้ายด้วย -en แปลว่าทำให้เงียบลง เป็นคำกริยา แต่ประโยคมีคำกริยา close (ปิด) อยู่แล้ว"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p03",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Which of these words is a verb?",
+      "choices": [
+        "darkness",
+        "darkly",
+        "darker",
+        "darken"
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูส่วนท้ายทีละคำ",
+        "-ness คำนาม, -ly กริยาวิเศษณ์, -er หลังคำบอกลักษณะแปลว่ากว่า",
+        "-en เหมือน widen (ทำให้กว้างขึ้น) จึงเป็นคำกริยา"
+      ],
+      "trap": "เห็น -er แล้วคิดว่าเป็นคนทำหรือสิ่งที่ทำ",
+      "why": [
+        "ลงท้ายด้วย -ness แปลว่าความมืด เป็นคำนาม",
+        "ลงท้ายด้วย -ly แปลว่าอย่างมืด ๆ เป็นกริยาวิเศษณ์",
+        "dark + -er แปลว่ามืดกว่า เป็นคุณศัพท์ที่ใช้เทียบกัน",
+        "dark (มืด) + -en แปลว่าทำให้มืดลง ส่วนท้าย -en บอกว่าเป็นคำกริยา"
+      ],
+      "form": "choose",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p04",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "This machine can ______ the work from one hour to ten minutes.",
+      "choices": [
+        "short",
+        "shorten",
+        "shortage",
+        "shortens"
+      ],
+      "answer": 1,
+      "steps": [
+        "หลัง can ต้องเป็นคำกริยารูปเดิม",
+        "คำกริยาคือ shorten กับ shortens",
+        "รูปเดิมไม่มี -s จึงเป็น shorten (ทำให้สั้นลง)"
+      ],
+      "trap": "จำได้ว่า This machine เป็นหนึ่งเดียวเลยเติม -s ทั้งที่มี can อยู่ข้างหน้า",
+      "why": [
+        "short แปลว่าสั้น ความหมายใกล้ แต่เป็นคุณศัพท์ หลัง can ต้องเป็นคำกริยา",
+        "short (สั้น) + -en แปลว่าทำให้สั้นลง เป็นคำกริยา วางหลัง can ได้",
+        "shortage แปลว่าความขาดแคลน ลงท้ายด้วย -age เป็นคำนาม",
+        "shortens เป็นคำกริยา แต่หลัง can ใช้รูปเดิม ไม่เติม -s"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p05",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "The right word for a blank is \"refusal.\"\n\nWhich sentence has that blank?",
+      "choices": [
+        "He will ______ to pay for the broken cup.",
+        "His ______ to pay made the owner angry.",
+        "Last week he ______ to pay for the cup.",
+        "Please do not ______ to pay for the cup."
+      ],
+      "answer": 1,
+      "steps": [
+        "refusal = refuse + al แบบเดียวกับ arrival (การมาถึง) เป็นคำนาม",
+        "หาช่องที่อยู่หลัง a, the, my, his และไม่มีคำนามต่อท้าย",
+        "His ______ to pay ตรงกับที่อยู่ของคำนาม"
+      ],
+      "trap": "อ่าน His เป็น He แล้วคิดว่าช่องนั้นต้องเป็นคำกริยา",
+      "why": [
+        "หลัง will ต้องเป็นคำกริยารูปเดิม คือ refuse (ไม่ยอม)",
+        "refusal แปลว่าการไม่ยอม ลงท้ายด้วย -al เป็นคำนาม วางหลัง His (ของเขา) ได้",
+        "หลัง he ยังไม่มีสิ่งที่ทำ และเกิดสัปดาห์ที่แล้ว ต้องใช้ refused (ไม่ยอมไปแล้ว)",
+        "หลัง do not ต้องเป็นคำกริยารูปเดิม คือ refuse (ไม่ยอม)"
+      ],
+      "form": "reverse",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p06",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "(1) She has a lovely voice.\n(2) He walks slowly to school.\n(3) The staff here are friendly.\n(4) They finally found the key.\n\nIn how many of these sentences does the word with \"-ly\" describe a person or a thing?",
+      "choices": [
+        "One",
+        "Three",
+        "Four",
+        "Two"
+      ],
+      "answer": 3,
+      "steps": [
+        "ถามทีละคำว่าบอกอะไร",
+        "lovely บอกลักษณะของ voice และ friendly บอกลักษณะของ staff",
+        "slowly กับ finally ขยายการกระทำ จึงได้ 2 ประโยค"
+      ],
+      "trap": "จำว่า -ly เป็นกริยาวิเศษณ์ทุกคำ แล้วตอบผิดไปทั้งชุด",
+      "why": [
+        "ขาดไปหนึ่ง ทั้ง voice (เสียง) และ staff (พนักงาน) เป็นคำนาม lovely กับ friendly บอกลักษณะของสองคำนี้",
+        "นับเกินไปหนึ่ง slowly (อย่างช้า) บอกว่าเดินอย่างไร ส่วน finally (ในที่สุด) ขยายการหาเจอ ไม่ได้บอกลักษณะคน",
+        "นับทุกคำที่มี -ly แต่ slowly กับ finally เป็นกริยาวิเศษณ์ ขยาย walks กับ found",
+        "(1) lovely บอกว่าเสียงไพเราะ (3) friendly บอกว่าพนักงานเป็นมิตร รวม 2 ประโยค"
+      ],
+      "form": "count",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p07",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Which sentence has a mistake?",
+      "choices": [
+        "She answered the old man very polite.",
+        "She was very polite to the old man.",
+        "She gave the old man a polite answer.",
+        "She politely answered the old man."
+      ],
+      "answer": 0,
+      "steps": [
+        "polite = สุภาพ เป็นคุณศัพท์ ใช้หน้าคำนามหรือหลัง is, was",
+        "politely = อย่างสุภาพ ใช้บอกว่าทำอย่างไร",
+        "answered ... very ______ บอกว่าตอบอย่างไร จึงต้องเป็น politely"
+      ],
+      "trap": "เห็น very อยู่ข้างหน้าแล้วคิดว่าต้องใช้ polite เสมอ ทั้งที่ very politely ก็ใช้ได้",
+      "why": [
+        "ช่องนี้บอกว่าตอบอย่างไร ต้องใช้ politely (อย่างสุภาพ) ไม่ใช่ polite (สุภาพ)",
+        "หลัง was ใช้คุณศัพท์ polite (สุภาพ) ถูกแล้ว",
+        "หน้าคำนาม answer ใช้คุณศัพท์ polite (สุภาพ) ถูกแล้ว",
+        "หน้า answered ใช้ politely (อย่างสุภาพ) บอกว่าตอบอย่างไร ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p08",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "\"The nurse gentle lifted the old man out of his chair.\"\n\nHow can we correct this sentence?",
+      "choices": [
+        "Change \"nurse\" to \"nursing.\"",
+        "Change \"lifted\" to \"lifting.\"",
+        "Change \"gentle\" to \"gently.\"",
+        "Change \"gentle\" to \"gentleness.\""
+      ],
+      "answer": 2,
+      "steps": [
+        "ประโยคเล่าว่าใครทำอะไรครบแล้ว คือพยาบาลพยุงคุณตาขึ้นจากเก้าอี้",
+        "คำที่อยู่หน้า lifted บอกว่าพยุงอย่างไร ต้องเป็นกริยาวิเศษณ์",
+        "gentle เปลี่ยนเป็น gently (อย่างนุ่มนวล)"
+      ],
+      "trap": "แก้ที่คำกริยา lifted เพราะคิดว่าผิดเรื่องเวลา",
+      "why": [
+        "nurse แปลว่าพยาบาล เป็นคนที่ทำ อยู่หลัง The ถูกแล้ว ส่วน nursing แปลว่าการพยาบาล เป็นเรื่อง ไม่ใช่คน",
+        "lifted แปลว่าพยุงขึ้นแล้ว เป็นคำกริยาที่ถูกแล้ว ส่วน lifting ใช้เดี่ยว ๆ เป็นสิ่งที่ทำของประโยคไม่ได้",
+        "gently แปลว่าอย่างนุ่มนวล บอกว่าพยุงอย่างไร วางหน้า lifted ได้",
+        "gentleness ลงท้ายด้วย -ness แปลว่าความนุ่มนวล เป็นคำนาม บอกว่าพยุงอย่างไรไม่ได้"
+      ],
+      "form": "error",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p09",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "\"The ______ of the new bridge will take two years.\"\n\nWhat kind of word does the blank need?",
+      "choices": [
+        "a verb",
+        "an adjective",
+        "an adverb",
+        "a noun"
+      ],
+      "answer": 3,
+      "steps": [
+        "หน้าช่องว่างคือ The หลังช่องว่างคือ of (ของ)",
+        "ไม่มีคำนามต่อท้าย ช่องว่างจึงต้องเป็นคำนามเอง",
+        "noun แปลว่าคำนาม"
+      ],
+      "trap": "เห็น new bridge แล้วคิดว่ามีคำนามตามหลัง จึงตอบคุณศัพท์ ทั้งที่มี of คั่นอยู่",
+      "why": [
+        "verb คือคำกริยา ประโยคมีคำกริยาแล้วคือ will take และหลัง The วางคำกริยาไม่ได้",
+        "adjective คือคุณศัพท์ ใช้หลัง The ได้เมื่อมีคำนามตามหลัง แต่ข้างหลังคือ of",
+        "adverb คือกริยาวิเศษณ์ ใช้บอกว่าทำอย่างไร วางระหว่าง The กับ of ไม่ได้",
+        "ช่องว่างอยู่ระหว่าง The กับ of ต้องเป็นคำนาม เช่น construction (การก่อสร้าง)"
+      ],
+      "form": "match",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p10",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "She drove ______ because the mountain road was ______.",
+      "choices": [
+        "careful / dangerous",
+        "carefully / dangerous",
+        "carefully / dangerously",
+        "careful / danger"
+      ],
+      "answer": 1,
+      "steps": [
+        "ช่องแรกบอกว่าขับอย่างไร ใช้กริยาวิเศษณ์ = carefully",
+        "ช่องหลังอยู่หลัง was บอกว่าถนนเป็นอย่างไร ใช้คุณศัพท์ = dangerous",
+        "ตรวจให้ถูกทั้งสองช่องก่อนตอบ"
+      ],
+      "trap": "ตรวจแค่ช่องเดียวแล้วเลือกทันที",
+      "why": [
+        "ช่องหลังถูกแล้ว แต่ careful (ระวัง) เป็นคุณศัพท์ บอกว่าขับอย่างไรไม่ได้",
+        "drove อย่างไร ใช้ carefully (อย่างระวัง) ส่วนหลัง was บอกลักษณะถนน ใช้ dangerous (เป็นอันตราย)",
+        "ช่องแรกถูกแล้ว แต่ dangerously (อย่างอันตราย) ใช้บอกว่าทำอย่างไร วางหลัง was เพื่อบอกลักษณะถนนไม่ได้",
+        "careful (ระวัง) ผิดชนิด และ danger (อันตราย) เป็นคำนาม ไม่ได้บอกลักษณะของถนน"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p11",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "The right word for a blank is \"application.\"\n\nWhich sentence has that blank?",
+      "choices": [
+        "Each ______ will meet the manager.",
+        "You can ______ for the job by phone.",
+        "Please put your ______ in this box.",
+        "The youngest ______ got the job."
+      ],
+      "answer": 2,
+      "steps": [
+        "application เป็นคำนาม แปลว่าใบสมัคร การสมัคร ไม่ใช่คน",
+        "สองประโยคพูดถึงคน ใช้ applicant และหนึ่งประโยคอยู่หลัง can ใช้ apply",
+        "สิ่งที่ใส่กล่องได้คือใบสมัคร"
+      ],
+      "trap": "ดูแค่ว่าช่องไหนต้องเป็นคำนาม โดยไม่แยกว่าเป็นคนหรือสิ่งของ",
+      "why": [
+        "คนที่พบผู้จัดการได้ต้องเป็น applicant (ผู้สมัคร) ใบสมัครไปพบใครไม่ได้",
+        "หลัง can ต้องเป็นคำกริยา คือ apply (สมัคร)",
+        "application แปลว่าใบสมัคร เป็นสิ่งของ ใส่ลงกล่องได้",
+        "คนที่อายุน้อยที่สุดและได้งานคือ applicant (ผู้สมัคร)"
+      ],
+      "form": "reverse",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p12",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "A: \"The visitor was short.\"\nB: \"The visit was short.\"\n\nWhat does \"short\" tell us in each sentence?",
+      "choices": [
+        "A: a person's height; B: time",
+        "A: time; B: a person's height",
+        "A: a person's height; B: a person's height",
+        "A: time; B: time"
+      ],
+      "answer": 0,
+      "steps": [
+        "visit + or = visitor คือคน",
+        "visit เฉย ๆ หลัง The เป็นคำนาม แปลว่าการมาเยือน",
+        "short กับคนแปลว่าเตี้ย ส่วนกับการมาเยือนแปลว่าใช้เวลาสั้น"
+      ],
+      "trap": "เห็น visit ในทั้งสองคำแล้วคิดว่าพูดถึงสิ่งเดียวกัน",
+      "why": [
+        "visitor แปลว่าผู้มาเยือน เป็นคน จึงตัวเตี้ย ส่วน visit แปลว่าการมาเยือน จึงใช้เวลาสั้น",
+        "สลับกัน visitor ลงท้ายด้วย -or เป็นคน ส่วน visit เป็นชื่อเรียกการมาเยือน",
+        "A ใช่ แต่ visit ใน B ไม่ใช่คน การมาเยือนไม่มีความสูง",
+        "B ใช่ แต่ visitor ใน A เป็นคน คนไม่ได้กินเวลาสั้นหรือยาว"
+      ],
+      "form": "compare",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p13",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Her ______ closed the shop and moved to another city, so she lost her job.",
+      "choices": [
+        "employee",
+        "employment",
+        "employer",
+        "employed"
+      ],
+      "answer": 2,
+      "steps": [
+        "หลัง Her ต้องเป็นคำนาม และต้องเป็นคน เพราะ closed และ moved เป็นสิ่งที่คนทำ",
+        "คำนามที่เป็นคนคือ employer กับ employee",
+        "คนที่ปิดร้านแล้วเธอตกงานคือนายจ้าง = employer"
+      ],
+      "trap": "จำ -er กับ -ee สลับกัน",
+      "why": [
+        "employee คือลูกจ้าง เธอเองเป็นลูกจ้าง คนที่ปิดร้านแล้วทำให้เธอตกงานคือนายจ้าง",
+        "employment แปลว่าการจ้างงาน ไม่ใช่คน ปิดร้านหรือย้ายเมืองไม่ได้",
+        "employer (employ จ้าง + -er คนที่ทำ) คือนายจ้าง คนที่ปิดร้านได้คือเจ้าของ",
+        "employed แปลว่าจ้างแล้ว หรือมีงานทำ ไม่ใช่คำนาม วางหลัง Her ตรงนี้ไม่ได้"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p14",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "(1) There is very little ______ in this village, so young people leave.\n(2) Her ______ pays her every Friday.\n(3) He moved to the city to look for ______.\n(4) This shop has only one ______, and she works alone.\n\nIn how many of these sentences does \"employment\" fit the blank?",
+      "choices": [
+        "Two",
+        "One",
+        "Three",
+        "Four"
+      ],
+      "answer": 0,
+      "steps": [
+        "ทุกช่องต้องเป็นคำนาม จึงถามต่อว่าเป็นคนหรือเป็นเรื่อง",
+        "(2) คนจ่ายเงิน และ (4) คนทำงาน เป็นคน",
+        "(1) และ (3) เป็นเรื่องการมีงานทำ จึงได้ 2 ประโยค"
+      ],
+      "trap": "ดูแค่ว่าต้องเป็นคำนาม แล้วนับครบทุกข้อ",
+      "why": [
+        "employment แปลว่าการจ้างงาน (1) งานมีน้อย (3) ไปหางาน เป็นเรื่อง ไม่ใช่คน รวม 2 ประโยค",
+        "ขาดไปหนึ่ง ทั้ง (1) มีน้อยในหมู่บ้าน และ (3) สิ่งที่ไปหาในเมือง คือการจ้างงานทั้งคู่",
+        "นับคนเข้ามาด้วย (2) คนที่จ่ายเงินให้เธอคือ employer (นายจ้าง) ส่วน (4) คนที่ทำงานคือ employee (ลูกจ้าง)",
+        "ทุกช่องต้องเป็นคำนามจริง แต่ (2) กับ (4) ต้องเป็นคน จึงใช้ employer และ employee"
+      ],
+      "form": "count",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p15",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "\"We need a ______ plan for the school trip.\"\n\nWhich words fit the blank?\n\n(1) clear\n(2) clearly\n(3) careful\n(4) care",
+      "choices": [
+        "(1) and (2)",
+        "(3) and (4)",
+        "(1), (2) and (3)",
+        "(1) and (3)"
+      ],
+      "answer": 3,
+      "steps": [
+        "มี a อยู่หน้า แต่หลังช่องว่างมีคำนาม plan (แผน) แล้ว",
+        "ช่องว่างจึงบอกว่าแผนเป็นอย่างไร ต้องเป็นคุณศัพท์",
+        "คุณศัพท์มีสองคำคือ clear และ careful"
+      ],
+      "trap": "เห็น a แล้วรีบหาคำนาม โดยไม่ดูคำหลังช่องว่าง",
+      "why": [
+        "clear ถูกแล้ว แต่ clearly (อย่างชัดเจน) ใช้บอกว่าทำอย่างไร ไม่ใช้บอกลักษณะของ plan",
+        "careful ถูกแล้ว แต่ care (การดูแล) เป็นคำนาม ไม่ได้บอกว่าแผนเป็นอย่างไร",
+        "clear กับ careful ถูกแล้ว แต่ clearly ลงท้ายด้วย -ly เป็นกริยาวิเศษณ์",
+        "clear (ชัดเจน) และ careful (รอบคอบ) เป็นคุณศัพท์ วางหน้าคำนาม plan ได้ทั้งคู่"
+      ],
+      "form": "statements",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p16",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "The children made a ______ video about their school. Every idea in it was new.",
+      "choices": [
+        "creation",
+        "creative",
+        "creatively",
+        "create"
+      ],
+      "answer": 1,
+      "steps": [
+        "หน้าช่องว่างมี a หลังช่องว่างมีคำนาม video",
+        "ต้องเติมคุณศัพท์ ดูส่วนท้าย -ive เหมือน active (กระฉับกระเฉง)",
+        "creative = สร้างสรรค์"
+      ],
+      "trap": "ไม่รู้จักครอบครัวคำนี้แล้วยอมแพ้ ทั้งที่ส่วนท้ายบอกชนิดได้",
+      "why": [
+        "ลงท้ายด้วย -tion แปลว่าการสร้าง หรือสิ่งที่สร้าง เป็นคำนาม แต่หลังช่องว่างมีคำนาม video แล้ว",
+        "ลงท้ายด้วย -ive เป็นคุณศัพท์ แปลว่าสร้างสรรค์ วางหน้า video ได้",
+        "ลงท้ายด้วย -ly แปลว่าอย่างสร้างสรรค์ ใช้บอกว่าทำอย่างไร ไม่ใช้บอกลักษณะของ video",
+        "create แปลว่าสร้าง เป็นคำกริยา ประโยคมี made แล้ว และหลัง a วางคำกริยาไม่ได้"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p17",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "This small machine can ______ dirty water and make it safe to drink.",
+      "choices": [
+        "pure",
+        "purify",
+        "purity",
+        "purely"
+      ],
+      "answer": 1,
+      "steps": [
+        "หลัง can ต้องเป็นคำกริยา",
+        "ส่วนท้ายของคำกริยาคือ -en กับ -ify เช่น simplify (ทำให้ง่ายขึ้น)",
+        "purify = ทำให้บริสุทธิ์"
+      ],
+      "trap": "สี่คำขึ้นต้นเหมือนกัน จึงเลือกคำที่สั้นที่สุด โดยไม่ดูส่วนท้าย",
+      "why": [
+        "pure แปลว่าบริสุทธิ์ เป็นคุณศัพท์ หลัง can ต้องเป็นคำกริยา",
+        "ลงท้ายด้วย -ify เป็นคำกริยา แปลว่าทำให้บริสุทธิ์ วางหลัง can ได้",
+        "ลงท้ายด้วย -ty แปลว่าความบริสุทธิ์ เป็นคำนาม",
+        "ลงท้ายด้วย -ly เป็นกริยาวิเศษณ์ หลัง can ยังขาดสิ่งที่ทำ"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p18",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "\"Heavy trucks ______ this old bridge a little every day.\"\n\nWhy is \"weaken\" right here, but not \"weak\"?",
+      "choices": [
+        "The sentence has no noun yet.",
+        "The sentence is about the past.",
+        "The blank tells us how trucks go.",
+        "The sentence has no verb yet."
+      ],
+      "answer": 3,
+      "steps": [
+        "หาคนหรือสิ่งที่ทำ = Heavy trucks",
+        "ประโยคยังไม่มีสิ่งที่ทำ ช่องว่างจึงต้องเป็นคำกริยา",
+        "weak + en = weaken (ทำให้อ่อนแอลง)"
+      ],
+      "trap": "เห็นคำนาม trucks แล้วคิดว่าช่องต่อไปต้องบอกลักษณะ",
+      "why": [
+        "มีคำนามแล้วทั้ง trucks (รถบรรทุก) และ bridge (สะพาน)",
+        "every day แปลว่าทุกวัน ไม่ใช่เรื่องที่ผ่านไปแล้ว และ weaken ไม่ใช่รูปอดีต",
+        "ถ้าบอกว่าทำอย่างไรต้องใช้คำที่ลงท้ายด้วย -ly เช่น weakly ไม่ใช่ weaken",
+        "ประโยคมีแต่รถบรรทุกกับสะพาน ยังไม่มีสิ่งที่ทำ weaken (ทำให้อ่อนแอลง) เป็นคำกริยา ส่วน weak (อ่อนแอ) เป็นคุณศัพท์"
+      ],
+      "form": "reason",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p19",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Put \"officially\" in the right place: \"The school has changed its opening time.\"\n\nWhich sentence is right?",
+      "choices": [
+        "The school has officially changed its opening time.",
+        "The school has changed its officially opening time.",
+        "The officially school has changed its opening time.",
+        "The school has changed its opening officially time."
+      ],
+      "answer": 0,
+      "steps": [
+        "officially ลงท้ายด้วย -ly เป็นกริยาวิเศษณ์ ใช้ขยายสิ่งที่ทำ",
+        "สิ่งที่ทำคือ has changed (เปลี่ยนแล้ว)",
+        "-ly คั่นหลัง has ได้ เช่น She has clearly explained it."
+      ],
+      "trap": "วางคำที่ลงท้ายด้วย -ly ไว้หน้าคำนาม เหมือนเป็นคุณศัพท์",
+      "why": [
+        "officially แปลว่าอย่างเป็นทางการ คั่นระหว่าง has กับ changed ได้ เพราะบอกว่าเปลี่ยนแบบไหน",
+        "หน้าคำนาม opening time ต้องเป็นคุณศัพท์ official ไม่ใช่คำที่ลงท้ายด้วย -ly",
+        "หน้าคำนาม school ต้องเป็นคุณศัพท์ officially ใช้บอกลักษณะโรงเรียนไม่ได้",
+        "officially คั่นกลาง opening time (เวลาเปิด) ไม่ได้ เพราะสองคำนี้เป็นชื่อเรียกที่อยู่ติดกัน"
+      ],
+      "form": "order",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p20",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Which sentence has a mistake?",
+      "choices": [
+        "Nid works very hard.",
+        "Nid runs very fast.",
+        "Nid types very fastly.",
+        "Nid speaks very clearly."
+      ],
+      "answer": 2,
+      "steps": [
+        "ทุกประโยคบอกว่านิดทำอย่างไร ต้องใช้กริยาวิเศษณ์",
+        "ส่วนใหญ่เติม -ly เช่น clearly",
+        "แต่ fast กับ hard ใช้ได้โดยไม่เติม -ly จึงผิดที่ fastly"
+      ],
+      "trap": "จำว่าต้องมี -ly ทุกคำ จึงคิดว่า works very hard ผิด",
+      "why": [
+        "hard แปลว่าหนัก ขยันมาก ใช้บอกว่าทำงานอย่างไรได้โดยไม่เติม -ly ถูกแล้ว",
+        "fast แปลว่าเร็ว ใช้บอกว่าวิ่งอย่างไรได้เลย ถูกแล้ว",
+        "ไม่มีคำว่า fastly ในภาษาอังกฤษ fast (เร็ว) ใช้บอกว่าทำอย่างไรได้เลย ต้องเป็น types very fast",
+        "clearly แปลว่าอย่างชัดเจน บอกว่าพูดอย่างไร ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p21",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Which of these is a complete and correct sentence?",
+      "choices": [
+        "All five shop owners agreeing to open at eight.",
+        "All five shop owners agreement to open at eight.",
+        "All five shop owners agreeable to open at eight.",
+        "All five shop owners agreed to open at eight."
+      ],
+      "answer": 3,
+      "steps": [
+        "คนที่ทำคือ All five shop owners (เจ้าของร้านทั้งห้า)",
+        "ประโยคต้องมีสิ่งที่ทำ คือคำกริยา",
+        "agreed เป็นคำกริยาที่ใช้ได้เลย"
+      ],
+      "trap": "เห็นว่าแปลไทยรู้เรื่องทุกข้อ จึงไม่ได้หาว่าประโยคไหนมีคำกริยา",
+      "why": [
+        "agreeing ใช้เดี่ยว ๆ เป็นสิ่งที่ทำของประโยคไม่ได้ ต้องมี are หรือ were อยู่ข้างหน้า",
+        "agreement ลงท้ายด้วย -ment แปลว่าข้อตกลง เป็นคำนาม ประโยคจึงไม่มีสิ่งที่ทำ",
+        "agreeable ลงท้ายด้วย -able แปลว่าน่าพอใจ หรือยินดีตกลง เป็นคุณศัพท์ ต้องมี are อยู่ข้างหน้า",
+        "agreed แปลว่าตกลงกันแล้ว เป็นคำกริยา มีทั้งคนทำและสิ่งที่ทำ ประโยคจึงครบ"
+      ],
+      "form": "choose",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p22",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "A learner writes, \"The party was very success.\"\n\nWhy is this wrong?",
+      "choices": [
+        "After \"was very,\" we need a noun, but \"success\" is an adjective.",
+        "After \"was very,\" we need an adjective, but \"success\" is a noun.",
+        "After \"was very,\" we need a verb, but \"success\" is an adverb.",
+        "After \"was very,\" we need an adverb, but \"success\" is a verb."
+      ],
+      "answer": 1,
+      "steps": [
+        "was very ______ บอกว่างานเลี้ยงเป็นอย่างไร ต้องใช้คุณศัพท์",
+        "success = ความสำเร็จ เป็นคำนาม",
+        "ต้องแก้เป็น The party was very successful. หรือ The party was a success."
+      ],
+      "trap": "รู้ว่าประโยคผิด แต่จำชื่อชนิดของคำสลับกัน",
+      "why": [
+        "สลับกัน success เป็นคำนาม แปลว่าความสำเร็จ ตำแหน่งนี้ต้องการคุณศัพท์",
+        "หลัง was very ต้องเป็นคุณศัพท์ successful (ประสบความสำเร็จ) ส่วน success (ความสำเร็จ) เป็นคำนาม",
+        "มี was อยู่แล้ว ไม่ต้องการคำกริยาอีก และ success ไม่ใช่กริยาวิเศษณ์ ไม่มี -ly",
+        "คำกริยาในครอบครัวนี้คือ succeed และตำแหน่งนี้บอกว่างานเป็นอย่างไร จึงใช้คุณศัพท์"
+      ],
+      "form": "reason",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p23",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "A message says, \"The office has lost twenty applications.\"\n\nWhat is missing from the office?",
+      "choices": [
+        "Twenty people who want to work there",
+        "Twenty workers who left last month",
+        "Twenty papers that people filled in",
+        "Twenty jobs that nobody wanted"
+      ],
+      "answer": 2,
+      "steps": [
+        "apply (สมัคร) มีคำนามสองคำ",
+        "applicant คือคน ส่วน application คือใบสมัคร",
+        "ข้อความเขียนว่า applications สิ่งที่หายจึงเป็นเอกสาร"
+      ],
+      "trap": "เห็นว่ามาจาก apply แล้วนึกถึงคนสมัครทันที",
+      "why": [
+        "คนที่สมัครงานคือ applicants ลงท้ายด้วย -ant แต่ข้อความเขียนว่า applications",
+        "คนที่ทำงานคือ employees (ลูกจ้าง) ไม่ใช่ applications",
+        "applications แปลว่าใบสมัคร เป็นเอกสารที่คนกรอกมา จึงหายไปได้",
+        "งานคือ jobs ส่วน applications คือใบสมัครที่ส่งมาขอทำงาน"
+      ],
+      "form": "case",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p24",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "I have never seen Lek lose or break anything. He is never ______ with his things.",
+      "choices": [
+        "careless",
+        "careful",
+        "carelessly",
+        "carefully"
+      ],
+      "answer": 0,
+      "steps": [
+        "หลัง is never ต้องเป็นคุณศัพท์ จึงเหลือ careful กับ careless",
+        "ประโยคแรกบอกว่าเล็กไม่เคยทำของหายหรือแตก คือเป็นคนระวัง",
+        "never + ไม่ระวัง = ระวังเสมอ จึงเติม careless"
+      ],
+      "trap": "รู้ว่าเล็กเป็นคนระวังแล้วเติม careful ทันที โดยลืม never",
+      "why": [
+        "careless แปลว่าไม่ระวัง มี never (ไม่เคย) คือไม่เคยไม่ระวัง เล็กจึงไม่ทำของหายหรือแตก",
+        "careful แปลว่าระวัง พอรวมกับ never จะกลายเป็นไม่เคยระวัง ขัดกับประโยคแรก",
+        "carelessly แปลว่าอย่างไม่ระวัง เป็นกริยาวิเศษณ์ หลัง is ต้องใช้คุณศัพท์",
+        "carefully แปลว่าอย่างระวัง เป็นกริยาวิเศษณ์ วางหลัง is เพื่อบอกลักษณะคนไม่ได้"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p25",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Only four of my twenty answers were ______, so I did not pass the test.",
+      "choices": [
+        "incorrect",
+        "correctly",
+        "correct",
+        "correction"
+      ],
+      "answer": 2,
+      "steps": [
+        "หลัง were ต้องเป็นคุณศัพท์ จึงเหลือ correct กับ incorrect",
+        "คำใบ้คือ Only four (แค่สี่ข้อ) และ did not pass (สอบไม่ผ่าน)",
+        "สอบไม่ผ่านเพราะถูกน้อย จึงเป็น correct"
+      ],
+      "trap": "เห็น did not pass แล้วเลือก incorrect โดยไม่ดูคำว่า Only",
+      "why": [
+        "incorrect แปลว่าไม่ถูก ชนิดถูก แต่ถ้าผิดแค่สี่ข้อจากยี่สิบ ก็ควรสอบผ่าน",
+        "correctly แปลว่าอย่างถูกต้อง เป็นกริยาวิเศษณ์ หลัง were ตรงนี้ต้องใช้คุณศัพท์",
+        "correct แปลว่าถูกต้อง เป็นคุณศัพท์หลัง were ถูกแค่สี่ข้อจึงสอบไม่ผ่าน",
+        "correction แปลว่าการแก้ให้ถูก เป็นคำนาม ไม่ได้บอกว่าคำตอบเป็นอย่างไร"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p26",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "The teacher wrote one small ______ in red next to my last sentence.",
+      "choices": [
+        "correction",
+        "correct",
+        "correctly",
+        "incorrect"
+      ],
+      "answer": 0,
+      "steps": [
+        "หน้าช่องว่างมี one (จำนวน) และ small (เล็ก)",
+        "หลังช่องว่างคือ in red ไม่มีคำนาม ช่องว่างจึงต้องเป็นคำนาม",
+        "correct + ion = correction (จุดที่แก้ให้ถูก)"
+      ],
+      "trap": "เห็นคุณศัพท์ small แล้วคิดว่าต้องเติมคุณศัพท์อีกคำ",
+      "why": [
+        "ลงท้ายด้วย -tion แปลว่าการแก้ให้ถูก เป็นคำนาม วางหลัง one small ได้",
+        "correct แปลว่าถูกต้อง หลัง small ยังต้องมีคำนามอีกหนึ่งคำ",
+        "correctly แปลว่าอย่างถูกต้อง เป็นกริยาวิเศษณ์ วางหลัง one small ไม่ได้",
+        "incorrect แปลว่าไม่ถูก เป็นคุณศัพท์ ถ้าเติมแล้วยังไม่รู้ว่าหนึ่งอะไร"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p27",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "The map was so ______ that half of the group went the wrong way.",
+      "choices": [
+        "clear",
+        "clearly",
+        "clearness",
+        "unclear"
+      ],
+      "answer": 3,
+      "steps": [
+        "รอบแรก หลัง was so ต้องเป็นคุณศัพท์ เหลือ clear กับ unclear",
+        "รอบสอง คำใบ้คือ went the wrong way (ไปผิดทาง)",
+        "แผนที่จึงไม่ชัดเจน = unclear"
+      ],
+      "trap": "ทำแค่รอบแรก เจอคุณศัพท์ clear แล้วหยุด",
+      "why": [
+        "clear แปลว่าชัดเจน ชนิดถูก แต่แผนที่ชัดเจนไม่ทำให้คนหลงทาง",
+        "clearly แปลว่าอย่างชัดเจน เป็นกริยาวิเศษณ์ บอกลักษณะของแผนที่ไม่ได้",
+        "clearness แปลว่าความชัดเจน ลงท้ายด้วย -ness เป็นคำนาม",
+        "unclear แปลว่าไม่ชัดเจน เป็นคุณศัพท์หลัง was คนครึ่งกลุ่มจึงหลงทาง"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p28",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "There was a deep hole in the road, but the driver did not see the ______ in time.",
+      "choices": [
+        "dangerous",
+        "danger",
+        "dangerously",
+        "endanger"
+      ],
+      "answer": 1,
+      "steps": [
+        "หน้าช่องว่างคือ the หลังช่องว่างคือ in time (ทันเวลา)",
+        "ไม่มีคำนามต่อท้าย จึงต้องเติมคำนาม",
+        "danger = อันตราย"
+      ],
+      "trap": "จำได้แต่ dangerous ที่เจอบ่อยกว่า จึงเติมโดยไม่ดูตำแหน่ง",
+      "why": [
+        "dangerous แปลว่าเป็นอันตราย เป็นคุณศัพท์ หลัง the ต้องมีคำนามตามมาอีก",
+        "danger แปลว่าอันตราย เป็นคำนาม วางหลัง the ได้",
+        "dangerously แปลว่าอย่างอันตราย เป็นกริยาวิเศษณ์ วางหลัง the แบบนี้ไม่ได้",
+        "endanger แปลว่าทำให้อยู่ในอันตราย เป็นคำกริยา วางหลัง the ไม่ได้"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p29",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Tom is writing a police report. A man left his truck in front of the hospital gate, where the law does not allow parking.\n\nWhich sentence should Tom write?",
+      "choices": [
+        "The man parked his truck illegal.",
+        "The man parked his truck illegally.",
+        "The man parked his truck legally.",
+        "The man illegal parked his truck."
+      ],
+      "answer": 1,
+      "steps": [
+        "ต้องบอกว่าจอดอย่างไร ใช้กริยาวิเศษณ์ลงท้ายด้วย -ly",
+        "เหลือ illegally กับ legally",
+        "คำใบ้คือ the law does not allow parking (กฎหมายไม่ให้จอด) จึงเป็น illegally (อย่างผิดกฎหมาย)"
+      ],
+      "trap": "ภาษาไทยพูดว่าจอดผิดกฎหมาย ไม่มีคำว่าอย่าง จึงไม่เติม -ly",
+      "why": [
+        "illegal แปลว่าผิดกฎหมาย เป็นคุณศัพท์ ใช้หน้าคำนามหรือหลัง is, was บอกว่าจอดอย่างไรไม่ได้",
+        "illegally แปลว่าอย่างผิดกฎหมาย บอกว่าจอดอย่างไร ถูกทั้งชนิดและความหมาย",
+        "legally แปลว่าอย่างถูกกฎหมาย ชนิดถูก แต่ตรงนั้นกฎหมายไม่ให้จอด",
+        "หน้า parked ต้องเป็นคำที่บอกว่าจอดอย่างไร illegal เป็นคุณศัพท์ ย้ายที่แล้วก็ยังผิดชนิด"
+      ],
+      "form": "case",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p30",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Two small ______ made the kitchen easier to use: a brighter lamp and a longer table.",
+      "choices": [
+        "improve",
+        "improved",
+        "improves",
+        "improvements"
+      ],
+      "answer": 3,
+      "steps": [
+        "หน้าช่องว่างคือ Two small (เล็ก ๆ สองอย่าง) หลังช่องว่างคือ made (ทำให้)",
+        "ต้องเป็นคำนามที่นับได้มากกว่าหนึ่ง",
+        "improve + ment + s = improvements"
+      ],
+      "trap": "เห็น Two แล้วหาคำที่มี -s โดยไม่ดูว่าเป็นคำนามหรือคำกริยา",
+      "why": [
+        "improve แปลว่าทำให้ดีขึ้น เป็นคำกริยา หลัง Two small ต้องเป็นคำนาม",
+        "improved แปลว่าดีขึ้นแล้ว ใช้หน้าคำนามได้ แต่ข้างหลังคือ made ไม่มีคำนาม",
+        "improves เป็นคำกริยาที่เติม -s ตัว s ตรงนี้ไม่ได้แปลว่าหลายอย่าง",
+        "ลงท้ายด้วย -ment แปลว่าสิ่งที่ทำให้ดีขึ้น เป็นคำนาม เติม -s เพราะมีสองอย่าง"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p31",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "If you practise a little every day, you will ______.",
+      "choices": [
+        "succeed",
+        "success",
+        "successful",
+        "succeeded"
+      ],
+      "answer": 0,
+      "steps": [
+        "หลัง will ต้องเป็นคำกริยารูปเดิม",
+        "คำกริยาในครอบครัวนี้คือ succeed",
+        "ไม่เติม -ed จึงเป็น succeed"
+      ],
+      "trap": "ภาษาไทยใช้คำว่าสำเร็จคำเดียว จึงเติม success ที่คุ้นกว่า",
+      "why": [
+        "succeed แปลว่าทำสำเร็จ เป็นคำกริยารูปเดิม วางหลัง will ได้",
+        "success แปลว่าความสำเร็จ เป็นคำนาม วางหลัง will ไม่ได้",
+        "successful แปลว่าประสบความสำเร็จ เป็นคุณศัพท์ ต้องพูดว่า will be successful",
+        "succeeded เป็นรูปอดีต หลัง will ต้องใช้รูปเดิม ไม่เติม -ed"
+      ],
+      "form": "gap",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p32",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "In which word is \"-ant\" NOT an ending for a person?",
+      "choices": [
+        "assistant",
+        "applicant",
+        "important",
+        "accountant"
+      ],
+      "answer": 2,
+      "steps": [
+        "-ant ท้ายคำมักเป็นคน",
+        "ลองแปล ผู้ช่วย ผู้สมัคร นักบัญชี เป็นคนทั้งหมด",
+        "important = สำคัญ ไม่ใช่คน"
+      ],
+      "trap": "จำว่า -ant คือคนเสมอ โดยไม่แปลคำ",
+      "why": [
+        "assist (ช่วย) + -ant คือผู้ช่วย เป็นคน",
+        "มาจาก apply (สมัคร) ลงท้ายด้วย -ant คือผู้สมัคร เป็นคน",
+        "important แปลว่าสำคัญ เป็นคุณศัพท์ บอกลักษณะ เช่น an important letter",
+        "account (บัญชี) + -ant คือนักบัญชี เป็นคน"
+      ],
+      "form": "not",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p33",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Three of these blanks need a noun. Which one does NOT?",
+      "choices": [
+        "They thanked me for my ______.",
+        "The ______ of the film was sad.",
+        "She made a quick ______.",
+        "They live in a very ______ house."
+      ],
+      "answer": 3,
+      "steps": [
+        "ดูคำหลังช่องว่างทีละประโยค",
+        "my ______ จบประโยค, The ______ of, a quick ______ จบประโยค ทั้งสามช่องต้องเป็นคำนาม",
+        "a very ______ house มีคำนาม house แล้ว จึงเติมคุณศัพท์"
+      ],
+      "trap": "เห็น a หน้าช่องว่างแล้วคิดว่าต้องเป็นคำนามทุกครั้ง",
+      "why": [
+        "หลัง my ไม่มีคำนามต่อท้าย ต้องเติมคำนาม เช่น kindness (ความใจดี)",
+        "อยู่ระหว่าง The กับ of ต้องเติมคำนาม เช่น beginning (ตอนต้น)",
+        "หลัง a quick ยังไม่มีคำนาม ต้องเติมคำนาม เช่น decision (การตัดสินใจ)",
+        "หลังช่องว่างมีคำนาม house แล้ว จึงต้องเติมคุณศัพท์ เช่น beautiful (สวย)"
+      ],
+      "form": "not",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p34",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "In which sentence is the word with \"-al\" a noun?",
+      "choices": [
+        "This is a legal question.",
+        "Nobody liked his proposal.",
+        "They are a musical family.",
+        "It was a normal day at work."
+      ],
+      "answer": 1,
+      "steps": [
+        "-al ส่วนใหญ่เป็นคุณศัพท์ มีบางคำเป็นคำนาม จึงต้องดูตำแหน่ง",
+        "legal question, musical family, normal day มีคำนามตามหลังทั้งหมด",
+        "his proposal จบประโยค ไม่มีคำนามตามหลัง จึงเป็นคำนาม"
+      ],
+      "trap": "ดูแค่ส่วนท้าย -al แล้วตอบไม่ได้ เพราะไม่ดูคำรอบข้าง",
+      "why": [
+        "legal แปลว่าทางกฎหมาย อยู่หน้าคำนาม question จึงเป็นคุณศัพท์",
+        "proposal แปลว่าข้อเสนอ อยู่หลัง his และไม่มีคำนามต่อท้าย จึงเป็นคำนาม",
+        "musical แปลว่าชอบหรือเก่งดนตรี อยู่หน้าคำนาม family จึงเป็นคุณศัพท์",
+        "normal แปลว่าปกติ อยู่หน้าคำนาม day จึงเป็นคุณศัพท์"
+      ],
+      "form": "choose",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p35",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stimulusId": "for-letter",
+      "stem": "Which word fits blank (1)?",
+      "choices": [
+        "applicant",
+        "apply",
+        "application",
+        "applied"
+      ],
+      "answer": 2,
+      "steps": [
+        "หลัง your ต้องเป็นคำนาม เหลือ application กับ applicant",
+        "คำใบ้อยู่ประโยคถัดไป We have read it ... from the first page to the last (อ่านตั้งแต่หน้าแรกถึงหน้าสุดท้าย)",
+        "สิ่งที่อ่านได้คือใบสมัคร = application"
+      ],
+      "trap": "อ่านแค่ประโยคแรก จึงแยกไม่ออกว่าเป็นคนหรือเอกสาร",
+      "why": [
+        "applicant แปลว่าผู้สมัคร เป็นคน แต่จดหมายเขียนว่า We have read it ซึ่งคืออ่านเอกสาร",
+        "apply แปลว่าสมัคร เป็นคำกริยา หลัง your ต้องเป็นคำนาม",
+        "application แปลว่าใบสมัคร โรงแรมอ่านมันตั้งแต่หน้าแรกถึงหน้าสุดท้าย จึงเป็นเอกสาร",
+        "applied แปลว่าสมัครแล้ว เป็นคำกริยา วางหลัง your แล้วขาดคำนาม"
+      ],
+      "form": "choose",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p36",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.word-family",
+      "stimulusId": "for-letter",
+      "stem": "Which word fits blank (2)?",
+      "choices": [
+        "carefully",
+        "careful",
+        "carelessly",
+        "care"
+      ],
+      "answer": 0,
+      "steps": [
+        "We have read it ครบแล้วว่าใครทำอะไร ช่องว่างบอกว่าอ่านอย่างไร",
+        "กริยาวิเศษณ์มี carefully กับ carelessly",
+        "from the first page to the last (ตั้งแต่หน้าแรกถึงหน้าสุดท้าย) แปลว่าอ่านละเอียด"
+      ],
+      "trap": "เห็น it อยู่หน้าช่องว่างแล้วเติมคุณศัพท์ เพราะคิดว่าบอกลักษณะของใบสมัคร",
+      "why": [
+        "carefully แปลว่าอย่างละเอียด ระวัง บอกว่าอ่านอย่างไร เข้ากับการอ่านทุกหน้า",
+        "careful แปลว่าระวัง เป็นคุณศัพท์ บอกว่าอ่านอย่างไรไม่ได้",
+        "carelessly แปลว่าอย่างไม่ระวัง ชนิดถูก แต่คนที่อ่านทุกหน้าไม่ได้อ่านแบบไม่ระวัง",
+        "care แปลว่าการดูแล หรือดูแล บอกว่าอ่านอย่างไรไม่ได้"
+      ],
+      "form": "choose",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p37",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Which line has these three kinds of words in this order: noun, verb, adjective?",
+      "choices": [
+        "widen, safety, useful",
+        "safety, useful, widen",
+        "safety, widen, useful",
+        "safely, widen, useful"
+      ],
+      "answer": 2,
+      "steps": [
+        "คำนามดู -ty, -ment, -tion คำกริยาดู -en, -ify คุณศัพท์ดู -ful, -ous",
+        "safety = คำนาม, widen = คำกริยา, useful = คุณศัพท์",
+        "เรียงตามที่โจทย์ให้คือ safety, widen, useful"
+      ],
+      "trap": "อ่าน safely เป็น safety เพราะต่างกันตัวเดียว",
+      "why": [
+        "สองคำแรกสลับกัน widen ลงท้ายด้วย -en เป็นคำกริยา ส่วน safety ลงท้ายด้วย -ty เป็นคำนาม",
+        "สองคำท้ายสลับกัน useful ลงท้ายด้วย -ful เป็นคุณศัพท์ ต้องอยู่สุดท้าย",
+        "safety (ความปลอดภัย) นาม, widen (ทำให้กว้างขึ้น) กริยา, useful (มีประโยชน์) คุณศัพท์ ครบและเรียงถูก",
+        "สองคำหลังถูก แต่ safely ลงท้ายด้วย -ly เป็นกริยาวิเศษณ์ ไม่ใช่คำนาม"
+      ],
+      "form": "order",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p38",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "A: \"The shop is going to widen its door.\"\nB: \"The shop has a wide door.\"\n\nWhat is the difference?",
+      "choices": [
+        "A says what the shop will do; B says what its door is like.",
+        "A says what its door is like; B says what the shop will do.",
+        "Both of them say that the shop is going to change its door.",
+        "Both of them say that the door is already wide enough now."
+      ],
+      "answer": 0,
+      "steps": [
+        "widen = wide + en เป็นคำกริยา แปลว่าทำให้กว้างขึ้น",
+        "wide อยู่หน้าคำนาม door เป็นคุณศัพท์ บอกว่าประตูกว้าง",
+        "A จึงบอกสิ่งที่ร้านจะทำ ส่วน B บอกลักษณะของประตู"
+      ],
+      "trap": "เห็น wide ในทั้งสองคำ แล้วคิดว่าบอกลักษณะของประตูเหมือนกัน",
+      "why": [
+        "widen แปลว่าทำให้กว้างขึ้น เป็นสิ่งที่ร้านจะทำ ส่วน wide แปลว่ากว้าง บอกว่าประตูเป็นอย่างไร",
+        "สลับกัน คำที่ลงท้ายด้วย -en อย่าง widen เป็นคำกริยา ส่วน wide เป็นคุณศัพท์",
+        "A ใช่ แต่ B มีแค่ has a wide door (มีประตูกว้าง) ไม่ได้บอกว่าจะเปลี่ยนอะไร",
+        "B บอกว่าประตูกว้าง แต่ A บอกว่าจะทำให้กว้างขึ้น แปลว่าตอนนี้ยังกว้างไม่พอ"
+      ],
+      "form": "compare",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p39",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "A shop owner must choose a sign for the door. She wants to tell people what to do, so the sign must start with a verb.\n\nWhich sign is right?",
+      "choices": [
+        "\"Application for a job inside.\"",
+        "\"Applicants for a job inside.\"",
+        "\"Employment inside for you.\"",
+        "\"Apply inside for a job.\""
+      ],
+      "answer": 3,
+      "steps": [
+        "ป้ายต้องขึ้นต้นด้วยคำกริยา (a verb)",
+        "-tion, -ant, -ment เป็นส่วนท้ายของคำนาม",
+        "apply (สมัคร) เป็นคำกริยาคำเดียว"
+      ],
+      "trap": "เห็นว่าทุกป้ายพูดเรื่องงาน แล้วเลือกตามความหมาย ไม่ได้ดูชนิดของคำแรก",
+      "why": [
+        "Application แปลว่าใบสมัคร ลงท้ายด้วย -tion เป็นคำนาม ไม่ได้บอกให้ทำอะไร",
+        "Applicants แปลว่าผู้สมัคร ลงท้ายด้วย -ant เป็นคน ไม่ได้บอกให้ทำอะไร",
+        "Employment แปลว่าการจ้างงาน ลงท้ายด้วย -ment เป็นคำนาม",
+        "Apply แปลว่าสมัคร เป็นคำกริยา ป้ายบอกให้เข้ามาสมัครข้างใน"
+      ],
+      "form": "case",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p40",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Look at the words with \"-en\" in these sentences.\n\n(1) The cook used a wooden spoon.\n(2) Please sharpen this knife for me.\n(3) The sun will brighten the room.\n(4) He wore a woollen hat.\n\nWhich of the words are verbs?",
+      "choices": [
+        "(1) and (4)",
+        "(2) and (3)",
+        "(2) only",
+        "(1), (2) and (3)"
+      ],
+      "answer": 1,
+      "steps": [
+        "-en เป็นได้ทั้งคำกริยา (widen) และคุณศัพท์ (wooden) จึงต้องดูตำแหน่ง",
+        "หลัง Please และ will ต้องเป็นคำกริยา",
+        "หน้าคำนาม spoon และ hat เป็นคุณศัพท์"
+      ],
+      "trap": "เห็น -en แล้วตอบว่าคำกริยาทุกคำ",
+      "why": [
+        "wooden (ทำจากไม้) อยู่หน้า spoon และ woollen (ทำจากขนสัตว์) อยู่หน้า hat เป็นคุณศัพท์ทั้งคู่",
+        "sharpen อยู่หลัง Please แปลว่าทำให้คม และ brighten อยู่หลัง will แปลว่าทำให้สว่าง เป็นคำกริยาทั้งคู่",
+        "(2) ถูกแล้ว แต่ brighten อยู่หลัง will จึงเป็นคำกริยาด้วย",
+        "(2) และ (3) ถูกแล้ว แต่ wooden อยู่หน้าคำนาม spoon บอกว่าช้อนทำจากอะไร"
+      ],
+      "form": "statements",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p41",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "(1) Please speak clear.\n(2) The answer is clear.\n(3) He explained it clearly.\n(4) We need a clearly answer.\n\nHow many of these sentences are written correctly?",
+      "choices": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 1,
+      "steps": [
+        "clear = ชัดเจน ใช้หลัง is หรือหน้าคำนาม",
+        "clearly = อย่างชัดเจน ใช้บอกว่าทำอย่างไร",
+        "(1) กับ (4) ใช้สลับกัน จึงถูกแค่ (2) และ (3)"
+      ],
+      "trap": "อ่าน speak clear แล้วแปลไทยว่าพูดชัด จึงคิดว่าถูก",
+      "why": [
+        "ขาดไปหนึ่ง ทั้ง (2) และ (3) ถูก ประโยคหนึ่งต้องใช้คุณศัพท์ อีกประโยคต้องใช้กริยาวิเศษณ์",
+        "(2) หลัง is ใช้ clear (ชัดเจน) ถูก (3) บอกว่าอธิบายอย่างไรใช้ clearly (อย่างชัดเจน) ถูก รวม 2 ประโยค",
+        "นับเกินไปหนึ่ง (1) บอกว่าพูดอย่างไรต้องเป็น clearly ส่วน (4) หน้าคำนาม answer ต้องเป็น clear",
+        "(1) ต้องแก้เป็น Please speak clearly. และ (4) ต้องแก้เป็น We need a clear answer."
+      ],
+      "form": "count",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p42",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "In \"decide / decision,\" the first word is what you do, and the second word is its name.\n\nWhich pair works in the same way?",
+      "choices": [
+        "wide / widen",
+        "safe / safely",
+        "danger / dangerous",
+        "arrive / arrival"
+      ],
+      "answer": 3,
+      "steps": [
+        "decide (ตัดสินใจ) คำกริยา ไป decision (การตัดสินใจ) คำนาม",
+        "ต้องหาคู่ที่คำแรกเป็นคำกริยา คำหลังเป็นคำนาม",
+        "arrive ไป arrival เป็นคู่แบบเดียวกัน"
+      ],
+      "trap": "เลือกเพราะเห็นว่ามาจากคำเดียวกัน ซึ่งทั้งสี่คู่ก็เป็นแบบนั้น",
+      "why": [
+        "wide (กว้าง) เป็นคุณศัพท์ ส่วน widen (ทำให้กว้างขึ้น) เป็นคำกริยา ไม่ใช่กริยาไปเป็นนาม",
+        "safe (ปลอดภัย) เป็นคุณศัพท์ ส่วน safely (อย่างปลอดภัย) เป็นกริยาวิเศษณ์",
+        "danger (อันตราย) เป็นคำนาม ส่วน dangerous (เป็นอันตราย) เป็นคุณศัพท์",
+        "arrive (มาถึง) เป็นสิ่งที่ทำ ส่วน arrival (การมาถึง) เป็นชื่อเรียก เหมือน decide กับ decision"
+      ],
+      "form": "match",
+      "unit": "vocab-forms"
+    },
+    {
+      "id": "vocab-forms-p43",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.word-family",
+      "stem": "Nan wrote to her boss: \"I visited the new shop. The staff are helpful. The manager explained everything clearly. We had a success meeting.\"\n\nWhich word must she change?",
+      "choices": [
+        "success",
+        "visited",
+        "helpful",
+        "clearly"
+      ],
+      "answer": 0,
+      "steps": [
+        "ตรวจทีละคำว่าอยู่ตรงไหน",
+        "visited หลัง I, helpful หลัง are, clearly ขยาย explained ถูกทั้งหมด",
+        "a ______ meeting ต้องเป็นคุณศัพท์ จึงแก้เป็น a successful meeting"
+      ],
+      "trap": "เห็น a หน้า success แล้วคิดว่าถูก เพราะ a success ก็ใช้ได้เมื่อไม่มีคำนามตามหลัง",
+      "why": [
+        "success (ความสำเร็จ) เป็นคำนาม แต่อยู่หน้าคำนาม meeting ต้องใช้คุณศัพท์ successful",
+        "visited แปลว่าไปเยือนแล้ว เป็นคำกริยาหลัง I ถูกแล้ว",
+        "helpful แปลว่าชอบช่วยเหลือ เป็นคุณศัพท์หลัง are ถูกแล้ว",
+        "clearly แปลว่าอย่างชัดเจน บอกว่าอธิบายอย่างไร ถูกแล้ว"
+      ],
+      "form": "error",
+      "unit": "vocab-forms"
+    }
+  ]
+}

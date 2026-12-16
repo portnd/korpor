@@ -1,0 +1,991 @@
+{
+  "stimuli": [],
+  "items": [
+    {
+      "id": "vocab-office-p01",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.office",
+      "stem": "I get my ______ on the 25th of every month, and then I pay my rent.",
+      "choices": [
+        "salary",
+        "deadline",
+        "agenda",
+        "supervisor"
+      ],
+      "answer": 0,
+      "steps": [
+        "ได้ทุกเดือนวันที่ 25 แล้วเอาไปจ่ายค่าเช่า เดาว่า เงินเดือน",
+        "เงินเดือนคือ salary"
+      ],
+      "trap": "เห็นวันที่ 25 แล้วนึกถึง deadline",
+      "why": [
+        "salary แปลว่าเงินเดือน ได้ทุกเดือนและเอาไปจ่ายค่าเช่าได้",
+        "deadline คือกำหนดส่ง เป็นวันหรือเวลา เอาไปจ่ายค่าเช่าไม่ได้",
+        "agenda คือรายการเรื่องที่จะคุยในประชุม ไม่ใช่เงิน",
+        "supervisor คือหัวหน้างาน เป็นคน ไม่ใช่สิ่งที่ได้ทุกเดือน"
+      ],
+      "unit": "vocab-office",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-office-p02",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.office",
+      "stem": "There was a talk on road safety last night. Who attended it?",
+      "choices": [
+        "Ploy, who sat in the hall and listened",
+        "Ton, who read about it the next day",
+        "Nun, who wrote the notice last week",
+        "Bird, who stayed at home with a cold"
+      ],
+      "answer": 0,
+      "steps": [
+        "attend แปลว่าไปเข้าร่วม ตัวต้องอยู่ที่นั่น",
+        "มีแค่พลอยที่อยู่ในห้องและฟัง"
+      ],
+      "trap": "คิดว่าคนที่เกี่ยวกับงานทุกคนคือคนที่ attend",
+      "why": [
+        "attend คือไปเข้าร่วม พลอยไปนั่งฟังในห้อง",
+        "อ่านเรื่องในวันต่อมา แปลว่าไม่ได้ไปที่งาน",
+        "นุ่นแค่เขียนประกาศก่อนวันงาน ไม่ได้บอกว่าไปฟัง",
+        "เบิร์ดป่วยอยู่บ้าน จึงไม่ได้ไป"
+      ],
+      "unit": "vocab-office",
+      "form": "case"
+    },
+    {
+      "id": "vocab-office-p03",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "A paper says:\n\n\"Wednesday, 9 a.m. Room 2\n1. Parking\n2. New computers\n3. Holiday dates\"\n\nIt was sent out on Monday. What is this paper?",
+      "choices": [
+        "the minutes of a meeting",
+        "the agenda of a meeting",
+        "a draft of a travel letter",
+        "the budget for an office"
+      ],
+      "answer": 1,
+      "steps": [
+        "ดูเวลา ส่งวันจันทร์ ประชุมวันพุธ จึงเป็นเอกสารก่อนประชุม",
+        "เนื้อหาเป็นรายการเรื่องที่จะคุย คือ agenda"
+      ],
+      "trap": "เห็นว่าเป็นกระดาษเรื่องประชุม แล้วตอบ minutes โดยไม่ดูวัน",
+      "why": [
+        "minutes เขียนหลังประชุม บอกว่าตกลงอะไร แต่นี่มีแค่หัวข้อ และยังไม่ถึงวันพุธ",
+        "มีรายการเรื่องที่จะคุย และส่งมาก่อนวันประชุม คือ agenda",
+        "draft คือฉบับร่างที่ยังแก้ได้ ในกระดาษนี้ไม่มีข้อความแบบจดหมาย",
+        "budget คือเงินที่ตั้งไว้ใช้ ในกระดาษนี้ไม่มีจำนวนเงินเลย"
+      ],
+      "unit": "vocab-office",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-office-p04",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "A paper says:\n\n\"Everyone agreed to paint the hall in May. Mr Wit will ask three shops for their prices. The meeting ended at 11.15.\"\n\nWhat is this paper?",
+      "choices": [
+        "the agenda of a meeting",
+        "the minutes of a meeting",
+        "the deadline for a job",
+        "a promotion for Mr Wit"
+      ],
+      "answer": 1,
+      "steps": [
+        "agreed และ ended บอกว่าประชุมจบแล้ว",
+        "เอกสารหลังประชุมที่บอกว่าตกลงอะไร คือ minutes (บันทึกการประชุม)"
+      ],
+      "trap": "เห็นคำว่า meeting แล้วตอบ agenda",
+      "why": [
+        "agenda มีแค่เรื่องที่จะคุย และออกก่อนประชุม แต่กระดาษนี้บอกว่าประชุมจบแล้ว",
+        "บอกว่าตกลงอะไร ใครทำอะไร และประชุมจบแล้ว คือ minutes",
+        "deadline เป็นวันหรือเวลาสุดท้าย ไม่ใช่กระดาษบันทึก",
+        "promotion คือการเลื่อนตำแหน่ง คุณวิทย์แค่ได้งานไปถามราคา"
+      ],
+      "unit": "vocab-office",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-office-p05",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "What does \"minutes\" mean in each sentence?\n\n(1) The meeting took forty minutes.\n(2) Who is going to type the minutes?",
+      "choices": [
+        "(1) a record of a meeting, (2) time",
+        "(1) time, (2) time",
+        "(1) time, (2) a record of a meeting",
+        "(1) time, (2) a list of people"
+      ],
+      "answer": 2,
+      "steps": [
+        "(1) มี forty (40) อยู่ข้างหน้า คือ 40 นาที",
+        "(2) type แปลว่าพิมพ์ สิ่งที่พิมพ์คือเอกสาร จึงเป็นบันทึกการประชุม"
+      ],
+      "trap": "รู้จักความหมายนาทีอย่างเดียว",
+      "why": [
+        "สลับกัน forty เป็นจำนวน จึงเป็นนาที และเวลาพิมพ์ไม่ได้",
+        "ข้อความแรกถูก แต่ type แปลว่าพิมพ์ นาทีพิมพ์ไม่ได้",
+        "มีตัวเลข forty นำหน้าคือนาที ส่วนสิ่งที่พิมพ์ได้คือบันทึกการประชุม",
+        "ข้อความแรกถูก แต่ minutes บอกว่าตกลงอะไรกัน ไม่ใช่รายชื่อคน"
+      ],
+      "unit": "vocab-office",
+      "form": "compare"
+    },
+    {
+      "id": "vocab-office-p06",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "\"The interview has been postponed.\" Which sentence means the same?",
+      "choices": [
+        "There will be no interview at all.",
+        "The interview will be on a later day.",
+        "The interview has just finished.",
+        "The interview was written down."
+      ],
+      "answer": 1,
+      "steps": [
+        "postpone แปลว่าเลื่อนไปวันอื่น (delay, put off)",
+        "ยังไม่ได้ยกเลิก จึงยังจะมีสัมภาษณ์ในวันหลัง"
+      ],
+      "trap": "จำ postpone เป็นยกเลิก",
+      "why": [
+        "ไม่มีเลยคือ cancelled ส่วน postponed ยังไม่ได้ยกเลิก",
+        "postpone แปลว่าเลื่อน ยังมีสัมภาษณ์ แต่เป็นวันอื่น",
+        "จบแล้วคือ finished ส่วน postponed แปลว่ายังไม่เกิด",
+        "จดบันทึกไม่ใช่ความหมายของ postpone"
+      ],
+      "unit": "vocab-office",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-office-p07",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Two people got messages from the office.\n\nArm: \"We have postponed your interview.\"\nBew: \"We are giving you a promotion.\"\n\nWhat do the messages mean?",
+      "choices": [
+        "Arm will have a higher job, and Bew must wait.",
+        "Both of them will have a higher job soon.",
+        "Both of them must come on another day.",
+        "Arm must wait, and Bew will have a higher job."
+      ],
+      "answer": 3,
+      "steps": [
+        "postpone your interview คือเลื่อนวันสัมภาษณ์ อาร์มจึงต้องรอ",
+        "promotion คือได้เลื่อนตำแหน่ง งานของบิวจะสูงขึ้น"
+      ],
+      "trap": "ไทยใช้คำว่าเลื่อนเหมือนกัน จึงสลับสองคำ",
+      "why": [
+        "สลับกัน ไทยใช้ว่าเลื่อนทั้งคู่ แต่เลื่อนตำแหน่งคือ promotion",
+        "อาร์มได้แค่ข่าวว่าวันสัมภาษณ์เปลี่ยน ยังไม่มีเรื่องตำแหน่ง",
+        "ข้อความของบิวไม่ได้พูดถึงวัน พูดถึงตำแหน่งงาน",
+        "postponed คือเลื่อนวัน promotion คือได้เลื่อนตำแหน่ง"
+      ],
+      "unit": "vocab-office",
+      "form": "compare"
+    },
+    {
+      "id": "vocab-office-p08",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "Which sentence is correct?",
+      "choices": [
+        "Let us discuss about the new plan.",
+        "Let us talk the new plan.",
+        "Let us discuss the new plan.",
+        "Let us discuss to the new plan."
+      ],
+      "answer": 2,
+      "steps": [
+        "discuss แปลว่าหารือ ตามด้วยเรื่องได้เลย เช่น discuss the plan",
+        "talk ต้องมี about เช่น talk about the plan"
+      ],
+      "trap": "แปลจากไทยว่าคุยเกี่ยวกับ จึงเติม about หลัง discuss",
+      "why": [
+        "discuss มีความหมายว่าเกี่ยวกับอยู่แล้ว เติม about จึงผิด",
+        "talk ต้องมี about ก่อนเรื่อง คือ talk about the new plan",
+        "discuss ตามด้วยเรื่องได้เลย ไม่ต้องมี about",
+        "discuss ตามด้วยเรื่องเลย ไม่มี to"
+      ],
+      "unit": "vocab-office",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-office-p09",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "All of us need to ______ about the new timetable before Friday.",
+      "choices": [
+        "discuss",
+        "talk",
+        "attend",
+        "submit"
+      ],
+      "answer": 1,
+      "steps": [
+        "เดาเป็นไทยว่า คุยกัน มีสองตัวที่แปลได้คือ talk กับ discuss",
+        "ดูคำที่ติดช่องว่าง คือ about",
+        "talk ใช้กับ about ส่วน discuss ไม่มี about จึงเป็น talk"
+      ],
+      "trap": "ดูแค่ความหมาย ไม่ได้ดูคำว่า about ที่อยู่ติดกัน",
+      "why": [
+        "ความหมายได้ แต่ discuss ไม่ตามด้วย about ต้องเป็น discuss the new timetable",
+        "หลังช่องว่างมี about จึงใช้ talk about (คุยเรื่อง)",
+        "attend คือไปเข้าร่วม ใช้กับประชุมหรือชั้นเรียน ไม่ใช้กับ about",
+        "submit คือส่งเอกสาร ต้องตามด้วยของที่ส่ง ไม่ใช่ about"
+      ],
+      "unit": "vocab-office",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-office-p10",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "Your request is not complete. You forgot to ______ a copy of your ID card to the form.",
+      "choices": [
+        "attach",
+        "attend",
+        "approve",
+        "discuss"
+      ],
+      "answer": 0,
+      "steps": [
+        "รูปแบบคือ ______ a copy ... to the form",
+        "สำเนาบัตรต้องไปพร้อมกับแบบฟอร์ม เดาว่า แนบ คือ attach"
+      ],
+      "trap": "attach กับ attend ขึ้นต้นเหมือนกัน จึงหยิบผิดตัว",
+      "why": [
+        "มี ... to the form ของสองอย่างไปด้วยกัน คือแนบ",
+        "attend คือไปเข้าร่วม ใช้กับประชุมหรือชั้นเรียน ไม่ใช้กับสำเนาบัตร",
+        "approve คืออนุมัติ เป็นหน้าที่ของหัวหน้า ไม่ใช่ของคนยื่นคำขอ",
+        "discuss คือหารือ ใช้กับเรื่อง ไม่ใช้กับ ... to the form"
+      ],
+      "unit": "vocab-office",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-office-p11",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Which part of this e-mail has the wrong word?\n\n\"I attended the computer class yesterday. I also signed the form that you gave me. I have attended it to this e-mail, and I will submit the paper copy on Monday.\"",
+      "choices": [
+        "attended the computer class",
+        "signed the form",
+        "submit the paper copy",
+        "attended it to this e-mail"
+      ],
+      "answer": 3,
+      "steps": [
+        "attended มีสองที่ ที่แรกตามด้วย class (ชั้นเรียน) ถูก",
+        "ที่สองมี it to this e-mail แบบฟอร์มไปกับอีเมล คือแนบ",
+        "แนบคือ attach ต้องแก้เป็น attached"
+      ],
+      "trap": "เห็น attended ถูกที่แรก จึงปล่อยที่สองผ่าน",
+      "why": [
+        "attend a class แปลว่าเข้าเรียน ใช้ถูกแล้ว",
+        "sign แปลว่าเซ็นชื่อ ใช้กับแบบฟอร์มถูกแล้ว",
+        "submit แปลว่าส่งเอกสาร ใช้ถูกแล้ว",
+        "ส่งไฟล์ไปกับอีเมลคือแนบ ต้องเป็น attached it to this e-mail"
+      ],
+      "unit": "vocab-office",
+      "form": "error"
+    },
+    {
+      "id": "vocab-office-p12",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "Mr Dam resigned last Friday, and that was his last day. What is true this week?",
+      "choices": [
+        "He has to write his name again.",
+        "He is now the head of the office.",
+        "He does not work there any more.",
+        "He is at home because he is ill."
+      ],
+      "answer": 2,
+      "steps": [
+        "resign แปลว่าลาออก (leave a job)",
+        "วันศุกร์เป็นวันสุดท้าย สัปดาห์นี้จึงไม่ได้ทำงานที่นั่นแล้ว"
+      ],
+      "trap": "เห็น sign ข้างใน จึงแปลว่าเซ็นใหม่",
+      "why": [
+        "ดูเหมือน re กับ sign แต่ resign ไม่ได้แปลว่าเซ็นอีกครั้ง",
+        "ได้ตำแหน่งสูงขึ้นคือ promotion ไม่ใช่ resign",
+        "resign แปลว่าลาออก สัปดาห์นี้เขาจึงไม่ได้ทำที่นั่นแล้ว",
+        "ลาป่วยแล้วยังกลับมาทำงานได้ แต่ resign คือออกจากงาน"
+      ],
+      "unit": "vocab-office",
+      "form": "case"
+    },
+    {
+      "id": "vocab-office-p13",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.office",
+      "stem": "She wrote a letter that said, \"I have decided to ______.\" Then she ______ it at the bottom and gave it to the director.",
+      "choices": [
+        "sign / resigned",
+        "resign / signed",
+        "resign / attended",
+        "attend / signed"
+      ],
+      "answer": 1,
+      "steps": [
+        "at the bottom คือด้านล่างของจดหมาย ตรงนั้นเราเซ็นชื่อ คือ signed",
+        "เรื่องที่ตัดสินใจแล้วเขียนถึงผู้อำนวยการ และจบประโยคได้เลย คือ resign (ลาออก)"
+      ],
+      "trap": "sign กับ resign หน้าตาใกล้กัน จึงสลับช่อง",
+      "why": [
+        "สลับกัน ท้ายจดหมายคือที่เซ็นชื่อ ส่วนสิ่งที่ตัดสินใจบอกผู้อำนวยการคือลาออก",
+        "ตัดสินใจลาออก (resign) แล้วเซ็นชื่อท้ายจดหมาย (signed)",
+        "ช่องแรกถูก แต่ attended คือไปเข้าร่วม ใช้กับจดหมายไม่ได้",
+        "ช่องหลังถูก แต่ attend ต้องบอกว่าเข้าร่วมอะไร ประโยคจบตรงนั้นไม่ได้"
+      ],
+      "unit": "vocab-office",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-office-p14",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Put these events in the order that makes sense.\n\n(1) Ten applicants came for an interview.\n(2) Somchai resigned.\n(3) The office put up a notice about the vacancy.\n(4) Our new colleague started work.",
+      "choices": [
+        "(3), (2), (1), (4)",
+        "(2), (1), (3), (4)",
+        "(2), (3), (4), (1)",
+        "(2), (3), (1), (4)"
+      ],
+      "answer": 3,
+      "steps": [
+        "resign คือลาออก ทำให้เกิด vacancy คือตำแหน่งว่าง",
+        "ประกาศแล้วจึงมี applicants คือผู้สมัครมาสัมภาษณ์",
+        "คนที่ได้งานจึงมาเป็น colleague คือเพื่อนร่วมงาน"
+      ],
+      "trap": "สลับ vacancy กับ applicant จึงเรียงสองเหตุการณ์นี้ผิด",
+      "why": [
+        "ต้องมีคนลาออก (resigned) ก่อน จึงมีตำแหน่งว่างให้ประกาศ",
+        "ผู้สมัคร (applicants) จะมาได้ต้องเห็นประกาศตำแหน่งว่างก่อน",
+        "new colleague คือคนที่ได้งานแล้ว ต้องผ่านการสัมภาษณ์ก่อน",
+        "มีคนลาออก จึงมีตำแหน่งว่าง ประกาศ สัมภาษณ์ แล้วได้เพื่อนร่วมงานใหม่"
+      ],
+      "unit": "vocab-office",
+      "form": "order"
+    },
+    {
+      "id": "vocab-office-p15",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Nuch wants to go to a training course. She fills in a travel request. Who approves it?",
+      "choices": [
+        "Nuch, who gives the form to the office",
+        "the clerk, who puts the form in a file",
+        "the director, who says yes or no to it",
+        "a colleague, who reads the form for mistakes"
+      ],
+      "answer": 2,
+      "steps": [
+        "approve แปลว่าอนุมัติ ต้องเป็นคนที่มีอำนาจตกลงให้ทำได้",
+        "คนขอเป็นฝ่าย submit (ส่ง) ผู้อำนวยการเป็นฝ่าย approve"
+      ],
+      "trap": "คิดว่าใครแตะเอกสารก่อนก็เป็นคนอนุมัติ",
+      "why": [
+        "นุชเป็นคนส่ง ตรงกับ submit ไม่ใช่ approve",
+        "เก็บเข้าแฟ้มไม่ได้ตัดสินว่าให้ไปหรือไม่",
+        "approve คืออนุมัติ คนที่มีอำนาจตอบว่าได้หรือไม่ได้เป็นคนทำ",
+        "อ่านหาที่ผิดคือช่วยตรวจ ยังไม่ใช่การอนุมัติ"
+      ],
+      "unit": "vocab-office",
+      "form": "case"
+    },
+    {
+      "id": "vocab-office-p16",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "The director approved our plan. What did she say about it?",
+      "choices": [
+        "\"I need another week to think.\"",
+        "\"Please write it again for me.\"",
+        "\"Sorry, we do not have the money.\"",
+        "\"Good. You can start on Monday.\""
+      ],
+      "answer": 3,
+      "steps": [
+        "approve แปลว่าอนุมัติ ตกลงให้ทำ (agree to)",
+        "คำพูดที่ให้เริ่มงานได้ มีประโยคเดียว คือ You can start on Monday."
+      ],
+      "trap": "คิดว่าได้คุยกับผู้อำนวยการแล้วแปลว่าอนุมัติ",
+      "why": [
+        "ยังคิดอยู่ แปลว่ายังไม่อนุมัติ",
+        "ให้เขียนใหม่ แปลว่ายังไม่ผ่าน",
+        "ไม่มีเงินให้ คือไม่อนุมัติ",
+        "ให้เริ่มงานได้ คืออนุมัติแล้ว"
+      ],
+      "unit": "vocab-office",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-office-p17",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "The deadline for the forms is 10 May. Five forms came in: on 7 May, 9 May, 10 May, 11 May and 14 May. How many of them were NOT late?",
+      "choices": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "answer": 1,
+      "steps": [
+        "deadline แปลว่ากำหนดส่ง วันสุดท้ายคือ 10 May",
+        "7, 9 และ 10 May ยังไม่เลยกำหนด ส่วน 11 และ 14 May เลยแล้ว",
+        "จึงมีสามใบที่ไม่สาย"
+      ],
+      "trap": "ไม่นับวันสุดท้าย จึงได้แค่สอง",
+      "why": [
+        "วันที่ 10 เป็นวันสุดท้าย ส่งวันนั้นยังทัน ต้องนับด้วย",
+        "7, 9 และ 10 พฤษภาคมยังทัน วันที่ 10 คือวันสุดท้ายที่ส่งได้",
+        "วันที่ 11 เลยกำหนดไปหนึ่งวันแล้ว นับไม่ได้",
+        "deadline คือวันสุดท้าย ส่งหลังจากนั้นถือว่าสาย วันที่ 11 และ 14 จึงไม่ทัน"
+      ],
+      "unit": "vocab-office",
+      "form": "count"
+    },
+    {
+      "id": "vocab-office-p18",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.office",
+      "stem": "Ning writes \"DRAFT\" at the top of her letter before she shows it to her colleague. Why?",
+      "choices": [
+        "Because the director has signed it",
+        "Because she may still change it",
+        "Because it is past the last day",
+        "Because there is a photo with it"
+      ],
+      "answer": 1,
+      "steps": [
+        "draft แปลว่าฉบับร่าง ยังไม่ใช่ฉบับจริง",
+        "เขียนไว้เพื่อบอกคนอ่านว่ายังแก้ได้"
+      ],
+      "trap": "สลับ draft กับ deadline เพราะขึ้นต้นด้วย d ทั้งคู่",
+      "why": [
+        "ถ้าเซ็นแล้วคือฉบับจริง ไม่ใช่ฉบับร่าง",
+        "draft คือฉบับร่าง ยังแก้ได้",
+        "วันสุดท้ายคือ deadline ไม่เกี่ยวกับคำว่า draft",
+        "มีรูปไปด้วยคือแนบ ใช้ attach ไม่ใช่ draft"
+      ],
+      "unit": "vocab-office",
+      "form": "reason"
+    },
+    {
+      "id": "vocab-office-p19",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "There is only one ______ in our section, but we already have sixty ______ for it.",
+      "choices": [
+        "vacancy / applicants",
+        "applicant / vacancies",
+        "vacancy / colleagues",
+        "salary / applicants"
+      ],
+      "answer": 0,
+      "steps": [
+        "but บอกว่าที่มีน้อย แต่คนมาก",
+        "สิ่งที่มีหนึ่งคือตำแหน่งว่าง (vacancy) คนหกสิบคนที่อยากได้คือผู้สมัคร (applicants)"
+      ],
+      "trap": "สองคำนี้อยู่ในเรื่องเดียวกัน จึงวางสลับช่อง",
+      "why": [
+        "ตำแหน่งว่างหนึ่งที่ แต่มีผู้สมัครแล้วหกสิบคน",
+        "สลับกัน ที่มีหนึ่งคือตำแหน่งว่าง ที่มีหกสิบคือคน และ for it คือมาสมัครตำแหน่งนั้น",
+        "ช่องแรกถูก แต่ colleagues คือเพื่อนร่วมงาน ไม่ใช่คนที่มาสมัคร",
+        "ช่องหลังถูก แต่คนสมัครเข้าตำแหน่ง ไม่ได้สมัครเงินเดือน"
+      ],
+      "unit": "vocab-office",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-office-p20",
+      "skill": "en-vocabulary",
+      "level": 1,
+      "pattern": "en-vocabulary.office",
+      "stem": "Which group has only people?",
+      "choices": [
+        "applicant, colleague, supervisor",
+        "applicant, vacancy, supervisor",
+        "colleague, budget, applicant",
+        "supervisor, minutes, colleague"
+      ],
+      "answer": 0,
+      "steps": [
+        "ถามทีละคำว่าเป็นคน เงิน หรือเอกสาร",
+        "vacancy เป็นที่ว่าง budget เป็นเงิน minutes เป็นเอกสาร",
+        "กลุ่มที่เหลือเป็นคนครบสามคำ"
+      ],
+      "trap": "เห็นสองคำเป็นคน แล้วไม่ได้ตรวจอีกคำ",
+      "why": [
+        "ผู้สมัคร เพื่อนร่วมงาน หัวหน้างาน เป็นคนทั้งหมด",
+        "vacancy คือตำแหน่งว่าง เป็นที่ว่าง ไม่ใช่คน",
+        "budget คืองบประมาณ เป็นเงิน ไม่ใช่คน",
+        "minutes คือบันทึกการประชุม เป็นเอกสาร ไม่ใช่คน"
+      ],
+      "unit": "vocab-office",
+      "form": "match"
+    },
+    {
+      "id": "vocab-office-p21",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "Fon gives me my work every morning, checks it in the afternoon, and tells me what to do better. Who is Fon?",
+      "choices": [
+        "my colleague",
+        "an applicant",
+        "my supervisor",
+        "my vacancy"
+      ],
+      "answer": 2,
+      "steps": [
+        "ฝนให้งาน ตรวจงาน และบอกว่าควรแก้อะไร",
+        "คนที่ดูแลงานเราคือ supervisor (หัวหน้างาน)"
+      ],
+      "trap": "คิดว่าทำงานที่เดียวกัน จึงตอบ colleague",
+      "why": [
+        "colleague คือเพื่อนร่วมงาน ทำงานด้วยกัน แต่ไม่ได้สั่งและตรวจงานเราทุกวัน",
+        "applicant คือคนที่มาสมัครงาน ยังไม่ได้ทำงานที่นี่",
+        "คนที่สั่งงาน ตรวจงาน และดูแลงานเรา คือ supervisor",
+        "vacancy คือตำแหน่งว่าง ไม่ใช่คน"
+      ],
+      "unit": "vocab-office",
+      "form": "case"
+    },
+    {
+      "id": "vocab-office-p22",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "What is the difference between these two sentences?\n\n(1) His salary is 30,000 baht.\n(2) The budget for the party is 30,000 baht.",
+      "choices": [
+        "(1) is money that he gets, and (2) is money to spend on the party.",
+        "(1) is money to spend on the party, and (2) is money that he gets.",
+        "(1) is money that he pays, and (2) is money that the guests get.",
+        "There is no difference, because both are 30,000 baht."
+      ],
+      "answer": 0,
+      "steps": [
+        "salary คือเงินเดือน คนหนึ่งได้รับทุกเดือน",
+        "budget คืองบประมาณ ตั้งไว้ใช้ทำงานหนึ่ง มี for the party บอก"
+      ],
+      "trap": "ดูแค่ว่าเป็นเงินและจำนวนเท่ากัน",
+      "why": [
+        "salary คือเงินเดือนของคน budget คือเงินที่ตั้งไว้ใช้กับงานหนึ่ง",
+        "สลับกัน for the party อยู่ในประโยคที่สอง",
+        "salary เป็นเงินที่เขาได้ ไม่ใช่จ่าย และงบไม่ได้แจกให้แขก",
+        "จำนวนเท่ากัน แต่เป็นเงินของคนละเรื่อง"
+      ],
+      "unit": "vocab-office",
+      "form": "compare"
+    },
+    {
+      "id": "vocab-office-p23",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "Non wrote to his mother: \"I like my new job. My supervisor is kind, my colleagues are funny, and I get a good budget at the end of every month.\" Which word should he use in place of \"budget\"?",
+      "choices": [
+        "promotion",
+        "vacancy",
+        "deadline",
+        "salary"
+      ],
+      "answer": 3,
+      "steps": [
+        "at the end of every month คือทุกสิ้นเดือน",
+        "สิ่งที่ลูกจ้างได้ทุกสิ้นเดือนคือเงินเดือน salary",
+        "budget คือเงินที่ตั้งไว้ใช้ทำงาน ไม่ใช่เงินของนนท์"
+      ],
+      "trap": "เห็นว่าเป็นเงินเหมือนกัน จึงไม่สะดุดกับ budget",
+      "why": [
+        "promotion คือได้เลื่อนตำแหน่ง ไม่มีใครได้เลื่อนทุกเดือน",
+        "vacancy คือตำแหน่งว่าง นนท์ได้งานแล้ว",
+        "deadline คือกำหนดส่งงาน ไม่ใช่สิ่งดีที่จะเขียนบอกแม่ว่าได้มา",
+        "เงินที่คนทำงานได้ทุกสิ้นเดือนคือ salary (เงินเดือน)"
+      ],
+      "unit": "vocab-office",
+      "form": "error"
+    },
+    {
+      "id": "vocab-office-p24",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "We cannot buy the big screen this year. It costs 90,000 baht, but our ______ for new equipment is only 60,000.",
+      "choices": [
+        "budget",
+        "salary",
+        "deadline",
+        "draft"
+      ],
+      "answer": 0,
+      "steps": [
+        "จอราคา 90,000 แต่มีแค่ 60,000 ช่องว่างจึงเป็นเงินที่ใช้ได้",
+        "for new equipment คือสำหรับซื้ออุปกรณ์ใหม่ เงินที่ตั้งไว้ใช้คือ budget"
+      ],
+      "trap": "เห็นว่าเป็นเงินแล้วเลือก salary",
+      "why": [
+        "เงินที่ตั้งไว้ซื้ออุปกรณ์คืองบประมาณ มี for new equipment บอก",
+        "salary คือเงินเดือนของคน ไม่ได้ตั้งไว้ซื้ออุปกรณ์",
+        "deadline คือวันสุดท้ายที่ส่งได้ ไม่ใช่จำนวนเงิน",
+        "draft คือฉบับร่าง เป็นเอกสาร ไม่ใช่จำนวนเงิน"
+      ],
+      "unit": "vocab-office",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-office-p25",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "Ann got a promotion last month. What has changed?",
+      "choices": [
+        "She now works for another company.",
+        "Her meeting is now on a later day.",
+        "She now has fewer days to finish a job.",
+        "She is now the head of her section."
+      ],
+      "answer": 3,
+      "steps": [
+        "promotion แปลว่าการได้เลื่อนตำแหน่ง",
+        "ได้เป็นหัวหน้าส่วนคือตำแหน่งสูงขึ้น"
+      ],
+      "trap": "ไทยใช้คำว่าเลื่อน จึงนึกถึงเลื่อนวัน",
+      "why": [
+        "ไปทำที่อื่นต้องลาออกก่อน คือ resign",
+        "เลื่อนวันประชุมคือ postpone คนละเรื่องกับเลื่อนตำแหน่ง",
+        "วันส่งงานเร็วขึ้นเกี่ยวกับ deadline ไม่ใช่ promotion",
+        "promotion คือได้เลื่อนตำแหน่งสูงขึ้น จากเดิมมาเป็นหัวหน้าส่วน"
+      ],
+      "unit": "vocab-office",
+      "form": "reverse"
+    },
+    {
+      "id": "vocab-office-p26",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Who is delegating?",
+      "choices": [
+        "Mr Chai plans the timetable himself after work.",
+        "Mr Chai and Nok talk about the timetable at lunch.",
+        "Mr Chai asks Nok to plan the timetable for him.",
+        "Mr Chai asks his own boss to check the timetable."
+      ],
+      "answer": 2,
+      "steps": [
+        "delegate แปลว่ามอบงานของตัวเองให้คนอื่นทำแทน",
+        "ต้องมีงานของคนหนึ่ง แล้วอีกคนรับไปทำ",
+        "คุณชัยให้นกทำตารางแทนเขา (for him) จึงตรง"
+      ],
+      "trap": "เห็นว่ามีสองคนเกี่ยวข้องกับงาน ก็คิดว่า delegate",
+      "why": [
+        "ทำเองทั้งหมด ไม่ได้มอบให้ใคร",
+        "แค่คุยกันคือ discuss ยังไม่มีใครรับงานไปทำ",
+        "เป็นงานของคุณชัย แล้วให้นกทำแทน คือ delegate",
+        "ให้หัวหน้าตรวจงาน ไม่ใช่มอบงานตัวเองให้คนอื่นทำแทน"
+      ],
+      "unit": "vocab-office",
+      "form": "case"
+    },
+    {
+      "id": "vocab-office-p27",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Good supervisors do not do everything themselves. They know which jobs to DELEGATE. The word \"DELEGATE\" is closest in meaning to ______.",
+      "choices": [
+        "do on another day",
+        "give to someone else",
+        "talk about together",
+        "say yes to"
+      ],
+      "answer": 1,
+      "steps": [
+        "ประโยคแรกเป็นคำใบ้ หัวหน้าที่ดีไม่ทำทุกอย่างเอง",
+        "จึงต้องรู้ว่างานไหนควรมอบให้คนอื่น",
+        "วางแทนได้ว่า They know which jobs to give to someone else."
+      ],
+      "trap": "ไม่อ่านประโยคแรก จึงเดาจากคำเดียว",
+      "why": [
+        "ทำวันอื่นคือ postpone (เลื่อน) ไม่ใช่ delegate",
+        "delegate คือมอบงานให้คนอื่นทำแทน ประโยคแรกก็บอกว่าไม่ทำทุกอย่างเอง",
+        "คุยกันคือ discuss ยังไม่ได้ให้ใครทำ",
+        "ตอบตกลงคือ approve (อนุมัติ)"
+      ],
+      "unit": "vocab-office",
+      "form": "choose"
+    },
+    {
+      "id": "vocab-office-p28",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.office",
+      "stem": "Read this, then look at the three statements.\n\n\"Monday's meeting was postponed until Thursday because the supervisor was ill. On Thursday, ten people attended and discussed the budget. Dao sent out the minutes on Friday.\"\n\n(1) Ten people met on Monday.\n(2) The people at the meeting talked about money.\n(3) Dao's paper says what was agreed.\n\nWhich statements are true?",
+      "choices": [
+        "(2) and (3) only",
+        "(1) and (2) only",
+        "(1) and (3) only",
+        "(1), (2) and (3)"
+      ],
+      "answer": 0,
+      "steps": [
+        "postponed until Thursday ประชุมจึงเกิดวันพฤหัส ไม่ใช่วันจันทร์ (1) ไม่จริง",
+        "budget คือเงินที่ตั้งไว้ใช้ discuss the budget จึงเป็นการคุยเรื่องเงิน (2) จริง",
+        "minutes คือบันทึกว่าตกลงอะไรกัน (3) จริง"
+      ],
+      "trap": "เห็น Monday's meeting แล้วคิดว่าประชุมวันจันทร์",
+      "why": [
+        "discussed the budget คือคุยเรื่องงบ และ minutes บอกว่าตกลงอะไร ส่วนประชุมอยู่วันพฤหัส",
+        "(1) ไม่จริง postponed until Thursday คือเลื่อนไปวันพฤหัส และ (3) ที่ตัดออกไปนั้นจริง",
+        "(1) ไม่จริง postponed until Thursday คือเลื่อนไปวันพฤหัส และ (2) ที่ตัดออกไปนั้นจริง",
+        "(1) ไม่จริง วันจันทร์ไม่ได้ประชุม เพราะเลื่อนไปวันพฤหัส"
+      ],
+      "unit": "vocab-office",
+      "form": "statements"
+    },
+    {
+      "id": "vocab-office-p29",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Look at these three sentences.\n\n(1) We discussed the prices this morning.\n(2) We talked the prices this morning.\n(3) We attached the prices to our letter.\n\nWhich of them are correct?",
+      "choices": [
+        "(1) and (2) only",
+        "(2) and (3) only",
+        "(1), (2) and (3)",
+        "(1) and (3) only"
+      ],
+      "answer": 3,
+      "steps": [
+        "(1) discuss + เรื่อง ถูก ไม่ต้องมี about",
+        "(2) talk ต้องมี about จึงผิด",
+        "(3) attach the prices to our letter แนบราคาไปกับจดหมาย ถูก"
+      ],
+      "trap": "จำได้ว่าไม่ต้องมี about แต่เอาไปใช้กับ talk ด้วย",
+      "why": [
+        "(2) ผิด talk ต้องมี about และ (3) ที่ตัดออกไปนั้นถูก",
+        "(2) ผิด talk ต้องมี about และ (1) ที่ตัดออกไปนั้นถูก",
+        "(2) ต้องเป็น talked about the prices",
+        "discuss ตามด้วยเรื่องได้เลย attach ... to ใช้ถูก ส่วน (2) ขาด about"
+      ],
+      "unit": "vocab-office",
+      "form": "statements"
+    },
+    {
+      "id": "vocab-office-p30",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.office",
+      "stem": "The staff will meet on Wednesday. Which of these is NOT something that happens before the meeting?",
+      "choices": [
+        "Dao asks people which topics they want to add.",
+        "Dao sends the agenda to everyone in the section.",
+        "Dao finds a bigger room for twenty people.",
+        "Dao writes down in the minutes what people agreed."
+      ],
+      "answer": 3,
+      "steps": [
+        "โจทย์ถามหาสิ่งที่ไม่ได้เกิดก่อนประชุม",
+        "what people agreed คือสิ่งที่ตกลงกันแล้ว จะมีได้ต้องประชุมจบก่อน",
+        "อีกสามอย่างเป็นการเตรียมประชุม"
+      ],
+      "trap": "ลืมคำว่า NOT แล้วเลือกเรื่อง agenda",
+      "why": [
+        "ถามหัวข้อเพิ่มเพื่อทำ agenda เกิดก่อนประชุม",
+        "agenda คือรายการเรื่องที่จะคุย ส่งก่อนประชุม",
+        "หาห้องต้องทำก่อนวันประชุม",
+        "minutes คือบันทึกว่าตกลงอะไร ต้องประชุมก่อนจึงเขียนได้"
+      ],
+      "unit": "vocab-office",
+      "form": "not"
+    },
+    {
+      "id": "vocab-office-p31",
+      "skill": "en-vocabulary",
+      "level": 2,
+      "pattern": "en-vocabulary.office",
+      "stem": "Which sentence does NOT make sense?",
+      "choices": [
+        "The applicant answered every question well.",
+        "The vacancy is in the finance section.",
+        "The vacancy answered every question well.",
+        "The applicant waited outside for an hour."
+      ],
+      "answer": 2,
+      "steps": [
+        "vacancy คือที่ว่างรอคนมาทำ ไม่ใช่คน",
+        "applicant คือคนที่มาสมัคร",
+        "ตอบคำถามเป็นสิ่งที่คนทำ vacancy จึงตอบไม่ได้"
+      ],
+      "trap": "เห็นสองคำนี้อยู่ในเรื่องสมัครงาน จึงคิดว่าใช้แทนกันได้",
+      "why": [
+        "applicant คือผู้สมัคร เป็นคน ตอบคำถามได้",
+        "vacancy คือตำแหน่งว่าง อยู่ในฝ่ายการเงินได้ ประโยคนี้ใช้ได้",
+        "vacancy คือตำแหน่งว่าง ตอบคำถามไม่ได้ โจทย์ถามหาประโยคนี้",
+        "ผู้สมัครเป็นคน รออยู่ข้างนอกได้ ประโยคนี้ใช้ได้"
+      ],
+      "unit": "vocab-office",
+      "form": "not"
+    },
+    {
+      "id": "vocab-office-p32",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Which two words go together in the right way?",
+      "choices": [
+        "sign a deadline",
+        "attend a salary",
+        "fill a vacancy",
+        "resign a photo"
+      ],
+      "answer": 2,
+      "steps": [
+        "sign ใช้กับเอกสาร attend ใช้กับประชุมหรือชั้นเรียน resign ใช้กับงาน",
+        "vacancy คือตำแหน่งว่าง ต้องหาคนมาลง คือ fill"
+      ],
+      "trap": "แปลทีละคำแล้วไม่ได้ถามว่าทำแบบนั้นได้จริงไหม",
+      "why": [
+        "deadline เป็นวันหรือเวลา เซ็นชื่อลงไปไม่ได้",
+        "attend ใช้กับประชุมหรือชั้นเรียน ไม่ใช้กับเงินเดือน",
+        "fill a vacancy คือหาคนมาลงตำแหน่งว่าง เป็นคู่ที่ใช้จริง",
+        "resign คือลาออก ถ้าจะส่งรูปไปด้วยต้องใช้ attach"
+      ],
+      "unit": "vocab-office",
+      "form": "match"
+    },
+    {
+      "id": "vocab-office-p33",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Half of the staff were ill, so we ______ the meeting. A week later, everyone was well again and ______ it.",
+      "choices": [
+        "postponed / attached",
+        "resigned / attended",
+        "attended / postponed",
+        "postponed / attended"
+      ],
+      "answer": 3,
+      "steps": [
+        "so บอกผลของการที่คนป่วยครึ่งหนึ่ง เดาว่า เลื่อน คือ postponed",
+        "A week later ทุกคนหายแล้ว จึงมาเข้าร่วม คือ attended"
+      ],
+      "trap": "จำ attend กับ attach สลับกัน",
+      "why": [
+        "ช่องแรกถูก แต่ attached คือแนบ ต้องมีของสองอย่าง",
+        "ช่องหลังถูก แต่ resigned คือลาออกจากงาน ไม่ใช้กับประชุม",
+        "สลับกัน ป่วยครึ่งหนึ่งจึงต้องเลื่อน และหายแล้วจึงมาประชุม",
+        "เลื่อนประชุมไปก่อน (postponed) อีกสัปดาห์ทุกคนมาเข้าร่วม (attended)"
+      ],
+      "unit": "vocab-office",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-office-p34",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.office",
+      "stem": "Please do not print the notice yet. The director has read the ______, but she has not ______ it.",
+      "choices": [
+        "draft / resigned",
+        "draft / approved",
+        "deadline / approved",
+        "minutes / attended"
+      ],
+      "answer": 1,
+      "steps": [
+        "ยังห้ามพิมพ์ แปลว่ายังไม่ใช่ฉบับจริง สิ่งที่ผู้อำนวยการอ่านจึงเป็น draft (ฉบับร่าง)",
+        "but ... not บอกว่าขาดอะไรอยู่ คือยังไม่ approved (อนุมัติ)"
+      ],
+      "trap": "ดูช่องแรกอย่างเดียว แล้วไม่ตรวจช่องหลัง",
+      "why": [
+        "ช่องแรกถูก แต่ resigned คือลาออก ไม่ใช่สิ่งที่ทำกับประกาศ",
+        "อ่านฉบับร่างแล้ว แต่ยังไม่อนุมัติ จึงยังพิมพ์ไม่ได้",
+        "ช่องหลังถูก แต่ deadline เป็นวันสุดท้าย ไม่ใช่เอกสารที่อ่าน",
+        "minutes คือบันทึกการประชุม ไม่ใช่ประกาศ และ attended ใช้กับเอกสารไม่ได้"
+      ],
+      "unit": "vocab-office",
+      "form": "gap"
+    },
+    {
+      "id": "vocab-office-p35",
+      "skill": "en-vocabulary",
+      "level": 4,
+      "pattern": "en-vocabulary.office",
+      "stem": "A asks, \"Have you read the agenda?\" Which answer shows that B knows what an agenda is?",
+      "choices": [
+        "\"Yes. It says that everyone agreed to the plan last week.\"",
+        "\"Yes. It went into my bank account this morning.\"",
+        "\"Yes. I would like to add one more topic before we start.\"",
+        "\"Yes. She helps me with my reports every day.\""
+      ],
+      "answer": 2,
+      "steps": [
+        "agenda แปลว่ารายการเรื่องที่จะคุย มีก่อนประชุม",
+        "add one more topic before we start คือเพิ่มหัวข้อก่อนเริ่ม เข้ากับ agenda",
+        "everyone agreed last week เป็นเรื่องที่ตกลงแล้ว เข้ากับ minutes"
+      ],
+      "trap": "agenda กับ minutes เป็นเอกสารประชุมเหมือนกัน จึงสลับก่อนกับหลัง",
+      "why": [
+        "บอกว่าตกลงอะไรไปแล้วคือ minutes",
+        "เงินเข้าบัญชีคือ salary",
+        "agenda คือรายการเรื่องที่จะคุย จึงขอเพิ่มหัวข้อก่อนเริ่มได้",
+        "คนที่ช่วยงานกันคือ colleague"
+      ],
+      "unit": "vocab-office",
+      "form": "case"
+    },
+    {
+      "id": "vocab-office-p36",
+      "skill": "en-vocabulary",
+      "level": 3,
+      "pattern": "en-vocabulary.office",
+      "stem": "Ten people attended the meeting, but only three of them discussed the plan. How many people were there but did not talk about the plan?",
+      "choices": [
+        "Seven",
+        "Three",
+        "Ten",
+        "Thirteen"
+      ],
+      "answer": 0,
+      "steps": [
+        "attended แปลว่าไปเข้าร่วม มีสิบคนในห้อง",
+        "discussed แปลว่าคุยกันเรื่องแผน มีสามคนจากสิบคนนั้น",
+        "10 - 3 = 7 คนที่อยู่แต่ไม่ได้คุยเรื่องแผน"
+      ],
+      "trap": "แปล attended ไม่ออก จึงหยิบตัวเลขในประโยคมาตอบ",
+      "why": [
+        "เข้าร่วมสิบคน คุยเรื่องแผนสามคน เหลือเจ็ดคนที่อยู่แต่ไม่ได้คุย",
+        "สามคนคือคนที่คุยเรื่องแผน (discussed) โจทย์ถามคนที่ไม่ได้คุย",
+        "สิบคนคือคนที่มาทั้งหมด (attended) รวมสามคนที่คุยด้วย",
+        "only three of them คือสามคนในสิบคนนั้น ไม่ใช่คนเพิ่ม"
+      ],
+      "unit": "vocab-office",
+      "form": "count"
+    }
+  ]
+}

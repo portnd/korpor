@@ -615,6 +615,21 @@
         "id": "etr-text-20",
         "title": "Notice: Parcels for staff",
         "text": "When a parcel arrives for you, the front desk will send you a message. Please show your staff card when you collect it. If you do not come within seven days, we will send the parcel back, unless you have told us that you are away. Food is kept for one day only, because we have no fridge. Please do not ask us to pay for your parcels."
+      },
+      {
+        "id": "etr-y1",
+        "title": "Letter: Your kettle",
+        "text": "Dear Ms Pranom,\n\nThank you for sending us your kettle. We have tested it, and there is nothing wrong with it. The lid does not close, however, if there is too much water inside. The red line shows the most that you should put in. We are sending the kettle back to you tomorrow, and you do not have to pay for this.\n\nYours sincerely,\nCustomer Service"
+      },
+      {
+        "id": "etr-y2",
+        "title": "Notice: Evening classes",
+        "text": "There are three evening classes this term. The cooking class and the sewing class are full. There are still six places in the English class, which is only for people who have never studied English before. It costs 300 baht, and people over 60 pay half. If you would like to join, come to the office before Friday. You cannot join by phone."
+      },
+      {
+        "id": "etr-y3",
+        "title": "Article: Two bakeries",
+        "text": "There are two bakeries in our street. The one on the corner is older, and its bread is cheaper. The one beside the bank bakes twice a day, so you can get warm bread at four in the afternoon. Both of them are closed on Mondays. My mother buys her bread at the corner, but my father likes the other one because he can sit down and drink coffee there."
       }
     ],
     "items": [
@@ -1157,6 +1172,281 @@
           "ตรงกับเรื่อง \"Please do not ask us to pay for your parcels\"",
           "ผิดที่ All เพราะ \"Food is kept for one day only\" ของกินเก็บแค่วันเดียว"
         ]
+      },
+      {
+        "id": "en-true-t01",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-y1",
+        "stem": "According to the letter, which statement is TRUE?",
+        "choices": [
+          "Ms Pranom should fill the kettle above the line.",
+          "Ms Pranom will get a new kettle tomorrow.",
+          "Nothing is broken on Ms Pranom's kettle.",
+          "Ms Pranom will have to pay for the repair."
+        ],
+        "answer": 2,
+        "steps": [
+          "\"there is nothing wrong with it\" แปลว่าไม่มีอะไรเสีย",
+          "ฝาปิดไม่ลงเพราะใส่น้ำมากไป ไม่ใช่เพราะฝาเสีย",
+          "ข้อที่บอกว่าไม่มีอะไรเสียจึงได้ T อีกสามข้อขัดกับจดหมาย"
+        ],
+        "trap": "เห็นว่าฝาปิดไม่ลง แล้วคิดว่ากาเสีย ต้องซ่อมและต้องจ่าย",
+        "why": [
+          "เส้นแดงคือมากที่สุดที่ใส่ได้ \"the most that you should put in\" ห้ามเกินเส้น",
+          "พรุ่งนี้ส่งกาใบเดิมคืน ไม่ใช่ใบใหม่",
+          "\"there is nothing wrong with it\" ไม่มีอะไรเสีย พูดด้วยคำอื่นแต่เรื่องเดียวกัน",
+          "ไม่ได้ซ่อมอะไร และบอกว่า \"you do not have to pay for this\" ไม่ต้องจ่าย"
+        ],
+        "form": "choose"
+      },
+      {
+        "id": "en-true-t02",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-y2",
+        "stem": "Who can still join an evening class?",
+        "choices": [
+          "Oil, 40, who wants to learn to make dresses",
+          "Lek, 65, who has never studied English",
+          "Mai, 30, who wants to learn to cook",
+          "Non, 25, who studied English for six years"
+        ],
+        "answer": 1,
+        "steps": [
+          "คลาสที่ยังเหลือที่มีแค่ภาษาอังกฤษ",
+          "วงคำว่า only คลาสนี้รับเฉพาะคนที่ไม่เคยเรียนอังกฤษ",
+          "เทียบทีละคน เหลือคนเดียวที่ไม่เคยเรียน"
+        ],
+        "trap": "เห็นว่าสนใจภาษาอังกฤษก็คิดว่าเข้าได้ ไม่ได้ดูคำว่า never",
+        "why": [
+          "ตัดเสื้ออยู่ในคลาสเย็บผ้า ซึ่งเต็มแล้ว",
+          "เริ่มจากศูนย์ ตรงกับคลาสอังกฤษที่ยังเหลือที่ ส่วนอายุมีผลแค่จ่ายครึ่งราคา",
+          "คลาสทำอาหารเต็มแล้ว",
+          "คลาสนี้ \"only for people who have never studied English before\" เขาเรียนมาแล้ว"
+        ],
+        "form": "case"
+      },
+      {
+        "id": "en-true-t03",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-y2",
+        "stem": "(1) A woman of 70 will pay 150 baht for the English class.\n(2) Every evening class costs 300 baht.\n(3) The office is closed on Friday.\n(4) People have to go to the office to join.\nHow many of these statements are true, according to the notice?",
+        "choices": [
+          "One",
+          "Four",
+          "Three",
+          "Two"
+        ],
+        "answer": 3,
+        "steps": [
+          "(1) \"people over 60 pay half\" ครึ่งของ 300 คือ 150 ได้ T",
+          "(2) It costs 300 baht, It คือคลาสอังกฤษ คลาสอื่นไม่ได้บอกราคา ได้ ? (3) before Friday ไม่ได้แปลว่าปิดวันศุกร์ ได้ ?",
+          "(4) ให้มาที่สำนักงาน และสมัครทางโทรศัพท์ไม่ได้ ได้ T รวมสองข้อ"
+        ],
+        "trap": "อ่าน before Friday ว่าวันศุกร์ปิด",
+        "why": [
+          "อาจเห็นแค่ข้อเดียว ลองดู (4) ให้มาที่สำนักงานและ \"You cannot join by phone\"",
+          "(3) ประกาศบอกให้มาก่อนวันศุกร์ ไม่ได้บอกว่าวันศุกร์ปิด",
+          "อาจนับ (2) ด้วย แต่ราคา 300 บาทเป็นของคลาสอังกฤษเท่านั้น",
+          "(1) อายุเกิน 60 จ่ายครึ่งหนึ่งของ 300 คือ 150 และ (4) ต้องมาที่สำนักงาน สมัครทางโทรศัพท์ไม่ได้"
+        ],
+        "form": "count"
+      },
+      {
+        "id": "en-true-t04",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-y3",
+        "stem": "Which statement about the two bakeries is NOT true?",
+        "choices": [
+          "The writer's parents go to different bakeries.",
+          "The bakery beside the bank is the cheaper one.",
+          "The bakery beside the bank opened after the other one.",
+          "You cannot buy bread from either of them on Mondays."
+        ],
+        "answer": 1,
+        "steps": [
+          "โจทย์ NOT true หาข้อที่ขัดกับเรื่อง",
+          "\"The one on the corner is older, and its bread is cheaper\" ร้านหัวมุมเก่ากว่าและถูกกว่า",
+          "ร้านข้างธนาคารจึงแพงกว่า ข้อที่บอกว่าถูกกว่าได้ F อีกสามข้อพูดกลับข้างแต่จริง"
+        ],
+        "trap": "จำได้ว่ามีร้านหนึ่งถูกกว่า แต่จำสลับร้าน",
+        "why": [
+          "แม่ซื้อที่หัวมุม พ่อชอบอีกร้าน จึงคนละร้าน",
+          "ร้านหัวมุมขนมปังถูกกว่า \"its bread is cheaper\" ร้านข้างธนาคารจึงแพงกว่า",
+          "ร้านหัวมุมเก่ากว่า อีกร้านจึงเปิดทีหลัง",
+          "\"Both of them are closed on Mondays\" ปิดวันจันทร์ทั้งคู่ จึงซื้อไม่ได้จริง"
+        ],
+        "form": "not"
+      },
+      {
+        "id": "en-true-t05",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.not-true",
+        "stimulusId": "etr-y3",
+        "stem": "Which words in the article show that this statement is false? \"You can get warm bread only in the morning.\"",
+        "choices": [
+          "\"at four in the afternoon\"",
+          "\"its bread is cheaper\"",
+          "\"closed on Mondays\"",
+          "\"sit down and drink coffee\""
+        ],
+        "answer": 0,
+        "steps": [
+          "วงคำว่า only แล้วหาว่ามีเวลาอื่นไหม",
+          "\"you can get warm bread at four in the afternoon\" บ่ายสี่โมงก็มี",
+          "บ่ายไม่ใช่ตอนเช้า จึงขัดกัน"
+        ],
+        "trap": "หาคำว่า morning ไม่เจอ แล้วคิดว่าเรื่องไม่ได้พูดถึง",
+        "why": [
+          "บ่ายสี่โมงก็มีขนมปังร้อน ๆ ขัดกับ only in the morning",
+          "พูดถึงราคาของร้านหัวมุม",
+          "พูดถึงวันปิด ไม่ได้พูดถึงเวลาที่มีขนมปังร้อน",
+          "พูดถึงที่นั่งกับกาแฟ ไม่ใช่เวลาอบขนม"
+        ],
+        "form": "reverse"
+      },
+      {
+        "id": "en-true-t06",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stem": "Text: \"Lunch is served from noon to one. Guests may eat in the garden, unless it rains.\"\nT means true, F means false, and ? means that the text does not say. Which statement has the right mark?",
+        "choices": [
+          "\"Guests may eat in the garden when it rains.\" : ?",
+          "\"Guests must eat in the garden.\" : T",
+          "\"Guests like eating in the garden.\" : T",
+          "\"Guests can have lunch at two.\" : F"
+        ],
+        "answer": 3,
+        "steps": [
+          "ข้อบ่ายสอง เทียบกับ \"from noon to one\" เที่ยงถึงบ่ายโมง ขัดกัน ได้ F",
+          "ข้อ must เปลี่ยนจาก may เป็นบังคับ ได้ F",
+          "ข้อ like ไม่มีพูดถึงเลย ได้ ? ส่วนข้อฝนตกดูที่ unless"
+        ],
+        "trap": "สลับความหมายของ F กับ ?",
+        "why": [
+          "unless it rains แปลว่าเว้นแต่ฝนตก เรื่องจึงบอกไว้แล้วว่าฝนตกกินในสวนไม่ได้ ข้อนี้ต้องเป็น F ไม่ใช่ ?",
+          "may แปลว่าทำได้ ไม่ใช่ต้อง ข้อนี้ต้องเป็น F",
+          "เรื่องไม่ได้พูดว่าใครชอบหรือไม่ ต้องเป็น ?",
+          "เสิร์ฟถึงบ่ายโมง บ่ายสองจึงไม่มีแล้ว ขัดกับเรื่อง"
+        ],
+        "form": "match"
+      },
+      {
+        "id": "en-true-t07",
+        "skill": "en-reading",
+        "level": 2,
+        "pattern": "en-reading.not-true",
+        "stem": "Which sentence means the same as \"The shop does not open until ten\"?",
+        "choices": [
+          "The shop is closed at ten.",
+          "The shop is closed before ten.",
+          "The shop is open until ten.",
+          "The shop never opens at ten."
+        ],
+        "answer": 1,
+        "steps": [
+          "not ... until ten แปลว่ายังไม่...จนกว่าจะสิบโมง",
+          "ก่อนสิบโมงปิด ตั้งแต่สิบโมงเปิด",
+          "ข้อที่ตรงกันคือ ก่อนสิบโมงปิด"
+        ],
+        "trap": "เห็น not กับ ten แล้วคิดว่าสิบโมงไม่เปิด",
+        "why": [
+          "พอสิบโมงร้านเปิดแล้ว until ten แปลว่าจนถึงสิบโมง",
+          "ก่อนสิบโมงยังไม่เปิด ก็คือก่อนสิบโมงปิดอยู่",
+          "ถ้าเปิดถึงสิบโมง แปลว่าปิดตอนสิบโมง ตรงข้ามกัน",
+          "never แปลว่าไม่เคย แต่ร้านเปิดตอนสิบโมงทุกครั้ง"
+        ],
+        "form": "compare"
+      },
+      {
+        "id": "en-true-t08",
+        "skill": "en-reading",
+        "level": 3,
+        "pattern": "en-reading.not-true",
+        "stem": "A text says, \"Most of our drivers speak English.\" A student marks \"All of our drivers speak English\" as TRUE. Why is this wrong?",
+        "choices": [
+          "\"Most\" means that some of the drivers may be unable to speak English.",
+          "\"Most\" means that the drivers speak very good English.",
+          "\"Most\" means that the text does not talk about drivers.",
+          "\"Most\" means that only a few drivers can speak English."
+        ],
+        "answer": 0,
+        "steps": [
+          "เทียบคำบอกจำนวน ในเรื่อง Most (ส่วนใหญ่) ในตัวเลือก All (ทุกคน)",
+          "ส่วนใหญ่อาจเหลือคนที่พูดไม่ได้อยู่บ้าง",
+          "ประโยคที่ใช้ All จึงแรงกว่าที่เรื่องบอก ยืนยันว่าจริงไม่ได้"
+        ],
+        "trap": "คิดว่า most กับ all ใช้แทนกันได้",
+        "why": [
+          "ส่วนใหญ่ไม่ใช่ทุกคน อาจมีบางคนที่พูดไม่ได้ จึงใช้ All ไม่ได้",
+          "Most บอกจำนวนคน ไม่ได้บอกว่าพูดเก่งแค่ไหน",
+          "เรื่องพูดถึงคนขับชัดเจน",
+          "Most แปลว่าส่วนใหญ่ ไม่ใช่ไม่กี่คน"
+        ],
+        "form": "reason"
+      },
+      {
+        "id": "en-true-t09",
+        "skill": "en-reading",
+        "level": 1,
+        "pattern": "en-reading.not-true",
+        "stem": "Text: \"You can pay in cash or by card.\"\nWhich word makes this sentence true? \"You ______ pay by card, but you can also use cash.\"",
+        "choices": [
+          "never",
+          "cannot",
+          "may",
+          "must"
+        ],
+        "answer": 2,
+        "steps": [
+          "or แปลว่าหรือ จ่ายแบบไหนก็ได้",
+          "ประโยคที่ให้มายังบอกว่า can also use cash ใช้เงินสดได้ด้วย",
+          "คำที่แปลว่าทำได้แต่ไม่บังคับคือ may"
+        ],
+        "trap": "เห็นว่าจ่ายบัตรได้ แล้วใช้ must",
+        "why": [
+          "never แปลว่าไม่เคย ขัดกับเรื่องเหมือนกัน",
+          "เรื่องบอกว่าจ่ายบัตรได้",
+          "เลือกจ่ายบัตรก็ได้ เงินสดก็ได้ may แปลว่าทำได้",
+          "must แปลว่าต้อง ถ้าต้องจ่ายบัตร จะใช้เงินสดไม่ได้"
+        ],
+        "form": "gap"
+      },
+      {
+        "id": "en-true-t10",
+        "skill": "en-reading",
+        "level": 4,
+        "pattern": "en-reading.not-true",
+        "stem": "Text: \"The park is open to everyone, but only residents may use the pool. Children under ten must swim with an adult.\"\nMint is 12 and lives in another town. She says, \"I can swim in the pool alone, because I am over ten.\" What has she missed?",
+        "choices": [
+          "The pool is only for residents.",
+          "The park is not open to children.",
+          "Children of twelve need an adult.",
+          "The pool is closed to all visitors under ten."
+        ],
+        "answer": 0,
+        "steps": [
+          "ตรวจกฎทีละข้อ เรื่องอายุ 12 เกินสิบ ไม่ต้องมีผู้ใหญ่ ส่วนนี้เธอถูก",
+          "วงคำว่า only ใช้สระได้เฉพาะ residents คนที่อาศัยอยู่ที่นั่น",
+          "เธออยู่อีกเมือง จึงไม่ผ่านกฎข้อนี้"
+        ],
+        "trap": "ตรวจแค่กฎที่ตัวเองผ่าน แล้วไม่ดูกฎอื่น",
+        "why": [
+          "residents คือคนที่อาศัยอยู่ที่นั่น เธออยู่อีกเมือง จึงใช้สระไม่ได้ ไม่ว่าจะอายุเท่าไร",
+          "\"open to everyone\" เปิดให้ทุกคน รวมถึงเด็ก",
+          "กฎเรื่องผู้ใหญ่ใช้กับเด็กอายุต่ำกว่าสิบ เธออายุสิบสองจึงไม่ต้อง",
+          "เด็กต่ำกว่าสิบว่ายได้ ถ้ามีผู้ใหญ่ไปด้วย"
+        ],
+        "form": "error"
       }
     ]
   }
