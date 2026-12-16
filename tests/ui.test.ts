@@ -11,6 +11,7 @@ import { countText, place, rangeText, TICKS } from '@/ui/forecast-chart';
 import { ForecastKey, ForecastRows, MissBars } from '@/ui/ForecastChart';
 import { LessonTable } from '@/ui/LessonTable';
 import { nextMatch } from '@/ui/next-match';
+import { AfterTry, LESSON_STARTS, UnitRunner } from '@/ui/UnitRunner';
 
 describe('nextMatch', () => {
   const blank = (x: number | null): boolean => x === null;
@@ -55,6 +56,30 @@ describe('examples in units', () => {
   it('shows the case, the thinking and the result', () => {
     const out = renderToStaticMarkup(createElement(Examples, { list: [{ show: 'A > B', notes: ['ดู B'], answer: 'จริง' }] }));
     for (const part of ['ตัวอย่างที่ 1', 'A &gt; B', 'ดู B', 'จริง']) expect(out).toContain(part);
+  });
+});
+
+describe('opening a unit', () => {
+  const units = library().units.map((u) => u.unit);
+  const page = (at: number): string => {
+    const unit = units[0];
+    if (unit === undefined) throw new Error('no units');
+    return renderToStaticMarkup(createElement(UnitRunner, { unit, topic: 'หัวข้อ บทที่ 1 จาก 2', at, stage: 0, waiting: null, left: 30 }));
+  };
+  it('says that the lesson comes after the question, and offers to skip to it', () => {
+    expect(page(0)).toContain('ลองทำก่อน 1 ข้อ แล้วเริ่มบทเรียน');
+    expect(page(0)).toContain('ข้ามไปบทเรียนเลย');
+  });
+  it('says so only on the first screen', () => { expect(page(LESSON_STARTS)).not.toContain('ข้ามไปบทเรียนเลย'); });
+  it('keeps the lesson as the main way on, and offers the test only to those who knew the answer', () => {
+    const after = (knows: boolean): string => renderToStaticMarkup(createElement(AfterTry, { knows, onLesson: () => undefined, onTest: () => undefined }));
+    expect(after(true)).toMatch(/btn-plain[^>]*>ข้ามไปทดสอบ<.*btn-main[^>]*>เริ่มบทเรียน</);
+    expect(after(false)).toContain('เริ่มบทเรียน');
+    expect(after(false)).not.toContain('ทดสอบ');
+  });
+  it('lands on teaching, never on another question, in every unit', () => {
+    expect(units.length).toBeGreaterThan(0);
+    expect(units.filter((u) => u.steps[0]?.kind !== 'try' || u.steps[LESSON_STARTS]?.kind !== 'rule').map((u) => u.id)).toEqual([]);
   });
 });
 

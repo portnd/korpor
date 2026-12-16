@@ -17,8 +17,31 @@ import { Steps, UnitTask } from './UnitTask';
 export type OpenUnit = Pick<Unit, 'id' | 'skill' | 'title' | 'goal' | 'minutes' | 'steps' | 'again' | 'stimuli' | 'source'>;
 interface Props { unit: OpenUnit; /** Topic and place in it, such as "เงื่อนไขสัญลักษณ์ บทที่ 2 จาก 5". */ topic: string; at: number | 'again'; stage: UnitStage; waiting: string | null; /** Practice questions not met yet; null when they never run out. */ left: number | null }
 
-const LABEL: Record<UnitStep['kind'], string> = { try: 'ลองก่อน ยังไม่คิดคะแนน', rule: 'หลักที่ต้องจำ', example: 'ดูวิธีทำ', finish: 'ทำต่อให้จบ', do: 'ทำเอง' };
+const LABEL: Record<UnitStep['kind'], string> = { try: 'ข้อลอง ไม่คิดคะแนน', rule: 'หลักที่ต้องจำ', example: 'ดูวิธีทำ', finish: 'ทำต่อให้จบ', do: 'ทำเอง' };
 const NONE: TaskAnswer = { picks: [], typed: '' };
+
+/** The first teaching screen. Every unit opens with one question to try, and the lesson starts right after it. */
+export const LESSON_STARTS = 1;
+
+/** Says the lesson is coming, so the opening question is not mistaken for a test, and lets the learner go straight to it. */
+export function UnitOpening({ minutes, goal, onSkip }: { minutes: number; goal: string; onSkip: () => void }): ReactNode {
+  return (
+    <div className="sheet mb-5 flex flex-wrap items-center justify-between gap-x-5 gap-y-3 p-4 sm:px-5">
+      <div className="min-w-0 flex-1 basis-72">
+        <p className="font-semibold">ลองทำก่อน 1 ข้อ แล้วเริ่มบทเรียน</p>
+        <p className="mt-1 text-sm text-soft">ยังไม่เคยเรียนก็ลองได้ ตอบผิดไม่เป็นไร บทนี้ใช้เวลาราว {minutes} นาที เรียนจบแล้ว{goal}</p>
+      </div>
+      <button type="button" className="btn btn-plain" onClick={onSkip}>ข้ามไปบทเรียนเลย</button>
+    </div>
+  );
+}
+
+const MAIN = 'btn btn-main grow !px-3.5 sm:min-w-44 sm:grow-0';
+
+/** One right answer can be luck, so the main button always leads to the lesson. The test is the side door for those who know it. */
+export function AfterTry({ knows, onLesson, onTest }: { knows: boolean; onLesson: () => void; onTest: () => void }): ReactNode {
+  return <>{knows && <button type="button" className="btn btn-plain !px-3.5" onClick={onTest}>ข้ามไปทดสอบ</button>}<button type="button" className={MAIN} onClick={onLesson}>เริ่มบทเรียน</button></>;
+}
 
 /** One screen at a time: try, read one rule, follow a solution, finish one, do some alone, then the test. */
 export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Props): ReactNode {
@@ -73,11 +96,10 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
   const next = (): void => { move(at === 'again' ? last : at + 1); };
   const back = at === 'again' || at === 0 ? null : <button type="button" className="btn btn-plain !px-3.5" onClick={() => { move(at - 1); }}>ย้อนกลับ</button>;
   const action = ((): ReactNode => {
-    const main = 'btn btn-main grow !px-3.5 sm:min-w-44 sm:grow-0';
-    if (task !== null && !checked) return <button type="button" className={main} disabled={!isReady(task, current)} onClick={() => { setChecked(true); }}>ตรวจคำตอบ</button>;
-    if (step?.kind === 'example' && shown < step.steps.length) return <button type="button" className={main} onClick={() => { setShown(shown + 1); }}>ดูขั้นต่อไป</button>;
-    if (knows) return <><button type="button" className="btn btn-plain !px-3.5" onClick={next}>เรียนต่อ</button><button type="button" className={main} onClick={() => { move(last); }}>ทำได้แล้ว ไปทดสอบ</button></>;
-    return <button type="button" className={main} onClick={next}>ต่อไป</button>;
+    if (task !== null && !checked) return <button type="button" className={MAIN} disabled={!isReady(task, current)} onClick={() => { setChecked(true); }}>ตรวจคำตอบ</button>;
+    if (step?.kind === 'example' && shown < step.steps.length) return <button type="button" className={MAIN} onClick={() => { setShown(shown + 1); }}>ดูขั้นต่อไป</button>;
+    if (step?.kind === 'try') return <AfterTry knows={knows} onLesson={next} onTest={() => { move(last); }} />;
+    return <button type="button" className={MAIN} onClick={next}>ต่อไป</button>;
   })();
 
   return (
@@ -92,6 +114,7 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
           {at === 0 && <p className="text-sm font-semibold text-print">{topic}</p>}
           <div className="h-2.5 rounded-full bg-rule" role="progressbar" aria-label="เรียนไปแล้ว" aria-valuenow={typeof at === 'number' ? at : last} aria-valuemin={0} aria-valuemax={last}><div className="h-full rounded-full bg-pop transition-[width] duration-500" style={{ width: `${String((100 * (typeof at === 'number' ? at : last)) / last)}%` }} /></div>
         </header>
+        {at === 0 && !checked && <UnitOpening minutes={unit.minutes} goal={unit.goal} onSkip={() => { move(LESSON_STARTS); }} />}
         {step === undefined
           ? (
             <section className="sheet fade-in overflow-hidden"><div className="overflow-hidden bg-sky pt-3"><Scene className="block h-36 w-full sm:h-52" done={stage > 0 ? 7 : 5} /></div><div className="p-5 sm:p-7">
@@ -101,14 +124,13 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left }: Pro
               <div className="mt-5 flex flex-wrap gap-3">
                 <StartButton kind="unit" unit={unit.id} plain={waiting !== null}>{stage > 0 ? `ทำข้อใหม่ ${String(GATE_SIZE)} ข้อ` : 'เริ่มทดสอบ'}</StartButton>
                 <StartButton kind="unit-practice" unit={unit.id} plain={waiting === null}>ฝึกบทนี้ {ROUND_SIZE} ข้อ</StartButton>
-                <button type="button" className="btn btn-plain" onClick={() => { move(0); }}>เรียนบทนี้ตั้งแต่ต้น</button>
+                <button type="button" className="btn btn-plain" onClick={() => { move(LESSON_STARTS); }}>เรียนบทนี้ตั้งแต่ต้น</button>
               </div>
               <p className="mt-4 text-sm text-soft">{left === 0 ? 'คุณทำข้อฝึกของบทนี้ครบทุกข้อแล้ว รอบต่อไปจะเริ่มวนจากข้อที่ทำไว้นานที่สุด' : `ฝึกได้ทุกเมื่อ แม้ผ่านบทนี้แล้ว แต่ละรอบเป็นข้อที่ยังไม่เคยเจอ${left === null ? '' : ` ตอนนี้เหลืออีก ${String(left)} ข้อ`}`}</p>
             </div></section>
           )
           : passage === undefined ? <div key={String(at)} className="fade-in">{content}</div>
             : <div key={String(at)} className="fade-in space-y-5 split:grid split:grid-cols-2 split:items-start split:gap-8 split:space-y-0"><Material s={passage} peek />{content}</div>}
-        {at === 0 && !checked && <p className="mt-6 text-sm text-soft">บทนี้ใช้เวลาราว {unit.minutes} นาที เรียนจบแล้ว{unit.goal}</p>}
       </div>
       {step !== undefined && (
         <footer className="dock"><div className={`edge mx-auto flex items-center justify-between gap-2 py-3 short:py-1.5 ${width}`}>

@@ -21,7 +21,8 @@ As planned about 8 minutes; the written units are set at 12 to 15. One idea per 
 | 6. ผ่านด่าน | 4 of 5 new questions right, guesses not counted | Proof, not "I read it" |
 | 7. กลับมาอีก | New questions on 2 later days, mixed with other topics and then timed | Keeps it until the exam |
 
-- Right at step 1 without guessing: offer step 6 at once. Nobody sits through what they know.
+- Step 1 says that the lesson starts right after it and can be skipped. "เรียนบทนี้ตั้งแต่ต้น" goes straight to step 2 (founder took the opening question for a test, 16 December 2026).
+- Right at step 1 without guessing: offer step 6 as the side choice; the main button still opens the lesson, because one right answer can be luck. Nobody sits through what they know.
 - Not through at step 6: a different full example, then new questions. After two tries, the planner brings it back another day.
 - The 4-of-5 gate is a starting rule, to be tuned from results. One pass is weak evidence, which is why step 7 exists.
 
