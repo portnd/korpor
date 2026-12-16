@@ -83,7 +83,7 @@ describe.each(IDS)('%s, solved again from the printed table and question', (id) 
       const t = item.stimulus?.table;
       if (t === undefined) throw new Error('no table');
       expect(t.caption).toContain('(ตัวเลขสมมติ)');
-      expect(t.unit.length).toBeGreaterThan(0);
+      expect((t.unit ?? '').length).toBeGreaterThan(0);
       for (const r of t.rows) expect(r).toHaveLength(t.head.length);
       const cells = t.rows.flatMap((r) => r.slice(1)).filter((c) => c !== '?' && !/^−?\d{1,2}\.\d$/.test(c)).map(numeral);
       const own = cells.filter((c) => c % 10 === 0).length;

@@ -32,6 +32,20 @@ A unit teaches one exam method in one sitting: 12 to 15 steps, 15 minutes at mos
 - **An explanation carries what it relies on.** Never send the learner to "the first row of the table", "the list above" or "the last example": quote the rule or repeat the facts there. `show` repeats the passage or case it needs. `pnpm content:check` refuses the common forms (`src/content/references.ts`).
 - One idea per screen. A table only where it carries meaning. Teach everything the test asks: check each test question against the rules before saving.
 - Four task types: `choose`, `number`, `sort`, `order`. Every option and every sorted item has its own `why`.
+- **Where the learner must look at a picture, draw it; words are for the notes.** A figure is `shape`, `count`, `fill` and `turn` as in `src/engine/item.ts`, and its spoken description is written by the code. All of these fields are optional:
+  - `choose` option: `figure` in place of `text`. Either every choice of a task is a picture or none is.
+  - rule `examples`: `figures` for the row (`show` may then be left out) and `answerFigure` for the picture the answer names.
+  - `sort` item: `figures`, with or without `text`.
+  - worked `steps` and `given`: a step may be `{ "text", "figures" }`, for the choices that are left.
+  - A row ends with a "?" box. `whole: true` leaves it out, and `pair: true` draws 1 → 2, 3 → ?. A `stimulus` takes both, and `numbered: true` prints the place under each box.
+  - `dataTable.unit` is left out when the table has no single unit. Rule tables stay at four columns: more cannot be read on a phone.
+- Say where to look by the number under the box, and name a picture the way the code does ("วงกลมทึบครึ่งซ้าย 2 รูป"). Never call a filled shape ดำ: dark mode draws it light.
+- **Draw the figure of a geometry question with `shape`**, never with □ and ■ in a table. It fits beside a rule's paragraphs, an example's `show`, the `question` of an `example`, `finish` or `again`, the `prompt` of any task, and in a worked step as `{ "text", "shape" }`. The author writes lengths; the scale, the labels and the spoken description come from the code (`src/content/shape.ts`).
+  - Kinds: `rect` (`grid`, `fill`, `walk`, `upright`), `two` (compared at one scale), `right` (`scene`: `ladder`, `pole`, `ramp`, `field`; or `squares`), `route`, `triangle`, `parallelogram`, `trapezium`, `circle` (`half`, `square`), `wheel` (one turn along the ground), `ring` (a path round a rectangle or inside it), `rings`, `cut` (a corner or holes missing) and `box` (`water`, `cell`, `layer`, `deep`).
+  - Lengths that do not fit together are refused: a slanting side must fit its base and height, small boxes must fill the crate exactly.
+  - `hide` names the length to be found: it is drawn as "?" and read as ยังไม่รู้. `knows` (`area` or `edge`) prints what the question gives in its place, worked out from the true lengths. `bare: true` prints names without numbers.
+  - Every number in the drawing must be in the words beside it. A task still open hides what it asks for and has no `grid` or `cell`, which could be counted (`tests/shape.test.ts`).
+  - Leave the last one or two `do` tasks without a drawing: the exam gives words only.
 - `again` is a different full example for learners who miss the test.
 - `gate` is the test. Either `levels` of the topic's generator, with the `template` that always asks what this unit adds, or at least 20 written items (four rounds of five) that appear nowhere else. A passage shared by several questions is served whole, so a unit that teaches one kind of question gives each question its own short passage.
 - Keys fall evenly over the four positions, in an order of the unit's own.

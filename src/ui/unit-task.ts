@@ -1,8 +1,14 @@
 import type { Task } from '@/content/schema';
+import type { Figure } from '@/engine/item';
 import { createRng } from '@/engine/rng';
 
 /** What a learner has put into a task: picked positions (a blank group is -1), or a typed number. */
 export interface TaskAnswer { picks: readonly number[]; typed: string }
+/** The choices of a task that is answered by picking a picture. */
+export const picturesOf = (t: Task): Figure[] | undefined => {
+  const all = t.type === 'choose' ? t.options.flatMap((o) => (o.figure === undefined ? [] : [o.figure])) : [];
+  return all.length > 0 ? all : undefined;
+};
 export const blankAnswer = (t: Task): TaskAnswer => ({ picks: t.type === 'sort' ? t.items.map(() => -1) : [], typed: '' });
 
 /** Accepts thousands commas, spaces and Thai digits; anything else is not a number yet. */

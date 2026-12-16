@@ -13,5 +13,16 @@ export const wayOf = (g: Figure): string => (g.shape === 'arrow' ? POINTS : g.sh
 const WAY = { arrow: 'ชี้', ell: 'มุมหักอยู่', other: 'ด้านทึบอยู่' } as const;
 export const way = (g: Figure): string => `${g.shape === 'arrow' ? WAY.arrow : g.shape === 'ell' ? WAY.ell : WAY.other}${wayOf(g)}`;
 export const filling = (g: Figure): string => (g.fill === 'empty' ? 'โปร่ง' : g.fill === 'solid' ? 'ทึบ' : sided(g) ? `ทึบครึ่ง${wayOf(g)}` : 'ทึบครึ่ง');
+const halfOf = (g: Figure): 'sided' | 'plain' | null => (g.fill !== 'half' ? null : sided(g) ? 'sided' : 'plain');
+/** An arrow is only "ทึบครึ่ง", so where one stands among half-filled circles or squares, they are called the same: one filling, one name. */
+export function oneHalfName(figures: readonly Figure[]): (text: string) => string {
+  const kinds = new Set(figures.map(halfOf));
+  return kinds.has('sided') && kinds.has('plain') ? (text) => text.replaceAll('ทึบครึ่งซ้าย', 'ทึบครึ่ง') : (text) => text;
+}
 /** The picture in words: what is seen, not how far it was turned. */
 export const tellFigure = (g: Figure): string => `${SHAPE_TH[g.shape]}${filling(g)}${g.shape === 'arrow' || g.shape === 'ell' ? ` ${way(g)}` : ''} ${String(g.count)} รูป`;
+/** Pictures of one question in words. `beside` are the others it shows, such as its choices. */
+export function tellFigures(figures: readonly Figure[], beside: readonly Figure[] = []): string[] {
+  const name = oneHalfName([...figures, ...beside]);
+  return figures.map((g) => name(tellFigure(g)));
+}

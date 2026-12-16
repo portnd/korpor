@@ -222,14 +222,16 @@ describe('units in the daily plan', () => {
   });
 });
 
-describe('questions whose lesson is not written yet', () => {
-  it('stay out of practice and mocks, and come only when a unit names them', () => {
-    const waiting = TEMPLATES.filter((t) => t.waiting === true);
-    expect(waiting.length).toBeGreaterThan(0);
-    for (const t of waiting) {
-      expect(templatesFor(t.skill)).not.toContain(t);
-      expect(templatesFor(t.skill, true)).toContain(t);
-      expect(drawGenerated({ skill: t.skill, count: 3, template: t.id, seen: new Map(), rng: createRng(1) })).toHaveLength(3);
+describe('methods that only some levels show', () => {
+  it('are listed on exactly the levels that draw them', () => {
+    const marked = TEMPLATES.filter((t) => t.shownOn !== undefined && t.retired !== true);
+    expect(marked.length).toBeGreaterThan(0);
+    for (const t of marked) {
+      expect(Object.keys(t.shownOn ?? {}).sort(), t.id).toEqual([...t.patterns ?? []].sort());
+      for (const level of t.levels) {
+        const drawn = new Set(Array.from({ length: 20 }, (_, s) => generateSet(t.id, level, s + 1).map((i) => i.pattern)).flat());
+        expect(drawn, `${t.id} ${String(level)}`).toEqual(new Set(Object.entries(t.shownOn ?? {}).filter(([, levels]) => levels.includes(level)).map(([p]) => p)));
+      }
     }
   });
 });
@@ -262,7 +264,8 @@ describe('practice on what was taught', () => {
     expect(taughtBy([], new Map([['a', { ...NEW_UNIT, stage: 1 }], ['b', { ...NEW_UNIT, tries: 1 }], ['c', { ...NEW_UNIT, step: 9 }]])).units).toEqual(new Set(['a', 'b']));
   });
   it('does not take a recap page for the units of a topic', () => {
-    expect(taughtBy(['good-gov', 'figure'], new Map()).pages).toEqual(new Set(['figure']));
+    expect(taughtBy(SKILL_IDS, new Map()).pages).toEqual(new Set(SKILL_IDS.filter((s) => unitsOf(s).length === 0)));
+    expect(taughtBy(['good-gov'], new Map()).pages).toEqual(new Set());
   });
 });
 

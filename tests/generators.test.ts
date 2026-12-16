@@ -13,7 +13,8 @@ import { describeFigure } from '../src/engine/generators/figure.ts';
 const seeds = Array.from({ length: 150 }, (_, i) => i * 7919 + 3);
 const each = (id: string, check: (item: Item, level: Level) => void): void => {
   for (const t of TEMPLATES.filter((x) => x.id === id))
-    for (const level of t.levels) for (const seed of seeds) for (const item of generateSet(t.id, level, seed)) check(item, level);
+    // Word puzzles search long for one set, and tests/puzzle-next.test.ts already looks at hundreds of them.
+    for (const level of t.levels) for (const seed of id.startsWith('puzzle-') ? seeds.slice(0, 40) : seeds) for (const item of generateSet(t.id, level, seed)) check(item, level);
 };
 const num = (s: string): number => Number((/-?[\d,]+(?:\.\d+)?/.exec(s)?.[0] ?? 'x').replaceAll(',', ''));
 

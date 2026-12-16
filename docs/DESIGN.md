@@ -8,7 +8,7 @@ The founder's order, 16 December 2026: "ปรับรูปแบบ theme ใ
 - **Tokens** live in `src/app/globals.css`. `print` is for words and lines, `pop` for shapes, `tint` for surfaces. `tests/theme.test.ts` fails if any word falls under 4.5:1 on any surface, light or dark.
 - **Type.** Mitr for headings and buttons only. IBM Plex Sans Thai for the interface. IBM Plex Sans Thai Looped for anything read at length, at 1.1rem with 1.9 line height. Digits in headings come from Plex, because Mitr strikes its zero through.
 - **Light by default**, for everyone. Settings offer light, dark, or the device's own. The choice is a cookie on that device.
-- **Drawings** are inline SVG in `src/ui/Scene.tsx`, so no outside file is loaded. They are decoration and hidden from screen readers. They keep off screens where the learner reads or answers.
+- **Drawings** are inline SVG in `src/ui/Scene.tsx`, so no outside file is loaded. They are decoration and hidden from screen readers. They keep off screens where the learner reads or answers. The one exception is the figure of a geometry question (`src/ui/Shape.tsx`): it is content, has a spoken description, keeps its letters at 15 pixels on a 360 pixel phone, and uses `--tint` and `--pop` for surfaces and `--ink` for lines and labels.
 - **Movement** is small, and none of it runs for people who ask their device for less motion.
 
 ## Moving around

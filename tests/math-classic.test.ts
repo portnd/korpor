@@ -97,7 +97,7 @@ const twoSets: Solver = (s) => {
   const [all = NaN, a = NaN, b = NaN, c = 0] = numbersIn(s);
   if (s.includes('ร้อยละ')) return ((a + b + c - 100) * all) / 100;
   if (/เพียง\S+?เดียวจากสอง/.test(s)) return (a + b - c) / 2;
-  return s.includes('อย่างเดียว') ? all - a - b - c : a + b + c - all;
+  return /(?:อย่าง|ที่|วิชา)เดียว/.test(s) ? all - a - b - c : a + b + c - all;
 };
 const handshakes: Solver = (s) => {
   const pairs = (k: number): number => upTo(k).flatMap((a) => upTo(k).filter((b) => b > a)).length, [a = NaN, b = NaN] = numbersIn(s);
@@ -112,7 +112,7 @@ const posts: Solver = (s) => {
   const [a = NaN, b = NaN] = numbersIn(s), ring = /รอบ/.test(s);
   if (/แนวตรง|วงรอบ/.test(s)) return (ring ? a : a - 1) * b;
   if (s.includes('แต่ละช่วงห่างกันกี่')) return a / (ring ? b : b - 1);
-  const spots = [0, ...upTo(a)].filter((x) => x % b === 0 && !(ring && x === a) && !(s.includes('มีป้ายอยู่แล้ว') && x === 0)).length;
+  const spots = [0, ...upTo(a)].filter((x) => x % b === 0 && !(ring && x === a) && !(s.includes('มีป้ายอยู่แล้ว') && x === 0) && !(s.includes('ทั้งสองที่') && x === a)).length;
   return s.includes('รวมสองฝั่ง') ? spots * 2 : spots;
 };
 const drawBalls: Solver = (s) => {
@@ -156,7 +156,9 @@ const solvers: Record<string, Solver> = {
   'math.discount-2': discount, 'math.cost-price-2': costPrice, 'math.percent-chain-2': percentChain, 'math.interest-2': interest, 'math.share-ratio-2': shareRatio, 'math.average-member-2': averageMember, 'math.weighted-average-2': weightedAverage, 'math.mixture-2': mixture, 'math.average-member-3': averageMember, 'math.weighted-average-3': weightedAverage, 'math.mixture-3': mixture,
   'math.meeting-2': meeting, 'math.average-speed-2': averageSpeed, 'math.work-together-2': workTogether, 'math.workers-days-2': workersDays, 'math.meeting-3': meeting, 'math.average-speed-3': averageSpeed, 'math.work-together-3': workTogether, 'math.workers-days-3': workersDays,
   'math.lcm-bells-2': lcmBells, 'math.two-sets-2': twoSets, 'math.handshakes-2': handshakes, 'math.posts-2': posts, 'math.draw-balls-2': drawBalls,
+  'math.lcm-bells-3': lcmBells, 'math.two-sets-3': twoSets, 'math.handshakes-3': handshakes, 'math.posts-3': posts, 'math.draw-balls-3': drawBalls,
   'math.heads-legs-2': headsLegs, 'math.ages-2': ages, 'math.two-prices-2': twoPrices, 'math.consecutive-2': consecutive,
+  'math.heads-legs-3': headsLegs, 'math.ages-3': ages, 'math.two-prices-3': twoPrices, 'math.consecutive-3': consecutive,
 };
 /** Everything a learner reads in one question. */
 const said = (i: ReturnType<typeof generateSet>[number]): string => [i.stem, ...i.choices, ...i.steps, i.trap ?? '', ...(i.why ?? [])].join(' ');
@@ -167,6 +169,11 @@ const live = mathClassicTemplates.filter((t) => t.retired !== true);
 const SPLIT: Readonly<Record<string, Readonly<Record<number, readonly string[]>>>> = {
   'math.mixture-3': { 3: ['math.mixture', 'math.mixture-add'], 4: ['math.mixture-add', 'math.mixture-total'], 5: ['math.mixture-more', 'math.mixture-add'] },
   'math.workers-days-3': { 3: ['math.workers-days', 'math.workers-days-midway'] },
+  'math.two-sets-3': { 2: ['math.two-sets'], 3: ['math.two-sets', 'math.two-sets-one', 'math.two-sets-parts', 'math.two-sets-percent'] },
+  'math.handshakes-3': { 2: ['math.handshakes', 'math.handshakes-join'], 3: ['math.handshakes-twice', 'math.handshakes-back', 'math.handshakes-apart'] },
+  'math.posts-3': { 1: ['math.posts', 'math.posts-ring'], 2: ['math.posts-sides', 'math.posts-open', 'math.posts-gap'] },
+  'math.draw-balls-3': { 3: ['math.draw-balls', 'math.draw-balls-ways'], 4: ['math.draw-balls', 'math.draw-balls-least', 'math.draw-balls-three'] },
+  'math.two-prices-3': { 2: ['math.two-prices', 'math.two-prices-times'], 3: ['math.two-prices', 'math.two-prices-times', 'math.two-prices-both'] },
 };
 const patternsOf = (id: string, level: number): readonly string[] => SPLIT[id]?.[level] ?? [named(id)];
 
@@ -175,7 +182,7 @@ describe('the old word problems', () => {
     expect(live.map((t) => named(t.id)).sort()).toEqual(mathTemplates.map((t) => t.id).sort());
     for (const old of mathTemplates) {
       const now = live.find((t) => named(t.id) === old.id);
-      expect(old.retired, old.id).toBe(true); expect(now?.retired, old.id).toBeUndefined(); expect(now?.waiting, old.id).toBeUndefined();
+      expect(old.retired, old.id).toBe(true); expect(now?.retired, old.id).toBeUndefined();
       expect([now?.skill, now?.levels], old.id).toEqual([old.skill, old.levels]);
       expect(TEMPLATES.filter((t) => t.id === old.id || t.id === now?.id), old.id).toHaveLength(2);
       const offered = templatesFor(old.skill).map((t) => t.id); expect(offered).toContain(now?.id); expect(offered).not.toContain(old.id);
@@ -220,15 +227,15 @@ describe('the wording and the size of the numbers', () => {
     for (const s of printed('math.cost-price-2').filter((x) => x.includes('ถ้าอยากได้กำไร') && x.split('ถ้าอยากได้กำไร')[0]?.includes('ได้กำไร') === true)) { const [now = 0, next = 0] = sharesIn(s); expect(next, s).toBeGreaterThan(now); }
   });
   it('says whether a meeting at the very end of the time counts', () => {
-    const asked = printed('math.lcm-bells-2').filter((x) => x.includes('กี่ครั้ง')); expect(asked.length).toBeGreaterThan(0);
+    const asked = printed('math.lcm-bells-3').filter((x) => x.includes('กี่ครั้ง')); expect(asked.length).toBeGreaterThan(0);
     for (const s of asked) expect(s).toContain('ตอนครบเวลาพอดีให้นับด้วย');
   });
   it('counts only the time on the road in an average speed', () => { for (const s of printed('math.average-speed-3')) expect(s).toContain('ถ้าไม่นับเวลาพัก ความเร็วเฉลี่ย'); });
   it('gives a running track a believable length', () => {
-    for (const s of printed('math.posts-2').filter((x) => x.startsWith('ลู่วิ่ง'))) expect(num(/รอบละ (\d+) เมตร/.exec(s)?.[1]), s).toBeGreaterThanOrEqual(150);
+    for (const s of printed('math.posts-3').filter((x) => x.startsWith('ลู่วิ่ง'))) expect(num(/รอบละ (\d+) เมตร/.exec(s)?.[1]), s).toBeGreaterThanOrEqual(150);
   });
   it('says one side where a road or a walk has two', () => {
-    for (const s of printed('math.posts-2').filter((x) => /^(?:ถนน|ทางเข้าวัด|ริมทางเดิน)/.test(x))) expect(s).toMatch(/ฝั่งเดียว|ทั้งสองฝั่ง/);
+    for (const s of printed('math.posts-3').filter((x) => /^(?:ถนน|ทางเข้าวัด|ริมทางเดิน)/.test(x))) expect(s).toMatch(/ฝั่งเดียว|ทั้งสองฝั่ง/);
   });
 });
 
@@ -242,8 +249,10 @@ const WIDENED: readonly (readonly [template: string, level: number, pattern: str
   ['math.meet', 2, 'math.meet-away', 150], ['math.substitute', 2, 'math.substitute-number', 150], ['math.exponent', 2, 'math.exponent-growth', 130], ['math.exponent', 3, 'math.exponent-growth', 95], ['math.exponent', 4, 'math.exponent-then', 150], ['math.speed-legs', 3, 'math.speed-legs-back', 400], ['math.distance', 2, 'math.distance-far', 400], ['math.distance', 2, 'math.distance-speed', 400],
   ['math.chance', 2, 'math.chance-die', 150], ['math.chance', 2, 'math.chance-coin', 80], ['math.chance', 3, 'math.chance-dice', 150], ['math.shape', 2, 'math.shape-circle', 150], ['math.shape', 3, 'math.shape-turns', 150],
 ];
+/** What the arithmetic allows where the numbers must stay small: a group of at most 30, or a bag of about twenty whose chance is a tidy fraction. */
+const FEWER: Record<string, number> = { 'math.handshakes': 130, 'math.handshakes-twice': 75, 'math.handshakes-apart': 130, 'math.handshakes-back': 100, 'math.draw-balls': 120, 'math.draw-balls-three': 35 };
 describe('the place of the key and the store of questions, over 600 draws', () => {
-  const rows = [...live.flatMap((t) => t.levels.flatMap((l) => patternsOf(t.id, l).map((p) => [t.id, l, p, 150] as const))), ...WIDENED];
+  const rows = [...live.flatMap((t) => t.levels.flatMap((l) => patternsOf(t.id, l).map((p) => [t.id, l, p, FEWER[p] ?? 150] as const))), ...WIDENED];
   it.each(rows)('%s level %i, %s', (id, level, pattern, different) => {
     const items = draw(id, level, pattern, 600), rank = [0, 0, 0, 0]; expect(items).toHaveLength(600);
     for (const i of items) { const k = keyOf(i), r = i.choices.filter((c) => valueOf(c) < k - 1e-9).length; rank[r] = (rank[r] ?? 0) + 1; }

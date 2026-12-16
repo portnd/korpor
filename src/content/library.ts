@@ -52,11 +52,16 @@ function load(): Library {
 export const contentStamp = (): string => ['bank', 'lessons', 'units'].flatMap((folder) =>
   readdirSync(join(ROOT, folder)).filter((n) => n.endsWith('.json')).map((n) => `${n}${String(statSync(join(ROOT, folder, n)).mtimeMs)}`)).join();
 
-let cache: { stamp: string; library: Library } | undefined;
-/** Content is read and validated once; a bad file stops the start-up. While developing it is read again only after a file changes, because one page asks for it dozens of times. */
+const LOOK_AGAIN_MS = 500;
+let cache: { stamp: string; library: Library; looked: number } | undefined;
+/**
+ * Content is read and validated once; a bad file stops the start-up. While developing it is read again only after a file changes.
+ * One page asks for it hundreds of times, so the folders are looked at no more than twice a second.
+ */
 export function library(): Library {
+  if (cache !== undefined && (process.env.NODE_ENV === 'production' || performance.now() - cache.looked < LOOK_AGAIN_MS)) return cache.library;
   const stamp = process.env.NODE_ENV === 'production' ? '' : contentStamp();
-  if (cache?.stamp !== stamp) cache = { stamp, library: load() };
+  cache = { stamp, library: cache?.stamp === stamp ? cache.library : load(), looked: performance.now() };
   return cache.library;
 }
 export const itemByRef = (ref: string): Item | null => library().byRef.get(ref) ?? rebuild(ref);

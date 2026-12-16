@@ -16,7 +16,11 @@ import { operatorTemplates } from './generators/operator.ts';
 import { operatorFindTemplates } from './generators/operator-find.ts';
 import { symbolicTemplates } from './generators/symbolic.ts';
 import { puzzleTemplates } from './generators/puzzle.ts';
+import { puzzleOrderTemplates } from './generators/puzzle-order.ts';
+import { puzzlePickTemplates } from './generators/puzzle-pick.ts';
+import { puzzleGridTemplates, puzzlePairTemplates } from './generators/puzzle-table.ts';
 import { logicTemplates } from './generators/logic.ts';
+import { logicMoreTemplates, logicNextTemplates } from './generators/logic-next.ts';
 import { tableTemplates } from './generators/table.ts';
 import { tableMissingTemplates } from './generators/table-missing.ts';
 import { tableMoreTemplates } from './generators/table-more.ts';
@@ -28,16 +32,13 @@ import { quantityNextTemplates } from './generators/quantity-next.ts';
 import { sufficiencyNextTemplates } from './generators/sufficiency-next.ts';
 import { figureNextTemplates } from './generators/figure-next.ts';
 
-/** The templates of `series-more.ts` whose lessons are in the app. */
-const SERIES_TAUGHT = new Set(['series-even', 'series-fall', 'series-times', 'series-shrink', 'series-divide', 'series-climb', 'series-sum3', 'series-squares', 'series-groups', 'series-fraction']);
-
 export const TEMPLATES: readonly Template[] = [
   ...seriesTemplates, ...seriesNextTemplates, ...mathTemplates, ...operatorTemplates, ...symbolicTemplates,
-  ...puzzleTemplates, ...logicTemplates, ...tableTemplates, ...quantityTemplates, ...figureTemplates, ...mathClassicTemplates, ...operatorFindTemplates, ...tableNextTemplates, ...mathPercentMoreTemplates, ...operatorMoreTemplates, ...tableMoreTemplates, ...tableMissingTemplates, ...tableStatementTemplates,
+  ...puzzleTemplates, ...puzzlePairTemplates, ...logicTemplates, ...logicNextTemplates, ...tableTemplates, ...quantityTemplates, ...figureTemplates, ...mathClassicTemplates, ...operatorFindTemplates, ...tableNextTemplates, ...mathPercentMoreTemplates, ...operatorMoreTemplates, ...tableMoreTemplates, ...tableMissingTemplates, ...tableStatementTemplates,
   ...quantityNextTemplates, ...sufficiencyNextTemplates, ...figureNextTemplates,
-  ...seriesMoreTemplates.map((t): Template => ({ ...t, waiting: !SERIES_TAUGHT.has(t.id) })),
-  ...mathRatioMoreTemplates, ...mathRateMoreTemplates,
-  ...[...mathNumberMoreTemplates, ...mathEquationMoreTemplates].map((t): Template => ({ ...t, waiting: true })),
+  ...seriesMoreTemplates,
+  ...mathRatioMoreTemplates, ...mathRateMoreTemplates, ...mathEquationMoreTemplates,
+  ...mathNumberMoreTemplates, ...logicMoreTemplates, ...puzzleGridTemplates, ...puzzlePickTemplates, ...puzzleOrderTemplates,
 ];
 const BY_ID = new Map(TEMPLATES.map((t) => [t.id, t]));
 const MAX_DRAWS = 4000;
@@ -74,8 +75,8 @@ export function generateSet(templateId: string, level: Level, seed: number): Ite
   throw new Error(`Template ${templateId} level ${String(level)} found no valid question for seed ${String(seed)}`);
 }
 
-/** What may be asked on a topic. Units name their own templates, so only they ask for the waiting ones too. */
-export const templatesFor = (skill: SkillId, all = false): Template[] => TEMPLATES.filter((t) => t.skill === skill && t.retired !== true && (all || t.waiting !== true));
+/** What may be asked on a topic. */
+export const templatesFor = (skill: SkillId): Template[] => TEMPLATES.filter((t) => t.skill === skill && t.retired !== true);
 
 /** The numbers of a text in reading order, so that "8 14 40" and "8, 14, 40" compare equal. */
 const NUMBER = /\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?/g, RAISED = '⁰¹²³⁴⁵⁶⁷⁸⁹';
@@ -105,9 +106,13 @@ export function metQuestions(skill: SkillId, seen: Iterable<string>): Set<string
   return out;
 }
 
+const RECENT = new Map<string, Item[]>(), KEPT = 400;
+/** The question a reference stands for. A page asks for the same few again and again, and some puzzles take long to make, so the latest sets are kept. */
 export function rebuild(ref: string): Item | null {
   const [kind, id, level, seed, n] = ref.split(':');
   if (kind !== 'gen' || id === undefined || !BY_ID.has(id)) return null;
-  const set = generateSet(id, Number(level) as Level, Number(seed));
+  const name = `${id}:${String(level)}:${String(seed)}`, set = RECENT.get(name) ?? generateSet(id, Number(level) as Level, Number(seed));
+  RECENT.delete(name); RECENT.set(name, set);
+  if (RECENT.size > KEPT) RECENT.delete(RECENT.keys().next().value ?? '');
   return set[Number(n ?? 0)] ?? null;
 }

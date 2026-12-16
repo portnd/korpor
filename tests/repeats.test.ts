@@ -9,6 +9,15 @@ import { printedIn, unitsOf } from '../src/content/library.ts';
 const one = (template: string, level: 1 | 2 | 3 | 4 | 5, seed: number): Item => generateSet(template, level, seed)[0] as Item;
 const request = { skill: 'series', template: 'series-gaps', levels: [2], rng: createRng(1), seen: new Map<string, number>() } as const;
 
+describe('a question asked for again', () => {
+  it('comes back as it was, from what was kept or made anew', () => {
+    const first = rebuild('gen:puzzle-pair:3:5:1'); expect(first).not.toBeNull();
+    expect(rebuild('gen:puzzle-pair:3:5:1')).toBe(first); expect(rebuild('gen:puzzle-pair:3:5:2')).not.toEqual(first);
+    for (let seed = 1; seed <= 450; seed++) rebuild(`gen:series-gaps:2:${String(seed)}`);
+    expect(rebuild('gen:puzzle-pair:3:5:1')).toEqual(first); expect(rebuild('gen:puzzle-pair:3:5:9')).toBeNull();
+  });
+});
+
 describe('a question already met', () => {
   it('reads numbers the same with commas, spaces or Thai around them', () => {
     expect(numbersIn('1,200   14.5 … 3')).toBe(' 1200 14.5 3 ');
@@ -65,7 +74,7 @@ describe('a retired template', () => {
   it('is never drawn, though an answered question can still be opened', () => {
     expect(retired.map((t) => t.id)).toEqual(expect.arrayContaining(['series', 'math.discount', 'operator']));
     for (const t of retired) {
-      expect(templatesFor(t.skill, true).map((x) => x.id)).not.toContain(t.id);
+      expect(templatesFor(t.skill).map((x) => x.id)).not.toContain(t.id);
       const level = t.levels[0] as 1;
       expect(rebuild(`gen:${t.id}:${String(level)}:1`)?.ref).toBe(generateSet(t.id, level, 1)[0]?.ref);
     }

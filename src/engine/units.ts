@@ -106,7 +106,7 @@ const GIVE_UP_AFTER = 12;
 export function drawGenerated({ skill, count, levels, template: only, pattern, difficulty, seen, rng, printed }: DrawRequest): Item[] {
   const out: Item[] = [], met = metQuestions(skill, seen.keys()), shown = numbersIn(printed ?? '');
   const worked = (i: Item): boolean => { const n = numbersIn(i.stem); return n.trim().split(' ').length >= 3 && shown.includes(n); };
-  const all = templatesFor(skill, only !== undefined).filter((t) => only === undefined || t.id === only);
+  const all = templatesFor(skill).filter((t) => only === undefined || t.id === only);
   // A template that lists the method is enough; the ones without a list are tried only when none does.
   const listed = pattern === undefined ? all : all.filter((t) => t.patterns?.includes(pattern));
   const templates = listed.length > 0 ? listed : all.filter((t) => t.patterns === undefined);
@@ -114,7 +114,8 @@ export function drawGenerated({ skill, count, levels, template: only, pattern, d
   const misses = new Map<string, number>();
   for (let i = 0; out.length < count && i < MAX_TRIES && templates.length > 0; i++) {
     const template = rng.pick(templates);
-    const allowed = levels === undefined ? template.levels : template.levels.filter((l) => levels.includes(l));
+    const shows = pattern === undefined ? undefined : template.shownOn?.[pattern];
+    const allowed = template.levels.filter((l) => levels?.includes(l) !== false && shows?.includes(l) !== false);
     const having = allowed.filter((l) => (misses.get(`${template.id} ${String(l)}`) ?? 0) < GIVE_UP_AFTER), open = having.length > 0 ? having : allowed;
     if (open.length === 0) continue;
     // A method may exist only on some levels, so the search widens when the fitting level yields nothing.

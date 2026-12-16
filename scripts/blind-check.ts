@@ -5,11 +5,12 @@
  *   compare <answers.json>        lists disagreements; answers = { "<id>": { "answer": 0-3, "also": [..], "note": "" } }
  */
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { tellFigure } from '../src/engine/generators/figure-words.ts';
 import { bankFileSchema, unitSchema, type Task, type Unit } from '../src/content/schema.ts';
 
 /** A stimulus as the solver reads it. */
 const shown = (s: Unit['stimuli'][number] | undefined): string | undefined =>
-  s === undefined ? undefined : [s.text, s.table && [`${s.table.caption} (${s.table.unit})`, s.table.head.join(' | '), ...s.table.rows.map((r, i) => (s.table?.sub?.includes(i) === true ? '    ' : '') + r.join(' | '))].join('\n'), s.figures && JSON.stringify(s.figures)].filter((x) => x !== undefined).join('\n');
+  s === undefined ? undefined : [s.text, s.table && [s.table.unit === undefined ? s.table.caption : `${s.table.caption} (${s.table.unit})`, s.table.head.join(' | '), ...s.table.rows.map((r, i) => (s.table?.sub?.includes(i) === true ? '    ' : '') + r.join(' | '))].join('\n'), s.figures && JSON.stringify(s.figures)].filter((x) => x !== undefined).join('\n');
 const root = new URL('../src/content/', import.meta.url);
 const json = (n: string): unknown => JSON.parse(readFileSync(new URL(n, root), 'utf8'));
 interface Open { id: string; passage?: string | undefined; question: string; choices: string[]; answer: number }
@@ -17,8 +18,8 @@ interface Open { id: string; passage?: string | undefined; question: string; cho
 /** Every task becomes plain four-way questions, so one solver format covers them all. Number and order tasks are checked by hand. */
 function fromTask(id: string, passage: string | undefined, context: string, task: Task): Open[] {
   const ask = (text: string): string => [context, text].filter((x) => x !== '').join('\n');
-  if (task.type === 'choose') return [{ id, passage, question: ask(task.prompt), choices: task.options.map((o) => o.text), answer: task.answer }];
-  if (task.type === 'sort') return task.items.map((x, i) => ({ id: `${id}.${String(i + 1)}`, passage, question: ask(`${task.prompt}\n${x.text}`), choices: task.groups, answer: x.group }));
+  if (task.type === 'choose') return [{ id, passage, question: ask(task.prompt), choices: task.options.map((o) => o.text ?? (o.figure === undefined ? '' : tellFigure(o.figure))), answer: task.answer }];
+  if (task.type === 'sort') return task.items.map((x, i) => ({ id: `${id}.${String(i + 1)}`, passage, question: ask([task.prompt, x.text, x.figures && `${x.pair === true ? 'คู่' : 'แถว'}รูป: ${x.figures.map(tellFigure).join(' | ')}`].filter((t) => t !== undefined).join('\n')), choices: task.groups, answer: x.group }));
   return [];
 }
 function read(name: string): Open[] {

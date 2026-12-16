@@ -6,7 +6,7 @@ import { migrate } from '../src/server/migrate.ts';
 import * as study from '../src/server/study.ts';
 import { abilityOf, newSubjectState } from '../src/engine/learner.ts';
 import { DIAGNOSTIC_TOTAL } from '../src/engine/select.ts';
-import { SKILLS, type SkillId } from '../src/engine/taxonomy.ts';
+import { SKILLS } from '../src/engine/taxonomy.ts';
 import type { PlanStep } from '../src/engine/daily.ts';
 import { library, unitsOf } from '../src/content/library.ts';
 
@@ -289,9 +289,6 @@ describe('mock exam', () => {
   });
 });
 
-/** A topic that still has only the recap page. The last one to get units takes these two cases with it. */
-const PLAIN = (Object.keys(SKILLS) as SkillId[]).reverse().find((k) => unitsOf(k).length === 0) ?? 'figure';
-
 describe('units', () => {
   const DAY = 24 * 60;
   const run = async (id: string, unit: string, right: number, when: Date, extra: object = {}): Promise<string> => {
@@ -362,9 +359,9 @@ describe('units', () => {
     await expect(start(['good-gov'])).rejects.toThrow('ก่อน');
     await run(id, 'gov-plans', 4, NOW);
     expect(new Set((await asked(await start(['good-gov']))).map((r) => r.pattern))).toEqual(new Set(['good-gov.plans']));
-    await expect(start(['good-gov', PLAIN])).rejects.toThrow(`เรียนเรื่อง${SKILLS[PLAIN].nameTh}ก่อน`);
-    await study.markLessonRead(db, id, PLAIN, NOW);
-    expect(new Set((await asked(await start(['good-gov', PLAIN]))).map((r) => r.skill))).toEqual(new Set(['good-gov', PLAIN]));
+    await expect(start(['good-gov', 'puzzle'])).rejects.toThrow(`เรียนเรื่อง${SKILLS.puzzle.nameTh}ก่อน`);
+    await run(id, 'puzzle-grid', 4, NOW);
+    expect(new Set((await asked(await start(['good-gov', 'puzzle']))).map((r) => r.pattern))).toEqual(new Set(['good-gov.plans', 'puzzle.grid']));
   });
   it('does not count guesses, and explains the choice that was made', async () => {
     const id = await learner();
@@ -441,14 +438,14 @@ describe('units', () => {
     await run(id, 'grammar-agreement', 5, at(4));
     expect(await study.unitToResume(db, id)).toBe('gov-plans');
   });
-  it('points a miss in practice to the unit, or to the lesson where there is none', async () => {
+  it('points a miss in practice to the unit that teaches the question', async () => {
     const id = await learner();
     const miss = async (skills: string[], extra: object = {}) => { const s = await study.startPractice(db, id, { skills, count: 5 }, NOW); const k = (await keys(s))[0] ?? 0; return (await study.answerItem(db, id, s, answer(0, (k + 1) % 4, extra), NOW)).feedback?.learn; };
     // The practice level follows the learner, so the unit is the one that teaches the question actually asked.
     const learn = await miss(['symbolic']), taught = unitsOf('symbolic').find((u) => learn?.href === `/unit/${u.unit.id}`)?.unit;
     expect(learn?.label).toBe(`เรียนบท “${taught?.title ?? ''}”`);
-    expect(await miss([PLAIN])).toEqual({ href: `/lesson/${PLAIN}`, label: `อ่านสรุปเรื่อง${SKILLS[PLAIN].nameTh}` });
-    const s = await study.startPractice(db, id, { skills: [PLAIN], count: 5 }, NOW), k = await keys(s);
+    expect((await miss(['puzzle']))?.href).toMatch(/^\/unit\/puzzle-/);
+    const s = await study.startPractice(db, id, { skills: ['logic'], count: 5 }, NOW), k = await keys(s);
     expect((await study.answerItem(db, id, s, answer(0, k[0] ?? 0), NOW)).feedback?.learn).toBeNull();
     expect((await study.answerItem(db, id, s, answer(1, k[1] ?? 0, { guessed: true }), NOW)).feedback?.learn).not.toBeNull();
   });

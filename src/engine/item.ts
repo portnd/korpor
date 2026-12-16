@@ -10,7 +10,8 @@ export const levelToDifficulty = (level: Level): number => LEVEL_DIFFICULTY[leve
 
 export interface Table {
   caption: string;
-  unit: string;
+  /** Left out when the cells are not amounts of one thing. */
+  unit?: string | undefined;
   head: string[];
   /** A cell the question leaves out is printed as "?". */
   rows: string[][];
@@ -38,6 +39,10 @@ export interface Stimulus {
   figures?: Figure[] | undefined;
   /** Three figures read as "first becomes second, third becomes ?" instead of a row. */
   pair?: boolean | undefined;
+  /** The row only shows something: no "?" box follows it. */
+  whole?: boolean | undefined;
+  /** Prints the place of each box under it, for a text that speaks of "รูปที่ 3". */
+  numbered?: boolean | undefined;
 }
 
 export interface Item {
@@ -89,8 +94,8 @@ export interface Template {
   draw(rng: Rng, level: Level): Draft | Draft[] | null;
   /** Every method it can draw, so that a request for one method skips templates that never make it. */
   patterns?: readonly string[];
-  /** Its lesson is not in the app yet, so practice, plans and mocks leave it out: nobody is asked what was not taught. */
-  waiting?: boolean;
+  /** The levels that show a method, for methods that only some levels have. */
+  shownOn?: Readonly<Record<string, readonly Level[]>>;
   /** Replaced by a better template. Never drawn again, kept so that questions already answered still open. */
   retired?: boolean;
   /** Question types whose options are always worded the same way. The four a question offers are printed in this order. */

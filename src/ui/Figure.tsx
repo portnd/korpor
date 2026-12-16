@@ -10,12 +10,18 @@ const PATHS: Record<FigureData['shape'], string> = {
   ell: 'M6 2 H12 V16 H20 V22 H6 Z',
 };
 
+/**
+ * How wide one shape is drawn, in pixels. Pictures of one or two shapes have room to be larger, which a half-filled or slanted one needs.
+ * Every picture of a question takes the size that its fullest one allows: a shape that shrank along the row would look like a rule.
+ */
+export const sizeFor = (figures: readonly FigureData[]): number => { const most = Math.max(...figures.map((f) => f.count)); return most === 1 ? 52 : most === 2 ? 39 : 26; };
+
 /** One picture of a picture-reasoning question. The description is given to screen readers by the caller. */
-export function Figure({ figure }: { figure: FigureData }): ReactNode {
+export function Figure({ figure, size = 26 }: { figure: FigureData; size?: number }): ReactNode {
   const id = useId(), { shape, count, fill, turn } = figure;
   const cols = count <= 3 ? count : Math.ceil(count / 2), rows = count <= 3 ? 1 : 2;
   return (
-    <svg viewBox={`0 0 ${String(cols * 26)} ${String(rows * 26)}`} width={cols * 26} height={rows * 26} aria-hidden="true" className="text-ink">
+    <svg viewBox={`0 0 ${String(cols * 26)} ${String(rows * 26)}`} width={cols * size} height={rows * size} aria-hidden="true" className="text-ink">
       <defs><clipPath id={id}><rect x="0" y="0" width="12" height="24" /></clipPath></defs>
       {Array.from({ length: count }, (_, i) => (
         <g key={i} transform={`translate(${String((i % cols) * 26 + 1)} ${String(Math.floor(i / cols) * 26 + 1)}) rotate(${String(turn)} 12 12)`}>

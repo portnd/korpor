@@ -1,10 +1,10 @@
 import type { Draft, Figure, Level, Template } from '../item.ts';
 import type { Rng } from '../rng.ts';
-import { around, filling, SHAPE_TH, tellFigure, way, wayOf } from './figure-words.ts';
+import { around, filling, oneHalfName, SHAPE_TH, tellFigure, tellFigures, way, wayOf } from './figure-words.ts';
 import { say } from './series-more.ts';
 
 type Attribute = 'shape' | 'count' | 'fill' | 'turn';
-const NAME: Record<Attribute, string> = { shape: 'รูปทรง', count: 'จำนวน', fill: 'การระบาย', turn: 'ทิศทาง' };
+const NAME: Record<Attribute, string> = { shape: 'รูปทรง', count: 'จำนวน', fill: 'การระบาย', turn: 'การหมุน' };
 const ORDER: readonly Attribute[] = ['shape', 'count', 'fill', 'turn'];
 /** One quality of a picture in words. */
 const word = (a: Attribute, g: Figure): string => (a === 'shape' ? SHAPE_TH[g.shape] : a === 'count' ? `${say(g.count)} รูป` : a === 'fill' ? filling(g) : way(g));
@@ -116,14 +116,21 @@ function reasonFor(key: Figure, wrong: Figure, active: readonly Attribute[], tel
 /** Two qualities: right and wrong in every pairing, so each value is offered twice. */
 const spread = (key: Figure, [a = {}, b = {}]: readonly Partial<Figure>[]): Figure[] => [{ ...key, ...a }, { ...key, ...b }, { ...key, ...a, ...b }];
 /**
- * Three qualities, the one with the hardest rule first. Either each wrong picture has exactly one thing wrong: no rule can be skipped, but the key
- * is the picture most like the others. Or all three share the wrong value of the hardest rule and two of them a second fault:
- * then the commonest look is wrong, and without the hardest rule two choices are still left.
+ * Three qualities, the one with the hardest rule first. In every layout two choices are left without the hardest rule.
+ * - `each`: every wrong picture has one thing wrong. No rule can be skipped, but the key is the picture most like the others.
+ * - `chain`: the hardest rule is broken in all three, with a second and a third fault added one by one. The key is one of two end pictures. Only `figure-2` has it.
+ * - `hub`: the hardest rule is broken in all three, and two of them have one fault more. The picture most like the others is wrong.
+ * - `cross`: the hardest rule is broken, or the other two, or all three. Every value is shown twice and all four pictures stand alike, so looks say nothing.
  */
-const threefold = (key: Figure, [a = {}, b = {}, c = {}]: readonly Partial<Figure>[], lure: boolean): Figure[] =>
-  lure ? [{ ...key, ...a }, { ...key, ...a, ...b }, { ...key, ...a, ...b, ...c }] : [{ ...key, ...a }, { ...key, ...b }, { ...key, ...c }];
-/** Share of three-quality questions in which the commonest look is wrong. */
+type Layout = 'each' | 'chain' | 'hub' | 'cross';
+const threefold = (key: Figure, [a = {}, b = {}, c = {}]: readonly Partial<Figure>[], layout: Layout): Figure[] => {
+  const faults = { each: [a, b, c], chain: [a, { ...a, ...b }, { ...a, ...b, ...c }], hub: [a, { ...a, ...b }, { ...a, ...c }], cross: [a, { ...b, ...c }, { ...a, ...b, ...c }] } as const;
+  return faults[layout].map((f) => ({ ...key, ...f }));
+};
+/** Share of the questions of `figure-2` in which the commonest look is wrong. */
 const LURED = 0.6;
+/** One in five rewards the commonest look, one in five punishes it, and in the rest looks say nothing. */
+const LAYOUTS: readonly Layout[] = ['each', 'hub', 'cross', 'cross', 'cross'];
 /** Of two rules that take as much work, the turn is the harder one to see, then the count. */
 const TO_SEE: readonly Attribute[] = ['shape', 'fill', 'count', 'turn'];
 /** Four values of one quality. For counts the place of the key among them is drawn first. */
@@ -138,24 +145,27 @@ function four(rng: Rng, a: Attribute, key: Figure, likely: readonly Figure[], po
 const TRAP: Record<Attribute, string> = {
   shape: 'ไล่ชื่อรูปทรงออกเสียงทีละรูป จะได้ยินเองว่าวนกลับมาตรงไหน', count: 'เขียนจำนวนกำกับใต้ทุกรูป แล้วดูว่าต่างกันทีละเท่าไร อย่ากะด้วยตา', fill: 'ดูแค่การระบายอย่างเดียวก่อน เขียนกำกับว่าโปร่ง ทึบครึ่ง หรือทึบ แล้วหาจุดที่เริ่มซ้ำ', turn: 'ตามเข็มกับทวนเข็มให้ผลคนละรูป ลองหมุนนิ้วตามทีละรูปก่อนเลือก',
 };
+/** A count that comes round again has no steps to measure: the learner looks for the place where it starts over. */
+const TRAP_ROUND = 'เขียนจำนวนกำกับใต้ทุกรูป แล้วหาว่าตัวเลขเริ่มวนซ้ำที่รูปไหน ไม่ต้องดูว่าเพิ่มหรือลดทีละเท่าไร';
 const MANY = 'อย่าเลือกเพราะถูกแค่อย่างเดียว ตรวจให้ครบทุกอย่างที่เปลี่ยน';
 
-/** Small shapes turned by 45 degrees are hard to tell apart on a phone, unless they are arrows. */
-const legible = (g: Figure): boolean => g.turn % 90 === 0 || g.shape === 'arrow' || g.count <= 2;
+/** Small shapes turned by 45 degrees are hard to tell apart on a phone, unless they are arrows. Two slanted Ls touch and read as one zigzag; `figure-2` still draws them. */
+const legible = (g: Figure, old = false): boolean => g.turn % 90 === 0 || g.shape === 'arrow' || g.count <= (g.shape === 'ell' && !old ? 1 : 2);
 /** Put the drawn pictures together, or refuse: four different pictures, and only the key follows from a rule. */
-function finish(d: Omit<Draft, 'correct' | 'wrong' | 'figures'>, key: Figure, wrong: readonly Figure[], ways: (a: Attribute) => Set<number>, sides: boolean): Draft | null {
-  const all = [key, ...wrong], names = all.map(tellFigure);
-  if (wrong.length !== 3 || new Set(names).size !== 4 || all.some((g) => g.count < 1 || g.count > 6) || ![...all, ...(d.stimulus?.figures ?? [])].every(legible) || !onlyKey(ways, key, wrong, sides)) return null;
-  return { ...d, correct: names[0] ?? '', wrong: names.slice(1), figures: Object.fromEntries(all.map((g, i) => [names[i] ?? '', g])) };
+function finish(d: Omit<Draft, 'correct' | 'wrong' | 'figures'>, key: Figure, wrong: readonly Figure[], ways: (a: Attribute) => Set<number>, sides: boolean, old = false): Draft | null {
+  const all = [key, ...wrong], row = d.stimulus?.figures ?? [], names = tellFigures(all, row), name = oneHalfName([...all, ...row]);
+  if (wrong.length !== 3 || new Set(names).size !== 4 || all.some((g) => g.count < 1 || g.count > 6) || ![...all, ...row].every((g) => legible(g, old)) || !onlyKey(ways, key, wrong, sides)) return null;
+  return { ...d, steps: d.steps.map(name), ...(d.why === undefined ? {} : { why: d.why.map(name) }), correct: names[0] ?? '', wrong: names.slice(1), figures: Object.fromEntries(all.map((g, i) => [names[i] ?? '', g])) };
 }
 
 const PAIRS: readonly (readonly Attribute[])[] = [['count', 'fill'], ['count', 'shape'], ['count', 'turn'], ['fill', 'turn'], ['fill', 'shape']], TRIPLES: readonly (readonly Attribute[])[] = [['count', 'fill', 'shape'], ['count', 'fill', 'turn']];
 
-function tryRow(rng: Rng, level: Level, active: readonly Attribute[], lure: boolean): Draft | null {
+/** `old` draws exactly what `figure-2` drew, so that an answered question opens as it was. */
+function tryRow(rng: Rng, level: Level, active: readonly Attribute[], layout: Layout, old: boolean): Draft | null {
   const turns = active.includes('turn'), alone = active.length === 1, sides = alone && active[0] === 'fill', hard = level >= 3, n = rng.pick(hard ? [5, 5, 6] : active.includes('count') ? (alone ? [4, 5, 5, 6, 6] : [4, 5, 5, 6]) : alone && !turns ? [5, 6] : [4, 5, 5, 6]);
   const halves = turns && !active.includes('fill') && rng.chance(0.4), shape = turns ? (halves ? rng.pick(['circle', 'square'] as const) : rng.pick(['arrow', 'ell'] as const)) : sides ? rng.pick(['circle', 'square'] as const) : rng.pick(['triangle', 'square', 'pentagon', 'circle'] as const);
-  // Only an arrow is easy to read at 45 degrees when it is small; the others are drawn slanted one or two at a time.
-  const slant = (shape === 'arrow' || !active.includes('count')) && rng.chance(hard ? 0.7 : 0.5), base: Figure = { shape, count: rng.int(1, slant && shape !== 'arrow' ? 2 : turns ? 4 : 6), fill: halves ? 'half' : rng.pick(FILLS), turn: 0 }, twist = hard ? rng.int(0, active.length - 1) : -1;
+  // Only an arrow is easy to read at 45 degrees when it is small; an L is drawn slanted one at a time, the others one or two.
+  const slant = (shape === 'arrow' || !active.includes('count')) && rng.chance(hard ? 0.7 : 0.5), base: Figure = { shape, count: rng.int(1, slant && shape !== 'arrow' ? (shape === 'ell' && !old ? 1 : 2) : turns ? 4 : 6), fill: halves ? 'half' : rng.pick(FILLS), turn: 0 }, twist = hard ? rng.int(0, active.length - 1) : -1;
   const rules: Rule[] = [];
   for (const [i, a] of active.entries()) {
     const tough = i === twist || (level === 3 && rng.chance(0.4));
@@ -176,7 +186,7 @@ function tryRow(rng: Rng, level: Level, active: readonly Attribute[], lure: bool
   else {
     const bent = rules.map((r) => { const g = [...likely(r), ...rng.shuffle(r.pool).map((p) => ({ ...key, ...p }))].find((x) => differ(r.attribute, x, key) && x.count >= 1 && x.count <= 6); return g === undefined ? {} : r.attribute === 'shape' ? { shape: g.shape } : r.attribute === 'count' ? { count: g.count } : r.attribute === 'fill' ? { fill: g.fill } : { turn: g.turn }; });
     const rank = (i: number): number => (rules[i]?.load ?? 0) * 10 + TO_SEE.indexOf(rules[i]?.attribute ?? 'shape'), order = rng.shuffle(rules.map((_, i) => i)), top = order.reduce((x, y) => (rank(y) > rank(x) ? y : x), 0);
-    wrong = bent.length === 2 ? spread(key, bent) : threefold(key, [top, ...order.filter((i) => i !== top)].map((i) => bent[i] ?? {}), lure);
+    wrong = bent.length === 2 ? spread(key, bent) : threefold(key, [top, ...order.filter((i) => i !== top)].map((i) => bent[i] ?? {}), layout);
   }
   // Two qualities that always change together are one rule, not two.
   const twins = active.some((a, i) => active.slice(i + 1).some((b) => { const [x, y] = [a, b].map((q) => new Set(shown.map((g) => codeOf(q, g, false))).size), both = new Set(shown.map((g) => `${String(codeOf(a, g, false))} ${String(codeOf(b, g, false))}`)).size; return both < n && x === both && y === both; }));
@@ -188,8 +198,8 @@ function tryRow(rng: Rng, level: Level, active: readonly Attribute[], lure: bool
   return finish({
     pattern: `figure.${[...active].sort().join('-')}`, stem: 'รูปที่มาแทนเครื่องหมาย ? คือข้อใด', stimulus: { id: '', title: 'ดูลำดับรูปจากซ้ายไปขวา', figures: shown }, why: wrong.map((w) => reasonFor(key, w, active, (a) => fault(a, key, w, shown, after))),
     steps: [...(alone ? [`มีแค่${NAME[active[0] ?? 'shape']}ที่เปลี่ยน อย่างอื่นเหมือนกันทุกรูป`] : []), ...rules.map((r) => `ดู${NAME[r.attribute]}อย่างเดียว ${shown.map((g) => brief(r.attribute, g)).join(', ')} คือ${r.text} รูปต่อไป${r.attribute === 'count' ? 'มี ' : r.attribute === 'turn' ? '' : 'เป็น'}${word(r.attribute, key)}`), `รูปถัดไปจึงเป็น${tellFigure(key)}`],
-    trap: alone ? TRAP[active[0] ?? 'shape'] : MANY,
-  }, key, wrong, ways, sides);
+    trap: !alone ? MANY : only?.attribute === 'count' && ROUND.some((t) => t !== '' && t === only.text) ? TRAP_ROUND : TRAP[active[0] ?? 'shape'],
+  }, key, wrong, ways, sides, old);
 }
 
 // ---------- picture pairs: the first becomes the second, so the third becomes what? ----------
@@ -237,7 +247,7 @@ function tryPair(rng: Rng, active: readonly Attribute[]): Draft | null {
     if (x === 'count') return `${has} คือ${w.count > c.count ? 'เพิ่ม' : 'ลด'} ${say(Math.abs(w.count - c.count))} รูป ไม่ใช่${told(x)}`;
     return x === 'turn' ? `${has} คือหมุน${short === 180 ? 'กลับหัว 180 องศา' : turned(short)} ไม่ใช่${turned(by)}` : `${has} ไม่ตรงกับที่รูปที่ 2 เป็น`;
   };
-  const seen = active.map((x) => (x === 'fill' ? `การระบายเปลี่ยนจาก${word(x, a)}เป็น${word(x, b)}` : `${NAME[x]}เปลี่ยนจาก ${word(x, a)} เป็น ${word(x, b)} คือ${told(x)}`));
+  const seen = active.map((x) => (x === 'fill' ? `การระบายเปลี่ยนจาก${word(x, a)}เป็น${word(x, b)}` : x === 'turn' ? `${NAME[x]}จาก${word(x, a)} ไปเป็น${word(x, b)} คือ${told(x)}` : `${NAME[x]}เปลี่ยนจาก ${word(x, a)} เป็น ${word(x, b)} คือ${told(x)}`));
   return finish({
     pattern: alone ? 'figure.pair-one' : 'figure.pair-two', stem: 'รูปที่ 1 เปลี่ยนเป็นรูปที่ 2 อย่างไร รูปที่ 3 ก็เปลี่ยนอย่างนั้น\nรูปที่มาแทนเครื่องหมาย ? คือข้อใด', stimulus: { id: '', title: 'ดูรูปทีละคู่', figures: [a, b, c], pair: true },
     why: wrong.map((w) => reasonFor(key, w, active, (x) => slip(x, w))),
@@ -254,8 +264,13 @@ function until(make: () => Draft | null): Draft | null {
 }
 const names = (list: readonly (readonly Attribute[])[]): string[] => list.map((a) => `figure.${[...a].sort().join('-')}`);
 
+/** The methods a level asks for. */
+const methods = (rng: Rng, level: Level): readonly Attribute[] => (level === 1 ? [rng.pick(ORDER)] : rng.pick(level === 4 ? TRIPLES : PAIRS));
+const ROWS = { skill: 'figure', levels: [1, 2, 3, 4], patterns: [...names(ORDER.map((a) => [a])), ...names(PAIRS), ...names(TRIPLES)] } as const;
+
 export const figureNextTemplates: Template[] = [
-  { id: 'figure-2', skill: 'figure', levels: [1, 2, 3, 4], patterns: [...names(ORDER.map((a) => [a])), ...names(PAIRS), ...names(TRIPLES)], draw: (rng, level) => { const active = level === 1 ? [rng.pick(ORDER)] : rng.pick(level === 4 ? TRIPLES : PAIRS); const lure = level === 4 && rng.chance(LURED); return until(() => tryRow(rng, level, active, lure)); } },
-  // A new kind of question: take `waiting` out when the lesson on picture pairs is in the app.
-  { id: 'figure-pair', skill: 'figure', levels: [2], waiting: true, patterns: ['figure.pair-one', 'figure.pair-two'], draw: (rng) => { const active = rng.chance(0.5) ? [rng.pick(['count', 'turn', 'fill'] as const)] : rng.pick([['count', 'fill'], ['count', 'turn'], ['fill', 'turn']] as const); return until(() => tryPair(rng, active)); } },
+  // Answered questions are rebuilt from it. On level 4 the look of the choices gave the key away too often, and slanted Ls came in twos.
+  { ...ROWS, id: 'figure-2', retired: true, draw: (rng, level) => { const active = methods(rng, level), layout = level === 4 && rng.chance(LURED) ? 'chain' : 'each'; return until(() => tryRow(rng, level, active, layout, true)); } },
+  { ...ROWS, id: 'figure-3', draw: (rng, level) => { const active = methods(rng, level), layout = level === 4 ? rng.pick(LAYOUTS) : 'each'; return until(() => tryRow(rng, level, active, layout, false)); } },
+  { id: 'figure-pair', skill: 'figure', levels: [2], patterns: ['figure.pair-one', 'figure.pair-two'], draw: (rng) => { const active = rng.chance(0.5) ? [rng.pick(['count', 'turn', 'fill'] as const)] : rng.pick([['count', 'fill'], ['count', 'turn'], ['fill', 'turn']] as const); return until(() => tryPair(rng, active)); } },
 ];

@@ -1,12 +1,12 @@
 'use client';
 import Link from 'next/link';
 import { Fragment, useEffect, useRef, useState, type ReactNode } from 'react';
-import { tellFigure } from '@/engine/generators/figure-words';
-import type { Stimulus } from '@/engine/item';
+import type { Figure as FigureData, Stimulus } from '@/engine/item';
 import type { Feedback, PublicItem } from '@/server/study';
-import { DataTable, needsDataTable } from './DataTable';
+import { captionOf, DataTable, needsDataTable } from './DataTable';
 import { Drawer } from './Drawer';
-import { Figure } from './Figure';
+import { Figure, sizeFor } from './Figure';
+import { FigureRow } from './FigureRow';
 import { LETTERS } from './format';
 
 /** Find-the-error questions mark parts as `[(A) words]`; print them underlined with their label. */
@@ -23,7 +23,10 @@ export function Stem({ text }: { text: string }): ReactNode {
   return m === null ? <Marked text={text} /> : <><Marked text={m[1] ?? ''} /><u className="font-bold underline-offset-4">ไม่</u><Marked text={m[2] ?? ''} /></>;
 }
 
-export function StimulusView({ s }: { s: Stimulus }): ReactNode {
+interface Shown { s: Stimulus; /** The picture choices of the same question. */ beside?: readonly FigureData[] | undefined }
+export function StimulusView({ s, beside }: Shown): ReactNode {
+  /** A worked table over a row of pictures has a column for each, so long ones sit closer to stay whole on a phone. */
+  const cell = `${s.figures !== undefined && (s.table?.head.length ?? 0) > 6 ? 'px-1' : 'px-1.5'} py-1.5 sm:px-2`;
   return (
     <section className="rounded-2xl border border-rule bg-sheet px-2.5 py-3.5 sm:p-6" aria-label={s.title}>
       <p className="chip mb-3">{s.title}</p>
@@ -31,24 +34,20 @@ export function StimulusView({ s }: { s: Stimulus }): ReactNode {
       {s.table !== undefined && (needsDataTable(s.table) ? <DataTable table={s.table} /> : (
         <div className="overflow-x-auto">
           <table className="w-full border-collapse tabular-nums">
-            <caption className="pb-2 text-left text-sm text-soft">{s.table.caption} หน่วย: {s.table.unit}</caption>
-            <thead><tr>{s.table.head.map((h, i) => <th key={h} scope="col" className={`border-b-2 border-rule px-1.5 py-1.5 sm:px-2 font-semibold ${i === 0 ? 'text-left' : 'text-right'}`}>{h}</th>)}</tr></thead>
-            <tbody>{s.table.rows.map((r) => <tr key={r[0]}>{r.map((c, i) => i === 0 ? <th key={i} scope="row" className="border-b border-rule px-1.5 py-1.5 sm:px-2 text-left font-normal">{c}</th> : <td key={i} className="border-b border-rule px-1.5 py-1.5 sm:px-2 text-right">{c}</td>)}</tr>)}</tbody>
+            <caption className="pb-2 text-left text-sm text-soft">{captionOf(s.table)}</caption>
+            <thead><tr>{s.table.head.map((h, i) => <th key={h} scope="col" className={`border-b-2 border-rule ${cell} font-semibold ${i === 0 ? 'text-left' : 'text-right'}`}>{h}</th>)}</tr></thead>
+            <tbody>{s.table.rows.map((r) => <tr key={r[0]}>{r.map((c, i) => i === 0 ? <th key={i} scope="row" className={`border-b border-rule ${cell} text-left font-normal`}>{c}</th> : <td key={i} className={`border-b border-rule ${cell} text-right`}>{c}</td>)}</tr>)}</tbody>
           </table>
         </div>
       ))}
-      {s.figures !== undefined && (
-        <ol className={s.pair === true ? 'grid w-fit grid-cols-[auto_auto_auto] items-stretch gap-2' : 'flex flex-wrap items-stretch gap-2'}>
-          {s.figures.map((f, i) => <Fragment key={i}><li className="relative grid min-h-20 min-w-20 place-items-center rounded border border-rule bg-sheet p-2">{s.pair === true && <span className="absolute top-0.5 left-1.5 text-sm text-soft">{i + 1}</span>}<span className="sr-only">{tellFigure(f)}</span><Figure figure={f} /></li>{s.pair === true && i % 2 === 0 && <li className="grid place-items-center text-xl text-soft" aria-label="เปลี่ยนเป็น">→</li>}</Fragment>)}
-          <li className="grid min-h-20 min-w-20 place-items-center rounded border-2 border-dashed border-print bg-sheet text-2xl font-semibold text-print">?</li>
-        </ol>
-      )}
+      {s.figures !== undefined && (s.table === undefined ? <FigureRow figures={s.figures} pair={s.pair} whole={s.whole} numbered={s.numbered} beside={beside} />
+        : <div className="mt-4"><FigureRow figures={s.figures} pair={s.pair} whole={s.whole} numbered={s.numbered} beside={beside} /></div>)}
     </section>
   );
 }
 
 /** The material a question is about. Beside the question where there is room; otherwise above it, and one tap away once most of it has scrolled off. */
-export function Material({ s, peek }: { s: Stimulus; peek: boolean }): ReactNode {
+export function Material({ s, beside, peek }: Shown & { peek: boolean }): ReactNode {
   const box = useRef<HTMLDivElement>(null), drawer = useRef<HTMLDialogElement>(null);
   const [gone, setGone] = useState(false);
   useEffect(() => {
@@ -59,20 +58,24 @@ export function Material({ s, peek }: { s: Stimulus; peek: boolean }): ReactNode
   }, [peek]);
   return (
     <div ref={box} className="split:sticky split:top-(--beside-top) split:max-h-[calc(100dvh-var(--beside-top)-var(--beside-bottom))] split:overflow-y-auto split:overscroll-contain split:rounded-2xl">
-      <StimulusView s={s} />
+      <StimulusView s={s} beside={beside} />
       {peek && gone && <button type="button" className="fixed inset-x-0 top-(--bar,0px) z-[9] flex min-h-11 items-center justify-center gap-2 border-b border-rule bg-tint font-display font-medium text-print split:hidden" onClick={() => { drawer.current?.showModal(); }}>{s.table !== undefined ? 'ดูตารางอีกครั้ง' : s.figures !== undefined ? 'ดูชุดรูปอีกครั้ง' : 'ดูข้อความอีกครั้ง'}</button>}
-      {peek && <Drawer ref={drawer} title="ข้อมูลของข้อนี้"><StimulusView s={s} /></Drawer>}
+      {peek && <Drawer ref={drawer} title="ข้อมูลของข้อนี้"><StimulusView s={s} beside={beside} /></Drawer>}
     </div>
   );
 }
 
-interface Props { item: PublicItem; choice: number | null; feedback: Feedback | null; onChoose?: ((i: number) => void) | undefined; name: string; peek?: boolean; children?: ReactNode }
+interface Props { item: PublicItem; choice: number | null; feedback: Feedback | null; onChoose?: ((i: number) => void) | undefined; name: string; peek?: boolean; /** A drawing the question is about, between its words and its choices. */ drawing?: ReactNode; children?: ReactNode;
+  /** Pictures of the question that are drawn above it, so that its choices take the same size. */
+  beside?: readonly FigureData[] | undefined }
 
-export function Question({ item, choice, feedback, onChoose, name, peek = false, children }: Props): ReactNode {
+export function Question({ item, choice, feedback, onChoose, name, peek = false, drawing, children, beside = item.stimulus?.figures ?? [] }: Props): ReactNode {
+  const drawn = sizeFor([...beside, ...(item.choiceFigures ?? [])]);
   const ask = (
     <div className="space-y-5">
       <fieldset disabled={onChoose === undefined}>
         <legend className="read mb-4 font-[600]"><Stem text={item.stem} /></legend>
+        {drawing != null && <div className="mb-5">{drawing}</div>}
         <div className="grid gap-2.5">
           {item.choices.map((text, i) => {
             const right = feedback?.answer === i, wrong = feedback !== null && choice === i && !right, figure = item.choiceFigures?.[i];
@@ -80,7 +83,7 @@ export function Question({ item, choice, feedback, onChoose, name, peek = false,
               <label key={i} className={`flex min-h-13 items-center gap-3 rounded-2xl border-2 px-3.5 py-2.5 transition-colors short:min-h-11 short:py-1 ${right ? 'border-good bg-good-tint' : wrong ? 'border-wrong bg-wrong-tint' : choice === i ? 'border-pop bg-tint' : 'border-rule bg-sheet'} ${onChoose === undefined ? 'cursor-default' : 'hover:border-pop active:bg-tint'} has-focus-visible:outline-3 has-focus-visible:outline-print`}>
                 <input type="radio" name={name} value={i} checked={choice === i} onChange={() => onChoose?.(i)} className="sr-only" />
                 <span className={`bubble ${right ? 'bubble-good' : wrong ? 'bubble-wrong' : choice === i ? 'bubble-on' : ''}`} aria-hidden="true">{LETTERS[i]}</span>
-                <span className="read grow !leading-relaxed">{figure === undefined ? text : <><span className="sr-only">{text}</span><Figure figure={figure} /></>}</span>
+                <span className="read grow !leading-relaxed">{figure === undefined ? text : <><span className="sr-only">{text}</span><Figure figure={figure} size={drawn} /></>}</span>
                 {right && <strong className="shrink-0 text-sm text-good">คำตอบ</strong>}
                 {wrong && <strong className="shrink-0 text-sm text-wrong">ที่คุณเลือก</strong>}
               </label>
@@ -92,7 +95,7 @@ export function Question({ item, choice, feedback, onChoose, name, peek = false,
     </div>
   );
   if (item.stimulus === undefined) return ask;
-  return <div className="space-y-5 split:grid split:grid-cols-2 split:items-start split:gap-8 split:space-y-0"><Material s={item.stimulus} peek={peek} />{ask}</div>;
+  return <div className="space-y-5 split:grid split:grid-cols-2 split:items-start split:gap-8 split:space-y-0"><Material s={item.stimulus} beside={item.choiceFigures} peek={peek} />{ask}</div>;
 }
 
 export function Solution({ f }: { f: Feedback }): ReactNode {

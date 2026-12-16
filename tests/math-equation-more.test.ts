@@ -96,12 +96,17 @@ const sumGap: Solver = (s, item) => {
     const sign = /มาก|ยาว/.test(m[2] ?? '') ? 1 : -1, k = num(m[3] ?? '1'), g = num(m[5]);
     facts.push({ a: bareName((m[1] ?? '').replace(/^และ/, '')), b: m[4] ?? '', fits: (a, b) => a - k * b === sign * g });
   }
+  // "เงินของ A เท่ากับ k เท่าของเงิน B บวกอีก c": the part that follows the times is added to, or taken from, those times.
+  for (const m of s.matchAll(/(?:เงินของ|จำนวน|ความยาว|กระดาษที่)([^ ]+?)(?:ที่ขายได้|ใช้)?เท่ากับ (\d) เท่าของ([^ ]+) (บวกอีก|ลบออก) ([\d,]+)/g)) {
+    const k = num(m[2]), c = num(m[5]) * (m[4] === 'บวกอีก' ? 1 : -1);
+    facts.push({ a: m[1] ?? '', b: (m[3] ?? '').replace(/^เงิน/, ''), fits: (a, b) => a === k * b + c });
+  }
   for (const m of s.matchAll(/([^ ]+?)เป็น (\d) เท่าของ([^ ]+)/g)) facts.push({ a: bareName(m[1] ?? ''), b: m[3] ?? '', fits: (a, b) => a === num(m[2]) * b });
   const ask = last(s), total = item.pattern === 'math.sum-gap-ratio' ? null : num(/([\d,]+) (?:คน|ตัว|เล่ม|คัน|ใบ|บาท|เมตร|รีม)/.exec(s)?.[1]);
   const named = facts.filter((f) => ask.includes(f.a) || ask.includes(f.b)), about = named.length === 0 ? facts : named, first = about[0];
   expect(about.length, s).toBe(total === null ? 2 : 1);
   if (first === undefined) return NaN;
-  const both = total === null ? upTo(1500).flatMap((b) => upTo(6).map((k) => [k * b, b] as const)).flatMap(([p, q]) => [[p, q], [q, p]] as const) : upTo(total - 1).map((a) => [a, total - a] as const);
+  const both = total === null ? upTo(1500).flatMap((b) => upTo(9).map((k) => [k * b, b] as const)).flatMap(([p, q]) => [[p, q], [q, p]] as const) : upTo(total - 1).map((a) => [a, total - a] as const);
   const pairs = both.filter(([a, b]) => about.every((f) => (f.a === first.a ? f.fits(a, b) : f.fits(b, a))));
   return only(pairs.map(([a, b]) => (named.length === 0 ? a + b : ask.includes(first.a) ? a : b)), s);
 };
@@ -188,15 +193,25 @@ const inequality: Solver = (s, item) => {
   throw new Error(s);
 };
 
+/** One step only: the number that gives the printed result when it goes through the printed act. */
+const oneStepSolver: Solver = (s) => {
+  const x = numbersIn(s), bare = /(x .+ = \d+|\d+x = \d+|x\/\d+ = \d+)/.exec(s);
+  if (bare) return rootOf(bare[1] ?? '');
+  const act = /^(?:เอา)?จำนวนหนึ่ง(บวก|ลบ|คูณด้วย|หารด้วย) \d+ ได้/.exec(s)?.[1] ?? (/ราคาเท่ากัน/.test(s) ? 'คูณด้วย' : /ได้\S*ละ|จ่ายคนละ/.test(s) ? 'หารด้วย' : /เหลือ/.test(s) ? 'ลบ' : /เพิ่ม|อ่านต่ออีก/.test(s) ? 'บวก' : ''), [b, c] = [at(x, 0), at(x, 1)];
+  expect(act, s).not.toBe(''); expect(x, s).toHaveLength(2);
+  return only(upTo(5000).filter((v) => (act === 'บวก' ? v + b : act === 'ลบ' ? v - b : act === 'คูณด้วย' ? v * b : v / b) === c), s);
+};
+
 describe('unknowns, letters, ages and inequalities: the added templates', () => {
-  checkTemplates(mathEquationMoreTemplates, { 'math.unknown': unknown, 'math.substitute': substitute, 'math.sum-gap': sumGap, 'math.consecutive-ask': consecutiveAsk, 'math.ages-gap': agesGap, 'math.inequality': inequality }, {
+  checkTemplates(mathEquationMoreTemplates, { 'equation-one-step': oneStepSolver, 'math.unknown': unknown, 'math.substitute': substitute, 'math.sum-gap': sumGap, 'math.consecutive-ask': consecutiveAsk, 'math.ages-gap': agesGap, 'math.inequality': inequality }, {
+    'equation-one-step': { 1: ['math.one-step'] },
     'math.unknown': { 1: ['math.unknown-undo', 'math.unknown-write'], 2: ['math.unknown-undo', 'math.unknown-bracket', 'math.unknown-write', 'math.unknown-fraction'], 3: ['math.unknown-bracket', 'math.unknown-fraction', 'math.unknown-sides'] },
     'math.substitute': { 2: ['math.substitute-letters', 'math.substitute-number', 'math.substitute-into', 'math.substitute-story'], 3: ['math.substitute-letters', 'math.substitute-back', 'math.substitute-story', 'math.substitute-squares'] },
-    'math.sum-gap': { 1: ['math.sum-gap-less', 'math.sum-gap-more', 'math.sum-gap-times'], 2: ['math.sum-gap-less', 'math.sum-gap-more', 'math.sum-gap-times', 'math.sum-gap-extra', 'math.sum-gap-ratio'] },
+    'math.sum-gap': { 1: ['math.sum-gap-less', 'math.sum-gap-more', 'math.sum-gap-times'], 2: ['math.sum-gap-less', 'math.sum-gap-more', 'math.sum-gap-times', 'math.sum-gap-times-extra', 'math.sum-gap-extra', 'math.sum-gap-ratio'] },
     'math.consecutive-ask': { 2: ['math.consecutive-ask-end', 'math.consecutive-ask-two', 'math.consecutive-ask-story', 'math.consecutive-ask-step'], 3: ['math.consecutive-ask-end', 'math.consecutive-ask-product', 'math.consecutive-ask-two', 'math.consecutive-ask-story', 'math.consecutive-ask-step'] },
     'math.ages-gap': { 3: ['math.ages-gap-future', 'math.ages-gap-past', 'math.ages-gap-when', 'math.ages-gap-total'] },
-    'math.inequality': { 2: ['math.inequality-true', 'math.inequality-false', 'math.inequality-least', 'math.inequality-most', 'math.inequality-story'], 3: ['math.inequality-true', 'math.inequality-false', 'math.inequality-least', 'math.inequality-turn', 'math.inequality-story'] },
-  }, ['math.inequality-true', 'math.inequality-false']);
+    'math.inequality': { 2: ['math.inequality-true', 'math.inequality-false', 'math.inequality-true-signs', 'math.inequality-false-signs', 'math.inequality-least', 'math.inequality-most', 'math.inequality-story'], 3: ['math.inequality-true', 'math.inequality-false', 'math.inequality-true-signs', 'math.inequality-false-signs', 'math.inequality-least', 'math.inequality-turn', 'math.inequality-story'] },
+  }, ['math.inequality-true', 'math.inequality-false', 'math.inequality-true-signs', 'math.inequality-false-signs']);
 });
 
 describe('the tools the equation templates use', () => {

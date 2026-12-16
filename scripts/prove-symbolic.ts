@@ -45,7 +45,7 @@ export function proveSymbolic(unit: Unit): { errors: string[]; unproved: string[
   unit.steps.forEach((s, i) => {
     const where = `step ${String(i + 1)}`, conditions = 'passage' in s && s.passage !== undefined ? passages.get(s.passage) ?? [] : [];
     if (s.kind === 'rule') for (const [n, e] of s.examples.entries()) {
-      const at = e.show.indexOf('ข้อสรุป'), given = conditionsOf(e.show.slice(0, Math.max(at, 0))), claims = claimsOf(e.show);
+      const show = e.show ?? '', at = show.indexOf('ข้อสรุป'), given = conditionsOf(show.slice(0, Math.max(at, 0))), claims = claimsOf(show);
       if (at > 0 && given.length > 0 && claims.length > 0 && !isConsistent(given)) errors.push(`${where} example ${String(n + 1)}: the conditions contradict each other`);
       else if (at > 0 && given.length > 0 && claims.length > 0 && /^(จริง|เท็จ|ไม่แน่ชัด|ผลไม่เหมือนกัน)/.test(e.answer)) same(`${where} example ${String(n + 1)}`, claims, given, e.answer);
       else unproved.push(`${where} example ${String(n + 1)}`);
@@ -53,7 +53,7 @@ export function proveSymbolic(unit: Unit): { errors: string[]; unproved: string[
     if (!('task' in s)) return;
     const { task } = s;
     if (task.type === 'sort' && task.groups.every((g) => g in VERDICT) && conditions.length > 0)
-      for (const x of task.items) { const c = parseChain(x.text); if (c?.length === 1) same(`${where} "${x.text}"`, [c[0] as Statement], conditions, task.groups[x.group] ?? ''); else unproved.push(`${where} "${x.text}"`); }
+      for (const x of task.items) { const c = parseChain(x.text ?? ''); if (c?.length === 1) same(`${where} "${x.text ?? ''}"`, [c[0] as Statement], conditions, task.groups[x.group] ?? ''); else unproved.push(`${where} "${x.text ?? ''}"`); }
     else if (task.type === 'choose' && conditions.length > 0 && claimsOf(task.prompt).length > 0) same(where, claimsOf(task.prompt), conditions, task.options[task.answer]?.text ?? '');
     else unproved.push(where);
   });

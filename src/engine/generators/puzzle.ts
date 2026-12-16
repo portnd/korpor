@@ -118,5 +118,5 @@ function draw(rng: Rng, level: Level): Draft[] | null {
 }
 
 export const puzzleTemplates: Template[] = [
-  { id: 'puzzle', skill: 'puzzle', levels: [1, 2, 3, 4, 5], draw, fixedOrder: VERDICT_CHOICES },
+  { id: 'puzzle', skill: 'puzzle', levels: [1, 2, 3, 4, 5], draw, fixedOrder: VERDICT_CHOICES, retired: true },
 ];

@@ -5,6 +5,7 @@ import { COMPLETE_TOPICS } from '../src/content/complete.ts';
 import { pointersIn } from '../src/content/references.ts';
 import { SKILL_IDS, SKILLS } from '../src/engine/taxonomy.ts';
 import { drawsOf, unitFor, unitsOf } from '../src/content/library.ts';
+import { tellFigure } from '../src/engine/generators/figure-words.ts';
 import { generateSet, templatesFor } from '../src/engine/generate.ts';
 import type { Level } from '../src/engine/item.ts';
 import { proveSymbolic } from './prove-symbolic.ts';
@@ -52,7 +53,7 @@ for (const name of readdirSync(new URL('bank/', root)).filter((n) => n.endsWith(
 
 /** What the schema cannot see: an answer that points at nothing, or two entries a learner cannot tell apart. */
 function taskProblems(t: Task): string[] {
-  const texts = t.type === 'choose' ? t.options.map((o) => o.text) : t.type === 'sort' ? t.items.map((i) => i.text) : t.type === 'order' ? t.items : t.mistakes.map((m) => String(m.value));
+  const texts = t.type === 'choose' ? t.options.map((o) => o.text ?? (o.figure === undefined ? '' : tellFigure(o.figure))) : t.type === 'sort' ? t.items.map((i) => `${i.text ?? ''}${(i.figures ?? []).map(tellFigure).join(' ')}`) : t.type === 'order' ? t.items : t.mistakes.map((m) => String(m.value));
   const out = new Set(texts).size === texts.length ? [] : ['repeated entries'];
   if (t.type === 'choose' && t.answer >= t.options.length) out.push('answer points at no option');
   if (t.type === 'sort' && t.items.some((i) => i.group >= t.groups.length)) out.push('item points at no group');
@@ -102,7 +103,7 @@ for (const name of readdirSync(new URL('units/', root)).filter((n) => n.endsWith
     }
   }
   for (const d of drawsOf(u)) {
-    const made = templatesFor(u.skill, true).filter((t) => d.template === undefined || t.id === d.template), name = d.template ?? u.skill;
+    const made = templatesFor(u.skill).filter((t) => d.template === undefined || t.id === d.template), name = d.template ?? u.skill;
     for (const l of d.levels ?? []) if (!made.some((t) => t.levels.includes(l))) errors.push(`${where}: ${name} makes no level ${String(l)}`);
     for (const p of d.patterns ?? []) {
       if (!u.patterns.includes(p)) errors.push(`${where}: tests ${p} but does not list it`);

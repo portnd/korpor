@@ -12,8 +12,9 @@ import { LessonTable } from './LessonTable';
 import { LinkPending } from './LinkPending';
 import { Marked, Material } from './Question';
 import { Scene } from './Scene';
+import { Shape } from './Shape';
 import { StartButton } from './StartButton';
-import { blankAnswer, isReady, isRight, type TaskAnswer } from './unit-task';
+import { blankAnswer, isReady, isRight, picturesOf, type TaskAnswer } from './unit-task';
 import { Steps, UnitTask } from './UnitTask';
 
 /** The unit without its gate: those questions and keys never reach the page. */
@@ -91,16 +92,17 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left, exit,
       {step.kind === 'rule' && (
         <>
           {step.paragraphs?.map((p) => <p key={p} className="read">{p}</p>)}
+          {step.shape !== undefined && <Shape shape={step.shape} />}
           {step.table !== undefined && <LessonTable head={step.table.head} rows={step.table.rows} />}
           {step.list !== undefined && <ul className="list-disc space-y-2 pl-5 marker:text-print">{step.list.map((l) => <li key={l} className="read">{l}</li>)}</ul>}
           <Examples list={step.examples} />
           {unit.source !== undefined && <p className="text-sm text-soft">อ้างอิง: {unit.source}</p>}
         </>
       )}
-      {(step.kind === 'example' || step.kind === 'finish') && <p className="read font-[600]"><Marked text={step.question} /></p>}
+      {(step.kind === 'example' || step.kind === 'finish') && <><p className="read font-[600]"><Marked text={step.question} /></p>{step.shape !== undefined && <Shape shape={step.shape} />}</>}
       {step.kind === 'example' && <><Steps list={step.steps} shown={shown} />{shown >= step.steps.length && <p className="read fade-in rounded-2xl bg-good-tint p-4"><strong className="text-good">คำตอบ </strong>{step.answer}</p>}</>}
       {step.kind === 'finish' && <Steps list={step.given} shown={step.given.length} />}
-      {task !== null && <div className="scroll-mb-28"><UnitTask key={String(at)} task={task} skill={unit.skill} answer={current} checked={checked} onAnswer={setAnswer} name={`u${String(at)}`} seed={typeof at === 'number' ? at : last} /></div>}
+      {task !== null && <div className="scroll-mb-28"><UnitTask key={String(at)} task={task} skill={unit.skill} answer={current} checked={checked} onAnswer={setAnswer} name={`u${String(at)}`} seed={typeof at === 'number' ? at : last} beside={passage?.figures} /></div>}
       <div ref={result} className="scroll-mb-28" />
     </div>
   );
@@ -143,7 +145,7 @@ export function UnitRunner({ unit, topic, at: start, stage, waiting, left, exit,
             </div></section>
           )
           : passage === undefined ? <div key={String(at)} className="fade-in">{content}</div>
-            : <div key={String(at)} className="fade-in space-y-5 split:grid split:grid-cols-2 split:items-start split:gap-8 split:space-y-0"><Material s={passage} peek />{content}</div>}
+            : <div key={String(at)} className="fade-in space-y-5 split:grid split:grid-cols-2 split:items-start split:gap-8 split:space-y-0"><Material s={passage} beside={task === null ? undefined : picturesOf(task)} peek />{content}</div>}
       </div>
       <footer className="dock"><div className={`edge mx-auto flex flex-wrap items-center justify-between gap-x-3 gap-y-2 py-3 short:py-1.5 ${width}`}>
         <div className="flex shrink-0 items-center gap-3">{back}{step?.kind === 'try' && !checked && <label className="flex min-h-11 shrink-0 items-center gap-2.5 pr-2"><input type="checkbox" checked={guessed} onChange={(e) => { setGuessed(e.target.checked); }} className="size-5 accent-print" />ข้อนี้เดา</label>}</div>

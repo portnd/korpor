@@ -1,0 +1,1734 @@
+{
+  "id": "figure-two",
+  "skill": "figure",
+  "order": 843,
+  "title": "เปลี่ยนสองอย่างพร้อมกัน: จดสองแถว แล้วตัดตัวเลือกทีละแถว",
+  "minutes": 14,
+  "goal": "แยกสองอย่างที่เปลี่ยนออกเป็นสองแถว หากฎของแต่ละแถว แล้วตัดตัวเลือกทีละแถวจนเหลือข้อเดียว",
+  "patterns": [
+    "figure.count-fill",
+    "figure.count-shape",
+    "figure.count-turn",
+    "figure.fill-turn",
+    "figure.fill-shape"
+  ],
+  "stimuli": [
+    {
+      "id": "open",
+      "title": "ดูลำดับรูปจากซ้ายไปขวา",
+      "figures": [
+        {
+          "shape": "circle",
+          "count": 1,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "fill": "empty",
+          "turn": 0
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "lines",
+      "title": "เปลี่ยนจำนวนกับรูปทรง จึงจดสองแถว",
+      "table": {
+        "caption": "ตารางจด",
+        "head": [
+          "รูปที่",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "?"
+        ],
+        "rows": [
+          [
+            "จำนวน",
+            "2",
+            "3",
+            "1",
+            "2",
+            "3",
+            "…"
+          ],
+          [
+            "รูปทรง",
+            "สี่",
+            "สาม",
+            "สี่",
+            "สาม",
+            "สี่",
+            "…"
+          ]
+        ]
+      },
+      "figures": [
+        {
+          "shape": "square",
+          "count": 2,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "square",
+          "count": 1,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "triangle",
+          "count": 2,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "fill": "solid",
+          "turn": 0
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "cut",
+      "title": "เปลี่ยนจำนวนกับการระบาย จึงจดสองแถว",
+      "table": {
+        "caption": "ตารางจด",
+        "head": [
+          "รูปที่",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "?"
+        ],
+        "rows": [
+          [
+            "จำนวน",
+            "4",
+            "2",
+            "5",
+            "4",
+            "2",
+            "…"
+          ],
+          [
+            "การระบาย",
+            "○",
+            "◐",
+            "○",
+            "◐",
+            "○",
+            "…"
+          ]
+        ]
+      },
+      "figures": [
+        {
+          "shape": "circle",
+          "count": 4,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "fill": "half",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 5,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 4,
+          "fill": "half",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 2,
+          "fill": "empty",
+          "turn": 0
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "spin",
+      "title": "เปลี่ยนจำนวนกับการหมุน จึงจดสองแถว",
+      "table": {
+        "caption": "ตารางจด",
+        "head": [
+          "รูปที่",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "?"
+        ],
+        "rows": [
+          [
+            "จำนวน",
+            "3",
+            "1",
+            "4",
+            "3",
+            "1",
+            "…"
+          ],
+          [
+            "การหมุน",
+            "↑",
+            "→",
+            "↓",
+            "←",
+            "↑",
+            "…"
+          ]
+        ]
+      },
+      "figures": [
+        {
+          "shape": "arrow",
+          "count": 3,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "arrow",
+          "count": 1,
+          "fill": "solid",
+          "turn": 90
+        },
+        {
+          "shape": "arrow",
+          "count": 4,
+          "fill": "solid",
+          "turn": 180
+        },
+        {
+          "shape": "arrow",
+          "count": 3,
+          "fill": "solid",
+          "turn": 270
+        },
+        {
+          "shape": "arrow",
+          "count": 1,
+          "fill": "solid",
+          "turn": 0
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "halves",
+      "title": "เปลี่ยนการระบายกับการหมุน จึงจดสองแถว",
+      "table": {
+        "caption": "ตารางจด",
+        "head": [
+          "รูปที่",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "?"
+        ],
+        "rows": [
+          [
+            "การระบาย",
+            "◐",
+            "○",
+            "●",
+            "◐",
+            "○",
+            "…"
+          ],
+          [
+            "การหมุน",
+            "↙︎",
+            "←",
+            "↖︎",
+            "↑",
+            "↗︎",
+            "…"
+          ]
+        ]
+      },
+      "figures": [
+        {
+          "shape": "ell",
+          "count": 1,
+          "fill": "half",
+          "turn": 0
+        },
+        {
+          "shape": "ell",
+          "count": 1,
+          "fill": "empty",
+          "turn": 45
+        },
+        {
+          "shape": "ell",
+          "count": 1,
+          "fill": "solid",
+          "turn": 90
+        },
+        {
+          "shape": "ell",
+          "count": 1,
+          "fill": "half",
+          "turn": 135
+        },
+        {
+          "shape": "ell",
+          "count": 1,
+          "fill": "empty",
+          "turn": 180
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "mini",
+      "title": "ดูลำดับรูปจากซ้ายไปขวา",
+      "figures": [
+        {
+          "shape": "square",
+          "count": 5,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 6,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 5,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "square",
+          "count": 6,
+          "fill": "empty",
+          "turn": 0
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "worked",
+      "title": "ดูลำดับรูปจากซ้ายไปขวา",
+      "figures": [
+        {
+          "shape": "arrow",
+          "count": 1,
+          "fill": "empty",
+          "turn": 270
+        },
+        {
+          "shape": "arrow",
+          "count": 1,
+          "fill": "solid",
+          "turn": 225
+        },
+        {
+          "shape": "arrow",
+          "count": 1,
+          "fill": "empty",
+          "turn": 180
+        },
+        {
+          "shape": "arrow",
+          "count": 1,
+          "fill": "solid",
+          "turn": 135
+        },
+        {
+          "shape": "arrow",
+          "count": 1,
+          "fill": "empty",
+          "turn": 90
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "last",
+      "title": "ดูลำดับรูปจากซ้ายไปขวา",
+      "table": {
+        "caption": "ตารางจด",
+        "head": [
+          "รูปที่",
+          "1",
+          "2",
+          "3",
+          "4",
+          "?"
+        ],
+        "rows": [
+          [
+            "จำนวน",
+            "6",
+            "5",
+            "4",
+            "3",
+            "2"
+          ],
+          [
+            "การระบาย",
+            "○",
+            "●",
+            "○",
+            "●",
+            "…"
+          ]
+        ]
+      },
+      "figures": [
+        {
+          "shape": "triangle",
+          "count": 6,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "triangle",
+          "count": 5,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "triangle",
+          "count": 4,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "fill": "solid",
+          "turn": 0
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "first",
+      "title": "ดูลำดับรูปจากซ้ายไปขวา",
+      "figures": [
+        {
+          "shape": "ell",
+          "count": 2,
+          "fill": "empty",
+          "turn": 90
+        },
+        {
+          "shape": "ell",
+          "count": 5,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "ell",
+          "count": 1,
+          "fill": "empty",
+          "turn": 270
+        },
+        {
+          "shape": "ell",
+          "count": 2,
+          "fill": "empty",
+          "turn": 180
+        },
+        {
+          "shape": "ell",
+          "count": 5,
+          "fill": "empty",
+          "turn": 90
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "do1",
+      "title": "ดูลำดับรูปจากซ้ายไปขวา",
+      "figures": [
+        {
+          "shape": "triangle",
+          "count": 3,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "fill": "half",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 3,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "triangle",
+          "count": 3,
+          "fill": "empty",
+          "turn": 0
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "do2",
+      "title": "ดูลำดับรูปจากซ้ายไปขวา",
+      "figures": [
+        {
+          "shape": "arrow",
+          "count": 2,
+          "fill": "solid",
+          "turn": 135
+        },
+        {
+          "shape": "arrow",
+          "count": 3,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "arrow",
+          "count": 4,
+          "fill": "solid",
+          "turn": 225
+        },
+        {
+          "shape": "arrow",
+          "count": 5,
+          "fill": "solid",
+          "turn": 90
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "do3",
+      "title": "ดูลำดับรูปจากซ้ายไปขวา",
+      "figures": [
+        {
+          "shape": "square",
+          "count": 6,
+          "fill": "half",
+          "turn": 0
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "fill": "half",
+          "turn": 0
+        },
+        {
+          "shape": "square",
+          "count": 6,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "square",
+          "count": 2,
+          "fill": "half",
+          "turn": 0
+        },
+        {
+          "shape": "square",
+          "count": 3,
+          "fill": "empty",
+          "turn": 0
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "do4",
+      "title": "ดูลำดับรูปจากซ้ายไปขวา",
+      "figures": [
+        {
+          "shape": "arrow",
+          "count": 4,
+          "fill": "solid",
+          "turn": 45
+        },
+        {
+          "shape": "arrow",
+          "count": 4,
+          "fill": "half",
+          "turn": 90
+        },
+        {
+          "shape": "arrow",
+          "count": 4,
+          "fill": "empty",
+          "turn": 135
+        },
+        {
+          "shape": "arrow",
+          "count": 4,
+          "fill": "solid",
+          "turn": 180
+        },
+        {
+          "shape": "arrow",
+          "count": 4,
+          "fill": "half",
+          "turn": 225
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "id": "again",
+      "title": "ดูลำดับรูปจากซ้ายไปขวา",
+      "figures": [
+        {
+          "shape": "circle",
+          "count": 5,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "fill": "half",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 5,
+          "fill": "empty",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 1,
+          "fill": "solid",
+          "turn": 0
+        },
+        {
+          "shape": "circle",
+          "count": 5,
+          "fill": "half",
+          "turn": 0
+        }
+      ],
+      "numbered": true
+    }
+  ],
+  "steps": [
+    {
+      "kind": "try",
+      "passage": "open",
+      "task": {
+        "type": "choose",
+        "prompt": "ลองทำก่อนหนึ่งข้อ เดาได้ บทนี้จะอธิบายทุกขั้น\n\nรูปที่มาแทนเครื่องหมาย ? คือข้อใด",
+        "options": [
+          {
+            "figure": {
+              "shape": "circle",
+              "count": 5,
+              "fill": "empty",
+              "turn": 0
+            },
+            "why": "มี 5 รูปถูกแล้ว แต่โปร่งเหมือนรูปที่ 4 ในแถวนี้ทึบกับโปร่งสลับกัน ต่อจากโปร่งต้องเป็นทึบ"
+          },
+          {
+            "figure": {
+              "shape": "circle",
+              "count": 4,
+              "fill": "solid",
+              "turn": 0
+            },
+            "why": "ทึบถูกแล้ว แต่มี 4 รูปเท่ากับรูปที่ 4 จำนวนต้องเพิ่มเป็น 5"
+          },
+          {
+            "figure": {
+              "shape": "circle",
+              "count": 5,
+              "fill": "solid",
+              "turn": 0
+            },
+            "why": "จำนวน 1, 2, 3, 4 เพิ่มทีละ 1 ต่อไป 5 การระบาย ทึบ โปร่ง ทึบ โปร่ง ต่อไปทึบ ถูกทั้งสองอย่าง"
+          },
+          {
+            "figure": {
+              "shape": "circle",
+              "count": 4,
+              "fill": "empty",
+              "turn": 0
+            },
+            "why": "เหมือนรูปที่ 4 ทุกอย่าง คือยังไม่ได้เปลี่ยนทั้งจำนวนและการระบาย"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "สองแถว สองกฎ แต่ละแถววนของตัวเอง",
+      "passage": "lines",
+      "paragraphs": [
+        "เปลี่ยนกี่อย่าง ก็จดเท่านั้นแถว แล้วหากฎทีละแถว ระหว่างดูแถวหนึ่ง ให้เอามือปิดอีกแถวไว้",
+        "แถวจำนวน 2, 3, 1, 2, 3 ห่าง 3 ตรง ช่อง ? ถอยไป 3 รูปคือรูปที่ 3 ได้ 1",
+        "แถวรูปทรง สี่ สาม สี่ สาม สี่ ห่าง 2 ตรง ช่อง ? ถอยไป 2 รูปคือรูปที่ 4 ได้สามเหลี่ยม รวมกันเป็นสามเหลี่ยมทึบ 1 รูป"
+      ],
+      "examples": [
+        {
+          "figures": [
+            {
+              "shape": "circle",
+              "count": 2,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "circle",
+              "count": 5,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "circle",
+              "count": 1,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "circle",
+              "count": 2,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "circle",
+              "count": 5,
+              "fill": "empty",
+              "turn": 0
+            }
+          ],
+          "notes": [
+            "จำนวน 2, 5, 1, 2, 5 ห่าง 3 ตรง ต่อไปเหมือนรูปที่ 3 คือ 1",
+            "การระบาย ○ ● ○ ● ○ ห่าง 2 ตรง ต่อไปเหมือนรูปที่ 4 คือ ●",
+            "ถ้าลอกรูปที่ 3 มาทั้งรูปจะได้ ○ ซึ่งผิด เพราะการระบายไม่ได้วนทีละ 3"
+          ],
+          "answer": "วงกลมทึบ 1 รูป",
+          "answerFigure": {
+            "shape": "circle",
+            "count": 1,
+            "fill": "solid",
+            "turn": 0
+          }
+        },
+        {
+          "figures": [
+            {
+              "shape": "square",
+              "count": 5,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "circle",
+              "count": 4,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "square",
+              "count": 3,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "circle",
+              "count": 2,
+              "fill": "solid",
+              "turn": 0
+            }
+          ],
+          "notes": [
+            "จำนวน 5, 4, 3, 2 ลดทีละ 1 ต่อไป 1",
+            "รูปทรง สี่ กลม สี่ กลม ห่าง 2 ตรง ต่อไปเหมือนรูปที่ 3 คือสี่เหลี่ยม"
+          ],
+          "answer": "สี่เหลี่ยมทึบ 1 รูป",
+          "answerFigure": {
+            "shape": "square",
+            "count": 1,
+            "fill": "solid",
+            "turn": 0
+          }
+        },
+        {
+          "show": "แถวนี้สองกฎวนพร้อมกัน",
+          "figures": [
+            {
+              "shape": "square",
+              "count": 1,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "square",
+              "count": 2,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "square",
+              "count": 1,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "square",
+              "count": 2,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "square",
+              "count": 1,
+              "fill": "empty",
+              "turn": 0
+            }
+          ],
+          "notes": [
+            "จำนวน 1, 2, 1, 2, 1 ห่าง 2 ตรง ต่อไป 2",
+            "การระบาย ○ ● ○ ● ○ ห่าง 2 ตรง ต่อไป ●",
+            "รอบยาว 2 เท่ากันทั้งสองแถว ทั้งรูปจึงกลับมาเหมือนเดิม"
+          ],
+          "answer": "สี่เหลี่ยมทึบ 2 รูป ข้อนี้ลอกรูปที่ 4 ทั้งรูปได้ แต่ต้องจดสองแถวก่อนจึงจะรู้",
+          "answerFigure": {
+            "shape": "square",
+            "count": 2,
+            "fill": "solid",
+            "turn": 0
+          }
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "จบหนึ่งแถว ตัดตัวเลือกหนึ่งรอบ",
+      "passage": "cut",
+      "paragraphs": [
+        "ไม่ต้องรอจดครบแล้วค่อยดูตัวเลือก ได้ค่าของแถวไหน ขีดข้อที่ไม่ตรงทิ้งทันที",
+        "แถวจำนวน 4, 2, 5, 4, 2 ห่าง 3 ตรง ต่อไป 5 ข้อที่มี 2 รูปจึงตัดได้เลย",
+        "แถวการระบาย ○ ◐ ○ ◐ ○ ห่าง 2 ตรง ต่อไป ◐ ข้อที่โปร่งก็ตัดได้อีก"
+      ],
+      "list": [
+        "ตัวเลือกของชุดฝึกนี้จับค่าถูกกับค่าผิดสลับกันครบสี่แบบ ทำแถวเดียวจะเหลือสองข้อเสมอ จึงต้องทำให้ครบสองแถว",
+        "ตรวจ 5 วินาที: เอานิ้วชี้ข้อที่เลือก แล้วอ่านค่าช่อง ? ของแถวที่ 1 และแถวที่ 2 ต้องตรงทั้งคู่"
+      ],
+      "examples": [
+        {
+          "show": "ตัวเลือกสี่ข้อของแถว 4, 2, 5, 4, 2 นี้ เหลือข้อไหน",
+          "figures": [
+            {
+              "shape": "circle",
+              "count": 5,
+              "fill": "half",
+              "turn": 0
+            },
+            {
+              "shape": "circle",
+              "count": 5,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "circle",
+              "count": 2,
+              "fill": "half",
+              "turn": 0
+            },
+            {
+              "shape": "circle",
+              "count": 2,
+              "fill": "empty",
+              "turn": 0
+            }
+          ],
+          "whole": true,
+          "notes": [
+            "จำนวนต้องเป็น 5 ขีดสองข้อที่มี 2 รูปทิ้ง เหลือสองข้อ",
+            "การระบายต้องเป็น ◐ ขีดข้อที่โปร่งทิ้ง เหลือข้อเดียว"
+          ],
+          "answer": "วงกลมทึบครึ่งซ้าย 5 รูป",
+          "answerFigure": {
+            "shape": "circle",
+            "count": 5,
+            "fill": "half",
+            "turn": 0
+          }
+        },
+        {
+          "show": "ตัวเลือกมีข้อละ 1 รูป: สามเหลี่ยมทึบ วงกลมทึบครึ่งซ้าย สามเหลี่ยมทึบครึ่งซ้าย วงกลมทึบ",
+          "figures": [
+            {
+              "shape": "triangle",
+              "count": 1,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "circle",
+              "count": 1,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "triangle",
+              "count": 1,
+              "fill": "half",
+              "turn": 0
+            },
+            {
+              "shape": "circle",
+              "count": 1,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "triangle",
+              "count": 1,
+              "fill": "solid",
+              "turn": 0
+            }
+          ],
+          "notes": [
+            "รูปทรง สาม กลม สาม กลม สาม ห่าง 2 ตรง ต่อไปกลม ขีดสามเหลี่ยมทั้งสองข้อทิ้ง",
+            "การระบาย ○ ● ◐ ○ ● ห่าง 3 ตรง ต่อไป ◐ ขีดวงกลมทึบทิ้ง"
+          ],
+          "answer": "วงกลมทึบครึ่งซ้าย 1 รูป",
+          "answerFigure": {
+            "shape": "circle",
+            "count": 1,
+            "fill": "half",
+            "turn": 0
+          }
+        },
+        {
+          "show": "มีคนจดแถวจำนวนแล้วตอบสี่เหลี่ยมโปร่ง 5 รูปเลย ถูกไหม",
+          "figures": [
+            {
+              "shape": "square",
+              "count": 3,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "square",
+              "count": 4,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "square",
+              "count": 5,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "square",
+              "count": 3,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "square",
+              "count": 4,
+              "fill": "empty",
+              "turn": 0
+            }
+          ],
+          "notes": [
+            "จำนวน 3, 4, 5, 3, 4 วนซ้ำทีละ 3 ต่อไป 5 ถูกแล้ว",
+            "แต่การระบาย ○ ● ○ ● ○ ต่อไปต้องเป็น ●"
+          ],
+          "answer": "ผิด ต้องเป็นสี่เหลี่ยมทึบ 5 รูป ถูกแถวเดียวยังไม่พอ",
+          "answerFigure": {
+            "shape": "square",
+            "count": 5,
+            "fill": "solid",
+            "turn": 0
+          }
+        }
+      ]
+    },
+    {
+      "kind": "do",
+      "passage": "mini",
+      "task": {
+        "type": "choose",
+        "prompt": "จดแถวจำนวนกับแถวรูปทรง รูปที่มาแทนเครื่องหมาย ? คือข้อใด",
+        "options": [
+          {
+            "figure": {
+              "shape": "circle",
+              "count": 6,
+              "fill": "empty",
+              "turn": 0
+            },
+            "why": "รูปทรงเป็นวงกลมถูกแล้ว แต่มี 6 รูปเท่ากับรูปที่ 5 จำนวน 5, 6, 2, 5, 6 ต่อไปต้องเป็น 2"
+          },
+          {
+            "figure": {
+              "shape": "square",
+              "count": 2,
+              "fill": "empty",
+              "turn": 0
+            },
+            "why": "มี 2 รูปถูกแล้ว แต่เป็นสี่เหลี่ยม คือลอกรูปที่ 3 มาทั้งรูป รูปทรงสลับสี่เหลี่ยมกับวงกลม ต่อจากสี่เหลี่ยมต้องเป็นวงกลม"
+          },
+          {
+            "figure": {
+              "shape": "square",
+              "count": 6,
+              "fill": "empty",
+              "turn": 0
+            },
+            "why": "เหมือนรูปที่ 5 ทุกอย่าง คือยังไม่ได้เปลี่ยนทั้งสองแถว"
+          },
+          {
+            "figure": {
+              "shape": "circle",
+              "count": 2,
+              "fill": "empty",
+              "turn": 0
+            },
+            "why": "จำนวนห่าง 3 ตรง ต่อไปเหมือนรูปที่ 3 คือ 2 รูปทรงห่าง 2 ตรง ต่อไปเหมือนรูปที่ 4 คือวงกลม"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "rule",
+      "heading": "จำนวนกับการหมุน: แถวหนึ่งเป็นเลข อีกแถวเป็นลูกศร",
+      "passage": "spin",
+      "paragraphs": [
+        "แถวการหมุนไม่ต้องสนใจว่ามีกี่รูป เพราะทุกรูปในกรอบเดียวกันหันไปทางเดียวกัน ดูรูปเดียวพอ",
+        "จำนวน 3, 1, 4, 3, 1 ห่าง 3 ตรง ต่อไป 4",
+        "การหมุน ↑ → ↓ ← ↑ ทุกช่วงคือ ตาม 2 หรือตามเข็ม 90 องศา ต่อจาก ↑ ได้ → คำตอบคือลูกศรทึบ 4 รูป ชี้ขวา"
+      ],
+      "examples": [
+        {
+          "figures": [
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "empty",
+              "turn": 45
+            },
+            {
+              "shape": "arrow",
+              "count": 2,
+              "fill": "empty",
+              "turn": 90
+            },
+            {
+              "shape": "arrow",
+              "count": 3,
+              "fill": "empty",
+              "turn": 135
+            },
+            {
+              "shape": "arrow",
+              "count": 4,
+              "fill": "empty",
+              "turn": 180
+            }
+          ],
+          "notes": [
+            "จำนวน 1, 2, 3, 4 เพิ่มทีละ 1 ต่อไป 5",
+            "การหมุน ↗︎ → ↘︎ ↓ ทุกช่วงคือ ตาม 1 ต่อไป ↙︎"
+          ],
+          "answer": "ลูกศรโปร่ง ชี้เฉียงลงซ้าย 5 รูป",
+          "answerFigure": {
+            "shape": "arrow",
+            "count": 5,
+            "fill": "empty",
+            "turn": 225
+          }
+        },
+        {
+          "figures": [
+            {
+              "shape": "ell",
+              "count": 2,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "ell",
+              "count": 6,
+              "fill": "empty",
+              "turn": 270
+            },
+            {
+              "shape": "ell",
+              "count": 2,
+              "fill": "empty",
+              "turn": 180
+            },
+            {
+              "shape": "ell",
+              "count": 6,
+              "fill": "empty",
+              "turn": 90
+            },
+            {
+              "shape": "ell",
+              "count": 2,
+              "fill": "empty",
+              "turn": 0
+            }
+          ],
+          "notes": [
+            "จำนวน 2, 6, 2, 6, 2 ห่าง 2 ตรง ต่อไป 6",
+            "มุมหัก ↙︎ ↘︎ ↗︎ ↖︎ ↙︎ ทุกช่วงคือ ทวน 2 ต่อไป ↘︎"
+          ],
+          "answer": "ตัวแอลโปร่ง มุมหักอยู่ล่างขวา 6 รูป",
+          "answerFigure": {
+            "shape": "ell",
+            "count": 6,
+            "fill": "empty",
+            "turn": 270
+          }
+        },
+        {
+          "show": "ขึ้นต้น ↑ → เหมือนหมุนตามเข็ม 90 องศา",
+          "figures": [
+            {
+              "shape": "arrow",
+              "count": 2,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "arrow",
+              "count": 5,
+              "fill": "empty",
+              "turn": 90
+            },
+            {
+              "shape": "arrow",
+              "count": 3,
+              "fill": "empty",
+              "turn": 0
+            },
+            {
+              "shape": "arrow",
+              "count": 2,
+              "fill": "empty",
+              "turn": 90
+            },
+            {
+              "shape": "arrow",
+              "count": 5,
+              "fill": "empty",
+              "turn": 0
+            }
+          ],
+          "notes": [
+            "จำนวน 2, 5, 3, 2, 5 ห่าง 3 ตรง ต่อไป 3",
+            "การหมุน ↑ → ↑ → ↑ รูปที่ 3 กลับมาชี้ขึ้น ไม่ได้ไปต่อเป็น ↓",
+            "จึงเป็นแค่สลับสองทิศ ต่อจาก ↑ คือ →"
+          ],
+          "answer": "ลูกศรโปร่ง ชี้ขวา 3 รูป ดูแค่สองรูปแรกยังบอกไม่ได้ว่าหมุนต่อหรือสลับ",
+          "answerFigure": {
+            "shape": "arrow",
+            "count": 3,
+            "fill": "empty",
+            "turn": 90
+          }
+        }
+      ]
+    },
+    {
+      "kind": "rule",
+      "heading": "การระบายกับการหมุน: ทึบครึ่งให้จดแค่ ◐",
+      "passage": "halves",
+      "paragraphs": [
+        "ลูกศรหรือตัวแอลที่ทึบครึ่ง ครึ่งที่ทึบจะหมุนตามตัวรูปไปด้วย ไม่ต้องจดว่าทึบข้างไหน แถวการระบายจด ◐ อย่างเดียว ส่วนทิศให้ดูปลายลูกศรหรือมุมหัก",
+        "การระบาย ◐ ○ ● ◐ ○ ห่าง 3 ตรง ต่อไปเหมือนรูปที่ 3 คือ ●",
+        "มุมหัก ↙︎ ← ↖︎ ↑ ↗︎ ทุกช่วงคือ ตาม 1 ต่อไป → คำตอบคือตัวแอลทึบ มุมหักอยู่ขวา"
+      ],
+      "examples": [
+        {
+          "figures": [
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "solid",
+              "turn": 180
+            },
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "empty",
+              "turn": 270
+            },
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "empty",
+              "turn": 90
+            }
+          ],
+          "notes": [
+            "การระบาย ห่าง 2 ตรง ต่อไป ●",
+            "การหมุน ↓ ไป ← คือ ตาม 2, ← ไป ↑ คือ ตาม 2, ↑ ไป → คือ ตาม 2 ต่อจาก → ได้ ↓"
+          ],
+          "answer": "ลูกศรทึบ ชี้ลง 1 รูป",
+          "answerFigure": {
+            "shape": "arrow",
+            "count": 1,
+            "fill": "solid",
+            "turn": 180
+          }
+        },
+        {
+          "figures": [
+            {
+              "shape": "ell",
+              "count": 1,
+              "fill": "half",
+              "turn": 225
+            },
+            {
+              "shape": "ell",
+              "count": 1,
+              "fill": "empty",
+              "turn": 90
+            },
+            {
+              "shape": "ell",
+              "count": 1,
+              "fill": "half",
+              "turn": 315
+            },
+            {
+              "shape": "ell",
+              "count": 1,
+              "fill": "empty",
+              "turn": 180
+            },
+            {
+              "shape": "ell",
+              "count": 1,
+              "fill": "half",
+              "turn": 45
+            }
+          ],
+          "notes": [
+            "การระบาย ห่าง 2 ตรง ต่อไป ○",
+            "การหมุน → ไป ↖︎ คือ ทวน 3 และช่วงอื่นก็ ทวน 3",
+            "ต่อจาก ←: ↙︎ หนึ่ง, ↓ สอง, ↘︎ สาม"
+          ],
+          "answer": "ตัวแอลโปร่ง มุมหักอยู่ล่างขวา 1 รูป",
+          "answerFigure": {
+            "shape": "ell",
+            "count": 1,
+            "fill": "empty",
+            "turn": 270
+          }
+        }
+      ]
+    },
+    {
+      "kind": "example",
+      "heading": "ดูวิธีทำหนึ่งข้อ จดทีละบรรทัด",
+      "passage": "worked",
+      "question": "รูปที่มาแทนเครื่องหมาย ? คือข้อใด",
+      "steps": [
+        {
+          "text": "กวาดตา: ลูกศรกรอบละ 1 รูปทุกกรอบ เปลี่ยนการระบายกับการหมุน จดสองแถว ตัวเลือกมีสี่รูปนี้",
+          "figures": [
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "empty",
+              "turn": 45
+            },
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "solid",
+              "turn": 135
+            },
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "solid",
+              "turn": 45
+            },
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "empty",
+              "turn": 135
+            }
+          ]
+        },
+        "การระบาย ○ | ● | ○ | ● | ○ ห่าง 2 ตรง ต่อไป ●",
+        {
+          "text": "ตัดข้อที่โปร่งทั้งสองข้อ เหลือสองข้อ",
+          "figures": [
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "solid",
+              "turn": 135
+            },
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "solid",
+              "turn": 45
+            }
+          ]
+        },
+        "การหมุน ← | ↙︎ | ↓ | ↘︎ | → ทุกช่วงคือ ทวน 1 ต่อจาก → ทวนไป 1 ช่องได้ ↗︎",
+        {
+          "text": "ตัดข้อที่ชี้ ↘︎ เพราะหมุนกลับทางไปเหมือนรูปที่ 4 เหลือรูปนี้",
+          "figures": [
+            {
+              "shape": "arrow",
+              "count": 1,
+              "fill": "solid",
+              "turn": 45
+            }
+          ]
+        },
+        "ตรวจ: แถวแรกต้องทึบ ใช่ แถวสองต้อง ↗︎ ใช่"
+      ],
+      "answer": "ลูกศรทึบ 1 รูป ชี้เฉียงขึ้นขวา"
+    },
+    {
+      "kind": "finish",
+      "heading": "แถวแรกเสร็จแล้ว เหลือแถวที่สอง",
+      "passage": "last",
+      "question": "รูปที่มาแทนเครื่องหมาย ? คือข้อใด",
+      "given": [
+        "เป็นสามเหลี่ยมทุกรูป เปลี่ยนจำนวนกับการระบาย",
+        "จำนวน 6 | 5 | 4 | 3 ลดทีละ 1 ต่อไป 2",
+        {
+          "text": "ตัดข้อที่มี 3 รูปทิ้งแล้ว เหลือสองข้อ",
+          "figures": [
+            {
+              "shape": "triangle",
+              "count": 2,
+              "fill": "solid",
+              "turn": 0
+            },
+            {
+              "shape": "triangle",
+              "count": 2,
+              "fill": "empty",
+              "turn": 0
+            }
+          ]
+        },
+        "การระบาย ○ | ● | ○ | ●"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "เติมช่อง ? ของแถวการระบาย แล้วเลือกรูป",
+        "options": [
+          {
+            "figure": {
+              "shape": "triangle",
+              "count": 2,
+              "fill": "solid",
+              "turn": 0
+            },
+            "why": "มี 2 รูปถูกแล้ว แต่ทึบเหมือนรูปที่ 4 การระบายสลับกัน ต่อจาก ● ต้องเป็น ○"
+          },
+          {
+            "figure": {
+              "shape": "triangle",
+              "count": 2,
+              "fill": "empty",
+              "turn": 0
+            },
+            "why": "การระบาย ○ ● ○ ● ห่าง 2 ตรง ต่อไปเหมือนรูปที่ 3 คือ ○ ได้สามเหลี่ยมโปร่ง 2 รูป"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "finish",
+      "heading": "คราวนี้ให้แค่แถวที่จด",
+      "passage": "first",
+      "question": "รูปที่มาแทนเครื่องหมาย ? คือข้อใด",
+      "given": [
+        "ตัวแอลโปร่งทุกรูป เปลี่ยนจำนวนกับการหมุน",
+        "จำนวน 2 | 5 | 1 | 2 | 5 และมุมหัก ↖︎ | ↙︎ | ↘︎ | ↗︎ | ↖︎"
+      ],
+      "task": {
+        "type": "choose",
+        "prompt": "หากฎของทั้งสองแถว แล้วเลือกรูป",
+        "options": [
+          {
+            "figure": {
+              "shape": "ell",
+              "count": 5,
+              "fill": "empty",
+              "turn": 0
+            },
+            "why": "ทิศถูกแล้ว แต่มี 5 รูปเท่ากับรูปที่ 5 จำนวน 2, 5, 1, 2, 5 ต่อไปต้องเป็น 1"
+          },
+          {
+            "figure": {
+              "shape": "ell",
+              "count": 1,
+              "fill": "empty",
+              "turn": 180
+            },
+            "why": "มี 1 รูปถูกแล้ว แต่มุมหักอยู่บนขวา คือหมุนกลับทาง แถวนี้ ทวน 2 ทุกช่วง"
+          },
+          {
+            "figure": {
+              "shape": "ell",
+              "count": 1,
+              "fill": "empty",
+              "turn": 0
+            },
+            "why": "จำนวนห่าง 3 ตรง ต่อไป 1 มุมหัก ทวน 2 ทุกช่วง ต่อจาก ↖︎ ได้ ↙︎"
+          },
+          {
+            "figure": {
+              "shape": "ell",
+              "count": 5,
+              "fill": "empty",
+              "turn": 180
+            },
+            "why": "ผิดทั้งสองแถว จำนวนยังเป็น 5 และหมุนกลับทาง"
+          }
+        ],
+        "answer": 2
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "do1",
+      "task": {
+        "type": "choose",
+        "prompt": "รูปที่มาแทนเครื่องหมาย ? คือข้อใด",
+        "options": [
+          {
+            "figure": {
+              "shape": "triangle",
+              "count": 3,
+              "fill": "solid",
+              "turn": 0
+            },
+            "why": "เป็นสามเหลี่ยมเหมือนรูปที่ 5 และทึบ ผิดทั้งรูปทรงและการระบาย รูปถัดไปต้องเป็นวงกลมทึบครึ่ง"
+          },
+          {
+            "figure": {
+              "shape": "circle",
+              "count": 3,
+              "fill": "half",
+              "turn": 0
+            },
+            "why": "รูปทรง สาม กลม สาม กลม สาม ต่อไปกลม การระบาย ● ○ ◐ ● ○ ห่าง 3 ตรง ต่อไปเหมือนรูปที่ 3 คือ ◐"
+          },
+          {
+            "figure": {
+              "shape": "circle",
+              "count": 3,
+              "fill": "solid",
+              "turn": 0
+            },
+            "why": "เป็นวงกลมถูกแล้ว แต่ทึบ คือข้ามไป 1 รูป การระบายต่อจาก ● ○ ต้องเป็น ◐"
+          },
+          {
+            "figure": {
+              "shape": "triangle",
+              "count": 3,
+              "fill": "half",
+              "turn": 0
+            },
+            "why": "ทึบครึ่งถูกแล้ว แต่เป็นสามเหลี่ยม คือลอกรูปที่ 3 มาทั้งรูป รูปทรงวนทีละ 2 ไม่ใช่ทีละ 3"
+          }
+        ],
+        "answer": 1
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "do2",
+      "task": {
+        "type": "choose",
+        "prompt": "รูปที่มาแทนเครื่องหมาย ? คือข้อใด",
+        "options": [
+          {
+            "figure": {
+              "shape": "arrow",
+              "count": 6,
+              "fill": "solid",
+              "turn": 225
+            },
+            "why": "มี 6 รูปถูกแล้ว แต่ชี้ ↙︎ คือหมุนกลับทาง จาก → ตามเข็ม 3 ช่อง"
+          },
+          {
+            "figure": {
+              "shape": "arrow",
+              "count": 5,
+              "fill": "solid",
+              "turn": 315
+            },
+            "why": "ทิศถูกแล้ว แต่มี 5 รูปเท่ากับรูปที่ 4 จำนวนเพิ่มทีละ 1 ต้องเป็น 6"
+          },
+          {
+            "figure": {
+              "shape": "arrow",
+              "count": 5,
+              "fill": "solid",
+              "turn": 225
+            },
+            "why": "ผิดทั้งสองแถว จำนวนไม่เพิ่ม และหมุนกลับทาง"
+          },
+          {
+            "figure": {
+              "shape": "arrow",
+              "count": 6,
+              "fill": "solid",
+              "turn": 315
+            },
+            "why": "จำนวน 2, 3, 4, 5 ต่อไป 6 การหมุน ↘︎ ↑ ↙︎ → ทุกช่วงคือ ทวน 3 ต่อจาก →: ↗︎ หนึ่ง, ↑ สอง, ↖︎ สาม"
+          }
+        ],
+        "answer": 3
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "do3",
+      "task": {
+        "type": "choose",
+        "prompt": "รูปที่มาแทนเครื่องหมาย ? คือข้อใด",
+        "options": [
+          {
+            "figure": {
+              "shape": "square",
+              "count": 6,
+              "fill": "half",
+              "turn": 0
+            },
+            "why": "จำนวน 6, 2, 3, 6, 2, 3 ห่าง 3 ตรง ต่อไปเหมือนรูปที่ 4 คือ 6 การระบาย ◐ ○ ◐ ○ ◐ ○ ห่าง 2 ตรง ต่อไปเหมือนรูปที่ 5 คือ ◐"
+          },
+          {
+            "figure": {
+              "shape": "square",
+              "count": 2,
+              "fill": "half",
+              "turn": 0
+            },
+            "why": "ทึบครึ่งถูกแล้ว แต่มี 2 รูป คือข้ามเลข 6 ไป 1 รูป หลังเลข 3 ต้องเริ่มรอบใหม่ที่ 6"
+          },
+          {
+            "figure": {
+              "shape": "square",
+              "count": 6,
+              "fill": "empty",
+              "turn": 0
+            },
+            "why": "มี 6 รูปถูกแล้ว แต่โปร่ง คือลอกรูปที่ 4 มาทั้งรูป การระบายวนทีละ 2 ต่อจาก ○ ต้องเป็น ◐"
+          },
+          {
+            "figure": {
+              "shape": "square",
+              "count": 2,
+              "fill": "empty",
+              "turn": 0
+            },
+            "why": "ผิดทั้งสองแถว จำนวนข้ามไป 1 รูป และยังโปร่งเหมือนรูปที่ 6"
+          }
+        ],
+        "answer": 0
+      }
+    },
+    {
+      "kind": "do",
+      "passage": "do4",
+      "task": {
+        "type": "choose",
+        "prompt": "รูปที่มาแทนเครื่องหมาย ? คือข้อใด",
+        "options": [
+          {
+            "figure": {
+              "shape": "arrow",
+              "count": 4,
+              "fill": "half",
+              "turn": 270
+            },
+            "why": "ทิศถูกแล้ว แต่ทึบครึ่งเหมือนรูปที่ 5 การระบาย ● ◐ ○ ● ◐ ต่อไปต้องเป็น ○"
+          },
+          {
+            "figure": {
+              "shape": "arrow",
+              "count": 4,
+              "fill": "empty",
+              "turn": 180
+            },
+            "why": "โปร่งถูกแล้ว แต่ชี้ลงเหมือนรูปที่ 4 คือหมุนกลับทาง แถวนี้ตามเข็ม 1 ช่องทุกครั้ง"
+          },
+          {
+            "figure": {
+              "shape": "arrow",
+              "count": 4,
+              "fill": "empty",
+              "turn": 270
+            },
+            "why": "การระบายห่าง 3 ตรง ต่อไปเหมือนรูปที่ 3 คือ ○ การหมุน ↗︎ → ↘︎ ↓ ↙︎ ทุกช่วงคือ ตาม 1 ต่อไป ←"
+          },
+          {
+            "figure": {
+              "shape": "arrow",
+              "count": 4,
+              "fill": "half",
+              "turn": 180
+            },
+            "why": "ผิดทั้งสองแถว การระบายไม่เปลี่ยน และหมุนกลับทาง"
+          }
+        ],
+        "answer": 2
+      }
+    }
+  ],
+  "again": {
+    "heading": "ลองอีกแบบ: อ่านออกเสียงทีละรอบ",
+    "passage": "again",
+    "question": "รูปที่มาแทนเครื่องหมาย ? คือวงกลมกี่รูป ระบายแบบไหน",
+    "steps": [
+      "รอบแรกพูดแต่จำนวน: ห้า หนึ่ง ห้า หนึ่ง ห้า คำต่อไปคือ หนึ่ง",
+      "รอบสองพูดแต่การระบาย: ทึบ ครึ่ง โปร่ง ทึบ ครึ่ง คำต่อไปคือ โปร่ง",
+      "เอาสองคำมารวมกัน: หนึ่งรูป โปร่ง",
+      "ถ้าพูดรวมกันในรอบเดียวว่า ห้าทึบ หนึ่งครึ่ง ห้าโปร่ง หนึ่งทึบ ห้าครึ่ง จะไม่มีคำไหนซ้ำเลย จึงหากฎไม่เจอ",
+      "ตรวจ: มี 1 รูป ใช่ โปร่ง ใช่"
+    ],
+    "answer": "วงกลมโปร่ง 1 รูป"
+  },
+  "gate": {
+    "draws": [
+      {
+        "template": "figure-3",
+        "levels": [
+          2
+        ],
+        "patterns": [
+          "figure.count-fill"
+        ]
+      },
+      {
+        "template": "figure-3",
+        "levels": [
+          2
+        ],
+        "patterns": [
+          "figure.count-shape"
+        ]
+      },
+      {
+        "template": "figure-3",
+        "levels": [
+          2
+        ],
+        "patterns": [
+          "figure.count-turn"
+        ]
+      },
+      {
+        "template": "figure-3",
+        "levels": [
+          2
+        ],
+        "patterns": [
+          "figure.fill-turn"
+        ]
+      },
+      {
+        "template": "figure-3",
+        "levels": [
+          2
+        ],
+        "patterns": [
+          "figure.fill-shape"
+        ]
+      }
+    ]
+  }
+}

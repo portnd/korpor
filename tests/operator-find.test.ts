@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { generateSet, questionKey, TEMPLATES } from '../src/engine/generate.ts';
-import { FORMULAS, operatorFindTemplates } from '../src/engine/generators/operator-find.ts';
+import { FORMULAS } from '../src/engine/generators/operator-find.ts';
 import { fittingRules } from '../src/engine/generators/operator-more.ts';
 import type { Item, Level } from '../src/engine/item.ts';
 import { evaluate } from './word-problems.ts';
@@ -31,9 +31,8 @@ const draws = (level: Level): Item[] => SEEDS.flatMap((s) => generateSet('operat
 
 describe('operator: find the rule from three examples', () => {
   it('replaces the old template, which stays only for answers already given', () => {
-    const old = TEMPLATES.find((t) => t.id === 'operator'), now = operatorFindTemplates[0];
+    const old = TEMPLATES.find((t) => t.id === 'operator');
     expect(old?.retired).toBe(true);
-    expect(now?.waiting ?? false).toBe(false);
     for (const level of LEVELS) {
       const names = (id: string): Set<string> => new Set(Array.from({ length: 500 }, (_, s) => generateSet(id, level, s)[0]?.pattern ?? ''));
       expect(names('operator-find'), String(level)).toEqual(names('operator'));

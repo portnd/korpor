@@ -1,9 +1,10 @@
+import { createHash } from 'node:crypto';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import { generateSet, questionKey, rebuild, TEMPLATES } from '../src/engine/generate.ts';
 import { changes, codeOf, nexts, together } from '../src/engine/generators/figure-next.ts';
-import { tellFigure } from '../src/engine/generators/figure-words.ts';
+import { tellFigure, tellFigures } from '../src/engine/generators/figure-words.ts';
 import type { Figure, Item, Level } from '../src/engine/item.ts';
 import { createRng } from '../src/engine/rng.ts';
 import { drawGenerated, drawRound } from '../src/engine/units.ts';
@@ -11,9 +12,8 @@ import { StimulusView } from '../src/ui/Question.tsx';
 
 const SEEDS = Array.from({ length: 400 }, (_, i) => i * 5501 + 19);
 const TWO = ['count-fill', 'count-shape', 'count-turn', 'fill-turn', 'fill-shape'];
-const PLAN: readonly { id: string; level: Level; patterns: string[] }[] = [
-  { id: 'figure-2', level: 1, patterns: ['count', 'shape', 'fill', 'turn'] }, { id: 'figure-2', level: 2, patterns: TWO }, { id: 'figure-2', level: 3, patterns: TWO }, { id: 'figure-2', level: 4, patterns: ['count-fill-shape', 'count-fill-turn'] }, { id: 'figure-pair', level: 2, patterns: ['pair-one', 'pair-two'] },
-];
+const rows = (id: string): { id: string; level: Level; patterns: string[] }[] => [{ id, level: 1, patterns: ['count', 'shape', 'fill', 'turn'] }, { id, level: 2, patterns: TWO }, { id, level: 3, patterns: TWO }, { id, level: 4, patterns: ['count-fill-shape', 'count-fill-turn'] }];
+const PLAN = [...rows('figure-2'), ...rows('figure-3'), { id: 'figure-pair', level: 2 as Level, patterns: ['pair-one', 'pair-two'] }];
 const items = (id: string, level: Level): Item[] => SEEDS.flatMap((s) => generateSet(id, level, s));
 const rowOf = (i: Item): Figure[] => i.stimulus?.figures ?? [], choicesOf = (i: Item): Figure[] => i.choiceFigures ?? [];
 
@@ -88,7 +88,7 @@ function solve(item: Item): number[] {
 
 /** The quality whose printed rule takes the most work; of two alike the turn, then the count, then the filling. */
 function hardest(i: Item): Quality {
-  const work = (step: string): number => (/สลับกัน รูปต่อไป|ทีละ 4/.test(step) ? 3 : /ทีละ 3|ซ้ำกัน 2 รูป/.test(step) ? 2 : 1), NAMES: readonly (readonly [string, Quality])[] = [['ดูทิศทาง', 'way'], ['ดูจำนวน', 'count'], ['ดูการระบาย', 'fill'], ['ดูรูปทรง', 'shape']];
+  const work = (step: string): number => (/สลับกัน รูปต่อไป|ทีละ 4/.test(step) ? 3 : /ทีละ 3|ซ้ำกัน 2 รูป/.test(step) ? 2 : 1), NAMES: readonly (readonly [string, Quality])[] = [['ดูการหมุน', 'way'], ['ดูจำนวน', 'count'], ['ดูการระบาย', 'fill'], ['ดูรูปทรง', 'shape']];
   return NAMES.flatMap(([name, q]) => { const step = i.steps.find((s) => s.startsWith(name)); return step === undefined ? [] : [{ q, work: work(step) }]; }).reduce((x, y) => (y.work > x.work ? y : x)).q;
 }
 /** How often a trick finds the key when it leaves these choices open and one of them is taken blindly. */
@@ -104,7 +104,7 @@ describe.each(PLAN)('$id level $level', ({ id, level, patterns }) => {
 
   it('shows four pictures that look different, and turns only what shows a turn', () => {
     for (const i of items(id, level)) {
-      expect(new Set(choicesOf(i).map((g) => JSON.stringify(look(g)))).size, i.ref).toBe(4); expect(choicesOf(i).map(tellFigure)).toEqual(i.choices);
+      expect(new Set(choicesOf(i).map((g) => JSON.stringify(look(g)))).size, i.ref).toBe(4); expect(tellFigures(choicesOf(i), rowOf(i))).toEqual(i.choices);
       for (const g of [...rowOf(i), ...choicesOf(i)]) {
         expect(g.count).toBeGreaterThanOrEqual(1); expect(g.count).toBeLessThanOrEqual(6); expect(g.turn % 45).toBe(0); expect(g.turn).toBeGreaterThanOrEqual(0); expect(g.turn).toBeLessThan(360);
         if (g.turn !== 0) expect(g.shape === 'arrow' || g.shape === 'ell' || (g.fill === 'half' && (g.shape === 'circle' || g.shape === 'square')), `${i.ref} ${JSON.stringify(g)}`).toBe(true);
@@ -128,7 +128,7 @@ describe.each(PLAN)('$id level $level', ({ id, level, patterns }) => {
 
   it('draws only what can be told apart on a phone and worked out in a minute', () => {
     for (const i of items(id, level)) {
-      for (const g of [...rowOf(i), ...choicesOf(i)]) expect(g.turn % 90 === 0 || g.shape === 'arrow' || g.count <= 2, `${i.ref} ${tellFigure(g)}`).toBe(true);
+      for (const g of [...rowOf(i), ...choicesOf(i)]) expect(g.turn % 90 === 0 || g.shape === 'arrow' || g.count <= (g.shape === 'ell' && id !== 'figure-2' ? 1 : 2), `${i.ref} ${tellFigure(g)}`).toBe(true);
       const steps = i.steps.join('\n'); if (/หมุน\S+ \d+ องศา แล้ว.*สลับกัน/.test(steps)) expect(steps, i.ref).not.toMatch(/วนซ้ำทีละ [34]/);
       expect((steps.match(/วนซ้ำทีละ [34]|แล้ว(?:เพิ่ม|ลด) \d+ สลับกัน|องศา แล้ว.*สลับกัน/g) ?? []).length, i.ref).toBeLessThanOrEqual(2);
     }
@@ -164,43 +164,100 @@ describe.each(PLAN)('$id level $level', ({ id, level, patterns }) => {
     }
   });
 
+  it('calls the turning line by one name and one half-filling by one name', () => {
+    for (const i of items(id, level)) {
+      const text = [...i.choices, ...i.steps, ...(i.why ?? []), i.trap ?? ''].join('\n'), all = [...rowOf(i), ...choicesOf(i)];
+      expect(text, i.ref).not.toContain('ทิศทาง');
+      if (all.some((g) => g.fill === 'half' && (g.shape === 'arrow' || g.shape === 'ell'))) expect(text, i.ref).not.toMatch(/ทึบครึ่ง(?:ซ้าย|ขวา|บน|ล่าง)/);
+      else if (i.pattern === 'figure.fill') for (const g of choicesOf(i)) if (g.fill === 'half') expect(tellFigure(g)).toMatch(/ทึบครึ่ง(?:ซ้าย|ขวา|บน|ล่าง)/);
+    }
+  });
+
   it('is the same question for the same seed', () => { for (const i of items(id, level).slice(0, 20)) expect(rebuild(i.ref)).toEqual(i); });
 });
 
 const fig = (shape: Figure['shape'], count = 1, fill: Figure['fill'] = 'solid', turn = 0): Figure => ({ shape, count, fill, turn });
+/** How far each choice is from the other three: all that can be seen without looking at the row. */
+const places = (all: readonly Look[]): string[] => all.map((l) => all.map((o) => QUALITIES.filter((q) => l[q] !== o[q]).length).sort().join(''));
 describe('level 4 does not reward a trick', () => {
-  it.each(['figure.count-fill-shape', 'figure.count-fill-turn'])('%s: looks alone find at most 45 in 100, leaving out the hardest rule at most 60', (pattern) => {
-    let n = 0, alike = 0, votes = 0, skipped = 0;
-    for (let s = 1; n < 600; s++) for (const i of generateSet('figure-2', 4, s * 53 + 11)) {
+  it.each(['figure.count-fill-shape', 'figure.count-fill-turn'])('%s: no way of judging by looks finds the key more than 40 times in 100, and leaving out the hardest rule at most 60', (pattern) => {
+    let n = 0, alike = 0, apart = 0, votes = 0, skipped = 0;
+    const layouts = new Map<string, { size: Map<string, number>; key: Map<string, number> }>();
+    for (let s = 1; n < 600; s++) for (const i of generateSet('figure-3', 4, s * 53 + 11)) {
       if (i.pattern !== pattern) continue;
       n += 1; const all = choicesOf(i).map(look), key = all[i.answer], hard = hardest(i), same = (l: Look, q: Quality): number => all.filter((o) => o[q] === l[q]).length;
       if (key === undefined) throw new Error('no key');
-      // Most like the others: the most values shared, over all qualities.
-      const like = all.map((l) => QUALITIES.reduce((sum, q) => sum + same(l, q), 0)); alike += luck(like.map((x) => x === Math.max(...like)), i.answer);
+      // Most, or least, like the others: the values shared, over all qualities.
+      const like = all.map((l) => QUALITIES.reduce((sum, q) => sum + same(l, q), 0)); alike += luck(like.map((x) => x === Math.max(...like)), i.answer); apart += luck(like.map((x) => x === Math.min(...like)), i.answer);
       // The commonest value of each quality: the choice that has it most often.
       const won = all.map((l) => QUALITIES.filter((q) => same(l, q) === Math.max(...all.map((o) => same(o, q)))).length); votes += luck(won.map((x) => x === Math.max(...won)), i.answer);
       skipped += luck(all.map((l) => QUALITIES.every((q) => q === hard || l[q] === key[q])), i.answer);
+      // The best that can be done by somebody who has learnt where the key lies in each kind of layout.
+      const at = places(all), kind = [...at].sort().join(' '), seen = layouts.get(kind) ?? { size: new Map<string, number>(), key: new Map<string, number>() }, mine = at[i.answer] ?? ''; layouts.set(kind, seen);
+      for (const p of at) seen.size.set(p, at.filter((x) => x === p).length);
+      seen.key.set(mine, (seen.key.get(mine) ?? 0) + 1);
     }
-    expect(alike / n).toBeLessThanOrEqual(0.45); expect(votes / n).toBeLessThanOrEqual(0.45); expect(skipped / n).toBeLessThanOrEqual(0.6); expect(alike / n).toBeGreaterThan(0.3);
+    const best = [...layouts.values()].reduce((sum, l) => sum + Math.max(...[...l.key].map(([p, k]) => k / (l.size.get(p) ?? 1))), 0);
+    // One choice in the middle of three others, or two against two.
+    expect([...layouts.keys()].sort()).toEqual(['0111 0122 0122 0122', '0123 0123 0123 0123']); for (const rate of [alike, apart, votes, best]) expect(rate / n).toBeLessThanOrEqual(0.4); expect(skipped / n).toBeLessThanOrEqual(0.6);
+  });
+});
+
+describe('a template that is already live', () => {
+  it('is drawn no more, while figure-3 takes its place', () => {
+    const at = (id: string): (typeof TEMPLATES)[number] | undefined => TEMPLATES.find((t) => t.id === id);
+    expect(at('figure-2')?.retired).toBe(true); expect(at('figure-3')?.retired).toBeUndefined(); expect(at('figure-3')?.patterns).toEqual(at('figure-2')?.patterns);
+    for (let s = 1; s <= 20; s++) for (const i of drawGenerated({ skill: 'figure', count: 10, seen: new Map(), rng: createRng(s) })) expect(i.ref).toMatch(/^gen:figure-(?:3|pair):/);
+  });
+  it.each([[1, 'eb02738a6c932539'], [2, '45ceaf84cc847864'], [3, '8693eb4f294da22f'], [4, '0d692520cb09352b']] as const)('draws on level %i exactly the pictures, choices and keys that learners answered', (level, print) => {
+    const h = createHash('sha256');
+    for (let s = 1; s <= 2000; s++) for (const i of generateSet('figure-2', level, s * 13 + 5)) h.update(JSON.stringify([i.ref, i.pattern, i.stimulus?.figures, i.choiceFigures, i.answer, i.stem]));
+    expect(h.digest('hex').slice(0, 16)).toBe(print);
   });
 });
 
 describe('one method of level 1', () => {
   it.each(['figure.count', 'figure.shape', 'figure.fill', 'figure.turn'])('%s: a draw of 10 on levels [1] gives 10 different questions', (pattern) => {
     for (let s = 1; s <= 25; s++) for (const difficulty of [undefined, -2, 0, 2]) {
-      const got = drawGenerated({ skill: 'figure', template: 'figure-2', pattern, levels: [1], count: 10, ...(difficulty === undefined ? {} : { difficulty }), seen: new Map(), rng: createRng(s) });
+      const got = drawGenerated({ skill: 'figure', template: 'figure-3', pattern, levels: [1], count: 10, ...(difficulty === undefined ? {} : { difficulty }), seen: new Map(), rng: createRng(s) });
       expect(got).toHaveLength(10); expect(new Set(got.map(questionKey)).size).toBe(10); expect(new Set(got.map((i) => `${i.pattern} ${String(i.level)}`))).toEqual(new Set([`${pattern} 1`]));
     }
   });
   it('fills a round of a unit that names one method', () => {
-    for (let s = 1; s <= 25; s++) { const got = drawRound({ skill: 'figure', count: 10, draws: [{ template: 'figure-2', levels: [1], patterns: ['figure.count'] }], seen: new Map(), rng: createRng(s) }); expect(new Set(got.map(questionKey)).size).toBe(10); }
+    for (let s = 1; s <= 25; s++) { const got = drawRound({ skill: 'figure', count: 10, draws: [{ template: 'figure-3', levels: [1], patterns: ['figure.count'] }], seen: new Map(), rng: createRng(s) }); expect(new Set(got.map(questionKey)).size).toBe(10); }
+  });
+});
+
+describe('the tip on a row of counts', () => {
+  const counts = SEEDS.flatMap((s) => generateSet('figure-3', 1, s)).filter((i) => i.pattern === 'figure.count');
+  it('speaks of the round when the counts come round, and of the steps only when they grow or shrink', () => {
+    const kinds = { round: 0, steps: 0 };
+    for (const i of counts) {
+      const n = rowOf(i).map((g) => g.count), even = n.every((v, k) => k === 0 || v - (n[k - 1] ?? 0) === (n[1] ?? 0) - (n[0] ?? 0));
+      kinds[even ? 'steps' : 'round'] += 1;
+      expect(i.trap, i.ref).toContain(even ? 'ต่างกันทีละเท่าไร' : 'เริ่มวนซ้ำที่รูปไหน');
+    }
+    expect(Math.min(kinds.round, kinds.steps)).toBeGreaterThan(5);
+  });
+  it('does so on the question that was reported', () => { const [i] = generateSet('figure-2', 1, 983814530); expect(i && rowOf(i).map((g) => g.count)).toEqual([5, 1, 4, 5, 1]); expect(i?.trap).toContain('เริ่มวนซ้ำ'); });
+});
+
+describe('a pair that can be read as adding or as doubling', () => {
+  it('never offers the doubled answer beside the added one: both would be right', () => {
+    let both = 0;
+    for (const i of items('figure-pair', 2)) {
+      const [a, b, c] = rowOf(i).map((g) => g.count); if (a === undefined || b === undefined || c === undefined || a === b || (c * b) % a !== 0) continue;
+      const added = c + b - a, times = (c * b) / a; if (added === times) continue;
+      both += 1; expect(choicesOf(i)[i.answer]?.count).toBe(added); expect(choicesOf(i).map((g) => g.count), i.ref).not.toContain(times);
+    }
+    expect(both).toBeGreaterThan(10);
   });
 });
 
 describe('one row, one question', () => {
-  it('never shows a row of one level on another level, and knows the same row by its pictures alone', () => {
+  it.each(['figure-2', 'figure-3'])('%s never shows a row of one level on another level, and knows the same row by its pictures alone', (id) => {
     const where = new Map<string, Level>();
-    for (const level of [1, 2, 3, 4] as const) for (let s = 1; s <= 2500; s++) for (const i of generateSet('figure-2', level, s * 37)) {
+    for (const level of [1, 2, 3, 4] as const) for (let s = 1; s <= 2500; s++) for (const i of generateSet(id, level, s * 37)) {
       const row = JSON.stringify(rowOf(i)); expect(where.get(row) ?? level, `${i.ref} ${rowOf(i).map(tellFigure).join(' | ')}`).toBe(level); where.set(row, level);
       expect(questionKey({ ...i, choices: [...i.choices].reverse(), choiceFigures: choicesOf(i).slice(1) })).toBe(questionKey(i));
     }

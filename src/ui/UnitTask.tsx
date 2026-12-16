@@ -1,12 +1,18 @@
 'use client';
 import type { ReactNode } from 'react';
-import type { Task } from '@/content/schema';
+import type { Task, WorkedStep } from '@/content/schema';
+import { tellFigures } from '@/engine/generators/figure-words';
+import type { Figure } from '@/engine/item';
 import type { SkillId } from '@/engine/taxonomy';
+import { FigureRow } from './FigureRow';
 import { Marked, Question } from './Question';
-import { isRight, mixed, typedNumber, type TaskAnswer } from './unit-task';
+import { Shape } from './Shape';
+import { isRight, mixed, picturesOf, typedNumber, type TaskAnswer } from './unit-task';
 import { Verdict } from './Verdict';
 
-interface Props { task: Task; skill: SkillId; answer: TaskAnswer; checked: boolean; onAnswer: (a: TaskAnswer) => void; name: string; seed: number }
+interface Props { task: Task; skill: SkillId; answer: TaskAnswer; checked: boolean; onAnswer: (a: TaskAnswer) => void; name: string; seed: number;
+  /** The pictures the task asks about. */
+  beside?: readonly Figure[] | undefined }
 
 const Reason = ({ label, text, wrong = false }: { label: string; text: string; wrong?: boolean }): ReactNode =>
   <p className="read !text-base"><strong className={wrong ? 'text-wrong' : 'text-good'}>{label} </strong>{text}</p>;
@@ -25,29 +31,33 @@ function Explain({ task, answer }: Pick<Props, 'task' | 'answer'>): ReactNode {
 }
 
 /** One thing to do inside a unit. The reasons appear once it is checked. */
-export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed }: Props): ReactNode {
+export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed, beside }: Props): ReactNode {
   const pick = (picks: readonly number[]): void => { onAnswer({ ...answer, picks }); };
+  const drawing = task.shape === undefined ? null : <Shape shape={task.shape} />, below = drawing && <div className="mb-4">{drawing}</div>;
   const body = ((): ReactNode => {
     if (task.type === 'choose') {
-      const choice = answer.picks[0] ?? null;
-      return <Question item={{ position: seed, skill, stem: task.prompt, choices: task.options.map((o) => o.text), choice, guessed: false, flagged: false, seconds: 0, feedback: null }} choice={choice} name={name}
+      const choice = answer.picks[0] ?? null, pictures = picturesOf(task), names = pictures && tellFigures(pictures, beside);
+      return <Question item={{ position: seed, skill, stem: task.prompt, choices: task.options.map((o, i) => o.text ?? names?.[i] ?? ''), choiceFigures: pictures, choice, guessed: false, flagged: false, seconds: 0, feedback: null }} choice={choice} name={name} beside={beside} drawing={drawing}
         feedback={checked ? { correct: isRight(task, answer), answer: task.answer, steps: [], trap: null, source: null, why: null, learn: null } : null} onChoose={checked ? undefined : (i) => { pick([i]); }} />;
     }
     if (task.type === 'number') return (
-      <label className="block"><span className="read mb-3 block font-[600]">{task.prompt}</span>
-        <span className="flex items-center gap-3"><input className="field !w-40 tabular-nums" inputMode="decimal" autoComplete="off" value={answer.typed} readOnly={checked} onChange={(e) => { onAnswer({ ...answer, typed: e.target.value }); }} />{task.unit}</span>
-      </label>
+      // The drawing stays outside the label: it would be read out as part of the name of the box.
+      <div><p id={`${name}-ask`} className="read mb-3 font-[600]">{task.prompt}</p>{below}
+        <label className="flex w-fit items-center gap-3"><input aria-labelledby={`${name}-ask`} className="field !w-40 tabular-nums" inputMode="decimal" autoComplete="off" value={answer.typed} readOnly={checked} onChange={(e) => { onAnswer({ ...answer, typed: e.target.value }); }} />{task.unit}</label>
+      </div>
     );
     if (task.type === 'sort') return (
       <div>
         <p className="read mb-3 font-[600]">{task.prompt}</p>
+        {below}
         <ul className="space-y-3">
           {task.items.map((item, i) => {
             const own = answer.picks[i] ?? -1, right = own === item.group;
             return (
-              <li key={item.text} className={`rounded-2xl border-2 bg-sheet p-3.5 ${!checked ? 'border-rule' : right ? 'border-good' : 'border-wrong'}`}>
+              <li key={i} className={`rounded-2xl border-2 bg-sheet p-3.5 ${!checked ? 'border-rule' : right ? 'border-good' : 'border-wrong'}`}>
                 <fieldset disabled={checked}>
-                  <legend className="read float-left mb-2 w-full !leading-relaxed">{item.text}</legend>
+                  <legend className={item.text === undefined ? 'sr-only' : 'read float-left mb-2 w-full !leading-relaxed'}>{item.text ?? tellFigures(item.figures ?? []).join(', ')}</legend>
+                  {item.figures !== undefined && <div className="clear-both mb-3" aria-hidden={item.text === undefined}><FigureRow small figures={item.figures} pair={item.pair} whole={item.whole} numbered={item.whole !== true} /></div>}
                   <div className="clear-both flex flex-wrap gap-2">
                     {task.groups.map((g, k) => (
                       <label key={g} className={`flex min-h-11 grow items-center justify-center rounded-xl border-2 px-3 text-center transition-colors has-focus-visible:outline-3 has-focus-visible:outline-print ${checked && k === item.group ? 'border-good bg-good-tint font-semibold text-good' : own === k ? (checked ? 'border-wrong bg-wrong-tint text-wrong' : 'border-pop bg-tint font-semibold text-print') : 'border-rule'} ${checked ? 'cursor-default' : 'hover:border-pop'}`}>
@@ -66,6 +76,7 @@ export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed }:
     return (
       <div>
         <p className="read font-[600]">{task.prompt}</p>
+        {below}
         <p className="mb-3 text-sm text-soft">แตะทีละข้อตามลำดับ แตะซ้ำเพื่อเอาออก</p>
         <ul className="space-y-2.5">
           {(checked ? task.items.map((_, i) => i) : mixed(task.items.length, seed + 1)).map((i) => {
@@ -99,6 +110,6 @@ export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed }:
 }
 
 /** Solution steps, shown one by one so each is thought about before the next appears. */
-export function Steps({ list, shown }: { list: readonly string[]; shown: number }): ReactNode {
-  return <ol className="list-decimal space-y-2.5 pl-5 marker:font-display marker:font-medium marker:text-print" aria-live="polite">{list.slice(0, shown).map((s, i) => <li key={i} className="read fade-in !text-base"><Marked text={s} /></li>)}</ol>;
+export function Steps({ list, shown }: { list: readonly WorkedStep[]; shown: number }): ReactNode {
+  return <ol className="list-decimal space-y-2.5 pl-5 marker:font-semibold marker:text-print" aria-live="polite">{list.slice(0, shown).map((s, i) => <li key={i} className="read fade-in !text-base">{typeof s === 'string' ? <Marked text={s} /> : <><Marked text={s.text} /><div className="mt-2">{'shape' in s ? <Shape shape={s.shape} /> : <FigureRow small whole figures={s.figures} />}</div></>}</li>)}</ol>;
 }

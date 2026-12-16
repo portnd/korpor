@@ -15,7 +15,8 @@ const EXPLAINS = new Set(['notes', 'answer', 'given', 'steps', 'why', 'again', '
 /** Every explanation inside a unit, lesson or question file that sends the reader somewhere else. */
 export function pointersIn(content: unknown, explains = false): string[] {
   if (typeof content === 'string') return explains && pointsElsewhere(content) ? [content] : [];
-  if (Array.isArray(content)) return content.flatMap((x) => pointersIn(x, explains && typeof x === 'string'));
+  if (Array.isArray(content)) return content.flatMap((x) => pointersIn(x, explains));
   if (typeof content !== 'object' || content === null) return [];
-  return Object.entries(content).flatMap(([key, value]) => pointersIn(value, EXPLAINS.has(key)));
+  // A worked step that carries pictures keeps its words in `text`.
+  return Object.entries(content).flatMap(([key, value]) => pointersIn(value, EXPLAINS.has(key) || (explains && key === 'text')));
 }

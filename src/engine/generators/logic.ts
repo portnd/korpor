@@ -103,6 +103,6 @@ function conditional(rng: Rng): Draft {
 }
 
 export const logicTemplates: Template[] = [
-  { id: 'logic-syllogism', skill: 'logic', levels: [1, 2, 3, 4], draw: syllogism },
-  { id: 'logic-conditional', skill: 'logic', levels: [1, 2, 3], draw: (rng) => conditional(rng) },
+  { id: 'logic-syllogism', skill: 'logic', levels: [1, 2, 3, 4], draw: syllogism, retired: true },
+  { id: 'logic-conditional', skill: 'logic', levels: [1, 2, 3], draw: (rng) => conditional(rng), retired: true },
 ];
