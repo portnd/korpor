@@ -82,10 +82,10 @@ export function PracticeRunner({ session, exit }: { session: SessionView; exit: 
       <div className={`edge mx-auto ${width}`}>
         <header className="space-y-1.5 pb-5 pt-2 short:pb-3 short:pt-1">
           <div className="flex items-center justify-between gap-3 text-sm text-soft">
-            <Link href={exit.href} className="-ml-2 inline-flex min-h-11 shrink-0 items-center px-2 font-semibold text-print" aria-label={`ออก ${exit.label} ทำต่อทีหลังได้`}>ออก</Link>
-            <h1 ref={heading} tabIndex={-1} className="truncate !text-base !outline-none">{check ? 'วัดระดับ' : SKILLS[item.skill].nameTh}</h1>
+            <Link href={exit.href} className="btn btn-plain -ml-1 shrink-0 !min-h-11 !px-3.5 !text-base" aria-label={`${exit.label} ทำต่อทีหลังได้`}>‹ {exit.label}</Link>
             <span className="shrink-0 tabular-nums">ข้อ {at + 1} จาก {session.total}</span>
           </div>
+          <h1 ref={heading} tabIndex={-1} className="truncate !text-base !outline-none">{check ? 'วัดระดับ' : SKILLS[item.skill].nameTh}</h1>
           <div className="h-2.5 rounded-full bg-rule" role="progressbar" aria-label="ทำไปแล้ว" aria-valuenow={done} aria-valuemin={0} aria-valuemax={session.total}><div className="h-full rounded-full bg-pop transition-[width] duration-500" style={{ width: `${String((100 * done) / session.total)}%` }} /></div>
           {check && at === 0 && <p className="pt-1 text-soft">ข้อต่อไปจะยากขึ้นหรือง่ายลงตามคำตอบของคุณ ข้อไหนไม่รู้ให้ติ๊กว่าเดา แผนเรียนจะแม่นขึ้น</p>}
         </header>
@@ -106,7 +106,7 @@ export function PracticeRunner({ session, exit }: { session: SessionView; exit: 
         <div className={`edge mx-auto flex flex-wrap items-center justify-between gap-x-3 gap-y-2 py-3 short:py-1.5 ${width}`}>
           <PracticeBar busy={busy} guessed={guessed} onGuess={setGuessed}
             sent={!answered ? null : feedback === null ? { text: 'ตอบไปแล้ว', right: null } : { text: feedback.correct ? 'ถูกต้อง' : 'ยังไม่ถูก', right: feedback.correct }}
-            onBack={at > 0 ? () => { move(at - 1); } : null} backTo={exit.href}
+            onBack={at > 0 ? () => { move(at - 1); } : null} backTo={exit.href} backLabel={`‹ ${exit.label}`}
             onStop={!check && session.kind !== 'unit' && at > 0 ? () => void leave() : null}
             send={{ label: check ? 'ตอบ' : 'ตรวจคำตอบ', ready: choice !== null, go: () => void submit() }}
             next={{ label: over && at + 1 === items.length ? 'ดูสรุปผล' : 'ข้อต่อไป', go: next }} />

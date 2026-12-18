@@ -7,6 +7,12 @@ export const LEVELS: readonly Level[] = [1, 2, 3, 4, 5];
 /** Starting difficulty (logits) of each level, before real answers recalibrate it. */
 const LEVEL_DIFFICULTY: Record<Level, number> = { 1: -1.4, 2: -0.6, 3: 0.1, 4: 0.8, 5: 1.5 };
 export const levelToDifficulty = (level: Level): number => LEVEL_DIFFICULTY[level];
+/**
+ * The easiest level a learner is given (founder's rule, 18 December 2026: no easy questions).
+ * Levels 1 and 2 stay in the files and still rebuild for past results, but are never asked.
+ */
+export const MIN_LEVEL: Level = 3;
+export const isServed = (level: Level): boolean => level >= MIN_LEVEL;
 
 export interface Table {
   caption: string;

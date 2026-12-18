@@ -5,6 +5,8 @@ An independent reviewer challenged the first draft on 15 December 2026; the chan
 
 **Evidence labels.** SAMPLE: seen in the undated OCSC sample papers ([t1, below bachelor](https://job.ocsc.go.th/portal/mock-exam/test1.html), [t2, bachelor to master](https://job.ocsc.go.th/portal/mock-exam/test2.html)). STATUTE: the text of the law. TUTOR: tutor sites only. BANK: our own question patterns. The samples prove question types, not today's weights.
 
+**Hidden topics.** Since 18 December 2026 learners do not see figure, sufficiency, quantity or usage: no 2567-2569 recall names them (`docs/research/07-recent-papers-2567-2569.md`). Their units below are kept and come back when a topic leaves `HIDDEN_SKILLS`.
+
 **Names shown to learners.** A topic keeps the name people know from the exam. A unit title says what the unit adds. Lists are grouped by topic with "ผ่าน 1 จาก 7 บท", so one passed unit never reads as a passed topic.
 
 ## เงื่อนไขสัญลักษณ์ (`symbolic`), 7 units

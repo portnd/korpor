@@ -3,10 +3,10 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { bankFileSchema, lessonSchema, unitSchema, type BankFile, type Task } from '../src/content/schema.ts';
 import { COMPLETE_TOPICS } from '../src/content/complete.ts';
 import { pointersIn } from '../src/content/references.ts';
-import { SKILL_IDS, SKILLS } from '../src/engine/taxonomy.ts';
-import { drawsOf, unitFor, unitsOf } from '../src/content/library.ts';
+import { ALL_SKILL_IDS, HIDDEN_SKILLS, SKILLS } from '../src/engine/taxonomy.ts';
+import { drawsOf, everything, library, unitFor, unitsOf } from '../src/content/library.ts';
 import { tellFigure } from '../src/engine/generators/figure-words.ts';
-import { generateSet, templatesFor } from '../src/engine/generate.ts';
+import { allTemplatesFor, generateSet, templatesFor } from '../src/engine/generate.ts';
 import type { Level } from '../src/engine/item.ts';
 import { proveSymbolic } from './prove-symbolic.ts';
 
@@ -103,7 +103,7 @@ for (const name of readdirSync(new URL('units/', root)).filter((n) => n.endsWith
     }
   }
   for (const d of drawsOf(u)) {
-    const made = templatesFor(u.skill).filter((t) => d.template === undefined || t.id === d.template), name = d.template ?? u.skill;
+    const made = allTemplatesFor(u.skill).filter((t) => d.template === undefined || t.id === d.template), name = d.template ?? u.skill;
     for (const l of d.levels ?? []) if (!made.some((t) => t.levels.includes(l))) errors.push(`${where}: ${name} makes no level ${String(l)}`);
     for (const p of d.patterns ?? []) {
       if (!u.patterns.includes(p)) errors.push(`${where}: tests ${p} but does not list it`);
@@ -128,9 +128,9 @@ for (const skill of COMPLETE_TOPICS) {
   // Slow, so checks of written drafts (DRAFT=1) leave it out.
   // Every method a generator makes, on every level it makes it, must lead to a unit that teaches it.
   if (process.env['DRAFT'] !== '1') for (const t of templatesFor(skill)) for (const l of t.levels) for (const p of patternsOf(t.id, l))
-    if (unitFor({ ref: `gen:${t.id}:${String(l)}:1`, skill, pattern: p, level: l }, unitsOf(skill)) === undefined) errors.push(`${skill}: no unit teaches ${t.id} level ${String(l)} ${p}`);
+    if (unitFor({ ref: `gen:${t.id}:${String(l)}:1`, skill, pattern: p, level: l }, unitsOf(skill, HIDDEN_SKILLS.has(skill) ? everything() : library())) === undefined) errors.push(`${skill}: no unit teaches ${t.id} level ${String(l)} ${p}`);
 }
-for (const skill of SKILL_IDS) {
+for (const skill of ALL_SKILL_IDS) {
   if (!lessons.has(skill)) errors.push(`${skill}: no lesson`);
   if (templatesFor(skill).length === 0 && (bySkill.get(skill)?.n ?? 0) < 12) errors.push(`${skill}: fewer than 12 questions and no generator`);
 }

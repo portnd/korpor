@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import type { SubjectId } from '@/engine/taxonomy';
 import { LinkPending } from './LinkPending';
 
-const TABS = [['/home', 'วันนี้'], ['/learn', 'บทเรียน'], ['/forecast', 'แนวข้อสอบ'], ['/setup', 'ตั้งค่า']] as const;
+const TABS = [['/home', 'วันนี้'], ['/predict', 'เก็งข้อสอบ'], ['/learn', 'บทเรียน'], ['/setup', 'ตั้งค่า']] as const;
 
 export function Mark(): ReactNode {
   return (
@@ -16,7 +16,7 @@ export function Mark(): ReactNode {
 const ICONS: Record<(typeof TABS)[number][0], string> = {
   '/home': 'M5 4.5h14v15H5zM8.5 9.5l1.6 1.6 3-3.1M8.5 15h7',
   '/learn': 'M12 6.5C10 5 7.5 4.5 4 4.7v13c3.5-.2 6 .3 8 1.8 2-1.5 4.5-2 8-1.8v-13c-3.5-.2-6 .3-8 1.8zM12 6.5v13',
-  '/forecast': 'M4.5 19.5h15M7 16v-4M12 16V6M17 16V9.5',
+  '/predict': 'M4.5 19.5h15M7 16v-4M12 16V6M17 16V9.5',
   '/setup': 'M4 8h9M17 8h3M4 16h3M11 16h9M15 5.8v4.4M9 13.8v4.4',
 };
 

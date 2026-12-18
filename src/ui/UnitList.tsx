@@ -25,9 +25,9 @@ export const unitToTake = (skill: SkillId, progress: Progress, endOfDay: Date): 
 /** One clear way into the lessons, above the long list. */
 export function TakeNext({ id, title, started, from }: { id: string; title: string; started: boolean; from?: string }): ReactNode {
   return (
-    <Link href={`/unit/${id}${from === undefined ? '' : `?from=${from}`}`} className="sheet flex flex-wrap items-center justify-between gap-x-5 gap-y-3 p-4 hover:border-pop active:bg-tint sm:px-5">
+    <Link href={`/unit/${id}${from === undefined ? (started ? '?open=resume' : '') : `?from=${from}${started ? '&open=resume' : ''}`}`} className="sheet flex flex-wrap items-center justify-between gap-x-5 gap-y-3 p-4 hover:border-pop active:bg-tint sm:px-5">
       <span className="min-w-0 flex-1 basis-56"><span className="block text-sm font-semibold text-print">{started ? 'เรียนค้างไว้' : 'บทต่อไปของคุณ'}</span><span className="font-semibold">{title}</span></span>
-      <span className="btn btn-main w-full sm:w-auto">{started ? 'เรียนต่อ' : 'เริ่มเรียน'}</span><LinkPending />
+      <span className="btn btn-main w-full sm:w-auto">{started ? 'เรียนต่อจากหน้าที่ค้างไว้ ›' : 'เริ่มเรียนบทนี้ ›'}</span><LinkPending />
     </Link>
   );
 }

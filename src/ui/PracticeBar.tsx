@@ -12,6 +12,8 @@ interface Props {
   guessed: boolean; onGuess: (on: boolean) => void;
   /** Null on the first question, where back leads out to `backTo`. The set waits there to be finished. */
   onBack: (() => void) | null; backTo: string;
+  /** Where the way out on the first question leads, in words. */
+  backLabel: string;
   /** Null where a set cannot be ended early. */
   onStop: (() => void) | null;
   send: { label: string; ready: boolean; go: () => void };
@@ -20,11 +22,11 @@ interface Props {
 }
 
 /** The bar under a question. Back stays at the left edge on every question, so it is always under the same thumb. */
-export function PracticeBar({ sent, guessed, onGuess, onBack, backTo, onStop, send, next, busy }: Props): ReactNode {
+export function PracticeBar({ sent, guessed, onGuess, onBack, backTo, backLabel, onStop, send, next, busy }: Props): ReactNode {
   return (
     <>
       <div className="flex shrink-0 items-center gap-3">
-        <BackButton onBack={onBack} to={backTo} busy={busy} />
+        <BackButton onBack={onBack} to={backTo} busy={busy} label="‹ ข้อก่อน" outLabel={backLabel} />
         {sent === null
           ? <label className="flex min-h-11 shrink-0 items-center gap-2.5"><input type="checkbox" checked={guessed} onChange={(e) => { onGuess(e.target.checked); }} className="size-5 accent-print" />ข้อนี้เดา</label>
           : <strong aria-hidden={sent.right !== null} className={sent.right === null ? 'text-soft' : sent.right ? 'text-good' : 'text-wrong'}>{sent.text}</strong>}

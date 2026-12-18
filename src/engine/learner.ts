@@ -1,5 +1,5 @@
 import { sigmoid, expectedSigmoid } from './stats.ts';
-import { skillsOf, type SkillId, type SubjectId } from './taxonomy.ts';
+import { ALL_SKILL_IDS, SKILLS, type SkillId, type SubjectId } from './taxonomy.ts';
 
 /**
  * Ability model. Within a subject, ability on a skill is `general + specific(skill)`.
@@ -28,7 +28,8 @@ const MAX_SPECIFIC_VARIANCE = 1.2;
 const get = (list: readonly number[], i: number): number => list[i] ?? 0;
 
 export function newSubjectState(subject: SubjectId): SubjectState {
-  const skills = skillsOf(subject);
+  // Hidden topics keep their place, so saved states and answers given before a topic was hidden still fit.
+  const skills = ALL_SKILL_IDS.filter((id) => SKILLS[id].subject === subject);
   const size = skills.length + 1;
   return {
     subject, skills,
@@ -92,8 +93,8 @@ export function observe(state: SubjectState, skill: SkillId, difficulty: number,
   };
 }
 
-/** Difficulty whose chance of success is `target`: hard enough to teach, easy enough to keep going. */
-export function difficultyFor(ability: Ability, target = 0.78): number {
+/** Difficulty whose chance of success is `target`: about as often wrong as right, so every set stretches the learner. */
+export function difficultyFor(ability: Ability, target = 0.6): number {
   const knows = Math.min(0.98, Math.max(0.02, (target - CHANCE) / (1 - CHANCE)));
   return ability.mean - Math.log(knows / (1 - knows));
 }

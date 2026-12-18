@@ -1,5 +1,5 @@
 import { createRng, hashSeed } from './rng.ts';
-import type { Draft, Figure, Item, Level, Template } from './item.ts';
+import { isServed, type Draft, type Figure, type Item, type Level, type Template } from './item.ts';
 import type { SkillId } from './taxonomy.ts';
 import { seriesTemplates } from './generators/series.ts';
 import { seriesMoreTemplates } from './generators/series-more.ts';
@@ -75,8 +75,13 @@ export function generateSet(templateId: string, level: Level, seed: number): Ite
   throw new Error(`Template ${templateId} level ${String(level)} found no valid question for seed ${String(seed)}`);
 }
 
-/** What may be asked on a topic. */
-export const templatesFor = (skill: SkillId): Template[] => TEMPLATES.filter((t) => t.skill === skill && t.retired !== true);
+/** Every live template of a topic with all its levels, for checks of the content files. */
+export const allTemplatesFor = (skill: SkillId): Template[] => TEMPLATES.filter((t) => t.skill === skill && t.retired !== true);
+/** What may be asked on a topic: live templates, on the levels learners are given only. */
+export const templatesFor = (skill: SkillId): Template[] => allTemplatesFor(skill).flatMap((t) => {
+  const levels = t.levels.filter(isServed);
+  return levels.length === 0 ? [] : [levels.length === t.levels.length ? t : { ...t, levels }];
+});
 
 /** The numbers of a text in reading order, so that "8 14 40" and "8, 14, 40" compare equal. */
 const NUMBER = /\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?/g, RAISED = '⁰¹²³⁴⁵⁶⁷⁸⁹';

@@ -35,7 +35,7 @@ export default async function Page(): Promise<ReactNode> {
       </Hero>
       {home.openMock !== null && <Link href={`/session/${home.openMock}`} className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 rounded-2xl border-2 bg-sheet p-4 active:bg-tint sm:px-6 border-pencil"><span>มีข้อสอบเสมือนจริงที่ยังไม่ส่ง เวลายังเดินอยู่</span><span className="link font-semibold">กลับไปทำต่อ</span></Link>}
       {home.unfinished !== null && <Link href={`/session/${home.unfinished.id}?from=/home`} className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 rounded-2xl border-2 bg-sheet p-4 active:bg-tint sm:px-6 border-rule"><span>ทำค้างไว้: {home.unfinished.title}</span><span className="link font-semibold">ทำต่อ</span></Link>}
-      {half !== null && <Link href={`/unit/${half}?from=/home`} className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 rounded-2xl border-2 border-rule bg-sheet p-4 active:bg-tint sm:px-6"><span>เรียนค้างไว้: {unitTitle(half)}</span><span className="link font-semibold">เรียนต่อ</span><LinkPending /></Link>}
+      {half !== null && <Link href={`/unit/${half}?from=/home&open=resume`} className="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 rounded-2xl border-2 border-rule bg-sheet p-4 active:bg-tint sm:px-6"><span>เรียนค้างไว้: {unitTitle(half)}</span><span className="link font-semibold">เรียนต่อจากหน้าที่ค้างไว้ ›</span><LinkPending /></Link>}
       <div className={`mt-5 grid items-start gap-5 ${profile.diagnosed ? 'lg:grid-cols-[1.5fr_1fr]' : ''}`}>
         <div className="space-y-5">
           {plan.length > 0 && <ol className="sheet p-2 sm:p-3">

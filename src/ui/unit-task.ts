@@ -11,6 +11,12 @@ export const picturesOf = (t: Task): Figure[] | undefined => {
 };
 export const blankAnswer = (t: Task): TaskAnswer => ({ picks: t.type === 'sort' ? t.items.map(() => -1) : [], typed: '' });
 
+/** Invitations to try or guess first, written when units asked. A worked answer is shown now, so they go, with the words that only soften them. */
+const TAILS = ['เดาได้', 'บทนี้จะอธิบายทุกขั้น', 'บทนี้จะอธิบายทุกคำ', 'ยังไม่ต้องเร็ว', 'ยังไม่ต้องรีบ', 'ยังไม่ต้องกังวลว่าจะถูก', 'ยังไม่ต้องทำได้เร็ว', 'เดี๋ยวบทนี้จะสอนให้เหลือไม่กี่บรรทัด',
+  'แล้วค่อยมาดูว่าทำไม', 'แล้วบทนี้จะให้ทางที่สั้นกว่า', 'ให้จับเวลาดูว่าใช้กี่วินาที', 'จะไล่ทีละชั่วโมงก็ได้'];
+const TRY_FIRST = new RegExp(`[ \\t]*(?:(?:แล้ว)?ลอง(?:ทำ|เลือก|เดา|คิด|นึก|ข้อนี้)?(?:ดู)?ก่อน(?:หนึ่งข้อ)?(?:ว่า[^\\n]*)?|ลองอ่านดู(?=\\n)|ลองใช้กับแถวนี้ก่อน|ลองตัดสินดูก่อน|แล้วลอง(?:ตามนั้น|ตอบ)(?=\\n|$)|ลองเดาความหมายจากเรื่องที่เล่า แล้วตอบดู|ลองนึกเองโดยไม่เลื่อนกลับไปดูตาราง)(?:[ \\t]+(?:${TAILS.join('|')}))*`, 'g');
+/** A task's words as a worked example: without the invitation to try first. */
+export const asWorked = (prompt: string): string => prompt.replace(TRY_FIRST, '').replace(/[ \t]+เดาได้(?=\n|$)/g, '').replace(/^\s+/, '');
 /** Accepts thousands commas, spaces and Thai digits; anything else is not a number yet. */
 export function typedNumber(text: string): number | null {
   const plain = text.replace(/[๐-๙]/g, (d) => String('๐๑๒๓๔๕๖๗๘๙'.indexOf(d))).replace(/[,\s]/g, '');

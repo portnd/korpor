@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
-import { generateSet, questionKey, rebuild, TEMPLATES, templatesFor } from '../src/engine/generate.ts';
+import { generateSet, questionKey, rebuild, TEMPLATES, allTemplatesFor } from '../src/engine/generate.ts';
 import { CHAINS, FAR, mustHold, NEEDS_FIRST, NEEDS_LAST, PLACES, SOME, WAYS } from '../src/engine/generators/logic-next.ts';
 import type { Item, Level } from '../src/engine/item.ts';
 
@@ -279,6 +279,25 @@ describe('the old logic templates', () => {
     }
   });
   it('have live templates for every level the lessons teach', () => {
-    expect(templatesFor('logic').map((t) => [t.id, t.levels])).toEqual([['logic-groups', [1, 2, 3]], ['logic-if', [1, 2]], ['logic-groups-more', [4]], ['logic-if-more', [3, 4]]]);
+    expect(allTemplatesFor('logic').map((t) => [t.id, t.levels])).toEqual([['logic-groups', [1, 2, 3]], ['logic-if', [1, 2]], ['logic-groups-more', [4]], ['logic-if-more', [3, 4]]]);
+  });
+});
+
+describe('why a choice cannot be concluded', () => {
+  const made = (['logic-if-more', 'logic-groups-more', 'logic-groups', 'logic-if'] as const).flatMap((id) => {
+    const t = TEMPLATES.find((x) => x.id === id);
+    return t === undefined ? [] : t.levels.flatMap((l) => Array.from({ length: 40 }, (_, s) => generateSet(id, l, s + 1)).flat());
+  });
+  it('says so first, then a case that fits every line, without "ข้อมูลยังจริงครบ แต่ข้อนี้ไม่จริง"', () => {
+    expect(made.length).toBeGreaterThan(100);
+    for (const i of made) for (const [k, w] of (i.why ?? []).entries()) {
+      expect(w, i.ref).not.toMatch(/จริงครบ|ข้อนี้ไม่จริง/);
+      if (k !== i.answer && w.includes('ตรงกับข้อมูลทุกบรรทัด')) expect(w, i.ref).toMatch(/^สรุปไม่ได้/);
+    }
+  });
+  it('walks through every wrong choice when nothing can be concluded', () => {
+    const none = made.filter((i) => i.choices[i.answer] === 'ยังสรุปแน่ชัดไม่ได้จากข้อมูลนี้' && i.pattern.startsWith('logic.') && i.steps[0]?.includes('กี่แบบ'));
+    expect(none.length).toBeGreaterThan(5);
+    for (const i of none) for (const c of i.choices.filter((_, k) => k !== i.answer)) expect(i.steps.join('\n'), `${i.ref} ${c}`).toContain(`“${c}” สรุปไม่ได้`);
   });
 });

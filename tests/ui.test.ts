@@ -5,14 +5,16 @@ import { describe, expect, it } from 'vitest';
 import { SIGNS, signsFont } from '../scripts/signs-font.ts';
 import { lessonSchema, unitSchema } from '@/content/schema';
 import { library } from '@/content/library';
+import { asWorked } from '@/ui/unit-task';
 import { currentForecast } from '@/server/study';
 import { Examples } from '@/ui/Examples';
 import { countText, place, rangeText, TICKS } from '@/ui/forecast-chart';
 import { ForecastKey, ForecastRows, MissBars } from '@/ui/ForecastChart';
-import { LessonTable } from '@/ui/LessonTable';
+import { AfterTable, LessonTable, SeriesRow } from '@/ui/LessonTable';
 import { nextMatch } from '@/ui/next-match';
 import { isAnswered, PracticeBar } from '@/ui/PracticeBar';
-import { AfterTry, LESSON_STARTS, stepName, UnitRunner } from '@/ui/UnitRunner';
+import { stepName, UnitRunner } from '@/ui/UnitRunner';
+import { finishHeading, mistakeText, WorkedTask } from '@/ui/UnitTask';
 
 describe('nextMatch', () => {
   const blank = (x: number | null): boolean => x === null;
@@ -63,16 +65,16 @@ describe('examples in units', () => {
 describe('the bar under a question', () => {
   const none = (): void => undefined;
   const bar = (over: Partial<Parameters<typeof PracticeBar>[0]>): string => renderToStaticMarkup(createElement(PracticeBar, {
-    sent: null, guessed: false, onGuess: none, onBack: none, backTo: '/home', onStop: null, busy: false,
+    sent: null, guessed: false, onGuess: none, onBack: none, backTo: '/home', backLabel: '‹ กลับไปหน้าวันนี้', onStop: null, busy: false,
     send: { label: 'ตรวจคำตอบ', ready: true, go: none }, next: { label: 'ข้อต่อไป', go: none }, ...over,
   }));
   it('offers the way back on every question, and out of the set from the first', () => {
-    expect(bar({})).toMatch(/<button[^>]*>ย้อนกลับ/);
-    expect(bar({ onBack: null })).toMatch(/<a [^>]*href="\/home"[^>]*>ย้อนกลับ/);
+    expect(bar({})).toMatch(/<button[^>]*>‹ ข้อก่อน/);
+    expect(bar({ onBack: null })).toMatch(/<a [^>]*href="\/home"[^>]*>‹ กลับไปหน้าวันนี้/);
   });
   it('keeps the way back after the answer is checked', () => {
     const sent = bar({ sent: { text: 'ยังไม่ถูก', right: false } });
-    expect(sent).toContain('ย้อนกลับ');
+    expect(sent).toContain('‹ ข้อก่อน');
     expect(sent).toContain('ข้อต่อไป');
   });
   it('offers no second try on a question already answered', () => {
@@ -93,31 +95,84 @@ describe('opening a unit', () => {
     if (unit === undefined) throw new Error('no units');
     return renderToStaticMarkup(createElement(UnitRunner, { unit, topic: 'หัวข้อ บทที่ 1 จาก 2', at, stage: 0, waiting: null, left: 30, exit: { href: '/learn', label: 'กลับไปบทเรียนทั้งหมด' }, next: null, testWaiting: false }));
   };
-  it('says that the lesson comes after the question, and offers to skip to it', () => {
-    expect(page(0)).toContain('ลองทำก่อน 1 ข้อ แล้วเริ่มบทเรียน');
-    expect(page(0)).toContain('ข้ามไปบทเรียนเลย');
-  });
-  it('has a way back on every screen, the opening question and the test page included', () => {
+  it('explains instead of quizzing: every question is shown with its answer, and nothing waits to be checked', () => {
     const unit = units[0];
+    for (let at = 0; at < (unit?.steps.length ?? 0); at++) {
+      const html = page(at);
+      expect(html, String(at)).not.toContain('ตรวจคำตอบ');
+      expect(html, String(at)).not.toContain('ข้อนี้เดา');
+      if (unit?.steps[at]?.kind === 'try' || unit?.steps[at]?.kind === 'do') expect(html, String(at)).toMatch(/text-good|bubble-good|border-good/);
+    }
+  });
+  it('shows each question of a unit as a worked example: the question, then เฉลย, and nothing to type, tap or check', () => {
+    for (const unit of units) for (const [at, st] of unit.steps.entries()) {
+      if (!('task' in st)) continue;
+      const html = renderToStaticMarkup(createElement(WorkedTask, { task: st.task, skill: unit.skill, name: 't', seed: at }));
+      expect(html, `${unit.id} ${String(at)}`).toContain('เฉลย');
+      expect(html, `${unit.id} ${String(at)}`).not.toMatch(/<input(?![^>]*type="radio")|<button|role="status"|ที่คุณเลือก|ที่คุณตอบ|แตะทีละข้อ/);
+      // A number is shown, not typed in.
+      if (st.task.type === 'number') { expect(html).toContain(st.task.answer.toLocaleString('en-US')); expect(st.task.prompt, unit.id).not.toMatch(/พิมพ์/); }
+    }
+  });
+  it('drops the do-it-yourself heading of a finish page, keeping what names the question', () => {
+    expect(finishHeading('เหลือขั้นสุดท้าย คุณทำต่อ')).toBeNull();
+    expect(finishHeading('ตารางที่สอง ข้อ 3: เหลือขั้นสุดท้าย คุณทำต่อ')).toBe('ตารางที่สอง ข้อ 3');
+    expect(finishHeading('ทำต่ออีกขั้นเดียว: คิดเงินเพิ่ม')).toBe('คิดเงินเพิ่ม');
+    expect(units.flatMap((u) => u.steps).filter((s) => s.kind === 'finish').map(stepName).filter((n) => /คุณ|ทำเอง|ทำต่อ|ให้แค่|เหลือ/.test(n))).toEqual([]);
+  });
+  it('says a common wrong answer once, with its reason', () => {
+    expect(mistakeText({ value: 73, why: '73 คือ 53 + 20' })).toBe('73 คือ 53 + 20');
+    expect(mistakeText({ value: 1250, why: '1,250 ใช้ผลต่างเดิม' })).toBe('1,250 ใช้ผลต่างเดิม');
+    expect(mistakeText({ value: 1250, why: 'ลืมบวก' })).toBe('1,250 ลืมบวก');
+  });
+  it('names where every button leads, and leaves the test page out of the unit, not into its last screen', () => {
+    const unit = units[0], last = unit?.steps.length ?? 0;
     expect(unit).toBeDefined();
-    expect(page(0)).toMatch(/<a [^>]*href="\/learn"[^>]*>ย้อนกลับ/);
-    for (let at = 1; at <= (unit?.steps.length ?? 0); at++) expect(page(at), String(at)).toMatch(/<button[^>]*>ย้อนกลับ/);
+    expect(page(0).match(/<a [^>]*href="\/learn"[^>]*>‹ /g)).toHaveLength(1);
+    for (let at = 1; at < last; at++) expect(page(at), String(at)).toMatch(/<button[^>]*>‹ หน้าก่อน/);
+    for (let at = 0; at < last - 1; at++) expect(page(at), String(at)).toMatch(/หน้าถัดไป ›|ดูขั้นต่อไป/);
+    expect(page(last - 1)).toContain('ไปทดสอบท้ายบท ›');
+    expect(page(last)).not.toContain('หน้าก่อน');
+    expect(page(last).match(/<a [^>]*href="\/learn"[^>]*>‹ /g)).toHaveLength(1);
+    for (let at = 0; at <= last; at++) expect(page(at), String(at)).not.toMatch(/>(?:ออก|ย้อนกลับ|ต่อไป)</);
+  });
+  it('offers the unit before and after on the test page, and a contents button that says what it is', () => {
+    const unit = units[0], last = unit?.steps.length ?? 0;
+    const at = (around: Parameters<typeof UnitRunner>[0]['around']): string => renderToStaticMarkup(createElement(UnitRunner, { unit: unit as never, topic: '', at: last, stage: 0, waiting: null, left: 30, exit: { href: '/learn', label: 'กลับไปบทเรียนทั้งหมด' }, next: null, testWaiting: false, around }));
+    const both = at({ before: { href: '/unit/a', title: 'บทหนึ่ง' }, after: { href: '/unit/c', title: 'บทสาม' } });
+    expect(both).toMatch(/href="\/unit\/a"[^>]*>.*‹ บทก่อนหน้า.*บทหนึ่ง/);
+    expect(both).toMatch(/href="\/unit\/c"[^>]*>.*ข้ามไปบทถัดไป ›.*บทสาม/);
+    const first = at({ before: null, after: { href: '/unit/c', title: 'บทสาม' } });
+    expect(first).not.toContain('บทก่อนหน้า');
+    expect(at({ before: null, after: null })).not.toContain('บทอื่นในเรื่องนี้');
+    expect(page(1)).toMatch(/<button[^>]*class="btn btn-plain[^"]*"[^>]*>.*สารบัญ/);
+  });
+  it('opens on a front page that says what the unit is, with one main way in and the rest a tap away', () => {
+    const unit = units[0], last = unit?.steps.length ?? 0;
+    const front = (resume: number | 'again', more: Partial<Parameters<typeof UnitRunner>[0]> = {}): string => renderToStaticMarkup(createElement(UnitRunner, { unit: unit as never, topic: 'อนุกรม บทที่ 3 จาก 8', at: 'cover', resume, stage: 0, waiting: null, left: 30, exit: { href: '/learn', label: 'กลับไปบทเรียนทั้งหมด' }, next: null, testWaiting: false, ...more }));
+    const fresh = front(0);
+    for (const words of ['อนุกรม บทที่ 3 จาก 8', unit?.title ?? '', 'ยังไม่ได้เริ่ม', 'เริ่มเรียน ›', 'เริ่มทดสอบท้ายบท', 'ฝึกบทนี้ 10 ข้อ', `ในบทนี้มี ${String(last)} หน้า`]) expect(fresh).toContain(renderToStaticMarkup(createElement('i', null, words)).slice(3, -4));
+    expect(fresh).not.toContain('ทดสอบท้ายบท</h2>');
+    expect(fresh).not.toContain('role="progressbar"');
+    expect(fresh).not.toContain('class="dock"');
+    expect(fresh.match(/class="btn btn-main/g)).toHaveLength(1);
+    expect(front(4)).toContain('เรียนต่อหน้า 5 จาก');
+    expect(front(4)).toContain('อ่านไปแล้ว 4 จาก');
+    expect(front(last)).toMatch(/btn-main[^>]*>เริ่มทดสอบท้ายบท ›/);
+    expect(front('again')).toContain('ดูวิธีทำอีกแบบ ›');
+    expect(front(last, { stage: 1, waiting: 'รอวันที่ 5', next: { href: '/unit/b', title: 'บทถัดไป' } })).toMatch(/href="\/unit\/b"[^>]*>เรียนบทถัดไป ›/);
+    expect(front(0, { testWaiting: true })).toMatch(/btn-main[^>]*>ทำทดสอบที่ค้างไว้ต่อ ›/);
+    expect(page(0)).toContain('‹ หน้าแรกของบท');
+    expect(page(0)).toContain('หน้าแรกของบท');
   });
   it('lists every screen by name in the contents', () => {
     const steps = units[0]?.steps ?? [];
     for (const s of steps) expect(page(0)).toContain(renderToStaticMarkup(createElement('i', null, stepName(s))).slice(3, -4));
     expect(units.flatMap((u) => u.steps).filter((s) => stepName(s).trim() === '')).toEqual([]);
   });
-  it('says so only on the first screen', () => { expect(page(LESSON_STARTS)).not.toContain('ข้ามไปบทเรียนเลย'); });
-  it('keeps the lesson as the main way on, and offers the test only to those who knew the answer', () => {
-    const after = (knows: boolean): string => renderToStaticMarkup(createElement(AfterTry, { knows, onLesson: () => undefined, onTest: () => undefined }));
-    expect(after(true)).toMatch(/btn-plain[^>]*>ข้ามไปทดสอบ<.*btn-main[^>]*>เริ่มบทเรียน</);
-    expect(after(false)).toContain('เริ่มบทเรียน');
-    expect(after(false)).not.toContain('ทดสอบ');
-  });
-  it('lands on teaching, never on another question, in every unit', () => {
+  it('opens every unit on an exam question worked out, then the rule', () => {
     expect(units.length).toBeGreaterThan(0);
-    expect(units.filter((u) => u.steps[0]?.kind !== 'try' || u.steps[LESSON_STARTS]?.kind !== 'rule').map((u) => u.id)).toEqual([]);
+    expect(units.filter((u) => u.steps[0]?.kind !== 'try' || u.steps[1]?.kind !== 'rule').map((u) => u.id)).toEqual([]);
   });
 });
 
@@ -155,5 +210,44 @@ describe('signs font', () => {
     const printed = new Set((JSON.stringify(library().units) + readFileSync(new URL('../src/engine/generators/symbolic.ts', import.meta.url), 'utf8')).match(/[\u226e-\u2275]/g));
     expect(printed.size).toBeGreaterThanOrEqual(2);
     for (const sign of printed) expect(Object.keys(SIGNS).map(Number)).toContain(sign.codePointAt(0));
+  });
+});
+
+describe('a task shown worked out', () => {
+  it('drops the invitation to try first, and keeps what explains the question', () => {
+    expect([
+      'ลองทำก่อนหนึ่งข้อ เดาได้ บทนี้จะอธิบายทุกขั้น\n\nกำหนดให้ a ◇ b = 3a + b',
+      'ลองทำก่อนหนึ่งข้อ ≯ อ่านว่า ไม่มากกว่า\n\nข้อสรุปที่ 1',
+      'คราวนี้ผลบวกอยู่ในเงื่อนไข ลองทำดูก่อน\n\nข้อสรุปที่ 1',
+      'ข้อนี้ถามทั้งกลุ่ม อ่านคำท้ายโจทย์ให้จบ แล้วลองดูก่อน\n\nวันนี้',
+      'ต้องเพิ่มกี่เปอร์เซ็นต์ ลองข้อนี้ดูก่อน เดาได้\n\n100',
+      'ให้แค่ที่เหลือตอนจบ ลองเดาดูก่อนว่าจะเดินกลับอย่างไร\n\nเงิน',
+      'ลองใส่เลขง่าย ๆ แล้วดูว่าเท่ากันไหม',
+      'บทก่อนสอนให้เขียนผลต่าง ลองใช้กับแถวนี้ก่อน\n\nจำนวนถัดไปคือข้อใด',
+    ].map(asWorked)).toEqual([
+      'กำหนดให้ a ◇ b = 3a + b',
+      '≯ อ่านว่า ไม่มากกว่า\n\nข้อสรุปที่ 1',
+      'คราวนี้ผลบวกอยู่ในเงื่อนไข\n\nข้อสรุปที่ 1',
+      'ข้อนี้ถามทั้งกลุ่ม อ่านคำท้ายโจทย์ให้จบ\n\nวันนี้',
+      'ต้องเพิ่มกี่เปอร์เซ็นต์\n\n100',
+      'ให้แค่ที่เหลือตอนจบ\n\nเงิน',
+      'ลองใส่เลขง่าย ๆ แล้วดูว่าเท่ากันไหม',
+      'บทก่อนสอนให้เขียนผลต่าง\n\nจำนวนถัดไปคือข้อใด',
+    ]);
+  });
+  it('leaves every lesson task with words to read', () => {
+    for (const { unit } of library().units) for (const st of unit.steps) if ('task' in st) expect(asWorked(st.task.prompt).trim(), unit.id).not.toBe('');
+  });
+});
+
+describe('the row above a lesson table', () => {
+  it('shows every number of the row and the place still to find', () => {
+    const html = renderToStaticMarkup(createElement(SeriesRow, { terms: ['5', '9', '17', '33', '65'] }));
+    expect(html).toContain('โจทย์');
+    expect(html).not.toContain('ตาราง');
+    for (const t of ['5', '9', '17', '33', '65', '…']) expect(html).toContain(`>${t}<`);
+  });
+  it('says what the table shows under it', () => {
+    expect(renderToStaticMarkup(createElement(AfterTable, { text: 'ตัวถัดไปคือ 129' }))).toContain('สรุป');
   });
 });

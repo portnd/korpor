@@ -19,12 +19,22 @@ Authored content lives in JSON and is validated by `src/content/schema.ts` (read
 - `trap`: the mistake in one sentence, when there is one.
 - `id`: `<prefix>-<three digits>`, unique.
 
-## Lessons
+## Hard questions only (founder's order, 18 December 2026)
+
+- Learners never see a level 1 or 2 question: not in tests, practice, review, mocks or the placement test (`MIN_LEVEL` in `src/engine/item.ts`). Levels 1 and 2 may stay in the files, where they help write the higher levels, but they are not served.
+- A unit whose test had only level 1-2 questions (a unit of basics) is not offered. Every unit test is drawn from levels 3 to 5.
+- Units are read, not drilled: every task in a unit is shown already solved, with its reason. The only questions a learner answers are the unit's 5-question test at exam level.
+- "เก็งข้อสอบ" (`/predict`) shows each topic's hardest questions with their worked solution and traps. It keeps no score.
+- What "hard" means for each type, from the 2568-2569 recalls, is in `docs/research/08-exam-difficulty-2568-2569.md`. New questions should copy those features (for example interleaved series of 8-10 terms, tables with blanks and totals, operators that nest or change when the inputs swap), never the recalled items themselves.
+
+
 - Every section has 2 to 4 `examples` under the same rules as in units (below), and the schema refuses a section without them.
 - A term is explained where it first appears.
 - Examples go through a blind second solve before they ship: a second solver answers from `show` alone, then checks every line of `notes`. Arithmetic and logic are also proved by script, and law rests on verified entries in `docs/research/law-facts.json`.
 
 ## Units
+**Shown short (founder's order, 19 December 2026: "ย่อเนื้อให้แต่ละบทให้กระชับ ตัวอย่างระหว่างบทเรียนไม่ต้องเยอะ").** A unit file keeps every step below, but learners are served `concise(unit)` (`src/content/concise.ts`): the `try`, every `rule` with its first two `examples` (more only where the page's words name them, as in "ตัวอย่างที่ 3"), the first `example`, and the last `do` after the last rule. `finish` steps and the `do` steps between rules are not shown; reading time shrinks with them. Write every page so it still reads on its own when its neighbours are left out, and put a rule's two best examples first.
+
 A unit teaches one exam method in one sitting: 12 to 15 steps, 15 minutes at most. A unit that needs more is split, not squeezed. What each topic must teach: `docs/CURRICULUM.md`. Plan and reasons: `docs/LESSON_PLAN.md`.
 
 - `steps` in this order: `try` (not scored), `rule`, `example`, two `finish` (the first leaves only the last step to the learner), three or more `do`. A unit may add a `rule` where the next task needs it.

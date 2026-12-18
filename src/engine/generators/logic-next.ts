@@ -298,17 +298,33 @@ function conditional(rng: Rng, level: Level): Draft | null {
     const { found, reach } = follow(events, rules, fact);
     if (found.length !== sure.length || !found.every((l) => sure.some((s) => same(s, l)))) continue;
     const stem = given(level < 3 ? [...rules.map((r) => ruleText(events, r)), word(fact)] : rng.shuffle([...rules.map((r) => ruleText(events, r)), word(fact)]));
-    const example = (l: Literal): string => {
-      const against = loose.find((c) => c[l.e] !== l.yes);
-      return against === undefined ? '' : `เป็นไปได้ที่${caseText(events, against)} ข้อมูลยังจริงครบ แต่ข้อนี้ไม่จริง`;
+    // A "ถ้า" read backwards: the result is known, and the cause is taken for given (or the cause is denied, and so the result).
+    const backwards = (l: Literal): string => {
+      const r = rules.find((x) => x.k === 'if' && ((same(fact, { e: x.b, yes: true }) && same(l, { e: x.a, yes: true })) || (same(fact, { e: x.a, yes: false }) && same(l, { e: x.b, yes: false }))));
+      if (r === undefined) return '';
+      return fact.yes ? `ประโยค “${ruleText(events, r)}” ใช้ได้ทางเดียว รู้ว่า${word(fact)} ไม่ได้แปลว่า${word(l)} เพราะเรื่องนี้เกิดจากเหตุอื่นได้ `
+        : `ประโยค “${ruleText(events, r)}” บอกแค่ว่าจะเกิดอะไรถ้า${word(not(fact))} พอรู้ว่า${word(fact)} ก็ยังบอกไม่ได้ว่า${word(l)} `;
     };
+    const against = (l: Literal, cases: readonly Case[] = loose): Case | undefined => cases.find((c) => c[l.e] !== l.yes);
+    const example = (l: Literal, c: Case | undefined = against(l)): string =>
+      c === undefined ? '' : `สรุปไม่ได้ ข้อนี้ไม่ได้ขัดกับข้อมูล เป็นไปได้ แต่ไม่แน่ ${backwards(l)}อาจเป็นอีกแบบก็ได้ คือ${caseText(events, c)} แบบนี้ตรงกับข้อมูลทุกบรรทัด แต่${word(not(l))}`;
     const why = (l: Literal): string => sure.some((s) => s.e === l.e) ? `ตรงข้ามกับที่สรุปได้ว่า “${word(not(l))}”` : example(l);
     if (role === 'none') {
       const asked = rng.pick(open), wrong = [asked, not(asked), rng.pick(open.filter((l) => l.e !== asked.e))];
-      const shown = [true, false].map((v) => loose.find((c) => c[asked.e] === v));
+      // Two cases that both fit, chosen so that between them they show every wrong choice false. No draw is made here, so a question keeps its seed.
+      const yes = loose.filter((c) => c[asked.e] === true), no = loose.filter((c) => c[asked.e] === false);
+      const pairs = yes.flatMap((a) => no.map((b) => [a, b] as const));
+      const shown = pairs.find((pair) => wrong.every((l) => against(l, pair) !== undefined)) ?? pairs[0] ?? [yes[0] ?? [], no[0] ?? []];
+      // A wrong choice here is not impossible, only not sure: true in one case that fits, false in another.
+      const told = (l: Literal): string => {
+        const k = shown.findIndex((c) => c[l.e] !== l.yes), j = shown.findIndex((c) => c[l.e] === l.yes);
+        const no = k < 0 ? `แต่${word(not(l))}ก็ได้` : `แต่ในแบบที่ ${String(k + 1)} ${word(not(l))}`;
+        return `“${word(l)}” สรุปไม่ได้ ${j < 0 ? 'เป็นไปได้' : `เป็นจริงในแบบที่ ${String(j + 1)}`} ${no} จึงยังไม่แน่`;
+      };
       return {
-        pattern, stem, correct: NONE, wrong: wrong.map(word), why: wrong.map(why),
-        steps: [`รู้ว่า “${word(fact)}” ลองดูว่าเรื่องอื่นเป็นได้กี่แบบ`, ...shown.map((c, i) => `แบบที่ ${String(i + 1)}: ${caseText(events, c ?? [])}\nไม่ขัดกับข้อมูลบรรทัดใดเลย`), `สองแบบนี้เป็นไปได้ทั้งคู่ จึงยังบอกไม่ได้ว่า “${say(at(events, asked.e), true)}” หรือ “${say(at(events, asked.e), false)}”`],
+        pattern, stem, correct: NONE, wrong: wrong.map(word), why: wrong.map((l) => example(l, against(l, shown) ?? against(l))),
+        steps: [`ข้อที่สรุปได้ต้องจริงทุกแบบที่ตรงกับข้อมูล รู้ว่า “${word(fact)}” ลองหาว่าเรื่องที่เหลือเป็นได้กี่แบบ`, ...shown.map((c, i) => `แบบที่ ${String(i + 1)}: ${caseText(events, c)}\nไม่ขัดกับข้อมูลบรรทัดใดเลย`),
+          ...wrong.slice(0, -1).map(told), `${told(at(wrong, wrong.length - 1))} ไม่มีข้อไหนแน่สักข้อ จึงตอบว่า “${NONE}”`],
         trap: rules.some((r) => r.k === 'if' && ((r.b === fact.e && fact.yes) || (r.a === fact.e && !fact.yes))) ? 'อ่านประโยค “ถ้า” ย้อนทาง ทั้งที่ผลเดียวกันเกิดจากเหตุอื่นได้' : 'เห็นว่าเป็นไปได้ แล้วตอบว่าสรุปได้',
       };
     }
@@ -497,7 +513,7 @@ function groupsQuestion(rng: Rng, level: Level): Draft | null {
   const premises = rng.pick(target === null ? frame.open : at(frame.keyed, target));
   const [scene, taken] = rng.pick(castFor(premises, groups)), g = taken.map((t) => traitOf(at(scene.traits, t))), text = (c: Claim): string => line(g, c);
   const stem = `${scene.where} ${given((tier === 1 ? premises : rng.shuffle(premises)).map(text), frame.claims.map(text))}`;
-  const why = (c: Claim): string | null => { const people = picture(premises, groups, (x) => !trueIn(x, c)); return people === null ? null : `ลองนึกว่ามีแค่ ${String(people.length)} คน\n${drawn(g, people)}\nข้อมูลยังจริงครบ แต่ข้อนี้ไม่จริง`; };
+  const why = (c: Claim): string | null => { const people = picture(premises, groups, (x) => !trueIn(x, c)); return people === null ? null : `สรุปไม่ได้ ลองนึกว่ามีแค่ ${String(people.length)} คน\n${drawn(g, people)}\nแบบนี้ตรงกับข้อมูลทุกบรรทัด แต่ “${text(c)}” ไม่เป็นจริง`; };
   const wrong = rng.shuffle(frame.claims.filter((_, i) => i !== target)), reasons = wrong.map(why);
   if (reasons.includes(null)) return null;
   if (target === null) {

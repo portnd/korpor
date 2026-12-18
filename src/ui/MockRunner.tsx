@@ -150,14 +150,14 @@ export function MockRunner({ session }: { session: SessionView }): ReactNode {
       <footer className="dock">
         {/* Back and forward sit under the two thumbs of someone holding a tablet. */}
         <div className="edge mx-auto flex max-w-7xl items-center justify-between gap-2 py-3 short:py-1.5">
-          <button type="button" className="btn btn-plain !px-3 sm:min-w-36" disabled={at === 0} onClick={() => { go(at - 1); }}>ก่อนหน้า</button>
+          <button type="button" className="btn btn-plain !px-3 sm:min-w-36" disabled={at === 0} onClick={() => { go(at - 1); }}>‹ ข้อก่อน</button>
           <div className="flex gap-2">
             <button type="button" className="btn btn-plain !px-3 tabular-nums xl:hidden" aria-label={`กระดาษคำตอบ ตอบแล้ว ${String(items.length - blank)} จาก ${String(items.length)} ข้อ`} onClick={openSheet}><span className="hidden min-[22.5rem]:inline">ตอบแล้ว</span>{items.length - blank}/{items.length}</button>
             {!last && <button type="button" className="btn btn-plain hidden sm:inline-flex" disabled={sending} onClick={ask}>{sending ? 'กำลังส่ง' : 'ส่งข้อสอบ'}</button>}
           </div>
           {last
             ? <button type="button" className="btn btn-main !px-3 sm:min-w-36" disabled={sending} onClick={ask}>{sending ? 'กำลังส่ง' : 'ส่งข้อสอบ'}</button>
-            : <button type="button" className="btn btn-main min-w-24 !px-3 sm:min-w-36" disabled={sending} onClick={() => { go(at + 1); }}>ถัดไป</button>}
+            : <button type="button" className="btn btn-main min-w-24 !px-3 sm:min-w-36" disabled={sending} onClick={() => { go(at + 1); }}>ข้อถัดไป ›</button>}
         </div>
       </footer>
       <Drawer ref={sheet} title="กระดาษคำตอบ" foot={<button type="button" className="btn btn-main w-full" disabled={sending} onClick={ask}>ส่งข้อสอบ</button>}>{grid}</Drawer>

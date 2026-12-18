@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { generateSet, questionKey, TEMPLATES, templatesFor } from '../src/engine/generate.ts';
+import { generateSet, questionKey, TEMPLATES, allTemplatesFor } from '../src/engine/generate.ts';
 import { mathClassicTemplates } from '../src/engine/generators/math-classic.ts';
 import { mathTemplates } from '../src/engine/generators/math.ts';
 import { spreadSlips, type Problem, type Slip } from '../src/engine/generators/problem.ts';
@@ -185,7 +185,7 @@ describe('the old word problems', () => {
       expect(old.retired, old.id).toBe(true); expect(now?.retired, old.id).toBeUndefined();
       expect([now?.skill, now?.levels], old.id).toEqual([old.skill, old.levels]);
       expect(TEMPLATES.filter((t) => t.id === old.id || t.id === now?.id), old.id).toHaveLength(2);
-      const offered = templatesFor(old.skill).map((t) => t.id); expect(offered).toContain(now?.id); expect(offered).not.toContain(old.id);
+      const offered = allTemplatesFor(old.skill).map((t) => t.id); expect(offered).toContain(now?.id); expect(offered).not.toContain(old.id);
     }
   });
 });

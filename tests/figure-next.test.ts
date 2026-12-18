@@ -217,14 +217,13 @@ describe('a template that is already live', () => {
 });
 
 describe('one method of level 1', () => {
-  it.each(['figure.count', 'figure.shape', 'figure.fill', 'figure.turn'])('%s: a draw of 10 on levels [1] gives 10 different questions', (pattern) => {
-    for (let s = 1; s <= 25; s++) for (const difficulty of [undefined, -2, 0, 2]) {
-      const got = drawGenerated({ skill: 'figure', template: 'figure-3', pattern, levels: [1], count: 10, ...(difficulty === undefined ? {} : { difficulty }), seen: new Map(), rng: createRng(s) });
-      expect(got).toHaveLength(10); expect(new Set(got.map(questionKey)).size).toBe(10); expect(new Set(got.map((i) => `${i.pattern} ${String(i.level)}`))).toEqual(new Set([`${pattern} 1`]));
+  // Level 1 is a warm-up, and since 18 December 2026 warm-ups are not served (MIN_LEVEL).
+  it.each(['figure.count', 'figure.shape', 'figure.fill', 'figure.turn'])('%s: is not drawn on level 1, though level 3 still is', (pattern) => {
+    for (let s = 1; s <= 10; s++) {
+      expect(drawGenerated({ skill: 'figure', template: 'figure-3', pattern, levels: [1], count: 10, seen: new Map(), rng: createRng(s) })).toEqual([]);
+      expect(drawRound({ skill: 'figure', count: 10, draws: [{ template: 'figure-3', levels: [1], patterns: [pattern] }], seen: new Map(), rng: createRng(s) })).toEqual([]);
     }
-  });
-  it('fills a round of a unit that names one method', () => {
-    for (let s = 1; s <= 25; s++) { const got = drawRound({ skill: 'figure', count: 10, draws: [{ template: 'figure-3', levels: [1], patterns: ['figure.count'] }], seen: new Map(), rng: createRng(s) }); expect(new Set(got.map(questionKey)).size).toBe(10); }
+    expect(drawGenerated({ skill: 'figure', template: 'figure-3', levels: [3], count: 5, seen: new Map(), rng: createRng(1) }).length).toBeGreaterThan(0);
   });
 });
 

@@ -59,6 +59,6 @@ export default async function Page(): Promise<ReactNode> {
       <Disclaimer />
     </div>
   );
-  if (user !== null) return <Shell active="/forecast">{body}</Shell>;
+  if (user !== null) return <Shell active="/predict">{body}</Shell>;
   return <><header className="edge mx-auto flex max-w-6xl items-center justify-between py-3"><Link href="/" className="inline-flex min-h-11 items-center"><Mark /></Link><Link className="btn btn-main" href="/signup">เริ่มวัดระดับ</Link></header><main className="edge mx-auto max-w-6xl pb-14 pt-5">{body}</main></>;
 }

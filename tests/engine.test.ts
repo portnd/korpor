@@ -4,18 +4,19 @@ import { CLAIMS } from '../src/content/claims.ts';
 import { drawCounts, QUESTIONS, questionsNeeded, toBlueprint, type Blueprint, type EducationLevel } from '../src/engine/blueprint.ts';
 import { mockDue, planDay, planMore, type PlanInput } from '../src/engine/daily.ts';
 import { scoreExam, type AnsweredQuestion } from '../src/engine/exam.ts';
-import { backtest, forecast, readings, redesignRisk, redesigns, topicsOf, type Claim } from '../src/engine/forecast.ts';
+import { backtest, forecast, readings, redesignRisk, redesigns, topicsOf, withoutHidden, type Claim } from '../src/engine/forecast.ts';
 import { abilityOf, chanceCorrect, CHANCE, difficultyFor, masteryOf, newSubjectState, observe, type SubjectState } from '../src/engine/learner.ts';
 import { gradeAnswer, schedule } from '../src/engine/memory.ts';
 import { focusSkills, rankSkills } from '../src/engine/planner.ts';
 import { readiness, type LearnerState } from '../src/engine/readiness.ts';
 import { createRng, type Rng } from '../src/engine/rng.ts';
-import { buildMock, buildPractice, DIAGNOSTIC_TOTAL, hasContent, interleave, nextDiagnostic, pickItems } from '../src/engine/select.ts';
+import { buildMock, buildPractice, DIAGNOSTIC_TOTAL, hasContent, interleave, nearestLevel, nextDiagnostic, pickItems } from '../src/engine/select.ts';
+import { LEVELS, MIN_LEVEL } from '../src/engine/item.ts';
 import { betaBinomial, normalCdf, quantile, sigmoid } from '../src/engine/stats.ts';
-import { SKILL_IDS, SKILLS, skillsOf, SUBJECT_IDS, type SkillId } from '../src/engine/taxonomy.ts';
+import { ALL_SKILL_IDS, HIDDEN_SKILLS, SKILL_IDS, SKILLS, skillsOf, SUBJECT_IDS, type SkillId } from '../src/engine/taxonomy.ts';
 import { fakeCatalog, newLearner } from './helpers.ts';
 
-const FORECAST = forecast(CLAIMS, 2570);
+const FORECAST = withoutHidden(forecast(CLAIMS, 2570));
 const BLUEPRINT = toBlueprint(FORECAST, 'bachelor');
 const gaussian = (rng: Rng): number => Math.sqrt(-2 * Math.log(1 - rng.next())) * Math.cos(2 * Math.PI * rng.next());
 const answerAs = (theta: number, b: number, rng: Rng): 'correct' | 'wrong' => (rng.next() < CHANCE + (1 - CHANCE) * sigmoid(theta - b) ? 'correct' : 'wrong');
@@ -160,7 +161,7 @@ describe('planner', () => {
   });
   it('gets simulated learners ready faster than even study', () => {
     const study = (adaptive: boolean, seed: number): number => {
-      const rng = createRng(seed), truth = Object.fromEntries(SKILL_IDS.map((k) => [k, gaussian(rng) * 0.9 - 0.2])) as Record<SkillId, number>;
+      const rng = createRng(seed), truth = Object.fromEntries(ALL_SKILL_IDS.map((k) => [k, gaussian(rng) * 0.9 - 0.2])) as Record<SkillId, number>;
       const l = newLearner();
       const practise = (k: SkillId): void => {
         const s = SKILLS[k].subject, b = difficultyFor(abilityOf(l[s], k));
@@ -168,8 +169,8 @@ describe('planner', () => {
         truth[k] += 0.05 / (1 + Math.exp(truth[k] - 1.5));
       };
       const even = rng.shuffle(BLUEPRINT.subjects.analytical.skills.concat(BLUEPRINT.subjects.english.skills, BLUEPRINT.subjects.civics.skills));
-      // Equal time, not equal questions: 40 sessions of 30 minutes.
-      for (let day = 0; day < 40; day++) {
+      // Equal time, not equal questions: 20 sessions of 30 minutes. With more, both reach the ceiling and the test says nothing.
+      for (let day = 0; day < 20; day++) {
         const skills = adaptive ? focusSkills(rankSkills(l, BLUEPRINT), 2).map((f) => f.skill) : [0, 1].map((i) => even[(day * 2 + i) % even.length]?.skill ?? 'series');
         let t = 0;
         for (let i = 0; t < 1800; i++) { const k = skills[i % skills.length] as SkillId; practise(k); t += SKILLS[k].paceSeconds + 35; }
@@ -181,7 +182,7 @@ describe('planner', () => {
     };
     const mean = (adaptive: boolean): number => Array.from({ length: 60 }, (_, i) => study(adaptive, i + 1)).reduce((a, b) => a + b, 0) / 60;
     const [smart, even] = [mean(true), mean(false)];
-    console.info(`simulated pass chance after 20 hours: planner ${smart.toFixed(3)}, even study ${even.toFixed(3)}`);
+    console.info(`simulated pass chance after 10 hours: planner ${smart.toFixed(3)}, even study ${even.toFixed(3)}`);
     expect(smart).toBeGreaterThan(even + 0.03);
   });
 });
@@ -210,7 +211,8 @@ describe('forecast', () => {
     for (const s of SUBJECT_IDS) {
       expect(FORECAST[s].reduce((a, t) => a + t.mean, 0)).toBeCloseTo(QUESTIONS[s], 6);
       for (const t of FORECAST[s]) { expect(t.low).toBeLessThanOrEqual(t.high); expect(t.variance).toBeGreaterThan(0); }
-      expect(FORECAST[s].map((t) => t.topic)).toEqual(topicsOf(s));
+      expect(forecast(CLAIMS, 2570)[s].map((t) => t.topic)).toEqual(topicsOf(s));
+      expect(FORECAST[s].map((t) => t.topic)).toEqual(topicsOf(s).filter((t) => SKILL_IDS.some((k) => SKILLS[k].topic === t)));
     }
   });
   it('counts copies of one source once', () => {
@@ -226,6 +228,16 @@ describe('forecast', () => {
     const recallHigh = mean([claim(2569, 'en-grammar', 8, 'a', 'recall'), ...rest(2569, 'a'), claim(2569, 'en-grammar', 3, 'b', 'template'), ...rest(2569, 'b')]);
     const recallLow = mean([claim(2569, 'en-grammar', 3, 'a', 'recall'), ...rest(2569, 'a'), claim(2569, 'en-grammar', 8, 'b', 'template'), ...rest(2569, 'b')]);
     expect(recallHigh).toBeGreaterThan(recallLow);
+  });
+  it('hands the questions of hidden topics to the others, in proportion', () => {
+    const full = forecast(CLAIMS, 2570);
+    for (const s of SUBJECT_IDS) {
+      const hidden = new Set(ALL_SKILL_IDS.filter((k) => HIDDEN_SKILLS.has(k) && SKILLS[k].subject === s).map((k) => SKILLS[k].topic));
+      expect(FORECAST[s].some((t) => hidden.has(t.topic))).toBe(false);
+      const [a, b] = FORECAST[s], [x, y] = [full[s].find((t) => t.topic === a?.topic), full[s].find((t) => t.topic === b?.topic)];
+      expect((a?.mean ?? 0) / (b?.mean ?? 1)).toBeCloseTo((x?.mean ?? 0) / (y?.mean ?? 1), 9);
+    }
+    expect(full.analytical.filter((t) => ['figure', 'quantity', 'logic', 'usage', 'sufficiency'].includes(t.topic)).every((t) => t.mean < 1)).toBe(true);
   });
   it('sees the 2563 redesign and keeps a chance of another', () => {
     expect(redesigns(readings(CLAIMS), 'analytical')).toEqual([2563]);
@@ -255,14 +267,19 @@ describe('selection', () => {
     expect(got.every((i) => !seen.has(i.ref))).toBe(true);
     expect(new Set(got.map((i) => i.pattern)).size).toBeGreaterThanOrEqual(4);
   });
-  it('moves difficulty with the learner', () => {
-    const level = (d: number): number => { const g = pickItems({ skill: 'symbolic', count: 20, difficulty: d, seen: new Map(), rng: createRng(3), catalog }); return g.reduce((s, i) => s + i.level, 0) / g.length; };
-    expect(level(1.5)).toBeGreaterThan(level(-1.4) + 2);
+  it('never asks an easy question, and moves up with the learner', () => {
+    const levels = (d: number, seed: number): number[] => pickItems({ skill: 'symbolic', count: 20, difficulty: d, seen: new Map(), rng: createRng(seed), catalog }).map((i) => i.level);
+    const mean = (l: number[]): number => l.reduce((s, x) => s + x, 0) / l.length;
+    for (const d of [-3, -1.4, 0, 1.5]) expect(Math.min(...levels(d, 3)), String(d)).toBeGreaterThanOrEqual(MIN_LEVEL);
+    expect(mean(levels(-1.4, 3))).toBeLessThan(mean(levels(1.5, 3)) - 1);
+    expect(mean(levels(1.5, 3))).toBeGreaterThan(4.5);
+    expect(Math.min(...levels(1.5, 5))).toBeGreaterThanOrEqual(4);
   });
-  it('keeps one-level templates away from learners they do not fit', () => {
-    const levels = (d: number): number[] => pickItems({ skill: 'symbolic', count: 20, difficulty: d, seen: new Map(), rng: createRng(5), catalog }).map((i) => i.level);
-    expect(Math.max(...levels(-1.4))).toBeLessThanOrEqual(2);
-    expect(Math.min(...levels(1.5))).toBeGreaterThanOrEqual(4);
+  it('starts a new learner on exam-level questions, not warm-ups', () => {
+    expect(nearestLevel(LEVELS, difficultyFor({ mean: 0, variance: 1 }))).toBe(3);
+    const paper = buildMock(FORECAST, new Map(), createRng(8), catalog);
+    expect(Math.min(...paper.map((i) => i.level))).toBeGreaterThanOrEqual(MIN_LEVEL);
+    expect(paper.filter((i) => i.level >= 4).length / paper.length).toBeGreaterThan(0.3);
   });
   it('mixes skills but keeps shared material together', () => {
     const items = buildPractice({ skills: ['table', 'tort'], count: 12, learner: newLearner(), seen: new Map(), rng: createRng(4), catalog });

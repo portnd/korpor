@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { generateSet, questionKey, rebuild, TEMPLATES, templatesFor } from '../src/engine/generate.ts';
+import { generateSet, questionKey, rebuild, TEMPLATES, allTemplatesFor } from '../src/engine/generate.ts';
 import type { Item, Template } from '../src/engine/item.ts';
 import { nextValues } from '../src/engine/generators/series-rules.ts';
 import { digitsApart, loseCarry, seriesMoreTemplates, tens } from '../src/engine/generators/series-more.ts';
@@ -100,7 +100,7 @@ describe('the series templates that replace the first one', () => {
     expect([...made.keys()].sort()).toEqual(Object.keys(promised).sort());
     for (const [name, patterns] of Object.entries(promised)) expect(new Set(made.get(name)?.map((q) => q.pattern)), name).toEqual(new Set(patterns.map((p) => `series.${p}`)));
     for (const t of seriesNextTemplates) expect([...(t.patterns ?? [])].sort()).toEqual([...new Set([...made].filter(([name]) => name.startsWith(`${t.id} `)).flatMap(([, q]) => q.map((i) => i.pattern)))].sort());
-    expect(templatesFor('series').map((t) => t.id)).toEqual(expect.arrayContaining(seriesNextTemplates.map((t) => t.id)));
+    expect(allTemplatesFor('series').map((t) => t.id)).toEqual(expect.arrayContaining(seriesNextTemplates.map((t) => t.id)));
     expect(TEMPLATES.find((t) => t.id === 'series')?.retired).toBe(true);
     expect(rebuild('gen:series:3:42')?.pattern).toMatch(/^series\./);
   });

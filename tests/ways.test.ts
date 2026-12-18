@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { library } from '@/content/library';
+import { everything, library, unitsOf } from '@/content/library';
 import type { PlanStep } from '@/engine/daily';
 import { NEW_UNIT, opensAt } from '@/engine/units';
 import { backLabel, safeFrom, waysOn, withFrom, type Ended } from '@/ui/ways';
 
-const unit = library().units[0]?.unit.id ?? '', next = library().units[1]?.unit.id ?? '';
+const unit = library().units[0]?.unit.id ?? '', next = library().units[1]?.unit.id ?? '', hidden = unitsOf('figure', everything())[0]?.unit.id ?? 'x';
 const review: PlanStep = { kind: 'review', minutes: 4, count: 5 };
 const ended = (over: Partial<Ended>): Ended => ({ planned: true, plan: null, more: false, unit: null, again: false, ...over });
 const about = (over: Partial<NonNullable<Ended['unit']>>): NonNullable<Ended['unit']> => ({ id: unit, set: 'test', passed: true, rest: false, next, ...over });
@@ -13,7 +13,7 @@ const order = (e: Ended): string[] => waysOn(e).map((w) => w.to);
 describe('the way back', () => {
   it('accepts only pages of ours', () => {
     for (const ok of ['/home', '/learn', '/lesson/series', `/unit/${unit}`]) expect(safeFrom(ok)).toBe(ok);
-    for (const bad of [undefined, null, ['/home'], '', 'home', '//evil.example', 'https://evil.example', '/lesson/nope', '/unit/nope', '/session/x', '/lesson/series/x', '/home?x=1', '/lesson/constructor'])
+    for (const bad of [undefined, null, ['/home'], '', 'home', '//evil.example', 'https://evil.example', '/lesson/nope', '/lesson/figure', '/lesson/usage', '/unit/nope', `/unit/${hidden}`, '/session/x', '/lesson/series/x', '/home?x=1', '/lesson/constructor'])
       expect(safeFrom(bad), String(bad)).toBeNull();
   });
   it('travels with the address', () => {

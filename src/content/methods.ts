@@ -1,3 +1,5 @@
+import { generateSet, templatesFor } from '../engine/generate.ts';
+import hardMethods from './hard-methods.json' with { type: 'json' };
 import type { SkillId } from '../engine/taxonomy.ts';
 
 /**
@@ -321,5 +323,12 @@ export const METHODS: Readonly<Record<string, { skill: SkillId; nameTh: string }
   'logic.only-if': { skill: 'logic', nameTh: 'เงื่อนไขที่มีคำว่า ก็ต่อเมื่อ' },
   'logic.or': { skill: 'logic', nameTh: 'เงื่อนไขที่มีคำว่า หรือ' },
 };
+/** The methods a topic's generators make on the levels learners are given, found by drawing them. Slow: used to write hard-methods.json. */
+export function madeOnHardLevels(skill: SkillId, draws = 60): Set<string> {
+  return new Set(templatesFor(skill).flatMap((t) => t.levels.flatMap((l) => Array.from({ length: draws }, (_, s) => generateSet(t.id, l, s + 1).map((i) => i.pattern)).flat())));
+}
+const HARD: Readonly<Record<string, readonly string[]>> = hardMethods;
+/** Whether a method is asked on the levels learners are given; one that only easy questions used is not offered. */
+const isHard = (skill: SkillId, id: string): boolean => HARD[skill]?.includes(id) ?? false;
 export const methodsOf = (skill: SkillId): { id: string; nameTh: string }[] =>
-  Object.entries(METHODS).filter(([, m]) => m.skill === skill).map(([id, m]) => ({ id, nameTh: m.nameTh }));
+  Object.entries(METHODS).filter(([id, m]) => m.skill === skill && isHard(skill, id)).map(([id, m]) => ({ id, nameTh: m.nameTh }));

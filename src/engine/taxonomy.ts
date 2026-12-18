@@ -50,7 +50,16 @@ export const SKILLS = defineSkills({
 });
 
 export type SkillId = keyof typeof SKILLS;
-export const SKILL_IDS = Object.keys(SKILLS) as SkillId[];
+/**
+ * Topics no recall of the 2567-2569 papers names (docs/research/07-recent-papers-2567-2569.md).
+ * Lessons, practice, plans and mock papers leave them out. Their content stays, so taking a topic off this list brings it back.
+ */
+export const HIDDEN_SKILLS: ReadonlySet<SkillId> = new Set<SkillId>(['figure', 'sufficiency', 'quantity', 'usage']);
+/** Every topic, for content files and for what learners answered before a topic was hidden. */
+export const ALL_SKILL_IDS = Object.keys(SKILLS) as SkillId[];
+/** The topics learners see. */
+export const SKILL_IDS = ALL_SKILL_IDS.filter((id) => !HIDDEN_SKILLS.has(id));
 export const isSkillId = (value: string): value is SkillId => Object.hasOwn(SKILLS, value);
+export const isShownSkill = (value: string): value is SkillId => isSkillId(value) && !HIDDEN_SKILLS.has(value);
 export const skillsOf = (subject: SubjectId): SkillId[] =>
   SKILL_IDS.filter((id) => SKILLS[id].subject === subject);

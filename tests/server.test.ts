@@ -6,9 +6,9 @@ import { migrate } from '../src/server/migrate.ts';
 import * as study from '../src/server/study.ts';
 import { abilityOf, newSubjectState } from '../src/engine/learner.ts';
 import { DIAGNOSTIC_TOTAL } from '../src/engine/select.ts';
-import { SKILLS } from '../src/engine/taxonomy.ts';
+import { HIDDEN_SKILLS, SKILLS } from '../src/engine/taxonomy.ts';
 import type { PlanStep } from '../src/engine/daily.ts';
-import { library, unitsOf } from '../src/content/library.ts';
+import { everything, library, unitsOf } from '../src/content/library.ts';
 
 const ADMIN = process.env.TEST_DATABASE_ADMIN_URL ?? 'postgres://korpor:korpor_local_only@127.0.0.1:54331/korpor';
 // A database of its own for each run, so that two runs at the same time never meet.
@@ -198,6 +198,13 @@ describe('practice', () => {
     expect(plan.slice(1).every((p) => !p.done && p.step.kind !== 'review' && !(p.step.kind === 'practice' && p.step.why === 'find-level'))).toBe(true);
     expect((await study.getHome(db, id, at(1)))?.plan).toEqual(plan);
   });
+  it('leaves out a planned unit that is no longer offered', async () => {
+    const id = await learner(), steps: PlanStep[] = [{ kind: 'unit', minutes: 12, unit: 'symbolic-walk', why: 'learn' }, { kind: 'unit', minutes: 12, unit: 'symbolic-times', why: 'learn' }];
+    await db.insertInto('daily_plans').values({ user_id: id, plan_date: '2027-01-10', steps: JSON.stringify(steps) }).execute();
+    const plan = (await study.getHome(db, id, NOW))?.plan ?? [];
+    expect(plan.flatMap((p) => (p.step.kind === 'unit' ? [p.step.unit] : []))).not.toContain('symbolic-walk');
+    expect(plan.some((p) => p.step.kind === 'unit' && p.step.unit === 'symbolic-times')).toBe(true);
+  });
   it('offers a start only for steps that can be started', async () => {
     const id = await learner(), home = await study.getHome(db, id, NOW), practice = home?.plan.find((p) => p.step.kind === 'practice');
     expect(practice).toMatchObject({ done: false, waits: true });
@@ -227,9 +234,9 @@ describe('practice', () => {
   });
   it('treats a declared guess as not knowing', async () => {
     const id = await learner();
-    const s = await study.startPractice(db, id, { skills: ['operator'], count: 5 }, NOW);
+    const s = await study.startPractice(db, id, { skills: ['series'], count: 5 }, NOW);
     await study.answerItem(db, id, s, answer(0, (await keys(s))[0] ?? 0, { guessed: true }), NOW);
-    expect(abilityOf((await study.loadLearner(db, id)).analytical, 'operator').mean).toBeLessThan(0);
+    expect(abilityOf((await study.loadLearner(db, id)).analytical, 'series').mean).toBeLessThan(0);
   });
   it('rejects bad requests', async () => {
     const id = await learner();
@@ -360,8 +367,8 @@ describe('units', () => {
     await run(id, 'gov-plans', 4, NOW);
     expect(new Set((await asked(await start(['good-gov']))).map((r) => r.pattern))).toEqual(new Set(['good-gov.plans']));
     await expect(start(['good-gov', 'puzzle'])).rejects.toThrow(`เรียนเรื่อง${SKILLS.puzzle.nameTh}ก่อน`);
-    await run(id, 'puzzle-grid', 4, NOW);
-    expect(new Set((await asked(await start(['good-gov', 'puzzle']))).map((r) => r.pattern))).toEqual(new Set(['good-gov.plans', 'puzzle.grid']));
+    await run(id, 'puzzle-pick-more', 4, NOW);
+    expect(new Set((await asked(await start(['good-gov', 'puzzle']))).map((r) => r.pattern))).toEqual(new Set(['good-gov.plans', 'puzzle.pick']));
   });
   it('does not count guesses, and explains the choice that was made', async () => {
     const id = await learner();
@@ -400,14 +407,16 @@ describe('units', () => {
     await study.finishSession(db, id, one, at(2));
     expect((await study.getSession(db, id, one, at(2))).practised).toBe('gov-plans');
     expect((await study.unitProgress(db, id)).get('gov-plans')?.stage).toBe(1);
-    for (let i = 0; i < 2; i++) (await refs(await study.startUnitPractice(db, id, 'symbolic-walk', at(3 + i)))).forEach((r) => { expect(met.has(r)).toBe(false); met.add(r); });
-    expect(await study.unitPracticeLeft(db, id, 'symbolic-walk')).toBeNull();
+    for (let i = 0; i < 2; i++) (await refs(await study.startUnitPractice(db, id, 'symbolic-struck', at(3 + i)))).forEach((r) => { expect(met.has(r)).toBe(false); met.add(r); });
+    expect(await study.unitPracticeLeft(db, id, 'symbolic-struck')).toBeNull();
     await expect(study.startUnitPractice(db, id, 'nope', NOW)).rejects.toThrow('ไม่พบบทนี้');
   });
   it('serves the generated unit on its own level', async () => {
     const id = await learner();
-    const s = await study.startGate(db, id, 'symbolic-walk', NOW);
-    expect((await refs(s)).every((r) => r.startsWith('gen:symbolic:1:'))).toBe(true);
+    const s = await study.startGate(db, id, 'symbolic-times', NOW);
+    expect((await refs(s)).every((r) => r.startsWith('gen:symbolic-times:4:'))).toBe(true);
+    // A unit of basics, whose test was easy questions alone, is not offered.
+    await expect(study.startGate(db, id, 'symbolic-walk', NOW)).rejects.toThrow('ไม่พบบทนี้');
   });
   it('remembers the screen the learner left and keeps it through a test', async () => {
     const id = await learner();
@@ -445,17 +454,17 @@ describe('units', () => {
     const learn = await miss(['symbolic']), taught = unitsOf('symbolic').find((u) => learn?.href === `/unit/${u.unit.id}`)?.unit;
     expect(learn?.label).toBe(`เรียนบท “${taught?.title ?? ''}”`);
     expect((await miss(['puzzle']))?.href).toMatch(/^\/unit\/puzzle-/);
-    const s = await study.startPractice(db, id, { skills: ['logic'], count: 5 }, NOW), k = await keys(s);
+    const s = await study.startPractice(db, id, { skills: ['table'], count: 5 }, NOW), k = await keys(s);
     expect((await study.answerItem(db, id, s, answer(0, k[0] ?? 0), NOW)).feedback?.learn).toBeNull();
     expect((await study.answerItem(db, id, s, answer(1, k[1] ?? 0, { guessed: true }), NOW)).feedback?.learn).not.toBeNull();
   });
   it('practises one method when asked', async () => {
     const id = await learner();
-    const s = await study.startPractice(db, id, { skills: ['math-percent'], count: 10, pattern: 'math.discount' }, NOW);
+    const s = await study.startPractice(db, id, { skills: ['math-percent'], count: 10, pattern: 'math.interest' }, NOW);
     const rows = await db.selectFrom('session_items').where('session_id', '=', s).select('pattern').execute();
     expect(rows).toHaveLength(10);
-    expect(new Set(rows.map((r) => r.pattern))).toEqual(new Set(['math.discount']));
-    for (const bad of [{ skills: ['series'], pattern: 'math.discount' }, { skills: ['math-percent'], pattern: 'toString' }, { skills: ['math-percent', 'series'], pattern: 'math.discount' }])
+    expect(new Set(rows.map((r) => r.pattern))).toEqual(new Set(['math.interest']));
+    for (const bad of [{ skills: ['series'], pattern: 'math.interest' }, { skills: ['math-percent'], pattern: 'toString' }, { skills: ['math-percent', 'series'], pattern: 'math.interest' }, { skills: ['math-percent'], pattern: 'math.discount' }])
       await expect(study.startPractice(db, id, { ...bad, count: 10 }, NOW)).rejects.toThrow('ไม่พบวิธี');
   });
 });
@@ -503,6 +512,28 @@ describe('lessons, reports, results', () => {
     const rows = await db.selectFrom('exam_outcomes').where('user_id', '=', id).selectAll().execute();
     expect(rows).toHaveLength(1);
     expect(rows[0]).toMatchObject({ passed_civics: true, exam_round: 'paper-2570' });
+  });
+  it('keeps hidden topics out of reach, and keeps what was learned in them', async () => {
+    const id = await learner();
+    for (const skill of HIDDEN_SKILLS) {
+      await expect(study.startPractice(db, id, { skills: [skill], count: 5 }, NOW)).rejects.toThrow();
+      await expect(study.markLessonRead(db, id, skill, NOW)).rejects.toThrow('ไม่พบบทเรียนนี้');
+    }
+    // Someone who studied usage before it was hidden: the unit was passed and a question waits for review.
+    const old = everything().catalog.get('usage')?.[0]?.[0], s = await study.startPractice(db, id, { skills: ['en-vocabulary'], count: 3 }, NOW);
+    await study.answerItem(db, id, s, answer(0, (await keys(s))[0] ?? 0), NOW);
+    const card = await db.selectFrom('memory_cards').where('user_id', '=', id).select('card').executeTakeFirstOrThrow();
+    await db.deleteFrom('memory_cards').where('user_id', '=', id).execute();
+    await db.insertInto('memory_cards').values({ user_id: id, ref: old?.ref ?? '', skill: 'usage', due_at: NOW, card: JSON.stringify(card.card) }).execute();
+    await db.insertInto('unit_progress').values(unitsOf('usage', everything()).map(({ unit }) => ({ user_id: id, unit: unit.id, step: 0, tries: 1, stage: 3, due_at: null, updated_at: NOW }))).execute();
+    const later = at(60 * 24 * 3), home = await study.getHome(db, id, later);
+    expect(home?.dueNow).toBe(0);
+    expect(JSON.stringify(home?.plan)).not.toMatch(new RegExp(`"(${[...HIDDEN_SKILLS].join('|')})"`));
+    await expect(study.startReview(db, id, 10, later)).rejects.toThrow('ไม่มีข้อ');
+    expect(await study.unitToResume(db, id)).toBeNull();
+    // Nothing is deleted: the answers stay, for the day the topic comes back.
+    expect(await db.selectFrom('memory_cards').where('user_id', '=', id).where('skill', '=', 'usage').select('ref').execute()).toHaveLength(1);
+    expect(abilityOf((await study.loadLearner(db, id)).analytical, 'usage').mean).toBe(0);
   });
   it('upgrades a state saved before a skill existed', async () => {
     const id = await learner();

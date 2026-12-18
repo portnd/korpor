@@ -1,7 +1,7 @@
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
-import { library } from '@/content/library';
+import { everything, library } from '@/content/library';
 import { taskSchema, unitSchema, type Task } from '@/content/schema';
 import { knownText, shapeSchema, tellShape, turnOf, type Shape as ShapeData } from '@/content/shape';
 import { Examples } from '@/ui/Examples';
@@ -36,7 +36,7 @@ const KINDS: [ShapeData, ...object[]][] = [
 ];
 /** Every screen of the lessons that has a drawing, with the words read beside it and, for a task still open, its answer. */
 interface Placed { at: string; shape: ShapeData; text: string; task?: Task }
-const placed: Placed[] = library().units.flatMap(({ unit }) => [...unit.steps, { kind: 'example' as const, ...unit.again }].flatMap((s, i): Placed[] => {
+const placed: Placed[] = everything().units.flatMap(({ unit }) => [...unit.steps, { kind: 'example' as const, ...unit.again }].flatMap((s, i): Placed[] => {
   const at = `${unit.id}#${String(i + 1)}`, out: Placed[] = [];
   if (s.kind === 'rule') {
     const { examples, shape, ...rest } = s;
@@ -130,7 +130,8 @@ describe('the drawings in the lessons', () => {
 
 describe('where a lesson takes a drawing', () => {
   const shape: ShapeData = { kind: 'rect', unit: 'เมตร', wide: 8, long: 15 }, said = `aria-label="${tellShape(shape)}"`;
-  const { unit } = library().units[0] ?? { unit: null };
+  // The authored unit, with every kind of screen: the one served is shown short and has no `finish`.
+  const unit = everything().units.find((u) => u.unit.id === library().units[0]?.unit.id)?.unit ?? null;
   if (unit === null) throw new Error('no units');
   const why = 'ก', tasks: Task[] = [
     { type: 'choose', prompt: 'ถาม', answer: 0, shape, options: ['ก', 'ข', 'ค', 'ง'].map((text) => ({ text, why })) }, { type: 'number', prompt: 'ถาม', answer: 1, unit: 'เมตร', why, mistakes: [], shape },

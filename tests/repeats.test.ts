@@ -7,7 +7,7 @@ import { drawGenerated, drawRound } from '../src/engine/units.ts';
 import { printedIn, unitsOf } from '../src/content/library.ts';
 
 const one = (template: string, level: 1 | 2 | 3 | 4 | 5, seed: number): Item => generateSet(template, level, seed)[0] as Item;
-const request = { skill: 'series', template: 'series-gaps', levels: [2], rng: createRng(1), seen: new Map<string, number>() } as const;
+const request = { skill: 'series', template: 'series-gaps', levels: [3], rng: createRng(1), seen: new Map<string, number>() } as const;
 
 describe('a question asked for again', () => {
   it('comes back as it was, from what was kept or made anew', () => {

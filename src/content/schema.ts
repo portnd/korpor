@@ -90,7 +90,13 @@ export type Task = z.infer<typeof taskSchema>;
 
 const stepSchema = z.discriminatedUnion('kind', [
   z.strictObject({ kind: z.literal('try'), passage: z.string().optional(), task: taskSchema }),
-  z.strictObject({ kind: z.literal('rule'), heading: text(120), passage: z.string().optional(), paragraphs: z.array(text(600)).max(3).optional(), ...drawn, table: table.optional(), examples: z.array(shownExample).min(2).max(4), list: z.array(text(300)).max(6).optional() }),
+  z.strictObject({ kind: z.literal('rule'), heading: text(120), passage: z.string().optional(), paragraphs: z.array(text(600)).max(3).optional(), ...drawn,
+    /** The row a table is worked from, shown above it, so the table never points at numbers the learner cannot see. */
+    row: z.array(text(20)).min(3).max(12).optional(),
+    table: table.optional(),
+    /** What the table shows, said under it. */
+    after: text(600).optional(),
+    examples: z.array(shownExample).min(2).max(4), list: z.array(text(300)).max(6).optional() }),
   z.strictObject({ kind: z.literal('example'), heading: text(120), passage: z.string().optional(), question: text(900), ...drawn, steps: z.array(workedStep).min(2).max(6), answer: text(300) }),
   z.strictObject({ kind: z.literal('finish'), heading: text(120), passage: z.string().optional(), question: text(900), ...drawn, given: z.array(workedStep).min(1).max(5), task: taskSchema }),
   z.strictObject({ kind: z.literal('do'), passage: z.string().optional(), task: taskSchema }),

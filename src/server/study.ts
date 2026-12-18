@@ -2,23 +2,24 @@ import { randomInt, randomUUID } from 'node:crypto';
 import type { Transaction } from 'kysely';
 import { z } from 'zod';
 import { CLAIMS } from '../content/claims.ts';
-import { drawsOf, itemByRef, library, practiceOf, printedIn, unitById, unitFor, unitsOf, type LoadedUnit } from '../content/library.ts';
-import { METHODS } from '../content/methods.ts';
+import { hardDraws, itemByRef, library, practiceOf, printedIn, unitById, unitFor, unitsOf, type LoadedUnit } from '../content/library.ts';
+import { METHODS, methodsOf } from '../content/methods.ts';
 import { COMPLETE_TOPICS } from '../content/complete.ts';
 import { roundById, ROUNDS, UNDECIDED } from '../content/rounds.ts';
 import { drawTaught, isTaught, itemTaught, taughtBy, taughtSupply, type Taught } from '../content/taught.ts';
 import { EXAM_MINUTES, QUESTIONS, toBlueprint, type Blueprint, type EducationLevel, type Forecast } from '../engine/blueprint.ts';
 import { isOldPlan, keepPlan, planDay, planMore, type PlanInput, type PlanStep } from '../engine/daily.ts';
 import { scoreExam, type ExamResult } from '../engine/exam.ts';
-import { forecast } from '../engine/forecast.ts';
-import { levelToDifficulty, type Figure, type Item, type Stimulus } from '../engine/item.ts';
+import { forecast, withoutHidden } from '../engine/forecast.ts';
+import { predictSet } from '../engine/predict.ts';
+import { isServed, levelToDifficulty, type Figure, type Item, type Stimulus } from '../engine/item.ts';
 import { abilityOf, difficultyFor, newSubjectState, observe, type SubjectState } from '../engine/learner.ts';
 import { gradeAnswer, schedule, type MemoryCard } from '../engine/memory.ts';
 import { rankSkills, type SkillValue } from '../engine/planner.ts';
 import { readiness, type LearnerState, type Readiness } from '../engine/readiness.ts';
 import { createRng } from '../engine/rng.ts';
 import { buildMock, buildPractice, DIAGNOSTIC_TOTAL, interleave, nextDiagnostic, type Seen } from '../engine/select.ts';
-import { isSkillId, SKILL_IDS, SKILLS, SUBJECT_IDS, type SkillId } from '../engine/taxonomy.ts';
+import { isShownSkill, isSkillId, SKILL_IDS, SKILLS, SUBJECT_IDS, type SkillId } from '../engine/taxonomy.ts';
 import { drawGenerated, drawRound, GATE_SIZE, NEW_UNIT, pickFresh, ROUND_SIZE, unitOpen, type UnitProgress } from '../engine/units.ts';
 import { shuffleChoices, variantOf } from '../content/variants.ts';
 import type { Database, Db, SessionKind, StoredCard } from './db.ts';
@@ -27,7 +28,7 @@ import { lastStartedUnit, loadUnitProgress, recordGate, saveUnitStep } from './u
 type Tx = Transaction<Database>;
 export const TARGET_YEAR = 2570;
 let forecastCache: Forecast | undefined;
-export const currentForecast = (): Forecast => (forecastCache ??= forecast(CLAIMS, TARGET_YEAR));
+export const currentForecast = (): Forecast => (forecastCache ??= withoutHidden(forecast(CLAIMS, TARGET_YEAR)));
 
 /** Raised for requests that are not possible; the message is shown to the learner. */
 export class StudyError extends Error {}
@@ -157,7 +158,7 @@ export async function startDiagnostic(db: Db, userId: string, now: Date): Promis
   return createSession(db, userId, 'diagnostic', 'วัดระดับเริ่มต้น', profile.education, first === null ? [] : [first], now);
 }
 
-const practiceSchema = z.object({ skills: z.array(z.string().refine(isSkillId)).min(1).max(4), count: z.number().int().min(3).max(40), pattern: z.string().optional(), taughtOnly: z.boolean().default(false) });
+const practiceSchema = z.object({ skills: z.array(z.string().refine(isShownSkill)).min(1).max(4), count: z.number().int().min(3).max(40), pattern: z.string().optional(), taughtOnly: z.boolean().default(false) });
 export const loadTaught = async (db: Db | Tx, userId: string): Promise<Taught> => taughtBy([...await lessonsRead(db, userId)], await loadUnitProgress(db, userId));
 export async function startPractice(db: Db, userId: string, input: unknown, now: Date): Promise<string> {
   const parsed = practiceSchema.safeParse(input);
@@ -167,7 +168,7 @@ export async function startPractice(db: Db, userId: string, input: unknown, now:
   const { count, pattern, taughtOnly } = parsed.data, [only] = skills;
   if (pattern !== undefined) {
     const method = Object.hasOwn(METHODS, pattern) ? METHODS[pattern] : undefined;
-    if (method === undefined || only === undefined || skills.length > 1 || method.skill !== only) throw new StudyError('ไม่พบวิธีที่จะฝึก');
+    if (method === undefined || only === undefined || skills.length > 1 || !methodsOf(only).some((m) => m.id === pattern)) throw new StudyError('ไม่พบวิธีที่จะฝึก');
     const drawn = drawGenerated({ skill: only, pattern, count, difficulty: difficultyFor(abilityOf(learner[SKILLS[only].subject], only)), seen, rng: newRng() });
     return createSession(db, userId, 'practice', `${SKILLS[only].nameTh}: ${method.nameTh}`, profile.education, drawn, now);
   }
@@ -196,7 +197,7 @@ export async function startGate(db: Db, userId: string, unitId: string, now: Dat
   const seen = await seenRefs(db, userId), rng = newRng();
   // A learner who has used up the test questions gets practice questions not met yet before any question a second time.
   const items = pool !== null ? pickFresh([pool, practiceOf(unit)], GATE_SIZE, seen, rng)
-    : drawRound({ skill: unit.skill, count: GATE_SIZE, draws: drawsOf(unit), seen, rng, printed: printedIn(unit) });
+    : drawRound({ skill: unit.skill, count: GATE_SIZE, draws: hardDraws(unit), seen, rng, printed: printedIn(unit) });
   return createSession(db, userId, 'unit', unit.title, profile.education, items, now, unit.id);
 }
 /** Practice questions of a unit this learner has not met; null when a generator makes them without end. */
@@ -210,7 +211,7 @@ export async function unitPracticeLeft(db: Db, userId: string, unitId: string): 
 export async function startUnitPractice(db: Db, userId: string, unitId: string, now: Date): Promise<string> {
   const { unit, pool } = needUnit(unitId), profile = await needProfile(db, userId), seen = await seenRefs(db, userId), rng = newRng();
   const items = pool !== null ? pickFresh([practiceOf(unit)], ROUND_SIZE, seen, rng)
-    : drawRound({ skill: unit.skill, count: ROUND_SIZE, draws: drawsOf(unit), seen, rng, printed: printedIn(unit) });
+    : drawRound({ skill: unit.skill, count: ROUND_SIZE, draws: hardDraws(unit), seen, rng, printed: printedIn(unit) });
   if (items.length === 0) throw new StudyError('บทนี้ยังไม่มีข้อฝึก ทำแบบทดสอบท้ายบทได้เลย');
   return createSession(db, userId, 'practice', `ฝึก: ${unit.title}`, profile.education, items, now);
 }
@@ -232,10 +233,10 @@ export const gateWaiting = async (db: Db, userId: string, unitId: string): Promi
 
 /** The end of today in Bangkok: everything due today can be cleared in one go. */
 export const endOfDay = (now: Date): Date => new Date(Date.parse(`${bangkokDate(now)}T23:59:59+07:00`));
-/** Questions due for review, oldest first. One met before its topic was taught waits until it has been: there is nothing to keep yet. */
+/** Questions due for review, oldest first. One met before its topic was taught waits until it has been: there is nothing to keep yet. A hidden topic's wait. */
 async function dueItems(db: Db | Tx, userId: string, taught: Taught, now: Date): Promise<Item[]> {
   const rows = await db.selectFrom('memory_cards').where('user_id', '=', userId).where('due_at', '<=', endOfDay(now)).orderBy('due_at').select('ref').execute();
-  return rows.map((d) => itemByRef(d.ref)).filter((i) => i !== null).filter((i) => itemTaught(i, taught));
+  return rows.map((d) => itemByRef(d.ref)).filter((i) => i !== null).filter((i) => isShownSkill(i.skill) && isServed(i.level) && itemTaught(i, taught));
 }
 export async function startReview(db: Db, userId: string, count: number, now: Date): Promise<string> {
   const profile = await needProfile(db, userId);
@@ -288,6 +289,22 @@ export interface SessionView {
 function teaches(item: Item, units: readonly LoadedUnit[]): Feedback['learn'] {
   const unit = unitFor(item, units);
   return unit === undefined ? { href: `/lesson/${item.skill}`, label: `อ่านสรุปเรื่อง${SKILLS[item.skill].nameTh}` } : { href: `/unit/${unit.id}`, label: `เรียนบท “${unit.title}”` };
+}
+/** A predicted question with everything needed to explain it. Keys go to the page: this is a worked set, not a test. */
+export interface Predicted {
+  ref: string; level: Item['level']; stem: string; choices: string[]; choiceFigures?: Figure[] | undefined; stimulus?: Stimulus | undefined;
+  answer: number; steps: string[]; trap: string | null; source: string | null;
+  /** Why each choice is right or wrong, when the author wrote it. */
+  why: string[] | null; learn: Feedback['learn'];
+}
+export const PREDICT_COUNT = 8;
+/** One set of hard questions on a topic, the same for the same number, so a learner can come back to it. */
+export function predicted(skill: SkillId, set: number): Predicted[] {
+  const { catalog, units } = library();
+  return predictSet({ skill, count: PREDICT_COUNT, rng: createRng(set), catalog }).map((i) => ({
+    ref: i.ref, level: i.level, stem: i.stem, choices: [...i.choices], choiceFigures: i.choiceFigures, stimulus: i.stimulus,
+    answer: i.answer, steps: i.steps, trap: i.trap ?? null, source: i.source ?? null, why: i.why === undefined ? null : [...i.why], learn: teaches(i, units),
+  }));
 }
 /** `units` is null inside a unit's own gate, where a link to the same unit would lead out of the questions. */
 function feedbackOf(item: Item, choice: number | null, guessed: boolean, units: readonly LoadedUnit[] | null): Feedback {
@@ -458,10 +475,12 @@ export async function getHome(db: Db, userId: string, now: Date): Promise<HomeVi
   const doneToday = sessions.filter((s) => s.finished_at !== null && s.finished_at >= dayStart);
   // A step added later counts only work started after it was added.
   const fits = (s: { since?: string }, d: { started_at: Date }): boolean => s.since === undefined || d.started_at >= new Date(s.since);
+  // A plan saved before a unit was taken off (one of easy questions alone) skips it.
+  const offered = (s: PlanStep): boolean => s.kind !== 'unit' || unitById(s.unit) !== null;
   const isDone = (s: PlanStep): boolean =>
     s.kind === 'diagnostic' ? profile.diagnosed
       : s.kind === 'lesson' ? read.some((r) => r.skill === s.skill)
-        : s.kind === 'unit' ? !unitToday(s.unit)
+        : s.kind === 'unit' ? !offered(s) || !unitToday(s.unit)
         : s.kind === 'practice' ? doneToday.some((d) => d.kind === 'practice' && fits(s, d) && d.title === s.skills.map((k) => SKILLS[k].nameTh).join(' + '))
           : doneToday.some((d) => d.kind === s.kind && (s.kind !== 'review' || fits(s, d)));
   const openMock = sessions.find((s) => s.kind === 'mock' && s.finished_at === null);
@@ -472,7 +491,7 @@ export async function getHome(db: Db, userId: string, now: Date): Promise<HomeVi
       .where((e) => e(e.fn<number>('jsonb_array_length', ['steps']), '=', size)).execute();
     steps = kept;
   }
-  const plan = steps.map((step): PlanView => ({ step, done: isDone(step), waits: step.kind === 'practice' && step.skills.some((k) => !isTaught(k, taught)) }));
+  const plan = steps.filter(offered).map((step): PlanView => ({ step, done: isDone(step), waits: step.kind === 'practice' && step.skills.some((k) => !isTaught(k, taught)) }));
   // A mock takes three hours, so one that is still waiting does not stop a learner who wants another lesson.
   const finished = openMock === undefined && plan.every((x) => x.done || x.step.kind === 'mock');
   const resting = new Set(library().units.filter(({ unit }) => { const u = progress.get(unit.id); return u !== undefined && u.stage === 0 && u.tries > 0 && !unitToday(unit.id); }).map(({ unit }) => unit.skill));
@@ -503,7 +522,7 @@ export async function continuePlan(db: Db, userId: string, now: Date): Promise<P
 }
 
 export async function markLessonRead(db: Db, userId: string, skill: string, now: Date): Promise<void> {
-  if (!isSkillId(skill)) throw new StudyError('ไม่พบบทเรียนนี้');
+  if (!isShownSkill(skill)) throw new StudyError('ไม่พบบทเรียนนี้');
   await db.insertInto('lessons_read').values({ user_id: userId, skill, read_at: now }).onConflict((c) => c.columns(['user_id', 'skill']).doNothing()).execute();
 }
 export const lessonsRead = async (db: Db | Tx, userId: string): Promise<Set<SkillId>> =>

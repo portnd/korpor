@@ -1,6 +1,6 @@
 import { QUESTIONS, type Forecast, type TopicForecast } from './blueprint.ts';
 import { betaBinomial, quantile } from './stats.ts';
-import { SKILL_IDS, SKILLS, SUBJECT_IDS, type SubjectId } from './taxonomy.ts';
+import { ALL_SKILL_IDS, HIDDEN_SKILLS, SKILLS, SUBJECT_IDS, type SubjectId } from './taxonomy.ts';
 
 /** One published claim about how many questions of a type appeared. Data only, no code per year. */
 export interface Claim {
@@ -21,9 +21,20 @@ const HALF_LIFE_YEARS = 2;
 const WOBBLE = 0.16;
 const REDESIGN_SHIFT = 12;
 
+/** Every topic, hidden ones too: a redesign shows in the topics that came and went. */
 export const topicsOf = (subject: SubjectId): string[] => [
-  ...new Set(SKILL_IDS.filter((s) => SKILLS[s].subject === subject).map((s) => SKILLS[s].topic)),
+  ...new Set(ALL_SKILL_IDS.filter((s) => SKILLS[s].subject === subject).map((s) => SKILLS[s].topic)),
 ];
+
+/** The forecast for the topics learners see. The few questions expected on hidden topics go to the others in proportion. */
+export function withoutHidden(f: Forecast): Forecast {
+  const shown = (topic: string): boolean => ALL_SKILL_IDS.some((s) => SKILLS[s].topic === topic && !HIDDEN_SKILLS.has(s));
+  const keep = (subject: SubjectId): TopicForecast[] => {
+    const kept = f[subject].filter((t) => shown(t.topic)), scale = QUESTIONS[subject] / kept.reduce((s, t) => s + t.mean, 0);
+    return kept.map((t) => ({ ...t, mean: t.mean * scale }));
+  };
+  return { analytical: keep('analytical'), english: keep('english'), civics: keep('civics') };
+}
 
 interface Reading { year: number | null; subject: SubjectId; topic: string; count: number; trust: number }
 

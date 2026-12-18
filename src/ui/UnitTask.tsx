@@ -7,7 +7,7 @@ import type { SkillId } from '@/engine/taxonomy';
 import { FigureRow } from './FigureRow';
 import { Marked, Question } from './Question';
 import { Shape } from './Shape';
-import { isRight, mixed, picturesOf, typedNumber, type TaskAnswer } from './unit-task';
+import { asWorked, isRight, mixed, picturesOf, typedNumber, type TaskAnswer } from './unit-task';
 import { Verdict } from './Verdict';
 
 interface Props { task: Task; skill: SkillId; answer: TaskAnswer; checked: boolean; onAnswer: (a: TaskAnswer) => void; name: string; seed: number;
@@ -37,18 +37,18 @@ export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed, b
   const body = ((): ReactNode => {
     if (task.type === 'choose') {
       const choice = answer.picks[0] ?? null, pictures = picturesOf(task), names = pictures && tellFigures(pictures, beside);
-      return <Question item={{ position: seed, skill, stem: task.prompt, choices: task.options.map((o, i) => o.text ?? names?.[i] ?? ''), choiceFigures: pictures, choice, guessed: false, flagged: false, seconds: 0, feedback: null }} choice={choice} name={name} beside={beside} drawing={drawing}
+      return <Question item={{ position: seed, skill, stem: asWorked(task.prompt), choices: task.options.map((o, i) => o.text ?? names?.[i] ?? ''), choiceFigures: pictures, choice, guessed: false, flagged: false, seconds: 0, feedback: null }} choice={choice} name={name} beside={beside} drawing={drawing}
         feedback={checked ? { correct: isRight(task, answer), answer: task.answer, steps: [], trap: null, source: null, why: null, learn: null } : null} onChoose={checked ? undefined : (i) => { pick([i]); }} />;
     }
     if (task.type === 'number') return (
       // The drawing stays outside the label: it would be read out as part of the name of the box.
-      <div><p id={`${name}-ask`} className="read mb-3 font-[600]">{task.prompt}</p>{below}
+      <div><p id={`${name}-ask`} className="read mb-3 font-[600]">{asWorked(task.prompt)}</p>{below}
         <label className="flex w-fit items-center gap-3"><input aria-labelledby={`${name}-ask`} className="field !w-40 tabular-nums" inputMode="decimal" autoComplete="off" value={answer.typed} readOnly={checked} onChange={(e) => { onAnswer({ ...answer, typed: e.target.value }); }} />{task.unit}</label>
       </div>
     );
     if (task.type === 'sort') return (
       <div>
-        <p className="read mb-3 font-[600]">{task.prompt}</p>
+        <p className="read mb-3 font-[600]">{asWorked(task.prompt)}</p>
         {below}
         <ul className="space-y-3">
           {task.items.map((item, i) => {
@@ -75,7 +75,7 @@ export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed, b
     );
     return (
       <div>
-        <p className="read font-[600]">{task.prompt}</p>
+        <p className="read font-[600]">{asWorked(task.prompt)}</p>
         {below}
         <p className="mb-3 text-sm text-soft">แตะทีละข้อตามลำดับ แตะซ้ำเพื่อเอาออก</p>
         <ul className="space-y-2.5">
@@ -105,6 +105,75 @@ export function UnitTask({ task, skill, answer, checked, onAnswer, name, seed, b
           <Explain task={task} answer={answer} />
         </div>
       )}
+    </div>
+  );
+}
+
+const LETTERS = ['ก', 'ข', 'ค', 'ง', 'จ'];
+/** A wrong answer said with its reason; most reasons already open with the number. */
+export const mistakeText = ({ value, why }: { value: number; why: string }): string =>
+  [String(value), value.toLocaleString('en-US')].some((v) => why.startsWith(v)) ? why : `${value.toLocaleString('en-US')} ${why}`;
+/** A finish step was written to hand the last steps to the learner. It is shown worked out now, so only what names the question stays. */
+const HANDS_OVER = /คุณ|ทำเอง|ทำต่อ|ลองเอง|ลองทำ|ให้ทำ|ให้แค่|ให้ขั้น|ได้ขั้นแรก|เริ่มให้|เหลือ/;
+export const finishHeading = (heading: string): string | null => {
+  const kept = heading.split(':').map((p) => p.trim()).filter((p) => p !== '' && !HANDS_OVER.test(p));
+  return kept.length === 0 ? null : kept.join(': ');
+};
+/** A box of the worked answer: a lesson shows it, it does not ask for it. */
+const Answer = ({ children }: { children: ReactNode }): ReactNode =>
+  <div className="space-y-2.5 rounded-2xl bg-good-tint p-4 sm:p-5"><p className="font-display font-semibold text-good">เฉลย</p>{children}</div>;
+
+/** A task of a unit shown as a worked example in a book: the question, then the answer and why. Nothing to type, tap or check. */
+export function WorkedTask({ task, skill, name, seed, beside }: Omit<Props, 'answer' | 'checked' | 'onAnswer'>): ReactNode {
+  const drawing = task.shape === undefined ? null : <Shape shape={task.shape} />, below = drawing && <div className="mb-4">{drawing}</div>;
+  const ask = <p className="read mb-3 font-[600]">{asWorked(task.prompt)}</p>;
+  if (task.type === 'choose') {
+    const pictures = picturesOf(task), names = pictures && tellFigures(pictures, beside), key = task.options[task.answer];
+    const others = task.options.map((o, i) => ({ o, i })).filter(({ i }) => i !== task.answer);
+    return (
+      <div className="space-y-4">
+        <Question item={{ position: seed, skill, stem: asWorked(task.prompt), choices: task.options.map((o, i) => o.text ?? names?.[i] ?? ''), choiceFigures: pictures, choice: null, guessed: false, flagged: false, seconds: 0, feedback: null }} choice={null} name={name} beside={beside} drawing={drawing}
+          feedback={{ correct: false, answer: task.answer, steps: [], trap: null, source: null, why: null, learn: null }} />
+        <Answer>
+          <p className="read !text-base"><strong>ตอบ {LETTERS[task.answer]} </strong>{key?.why}</p>
+          {others.length > 0 && <ul className="space-y-1.5 border-t border-rule pt-2.5">{others.map(({ o, i }) => <li key={i} className="read !text-base text-soft"><strong>{LETTERS[i]} ผิด </strong>{o.why}</li>)}</ul>}
+        </Answer>
+      </div>
+    );
+  }
+  if (task.type === 'number') return (
+    <div className="space-y-4">
+      <div>{ask}{below}</div>
+      <Answer>
+        <p className="font-display text-2xl font-semibold tabular-nums">{task.answer.toLocaleString('en-US')}<span className="ml-2 text-lg font-normal">{task.unit}</span></p>
+        <p className="read !text-base">{task.why}</p>
+        {task.mistakes.length > 0 && <div className="border-t border-rule pt-2.5"><p className="mb-1.5 font-semibold">คำตอบที่คนมักพลาด</p><ul className="list-disc space-y-1.5 pl-5">{task.mistakes.map((m) => <li key={m.value} className="read !text-base text-soft">{mistakeText(m)}</li>)}</ul></div>}
+      </Answer>
+    </div>
+  );
+  if (task.type === 'sort') return (
+    <div className="space-y-4">
+      <div>{ask}{below}</div>
+      <Answer>
+        <ul className="space-y-3">
+          {task.items.map((item, i) => (
+            <li key={i} className="rounded-xl bg-sheet p-3">
+              {item.text !== undefined && <p className="read !leading-relaxed">{item.text}</p>}
+              {item.figures !== undefined && <div className="my-2"><FigureRow small figures={item.figures} pair={item.pair} whole={item.whole} numbered={item.whole !== true} /></div>}
+              <p className="mt-1 text-soft"><strong className="text-good">{task.groups[item.group]} </strong>{item.why}</p>
+            </li>
+          ))}
+        </ul>
+      </Answer>
+    </div>
+  );
+  return (
+    <div className="space-y-4">
+      <div>{ask}{below}</div>
+      <Answer>
+        <ol className="space-y-2">{task.items.map((it, i) => <li key={i} className="flex items-start gap-3"><span className="bubble bubble-good shrink-0">{i + 1}</span><span className="read !leading-relaxed">{it}</span></li>)}</ol>
+        <p className="read border-t border-rule pt-2.5 !text-base">{task.why}</p>
+      </Answer>
     </div>
   );
 }

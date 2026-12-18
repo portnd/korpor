@@ -30,7 +30,7 @@ export default async function Page(): Promise<ReactNode> {
       {left !== null && <div className="mt-5"><TakeNext id={left} title={unitTitle(left)} started from="/learn" /></div>}
       <section className="mt-8" aria-labelledby="units">
         <h2 id="units" className="!text-2xl">เรียนทีละวิธี</h2>
-        <p className="mb-6 mt-1 max-w-2xl text-soft">ลองทำ ดูวิธี แล้วทำเองจนผ่าน บทละราว 10 ถึง 15 นาที แตะชื่อเรื่องเพื่อดูบทข้างใน</p>
+        <p className="mb-6 mt-1 max-w-2xl text-soft">อ่านวิธีทำข้อยากพร้อมเฉลย แล้วทำข้อสอบระดับจริง 5 ข้อ บทละราว 10 ถึง 15 นาที แตะชื่อเรื่องเพื่อดูบทข้างใน</p>
         <div className="space-y-10">{SUBJECT_IDS.map((s) => <section key={s} data-subject={s} aria-labelledby={`units-${s}`}><h3 id={`units-${s}`} className="mb-3 !text-xl text-print">{SUBJECTS[s].nameTh}</h3><UnitTopics subject={s} progress={progress} /></section>)}</div>
       </section>
       <h2 className="mt-14 !text-2xl">สรุปครบทุกหัวข้อ</h2>

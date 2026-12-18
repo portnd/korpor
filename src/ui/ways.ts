@@ -1,6 +1,6 @@
 import { unitById } from '@/content/library';
 import type { PlanStep } from '@/engine/daily';
-import { isSkillId, SKILLS } from '@/engine/taxonomy';
+import { isShownSkill, SKILLS } from '@/engine/taxonomy';
 
 /** Where a learner goes after a set of questions, and where "out" leads. Pure, so every case can be tested. */
 
@@ -10,13 +10,15 @@ export function safeFrom(value: unknown): string | null {
   if (value === '/home' || value === '/learn') return value;
   const [, kind, id = '', ...rest] = value.split('/');
   if (rest.length > 0) return null;
-  return (kind === 'lesson' && isSkillId(id)) || (kind === 'unit' && unitById(id) !== null) ? value : null;
+  return (kind === 'lesson' && isShownSkill(id)) || (kind === 'unit' && unitById(id) !== null) ? value : null;
 }
+/** A set of predicted questions comes in through the address, so only a small whole number is taken. */
+export const setOf = (value: unknown): number => (typeof value === 'string' && /^\d{1,6}$/.test(value) ? Math.max(1, Number(value)) : 1);
 export const withFrom = (path: string, from: string | null): string => (from === null ? path : `${path}?from=${encodeURIComponent(from)}`);
 /** Says the place by name, so nobody has to guess where a button leads. */
 export function backLabel(to: string): string {
   const [, kind, id = ''] = to.split('/');
-  return kind === 'lesson' && isSkillId(id) ? `กลับไปเรื่อง${SKILLS[id].nameTh}` : kind === 'unit' ? 'กลับไปที่บทนี้' : kind === 'learn' ? 'กลับไปบทเรียนทั้งหมด' : 'กลับหน้าวันนี้';
+  return kind === 'lesson' && isShownSkill(id) ? `กลับไปเรื่อง${SKILLS[id].nameTh}` : kind === 'unit' ? 'กลับไปที่บทนี้' : kind === 'learn' ? 'กลับไปบทเรียนทั้งหมด' : 'กลับหน้าวันนี้';
 }
 
 export type Way =

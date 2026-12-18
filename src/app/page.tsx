@@ -15,7 +15,7 @@ import { Strip } from '@/ui/Strip';
 const DEMO = 'bank:an-020';
 const STEPS = [
   ['วัดระดับ 25 ข้อ', 'ข้อสอบยากขึ้นหรือง่ายลงตามคำตอบ ครบทั้งสามวิชา'],
-  ['เรียนวิธีทำ', `มีบทเรียนครบ ${String(SKILL_IDS.length)} หัวข้อ ทำข้อไหนผิด กดไปเรียนเรื่องนั้นต่อได้ทันที`],
+  ['เก็งข้อสอบ', `ข้อยากแบบที่ข้อสอบช่วงหลังออก ${String(SKILL_IDS.length)} เรื่อง พร้อมวิธีทำทีละขั้นและกับดักของทุกตัวเลือก ไม่มีข้อง่ายให้เสียเวลา`],
   ['ทำตามแผนรายวัน', 'ระบบเลือกเรื่องที่เพิ่มโอกาสผ่านได้มากที่สุด ตามเวลาที่คุณมี'],
   ['ทบทวนก่อนลืม', 'ตัวบทกฎหมายและคำศัพท์จะกลับมาถามในวันที่คุณใกล้ลืม'],
   ['ซ้อมเต็มชุด', '100 ข้อ 3 ชั่วโมง ตัดสินแยกวิชาตามเกณฑ์จริง แล้วบอกว่าต้องแก้ตรงไหน'],
@@ -55,7 +55,8 @@ export default async function Page(): Promise<ReactNode> {
           <ol className="lg:grid lg:grid-cols-5">{STEPS.map(([t, d], i) => <li key={t} className="relative flex gap-5 pb-8 last:pb-0 lg:flex-col lg:gap-3 lg:pb-0 lg:pr-6">{i < STEPS.length - 1 && <i aria-hidden="true" className="absolute bottom-0 left-[1.4rem] top-12 border-l-4 border-dotted border-pop lg:bottom-auto lg:left-12 lg:right-0 lg:top-[1.4rem] lg:border-l-0 lg:border-t-4" />}<span className={`bubble !size-12 !text-lg ${i === STEPS.length - 1 ? '!border-pencil !bg-pencil !text-pencil-ink' : ''}`} aria-hidden="true">{i + 1}</span><div><h3 className="!text-lg">{t}</h3><p className="text-soft">{d}</p></div></li>)}</ol>
         </section>
         <section aria-labelledby="cover">
-          <h2 id="cover" className="mb-6 !text-2xl sm:!text-3xl">มีบทเรียนและแบบฝึกครบทุกหัวข้อ</h2>
+          <h2 id="cover" className="mb-2 !text-2xl sm:!text-3xl">เรียนเฉพาะเรื่องที่ข้อสอบช่วงหลังออก</h2>
+          <p className="mb-6 text-soft">เราดูจากข้อสอบปี 2567 ถึง 2569 ที่ผู้สอบเล่าไว้ เรื่องที่ไม่มีใครเห็นออกแล้ว เราไม่ให้เสียเวลาเรียน</p>
           <div className="space-y-8">{SUBJECT_IDS.map((s) => <div key={s} data-subject={s}><h3 className="mb-3 text-print">{SUBJECTS[s].nameTh}</h3><ul className="grid gap-x-5 gap-y-3 min-[26rem]:grid-cols-2 lg:grid-cols-3">{skillsOf(s).map((k) => <li key={k} className="flex items-center gap-3"><SkillTile skill={k} />{SKILLS[k].nameTh}</li>)}</ul></div>)}</div>
         </section>
         <section aria-labelledby="dates">

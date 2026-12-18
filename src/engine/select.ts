@@ -113,8 +113,8 @@ export function nextDiagnostic(learner: LearnerState, blueprint: Blueprint, aske
   return null;
 }
 
-/** Difficulty mix of a full paper. No official figure exists, so it is centred on level 3. */
-const PAPER_LEVELS: readonly Level[] = [1, 2, 2, 3, 3, 3, 3, 4, 4, 5];
+/** Difficulty mix of a full paper: no easy questions, and as many hard ones as typical ones. */
+const PAPER_LEVELS: readonly Level[] = [3, 3, 3, 4, 4, 4, 5];
 
 export function buildMock(forecast: Forecast, seen: Seen, rng: Rng, catalog: Catalog): Item[] {
   return SUBJECT_IDS.flatMap((subject) => {

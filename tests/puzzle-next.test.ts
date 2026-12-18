@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
-import { generateSet, rebuild, TEMPLATES, templatesFor } from '../src/engine/generate.ts';
+import { generateSet, rebuild, TEMPLATES, allTemplatesFor } from '../src/engine/generate.ts';
 import { ATTRIBUTES } from '../src/engine/generators/puzzle-table.ts';
 import { CHOICES } from '../src/engine/generators/puzzle-pick.ts';
 import { bitsOf, allNeeded, judgeClaim, listed, NAMES, oneFact, openRange, permutations, planSet } from '../src/engine/generators/puzzle-kit.ts';
@@ -291,7 +291,7 @@ describe('the old puzzle', () => {
     }
   }, 120_000);
   it('has live templates for every kind the lessons teach, on the same levels and more', () => {
-    expect(templatesFor('puzzle').map((t) => t.id).sort()).toEqual([...NEW].sort());
-    expect(templatesFor('puzzle').find((t) => t.id === 'puzzle-pair')?.levels).toEqual([1, 2, 3, 4, 5]);
+    expect(allTemplatesFor('puzzle').map((t) => t.id).sort()).toEqual([...NEW].sort());
+    expect(allTemplatesFor('puzzle').find((t) => t.id === 'puzzle-pair')?.levels).toEqual([1, 2, 3, 4, 5]);
   });
 });

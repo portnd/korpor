@@ -6,7 +6,7 @@ import { COMPLETE_TOPICS } from '@/content/complete';
 import { isTaught } from '@/content/taught';
 import { library, unitsOf } from '@/content/library';
 import { methodsOf } from '@/content/methods';
-import { isSkillId, SKILLS, SUBJECTS } from '@/engine/taxonomy';
+import { isShownSkill, SKILLS, SUBJECTS } from '@/engine/taxonomy';
 import { requireUser } from '@/server/current-user';
 import { db } from '@/server/db';
 import { endOfDay, getProfile, lessonsRead, loadTaught, unitProgress } from '@/server/study';
@@ -23,12 +23,12 @@ import { TakeNext, topicProgress, UnitList, unitToTake } from '@/ui/UnitList';
 interface Props { params: Promise<{ skill: string }> }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { skill } = await params;
-  return { title: isSkillId(skill) ? SKILLS[skill].nameTh : 'ไม่พบบทเรียน' };
+  return { title: isShownSkill(skill) ? SKILLS[skill].nameTh : 'ไม่พบบทเรียน' };
 }
 
 export default async function Page({ params }: Props): Promise<ReactNode> {
   const { skill } = await params, user = await requireUser();
-  if (!isSkillId(skill)) notFound();
+  if (!isShownSkill(skill)) notFound();
   if ((await getProfile(db(), user.id)) === null) redirect('/setup');
   const lesson = library().lessons.get(skill), read = (await lessonsRead(db(), user.id)).has(skill);
   const units = unitsOf(skill), methods = methodsOf(skill);
@@ -39,14 +39,14 @@ export default async function Page({ params }: Props): Promise<ReactNode> {
   return (
     <Shell active="/learn" subject={SKILLS[skill].subject}>
       <article className="mx-auto max-w-3xl">
-        <Link href="/learn" className="link -mt-2 mb-2 inline-flex min-h-11 items-center">บทเรียนทั้งหมด</Link>
+        <Link href="/learn" className="btn btn-plain -mt-2 mb-3 !min-h-11 !px-3.5">‹ บทเรียนทั้งหมด</Link>
         <div className="flex items-center gap-4 sm:gap-5"><SkillTile skill={skill} big /><div><p className="text-print">{SUBJECTS[SKILLS[skill].subject].nameTh}</p><h1 className="!leading-snug">{lesson?.title ?? SKILLS[skill].nameTh}</h1></div></div>
         {lesson === undefined ? <p className="my-5">บทเรียนเรื่องนี้ยังไม่พร้อม ฝึกทำข้อสอบได้ก่อน</p> : (
           <>
             <p className="mt-4 text-lg">{lesson.goal}</p>
             {take !== null && <div className="mt-5"><TakeNext id={take.id} title={unitTitle(take.id)} started={(progress.get(take.id)?.step ?? 0) > 0} /></div>}
             <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">{read && ready && practise}<span className="text-sm text-soft">อ่านราว {lesson.minutes} นาที ในห้องสอบควรใช้ไม่เกิน {SKILLS[skill].paceSeconds} วินาทีต่อข้อ</span></div>
-            {units.length > 0 && <section className="mt-8"><h2>เรียนทีละวิธี</h2><p className="mb-3 mt-1 text-soft">ลองทำ ดูวิธี แล้วทำเองจนผ่าน เหมาะกับคนที่เพิ่งเริ่ม{done.passed > 0 && <> ตอนนี้คุณ{done.text}</>}{!done.complete && <> เรื่องนี้ยังเขียนไม่ครบ จะมีบทเพิ่ม</>}</p><UnitList units={units} progress={progress} /><p className="mt-8 text-soft">ด้านล่างคือสรุปทั้งหัวข้อ ไว้อ่านทบทวน</p></section>}
+            {units.length > 0 && <section className="mt-8"><h2>เรียนทีละวิธี</h2><p className="mb-3 mt-1 text-soft">อ่านวิธีทำข้อยากพร้อมเฉลย แล้วทำข้อสอบระดับจริงท้ายบท{done.passed > 0 && <> ตอนนี้คุณ{done.text}</>}{!done.complete && <> เรื่องนี้ยังเขียนไม่ครบ จะมีบทเพิ่ม</>}</p><UnitList units={units} progress={progress} /><p className="mt-8 text-soft">ด้านล่างคือสรุปทั้งหัวข้อ ไว้อ่านทบทวน</p></section>}
             <nav aria-label="ในหัวข้อนี้" className="mt-8"><h2 className="mb-1 !text-lg">ในหัวข้อนี้</h2><ol className="sm:columns-2 sm:gap-x-8">{lesson.sections.map((x, i) => <li key={x.heading} className="break-inside-avoid"><a href={`#s${String(i + 1)}`} className="link flex min-h-11 items-center py-1.5">{x.heading}</a></li>)}</ol></nav>
             {lesson.sections.map((x, i) => (
               <section key={x.heading} id={`s${String(i + 1)}`} className="mt-10 scroll-mt-20">

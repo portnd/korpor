@@ -17,3 +17,17 @@ export function LessonTable({ head, rows }: { head: string[]; rows: string[][] }
     </div>
   );
 }
+
+/** The row a table is worked from, written as the exam writes a series, with the place still to find at the end. */
+export function SeriesRow({ terms }: { terms: readonly string[] }): ReactNode {
+  return (
+    <figure className="rounded-2xl border border-rule bg-sheet p-4">
+      <figcaption className="mb-2 text-sm font-semibold text-print">โจทย์</figcaption>
+      <p className="flex flex-wrap items-baseline gap-x-4 gap-y-1 font-display text-xl tabular-nums" aria-label={`${terms.join(', ')} แล้วตัวถัดไป`}>
+        {terms.map((t, i) => <span key={i}>{t}</span>)}<span className="text-print" aria-hidden="true">…</span>
+      </p>
+    </figure>
+  );
+}
+/** What the table above shows, said once it has been read. */
+export const AfterTable = ({ text }: { text: string }): ReactNode => <p className="read rounded-2xl bg-good-tint p-4"><strong className="text-good">สรุป </strong>{text}</p>;
